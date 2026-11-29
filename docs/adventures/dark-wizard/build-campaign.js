@@ -60,7 +60,7 @@ const questions = (id, which) => Qs[id][which].map(([prompt, page, ...opts], i) 
 }));
 const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shortName: 'Dark Wizard', prize: 'Rescuer of the Dark Wizard’s Island',
   intro: 'A dark wizard took Jet! Win two fights to learn new words, then read a long story by yourself. Do it twice in every quest.',
-  ending: 'You finished chapter 7! But Rook led you into a trap. Chapter 8 is coming soon.' },
+  ending: 'You finished chapter 7! But Rook led you into a trap. Read on in chapter 8.' },
   8: { id: 'wizard-fall', name: 'Pip and the Wizard’s Fall', shortName: 'Wizard’s Fall', prize: 'Reader of the Wizard’s Fall',
   intro: 'You are in Grax’s trap! Win two fights to learn new words, then read on. Can you rescue Jet?',
   ending: 'You read the whole story by yourself! Jet is home. But is Grax gone for ever?' },
@@ -73,7 +73,7 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
 // chapters 9 and 10, written 30 November 2026, wait for their 20 pictures).
-const RELEASED = [7];
+const RELEASED = [7, 8];
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
   if (!m) throw new Error('No meta for ' + q.id);
