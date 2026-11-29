@@ -18,6 +18,9 @@
 // Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
 // Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
 // by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
 // Rule: every word is a curriculum word, a name, or one of storyWords. build-campaign.js picks each quest's eight
 // battle targets (picked by frequency from words he does not know yet, 21 November report) and marks the rest
 // as stretch words (dotted, tap to hear). Stretch lists were computed from that report and are stored here.
@@ -1241,10 +1244,12 @@ module.exports = {
      [
       "Jet was home again, and Grandma’s house was a happy place. Every morning Jet flew over the trees. Every night he slept by the window, so he could see the moon.",
       "Pip was happy too. He ate cake for breakfast, cake for lunch and cake for dinner.",
+      "“I could eat a thousand cakes,” he said.",
       "“If you eat any more cake, you will get as big as a mountain,” laughed Grandma."
      ],
      [
       "But one morning, Gus came to the door. The giant looked worried.",
+      "He held his big hat in his hands.",
       "“It is Oren,” said Gus. “He is ill. He sleeps all day, and he is cold, even by the fire. I don’t know what to do.”",
       "Artus jumped on Pip’s back, and they went to Oren’s tower at once. Jet flew next to them."
      ],
@@ -1260,7 +1265,7 @@ module.exports = {
      ],
      [
       "That night, Artus and Pip did not go home. They slept in the tower, so they could help Oren. Jet went back to Grandma.",
-      "Pip was on the floor by the door. Artus was in a small bed under the window. Outside, a woodpecker made a sound on an old tree, and then it was quiet.",
+      "Pip was on the floor by the door. Artus was in a small bed under the window. Outside, a woodpecker hit the bark of an old tree, and then it was quiet.",
       "But in the middle of the night, Artus heard something. It was a small sound, like a child who cried."
      ]
     ],
@@ -1316,11 +1321,11 @@ module.exports = {
    chapter: 9,
    targets: [
     "nobody",
+    "garden",
     "children",
     "ice",
-    "garden",
-    "roof",
     "laugh",
+    "roof",
     "doing",
     "stay"
    ],
@@ -1330,6 +1335,7 @@ module.exports = {
      [
       "When the white light went away, they were outside in the sun. Artus could hear the sea.",
       "Next to the sea was a big old house of white stone, with a garden. Children were playing in the garden. Some of them were doing magic with small sticks.",
+      "Below the garden, a little stream ran down to the sea.",
       "“This is Oren’s school,” said Max. “A long time ago, this was my home.”"
      ],
      [
@@ -1340,11 +1346,11 @@ module.exports = {
      ],
      [
       "Young Oren called the children. “Time for your lesson!” he said. The children ran into the school.",
-      "But one boy did not run with the others. He sat alone by the wall, with a book in his hands.",
+      "But one boy did not run with the others. He sat alone by the wall, with a book in his hands. It was a story about a wild dragon.",
       "He had black hair, green eyes and an old grey coat. It was Max."
      ],
      [
-      "Two big boys walked by him. “Look at his coat,” said one boy. “It has holes in it!”",
+      "Two big boys walked by him. “Look at his coat,” said one boy. “It has holes in it! And look at his ears!”",
       "The other boy laughed. He took Max’s book and threw it in the mud.",
       "Max did not cry. He did not shout. He just looked at them with his green eyes.",
       "Then the mud jumped up, on its own, and it went all over the two boys."
@@ -1372,6 +1378,7 @@ module.exports = {
      [
       "Then Max put his hand over the bowl. The water went white at once. Then it was ice, as hard as stone.",
       "And then the ice began to grow. It went up and up, like a tree, until it hit the roof.",
+      "It was so heavy that the table began to break.",
       "The children were very quiet. Young Oren looked at the ice tree for a long time."
      ],
      [
@@ -1380,7 +1387,7 @@ module.exports = {
       "Max’s face went red, and he smiled. It was a real smile, a happy one."
      ],
      [
-      "“But listen to me,” said Oren. “Magic is not to win. It is not to make people afraid of you. Magic is to help.”",
+      "“But listen to me,” said Oren. “Magic is not to win. It is not to make people afraid of you. Magic is to help. Use it to help people.”",
       "Max did not smile now. “Nobody helps me,” he said. “Why should I help them?”",
       "“Because that is what a good wizard does,” said Oren in a kind voice."
      ],
@@ -1432,6 +1439,7 @@ module.exports = {
      [
       "They saw a small house near the water. There was a light in the window.",
       "But the sea was coming up, more and more. The waves were as big as houses.",
+      "Soon the water was above the door.",
       "Young Max held up his hands, and he shouted a spell at the sea. The waves stopped for a moment. Then they came again, bigger than before."
      ],
      [
@@ -1519,7 +1527,9 @@ module.exports = {
       "The white light came again. Now they were in a big, dry land of yellow grass. The sun was very hot.",
       "A long way away, a group of zebras walked to a river.",
       "Young Max walked alone, with a bag on his back. His feet hurt, and he was thirsty.",
-      "“I walked for ten days,” said the ghost Max. “Ten days, alone.”"
+      "In his pocket there was a letter from his grandma.",
+      "“I walked for ten days,” said the ghost Max. “Ten days, alone.”",
+      "On the first day, a farmer gave him a potato and some bread. After that, he saw nobody."
      ],
      [
       "A young zebra looked at the boy. She walked to him slowly and put her nose on his hand.",
@@ -1556,6 +1566,7 @@ module.exports = {
      [
       "On the tenth day, Max came to the hot sand. There was nothing there. There were no trees, no water and no birds.",
       "Only a little jerboa jumped across the sand on its long legs.",
+      "The ground was hot, and there was dirt and sand everywhere.",
       "“Follow it,” said a voice. Young Max looked around. There was nobody there."
      ],
      [
@@ -1624,6 +1635,7 @@ module.exports = {
      [
       "In the classroom, Max did not need any lessons now. He could make fire with one look. He could stop the wind. He could make water into stone.",
       "The other children were afraid of him. Even the big boys. Most of all the big boys.",
+      "He did everything by himself now.",
       "And that made Max happy."
      ],
      [
@@ -1717,6 +1729,7 @@ module.exports = {
      ],
      [
       "Grandma gave them bread, cheese and a bottle of hot soup. Then they walked to the sea. Gus took one step for every ten steps of Pip’s.",
+      "They walked beside a waterfall. Then they had to climb a big hill against the wind.",
       "At last they saw it: the old school on the rocks.",
       "But it was not a white school now. The walls were black and broken, and the garden was full of stones. Nobody had been there for a long, long time."
      ],
@@ -1855,7 +1868,7 @@ module.exports = {
       "“A hammerhead!” shouted Artus."
      ],
      [
-      "The hammerhead swam around Gus, again and again. Then it came at his legs, very fast, with its mouth open.",
+      "The hammerhead swam around Gus, again and again. “Quickly, Gus!” said Jet. Then it came at his legs, very fast, with its mouth open.",
       "Artus looked around. There was no way to escape.",
       "But Gus was a giant. He just looked down at the shark.",
       "“No,” he said, in a very big voice. “Go away. Now.”"
@@ -1902,6 +1915,7 @@ module.exports = {
      [
       "Before they could open the door, a bird flew down from the roof of the tunnel.",
       "It was white, with a big yellow crown on its head. It sat on Gus’s hand.",
+      "It was a lovely bird.",
       "“Good morning!” said the bird. “Good morning! Good morning!”"
      ],
      [
@@ -1942,6 +1956,7 @@ module.exports = {
      ],
      [
       "Then there was a new sound. It was the song of a bird. The song was so beautiful that Artus nearly opened his eyes.",
+      "Artus wanted to sing with it.",
       "“The phoenix!” shouted Jet. “It is the red phoenix!”",
       "The red and gold phoenix flew around the room with its song. Its wings were as bright as the sun."
      ],
@@ -1959,6 +1974,7 @@ module.exports = {
       "The room was quiet. The phoenix sat on Gus’s head, with a soft song.",
       "Slowly, the grey stone went down Gus’s legs, and his legs were legs again.",
       "“Thank you, little bird,” said Gus. He was so happy that he cried.",
+      "“You came to rescue me.”",
       "Finally, the giant could walk again. He jumped up and down,."
      ],
      [
@@ -2010,6 +2026,7 @@ module.exports = {
      [
       "“So what?” said Max at last. “Nobody came to help me, so I did it on my own. The ring made me strong. Strong people don’t need friends.”",
       "“Don’t pretend, Max,” said Artus. “I saw you with the puffin. You wanted a friend.”",
+      "“I don’t believe you,” said Max.",
       "Max held up the black ring. A dark light came out of it.",
       "“Now, Pip,” said Max. “Give me your fire.”"
      ],
@@ -2056,7 +2073,7 @@ module.exports = {
      [
       "Max smiled. It was not the thin, cold smile of Grax. It was the old, happy smile of a boy in a school by the sea.",
       "And the black ring began to break, a little, then more, then more.",
-      "“It can’t keep a kind thing,” whispered Max. “The ring can’t keep it.” With a sound like ice, the ring broke into small black pieces."
+      "“It is true,” whispered Max. “The ring can’t keep a kind thing.” “The ring can’t keep it.” With a sound like ice, the ring broke into small black pieces."
      ],
      [
       "The black smoke was gone. Pip and Jet could move again. On the stone table, Oren opened his eyes.",
@@ -2128,18 +2145,18 @@ module.exports = {
     title: "A Swan on the Lake",
     pages: [
      [
-      "That evening, everybody came to Grandma’s house for a big party: Oren, Gus, Jet, Pip and Artus. Even the phoenix sat on the roof.",
+      "That evening, everyone came to Grandma’s house for a big party: Oren, Gus, Jet, Pip and Artus. Even the phoenix sat on the roof.",
       "There was soup and bread and cheese, and there was a big chocolate cake.",
       "In the garden, a little brown kiwi came out of the bushes. It looked at the cake with its long nose."
      ],
      [
       "“Who are you?” asked Jet.",
       "The kiwi didn’t answer. It just ran to the table, took a big piece of cake, and ran back into the bushes.",
-      "Pip looked at his plate. It was empty. “That was MY cake!” he said, and everybody laughed again."
+      "Pip looked at his plate. It was already empty. “That was MY cake!” he said, and everybody laughed again."
      ],
      [
-      "After the party, Artus and Pip walked down to the lake. The moon was on the water.",
-      "A white swan swam across the lake, slowly, without a sound.",
+      "After the party, Artus and Pip walked down to the lake. The moon and the stars were on the water.",
+      "A gentle white swan swam across the lake, slowly, without a sound.",
       "“Do you think Grax will come back?” asked Pip."
      ],
      [

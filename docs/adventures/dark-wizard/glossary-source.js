@@ -279,4 +279,6 @@ module.exports = {
   yellow: ['Yellow is the colour of the sun and lemons.', 'yel|low', 'ow'],
   zebra: ['A zebra is like a horse with black and white stripes.', 'ze|bra', 'e'],
   zebras: ['Zebras are like horses with black and white stripes.', 'ze|bras', 'e'],
+  cakes: ['Cakes are sweet things you bake for a party.', '', 'a_e'],
+  potato: ['A potato is a vegetable that grows in the ground. Chips are made from potatoes.', 'po|ta|to', 'o'],
 };
