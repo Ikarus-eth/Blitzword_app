@@ -3,6 +3,21 @@
 // Story arc set by the parent: a dark wizard takes Pip's friend; someone seems to help but leads them into a trap;
 // in the fight the wizard lets his own helper be lost so that he can stop Artus, and Artus escapes; Grax is beaten,
 // but nobody knows if he can come back. Written for Artus's progress report of 21 November 2026 (07:02 Bali time).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
+// Chapters 9 and 10 (30 November 2026): the parent asked for a Chamber-of-Secrets-like backstory: the black ring holds
+// Max, the boy Grax was, who seems to help but feeds on Oren; the memories show how a lonely, mocked boy was corrupted
+// by the ring. Original story; targets and stretch for chapters 9-10 come from the report of 30 November 2026 (00:07 Bali).
 // Rule: every word is a curriculum word, a name, or one of storyWords. build-campaign.js picks each quest's eight
 // battle targets (picked by frequency from words he does not know yet, 21 November report) and marks the rest
 // as stretch words (dotted, tap to hear). Stretch lists were computed from that report and are stored here.
@@ -15,7 +30,8 @@ module.exports = {
   "oren",
   "gus",
   "rook",
-  "grax"
+  "grax",
+  "max"
  ],
  storyWords: [
   "tower",
@@ -31,7 +47,29 @@ module.exports = {
   "ring",
   "staff",
   "octopus",
-  "phoenix"
+  "phoenix",
+  "dolphin",
+  "puffin",
+  "dugong",
+  "swordfish",
+  "zebra",
+  "hyena",
+  "jerboa",
+  "saiga",
+  "starfish",
+  "slug",
+  "skunk",
+  "hammerhead",
+  "stegosaurus",
+  "cockatoo",
+  "mantis",
+  "cicada",
+  "kiwi",
+  "swan",
+  "echidna",
+  "woodpecker",
+  "smell",
+  "hammer"
  ],
  quests: [
   {
@@ -1181,6 +1219,952 @@ module.exports = {
      "ring",
      "roof",
      "tower"
+    ]
+   }
+  },
+  {
+   id: "rm-sleep",
+   chapter: 9,
+   targets: [
+    "bed",
+    "face",
+    "ago",
+    "nose",
+    "tried",
+    "touch",
+    "else",
+    "anywhere"
+   ],
+   mid: {
+    title: "Oren Is Ill",
+    pages: [
+     [
+      "Jet was home again, and Grandma’s house was a happy place. Every morning Jet flew over the trees. Every night he slept by the window, so he could see the moon.",
+      "Pip was happy too. He ate cake for breakfast, cake for lunch and cake for dinner.",
+      "“If you eat any more cake, you will get as big as a mountain,” laughed Grandma."
+     ],
+     [
+      "But one morning, Gus came to the door. The giant looked worried.",
+      "“It is Oren,” said Gus. “He is ill. He sleeps all day, and he is cold, even by the fire. I don’t know what to do.”",
+      "Artus jumped on Pip’s back, and they went to Oren’s tower at once. Jet flew next to them."
+     ],
+     [
+      "Oren sat by the window. His face was grey, and his hands were cold.",
+      "“Artus,” he said in a weak voice. “Don’t be afraid. I am just a little tired.”",
+      "On the table next to him there was a small black box. In the box was Grax’s black ring."
+     ],
+     [
+      "“Is that the ring from the sea rocks?” asked Artus.",
+      "“Yes,” said Oren. “I keep it here, because it is not safe anywhere else. I tried to break it. Fire can’t break it. Water can’t break it. My best spells can’t break it.”",
+      "He closed the box. “Never touch this ring, Artus. Never.”"
+     ],
+     [
+      "That night, Artus and Pip did not go home. They slept in the tower, so they could help Oren. Jet went back to Grandma.",
+      "Pip was on the floor by the door. Artus was in a small bed under the window. Outside, a woodpecker made a sound on an old tree, and then it was quiet.",
+      "But in the middle of the night, Artus heard something. It was a small sound, like a child who cried."
+     ]
+    ],
+    stretch: [
+     "ring",
+     "tower",
+     "woodpecker"
+    ]
+   },
+   end: {
+    title: "The Boy in the Ring",
+    pages: [
+     [
+      "Artus got out of bed. The sound came from the table. It came from the box.",
+      "He looked at Pip. Pip was sleeping. He looked at Oren. Oren was sleeping too.",
+      "Very slowly, Artus opened the box."
+     ],
+     [
+      "The ring was not black now. There was a grey light in it, like smoke under the moon.",
+      "Then the light came out of the ring, and it made a boy.",
+      "He was as big as Artus. He had black hair, green eyes and an old grey coat. Artus could see the wall through him, like a ghost."
+     ],
+     [
+      "“Please don’t be scared,” said the boy. “I won’t hurt you. My name is Max.”",
+      "“Are you a ghost?” whispered Artus.",
+      "“No,” said Max. “I am a boy from long ago. The ring took me, and now it keeps me in the dark, all alone. It is so cold in there.”"
+     ],
+     [
+      "Artus felt sad for him. “Who put you in the ring?” he asked.",
+      "Max looked at the floor. “The man who made the ring bad,” he said. “You know him. His name is Grax.”",
+      "Then Max looked at Oren. “Oren was my teacher,” he said. “He was a good teacher. Is he ill?”"
+     ],
+     [
+      "“Yes,” said Artus. “He sleeps all the time.”",
+      "“It is the ring,” said Max. “The ring makes people weak. But I can help you, Artus. I can show you where the ring came from. Then we can find out how to break it.”",
+      "“How?” asked Artus.",
+      "Max smiled. “Come into the ring with me. Just for a little while. I will show you everything.”"
+     ],
+     [
+      "Artus did not know what to do. Oren said never to touch the ring. But Oren was ill, and Max wanted to help.",
+      "Artus woke Pip. “Pip,” he whispered, “we are going on a journey. But it is not a long one.”",
+      "Pip looked at the ghost boy. A little smoke came out of his nose. “I don’t like this,” he said.",
+      "But he put his head next to Artus. Artus put one hand on Pip and one hand on the ring, and the room went white."
+     ]
+    ],
+    stretch: [
+     "ring"
+    ]
+   }
+  },
+  {
+   id: "rm-school",
+   chapter: 9,
+   targets: [
+    "nobody",
+    "children",
+    "ice",
+    "garden",
+    "roof",
+    "laugh",
+    "doing",
+    "stay"
+   ],
+   mid: {
+    title: "The School by the Sea",
+    pages: [
+     [
+      "When the white light went away, they were outside in the sun. Artus could hear the sea.",
+      "Next to the sea was a big old house of white stone, with a garden. Children were playing in the garden. Some of them were doing magic with small sticks.",
+      "“This is Oren’s school,” said Max. “A long time ago, this was my home.”"
+     ],
+     [
+      "“Can they see us?” asked Pip.",
+      "“No,” said Max. “This is a picture from long ago, a picture in the ring. We can see them and hear them, but they can’t see us.”",
+      "A man came out of the school. He was tall, with brown hair and a kind face.",
+      "Artus looked at him. Then he looked again. “That is Oren!” he said. “Oren when he was young!”"
+     ],
+     [
+      "Young Oren called the children. “Time for your lesson!” he said. The children ran into the school.",
+      "But one boy did not run with the others. He sat alone by the wall, with a book in his hands.",
+      "He had black hair, green eyes and an old grey coat. It was Max."
+     ],
+     [
+      "Two big boys walked by him. “Look at his coat,” said one boy. “It has holes in it!”",
+      "The other boy laughed. He took Max’s book and threw it in the mud.",
+      "Max did not cry. He did not shout. He just looked at them with his green eyes.",
+      "Then the mud jumped up, on its own, and it went all over the two boys."
+     ],
+     [
+      "The big boys shouted and ran away. Max took his book out of the mud.",
+      "Next to Artus, the ghost Max smiled. “They never laughed at me again,” he said.",
+      "Pip laughed a little, because it was a funny trick. But Artus didn’t laugh. Max’s eyes were not funny at all."
+     ]
+    ],
+    stretch: [
+     "playing",
+     "ring",
+     "threw"
+    ]
+   },
+   end: {
+    title: "The Best Child in the School",
+    pages: [
+     [
+      "In the classroom, young Oren had a big glass bowl of water on his table.",
+      "“Today you will make this water into ice,” he said. “It is very hard, so don’t be sad if you can’t do it.”",
+      "The children tried and tried. Some of them made the water a little cold. One girl made it a little white. Nobody made ice."
+     ],
+     [
+      "Then Max put his hand over the bowl. The water went white at once. Then it was ice, as hard as stone.",
+      "And then the ice began to grow. It went up and up, like a tree, until it hit the roof.",
+      "The children were very quiet. Young Oren looked at the ice tree for a long time."
+     ],
+     [
+      "After the lesson, Oren asked Max to stay.",
+      "“That was very good, Max,” he said. “You are the best child in this school. One day, you can be a great wizard.”",
+      "Max’s face went red, and he smiled. It was a real smile, a happy one."
+     ],
+     [
+      "“But listen to me,” said Oren. “Magic is not to win. It is not to make people afraid of you. Magic is to help.”",
+      "Max did not smile now. “Nobody helps me,” he said. “Why should I help them?”",
+      "“Because that is what a good wizard does,” said Oren in a kind voice."
+     ],
+     [
+      "That evening, Max sat on the rocks by the sea. Two dolphins jumped in the waves, and a little puffin sat next to him.",
+      "Max gave the puffin a piece of his bread. “You are my only friend,” he said to the bird.",
+      "Artus felt sad. Nobody should be that alone."
+     ],
+     [
+      "“Was Oren kind to you?” asked Artus.",
+      "“Oh yes,” said the ghost Max, but his voice was cold. “Oren was always very kind. Until the storm.”",
+      "The sky went dark. A long way away over the sea, there was a sound of thunder.",
+      "“Come,” said Max. “I will show you.”"
+     ]
+    ],
+    stretch: [
+     "dolphins",
+     "glass",
+     "grow",
+     "listen",
+     "puffin",
+     "storm",
+     "win"
+    ]
+   }
+  },
+  {
+   id: "rm-storm",
+   chapter: 9,
+   targets: [
+    "swam",
+    "couldn't",
+    "somebody",
+    "noisy",
+    "anyone",
+    "care",
+    "family",
+    "different"
+   ],
+   mid: {
+    title: "The Night of the Storm",
+    pages: [
+     [
+      "Now it was night. Rain fell, and the wind was very strong. Big waves hit the rocks.",
+      "Young Max ran along the sand in the rain.",
+      "“Where is he going?” asked Pip.",
+      "“Home,” said the ghost Max. “I had a home once. A small house by the sea, with my grandma.”"
+     ],
+     [
+      "They saw a small house near the water. There was a light in the window.",
+      "But the sea was coming up, more and more. The waves were as big as houses.",
+      "Young Max held up his hands, and he shouted a spell at the sea. The waves stopped for a moment. Then they came again, bigger than before."
+     ],
+     [
+      "“Help!” shouted Max. “Oren! Somebody! Please help!”",
+      "But the wind was too noisy, and nobody heard him.",
+      "Then a dugong came up out of the waves. It swam to the house and pushed the door open with its head. Max’s grandma climbed on its back."
+     ],
+     [
+      "The dugong swam away with her, out of the storm, to the safe rocks.",
+      "But the next wave hit the house, and the house fell into the sea.",
+      "Max stood on the sand in the rain. Everything was gone. His home, his books, his bed. Everything."
+     ],
+     [
+      "In the morning, the sea was quiet again. Max’s grandma was safe, but she was ill and very sad. Soon she went a long way away, to her family in the mountains.",
+      "Max looked at the sea for a long time.",
+      "“I was too weak,” he said. “I could not stop it. I will never be weak again. Never.”"
+     ]
+    ],
+    stretch: [
+     "dugong",
+     "storm"
+    ]
+   },
+   end: {
+    title: "The Black Book",
+    pages: [
+     [
+      "After the storm, Max was different. He did not play. He did not eat much. He read books, day and night.",
+      "But they were not the books from his lessons. They were old books, dark books.",
+      "“Where did he find them?” asked Artus.",
+      "“Wait,” said the ghost Max. “You will see.”"
+     ],
+     [
+      "One night, young Max went into Oren’s room. Oren was sleeping.",
+      "Max opened an old box under Oren’s bed. In it was a black book.",
+      "Max opened the book. On the first page there was a picture of a ring."
+     ],
+     [
+      "Max read the page by the light of a candle.",
+      "“The Black Ring is in a cave, a long way away, under the hot sand. It can take the magic of anything: the sea, the wind, the fire. If you have the ring, nobody can ever stop you.”",
+      "Max closed the book. His green eyes were bright."
+     ],
+     [
+      "Then there was a hand on his back. It was Oren.",
+      "“What are you doing?” said Oren, and he took the book. “This book is not for children. It is not for anyone.”",
+      "“But the ring can make me strong!” said Max. “If I was strong, the storm couldn’t take my home!”"
+     ],
+     [
+      "“Max,” said Oren, “that ring is very bad. It gives you magic, yes. But every time, it takes something from you. Something you can’t get back.”",
+      "“I don’t care,” said Max.",
+      "“I know you are sad,” said Oren. “But you must not look for that ring. Tell me you won’t.”"
+     ],
+     [
+      "Max looked at the floor. “I won’t look for it,” he said.",
+      "Next to Artus, the ghost Max laughed a little. “That was a lie,” he said. “The next morning, I went to find the ring.”",
+      "Out in the sea, a swordfish jumped out of the water, as fast as a knife.",
+      "Artus looked at the ghost boy. For the first time, he was a little afraid of him."
+     ]
+    ],
+    stretch: [
+     "knife",
+     "ring",
+     "storm",
+     "swordfish"
+    ]
+   }
+  },
+  {
+   id: "rm-sand",
+   chapter: 9,
+   targets: [
+    "grass",
+    "mouth",
+    "deep",
+    "feet",
+    "group",
+    "bottle",
+    "dry",
+    "tenth"
+   ],
+   mid: {
+    title: "The Long Walk",
+    pages: [
+     [
+      "The white light came again. Now they were in a big, dry land of yellow grass. The sun was very hot.",
+      "A long way away, a group of zebras walked to a river.",
+      "Young Max walked alone, with a bag on his back. His feet hurt, and he was thirsty.",
+      "“I walked for ten days,” said the ghost Max. “Ten days, alone.”"
+     ],
+     [
+      "A young zebra looked at the boy. She walked to him slowly and put her nose on his hand.",
+      "Max gave her some water from his bottle, and he smiled at her.",
+      "“You see?” said Artus. “He was kind. He gave her his water.”",
+      "The ghost Max said nothing."
+     ],
+     [
+      "That night, Max made a small fire. But in the dark, there were eyes. Many eyes.",
+      "Hyenas! They came near the fire, and they made a sound like people who laughed.",
+      "Pip wanted to help, but he couldn’t. This was only a picture from long ago."
+     ],
+     [
+      "Young Max stood up. He was scared, but he held up his hand.",
+      "“Go away!” he shouted. A big flame came out of his hand, and the grass was on fire.",
+      "The hyenas ran away. But the fire ran too. It ran over the grass, very fast, to the river, to the zebras."
+     ],
+     [
+      "The zebras ran into the river, and they were safe. But all the grass was black.",
+      "Young Max looked at the black land. Then he laughed. It was a small, cold laugh.",
+      "“I did that,” he said. “Me. And I am only a boy.”",
+      "Pip came next to Artus. They didn’t say anything."
+     ]
+    ],
+    stretch: [
+     "hyenas",
+     "zebra",
+     "zebras"
+    ]
+   },
+   end: {
+    title: "The Voice in the Sand",
+    pages: [
+     [
+      "On the tenth day, Max came to the hot sand. There was nothing there. There were no trees, no water and no birds.",
+      "Only a little jerboa jumped across the sand on its long legs.",
+      "“Follow it,” said a voice. Young Max looked around. There was nobody there."
+     ],
+     [
+      "Max followed the jerboa. It went over a hill of sand and into a hole between two black rocks.",
+      "Max climbed into the hole. It was a cave, deep and dark and cold.",
+      "At the end of the cave there was a ring on a stone. It was black, and it was very small."
+     ],
+     [
+      "“At last, Max,” said the voice. It came from the ring. “At last you are here.”",
+      "“How do you know my name?” asked Max.",
+      "“I know everything about you,” said the ring. “I know about the storm. I know about the boys who laughed at you. I know you are alone. But you don’t have to be weak, Max. Take me, and you will never be weak again.”"
+     ],
+     [
+      "“Don’t take it!” shouted Artus. But young Max couldn’t hear him.",
+      "Max put out his hand. Then he stopped. He thought of Oren’s words: every time, it takes something from you.",
+      "Then he thought of the storm, and the sea, and his home as it fell into the water."
+     ],
+     [
+      "Max took the ring and put it on his hand.",
+      "At once, the cave was full of black smoke. The smoke went into Max’s mouth and nose and eyes, and he fell to the floor.",
+      "When he stood up, he was not tired. He was not hot. He was not afraid. He felt as strong as the sea."
+     ],
+     [
+      "“What do I have to give you?” whispered Max.",
+      "“Just a small thing,” said the ring. “You won’t need it.”",
+      "Young Max smiled. But it was not his old smile. It was a thin, cold smile, and Artus knew it.",
+      "He looked at the ghost boy next to him. The ghost boy had the same smile on his face."
+     ]
+    ],
+    stretch: [
+     "between",
+     "follow",
+     "followed",
+     "jerboa",
+     "ring",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "rm-name",
+   chapter: 9,
+   targets: [
+    "broken",
+    "leave",
+    "understand",
+    "forgot",
+    "became",
+    "kept",
+    "enemy",
+    "hope"
+   ],
+   mid: {
+    title: "What the Ring Took",
+    pages: [
+     [
+      "Now the pictures went fast, like pages in a book.",
+      "Max went back to the school. He was bigger now, and the black ring was on his hand.",
+      "He went to the rocks by the sea, to his puffin friend. But the puffin looked at him, and it flew away."
+     ],
+     [
+      "“Why did it fly away?” asked Pip.",
+      "“Animals can see what people can’t,” said the ghost Max. “First the ring took my smile. Then it took my friends.”",
+      "On the hills, a group of saigas saw Max, and they ran."
+     ],
+     [
+      "In the classroom, Max did not need any lessons now. He could make fire with one look. He could stop the wind. He could make water into stone.",
+      "The other children were afraid of him. Even the big boys. Most of all the big boys.",
+      "And that made Max happy."
+     ],
+     [
+      "One day, young Oren saw the ring on Max’s hand. His face went white.",
+      "“Max,” he said, “give me that ring. Now.”",
+      "“No,” said Max. “It is my ring. You told me magic is to help. Well, this ring helps me.”"
+     ],
+     [
+      "“Then you have to leave the school,” said Oren in a sad voice. “You will hurt somebody.”",
+      "Max looked at his teacher for a long time.",
+      "“You never came to help me,” he said. “Not in the storm. Not ever. One day I will come back, Oren. And then you will be the weak one.”",
+      "Then he walked out of the school, and he never came back."
+     ],
+     [
+      "And then the ring took one more thing. One morning, Max woke up, and his name was gone. He couldn’t remember it at all.",
+      "“Grax,” whispered the ring. “Your name is Grax.”",
+      "So the boy forgot his old name, and he became Grax. And Grax didn’t care about anyone."
+     ]
+    ],
+    stretch: [
+     "puffin",
+     "ring",
+     "saigas",
+     "storm"
+    ]
+   },
+   end: {
+    title: "Max or Grax?",
+    pages: [
+     [
+      "The white light went away. Artus and Pip were back in Oren’s tower. It was night, and the fire was out.",
+      "Oren sat by the window. His face was very grey now, as grey as stone. His eyes were closed.",
+      "“Oren!” said Artus. But Oren didn’t move."
+     ],
+     [
+      "The boy stood by the window. But he was not like a ghost now. Artus couldn’t see the wall through him.",
+      "“Thank you, Artus,” said Max. “Every moment you were in the ring, Oren lost a little more magic. And I took it.”"
+     ],
+     [
+      "Artus looked at the boy’s black hair. He looked at his thin, cold smile. He looked at his green eyes, like the eyes of a cat.",
+      "Then he knew.",
+      "“Grax didn’t put you in the ring,” he said. “You are Grax!”"
+     ],
+     [
+      "The boy laughed. “Yes and no,” he said. “I am Max, the boy Grax was long ago. The ring took my name, and it kept me. And now, with Oren’s magic, I am almost real.”",
+      "“But Grax is old,” said Pip. “And his staff is broken.”",
+      "“Yes,” said Max. “The old Grax is weak now. But I am young. Soon I will be strong, very strong.”",
+      "“Oren was never your enemy,” said Artus. “He tried to help you. You just didn’t understand.”"
+     ],
+     [
+      "“I just need one more thing,” said Max, and he looked at Pip. “Dragon fire. Then I will be real, and nobody can stop me.”",
+      "Pip opened his mouth, and a big flame came out. But Max held up the ring, and the flame went into it.",
+      "“Thank you, Pip,” said Max. “That was a good start.”",
+      "“I hope you are not right,” said Artus. But suddenly he was very scared."
+     ],
+     [
+      "Then black smoke came out of the ring. It went around Oren, and Oren and Max were gone.",
+      "Artus ran to the window. A long way away by the sea, there was a light in the old school.",
+      "“He has taken Oren to the school,” said Artus. “We have to go after him.”",
+      "Pip looked at the dark sea. Then he looked at Artus. “Then we go,” he said."
+     ]
+    ],
+    stretch: [
+     "ring",
+     "staff",
+     "suddenly",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "hr-door",
+   chapter: 10,
+   targets: [
+    "step",
+    "turned",
+    "air",
+    "soft",
+    "trouble",
+    "turn",
+    "wheel",
+    "orange"
+   ],
+   mid: {
+    title: "Back to the Sea",
+    pages: [
+     [
+      "In the morning, Artus told Grandma and Jet everything.",
+      "“I am coming with you,” said Jet. “That wizard took my fire once. He won’t take Pip’s fire.”",
+      "“And I am coming too,” said Gus. “Oren is my friend. And a giant is good to have when there is trouble.”"
+     ],
+     [
+      "Grandma gave them bread, cheese and a bottle of hot soup. Then they walked to the sea. Gus took one step for every ten steps of Pip’s.",
+      "At last they saw it: the old school on the rocks.",
+      "But it was not a white school now. The walls were black and broken, and the garden was full of stones. Nobody had been there for a long, long time."
+     ],
+     [
+      "There was black smoke over the door, like a wall.",
+      "Artus held up the silver torch. Its light went into the smoke, and the smoke turned into thin grey air.",
+      "But behind the smoke there was no door. There was only a wall of stone."
+     ],
+     [
+      "“There must be a way in,” said Artus. “Look everywhere.”",
+      "Jet flew over the roof. Gus looked behind the school. Pip looked in the old garden.",
+      "Then Pip called them. “Come and see this!”"
+     ],
+     [
+      "On a big rock by the sea, there was a starfish made of stone. It was as big as a table, and it had five long legs.",
+      "Under it there were some words: Only a friend of the sea can come in.",
+      "“A friend of the sea?” said Gus. “Who is that?”",
+      "Artus looked at the stone starfish for a long time. Then he had an idea."
+     ]
+    ],
+    stretch: [
+     "starfish"
+    ]
+   },
+   end: {
+    title: "The Door Under the Sea",
+    pages: [
+     [
+      "“Max had only one friend,” said Artus. “The puffin. A bird of the sea.”",
+      "“But the puffin is not here,” said Jet.",
+      "“No,” said Artus. “But the sea is here.”"
+     ],
+     [
+      "Artus took water from the sea in his hands. He put the water on the stone starfish, on all five legs.",
+      "For a moment, it did nothing. Then the starfish began to turn, like a big wheel.",
+      "With a big sound, the rock opened. Under it there were old stone stairs. They went down and down, under the sea."
+     ],
+     [
+      "It was very dark on the stairs. Artus held up the silver torch, and Jet made a little fire in his mouth.",
+      "On the wall there was a sea slug. It was orange and white, and it was as small as a cookie. When the light hit it, it began to make its own light.",
+      "Then there was another one, and another one. Soon there were hundreds of little sea slugs on the walls, and they all made a soft light."
+     ],
+     [
+      "“They show us the way,” said Pip.",
+      "On the walls there were pictures, old pictures made with a stick in the stone. A house by the sea. A big wave. A boy alone on the rocks.",
+      "“Max made these,” said Artus in a quiet voice. “When he was a boy.”"
+     ],
+     [
+      "Then they heard a voice. It came from deep down the stairs.",
+      "“Good, Artus,” said the voice of Max. “You found my secret door. I knew you could. Come down. Oren is here.”",
+      "Then he laughed, and the laugh came back from the walls, again and again."
+     ],
+     [
+      "Gus looked down the dark stairs. He was so big that he had to go down on his hands.",
+      "“I don’t like this place,” he said.",
+      "“Nobody likes this place,” said Jet.",
+      "But they went down the stairs together, one step at a time, into the dark under the sea."
+     ]
+    ],
+    stretch: [
+     "puffin",
+     "slug",
+     "slugs",
+     "starfish"
+    ]
+   }
+  },
+  {
+   id: "hr-dark",
+   chapter: 10,
+   targets: [
+    "sure",
+    "side",
+    "tiny",
+    "mice",
+    "really",
+    "whisper",
+    "late",
+    "escape"
+   ],
+   mid: {
+    title: "A Smell in the Dark",
+    pages: [
+     [
+      "At the end of the stairs there was a long tunnel. It was wet and cold, and it was very dark.",
+      "Lots of tiny mice ran by their feet, and water fell from the roof.",
+      "“Are you sure this is the way?” asked Gus.",
+      "“Really sure?” asked Jet.",
+      "“No,” said Artus. “But it is the only way.”",
+      "“Whisper,” said Artus. “Max must not hear us.”",
+      "They walked for a long time. Then Pip stopped.",
+      "“There is something in the tunnel with us,” he whispered. “Something black and white.”"
+     ],
+     [
+      "Artus held up the torch. In the tunnel there was a small animal with a long black and white tail.",
+      "“Oh,” said Gus. “It is just a little skunk.”",
+      "“Don’t make it afraid!” said Artus. But it was too late."
+     ],
+     [
+      "Pip was so scared that a big flame came out of his mouth.",
+      "The skunk jumped. Then it turned around and put its tail up.",
+      "And then there was a smell. It was the worst smell in the world."
+     ],
+     [
+      "Gus held his nose. Jet fell out of the air. Pip’s eyes were full of water.",
+      "“Run!” shouted Artus.",
+      "They ran and ran down the tunnel, and the skunk went the other way, very happy."
+     ],
+     [
+      "At last, they stopped. They all had the smell of skunk now.",
+      "Jet began to laugh. Then Pip began to laugh. Then Gus laughed so much that stones fell from the roof.",
+      "“That was the worst thing in the tunnel,” said Jet. Then they were quiet, because at the end of the tunnel there was black water."
+     ]
+    ],
+    stretch: [
+     "skunk",
+     "smell"
+    ]
+   },
+   end: {
+    title: "The Deep Water",
+    pages: [
+     [
+      "The tunnel was full of water now. It was black and deep and very cold.",
+      "“I can’t swim very well,” said Pip in a small voice.",
+      "“I can’t swim at all,” said Jet."
+     ],
+     [
+      "“But I can walk,” said Gus. “The water only comes up to my legs.”",
+      "So Gus put Pip on his back. Then Artus and Jet climbed on Pip.",
+      "Gus walked into the black water, slowly, with careful steps."
+     ],
+     [
+      "In the middle of the water, something swam under them. Something long and grey.",
+      "Then a head came up out of the water. It was the head of a shark, but it was a very funny head. It was long from side to side, like a big hammer.",
+      "“A hammerhead!” shouted Artus."
+     ],
+     [
+      "The hammerhead swam around Gus, again and again. Then it came at his legs, very fast, with its mouth open.",
+      "Artus looked around. There was no way to escape.",
+      "But Gus was a giant. He just looked down at the shark.",
+      "“No,” he said, in a very big voice. “Go away. Now.”"
+     ],
+     [
+      "The shark looked up at Gus. Gus looked down at the shark.",
+      "Then the shark turned around and swam away into the dark, as fast as it could.",
+      "Jet laughed. “Even sharks are afraid of Gus,” he said.",
+      "At last, Gus put Pip down on a big rock. Pip was wet, and he still had the smell of skunk.",
+      "“This is the worst journey ever,” said Pip.",
+      "“No,” said Jet. “The worst journey was in Grax’s cage.” And Pip had to laugh."
+     ],
+     [
+      "At the end of the water there were more stairs. They climbed up, and they came to a big round door.",
+      "On the door there was a picture of a big animal with big stone plates on its back.",
+      "And from behind the door, they heard it: a very big sound, like a mountain that woke up."
+     ]
+    ],
+    stretch: [
+     "cage",
+     "hammer",
+     "hammerhead",
+     "skunk",
+     "smell"
+    ]
+   }
+  },
+  {
+   id: "hr-guard",
+   chapter: 10,
+   targets: [
+    "close",
+    "talk",
+    "whose",
+    "dream",
+    "beautiful",
+    "nearly",
+    "push",
+    "finally"
+   ],
+   mid: {
+    title: "The Talking Bird",
+    pages: [
+     [
+      "Before they could open the door, a bird flew down from the roof of the tunnel.",
+      "It was white, with a big yellow crown on its head. It sat on Gus’s hand.",
+      "“Good morning!” said the bird. “Good morning! Good morning!”"
+     ],
+     [
+      "“A cockatoo!” said Artus. “Some of these birds can talk.”",
+      "The cockatoo looked at them with its black eyes. Then it said, “Max is sad. Max is sad.”",
+      "Artus looked at Pip. “Max said that,” he whispered. “Long ago. The bird heard him.”"
+     ],
+     [
+      "“What else did Max say?” asked Artus.",
+      "The cockatoo jumped up and down. Then it said, in the voice of a boy: “Don’t look at its eyes. Never look at its eyes.”",
+      "“Whose eyes?” said Jet. But the cockatoo flew away."
+     ],
+     [
+      "The big round door began to open, on its own.",
+      "Behind it was a huge room. In the middle of the room there was a stone animal, as big as a house. It had big plates on its back and a tail with four long horns.",
+      "“A stegosaurus,” said Artus. “A stone stegosaurus.”"
+     ],
+     [
+      "Then the stone stegosaurus began to move. It turned its big head, very slowly. Its eyes began to open.",
+      "“Don’t look at its eyes!” shouted Artus. “Close your eyes! Everybody!”",
+      "But Gus did not close his eyes in time. He looked, just for a moment, and at once his legs were grey and hard. His legs were stone!"
+     ]
+    ],
+    stretch: [
+     "cockatoo",
+     "horns",
+     "stegosaurus"
+    ]
+   },
+   end: {
+    title: "The Stone Guard",
+    pages: [
+     [
+      "“I can’t move!” shouted Gus. The stone went up his legs, slowly, to his middle.",
+      "Artus, Pip and Jet closed their eyes. But now they couldn’t see anything. And they could hear the stegosaurus coming, step by step.",
+      "Boom. Boom. Boom.",
+      "Gus felt like he was in a bad dream."
+     ],
+     [
+      "Then there was a new sound. It was the song of a bird. The song was so beautiful that Artus nearly opened his eyes.",
+      "“The phoenix!” shouted Jet. “It is the red phoenix!”",
+      "The red and gold phoenix flew around the room with its song. Its wings were as bright as the sun."
+     ],
+     [
+      "The phoenix flew at the head of the stegosaurus. It put its fire wings over the stone eyes.",
+      "Now the stegosaurus couldn’t see. It turned around and around, and its tail hit the walls.",
+      "“Now, Pip!” shouted Artus. “Open your eyes and push!”"
+     ],
+     [
+      "Pip ran at the stone stegosaurus as fast as he could. He pushed it with his head, as hard as he could.",
+      "The stegosaurus went back. One step. Two steps. Then its back feet went into the deep black water.",
+      "With a huge sound, it fell into the water and broke into a hundred pieces."
+     ],
+     [
+      "The room was quiet. The phoenix sat on Gus’s head, with a soft song.",
+      "Slowly, the grey stone went down Gus’s legs, and his legs were legs again.",
+      "“Thank you, little bird,” said Gus. He was so happy that he cried.",
+      "Finally, the giant could walk again. He jumped up and down,."
+     ],
+     [
+      "Then the cockatoo came back. It sat on a door at the end of the room, and it said, in Max’s voice:",
+      "“Come in, Artus. Come in. I am here.”",
+      "Artus looked at his friends. Pip stood next to him. Jet sat on Pip’s head. Gus held up his big hands.",
+      "“Together,” said Artus, and he opened the last door."
+     ]
+    ],
+    stretch: [
+     "boom",
+     "cockatoo",
+     "phoenix",
+     "stegosaurus"
+    ]
+   }
+  },
+  {
+   id: "hr-ring",
+   chapter: 10,
+   targets: [
+    "lose",
+    "plant",
+    "leaf",
+    "pretend",
+    "fight",
+    "feel",
+    "become",
+    "forget"
+   ],
+   mid: {
+    title: "The Secret Garden",
+    pages: [
+     [
+      "Behind the last door there was a garden, deep under the sea.",
+      "There were tall green plants with flowers that made their own light. A green mantis sat on a leaf. Everywhere there were cicadas, with a song that went up and down.",
+      "“This was my secret place,” said a voice. “I came here when the big boys laughed at me. Nobody ever found me here.”"
+     ],
+     [
+      "Max stood in the middle of the garden. He was not like a ghost now at all. He was a real boy, with real black hair and a real grey coat.",
+      "On a stone table next to him, Oren was sleeping. His face was as grey as the stone.",
+      "“Let him go, Max,” said Artus."
+     ],
+     [
+      "“Why should I?” said Max. “He didn’t help me when I called. In the storm, I called and called. Nobody came.”",
+      "“He didn’t hear you,” said Artus. “The wind was too noisy. You saw it in the ring. I saw it too.”",
+      "For a moment Max said nothing. A cicada stopped its song."
+     ],
+     [
+      "“So what?” said Max at last. “Nobody came to help me, so I did it on my own. The ring made me strong. Strong people don’t need friends.”",
+      "“Don’t pretend, Max,” said Artus. “I saw you with the puffin. You wanted a friend.”",
+      "Max held up the black ring. A dark light came out of it.",
+      "“Now, Pip,” said Max. “Give me your fire.”"
+     ],
+     [
+      "“Never!” said Pip, and Jet stood next to him.",
+      "“Then I will take it,” said Max.",
+      "Black smoke came out of the ring. It went around Pip and Jet like a big black hand. The two dragons shouted, and fire came out of their mouths. And all the fire went into the ring."
+     ]
+    ],
+    stretch: [
+     "cicada",
+     "cicadas",
+     "mantis",
+     "puffin",
+     "ring",
+     "storm"
+    ]
+   },
+   end: {
+    title: "The Thing the Ring Can’t Take",
+    pages: [
+     [
+      "Every time the dragons made fire, the light of the ring got bigger, and so did Max’s magic.",
+      "“Stop!” shouted Artus. “Pip, Jet, stop the fire! The ring eats it! It wants you to fight!”",
+      "The dragons closed their mouths. The black smoke still held them, but no more fire went into the ring."
+     ],
+     [
+      "Max looked at Artus. “So what?” he said. “I have enough now. Soon I will be real. Then I will find the old Grax, and the two of us will be one again.”",
+      "Artus put down the silver torch. He walked slowly across the garden, to Max.",
+      "“What are you doing?” said Max. “Stop! Stay where you are!”"
+     ],
+     [
+      "But Artus didn’t stop. “You were not weak in the storm,” he said. “You were a boy. Just a boy who was alone and scared.”",
+      "Max didn’t move. His eyes were wet.",
+      "“Oren wanted to help you,” said Artus. “I want to help you too. You don’t have to be alone, Max.” And he put out his hand."
+     ],
+     [
+      "Max looked at the hand for a long time.",
+      "“I can’t,” whispered Max. “You don’t understand. If I take your hand, I will lose everything.”",
+      "“You will lose the ring,” said Artus. “That is all. Don’t you feel it? You don’t want to become Grax again.”",
+      "“Don’t,” whispered the ring. “Don’t take it. Friends leave. Friends make you weak.”",
+      "Then, very slowly, Max put out his hand too, and he took Artus’s hand."
+     ],
+     [
+      "Max smiled. It was not the thin, cold smile of Grax. It was the old, happy smile of a boy in a school by the sea.",
+      "And the black ring began to break, a little, then more, then more.",
+      "“It can’t keep a kind thing,” whispered Max. “The ring can’t keep it.” With a sound like ice, the ring broke into small black pieces."
+     ],
+     [
+      "The black smoke was gone. Pip and Jet could move again. On the stone table, Oren opened his eyes.",
+      "But now Max was only light, like the moon on the water.",
+      "“Thank you, Artus,” he said. “But be careful. The old Grax is still out there. He is not me any more.”",
+      "“I won’t forget you,” said Artus.",
+      "Then he was gone, and in the garden the cicadas began their song again."
+     ]
+    ],
+    stretch: [
+     "cicadas",
+     "ring",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "hr-home",
+   chapter: 10,
+   targets: [
+    "bush",
+    "done",
+    "sent",
+    "wasn't",
+    "tomorrow",
+    "surprise",
+    "answer",
+    "empty"
+   ],
+   mid: {
+    title: "Oren’s Story",
+    pages: [
+     [
+      "They took Oren home. Gus held him in his big hands all the way, very slowly, and the phoenix flew over them.",
+      "For three days, Oren slept in his bed in the tower. Artus and Pip were with him, and Grandma brought soup every day.",
+      "On the fourth day, Oren woke up. His face was not grey now. His eyes were bright again."
+     ],
+     [
+      "“Max,” said Oren. “Where is Max?”",
+      "Artus told him everything: the ring, the pictures from long ago, the secret garden, and Max’s happy smile at the end.",
+      "Oren heard it all, and he did not say anything for a long time."
+     ],
+     [
+      "Then he said in a quiet voice, “I didn’t hear him in the storm. But after the storm, I could see he was sad. I should have done more for him. I was his teacher, and I sent him away.”",
+      "“You didn’t know,” said Artus.",
+      "“No,” said Oren. “But I should have asked.”"
+     ],
+     [
+      "Oren looked out of the window, at the sea.",
+      "“Every child needs somebody,” he said. “Max had nobody, so the ring was his friend. That is how it starts. Not with a bad boy, but with a sad one.”",
+      "Pip put his big head on Oren’s bed. “He wasn’t alone at the end,” he said. “Artus was his friend.”"
+     ],
+     [
+      "Oren smiled for the first time in many days.",
+      "“Then the end was a good one,” he said. “Now, help me out of this bed. I can smell Grandma’s cake from here.”",
+      "Pip’s eyes went very big. “Cake?” he said. And everybody laughed.",
+      "“And tomorrow,” said Grandma, “there will be a surprise for everybody.”"
+     ]
+    ],
+    stretch: [
+     "phoenix",
+     "ring",
+     "smell",
+     "storm",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Swan on the Lake",
+    pages: [
+     [
+      "That evening, everybody came to Grandma’s house for a big party: Oren, Gus, Jet, Pip and Artus. Even the phoenix sat on the roof.",
+      "There was soup and bread and cheese, and there was a big chocolate cake.",
+      "In the garden, a little brown kiwi came out of the bushes. It looked at the cake with its long nose."
+     ],
+     [
+      "“Who are you?” asked Jet.",
+      "The kiwi didn’t answer. It just ran to the table, took a big piece of cake, and ran back into the bushes.",
+      "Pip looked at his plate. It was empty. “That was MY cake!” he said, and everybody laughed again."
+     ],
+     [
+      "After the party, Artus and Pip walked down to the lake. The moon was on the water.",
+      "A white swan swam across the lake, slowly, without a sound.",
+      "“Do you think Grax will come back?” asked Pip."
+     ],
+     [
+      "Artus thought about it for a long time. “I wonder where he is now,” he said.",
+      "“Maybe he will come back. Max said the old Grax is still out there. But the ring is broken now, and Max was happy at the end.”",
+      "“And we will be ready,” said Pip."
+     ],
+     [
+      "A long way away, on a black island in the sea, an old man in a black coat sat alone in a broken castle.",
+      "He held a small black stone in his hand. It was a piece of the ring.",
+      "For a moment, a dark light came from the stone. Then the light went out."
+     ],
+     [
+      "But Artus didn’t know that. Not yet.",
+      "On the lake, the swan put its head under its wing. Pip put his head on Artus’s back.",
+      "“Good night, Pip,” said Artus.",
+      "“Good night, Artus,” said Pip. And they looked at the moon on the water until they were sleeping."
+     ]
+    ],
+    stretch: [
+     "kiwi",
+     "phoenix",
+     "ring",
+     "swan",
+     "wonder"
     ]
    }
   }

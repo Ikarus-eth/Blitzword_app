@@ -1,0 +1,87 @@
+Chapters 9 and 10 (Pip and the Boy in the Ring, Pip and the Secret Garden): 20 pictures, 4 batches of 5.
+Paste each batch into the same ChatGPT chat. Pictures come back as <name>.png; convert with add-pictures.py.
+
+===== BATCH C of 4 (chapter 9, part 1) =====
+Open and study these reference images first:
+Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Finished picture to match: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/adventures/dark-wizard/dw-trail-a.webp
+Dugong: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/dugong.png
+Puffin: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/puffin.png
+
+Make 5 separate landscape 3:2 picture-book paintings for a 7-year-old, one after another, in exactly that warm painted style. Keep Artus (curly ginger hair, red scarf), Pip (big orange dragon), Jet (small red dragon), Grandma, Oren (old wizard, white beard, blue robe with stars) and Gus (giant) exactly as on the sheet. New character MAX: a thin boy as big as Artus, black hair, green eyes like a cat, an old grey coat with holes. When Max is a "ghost" he is see-through and pale grey. YOUNG OREN: Oren as a tall young man with short brown hair and a kind face, in the same blue robe with stars. Only the characters named in each picture appear. No text. Give each picture the file name shown.
+
+rm-sleep-a — Night in Oren's tower. Old Oren sits by the window under a blanket, grey and tired. Artus and Pip stand by him, worried. On a little table next to him: a small open black box with a black ring in it. Gus's big worried face looks in at the window.
+
+rm-sleep-b — Midnight in Oren's tower. A grey light comes out of the black ring in the open box and makes a see-through ghost boy, Max, standing over the table. Artus in nightclothes stares at him. Pip sleeps on the floor by the door; Oren sleeps in his chair.
+
+rm-school-a — Long ago, sunny day: a white stone school with a garden by the sea. Children do magic with small sticks. Young Oren stands at the door. Max sits alone by the wall with a book; two big boys laugh and point at his coat. Artus, Pip and see-through Max watch from the side.
+
+rm-school-b — The classroom long ago. From a glass bowl on young Oren's table, a tree of ice grows up to the roof. Young Max has his hand over it. The children stare with open mouths; young Oren looks at the ice tree, amazed.
+
+rm-storm-a — A storm at night. Huge waves crash at a small house on the sand by the sea. Young Max stands in the rain with his hands up, shouting a spell. A big gentle dugong swims away through the waves with an old woman on its back.
+
+
+===== BATCH D of 4 (chapter 9, part 2) =====
+Same style and characters as before. Reference images:
+Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Grax as a grown man (for the cold smile and green eyes): https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/adventures/dark-wizard/dw-storm-b.webp
+Zebra: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/zebra.png
+Hyena: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/hyena.png
+Jerboa: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/jerboa.png
+Puffin: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/puffin.png
+
+MAX: thin boy, black hair, green cat eyes, old grey coat. YOUNG OREN: tall young man, short brown hair, blue robe with stars. Make 5 more separate landscape 3:2 paintings, one after another. Only the characters named in each picture appear. No text. Give each picture the file name shown.
+
+rm-storm-b — Night in young Oren's room, lit by one candle. Young Max kneels by an open old box under the bed and reads a black book; the open page shows a picture of a black ring. Young Oren sleeps in the bed.
+
+rm-sand-a — A big dry land of yellow grass at dusk. Part of the grass is burnt black. Zebras stand safe in a river. Hyenas run away. Young Max stands with a small flame in his hand, a bag on his back.
+
+rm-sand-b — A dark cave between black rocks. A small black ring lies on a stone, with thin black smoke around it. Young Max reaches out his hand. A little jerboa sits in the cave opening. Artus and Pip watch from behind, worried.
+
+rm-name-a — The school garden long ago. Max, a few years older and taller, wears the black ring and has a thin, cold smile. The other children step back, afraid. Young Oren, pale, points to the gate. A puffin flies away from Max.
+
+rm-name-b — Night in Oren's tower. Max is no longer see-through: a real boy holding up the black ring, with a cold smile and green cat eyes. Pip's flame goes into the ring. Old Oren sits grey and asleep in his chair. Artus stares in shock.
+
+
+===== BATCH E of 4 (chapter 10, part 1) =====
+Same style and characters as before. Reference images:
+Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Starfish (make it grey stone, as big as a table): https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/starfish.png
+Sea slug: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/sea-slug.png
+Skunk: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/skunk.png
+Hammerhead shark: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/hammerhead-shark.png
+Cockatoo: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/cockatoo.png
+
+Make 5 more separate landscape 3:2 paintings, one after another. Artus carries a small silver torch. Only the characters named in each picture appear. No text. Give each picture the file name shown.
+
+hr-door-a — Morning. The old school on the rocks by the sea is now black and broken, its garden full of stones. Artus, Pip, little Jet and Gus the giant look at a big grey stone starfish, as big as a table, on a rock by the water.
+
+hr-door-b — Old stone stairs going down under the sea. Hundreds of small orange and white sea slugs on the walls make a soft light. On the walls: simple old scratched pictures of a house, a big wave and a boy alone. Artus holds the silver torch; Pip, Jet and Gus (bent low) follow.
+
+hr-dark-a — A funny scene in a dark wet tunnel. A small skunk has its tail up. Pip, Jet and Gus hold their noses, eyes watering; a faint green cloud of smell. Artus laughs and runs.
+
+hr-dark-b — A tunnel full of black water. Gus the giant wades through it, water to his knees, with Pip on his back and Artus and Jet on Pip. A hammerhead shark turns and swims away.
+
+hr-guard-a — In front of a big round stone door with a carving of a stegosaurus. A white cockatoo with a yellow crown sits on Gus's big hand and talks. Artus, Pip and Jet listen.
+
+
+===== BATCH F of 4 (chapter 10, part 2) =====
+Same style and characters as before. Reference images:
+Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Stegosaurus (make it grey stone, as big as a house): https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/stegosaurus.png
+Phoenix: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261121/phoenix.png
+Mantis: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/mantis.png
+Cicada: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/cicada.png
+Swan: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/swan.png
+
+MAX: thin boy, black hair, green cat eyes, old grey coat. Make the last 5 separate landscape 3:2 paintings, one after another. Only the characters named in each picture appear. No text. Give each picture the file name shown.
+
+hr-guard-b — A huge stone room. A grey stone stegosaurus as big as a house. The red and gold phoenix covers its stone eyes with fiery wings. Pip pushes it with his head towards dark water. Gus's legs are grey stone. Artus keeps his eyes closed.
+
+hr-ring-a — A secret garden deep under the sea, with tall plants and glowing flowers, a green mantis on a leaf and blue cicadas. Max stands in the middle holding up the black ring with a dark light. Old Oren lies asleep and grey on a stone table. Black smoke holds Pip and Jet.
+
+hr-ring-b — The same garden. Artus holds out his hand; Max takes it and smiles a warm, happy smile. The black ring in Max's other hand breaks into pieces with white light. Pip and Jet watch, free again.
+
+hr-home-a — Oren's bedroom in the tower, morning sun. Old Oren sits up in bed, well again, smiling. Pip rests his big head on the bed. Artus sits by him. Grandma comes in with a bowl of soup.
+
+hr-home-b — Night by a lake under a big moon. Artus and Pip sit on the grass by the water, Pip's head on Artus's back. A white swan swims across the moonlit water.

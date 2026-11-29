@@ -31,6 +31,27 @@ const meta = {
     intro: 'Grax is on the sea rocks. Learn the new words, then read part 4.', ending: 'You read part 4! Jet is free.' },
   'wf-home': { name: 'A Party for Jet', place: 'Grandma’s House', families: ['hazel-hare', 'brook-turtle'], goal: 'Take Jet home.', item: 'A gold star', symbol: 'star', finale: true,
     intro: 'It is time to go home! Learn the last words, then read the end of the story.', ending: 'You read the whole story by yourself! But is Grax gone for ever?' },
+  // Chapters 9 and 10 (30 November 2026): Max, the boy Grax was, in the black ring; two new creatures per quest.
+  'rm-sleep': { name: 'The Boy in the Ring', place: 'Oren’s Tower', families: ['drum-woodpecker', 'spine-echidna'], goal: 'Find out why Oren is ill.', item: 'A ghost boy called Max', symbol: 'lamp',
+    intro: 'Oren is ill, and the black ring is in his tower. Learn the new words, then read part 1 of chapter 9.', ending: 'You read part 1! Artus went into the ring with Max.' },
+  'rm-school': { name: 'The School by the Sea', place: 'Oren’s Old School', families: ['cape-puffin', 'surf-dolphin'], goal: 'See Max as a boy.', item: 'An ice tree', symbol: 'book',
+    intro: 'The ring shows a school from long ago. Learn the new words, then read part 2.', ending: 'You read part 2! Max was the best child in the school, and the most alone.' },
+  'rm-storm': { name: 'The Night of the Storm', place: 'The Sand by the Sea', families: ['kelp-dugong', 'blue-swordfish'], goal: 'See what the storm took.', item: 'The black book', symbol: 'water',
+    intro: 'A big storm is coming. Learn the new words, then read part 3.', ending: 'You read part 3! Max wanted the black ring.' },
+  'rm-sand': { name: 'The Voice in the Sand', place: 'The Dry Land', families: ['stripe-zebra', 'dusk-hyena'], goal: 'Follow Max to the cave.', item: 'The black ring', symbol: 'star',
+    intro: 'Max walks for ten days, alone. Learn the new words, then read part 4.', ending: 'You read part 4! Max took the ring.' },
+  'rm-name': { name: 'Max or Grax?', place: 'Oren’s Tower', families: ['sand-jerboa', 'dust-saiga'], goal: 'Find out who Max is.', item: 'A name that was lost', symbol: 'key', chapterFinale: true,
+    intro: 'The ring took more and more. Learn the new words, then read the end of chapter 9.', ending: 'You finished chapter 9! Max is young Grax, and he took Oren.' },
+  'hr-door': { name: 'The Door Under the Sea', place: 'The Old School', families: ['glow-starfish', 'coral-slug'], goal: 'Find a way into the school.', item: 'A stone starfish', symbol: 'stone',
+    intro: 'The old school is black and broken. Learn the new words, then read part 1 of chapter 10.', ending: 'You read part 1! The stairs go down under the sea.' },
+  'hr-dark': { name: 'The Deep Water', place: 'The Tunnels', families: ['puff-skunk', 'tide-hammerhead'], goal: 'Get through the tunnels.', item: 'A very bad smell', symbol: 'map',
+    intro: 'The tunnels are wet and dark. Learn the new words, then read part 2.', ending: 'You read part 2! Something big is behind the door.' },
+  'hr-guard': { name: 'The Stone Guard', place: 'The Big Room', families: ['crystal-stegosaurus', 'storm-cockatoo'], goal: 'Get past the stone guard.', item: 'A song of the phoenix', symbol: 'chest',
+    intro: 'A bird that can talk knows a secret. Learn the new words, then read part 3.', ending: 'You read part 3! The last door is open.' },
+  'hr-ring': { name: 'The Thing the Ring Can’t Take', place: 'The Secret Garden', families: ['leaf-mantis', 'song-cicada'], goal: 'Save Oren from the ring.', item: 'A broken ring', symbol: 'leaf',
+    intro: 'Max is waiting in his secret garden. Learn the new words, then read part 4.', ending: 'You read part 4! The ring is broken.' },
+  'hr-home': { name: 'A Swan on the Lake', place: 'Grandma’s House', families: ['night-kiwi', 'lake-swan'], goal: 'Take Oren home.', item: 'A piece of cake', symbol: 'star', finale: true,
+    intro: 'It is time to go home. Learn the last words, then read the end of the story.', ending: 'You read the whole story by yourself! But who has the last piece of the ring?' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
 const questions = (id, which) => Qs[id][which].map(([prompt, page, ...opts], i) => ({
@@ -42,9 +63,16 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   ending: 'You finished chapter 7! But Rook led you into a trap. Chapter 8 is coming soon.' },
   8: { id: 'wizard-fall', name: 'Pip and the Wizard’s Fall', shortName: 'Wizard’s Fall', prize: 'Reader of the Wizard’s Fall',
   intro: 'You are in Grax’s trap! Win two fights to learn new words, then read on. Can you rescue Jet?',
-  ending: 'You read the whole story by yourself! Jet is home. But is Grax gone for ever?' } };
+  ending: 'You read the whole story by yourself! Jet is home. But is Grax gone for ever?' },
+  9: { id: 'ring-memory', name: 'Pip and the Boy in the Ring', shortName: 'Boy in the Ring', prize: 'Finder of Grax’s Secret',
+  intro: 'Oren is ill, and a ghost boy comes out of the black ring. Win two fights to learn new words, then read on.',
+  ending: 'You finished chapter 9! Max is young Grax, and he took Oren to the old school.' },
+  10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring',
+  intro: 'Max took Oren under the sea. Win two fights to learn new words, then read on. Can you save Oren?',
+  ending: 'You read the whole story by yourself! The ring is broken. But who has the last piece?' } };
 
-// Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures).
+// Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
+// chapters 9 and 10, written 30 November 2026, wait for their 20 pictures).
 const RELEASED = [7];
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
@@ -54,15 +82,17 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
     id: q.id, campaign: c.id, voiceSet: 'dark-wizard', name: m.name, place: m.place, families: m.families, goal: m.goal, item: m.item, symbol: m.symbol,
     intro: m.intro, ending: m.ending, requires: i && story.quests[i - 1].chapter === q.chapter ? [story.quests[i - 1].id] : [],
     ...(m.finale ? { finale: true } : {}), ...(m.chapterFinale ? { finale: true } : {}),
-    area: 'dark-ch' + (i + 1), health: q.chapter === 7 ? [10, 12, 13, 15] : [12, 13, 15, 16],
+    area: 'dark-ch' + (i + 1), health: q.chapter === 7 ? [10, 12, 13, 15] : q.chapter === 8 ? [12, 13, 15, 16] : [13, 14, 16, 17],
     mid: { title: q.mid.title, pages: q.mid.pages, stretch: q.mid.stretch, art: q.mid.pages.map(() => dir + q.id + '-a.webp'), questions: questions(q.id, 'mid') },
     story: { title: q.end.title, targets: q.targets, pages: q.end.pages, stretch: q.end.stretch, art: q.end.pages.map(() => dir + q.id + '-b.webp'), questions: questions(q.id, 'end') },
     riddles: [],
   };
 });
-// Covers reuse a quest picture (no extra ChatGPT pictures): chapter 7 the black smoke, chapter 8 the final fight.
-const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + (n === 7 ? 'dw-storm-b' : 'wf-ring-b') + '.webp',
-  coverAlt: n === 7 ? 'Grax the dark wizard at the window at midnight; black smoke takes Jet.' : 'Pip’s flame breaks Grax’s staff on a black rock in the storm.',
+// Covers reuse a quest picture (no extra ChatGPT pictures).
+const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnight; black smoke takes Jet.'], 8: ['wf-ring-b', 'Pip’s flame breaks Grax’s staff on a black rock in the storm.'],
+  9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'] };
+const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
+  coverAlt: covers[n][1],
   story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
 
 const src = `(function(root,factory){const data=factory();if(typeof module==='object'&&module.exports)module.exports=data;else root.BlitzDarkCampaign=data;})(typeof globalThis!=='undefined'?globalThis:this,function(){
