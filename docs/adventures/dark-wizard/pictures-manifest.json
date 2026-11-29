@@ -1,5 +1,5 @@
 {
- "source": "ChatGPT image generation, delivered by the parent as dark-wizard-ch7.zip on 27 November 2026; 1536\u00d71024 PNG originals not stored",
+ "source": "ChatGPT image generation, delivered by the parent as dark-wizard-ch7.zip on 27 November 2026; 1536\u00d71024 PNG originals not stored; chapter 8 pictures delivered as blitzword-wf-10-images.zip on 29 November 2026 (ChatGPT, one picture per message with attached references)",
  "pictures": [
   {
    "file": "assets/adventures/dark-wizard/dw-camp-a.webp",
@@ -60,6 +60,56 @@
    "file": "assets/adventures/dark-wizard/dw-tunnel-b.webp",
    "sourceSha256": "d63ecff1755004dab9ce948c554c20bdea9d6357f9b43e04c88c2d60579206a6",
    "sha256": "0e68ea7f93fb588d9058374339e69ee30d33216d238c3d28951a42d39fdd11a6"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-hall-a.webp",
+   "sourceSha256": "a190b1d8869470ad9a2340678f279c563f1f3bd9f8b36cc0aae426b145fefda5",
+   "sha256": "653494cb8ae5df063ec1acb24964e17daf87d1de3059b6595c1e198add6de431"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-hall-b.webp",
+   "sourceSha256": "f05703ed0f05f4455d420b32a7b32491a1f4614dc9f156222e3c8f6de596e03f",
+   "sha256": "10398e60962e7f87adbeec75fad5756b475dfd969e78ce13a935b8a8f13a42c5"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-home-a.webp",
+   "sourceSha256": "002f05b6a81a0f89e515e7718b99862fa9f28fdb27020767568acce7f4851e89",
+   "sha256": "d6fb5d78af82c132568b13827474fba2ed7c508b5d433b1e56a8e653e35ea074"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-home-b.webp",
+   "sourceSha256": "7662c031c251aeca5fc83328da81891725008c3713d7933b00dab56bbdd29d68",
+   "sha256": "1fefab00f0dbd9b3942d3cd6fefd13a568305871a7a91ad3a183bb98ef3387a3"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-ring-a.webp",
+   "sourceSha256": "1d58ab09bf9542015c28b8408fdfda5c6372a225befbde45bd2b8860802a3532",
+   "sha256": "ef0691eec76feb8da6b3dbdd36c18d6bc4c77f4097f0971ec5d3ddb2bb9bbf82"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-ring-b.webp",
+   "sourceSha256": "6959d54904818b2c2591e18c0745f3dbfe90d57ed9744b9274d8a4d8bf15cfde",
+   "sha256": "43cb6e77425a5d953764c7639dca79228b74bf50f60493d0a0cf30e2855bba4d"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-room-a.webp",
+   "sourceSha256": "33c8b3a319d3908fa0fe8aea3819799ffae10e8b763858cf67be772c7faa23b4",
+   "sha256": "b87a87c9d93b88c5198770e87ea83205c98490b8f4ad90d2b685d6dd743891b2"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-room-b.webp",
+   "sourceSha256": "3ac1e1bdd3672cab16b98e0a8cde64009739632ec80766ea7c488784758f50a8",
+   "sha256": "1c1707d8fd224ccb2b3727a78b5652d3e3f9735e6f5fa1f72d5b87eb9ac09c33"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-stairs-a.webp",
+   "sourceSha256": "30dd7018b8e96dd100c8a5b72581270e1d7e8e796b8f9b36f7c87364db97150c",
+   "sha256": "14ae8157d870cea7d326f7c579a6b3ab77b5247732ba8bf90a3f65fd2ab60ed7"
+  },
+  {
+   "file": "assets/adventures/dark-wizard/wf-stairs-b.webp",
+   "sourceSha256": "e25c85b0ccae10677549158c27786ad5601e1f475a143a0110ae0eabb30a9839",
+   "sha256": "1f9f3afe05e920f61c3b6522d5ac2ef1e49fe178750555bb14d85dd8f765115e"
   }
  ]
 }

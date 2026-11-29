@@ -1,5 +1,5 @@
 (function(root){const voice={
- "version": "dark-wizard-voice-20261121-r1",
+ "version": "dark-wizard-voice-20261130-r1",
  "voice": "Kokoro-82M af_heart (local, free)",
  "campaign": "dark-wizard",
  "clips": {
@@ -5447,6 +5447,11 @@
    "file": "assets/adventures/dark-wizard/voice/q-wf-home-q3-ffd7a105.mp3",
    "text": "What did the ring do at the very end?",
    "sha256": "f96d54856838bd64183dd22eed82f7182522ee4384f493a7f5eb568ec9d44647"
+  },
+  "story:dark-wizard:m:become": {
+   "file": "assets/adventures/dark-wizard/voice/m-become-fa17a615.mp3",
+   "text": "To become means to begin to be something.",
+   "sha256": "ddcdac5c824af278fc0e7d74f7cbedd8e3f27092e705febdc9007928ce195779"
   }
  }
 };
