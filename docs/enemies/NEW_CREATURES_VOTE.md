@@ -66,6 +66,6 @@ Artus's file of 29 Nov 16:38 UTC is saved as `creature-votes/2026-11-29-votes.js
 
 Selected (16): Zebra C, Saiga C, Echidna C, Swan C, Kiwi B, Woodpecker C, Mantis B (`mantis-b-final.png`), Cicada B, Dugong B, Hammerhead Shark B, Swordfish B, Starfish B, Puffin C, Jerboa A, Hyena A, Stegosaurus B.
 
-Tied, waiting for Juna's rating: Dolphin (B/C), Sea Slug (A/B/C), Cockatoo (B/C), Skunk (A/C).
+Tied on Artus's top score, decided by Ikarus on 29 November: Dolphin B, Sea Slug A, Cockatoo B, Skunk A. All 20 creatures now have a selected look.
 
-The 16 winners are cut out to 512 × 512 RGBA PNG in `assets/enemies/approved-20261129/` with `docs/enemies/cut-creature.py` (rembg isnet-general-use; frame and caption strip trimmed before cutting, specks under 0.4 % of the main shape removed, no redrawing). They are not in the game yet: no roster file loads them. They join through a roster file when chapters 9–10 place them in quests.
+The 20 winners are cut out to 512 × 512 RGBA PNG in `assets/enemies/approved-20261129/` with `docs/enemies/cut-creature.py` (rembg isnet-general-use; frame and caption strip trimmed before cutting, specks under 0.4 % of the main shape removed, no redrawing). They are not in the game yet: no roster file loads them. They join through a roster file when chapters 9–10 place them in quests.

@@ -1,6 +1,6 @@
-## Creature vote results: 16 winners cut out, 4 ties open — 29 November 2026
+## Creature vote results: 20 winners cut out — 29 November 2026
 
-Artus rated all 20 creatures on the vote page (file saved as docs/enemies/creature-votes/2026-11-29-votes.json). 16 looks are selected and cut out in assets/enemies/approved-20261129/; Dolphin, Sea Slug, Cockatoo and Skunk are tied and wait for Juna. Proposed for chapters 9–10, not loaded by the game, not deployed as gameplay. Details in docs/enemies/NEW_CREATURES_VOTE.md.
+Artus rated all 20 creatures on the vote page (file saved as docs/enemies/creature-votes/2026-11-29-votes.json). 16 looks are selected by his ratings; Ikarus broke the 4 ties (Dolphin B, Sea Slug A, Cockatoo B, Skunk A). All 20 are cut out in assets/enemies/approved-20261129/. Proposed for chapters 9–10, not loaded by the game, not deployed as gameplay. Details in docs/enemies/NEW_CREATURES_VOTE.md.
 
 ## Creature vote: batch 2 added, 20 creatures on one page — 27 November 2026
 
