@@ -1150,6 +1150,8 @@ console.log('PASS all 79 variants animate counterattacks as the male mage while 
 }
 // Mission flows use the new default hub; the earlier tests explicitly cover Word trails.
 function missionButton(ui,label){return [...ui.get('mission').querySelectorAll('button')].find(b=>b.textContent===label);}
+// A new story page holds its forward button for up to 30 seconds; tests that are not about the wait read for that long.
+function turnPage(ui,label){ui.elapse(30000);ui.click(missionButton(ui,label));}
 {
  const s=Core.migrate(Core.fresh());s.profile.name='Reader';s.assessment.done=true;
  let ui=boot(s,{adventures:true});assert.ok(ui.get('adventureHub').classList.contains('active'));
@@ -1549,7 +1551,14 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui=boot(t,{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));
  assert.equal(ui.get('mission').querySelector('[role="progressbar"]').getAttribute('aria-valuemax'),'6');assert.equal(ui.get('mission').querySelector('.questSteps').textContent,'FightFightStoryFightFightStory');
  assert.match(ui.get('mission').textContent,/Story 1 of 2 · Page 1 of 2/);assert.match(ui.get('mission').querySelector('.storyText').textContent,/Jet is a little red dragon/);
- ui.click(missionButton(ui,'Next page →'));ui.click(missionButton(ui,'I read it! Answer 2 questions'));assert.equal(ui.get('questDialogTitle').textContent,'You read “Jet Goes Out”!');ui.click(ui.document.querySelector('.questDialogButton'));
+ // A new page holds Next for half a second per word (10–30 s), so a quick double tap cannot skip it; a page already read is free.
+ {const st=A.currentStory(ui.state()),wait=A.storyPageWait(st,0),next=()=>missionButton(ui,'Next page →');assert.ok(wait>=10000&&wait<=30000);
+  assert.ok(next().disabled);assert.ok(next().classList.contains('storyWait'));ui.elapse(wait-1000);assert.ok(next().disabled);
+  ui.click([...ui.get('mission').querySelectorAll('.storyWord')][0]);ui.finishSpeech();ui.click(ui.document.querySelector('.questDialogButton'));assert.ok(next().disabled,'tapping a word does not restart or skip the wait');
+  ui.elapse(1000);assert.ok(!next().disabled);assert.ok(!next().classList.contains('storyWait'));ui.click(next());
+  const read=missionButton(ui,'I read it! Answer 2 questions');assert.ok(read.disabled,'the last page waits too');read.onclick();assert.equal(ui.state().expedition.current.read.stage,'read');
+  ui.click(missionButton(ui,'← Page 1'));assert.ok(!next().disabled,'a page read before is not held again');ui.click(next());assert.ok(missionButton(ui,'I read it! Answer 2 questions').disabled,'going back does not reset the newest page');}
+ ui.elapse(30000);turnPage(ui,'I read it! Answer 2 questions');assert.equal(ui.get('questDialogTitle').textContent,'You read “Jet Goes Out”!');ui.click(ui.document.querySelector('.questDialogButton'));
  assert.match(ui.get('mission').querySelector('.missionScene img').getAttribute('src'),/cover\.webp/);
  for(let i=0;i<2;i++){ui.click(ui.get('mission').querySelector('[data-story-choice="0"]'));ui.click(missionButton(ui,'Check my answer'));assert.match(ui.get('questDialogTitle').textContent,i<1?/That’s right/:/You finished the story!/);if(i)assert.equal(ui.document.querySelector('.questDialogButton').textContent,'Next fight');ui.click(ui.document.querySelector('.questDialogButton'));}
  assert.match(ui.get('mission').textContent,/Fight 3 of 4/);assert.deepEqual([ui.state().expedition.current.phase,ui.state().expedition.current.step],['intro',2]);
@@ -1568,9 +1577,9 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click([...screen.querySelectorAll('.storyWord')].find(b=>b.textContent==='Ron'));assert.equal(ui.speechTexts.at(-1),'Ron');ui.finishSpeech();
  assert.match([...ui.document.querySelectorAll('.storyWordTools button')].map(b=>b.textContent).join('|'),/What does it mean/);ui.click(ui.document.querySelector('.questDialogButton'));
  assert.equal(missionButton(ui,'I read it! Answer 3 questions'),undefined);
- ui.click(missionButton(ui,'Next page →'));assert.match(screen.textContent,/Page 2 of 3/);ui.click(missionButton(ui,'Next page →'));
+ turnPage(ui,'Next page →');assert.match(screen.textContent,/Page 2 of 3/);turnPage(ui,'Next page →');
  ui=boot(ui.state(),{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));assert.match(ui.get('mission').textContent,/Page 3 of 3/);
- ui.click(missionButton(ui,'I read it! Answer 3 questions'));assert.equal(ui.get('questDialogTitle').textContent,'You read “Jet Is Not Home”!');assert.match(ui.get('questDialogMessage').textContent,/100 XP/);ui.click(ui.document.querySelector('.questDialogButton'));
+ turnPage(ui,'I read it! Answer 3 questions');assert.equal(ui.get('questDialogTitle').textContent,'You read “Jet Is Not Home”!');assert.match(ui.get('questDialogMessage').textContent,/100 XP/);ui.click(ui.document.querySelector('.questDialogButton'));
  let q=A.storyQuestion(ui.state());assert.match(ui.get('mission').textContent,/Question 1 of 3/);const hearts=ui.state().expedition.current.hearts;
  ui.click(ui.get('mission').querySelector('[data-story-choice="1"]'));ui.click(missionButton(ui,'Check my answer'));assert.equal(ui.get('questDialogTitle').textContent,'Not quite');
  ui.click(ui.document.querySelector('.questDialogButton'));assert.equal(ui.state().expedition.current.hearts,hearts);
@@ -1578,7 +1587,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click(missionButton(ui,'Back to the question'));
  for(let i=0;i<3;i++){q=A.storyQuestion(ui.state());ui.click(ui.get('mission').querySelector('[data-story-choice="0"]'));ui.click(missionButton(ui,'Check my answer'));assert.match(ui.get('questDialogTitle').textContent,i<2?/That’s right/:/You finished the story part/);ui.click(ui.document.querySelector('.questDialogButton'));}
  assert.equal(ui.state().expedition.current.phase,'complete');const summary=ui.get('mission').querySelector('.storySummary').textContent;
- assert.match(summary,/You read two stories, 238 words, by yourself!/);assert.match(summary,/You tapped 2 words/);assert.match(summary,/4 of 5 questions right the first time/);
+ assert.match(summary,/You read two stories, 238 words, by yourself!/);assert.match(summary,/You tapped 3 words/);assert.match(summary,/4 of 5 questions right the first time/);
  console.log('PASS story quest reader: hub tab, word preview, mid story then next fight, cover during questions, tappable words with chunks and meanings, page turns, reload, look-back and summary');
 }
 {
@@ -1598,7 +1607,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click([...screen.querySelectorAll('.storyWord')].find(b=>b.textContent==='dark.'));assert.equal(ui.speechTexts.at(-1),'dark');assert.equal(ui.speechClips.at(-1),'story:moon-key:w:dark');ui.finishSpeech();
  ui.click([...ui.document.querySelectorAll('.storyWordTools button')].find(b=>b.textContent==='What does it mean?'));assert.equal(ui.speechClips.at(-1),'story:moon-key:m:dark');ui.finishSpeech();ui.click(ui.document.querySelector('.questDialogButton'));
  ui.click([...screen.querySelectorAll('.storyWord')].find(b=>b.textContent==='window.'));assert.equal(ui.speechTexts.at(-1),'window');assert.equal(ui.speechClips.at(-1),null);ui.finishSpeech();ui.click(ui.document.querySelector('.questDialogButton'));
- for(let p=1;p<4;p++)ui.click(missionButton(ui,'Next page →'));ui.click(missionButton(ui,'I read it! Answer 2 questions'));ui.click(ui.document.querySelector('.questDialogButton'));
+ for(let p=1;p<4;p++)turnPage(ui,'Next page →');turnPage(ui,'I read it! Answer 2 questions');ui.click(ui.document.querySelector('.questDialogButton'));
  ui.click(missionButton(ui,'Listen to the question'));assert.equal(ui.speechClips.at(-1),'story:moon-key:q:mk-owl-m1');ui.finishSpeech();
  assert.equal(ui.get('mission').querySelector('.missionScene img').getAttribute('alt'),'Artus, Pip and Jet look up at the night sky with no moon.');
  // A renamed dragon hears its own name, never the recorded “Pip”.
@@ -1619,7 +1628,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click(ui.get('missionResume'));assert.match(ui.get('mission').textContent,/This quest will wait for you/);
  ui.click(ui.get('growthStartQuest'));assert.equal(ui.state().expedition.parked.missionId,'mk-storm');assert.match(ui.get('mission').textContent,/No fights in this story/);
  ui.click(missionButton(ui,'Read the story'));assert.match(ui.get('mission').querySelector('.storyText').textContent,/It is evening/);
- for(let p=1;p<4;p++)ui.click(missionButton(ui,'Next page →'));ui.click(missionButton(ui,'I read it! Answer 3 questions'));ui.click(ui.document.querySelector('.questDialogButton'));
+ for(let p=1;p<4;p++)turnPage(ui,'Next page →');turnPage(ui,'I read it! Answer 3 questions');ui.click(ui.document.querySelector('.questDialogButton'));
  assert.equal(ui.state().dragon.xp,44100);
  // The last question of the last part: Pip grows.
  const t=ui.state();for(const id of ['grow-egg','grow-little','grow-big'])A.stats(t,id).completedAt=new Date(now).toISOString();t.expedition.current=null;t.dragon.xp=44950;

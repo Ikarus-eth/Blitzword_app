@@ -1,3 +1,6 @@
+## Minimum reading time per story page — 29 November 2026
+
+**Implemented and tested; deployment pending.** The parent saw Artus double-tap Next page and skip a page. The forward button on a new story page now waits half a second per word (10–30 s) before it can be pressed, with a green fill showing the wait; pages already read stay free. Rules in the [product spec](BLITZWORD_PRODUCT_SPEC.md). Build `story-page-wait-20261129-r1`. 498 unit/backend tests and 133 UI-flow groups pass; the story-quest flow now asserts the wait, the last-page wait, free back-and-forward and that a word tap does not skip it. Headless Chromium at 1194×834 on a Dark Wizard page: Next disabled at 3 s, a double tap stayed on page 1, enabled by 31 s, no page errors. Physical iPad not checked.
 ## Creature vote results: 20 winners cut out — 29 November 2026
 
 Artus rated all 20 creatures on the vote page (file saved as docs/enemies/creature-votes/2026-11-29-votes.json). 16 looks are selected by his ratings; Ikarus broke the 4 ties (Dolphin B, Sea Slug A, Cockatoo B, Skunk A). All 20 are cut out in assets/enemies/approved-20261129/. Proposed for chapters 9–10, not loaded by the game, not deployed as gameplay. Details in docs/enemies/NEW_CREATURES_VOTE.md.

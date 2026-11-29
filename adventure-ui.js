@@ -2,7 +2,7 @@
   'use strict';
   function create(ctx){
     const {Core,Content}=ctx,A=Core.Adventure,D=A.Data,$=s=>document.querySelector(s);
-    let stamp=null,bookReturn='hub',selectedCreature=null,mapViewer=null,mapCamera=null,mapCameraId=null;
+    let stamp=null,pageOpened=new Map(),bookReturn='hub',selectedCreature=null,mapViewer=null,mapCamera=null,mapCameraId=null;
     const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
     const button=(text,cls,fn)=>{const b=el('button',cls,text);b.onclick=fn;return b;};
     const paths={
@@ -284,11 +284,18 @@
         panel.append(heading(label+' · Page '+(r.page+1)+' of '+st.pages.length,st.title));
         const text=el('div','storyText');st.pages[r.page].forEach(p=>text.append(tappableText(p)));panel.append(text);
         panel.append(el('p','storyTip',st.stretch?.length?'Tap any word to hear it. Words with dots under them are new and tricky.':'Tap any word to hear it.'));
-        const nav=el('div','storyNav');
+        const nav=el('div','storyNav');let forward=null;
         if(r.page>0)nav.append(button('← Page '+r.page,'secondaryButton',()=>act(()=>A.turnStoryPage(s,r.page-1))));
         if(r.stage==='lookback')nav.append(button('Back to the question','greenButton',()=>act(()=>A.backToQuestion(s))));
-        if(r.page<st.pages.length-1)nav.append(button('Next page →','greenButton',()=>act(()=>A.turnStoryPage(s,r.page+1))));
-        else if(r.stage==='read')nav.append(button('I read it! Answer '+count+' questions','greenButton',()=>{let result;act(()=>{result=Core.finishStoryReading(s,Date.now());});if(result?.xpEarned&&ctx.active())window.BlitzFeedback.show({kind:'success',title:'You read “'+st.title+'”!',message:'+'+result.xpEarned+' XP for reading. Now answer '+words+' questions.',actions:[{label:'Let’s go'}]});}));
+        if(r.page<st.pages.length-1)nav.append(forward=button('Next page →','greenButton',()=>{if(!forward.disabled)act(()=>A.turnStoryPage(s,r.page+1));}));
+        else if(r.stage==='read')nav.append(forward=button('I read it! Answer '+count+' questions','greenButton',()=>{if(forward.disabled)return;let result;act(()=>{result=Core.finishStoryReading(s,Date.now());});if(result?.xpEarned&&ctx.active())window.BlitzFeedback.show({kind:'success',title:'You read “'+st.title+'”!',message:'+'+result.xpEarned+' XP for reading. Now answer '+words+' questions.',actions:[{label:'Let’s go'}]});}));
+        // The newest page must stay open for a minimum time before moving on; pages read before stay free.
+        if(forward&&r.stage==='read'&&r.page>=r.reached){
+          const key=m.id+':'+(st.id||r.which)+':'+r.page,now=performance.now();if(!pageOpened.has(key))pageOpened.set(key,now);
+          const wait=A.storyPageWait(st,r.page),left=wait-(now-pageOpened.get(key));
+          if(left>0){forward.disabled=true;forward.classList.add('storyWait');forward.style.setProperty('--story-wait',wait+'ms');forward.style.setProperty('--story-waited',(left-wait)+'ms');
+            setTimeout(()=>{if(!forward.isConnected)return;forward.disabled=false;forward.classList.remove('storyWait');},left);}
+        }
         panel.append(nav);
       }else{
         const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,'What happened?'));
