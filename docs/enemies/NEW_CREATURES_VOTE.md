@@ -59,3 +59,13 @@ The model drew captions under some cells despite instructions; crops keep the to
 `assets/new-creatures-vote/` reuses the October final-look page: Artus rates every style 1–5; a unique highest score of at least 3 wins; Juna only breaks Artus's ties; all three below 3 leaves the creature out. Votes save in this browser under `blitzword-new-creatures-20261119-v1`; Download votes exports a JSON file with results and the chosen style per creature. This is artwork review only; nothing enters the game until chosen creatures are added to a future campaign.
 
 `docs/adventures/new-creatures/build-catalog.py` rebuilds `catalog.json`, the sheets and `artwork-manifest.json` (hashes). Tests: `tests/new-creatures-vote.test.js`.
+
+## 29 November: batch 3 and batch 2 results
+
+Artus's file of 29 Nov 16:38 UTC is saved as `creature-votes/2026-11-29-votes.json`. Juna did not rate.
+
+Selected (16): Zebra C, Saiga C, Echidna C, Swan C, Kiwi B, Woodpecker C, Mantis B (`mantis-b-final.png`), Cicada B, Dugong B, Hammerhead Shark B, Swordfish B, Starfish B, Puffin C, Jerboa A, Hyena A, Stegosaurus B.
+
+Tied, waiting for Juna's rating: Dolphin (B/C), Sea Slug (A/B/C), Cockatoo (B/C), Skunk (A/C).
+
+The 16 winners are cut out to 512 × 512 RGBA PNG in `assets/enemies/approved-20261129/` with `docs/enemies/cut-creature.py` (rembg isnet-general-use; frame and caption strip trimmed before cutting, specks under 0.4 % of the main shape removed, no redrawing). They are not in the game yet: no roster file loads them. They join through a roster file when chapters 9–10 place them in quests.

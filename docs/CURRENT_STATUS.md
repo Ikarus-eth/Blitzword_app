@@ -1,3 +1,7 @@
+## Creature vote results: 16 winners cut out, 4 ties open — 29 November 2026
+
+Artus rated all 20 creatures on the vote page (file saved as docs/enemies/creature-votes/2026-11-29-votes.json). 16 looks are selected and cut out in assets/enemies/approved-20261129/; Dolphin, Sea Slug, Cockatoo and Skunk are tied and wait for Juna. Proposed for chapters 9–10, not loaded by the game, not deployed as gameplay. Details in docs/enemies/NEW_CREATURES_VOTE.md.
+
 ## Creature vote: batch 2 added, 20 creatures on one page — 27 November 2026
 
 Deployed and verified. PR #268 (merge b5e24fc) appends batch 2 (Dolphin, Swordfish, Sea Slug, Starfish, Puffin, Cockatoo, Jerboa, Skunk, Hyena, Stegosaurus) to the batch 3 page at assets/new-creatures-vote/ as creatures 11–20. The review id and storage key are unchanged and creatures 01–10 keep their ids and identical pictures, so votes already saved on the iPad carry over; selection.js gives creatures missing from an older save an empty round. Tested with npm test, ui-flow and a browser check that loads a 10-creature save. The first Pages run (46003919386) failed in GitHub's artifact lookup after all tests passed; the re-run deployed. Live check run 46005048378 matched all 66 vote-page files byte for byte. The game itself is unchanged.
