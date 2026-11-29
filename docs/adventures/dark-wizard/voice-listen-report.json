@@ -49,7 +49,7 @@
   {
    "id": "story:dark-wizard:w:a",
    "word": "a",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -63,7 +63,7 @@
   {
    "id": "story:dark-wizard:w:no",
    "word": "no",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -77,14 +77,7 @@
   {
    "id": "story:dark-wizard:w:i",
    "word": "i",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:you",
-   "word": "you",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": false,
    "match_alone": false
   },
@@ -99,13 +92,6 @@
    "id": "story:dark-wizard:w:she",
    "word": "she",
    "heard_in_group": "Though, it looked, as if, that, is, good.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:see",
-   "word": "see",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -147,7 +133,7 @@
   {
    "id": "story:dark-wizard:w:her",
    "word": "her",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -161,21 +147,21 @@
   {
    "id": "story:dark-wizard:w:know",
    "word": "know",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": false,
    "match_alone": false
   },
   {
-   "id": "story:dark-wizard:w:how",
-   "word": "how",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "id": "story:dark-wizard:w:oren",
+   "word": "Oren",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:knows",
    "word": "knows",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -196,28 +182,35 @@
   {
    "id": "story:dark-wizard:w:be",
    "word": "be",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:brave",
+   "word": "brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:each",
    "word": "each",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:first",
    "word": "first",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:us",
    "word": "us",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
@@ -245,7 +238,7 @@
   {
    "id": "story:dark-wizard:w:cage",
    "word": "cage",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -280,21 +273,28 @@
   {
    "id": "story:dark-wizard:w:wall",
    "word": "wall",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:thinks",
    "word": "thinks",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:choose",
    "word": "choose",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:across",
+   "word": "across",
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
    "match_in_group": false,
    "match_alone": false
   }
@@ -438,7 +438,7 @@
    "word": "huge",
    "heard_in_group": "Walked. Huge. Quickly. Flame. Legs. Jumped.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:quickly",
@@ -513,42 +513,42 @@
   {
    "id": "story:dark-wizard:w:drank",
    "word": "drank",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:nothing",
    "word": "nothing",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:head",
    "word": "head",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:stood",
    "word": "stood",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:led",
    "word": "led",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:pushed",
    "word": "pushed",
-   "heard_in_group": "drank, nothing, head, stood, led, pushed.",
+   "heard_in_group": "drank, nothing, head, stood, led, pushed",
    "match_in_group": true,
    "match_alone": true
   },
@@ -578,7 +578,7 @@
    "word": "knew",
    "heard_in_group": "Heavy, hard, near, new, bridge, shouted.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bridge",
@@ -639,43 +639,43 @@
   {
    "id": "story:dark-wizard:w:stair",
    "word": "stair",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:next",
    "word": "next",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:closed",
    "word": "closed",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:smiled",
    "word": "smiled",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:trap",
    "word": "trap",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:real",
    "word": "real",
-   "heard_in_group": "A stair. Next. A closed. Smiled. Trap. A real.",
-   "match_in_group": true,
+   "heard_in_group": "A stair, next, closed, smiled, a trap, a reel.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
@@ -760,7 +760,7 @@
    "word": "lie",
    "heard_in_group": "making, half, taken, remember, told, lie.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:felt",
@@ -891,42 +891,42 @@
   {
    "id": "story:dark-wizard:w:outside",
    "word": "outside",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:table",
    "word": "table",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:it",
    "word": "it",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
-   "match_in_group": false,
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:was",
    "word": "was",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:a",
    "word": "a",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:cold",
    "word": "cold",
-   "heard_in_group": "Outside. Table. Ant. Was. They. Cold.",
+   "heard_in_group": "Outside. Table. It. Was. They. Cold.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -970,7 +970,7 @@
    "word": "were",
    "heard_in_group": "Knight, Artist, Pip, and Jet were",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:at",
@@ -1017,42 +1017,42 @@
   {
    "id": "story:dark-wizard:w:soup",
    "word": "soup",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:they",
    "word": "they",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ate",
    "word": "ate",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:by",
    "word": "by",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:the",
    "word": "the",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fire",
    "word": "fire",
-   "heard_in_group": "A soup they ate by the fire",
+   "heard_in_group": "A soup they ate by the fire.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1185,42 +1185,42 @@
   {
    "id": "story:dark-wizard:w:over",
    "word": "over",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:trees",
    "word": "trees",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:again",
    "word": "again",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:in",
    "word": "in",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
-   "match_in_group": true,
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:no",
    "word": "no",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:time",
    "word": "time",
-   "heard_in_group": "Over. Trees. Again. In. Now. Time.",
+   "heard_in_group": "Over. Trees. Again. Then. Now. Time.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1311,43 +1311,43 @@
   {
    "id": "story:dark-wizard:w:i",
    "word": "i",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:am",
    "word": "am",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:best",
    "word": "best",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:dragon",
    "word": "dragon",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:land",
    "word": "land",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
+   "heard_in_group": "site a.m. best dragon land you",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:you",
    "word": "you",
-   "heard_in_group": "Site A.M. Best. Dragon. Land. Yuh.",
-   "match_in_group": false,
+   "heard_in_group": "site a.m. best dragon land you",
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1563,42 +1563,42 @@
   {
    "id": "story:dark-wizard:w:bed",
    "word": "bed",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:sleep",
    "word": "sleep",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:window",
    "word": "window",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:because",
    "word": "because",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:see",
    "word": "see",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
-   "match_in_group": false,
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:moon",
    "word": "moon",
-   "heard_in_group": "bed, sleep, window, because, I say, the moon.",
+   "heard_in_group": "Bed.  Sleep.  Window.  Because.  See.  Moon.",
    "match_in_group": true,
    "match_alone": false
   },
@@ -1796,7 +1796,7 @@
    "word": "lights",
    "heard_in_group": "Once, mouse, wind, lights, man, tall.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:man",
@@ -1815,42 +1815,42 @@
   {
    "id": "story:dark-wizard:w:thin",
    "word": "thin",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:long",
    "word": "long",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:eyes",
    "word": "eyes",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:green",
    "word": "green",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:like",
    "word": "like",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:cat",
    "word": "cat",
-   "heard_in_group": "thin, long, eyes, green, like, cat",
+   "heard_in_group": "thin, long, eyes, green, like, cat.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1983,42 +1983,42 @@
   {
    "id": "story:dark-wizard:w:him",
    "word": "him",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
-   "match_in_group": false,
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:sky",
    "word": "sky",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:cloud",
    "word": "cloud",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:away",
    "word": "away",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:mountains",
    "word": "mountains",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:her",
    "word": "her",
-   "heard_in_group": "Hymn, sky, cloud, away, mountains, ever.",
+   "heard_in_group": "Him, sky, cloud, away, mountains, ever.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -2109,210 +2109,210 @@
   {
    "id": "story:dark-wizard:w:know",
    "word": "know",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:how",
    "word": "how",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
-   "match_in_group": false,
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:pip's",
    "word": "Pip's",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:feel",
    "word": "feel",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:end",
    "word": "end",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:morning",
    "word": "morning",
-   "heard_in_group": "Now, ow, pips, feel, and, morning.",
+   "heard_in_group": "Now, how, pips, feel, and, morning.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:sad",
    "word": "sad",
-   "heard_in_group": "sad, meet, find, stop, until, so",
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:eat",
    "word": "eat",
-   "heard_in_group": "sad, meet, find, stop, until, so",
-   "match_in_group": false,
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:find",
    "word": "find",
-   "heard_in_group": "sad, meet, find, stop, until, so",
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:stop",
    "word": "stop",
-   "heard_in_group": "sad, meet, find, stop, until, so",
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:until",
    "word": "until",
-   "heard_in_group": "sad, meet, find, stop, until, so",
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:so",
    "word": "so",
-   "heard_in_group": "sad, meet, find, stop, until, so",
+   "heard_in_group": "Sad. Eat. Find. Stop. Until. So.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:need",
    "word": "need",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:go",
    "word": "go",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:oren",
    "word": "Oren",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
-   "match_in_group": true,
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
+   "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:knows",
    "word": "knows",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:day",
    "word": "day",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:fields",
    "word": "fields",
-   "heard_in_group": "Need. Go. Oren. Nose. Day. Fields.",
+   "heard_in_group": "Need. Go. Orin. Nose. Day. Fields.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:along",
    "word": "along",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
-   "match_in_group": false,
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:river",
    "word": "river",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:oren's",
    "word": "Oren's",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:tower",
    "word": "tower",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:gus",
    "word": "Gus",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
-   "match_in_group": true,
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
+   "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:giant",
    "word": "giant",
-   "heard_in_group": "Elong, River, Orens, Tower, Gus, Giant",
+   "heard_in_group": "Along, river, orens, tower, gust, giant",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:here",
    "word": "here",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
+   "heard_in_group": "Here way right grass gray flowers",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:way",
    "word": "way",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
-   "match_in_group": false,
+   "heard_in_group": "Here way right grass gray flowers",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:right",
    "word": "right",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
+   "heard_in_group": "Here way right grass gray flowers",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:grass",
    "word": "grass",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
+   "heard_in_group": "Here way right grass gray flowers",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:grey",
    "word": "grey",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
+   "heard_in_group": "Here way right grass gray flowers",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:flowers",
    "word": "flowers",
-   "heard_in_group": "Here, whey, right, grass, gray, flowers.",
+   "heard_in_group": "Here way right grass gray flowers",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2445,43 +2445,43 @@
   {
    "id": "story:dark-wizard:w:through",
    "word": "through",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:wild",
    "word": "wild",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:forest",
    "word": "forest",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:mountain",
    "word": "mountain",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:be",
    "word": "be",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:brave",
    "word": "brave",
-   "heard_in_group": "Through, Wild, Forest, Mountain, Gebre, Brave",
-   "match_in_group": true,
+   "heard_in_group": "Through wild, forest, mountain, gabay, braves",
+   "match_in_group": false,
    "match_alone": false
   },
   {
@@ -2524,7 +2524,7 @@
    "word": "other",
    "heard_in_group": "Say, become, took, it's, light, other.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:can",
@@ -2571,42 +2571,42 @@
   {
    "id": "story:dark-wizard:w:show",
    "word": "show",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:works",
    "word": "works",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:three",
    "word": "three",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:times",
    "word": "times",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:use",
    "word": "use",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:well",
    "word": "well",
-   "heard_in_group": "Show works three times. Use well.",
+   "heard_in_group": "Show. Works. Three. Times. Use. Well.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2655,42 +2655,42 @@
   {
    "id": "story:dark-wizard:w:cake",
    "word": "cake",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:each",
    "word": "each",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:first",
    "word": "first",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:come",
    "word": "come",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:us",
    "word": "us",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:wish",
    "word": "wish",
-   "heard_in_group": "Cake, niche, versed, cum, us-es, wish.",
+   "heard_in_group": "Cake, niche, versed, cum, us-es, wish",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2739,42 +2739,42 @@
   {
    "id": "story:dark-wizard:w:picture",
    "word": "picture",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:red",
    "word": "red",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:candle",
    "word": "candle",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:jet's",
    "word": "Jet's",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:still",
    "word": "still",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:bright",
    "word": "bright",
-   "heard_in_group": "Picture red candle jets is still bright",
+   "heard_in_group": "Picture, red, candle, jets, still, bright",
    "match_in_group": true,
    "match_alone": true
   },
@@ -3243,42 +3243,42 @@
   {
    "id": "story:dark-wizard:w:some",
    "word": "some",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:camel",
    "word": "camel",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:purple",
    "word": "purple",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:stars",
    "word": "stars",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:star",
    "word": "star",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:lake",
    "word": "lake",
-   "heard_in_group": "Some, camel, purple, stars, star, a lake.",
+   "heard_in_group": "some, camel, purple, stars, star, lake",
    "match_in_group": true,
    "match_alone": true
   },
@@ -3327,42 +3327,42 @@
   {
    "id": "story:dark-wizard:w:walking",
    "word": "walking",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:tired",
    "word": "tired",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:rook",
    "word": "Rook",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:rook's",
    "word": "Rook's",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cage",
    "word": "cage",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:hurt",
    "word": "hurt",
-   "heard_in_group": "Walking. Tired. Rook. Rooks. K. Hurt.",
+   "heard_in_group": "Walking. Tired. Rook. Rooks. Care. Hurt.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -3705,42 +3705,42 @@
   {
    "id": "story:dark-wizard:w:open",
    "word": "open",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:wall",
    "word": "wall",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:listen",
    "word": "listen",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:high",
    "word": "high",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:low",
    "word": "low",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:stairs",
    "word": "stairs",
-   "heard_in_group": "Open.  While.  Listen.  High.  Low.  Stairs.",
+   "heard_in_group": "Open, while, listen, high, low, stairs.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -3798,7 +3798,7 @@
    "word": "cages",
    "heard_in_group": "Full. Cages. Wait. Second. Glass. It's...",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:wait",
@@ -3873,126 +3873,126 @@
   {
    "id": "story:dark-wizard:w:money",
    "word": "money",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:hungry",
    "word": "hungry",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:staff",
    "word": "staff",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:piece",
    "word": "piece",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:paper",
    "word": "paper",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:map",
    "word": "map",
-   "heard_in_group": "Money.  Hungry.  Staff.  Peace.  Paper.  Map.",
+   "heard_in_group": "Money, hungry, staff, piece, paper, map.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:thinks",
    "word": "thinks",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:looks",
    "word": "looks",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:looking",
    "word": "looking",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:hill",
    "word": "hill",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:let",
    "word": "let",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:worst",
    "word": "worst",
-   "heard_in_group": "Thanks. Looks. Looking. Hill. Let. Worst.",
+   "heard_in_group": "Thanks, looks, looking, hill, let, worst",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:care",
    "word": "care",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:leave",
    "word": "leave",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:choose",
    "word": "choose",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:boat",
    "word": "boat",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
-   "match_in_group": true,
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:rocks",
    "word": "rocks",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:eight",
    "word": "eight",
-   "heard_in_group": "Care, leave, Jews, boat, rocks, eight.",
+   "heard_in_group": "Care, leave, Jews, vote, rocks, eight.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -4083,70 +4083,70 @@
   {
    "id": "story:dark-wizard:w:jumping",
    "word": "jumping",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:home",
    "word": "home",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:phoenix",
    "word": "phoenix",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:five",
    "word": "five",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
-   "match_in_group": true,
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:across",
    "word": "across",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
-   "match_in_group": true,
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
+   "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:word",
    "word": "word",
-   "heard_in_group": "Jumping, home, Phoenix, five, across, word.",
+   "heard_in_group": "Jumping.  Home.  Phoenix.  Fives.  Ecross.  Word.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:worried",
    "word": "worried",
-   "heard_in_group": "Worried, comes, mate, cry",
+   "heard_in_group": "Worried comes mate cry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:comes",
    "word": "comes",
-   "heard_in_group": "Worried, comes, mate, cry",
+   "heard_in_group": "Worried comes mate cry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:meet",
    "word": "meet",
-   "heard_in_group": "Worried, comes, mate, cry",
+   "heard_in_group": "Worried comes mate cry",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cry",
    "word": "cry",
-   "heard_in_group": "Worried, comes, mate, cry",
+   "heard_in_group": "Worried comes mate cry",
    "match_in_group": true,
    "match_alone": true
   }
