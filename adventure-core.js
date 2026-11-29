@@ -308,6 +308,9 @@
   }
   function storyPageWords(st,page){return st.pages[page].join(' ').split(/\s+/).filter(w=>/[A-Za-z]/.test(w)).length;}
   function storyTimeId(s){const r=story(s),m=current(s);if(!r||!m)return null;return 'story:'+m.id+':'+(r.which===0?'mid:':'')+(r.stage==='quiz'?'q'+r.index:'p'+r.page);}
+  // A new page's Next button waits half a second per word (10–30 s) so a double tap cannot skip a page unread.
+  const STORY_PAGE_MIN_MS_PER_WORD=500,STORY_PAGE_MIN_MS=10000,STORY_PAGE_MAX_WAIT_MS=30000;
+  function storyPageWait(st,page){return Math.min(STORY_PAGE_MAX_WAIT_MS,Math.max(STORY_PAGE_MIN_MS,storyPageWords(st,page)*STORY_PAGE_MIN_MS_PER_WORD));}
   function storyTimeCap(s){const r=story(s);return r?.stage==='quiz'?STORY_QUESTION_CAP_MS:Math.max(20000,storyPageWords(currentStory(s),r.page)*STORY_PAGE_MS_PER_WORD);}
   function turnStoryPage(s,page){
     const r=story(s),st=currentStory(s);if(!r||!Number.isInteger(page)||page<0||page>=st.pages.length)return false;
@@ -382,5 +385,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {guardian,secondFriend,GROWTH,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {guardian,secondFriend,GROWTH,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });
