@@ -1,3 +1,9 @@
+## Chapter 8 live; chapters 9–10 repeat every learning word — 30 November 2026
+
+Deployed and verified. PR #275 (merge d698de8) releases chapter 8, Pip and the Wizard's Fall, with the parent's 10 ChatGPT pictures. The merge message carried a bot's [skip ci], so the Pages workflow was started by hand (run 46306571415, success); live check run 46306800003 matched all 26 checked files (index.html, campaign.js, voice manifest, new clip, 22 pictures) byte for byte. The free Kokoro run re-recorded every clip; only the new “become” meaning clip was kept.
+
+Chapters 9–10 (still unreleased, waiting for 20 pictures) now use all 66 words Artus is still learning (report of 30 November, 00:07 Bali time); see docs/adventures/dark-wizard/RELEASE.md.
+
 ## Chapters 9–10 written (young Grax backstory), not released — 30 November 2026
 
 Story, questions, meanings, quest data and a roster for the 20 new creatures are in the repository (docs/adventures/dark-wizard/, assets/enemies/approved-20261129/roster.js); trial-built and tested, then left unreleased (`RELEASED = [7]`). They wait for chapter 8's 10 pictures and their own 20 (prompts in CHATGPT_BATCHES_CH9_10.txt). The live game is unchanged. Details in docs/adventures/dark-wizard/RELEASE.md.
