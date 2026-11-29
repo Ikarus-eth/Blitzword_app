@@ -1,3 +1,7 @@
+## Chapters 9–10 written (young Grax backstory), not released — 30 November 2026
+
+Story, questions, meanings, quest data and a roster for the 20 new creatures are in the repository (docs/adventures/dark-wizard/, assets/enemies/approved-20261129/roster.js); trial-built and tested, then left unreleased (`RELEASED = [7]`). They wait for chapter 8's 10 pictures and their own 20 (prompts in CHATGPT_BATCHES_CH9_10.txt). The live game is unchanged. Details in docs/adventures/dark-wizard/RELEASE.md.
+
 ## Minimum reading time per story page — 29 November 2026
 
 **Implemented and tested; deployment pending.** The parent saw Artus double-tap Next page and skip a page. The forward button on a new story page now waits half a second per word (10–30 s) before it can be pressed, with a green fill showing the wait; pages already read stay free. Rules in the [product spec](BLITZWORD_PRODUCT_SPEC.md). Build `story-page-wait-20261129-r1`. 498 unit/backend tests and 133 UI-flow groups pass; the story-quest flow now asserts the wait, the last-page wait, free back-and-forward and that a word tap does not skip it. Headless Chromium at 1194×834 on a Dark Wizard page: Next disabled at 3 s, a double tap stayed on page 1, enabled by 31 s, no page errors. Physical iPad not checked.
