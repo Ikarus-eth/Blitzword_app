@@ -146,6 +146,7 @@
 .stretchWord{text-decoration:underline dotted #9b6a1f;text-decoration-thickness:2px;text-underline-offset:4px}
 .storyWord:active,.storyWord:focus-visible{background:#f2dfa4;outline:2px solid #b8913e;outline-offset:1px}
 .storyTip{font:18px/1.4 var(--reading-font);color:#6b6248;margin:4px 0 12px}
+.storyNav .storyWait{position:relative;overflow:hidden;opacity:.75;cursor:default}.storyNav .storyWait::after{content:'';position:absolute;inset:0;background:#3f7a4a55;pointer-events:none;transform-origin:left;transform:scaleX(0);animation:storyWait var(--story-wait,10s) linear var(--story-waited,0s) forwards}@keyframes storyWait{to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){.storyNav .storyWait::after{animation:none}}
 .storyNav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}.storyNav .greenButton{font-size:21px;min-height:56px;padding:10px 26px}.storyNav .secondaryButton{font-size:19px;min-height:52px}
 .storyCamp{display:block;margin:16px auto 0;min-height:44px}
 .storyLookback{background:#f4ead3;border-radius:12px;padding:12px 16px;margin:0 0 16px;font:19px/1.5 var(--reading-font)}.storyLookback strong{display:block}.storyLookbackQuestion{margin:4px 0 0;font-size:22px}

@@ -1,3 +1,7 @@
+## Minimum reading time per story page — requested 29 November 2026
+
+The parent saw Artus press Next page twice and skip a page. In every story reader (story quests, Pip Grows Up and later campaigns), the forward button on a page the child has not yet passed (Next page →, or I read it! on the last page) stays disabled for half a second per word on that page, at least 10 and at most 30 seconds (current pages: about 14–30 s, most 25–30 s). A green fill grows across the button while it waits. Pages already read, going back and look-back pages after a wrong answer are not held. Tapping words does not restart the wait; reopening the app restarts it for the newest page. The value can be changed in `adventure-core.js` (`STORY_PAGE_MIN_MS_PER_WORD`, `STORY_PAGE_MIN_MS`, `STORY_PAGE_MAX_WAIT_MS`).
+
 ## Painted fire for Pip — 12 November 2026
 
 The user found the drawn fire silly and asked for it to be made with fal.ai. Pip's fire breath is now three painted flame frames and a painted burst (fal.ai nano-banana edit, 4 images, about $0.16), made transparent and stored in `assets/battle-fire/`. The flame grows from Pip's mouth with a soft tip, flickers between the three paintings, and bursts on the enemy. Its thickness is capped so it fits short phone screens. The same painted fire is used when Pip stands beside Artus (Big Pip, every second right answer and the winning hit) and while Artus rides him. The lightning stays as before. With two shields, a second friend of the same kind as the enemy being fought is swapped for another friend on screen.
