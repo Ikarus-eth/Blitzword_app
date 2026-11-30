@@ -28,5 +28,12 @@ Word check against the 30 November report plus the chapter 7–10 targets: 86.7%
 ## Voice
 [make-voice-request.js](make-voice-request.js) → `voice-request.json` (718 free Kokoro clips: 378 words, 320 meanings, 20 questions) for `story-voice.yml`; the manifest is then loaded in `index.html`.
 
-## Status (30 November 2026)
-Implemented and tested on branch `claude/pip-learns-to-fly` (draft PR #277); **not merged or deployed**: it waits for its 15 pictures and ships with or after chapter 9. `tests/pip-flies.test.js` passes except "every picture of the chapter is in the game"; `tests/pip-flies-after-ch9.test.js` loads a trial chapter 7–10 build and the 29 November roster and checks the chapter-9 rule at 61,000, 76,000 and 82,000 XP. `tests/pip-flies-browser.cjs` (same trial, served by route) passes in headless Chrome at 1194×834, 820×1180 and 844×390: growth panel wait at 78,000 XP, banner, reader, evolution, a sky battle against the wind fish and a ground fight against the cave troll, with missing pictures. Physical iPad not checked.
+## Pictures in (30 November 2026, evening)
+The parent's 15 ChatGPT pictures (Pip-Learns-to-Fly.zip, 01–15 in prompt order) converted with add-pictures.py: ten story pictures 1248 × 832, three skies 1536 × 1024, Flying Pip 1024 × 1024 (`dragonStages[3].src`, evolution frame 3), the flying rider cut out with rembg isnet-general-use (900 × 461, staff tip [.767, .076], mouth [.769, .488], `Content.flight.rider`). Kokoro voice: 717 clips loaded (`pip-flies-voice-20261130-r1`); the automatic word check matched 285 of 377 short words, as usual for single words, not a human listen.
+
+Merged with main after chapters 9 and 10 went live (#278, #280): chapter 10 already carried the flying text and `needsStage: 3`, which the live engine ignored until now. Artus's report of 30 November 23:21 Bali time (build chapter9-20261130-r1): 51,920 XP, Ride on Pip, in chapter 8 (wf-room), so nothing he has started is locked by this.
+
+One fix found by the UI flow: with chapter 9 finished but Pip Grows Up unread, the flying tab no longer shows; a no-hold gate shows only when it is the gate Pip waits at.
+
+## Status
+Tested: 506 unit tests, 133 UI-flow groups, `tests/pip-flies-browser.cjs` at 1194×834, 820×1180 and 844×390 with the real pictures. On the 844×390 phone size the quest card overlaps the top of the hovering rider; the iPad sizes are clear. Physical iPad not checked. Deployment: see the PR and CURRENT_STATUS.

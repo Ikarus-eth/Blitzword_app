@@ -1729,7 +1729,7 @@ module.exports = {
      ],
      [
       "Grandma gave them bread, cheese and a bottle of hot soup. Then they went to the sea. Artus flew on Pip, and Jet flew next to them. Gus walked below, with very big steps.",
-      "They flew high over a waterfall. Then they had to climb over a big hill against the wind.",
+      "They flew high over a waterfall, and Gus walked beside it. Then they had to climb over a big hill against the wind.",
       "At last they saw it: the old school on the rocks.",
       "But it was not a white school now. The walls were black and broken, and the garden was full of stones. Nobody had been there for a long, long time."
      ],

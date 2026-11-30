@@ -3,8 +3,9 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../game-core'),A=C.Adventure,Content=require('../content'),G=require('../assets/adventures/pip-grows/campaign');
 const NOW=Date.UTC(2026,10,12,1);
+// Chapters 9-10 stay open so that the flying story (it opens after chapter 9) does not pause these quests.
 function fresh(xp=43990){const s=C.migrate(C.fresh());s.profile={name:'A',age:7,gender:'boy',heroClass:'Mage',heroIndex:0};s.assessment.done=true;
- for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&m.campaign!=='moon-key')A.stats(s,m.id).completedAt=new Date(NOW).toISOString();Object.assign(s.dragon,{xp,stage:1,evolutionSeen:1});return s;}
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['moon-key','ring-memory','hidden-garden'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();Object.assign(s.dragon,{xp,stage:1,evolutionSeen:1});return s;}
 function readPart(s,id,{wrongFirst=false}={}){
  if(A.of(s).current?.missionId!==id)assert.equal(C.startMission(s,id,NOW),true);
  A.beginStory(s,NOW,1);const st=A.currentStory(s);for(let p=1;p<st.pages.length;p++)A.turnStoryPage(s,p);

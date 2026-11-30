@@ -57,7 +57,7 @@
   function growthHeld(s){return !!gate(s);}
   function gateReached(s,g){return g.holdXP!=null?(s.dragon?.xp||0)>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
   function growthDue(s){const g=gate(s);return !!g&&gateReached(s,g);}
-  function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||gateReached(s,g));}
+  function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||(g.holdXP==null?gate(s)===g:true)&&gateReached(s,g));}
   // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.
   function stageReady(s,campaign){const need=Data.campaigns.find(c=>c.id===campaign)?.needsStage;return !need||!gateAt(need)||(s.dragon?.stage||0)>=need;}
   function growthNext(s){const g=gate(s);return g&&Data.campaigns.find(c=>c.id===g.campaign)?.missions.find(id=>!of(s).missions[id]?.completedAt)||null;}

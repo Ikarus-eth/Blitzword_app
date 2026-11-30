@@ -5,7 +5,7 @@ const C=require('../game-core'),A=C.Adventure,Content=require('../content'),F=re
 const fs=require('fs'),path=require('path');
 const NOW=Date.UTC(2026,11,9,1);
 function fresh(xp=68490){const s=C.migrate(C.fresh());s.profile={name:'A',age:7,gender:'boy',heroClass:'Mage',heroIndex:0};s.assessment.done=true;
- for(const m of A.Data.missions)if(m.campaign!=='pip-flies'&&m.campaign!=='wizard-fall')A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
+ for(const m of A.Data.missions)if(!['pip-flies','wizard-fall','ring-memory','hidden-garden'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
  Object.assign(s.dragon,{xp,stage:2,evolutionSeen:2,growthOrigin:{stage:2,xp:45000}});return s;}
 
 test('content: five story-only parts of about 1,900 words, four questions each, stretch words within the limit',()=>{
@@ -38,6 +38,9 @@ test('without chapter 9 there is no XP hold: Pip’s XP keeps growing, quests go
 test('a save that has not read Pip Grows Up waits at that gate first, not at the flying one',()=>{
  const s=fresh(43000);s.dragon.stage=1;s.dragon.evolutionSeen=1;for(const id of A.Data.campaigns.find(c=>c.id==='pip-grows').missions)A.stats(s,id).completedAt=null;
  assert.equal(A.gate(s).campaign,'pip-grows');s.dragon.xp=44000;assert.equal(A.growthDue(s),true);assert.equal(A.unlocked(s,'fly-song'),false);
+ // Even with chapter 9 finished, the flying story stays shut until Pip Grows Up is read.
+ for(const id of A.Data.campaigns.find(c=>c.id==='ring-memory').missions)A.stats(s,id).completedAt=new Date(NOW).toISOString();
+ assert.equal(A.growthOpen(s,'pip-flies'),false);assert.equal(A.unlocked(s,'fly-song'),false);assert.equal(A.gate(s).campaign,'pip-grows');
 });
 test('flight: sky-battle creatures are real creatures, and the sky pictures and rider are listed',()=>{
  assert.equal(Content.flight.stage,3);assert.ok(Content.flight.skies.length>=1);

@@ -45,7 +45,9 @@ test('new creature vote: ChatGPT-painted creatures (batches 3 and 2), three pict
   assert.equal(catalog.entities.length, 20);
   assert.deepEqual(catalog.entities.slice(0, 10).map(e => e.key), ['zebra', 'saiga', 'echidna', 'swan', 'kiwi', 'woodpecker', 'mantis', 'cicada', 'dugong', 'hammerhead-shark']);
   assert.equal(catalog.reviewId, Core.REVIEW_ID);
-  const existing = Object.keys(Missions.lore).map(id => id.split('-').pop());
+  // The winners joined the game on 30 November 2026 (approved-20261129 roster); compare with the creatures before them.
+  const winners = new Set(require('../assets/enemies/approved-20261129/roster.js').late.map(e => e.id));
+  const existing = Object.keys(Missions.lore).filter(id => !winners.has(id)).map(id => id.split('-').pop());
   const files = new Set();
   for (const entity of catalog.entities) {
     const species = entity.name.toLowerCase().split(' ').pop();

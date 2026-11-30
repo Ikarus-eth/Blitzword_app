@@ -1,5 +1,5 @@
 (function(root, factory) {
-  const content = factory(typeof module==='object'&&module.exports?require('./assets/enemies/approved-20261121/roster.js'):root.BlitzApprovedEnemies,typeof module==='object'&&module.exports?require('./assets/teaching/200-400/visuals.js'):root.BlitzTeachingVisuals);
+  const content = factory(typeof module==='object'&&module.exports?require('./assets/enemies/approved-20261129/roster.js'):root.BlitzApprovedEnemies,typeof module==='object'&&module.exports?require('./assets/teaching/200-400/visuals.js'):root.BlitzTeachingVisuals);
   if (typeof module === 'object' && module.exports) module.exports = content;
   else root.BlitzContent = content;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function(Approved, TeachingVisuals) {
@@ -3190,9 +3190,8 @@
     // 12 November 2026: riding moves to 45,000 XP, after the Pip Grows Up story chapter. 70,000 XP is
     // kept for flying; until its own art exists, Flying Pip uses the saddled picture.
     {name:'Ride on Pip',xp:45000,crop:[869,464,657,533],scale:1.45},
-    // 30 November 2026: Flying Pip gets his own picture (src) once the parent's ChatGPT art is in; until then
-    // he keeps the saddled crop.
-    {name:'Flying Pip',xp:70000,crop:[869,464,657,533],scale:1.45}
+    // 30 November 2026: Flying Pip has his own picture, the parent's ChatGPT painting (src).
+    {name:'Flying Pip',xp:70000,crop:[869,464,657,533],scale:1.45,src:'assets/evolution/pip-stage-4.webp'}
   ];
   // Pip Grows Up: at 44,000 XP quests pause and Pip's XP is held until this story chapter is read.
   // Its last right answer takes Pip to 45,000 XP and he grows into the form Artus rides.
@@ -3207,8 +3206,8 @@
       reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'}];
   // Flying Pip in fights (30 November 2026). From stage 3 the rider hovers in every fight. A quest fight against
   // one of these flying creatures is a sky battle: a sky picture instead of the place, and both sides hover.
-  // rider: the flying rider painting once the parent's ChatGPT picture is cut out; until then the saddled rider.
-  const flight={stage:3,rider:null,
+  // rider: the parent's ChatGPT painting, cut out with rembg (900 × 461); staff tip and Pip's mouth measured on it.
+  const flight={stage:3,rider:{src:'assets/battle-rider/rider-flying.webp',staff:[.767,.076],mouth:[.769,.488],ratio:900/461},
     families:['moon-moth','hollow-owl','briar-bat','storm-griffin','snow-owl','gale-falcon','willow-kingfisher','dusk-firefly','cattail-heron',
       'marsh-crane','ink-raven','honey-wasp','red-phoenix','wave-pelican','wind-fish','lantern-wisp',
       'drum-woodpecker','cape-puffin','storm-cockatoo','song-cicada','lake-swan'],
@@ -3228,7 +3227,7 @@
   // END NEXT800
   const teachingSource=item=>item.source||'assets/teaching/'+item.image+(item.image==='core-teaching'?'.webp':item.crop?'.png':'.webp');
   const evolution={intro:"Look! Your dragon is glowing. Let's see what happens.",
-    frames:[0,1,3,3].map(art=>'assets/evolution/pip-stage-'+art+'.webp'),
+    frames:[0,1,3,4].map(art=>'assets/evolution/pip-stage-'+art+'.webp'),
     lines:[null,['I am big.','I can help.'],['Hop on my back.','We can go far.'],['My wings are big.','I can help you.']]};
   return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, flight, artFacing, chapterWordGoal:30};
 });

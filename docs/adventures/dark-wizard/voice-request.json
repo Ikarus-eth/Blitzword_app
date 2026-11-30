@@ -17,6 +17,7 @@
   "w:an",
   "w:she",
   "w:your",
+  "w:than",
   "w:too",
   "w:be",
   "w:her",
@@ -371,6 +372,326 @@
    "text": "table"
   },
   {
+   "id": "w:bed",
+   "text": "bed"
+  },
+  {
+   "id": "w:face",
+   "text": "face"
+  },
+  {
+   "id": "w:ago",
+   "text": "ago"
+  },
+  {
+   "id": "w:nose",
+   "text": "nose"
+  },
+  {
+   "id": "w:tried",
+   "text": "tried"
+  },
+  {
+   "id": "w:touch",
+   "text": "touch"
+  },
+  {
+   "id": "w:else",
+   "text": "else"
+  },
+  {
+   "id": "w:anywhere",
+   "text": "anywhere"
+  },
+  {
+   "id": "w:nobody",
+   "text": "nobody"
+  },
+  {
+   "id": "w:garden",
+   "text": "garden"
+  },
+  {
+   "id": "w:children",
+   "text": "children"
+  },
+  {
+   "id": "w:ice",
+   "text": "ice"
+  },
+  {
+   "id": "w:laugh",
+   "text": "laugh"
+  },
+  {
+   "id": "w:roof",
+   "text": "roof"
+  },
+  {
+   "id": "w:doing",
+   "text": "doing"
+  },
+  {
+   "id": "w:stay",
+   "text": "stay"
+  },
+  {
+   "id": "w:swam",
+   "text": "swam"
+  },
+  {
+   "id": "w:couldn't",
+   "text": "couldn't"
+  },
+  {
+   "id": "w:somebody",
+   "text": "somebody"
+  },
+  {
+   "id": "w:noisy",
+   "text": "noisy"
+  },
+  {
+   "id": "w:anyone",
+   "text": "anyone"
+  },
+  {
+   "id": "w:care",
+   "text": "care"
+  },
+  {
+   "id": "w:family",
+   "text": "family"
+  },
+  {
+   "id": "w:different",
+   "text": "different"
+  },
+  {
+   "id": "w:grass",
+   "text": "grass"
+  },
+  {
+   "id": "w:mouth",
+   "text": "mouth"
+  },
+  {
+   "id": "w:deep",
+   "text": "deep"
+  },
+  {
+   "id": "w:feet",
+   "text": "feet"
+  },
+  {
+   "id": "w:group",
+   "text": "group"
+  },
+  {
+   "id": "w:bottle",
+   "text": "bottle"
+  },
+  {
+   "id": "w:dry",
+   "text": "dry"
+  },
+  {
+   "id": "w:tenth",
+   "text": "tenth"
+  },
+  {
+   "id": "w:broken",
+   "text": "broken"
+  },
+  {
+   "id": "w:leave",
+   "text": "leave"
+  },
+  {
+   "id": "w:understand",
+   "text": "understand"
+  },
+  {
+   "id": "w:forgot",
+   "text": "forgot"
+  },
+  {
+   "id": "w:became",
+   "text": "became"
+  },
+  {
+   "id": "w:kept",
+   "text": "kept"
+  },
+  {
+   "id": "w:enemy",
+   "text": "enemy"
+  },
+  {
+   "id": "w:hope",
+   "text": "hope"
+  },
+  {
+   "id": "w:step",
+   "text": "step"
+  },
+  {
+   "id": "w:turned",
+   "text": "turned"
+  },
+  {
+   "id": "w:air",
+   "text": "air"
+  },
+  {
+   "id": "w:soft",
+   "text": "soft"
+  },
+  {
+   "id": "w:trouble",
+   "text": "trouble"
+  },
+  {
+   "id": "w:turn",
+   "text": "turn"
+  },
+  {
+   "id": "w:wheel",
+   "text": "wheel"
+  },
+  {
+   "id": "w:orange",
+   "text": "orange"
+  },
+  {
+   "id": "w:sure",
+   "text": "sure"
+  },
+  {
+   "id": "w:side",
+   "text": "side"
+  },
+  {
+   "id": "w:tiny",
+   "text": "tiny"
+  },
+  {
+   "id": "w:mice",
+   "text": "mice"
+  },
+  {
+   "id": "w:really",
+   "text": "really"
+  },
+  {
+   "id": "w:whisper",
+   "text": "whisper"
+  },
+  {
+   "id": "w:late",
+   "text": "late"
+  },
+  {
+   "id": "w:escape",
+   "text": "escape"
+  },
+  {
+   "id": "w:close",
+   "text": "close"
+  },
+  {
+   "id": "w:talk",
+   "text": "talk"
+  },
+  {
+   "id": "w:whose",
+   "text": "whose"
+  },
+  {
+   "id": "w:dream",
+   "text": "dream"
+  },
+  {
+   "id": "w:beautiful",
+   "text": "beautiful"
+  },
+  {
+   "id": "w:nearly",
+   "text": "nearly"
+  },
+  {
+   "id": "w:push",
+   "text": "push"
+  },
+  {
+   "id": "w:finally",
+   "text": "finally"
+  },
+  {
+   "id": "w:lose",
+   "text": "lose"
+  },
+  {
+   "id": "w:plant",
+   "text": "plant"
+  },
+  {
+   "id": "w:leaf",
+   "text": "leaf"
+  },
+  {
+   "id": "w:pretend",
+   "text": "pretend"
+  },
+  {
+   "id": "w:fight",
+   "text": "fight"
+  },
+  {
+   "id": "w:feel",
+   "text": "feel"
+  },
+  {
+   "id": "w:become",
+   "text": "become"
+  },
+  {
+   "id": "w:forget",
+   "text": "forget"
+  },
+  {
+   "id": "w:bush",
+   "text": "bush"
+  },
+  {
+   "id": "w:done",
+   "text": "done"
+  },
+  {
+   "id": "w:sent",
+   "text": "sent"
+  },
+  {
+   "id": "w:wasn't",
+   "text": "wasn't"
+  },
+  {
+   "id": "w:tomorrow",
+   "text": "tomorrow"
+  },
+  {
+   "id": "w:surprise",
+   "text": "surprise"
+  },
+  {
+   "id": "w:answer",
+   "text": "answer"
+  },
+  {
+   "id": "w:empty",
+   "text": "empty"
+  },
+  {
    "id": "w:it",
    "text": "it"
   },
@@ -711,10 +1032,6 @@
    "text": "to"
   },
   {
-   "id": "w:roof",
-   "text": "roof"
-  },
-  {
    "id": "m:roof",
    "text": "The roof is the top of a house."
   },
@@ -1027,10 +1344,6 @@
    "text": "Old means not new. It is from long ago."
   },
   {
-   "id": "w:bed",
-   "text": "bed"
-  },
-  {
    "id": "m:bed",
    "text": "A bed is where you sleep at night."
   },
@@ -1235,10 +1548,6 @@
    "text": "did"
   },
   {
-   "id": "w:laugh",
-   "text": "laugh"
-  },
-  {
    "id": "m:laugh",
    "text": "To laugh is to make a happy sound when something is funny."
   },
@@ -1293,10 +1602,6 @@
   {
    "id": "m:flame",
    "text": "A flame is the hot, bright part of a fire."
-  },
-  {
-   "id": "w:mouth",
-   "text": "mouth"
   },
   {
    "id": "m:mouth",
@@ -1571,10 +1876,6 @@
    "text": "her"
   },
   {
-   "id": "w:face",
-   "text": "face"
-  },
-  {
    "id": "m:face",
    "text": "Your face is the front of your head, with your eyes, nose and mouth."
   },
@@ -1593,10 +1894,6 @@
   {
    "id": "m:true",
    "text": "True means it really happened."
-  },
-  {
-   "id": "w:nobody",
-   "text": "nobody"
   },
   {
    "id": "m:nobody",
@@ -1685,10 +1982,6 @@
   {
    "id": "w:pip's",
    "text": "Pip's"
-  },
-  {
-   "id": "w:feel",
-   "text": "feel"
   },
   {
    "id": "m:feel",
@@ -1887,10 +2180,6 @@
    "text": "All right means yes, OK."
   },
   {
-   "id": "w:grass",
-   "text": "grass"
-  },
-  {
    "id": "m:grass",
    "text": "Grass is green, and it grows on the ground."
   },
@@ -1971,16 +2260,8 @@
    "text": "Everything means all the things."
   },
   {
-   "id": "w:ago",
-   "text": "ago"
-  },
-  {
    "id": "m:ago",
    "text": "Ago means before now. A long time ago."
-  },
-  {
-   "id": "w:wasn't",
-   "text": "wasn't"
   },
   {
    "id": "m:wasnt",
@@ -2121,10 +2402,6 @@
   {
    "id": "m:say",
    "text": "To say is to tell something with words."
-  },
-  {
-   "id": "w:become",
-   "text": "become"
   },
   {
    "id": "m:become",
@@ -2579,10 +2856,6 @@
    "text": "Huge means very, very big."
   },
   {
-   "id": "w:close",
-   "text": "close"
-  },
-  {
    "id": "m:close",
    "text": "Close means near. Walk close to me."
   },
@@ -2647,10 +2920,6 @@
    "text": "Followed means went after someone or something."
   },
   {
-   "id": "w:deep",
-   "text": "deep"
-  },
-  {
    "id": "m:deep",
    "text": "Deep means a long way in or a long way down."
   },
@@ -2677,10 +2946,6 @@
   {
    "id": "m:heard",
    "text": "Heard means hear, but in the past. You hear with your ears."
-  },
-  {
-   "id": "w:orange",
-   "text": "orange"
   },
   {
    "id": "m:orange",
@@ -2713,10 +2978,6 @@
   {
    "id": "m:or",
    "text": "Or means one thing, or the other thing."
-  },
-  {
-   "id": "w:enemy",
-   "text": "enemy"
   },
   {
    "id": "m:enemy",
@@ -2847,10 +3108,6 @@
    "text": "Angry means very cross. You feel hot and you want to shout."
   },
   {
-   "id": "w:nose",
-   "text": "nose"
-  },
-  {
    "id": "m:nose",
    "text": "Your nose is on your face. You smell with it."
   },
@@ -2935,10 +3192,6 @@
    "text": "Creatures are animals, big or small, real or magic."
   },
   {
-   "id": "w:sent",
-   "text": "sent"
-  },
-  {
    "id": "m:sent",
    "text": "Sent means made someone or something go."
   },
@@ -2951,10 +3204,6 @@
    "text": "Many means a lot of."
   },
   {
-   "id": "w:feet",
-   "text": "feet"
-  },
-  {
    "id": "m:feet",
    "text": "Your feet are at the end of your legs. You stand on your feet."
   },
@@ -2965,10 +3214,6 @@
   {
    "id": "m:run",
    "text": "To run is to go very fast on your feet."
-  },
-  {
-   "id": "w:late",
-   "text": "late"
   },
   {
    "id": "m:late",
@@ -2989,10 +3234,6 @@
   {
    "id": "m:spell",
    "text": "A spell is magic words that make magic happen."
-  },
-  {
-   "id": "w:kept",
-   "text": "kept"
   },
   {
    "id": "m:kept",
@@ -3115,10 +3356,6 @@
    "text": "Thought means think, but in the past."
   },
   {
-   "id": "w:different",
-   "text": "different"
-  },
-  {
    "id": "m:different",
    "text": "Different means not the same."
   },
@@ -3141,10 +3378,6 @@
   {
    "id": "w:one",
    "text": "one"
-  },
-  {
-   "id": "w:beautiful",
-   "text": "beautiful"
   },
   {
    "id": "m:beautiful",
@@ -3307,16 +3540,8 @@
    "text": "Led means showed the way. Rook led them."
   },
   {
-   "id": "w:side",
-   "text": "side"
-  },
-  {
    "id": "m:side",
    "text": "A side is the left or the right of something."
-  },
-  {
-   "id": "w:push",
-   "text": "push"
   },
   {
    "id": "m:push",
@@ -3459,10 +3684,6 @@
    "text": "Before means earlier, not after."
   },
   {
-   "id": "w:turned",
-   "text": "turned"
-  },
-  {
    "id": "m:turned",
    "text": "Turned means went around."
   },
@@ -3541,10 +3762,6 @@
   {
    "id": "m:maybe",
    "text": "Maybe means it could happen."
-  },
-  {
-   "id": "w:done",
-   "text": "done"
   },
   {
    "id": "m:done",
@@ -3705,10 +3922,6 @@
   {
    "id": "m:where",
    "text": "Where asks about a place. Where is the moon?"
-  },
-  {
-   "id": "w:air",
-   "text": "air"
   },
   {
    "id": "m:air",
@@ -4091,16 +4304,8 @@
    "text": "A thing is an object, or something that happens."
   },
   {
-   "id": "w:care",
-   "text": "care"
-  },
-  {
    "id": "m:care",
    "text": "To care means to think a person or a thing is important."
-  },
-  {
-   "id": "w:leave",
-   "text": "leave"
   },
   {
    "id": "m:leave",
@@ -4385,6 +4590,1462 @@
   {
    "id": "q:wf-home-q3",
    "text": "What did the ring do at the very end?"
+  },
+  {
+   "id": "w:breakfast",
+   "text": "breakfast"
+  },
+  {
+   "id": "m:breakfast",
+   "text": "Breakfast is the food you eat in the morning."
+  },
+  {
+   "id": "w:lunch",
+   "text": "lunch"
+  },
+  {
+   "id": "m:lunch",
+   "text": "Lunch is the food you eat in the middle of the day."
+  },
+  {
+   "id": "w:cakes",
+   "text": "cakes"
+  },
+  {
+   "id": "m:cakes",
+   "text": "Cakes are sweet things you bake for a party."
+  },
+  {
+   "id": "w:hat",
+   "text": "hat"
+  },
+  {
+   "id": "m:hat",
+   "text": "You put a hat on your head."
+  },
+  {
+   "id": "w:ill",
+   "text": "ill"
+  },
+  {
+   "id": "m:ill",
+   "text": "Ill means sick, not well."
+  },
+  {
+   "id": "w:sleeps",
+   "text": "sleeps"
+  },
+  {
+   "id": "m:sleeps",
+   "text": "Sleeps means sleep. Pip sleeps in the pocket."
+  },
+  {
+   "id": "w:even",
+   "text": "even"
+  },
+  {
+   "id": "m:even",
+   "text": "Even shows a surprise. Even sharks are afraid of Gus!"
+  },
+  {
+   "id": "w:safe",
+   "text": "safe"
+  },
+  {
+   "id": "m:safe",
+   "text": "Safe means nothing bad can happen to you."
+  },
+  {
+   "id": "m:anywhere",
+   "text": "Anywhere means in any place at all."
+  },
+  {
+   "id": "m:else",
+   "text": "Else means other. What else did he say?"
+  },
+  {
+   "id": "m:tried",
+   "text": "Tried means did your best to do something."
+  },
+  {
+   "id": "w:spells",
+   "text": "spells"
+  },
+  {
+   "id": "m:spells",
+   "text": "Spells are magic words that make magic happen."
+  },
+  {
+   "id": "m:touch",
+   "text": "To touch means to put your hand on something."
+  },
+  {
+   "id": "w:woodpecker",
+   "text": "woodpecker"
+  },
+  {
+   "id": "m:woodpecker",
+   "text": "A woodpecker is a bird that hits trees with its beak."
+  },
+  {
+   "id": "w:bark",
+   "text": "bark"
+  },
+  {
+   "id": "m:bark",
+   "text": "Bark is the hard skin on a tree."
+  },
+  {
+   "id": "w:child",
+   "text": "child"
+  },
+  {
+   "id": "m:child",
+   "text": "A child is a young boy or girl."
+  },
+  {
+   "id": "q:rm-sleep-m1",
+   "text": "Why did Gus come to Grandma’s house?"
+  },
+  {
+   "id": "q:rm-sleep-m2",
+   "text": "Why does Oren keep the ring in his tower?"
+  },
+  {
+   "id": "w:sleeping",
+   "text": "sleeping"
+  },
+  {
+   "id": "m:sleeping",
+   "text": "Sleeping means having a sleep, with your eyes shut."
+  },
+  {
+   "id": "w:hair",
+   "text": "hair"
+  },
+  {
+   "id": "m:hair",
+   "text": "Hair grows on your head."
+  },
+  {
+   "id": "w:ghost",
+   "text": "ghost"
+  },
+  {
+   "id": "m:ghost",
+   "text": "A ghost is in old stories. It is white, and you can see through it."
+  },
+  {
+   "id": "w:scared",
+   "text": "scared"
+  },
+  {
+   "id": "m:scared",
+   "text": "Scared means afraid."
+  },
+  {
+   "id": "w:max",
+   "text": "max"
+  },
+  {
+   "id": "m:max",
+   "text": "Max is a boy from long ago. He lives in the black ring."
+  },
+  {
+   "id": "w:teacher",
+   "text": "teacher"
+  },
+  {
+   "id": "m:teacher",
+   "text": "A teacher helps children learn at school."
+  },
+  {
+   "id": "w:makes",
+   "text": "makes"
+  },
+  {
+   "id": "m:makes",
+   "text": "Makes means make. The beaver makes a boat."
+  },
+  {
+   "id": "q:rm-sleep-q1",
+   "text": "Where did the boy come from?"
+  },
+  {
+   "id": "q:rm-sleep-q2",
+   "text": "What did Max say made Oren ill?"
+  },
+  {
+   "id": "q:rm-sleep-q3",
+   "text": "Why did Artus go into the ring, when Oren said never to touch it?"
+  },
+  {
+   "id": "m:garden",
+   "text": "A garden is a place with plants, flowers and grass."
+  },
+  {
+   "id": "m:children",
+   "text": "Children means more than one child."
+  },
+  {
+   "id": "w:playing",
+   "text": "playing"
+  },
+  {
+   "id": "m:playing",
+   "text": "Playing means having fun now."
+  },
+  {
+   "id": "m:doing",
+   "text": "Doing means making something happen now. What are you doing?"
+  },
+  {
+   "id": "w:sticks",
+   "text": "sticks"
+  },
+  {
+   "id": "m:sticks",
+   "text": "Sticks are long, thin pieces of wood."
+  },
+  {
+   "id": "w:stream",
+   "text": "stream"
+  },
+  {
+   "id": "m:stream",
+   "text": "A stream is a small river."
+  },
+  {
+   "id": "w:school",
+   "text": "school"
+  },
+  {
+   "id": "m:school",
+   "text": "A school is a place where children go to learn."
+  },
+  {
+   "id": "w:brown",
+   "text": "brown"
+  },
+  {
+   "id": "m:brown",
+   "text": "Brown is the colour of wood and of chocolate."
+  },
+  {
+   "id": "w:lesson",
+   "text": "lesson"
+  },
+  {
+   "id": "m:lesson",
+   "text": "A lesson is a time when a teacher shows you something new."
+  },
+  {
+   "id": "w:others",
+   "text": "others"
+  },
+  {
+   "id": "m:others",
+   "text": "Others means the other people or things."
+  },
+  {
+   "id": "w:boys",
+   "text": "boys"
+  },
+  {
+   "id": "m:boys",
+   "text": "Boys are children who will grow up to be men."
+  },
+  {
+   "id": "w:holes",
+   "text": "holes"
+  },
+  {
+   "id": "m:holes",
+   "text": "Holes are open places in something, like a hole in a coat."
+  },
+  {
+   "id": "w:max's",
+   "text": "max's"
+  },
+  {
+   "id": "w:threw",
+   "text": "threw"
+  },
+  {
+   "id": "m:threw",
+   "text": "Threw means sent something through the air with your hand."
+  },
+  {
+   "id": "w:mud",
+   "text": "mud"
+  },
+  {
+   "id": "m:mud",
+   "text": "Mud is wet, soft ground. It is brown and very messy."
+  },
+  {
+   "id": "w:own",
+   "text": "own"
+  },
+  {
+   "id": "m:own",
+   "text": "On my own means alone, with no one to help."
+  },
+  {
+   "id": "q:rm-school-m1",
+   "text": "Who was the tall man with brown hair?"
+  },
+  {
+   "id": "q:rm-school-m2",
+   "text": "How did the mud get on the two big boys?"
+  },
+  {
+   "id": "w:classroom",
+   "text": "classroom"
+  },
+  {
+   "id": "m:classroom",
+   "text": "A classroom is the room in a school where children have lessons."
+  },
+  {
+   "id": "w:today",
+   "text": "today"
+  },
+  {
+   "id": "m:today",
+   "text": "Today means this day."
+  },
+  {
+   "id": "m:ice",
+   "text": "Ice is water that is so cold it is hard."
+  },
+  {
+   "id": "w:girl",
+   "text": "girl"
+  },
+  {
+   "id": "m:girl",
+   "text": "A girl is a child who will be a woman one day."
+  },
+  {
+   "id": "w:grow",
+   "text": "grow"
+  },
+  {
+   "id": "m:grow",
+   "text": "To grow is to get bigger."
+  },
+  {
+   "id": "m:stay",
+   "text": "To stay means to not go away."
+  },
+  {
+   "id": "w:win",
+   "text": "win"
+  },
+  {
+   "id": "m:win",
+   "text": "To win means to be the best in a game."
+  },
+  {
+   "id": "w:helps",
+   "text": "helps"
+  },
+  {
+   "id": "m:helps",
+   "text": "Helps means help. Artus helps Bell."
+  },
+  {
+   "id": "w:should",
+   "text": "should"
+  },
+  {
+   "id": "m:should",
+   "text": "Should means it is good or right to do."
+  },
+  {
+   "id": "w:evening",
+   "text": "evening"
+  },
+  {
+   "id": "m:evening",
+   "text": "Evening is the end of the day, before night."
+  },
+  {
+   "id": "w:dolphins",
+   "text": "dolphins"
+  },
+  {
+   "id": "m:dolphins",
+   "text": "Dolphins are clever sea animals. They jump in the waves."
+  },
+  {
+   "id": "w:puffin",
+   "text": "puffin"
+  },
+  {
+   "id": "m:puffin",
+   "text": "A puffin is a sea bird with an orange beak."
+  },
+  {
+   "id": "q:rm-school-q1",
+   "text": "What did Max do that nobody else could do?"
+  },
+  {
+   "id": "q:rm-school-q2",
+   "text": "What did Oren say magic is for?"
+  },
+  {
+   "id": "q:rm-school-q3",
+   "text": "How did Artus feel when Max sat with the puffin?"
+  },
+  {
+   "id": "w:houses",
+   "text": "houses"
+  },
+  {
+   "id": "m:houses",
+   "text": "Houses are buildings where people live."
+  },
+  {
+   "id": "w:above",
+   "text": "above"
+  },
+  {
+   "id": "m:above",
+   "text": "Above means over, higher up. The sky is above us."
+  },
+  {
+   "id": "w:bigger",
+   "text": "bigger"
+  },
+  {
+   "id": "m:bigger",
+   "text": "Bigger means more big."
+  },
+  {
+   "id": "w:than",
+   "text": "than"
+  },
+  {
+   "id": "m:than",
+   "text": "Than helps you say which is more. Five is more than four."
+  },
+  {
+   "id": "m:somebody",
+   "text": "Somebody means a person, but we do not know who."
+  },
+  {
+   "id": "m:noisy",
+   "text": "Noisy means very loud."
+  },
+  {
+   "id": "w:dugong",
+   "text": "dugong"
+  },
+  {
+   "id": "m:dugong",
+   "text": "A dugong is a big, gentle sea animal. It eats sea plants."
+  },
+  {
+   "id": "m:swam",
+   "text": "Swam means swim, in the past. The shark swam in the water."
+  },
+  {
+   "id": "w:wave",
+   "text": "wave"
+  },
+  {
+   "id": "m:wave",
+   "text": "A wave is water that goes up and down on the ocean."
+  },
+  {
+   "id": "w:books",
+   "text": "books"
+  },
+  {
+   "id": "m:books",
+   "text": "Books are things you read. They have pages with words."
+  },
+  {
+   "id": "m:family",
+   "text": "Your family is your mum, dad, brothers, sisters, grandma and more."
+  },
+  {
+   "id": "q:rm-storm-m1",
+   "text": "Why did nobody hear Max when he called for help?"
+  },
+  {
+   "id": "q:rm-storm-m2",
+   "text": "What did Max say after the storm?"
+  },
+  {
+   "id": "w:play",
+   "text": "play"
+  },
+  {
+   "id": "m:play",
+   "text": "To play means to have fun."
+  },
+  {
+   "id": "w:read",
+   "text": "read"
+  },
+  {
+   "id": "m:read",
+   "text": "To read is to look at words and know what they say."
+  },
+  {
+   "id": "w:lessons",
+   "text": "lessons"
+  },
+  {
+   "id": "m:lessons",
+   "text": "Lessons are times when a teacher shows you new things."
+  },
+  {
+   "id": "w:page",
+   "text": "page"
+  },
+  {
+   "id": "m:page",
+   "text": "A page is one piece of paper in a book."
+  },
+  {
+   "id": "w:cave",
+   "text": "cave"
+  },
+  {
+   "id": "m:cave",
+   "text": "A cave is a big hole in a rock or a mountain."
+  },
+  {
+   "id": "m:anyone",
+   "text": "Anyone means any person at all."
+  },
+  {
+   "id": "m:couldnt",
+   "text": "Couldn’t means could not."
+  },
+  {
+   "id": "w:gives",
+   "text": "gives"
+  },
+  {
+   "id": "m:gives",
+   "text": "Gives means give. She gives him a bell."
+  },
+  {
+   "id": "w:swordfish",
+   "text": "swordfish"
+  },
+  {
+   "id": "m:swordfish",
+   "text": "A swordfish is a fast fish with a long nose like a sword."
+  },
+  {
+   "id": "w:knife",
+   "text": "knife"
+  },
+  {
+   "id": "m:knife",
+   "text": "A knife is a tool for cutting. It is sharp."
+  },
+  {
+   "id": "q:rm-storm-q1",
+   "text": "What was on the first page of the black book?"
+  },
+  {
+   "id": "q:rm-storm-q2",
+   "text": "What does the ring do every time?"
+  },
+  {
+   "id": "q:rm-storm-q3",
+   "text": "What did Max do the next morning?"
+  },
+  {
+   "id": "m:dry",
+   "text": "Dry means not wet."
+  },
+  {
+   "id": "w:yellow",
+   "text": "yellow"
+  },
+  {
+   "id": "m:yellow",
+   "text": "Yellow is the colour of the sun and lemons."
+  },
+  {
+   "id": "m:group",
+   "text": "A group is some people or animals together."
+  },
+  {
+   "id": "w:zebras",
+   "text": "zebras"
+  },
+  {
+   "id": "m:zebras",
+   "text": "Zebras are like horses with black and white stripes."
+  },
+  {
+   "id": "w:pocket",
+   "text": "pocket"
+  },
+  {
+   "id": "m:pocket",
+   "text": "A pocket is a little bag on your clothes."
+  },
+  {
+   "id": "w:letter",
+   "text": "letter"
+  },
+  {
+   "id": "m:letter",
+   "text": "A letter is a note you write to someone. A, B and C are letters too."
+  },
+  {
+   "id": "w:ten",
+   "text": "ten"
+  },
+  {
+   "id": "m:ten",
+   "text": "Ten is the number after nine. 10."
+  },
+  {
+   "id": "w:potato",
+   "text": "potato"
+  },
+  {
+   "id": "m:potato",
+   "text": "A potato is a vegetable that grows in the ground. Chips are made from potatoes."
+  },
+  {
+   "id": "w:zebra",
+   "text": "zebra"
+  },
+  {
+   "id": "m:zebra",
+   "text": "A zebra is like a horse with black and white stripes."
+  },
+  {
+   "id": "m:bottle",
+   "text": "A bottle holds water or juice. It has a long neck."
+  },
+  {
+   "id": "w:hyenas",
+   "text": "hyenas"
+  },
+  {
+   "id": "m:hyenas",
+   "text": "Hyenas are wild animals like dogs. Their call sounds like a laugh."
+  },
+  {
+   "id": "q:rm-sand-m1",
+   "text": "How did young Max show that he was kind?"
+  },
+  {
+   "id": "q:rm-sand-m2",
+   "text": "What did Max’s flame do?"
+  },
+  {
+   "id": "m:tenth",
+   "text": "Tenth means number ten in a line."
+  },
+  {
+   "id": "w:jerboa",
+   "text": "jerboa"
+  },
+  {
+   "id": "m:jerboa",
+   "text": "A jerboa is a tiny animal with long back legs. It jumps across the sand."
+  },
+  {
+   "id": "w:dirt",
+   "text": "dirt"
+  },
+  {
+   "id": "m:dirt",
+   "text": "Dirt is the brown ground that plants grow in."
+  },
+  {
+   "id": "w:between",
+   "text": "between"
+  },
+  {
+   "id": "m:between",
+   "text": "Between means in the middle of two things."
+  },
+  {
+   "id": "w:words",
+   "text": "words"
+  },
+  {
+   "id": "m:words",
+   "text": "Words are groups of letters that mean something."
+  },
+  {
+   "id": "w:same",
+   "text": "same"
+  },
+  {
+   "id": "m:same",
+   "text": "Same means not different."
+  },
+  {
+   "id": "q:rm-sand-q1",
+   "text": "Who led Max to the cave?"
+  },
+  {
+   "id": "q:rm-sand-q2",
+   "text": "Why did Max stop before he took the ring?"
+  },
+  {
+   "id": "q:rm-sand-q3",
+   "text": "Who had the same smile as young Max?"
+  },
+  {
+   "id": "w:pictures",
+   "text": "pictures"
+  },
+  {
+   "id": "m:pictures",
+   "text": "Pictures are drawings or paintings."
+  },
+  {
+   "id": "w:pages",
+   "text": "pages"
+  },
+  {
+   "id": "m:pages",
+   "text": "Pages are the pieces of paper in a book."
+  },
+  {
+   "id": "w:animals",
+   "text": "animals"
+  },
+  {
+   "id": "m:animals",
+   "text": "Animals are living things like owls, foxes, fish and dragons."
+  },
+  {
+   "id": "w:hills",
+   "text": "hills"
+  },
+  {
+   "id": "m:hills",
+   "text": "Hills are like little mountains."
+  },
+  {
+   "id": "w:saigas",
+   "text": "saigas"
+  },
+  {
+   "id": "m:saigas",
+   "text": "Saigas are wild animals with big soft noses. They live on grass land."
+  },
+  {
+   "id": "w:most",
+   "text": "most"
+  },
+  {
+   "id": "m:most",
+   "text": "Most means more than all the others."
+  },
+  {
+   "id": "m:forgot",
+   "text": "Forgot means did not remember."
+  },
+  {
+   "id": "m:became",
+   "text": "Became means began to be. The boy became a wizard."
+  },
+  {
+   "id": "q:rm-name-m1",
+   "text": "What did the ring take first?"
+  },
+  {
+   "id": "q:rm-name-m2",
+   "text": "Why did Oren tell Max to leave the school?"
+  },
+  {
+   "id": "w:boy's",
+   "text": "boy's"
+  },
+  {
+   "id": "w:almost",
+   "text": "almost"
+  },
+  {
+   "id": "m:almost",
+   "text": "Almost means very close, but not yet."
+  },
+  {
+   "id": "m:broken",
+   "text": "Broken means in pieces. It does not work now."
+  },
+  {
+   "id": "m:understand",
+   "text": "To understand means to know what something means."
+  },
+  {
+   "id": "w:start",
+   "text": "start"
+  },
+  {
+   "id": "m:start",
+   "text": "To start means to begin."
+  },
+  {
+   "id": "m:hope",
+   "text": "To hope means to want something good to be true."
+  },
+  {
+   "id": "w:suddenly",
+   "text": "suddenly"
+  },
+  {
+   "id": "m:suddenly",
+   "text": "Suddenly means very fast, when you do not know it will happen."
+  },
+  {
+   "id": "q:rm-name-q1",
+   "text": "Where did Oren’s magic go?"
+  },
+  {
+   "id": "q:rm-name-q2",
+   "text": "How did Artus know the boy was Grax?"
+  },
+  {
+   "id": "q:rm-name-q3",
+   "text": "What did Max need to be real?"
+  },
+  {
+   "id": "m:trouble",
+   "text": "Trouble means a problem or danger."
+  },
+  {
+   "id": "w:steps",
+   "text": "steps"
+  },
+  {
+   "id": "m:steps",
+   "text": "Steps are moves of your feet when you walk, or the parts of stairs."
+  },
+  {
+   "id": "w:waterfall",
+   "text": "waterfall"
+  },
+  {
+   "id": "m:waterfall",
+   "text": "A waterfall is where a river comes down over big rocks."
+  },
+  {
+   "id": "w:beside",
+   "text": "beside"
+  },
+  {
+   "id": "m:beside",
+   "text": "Beside means next to. Gus sits beside the door."
+  },
+  {
+   "id": "w:against",
+   "text": "against"
+  },
+  {
+   "id": "m:against",
+   "text": "Against means up on something, touching it. The book hits against the wall."
+  },
+  {
+   "id": "w:been",
+   "text": "been"
+  },
+  {
+   "id": "m:been",
+   "text": "Been is a form of be. There has been no moon for three nights."
+  },
+  {
+   "id": "w:starfish",
+   "text": "starfish"
+  },
+  {
+   "id": "m:starfish",
+   "text": "A starfish is a sea animal shaped like a star."
+  },
+  {
+   "id": "w:idea",
+   "text": "idea"
+  },
+  {
+   "id": "m:idea",
+   "text": "An idea is a new thought. A good plan in your head."
+  },
+  {
+   "id": "q:hr-door-m1",
+   "text": "Why did Gus want to come?"
+  },
+  {
+   "id": "q:hr-door-m2",
+   "text": "What was behind the smoke at the door of the school?"
+  },
+  {
+   "id": "m:turn",
+   "text": "To turn means to go around."
+  },
+  {
+   "id": "m:wheel",
+   "text": "A wheel is a round thing that turns. Cars have wheels."
+  },
+  {
+   "id": "w:slug",
+   "text": "slug"
+  },
+  {
+   "id": "m:slug",
+   "text": "A slug is a small soft animal like a snail with no shell."
+  },
+  {
+   "id": "w:cookie",
+   "text": "cookie"
+  },
+  {
+   "id": "m:cookie",
+   "text": "A cookie is a small, sweet, round food."
+  },
+  {
+   "id": "w:hundreds",
+   "text": "hundreds"
+  },
+  {
+   "id": "m:hundreds",
+   "text": "Hundreds means lots and lots: more than a hundred."
+  },
+  {
+   "id": "w:slugs",
+   "text": "slugs"
+  },
+  {
+   "id": "m:slugs",
+   "text": "Slugs are small soft animals like snails with no shells."
+  },
+  {
+   "id": "m:soft",
+   "text": "Soft means not hard. A pillow is soft."
+  },
+  {
+   "id": "w:stick",
+   "text": "stick"
+  },
+  {
+   "id": "m:stick",
+   "text": "A stick is a long, thin piece of wood from a tree."
+  },
+  {
+   "id": "w:these",
+   "text": "these"
+  },
+  {
+   "id": "m:these",
+   "text": "These means the things here."
+  },
+  {
+   "id": "w:likes",
+   "text": "likes"
+  },
+  {
+   "id": "m:likes",
+   "text": "Likes means like. She likes cake."
+  },
+  {
+   "id": "m:step",
+   "text": "A step is one move of your foot when you walk."
+  },
+  {
+   "id": "w:wet",
+   "text": "wet"
+  },
+  {
+   "id": "m:wet",
+   "text": "Wet means it has water on it. Not dry."
+  },
+  {
+   "id": "q:hr-door-q1",
+   "text": "What did the stone starfish do when it was wet?"
+  },
+  {
+   "id": "q:hr-door-q2",
+   "text": "What made the light on the stairs?"
+  },
+  {
+   "id": "q:hr-door-q3",
+   "text": "Who made the pictures on the walls?"
+  },
+  {
+   "id": "w:lots",
+   "text": "lots"
+  },
+  {
+   "id": "m:lots",
+   "text": "Lots means very many."
+  },
+  {
+   "id": "m:tiny",
+   "text": "Tiny means very, very small."
+  },
+  {
+   "id": "m:mice",
+   "text": "Mice means more than one mouse."
+  },
+  {
+   "id": "m:sure",
+   "text": "Sure means you know it is true."
+  },
+  {
+   "id": "m:really",
+   "text": "Really means very, or truly."
+  },
+  {
+   "id": "m:whisper",
+   "text": "To whisper means to talk very quietly."
+  },
+  {
+   "id": "w:tail",
+   "text": "tail"
+  },
+  {
+   "id": "m:tail",
+   "text": "A tail is at the back end of an animal."
+  },
+  {
+   "id": "w:skunk",
+   "text": "skunk"
+  },
+  {
+   "id": "m:skunk",
+   "text": "A skunk is a black and white animal. It makes a very bad smell."
+  },
+  {
+   "id": "w:smell",
+   "text": "smell"
+  },
+  {
+   "id": "m:smell",
+   "text": "A smell is what your nose finds. A rose has a nice smell."
+  },
+  {
+   "id": "w:world",
+   "text": "world"
+  },
+  {
+   "id": "m:world",
+   "text": "The world is all the land and all the oceans, everywhere."
+  },
+  {
+   "id": "q:hr-dark-m1",
+   "text": "Why did the skunk put its tail up?"
+  },
+  {
+   "id": "q:hr-dark-m2",
+   "text": "How did they all feel after they ran from the skunk?"
+  },
+  {
+   "id": "w:swim",
+   "text": "swim"
+  },
+  {
+   "id": "m:swim",
+   "text": "To swim means to move in the water."
+  },
+  {
+   "id": "w:shark",
+   "text": "shark"
+  },
+  {
+   "id": "m:shark",
+   "text": "A shark is a big fish with lots of teeth."
+  },
+  {
+   "id": "w:hammer",
+   "text": "hammer"
+  },
+  {
+   "id": "m:hammer",
+   "text": "A hammer is a tool with a heavy head. You hit things with it."
+  },
+  {
+   "id": "w:hammerhead",
+   "text": "hammerhead"
+  },
+  {
+   "id": "m:hammerhead",
+   "text": "A hammerhead is a shark with a head shaped like a hammer."
+  },
+  {
+   "id": "m:escape",
+   "text": "To escape means to get away from danger."
+  },
+  {
+   "id": "w:sharks",
+   "text": "sharks"
+  },
+  {
+   "id": "m:sharks",
+   "text": "Sharks are big fish with lots of sharp teeth."
+  },
+  {
+   "id": "w:plates",
+   "text": "plates"
+  },
+  {
+   "id": "m:plates",
+   "text": "Plates are flat round things for food. Some animals have big hard plates on their back."
+  },
+  {
+   "id": "q:hr-dark-q1",
+   "text": "How did they get over the deep water?"
+  },
+  {
+   "id": "q:hr-dark-q2",
+   "text": "Why was the head of the shark funny?"
+  },
+  {
+   "id": "q:hr-dark-q3",
+   "text": "Why did the shark swim away?"
+  },
+  {
+   "id": "w:gus's",
+   "text": "Gus's"
+  },
+  {
+   "id": "w:lovely",
+   "text": "lovely"
+  },
+  {
+   "id": "m:lovely",
+   "text": "Lovely means very nice and pretty."
+  },
+  {
+   "id": "w:cockatoo",
+   "text": "cockatoo"
+  },
+  {
+   "id": "m:cockatoo",
+   "text": "A cockatoo is a white bird with a yellow crown. Some can talk."
+  },
+  {
+   "id": "m:talk",
+   "text": "To talk means to say words."
+  },
+  {
+   "id": "m:whose",
+   "text": "Whose asks who something belongs to."
+  },
+  {
+   "id": "w:four",
+   "text": "four"
+  },
+  {
+   "id": "m:four",
+   "text": "Four is 4."
+  },
+  {
+   "id": "w:stegosaurus",
+   "text": "stegosaurus"
+  },
+  {
+   "id": "m:stegosaurus",
+   "text": "A stegosaurus is a big dinosaur with plates on its back."
+  },
+  {
+   "id": "q:hr-guard-m1",
+   "text": "Who did the cockatoo hear long ago?"
+  },
+  {
+   "id": "q:hr-guard-m2",
+   "text": "What did the stone eyes of the stegosaurus do?"
+  },
+  {
+   "id": "m:dream",
+   "text": "A dream is what you see in your head when you sleep."
+  },
+  {
+   "id": "w:song",
+   "text": "song"
+  },
+  {
+   "id": "m:song",
+   "text": "A song is music with words that you sing."
+  },
+  {
+   "id": "m:nearly",
+   "text": "Nearly means almost."
+  },
+  {
+   "id": "w:sing",
+   "text": "sing"
+  },
+  {
+   "id": "m:sing",
+   "text": "To sing is to make music with your voice."
+  },
+  {
+   "id": "w:hundred",
+   "text": "hundred"
+  },
+  {
+   "id": "m:hundred",
+   "text": "A hundred is ten tens. 100."
+  },
+  {
+   "id": "m:finally",
+   "text": "Finally means at last, after a long time."
+  },
+  {
+   "id": "q:hr-guard-q1",
+   "text": "How did the phoenix help?"
+  },
+  {
+   "id": "q:hr-guard-q2",
+   "text": "Why could Pip open his eyes at last?"
+  },
+  {
+   "id": "q:hr-guard-q3",
+   "text": "What made Gus’s legs into legs again?"
+  },
+  {
+   "id": "w:plants",
+   "text": "plants"
+  },
+  {
+   "id": "m:plants",
+   "text": "Plants are things that grow, like trees, grass and flowers."
+  },
+  {
+   "id": "w:mantis",
+   "text": "mantis"
+  },
+  {
+   "id": "m:mantis",
+   "text": "A mantis is a long green insect. It stands very still."
+  },
+  {
+   "id": "m:leaf",
+   "text": "A leaf is one of the flat green parts of a plant."
+  },
+  {
+   "id": "w:cicadas",
+   "text": "cicadas"
+  },
+  {
+   "id": "m:cicadas",
+   "text": "Cicadas are big insects that sing loud songs on hot days."
+  },
+  {
+   "id": "w:cicada",
+   "text": "cicada"
+  },
+  {
+   "id": "m:cicada",
+   "text": "A cicada is a big insect. It sings a loud song on hot days."
+  },
+  {
+   "id": "m:pretend",
+   "text": "To pretend means to act like something is true when it is not."
+  },
+  {
+   "id": "w:mouths",
+   "text": "mouths"
+  },
+  {
+   "id": "m:mouths",
+   "text": "Mouths means more than one mouth."
+  },
+  {
+   "id": "q:hr-ring-m1",
+   "text": "Why was the garden a secret place for Max?"
+  },
+  {
+   "id": "q:hr-ring-m2",
+   "text": "What did Artus see in the ring that Max did not believe?"
+  },
+  {
+   "id": "w:eats",
+   "text": "eats"
+  },
+  {
+   "id": "m:eats",
+   "text": "Eats means eat. He eats the cake."
+  },
+  {
+   "id": "m:fight",
+   "text": "A fight is when you try to win against someone."
+  },
+  {
+   "id": "w:enough",
+   "text": "enough"
+  },
+  {
+   "id": "m:enough",
+   "text": "Enough means as much as you need."
+  },
+  {
+   "id": "m:lose",
+   "text": "To lose means to not have something any more."
+  },
+  {
+   "id": "m:forget",
+   "text": "To forget means to not remember."
+  },
+  {
+   "id": "q:hr-ring-q1",
+   "text": "Why did Artus tell the dragons to stop the fire?"
+  },
+  {
+   "id": "q:hr-ring-q2",
+   "text": "What did Artus give Max that the ring could not take?"
+  },
+  {
+   "id": "q:hr-ring-q3",
+   "text": "What made the ring break?"
+  },
+  {
+   "id": "w:brought",
+   "text": "brought"
+  },
+  {
+   "id": "m:brought",
+   "text": "Brought means bring, but in the past. He carried it to her."
+  },
+  {
+   "id": "w:fourth",
+   "text": "fourth"
+  },
+  {
+   "id": "m:fourth",
+   "text": "Fourth means number four. First, second, third, fourth."
+  },
+  {
+   "id": "w:starts",
+   "text": "starts"
+  },
+  {
+   "id": "m:starts",
+   "text": "Starts means start. It begins."
+  },
+  {
+   "id": "m:tomorrow",
+   "text": "Tomorrow means the day after today."
+  },
+  {
+   "id": "m:surprise",
+   "text": "A surprise is something you did not know would happen."
+  },
+  {
+   "id": "q:hr-home-m1",
+   "text": "What does Oren say he should have done?"
+  },
+  {
+   "id": "q:hr-home-m2",
+   "text": "How does Oren say it starts?"
+  },
+  {
+   "id": "w:everyone",
+   "text": "everyone"
+  },
+  {
+   "id": "m:everyone",
+   "text": "Everyone means all the people."
+  },
+  {
+   "id": "w:chocolate",
+   "text": "chocolate"
+  },
+  {
+   "id": "m:chocolate",
+   "text": "Chocolate is a sweet brown food. Hot chocolate is a warm drink."
+  },
+  {
+   "id": "w:kiwi",
+   "text": "kiwi"
+  },
+  {
+   "id": "m:kiwi",
+   "text": "A kiwi is a round brown bird with a long nose. It can not fly."
+  },
+  {
+   "id": "w:bushes",
+   "text": "bushes"
+  },
+  {
+   "id": "m:bushes",
+   "text": "Bushes are small trees with lots of leaves, low to the ground."
+  },
+  {
+   "id": "m:answer",
+   "text": "An answer is what you say back when somebody asks you something."
+  },
+  {
+   "id": "w:plate",
+   "text": "plate"
+  },
+  {
+   "id": "m:plate",
+   "text": "A plate is a flat round dish for food."
+  },
+  {
+   "id": "w:already",
+   "text": "already"
+  },
+  {
+   "id": "m:already",
+   "text": "Already means before now. I am tired already."
+  },
+  {
+   "id": "m:empty",
+   "text": "Empty means with nothing in it."
+  },
+  {
+   "id": "w:gentle",
+   "text": "gentle"
+  },
+  {
+   "id": "m:gentle",
+   "text": "Gentle means soft and careful, so you do not hurt anyone."
+  },
+  {
+   "id": "w:swan",
+   "text": "swan"
+  },
+  {
+   "id": "m:swan",
+   "text": "A swan is a big white bird with a long neck. It swims on lakes."
+  },
+  {
+   "id": "w:wonder",
+   "text": "wonder"
+  },
+  {
+   "id": "m:wonder",
+   "text": "To wonder means to think about something and want to know."
+  },
+  {
+   "id": "w:wing",
+   "text": "wing"
+  },
+  {
+   "id": "m:wing",
+   "text": "A wing helps a bird or a dragon fly."
+  },
+  {
+   "id": "q:hr-home-q1",
+   "text": "Why was Pip’s plate empty?"
+  },
+  {
+   "id": "q:hr-home-q2",
+   "text": "What did Pip say about Grax?"
+  },
+  {
+   "id": "q:hr-home-q3",
+   "text": "What did the old man in the castle have in his hand?"
   }
  ]
 }

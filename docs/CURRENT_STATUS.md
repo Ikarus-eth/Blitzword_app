@@ -1,6 +1,16 @@
 ## Pip Learns to Fly, Flying Pip and sky battles — 30 November 2026
 
-Implemented and tested on branch `claude/pip-learns-to-fly` (draft PR #277), **not merged or deployed**: it waits for the parent's 15 ChatGPT pictures (prompts in docs/adventures/learning-to-fly/CHATGPT_PICTURES.md) and ships with or after chapter 9. Parent's rule (changed the same morning): Pip flies only after chapter 9, independent of XP; no XP hold, his XP keeps growing. The five-part story (1,973 words, 20 questions) opens when chapter 9 is finished; its last right answer makes Pip fly. From then the rider hovers in every fight, and quest fights against 21 flying creatures are sky battles. Chapter 10 opens only after Flying Pip. [Release record](adventures/learning-to-fly/RELEASE.md).
+Merged to main with the parent's 15 ChatGPT pictures (PR #277); deployment recorded below once verified. Parent's rule: Pip flies only after chapter 9, independent of XP; no XP hold, his XP keeps growing. When chapter 9 is finished, the five-part story (1,973 words, 20 questions) opens and quests pause until it is read; its last right answer makes Pip fly (topped up to 70,000 XP if lower). Chapter 10 opens only after Flying Pip. From then the rider hovers in every fight (new flying rider painting), and quest fights against 21 flying creatures are sky battles on three new sky pictures. Artus (51,920 XP, chapter 8, 30 November 23:21 Bali time) is not affected until he finishes chapter 9. [Release record](adventures/learning-to-fly/RELEASE.md).
+
+## Chapter 10 live; the young-Grax arc is complete — 30 November 2026
+
+Deployed and verified. PR #280 (merge 15f0210) releases chapter 10, Pip and the Secret Garden, with its 10 ChatGPT pictures. Pages run 46441942305; live check run 46442723456 matched all 23 checked files byte for byte. A stray Kokoro run on the release branch (46441903237) was cancelled; no clips were missing.
+Chapter 10 shows Pip flying (text and gate taken unchanged from `claude/pip-learns-to-fly`, #277). Until that chapter ships, the live engine ignores `needsStage: 3`, so chapter 10 opens right after chapter 9. Ship Pip Learns to Fly before Artus finishes chapter 9. Rebase note for #277: main now has `RELEASED` defaulting to [7, 8, 9, 10], the 20-creature roster and test counts campaigns 11/67, creatures 96, UI tabs 10/11.
+
+## Chapter 9 live — 30 November 2026
+
+Deployed and verified. PR #278 (merge 0de830e) releases chapter 9, Pip and the Boy in the Ring, with the parent's 10 ChatGPT pictures, the 20-creature roster (approved-20261129), 1,505 Kokoro story clips and 80 George creature lines. Pages run 46395136252; live check run 46395826681 matched all 43 checked files byte for byte. Chapter 10 waits for 7 pictures (hr-door-a redone with Pip flying, hr-guard-a/b, hr-ring-a/b, hr-home-a/b; prompts and reference board given to the parent) and for Pip Learns to Fly.
+Note for the open branch `claude/pip-learns-to-fly`: main now has `RELEASED = [7, 8, 9]`, the approved-20261129 roster loaded and new test counts (campaigns 10/62, creatures 96, UI tabs 9/10); rebase before merging, keep chapter 10's `needsStage: 3`, and put the learning word “beside” back into hr-door when chapter 10 is released.
 
 ## Chapter 8 live; chapters 9–10 repeat every learning word — 30 November 2026
 
