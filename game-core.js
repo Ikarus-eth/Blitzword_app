@@ -302,7 +302,7 @@
   // While Pip waits for his growth story, ordinary XP stops at the hold (44,000); the story's own XP stops one
   // short of the next form, and only its last right answer (`final`) takes Pip there (12 November 2026).
   function xpRoom(s,kind,final){
-    const G=Adventure.gate(s);if(!G)return Infinity;
+    const G=Adventure.gate(s);if(!G||G.holdXP==null)return Infinity;
     const cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
     return Math.max(0,cap-(s.dragon.xp||0));
   }
@@ -846,7 +846,9 @@
     return {xp,stage,current:Content.dragonStages[stage],next,remaining:next?Math.max(0,next.xp-xp):0,activeMs,
       minutesRemaining:0,daysRemaining:0,elapsedDays:0,
       fraction,startXP:start,steps,nextStepXP,stepRemaining:next?Math.ceil(Math.max(0,nextStepXP-xp)):0,
-      growthStory:Adventure.growthDue(s)};
+      growthStory:Adventure.growthDue(s),
+      // Enough XP for the next form, but its story gate is not open yet (Pip Learns to Fly waits for chapter 9).
+      storyWait:next&&xp>=next.xp&&!Adventure.growthDue(s)&&Adventure.gate(s)?.stage===stage+1?Adventure.gate(s).wait||null:null};
   }
   function syncProgress(s,now=Date.now()){
     for (let i=0;i<Content.areas.length&&s.expedition?.context!=='mission';i++){

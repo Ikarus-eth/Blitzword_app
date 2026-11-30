@@ -1723,7 +1723,7 @@ module.exports = {
     title: "Back to the Sea",
     pages: [
      [
-      "In the morning, Artus told Grandma and Jet everything.",
+      "When Artus and Pip came home, Artus told Grandma and Jet everything.",
       "“I am coming with you,” said Jet. “That wizard took my fire once. He won’t take Pip’s fire.”",
       "“And I am coming too,” said Gus. “Oren is my friend. And a giant is good to have when there is trouble.”"
      ],

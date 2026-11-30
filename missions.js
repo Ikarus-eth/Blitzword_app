@@ -196,7 +196,7 @@
   if(Dark){campaigns.push(...Dark.campaigns);missions.push(...Dark.missions);}
   // Pip Grows Up is a story-only chapter that opens by XP, not by finishing the campaign before it (12 November 2026).
   if(Grow){campaigns.push(Grow.campaign);missions.push(...Grow.missions);}
-  // Pip Learns to Fly (30 November 2026), the second story-only gate: it opens at 68,500 XP and makes Pip fly.
+  // Pip Learns to Fly (30 November 2026), the second story-only gate: it opens when chapter 9 is finished (any XP) and makes Pip fly.
   if(Fly){campaigns.push(Fly.campaign);missions.push(...Fly.missions);}
   const legacyPuzzles=[
         pick('vault-tool','The ticklish lock',['Use something soft with no sharp teeth.','It must brush dust from a tiny lock.'],'Which tool should you take?',[

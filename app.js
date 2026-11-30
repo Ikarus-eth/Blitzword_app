@@ -163,7 +163,7 @@ function growthCaption(p){
   if(!p.next)return dragonText('Pip can fly');
   return Math.ceil(p.remaining)+' XP to '+dragonText(p.next.name);
 }
-function growthStepCaption(p){if(p.growthStory)return dragonText('Read Pip’s story to help him grow');return p.next?xpText(p.stepRemaining)+' XP to step '+(p.steps+1)+' of 10':dragonText('Pip can fly');}
+function growthStepCaption(p){if(p.growthStory)return dragonText('Read Pip’s story to help him '+(Core.Adventure.gate(state)?.verb||'grow'));if(p.storyWait)return dragonText(p.storyWait);return p.next?xpText(p.stepRemaining)+' XP to step '+(p.steps+1)+' of 10':dragonText('Pip can fly');}
 function renderChapter(element,compact=false){
   if(state.battle?.missionId){adventures.renderProgress(element,compact);return;}
   element.classList.remove('questProgress','compactQuest');
@@ -1253,7 +1253,7 @@ function openGrowth(){
   const meters=[['XP',Math.floor(g.xp),g.next?.xp||Math.max(1,Math.floor(g.xp))]];
   meters.forEach(([label,value,max])=>{const row=document.createElement('div');row.className='growthMeter';const heading=document.createElement('span');heading.textContent=label;const valueEl=document.createElement('strong');valueEl.textContent=Math.min(value,max)+' / '+max;const track=document.createElement('div');track.className='growthTrack';track.setAttribute('role','progressbar');track.setAttribute('aria-label',label);track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(max));track.setAttribute('aria-valuenow',String(Math.min(value,max)));const fill=document.createElement('span');fill.style.width=(Math.min(1,value/max)*100)+'%';track.append(fill);row.append(heading,valueEl,track);rows.append(row);});
   const track=rows.querySelector('.growthTrack');track.classList.add('steppedGrowth');track.querySelector('span').style.width=(g.fraction*100)+'%';track.setAttribute('aria-valuemin',String(g.startXP));track.setAttribute('aria-valuenow',String(Math.max(g.startXP,Math.min(g.xp,g.next?.xp||g.xp))));track.setAttribute('aria-valuetext',growthStepCaption(g)+'. '+xpText(g.xp)+' XP earned');
-  $('#growthChapterGate').hidden=!g.growthStory;{const gate=Core.Adventure.gate(state),hold=(gate?.holdXP||44000).toLocaleString('en-GB');$('#growthChapterGate').textContent=dragonText('Pip has '+hold+' XP and is glowing. Read Pip’s story in the camp to help him '+(gate?.verb||'grow')+'. Until then, Pip’s XP waits at '+hold+'.');}$('#renameDragon').hidden=g.stage<1;$('#renameDragon').textContent=state.dragon.named?'Change name':'Choose a name';
+  $('#growthChapterGate').hidden=!g.growthStory&&!g.storyWait;{const gate=Core.Adventure.gate(state),hold=(gate?.holdXP??44000).toLocaleString('en-GB');$('#growthChapterGate').textContent=dragonText(g.storyWait?'Pip has '+xpText(g.xp)+' XP. His XP keeps growing.':gate?.holdXP==null?(gate?.reason||'')+' Pip is glowing. Read Pip’s story in the camp to help him '+(gate?.verb||'grow')+'.':'Pip has '+hold+' XP and is glowing. Read Pip’s story in the camp to help him '+(gate?.verb||'grow')+'. Until then, Pip’s XP waits at '+hold+'.');}$('#renameDragon').hidden=g.stage<1;$('#renameDragon').textContent=state.dragon.named?'Change name':'Choose a name';
   $('#evolutionReplay').hidden=g.stage<1||!!(state.battle&&!state.battle.resolved)||!!(state.math.round&&state.math.round.status!=='result');
   $('#growthPanel').hidden=false;
 }

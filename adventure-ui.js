@@ -102,7 +102,7 @@
       const top=el('div','missionTop');renderProgress(top);screen.append(top);
       const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');
       const g=A.gate(s),cover=D.campaigns.find(c=>c.id===g.campaign);image.src=cover.scene;image.alt=cover.coverAlt||'';image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);
-      const panel=el('div','missionReading parchment');panel.append(heading(m.name,ctx.dragonText('Pip is glowing!'),ctx.dragonText('Pip has '+g.holdXP.toLocaleString('en-GB')+' XP. He is ready to '+g.verb+'! First read his story with him. This quest will wait for you, and you can go on after the story.')));
+      const panel=el('div','missionReading parchment');panel.append(heading(m.name,ctx.dragonText('Pip is glowing!'),ctx.dragonText((g.holdXP==null?g.reason+' Pip':'Pip has '+g.holdXP.toLocaleString('en-GB')+' XP. He')+' is ready to '+g.verb+'! First read his story with him. This quest will wait for you, and you can go on after the story.')));
       panel.append(growthBanner(s,true),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }

@@ -1,6 +1,7 @@
 // Simple meanings for Pip Learns to Fly words that the earlier story glossaries do not have.
 // [meaning, syllables (a|b), tricky letters]
 module.exports = {
+  rides: ['To ride is to sit on an animal, or on a dragon, and go with it.', '', 'i_e'],
   moves: ['Moves means move. The wind moves the trees.', '', 'ove'],
   sings: ['Sings means sing. The bird sings a song.', '', 'ng'],
   singing: ['Singing means making a song with your voice.', 'sing|ing', 'ng'],

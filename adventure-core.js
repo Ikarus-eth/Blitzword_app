@@ -42,8 +42,9 @@
     return of(s).missions[id] ||= {wins:0,attempts:0,correct:0,activeMs:0,duels:0,riddles:{},completedAt:null,plays:0};
   }
   function campaignComplete(s,id){return Data.campaigns.find(c=>c.id===id)?.missions.every(id=>of(s).missions[id]?.completedAt)||false;}
-  // Story gates (Pip Grows Up, 12 November 2026; Pip Learns to Fly, 30 November 2026). From a gate's hold XP,
-  // until its story is read, Pip's XP is held and quests pause. Only gates whose campaign is loaded count.
+  // Story gates (Pip Grows Up, 12 November 2026; Pip Learns to Fly, 30 November 2026). A gate opens at its hold XP
+  // (Pip's XP is held there) or, with no hold, when its `after` campaign is finished; until its story is read,
+  // quests pause and Pip cannot reach its form. Only gates whose own campaign is loaded count.
   const GROWTHS=(Content.growths||(Content.growth?[Content.growth]:[])).filter(g=>Data.campaigns.some(c=>c.id===g.campaign));
   const GROWTH=GROWTHS[0]||{holdXP:Infinity,stage:Infinity,campaign:null};
   function growthOf(id){const campaign=Data.byId[id]?.campaign||id;return GROWTHS.find(g=>g.campaign===campaign)||null;}
@@ -54,8 +55,7 @@
   function growthCampaign(s){const c=of(s).current;return growthOf(c?.missionId)?.campaign||gate(s)?.campaign||GROWTH.campaign;}
   function growthRead(s,campaign=growthCampaign(s)){return !!campaign&&campaignComplete(s,campaign);}
   function growthHeld(s){return !!gate(s);}
-  // A gate opens at its hold XP, or (orAfter) when a named campaign is finished, whichever comes first.
-  function gateReached(s,g){return (s.dragon?.xp||0)>=g.holdXP||!!(g.orAfter&&campaignComplete(s,g.orAfter));}
+  function gateReached(s,g){return g.holdXP!=null?(s.dragon?.xp||0)>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
   function growthDue(s){const g=gate(s);return !!g&&gateReached(s,g);}
   function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||gateReached(s,g));}
   // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.
