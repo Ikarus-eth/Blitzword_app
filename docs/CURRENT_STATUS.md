@@ -1,3 +1,8 @@
+## Chapter 10 live; the young-Grax arc is complete — 30 November 2026
+
+Deployed and verified. PR #280 (merge 15f0210) releases chapter 10, Pip and the Secret Garden, with its 10 ChatGPT pictures. Pages run 46441942305; live check run 46442723456 matched all 23 checked files byte for byte. A stray Kokoro run on the release branch (46441903237) was cancelled; no clips were missing.
+Chapter 10 shows Pip flying (text and gate taken unchanged from `claude/pip-learns-to-fly`, #277). Until that chapter ships, the live engine ignores `needsStage: 3`, so chapter 10 opens right after chapter 9. Ship Pip Learns to Fly before Artus finishes chapter 9. Rebase note for #277: main now has `RELEASED` defaulting to [7, 8, 9, 10], the 20-creature roster and test counts campaigns 11/67, creatures 96, UI tabs 10/11.
+
 ## Chapter 9 live — 30 November 2026
 
 Deployed and verified. PR #278 (merge 0de830e) releases chapter 9, Pip and the Boy in the Ring, with the parent's 10 ChatGPT pictures, the 20-creature roster (approved-20261129), 1,505 Kokoro story clips and 80 George creature lines. Pages run 46395136252; live check run 46395826681 matched all 43 checked files byte for byte. Chapter 10 waits for 7 pictures (hr-door-a redone with Pip flying, hr-guard-a/b, hr-ring-a/b, hr-home-a/b; prompts and reference board given to the parent) and for Pip Learns to Fly.
