@@ -46,6 +46,7 @@ rm-name-b — Night in Oren's tower. Max is no longer see-through: a real boy ho
 ===== BATCH E of 4 (chapter 10, part 1) =====
 Same style and characters as before. Reference images:
 Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Flying Pip (from chapter 10 Pip can fly; draw him like this, gold edges on his wings): attach your Flying Pip picture (assets/evolution/pip-stage-4.webp once it is in the game)
 Starfish (make it grey stone, as big as a table): https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/starfish.png
 Sea slug: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/sea-slug.png
 Skunk: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/skunk.png
@@ -54,7 +55,7 @@ Cockatoo: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets
 
 Make 5 more separate landscape 3:2 paintings, one after another. Artus carries a small silver torch. Only the characters named in each picture appear. No text. Give each picture the file name shown.
 
-hr-door-a — Morning. The old school on the rocks by the sea is now black and broken, its garden full of stones. Artus, Pip, little Jet and Gus the giant look at a big grey stone starfish, as big as a table, on a rock by the water.
+hr-door-a — Morning by the sea. Artus rides on Pip, who is FLYING high over the water with his big wings open (gold edges on his wings, as on the Flying Pip reference); little Jet flies next to them; Gus the giant walks on the rocks below. Ahead, on the rocks: the old school, now black and broken, its garden full of stones, and a big grey stone starfish, as big as a table, on a rock by the water.
 
 hr-door-b — Old stone stairs going down under the sea. Hundreds of small orange and white sea slugs on the walls make a soft light. On the walls: simple old scratched pictures of a house, a big wave and a boy alone. Artus holds the silver torch; Pip, Jet and Gus (bent low) follow.
 
@@ -68,6 +69,7 @@ hr-guard-a — In front of a big round stone door with a carving of a stegosauru
 ===== BATCH F of 4 (chapter 10, part 2) =====
 Same style and characters as before. Reference images:
 Characters and style: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/docs/adventures/dark-wizard/reference-sheet.png
+Flying Pip (from chapter 10 Pip can fly; draw him like this, gold edges on his wings): attach your Flying Pip picture (assets/evolution/pip-stage-4.webp once it is in the game)
 Stegosaurus (make it grey stone, as big as a house): https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/stegosaurus.png
 Phoenix: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261121/phoenix.png
 Mantis: https://raw.githubusercontent.com/Ikarus-eth/Blitzword_app/main/assets/enemies/approved-20261129/mantis.png
@@ -84,4 +86,4 @@ hr-ring-b — The same garden. Artus holds out his hand; Max takes it and smiles
 
 hr-home-a — Oren's bedroom in the tower, morning sun. Old Oren sits up in bed, well again, smiling. Pip rests his big head on the bed. Artus sits by him. Grandma comes in with a bowl of soup.
 
-hr-home-b — Night by a lake under a big moon. Artus and Pip sit on the grass by the water, Pip's head on Artus's back. A white swan swims across the moonlit water.
+hr-home-b — Night by a lake under a big moon. Pip (Flying Pip, gold edges on his wings) has just landed by the water, wings still half open; Artus sits on the grass beside him, Pip's head on Artus's back. A white swan swims across the moonlit water.

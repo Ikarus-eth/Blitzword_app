@@ -37,6 +37,8 @@ test('XP-only growth no longer waits for minutes, elapsed days or a chapter gate
  let s=fresh();s.dragon.xp=15000;s=roundtrip(s);assert.equal(s.dragon.stage,1);assert.equal(Core.dragonProgress(s).activeMs,0);
  s.dragon.xp=70000;s=roundtrip(s);assert.equal(s.dragon.stage,1);assert.equal(Core.Adventure.growthDue(s),true);
  for(const id of Core.Adventure.Data.campaigns.find(c=>c.growth).missions)Core.Adventure.stats(s,id).completedAt=new Date(NOW).toISOString();
+ s=roundtrip(s);assert.equal(s.dragon.stage,2,'flying waits for its own story');
+ for(const id of Core.Adventure.Data.campaigns.filter(c=>c.growth).flatMap(c=>c.missions))Core.Adventure.stats(s,id).completedAt=new Date(NOW).toISOString();
  s=roundtrip(s);assert.equal(s.dragon.stage,3);assert.equal(s.story.chapterComplete,false);
 });
 test('chapter progress requires its words, practice, three wins, duel and ten minutes; later areas unlock in story order',()=>{

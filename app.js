@@ -72,16 +72,24 @@ function paintSprite(element,index) {
 }
 // From the Pip Grows Up evolution (45,000 XP), the mage hero rides Pip in fights: one painted rider replaces
 // the separate hero and Pip, and every right answer is a team attack (12 November 2026).
-const RIDER={src:'assets/battle-rider/rider.webp',staff:[.92,.075],mouth:[.965,.47]};
+const RIDER={src:'assets/battle-rider/rider.webp',staff:[.92,.075],mouth:[.965,.47],ratio:777/617};
 function shownStage(){return Math.min(state.dragon.stage,state.dragon.evolutionSeen??state.dragon.stage);}
 function riding(index=heroIndex()){return index===0&&shownStage()>=(Content.growth?.stage??Infinity);}
+// Flying Pip (70,000 XP, after Pip Learns to Fly, 30 November 2026): the rider hovers over the ground in every
+// fight, and a fight against a flying creature in a quest is a sky battle with its own sky picture.
+function flying(index=heroIndex()){return riding(index)&&shownStage()>=(Content.flight?.stage??Infinity);}
+function riderDesign(){return flying()&&Content.flight?.rider||RIDER;}
+function skyBattle(b=state.battle){return !!(b?.missionId&&!b.demo&&flying()&&Content.flight?.families.includes(Content.enemyAt(b.enemyId)?.family||b.enemyId));}
+function skyArt(b=state.battle){const list=Content.flight.skies,key=String(b.missionId)+':'+String(b.step??0);let h=0;for(const ch of key)h=(h*31+ch.charCodeAt(0))>>>0;return list[h%list.length];}
 function paintRider(element){
   delete element.dataset.motionActor;element.dataset.rider='1';element.style.backgroundImage='none';
-  if(!element.querySelector('.riderArt'))element.innerHTML='<img class="riderArt" src="'+RIDER.src+'" alt="" draggable="false" decoding="async">';
-  element.setAttribute('role','img');element.setAttribute('aria-label',dragonText('Artus riding Pip'));
+  const design=riderDesign(),img=element.querySelector('.riderArt');
+  if(!img||img.getAttribute('src')!==design.src)element.innerHTML='<img class="riderArt" src="'+design.src+'" alt="" draggable="false" decoding="async">';
+  element.style.setProperty('--rider-ratio',String(design.ratio));
+  element.setAttribute('role','img');element.setAttribute('aria-label',dragonText(flying()?'Artus flying on Pip':'Artus riding Pip'));
 }
 function paintHero(element,index) {
-  if(element.id==='battleHeroImg'){$('#battle').classList.toggle('riding',riding(index));if(riding(index)){paintRider(element);return;}}
+  if(element.id==='battleHeroImg'){const battle=$('#battle');battle.classList.toggle('riding',riding(index));battle.classList.toggle('flying',flying(index));battle.classList.toggle('skyBattle',skyBattle());if(riding(index)){paintRider(element);return;}}
   delete element.dataset.rider;
   delete element.dataset.motionActor;
   if(index===0&&element.classList.contains('sceneSprite')&&window.BlitzMotion?.render('mage')){
@@ -124,6 +132,7 @@ function paintPip(element,stage=Math.min(state.dragon.stage,state.dragon.evoluti
   delete element.dataset.motionActor;
   if(stage===0&&element.classList.contains('battlePip')&&window.BlitzMotion?.render('pip')){element.style.backgroundImage='none';element.innerHTML=window.BlitzMotion.render('pip');element.dataset.motionActor='pip';window.BlitzMotion.warm('pip');}
   else if(stage===0)paintSprite(element,6);
+  else if(design.src){element.style.backgroundImage='none';element.innerHTML=`<img class="pipStageArt" src="${design.src}" alt="" aria-hidden="true" draggable="false" decoding="async" style="display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom">`;}
   else{
     const [x,y,width,height]=design.crop,clip='pip-crop-'+(++spriteSerial);
     // The SVG viewport can be taller than its viewBox; clip the atlas itself too.
@@ -520,10 +529,11 @@ function renderScenery(screen){
   const areaId=(screen==='chapterStory'?state.story.scene?.areaId:null)
     ||(screen.startsWith('math')?state.math.round?.areaId:null)
     ||state.battle?.areaId||Core.chapterLocation(state).area.id;
-  const art=Content.chapterBackgrounds[areaId]||Content.chapterBackgrounds['lantern-trail'];
-  layer.dataset.area=areaId;layer.style.backgroundSize='cover';layer.style.backgroundPosition='center';
+  const sky=['battle','teaching','result'].includes(screen)&&skyBattle(),art=sky?skyArt():Content.chapterBackgrounds[areaId]||Content.chapterBackgrounds['lantern-trail'];
+  layer.dataset.area=sky?'sky':areaId;layer.style.backgroundSize='cover';layer.style.backgroundPosition='center';
   // Multiple CSS layers give an immediate fallback on 404/slow image loading. No preload loop.
-  layer.style.backgroundImage=`url("${art.src}"),url("assets/forest-clearing.webp")`;
+  // A sky battle falls back to a painted gradient sky until its picture loads.
+  layer.style.backgroundImage=sky?`url("${art.src}"),linear-gradient(180deg,#5f9fd9 0%,#a9d4f2 55%,#fbe7c2 100%)`:`url("${art.src}"),url("assets/forest-clearing.webp")`;
 }
 function speak(text,{onEnd=null,onBoundary=null,clip=null}={}) {
   const token=epoch;syncSound();sound.configure({narrating:true});
@@ -803,8 +813,8 @@ function combatGeometry(effects){
   const rig=mageRig[heroIndex()],rider=hero.dataset.rider&&hero.querySelector('.riderArt');
   if(rider){
     // The picture is contained at the left bottom of its box; map fractions of the picture, not the box.
-    const r=rider.getBoundingClientRect(),ratio=(rider.naturalWidth||777)/(rider.naturalHeight||617),w=Math.min(r.width,r.height*ratio),h=w/ratio;
-    const at=([x,y])=>({x:r.left-box.left+w*x,y:r.bottom-box.top-h+h*y});Object.assign(start,at(RIDER.staff));Object.assign(flame,at(RIDER.mouth));
+    const design=riderDesign(),r=rider.getBoundingClientRect(),ratio=rider.naturalWidth&&rider.naturalHeight?rider.naturalWidth/rider.naturalHeight:design.ratio,w=Math.min(r.width,r.height*ratio),h=w/ratio;
+    const at=([x,y])=>({x:r.left-box.left+w*x,y:r.bottom-box.top-h+h*y});Object.assign(start,at(design.staff));Object.assign(flame,at(design.mouth));
   }
   else if(hero.dataset.motionActor==='mage'&&window.BlitzMotion){const r=hero.getBoundingClientRect(),p=window.BlitzMotion.point('mage',{x:r.left-box.left,y:r.top-box.top,w:r.width,h:r.height},window.BlitzMotion.asset('mage').spell);start.x=p.x;start.y=p.y;}
   else if(rig){
@@ -931,9 +941,9 @@ function renderEncounter(){
   $('#encounterIntro').hidden=false;
   const b=state.battle,enemy=Content.enemyAt(b.enemyId);
   if(b.missionId){
-    $('#encounterLead').textContent=b.champion?'Big fight':'Next fight';
+    const sky=skyBattle(b);$('#encounterLead').textContent=sky?(b.champion?'Big sky fight':'Sky fight'):b.champion?'Big fight':'Next fight';
     $('#encounterTitle').textContent=enemy.name;renderChapter($('#encounterChapter'));paintEnemy($('#encounterEnemy'),b.enemyId,b.maxHealth);healthSymbols($('#encounterHearts'),b.maxHealth);
-    $('#encounterLearning').textContent='Win the fight. Get a clue.';speak(enemy.name+' is ready. Let’s play.');save();return;
+    $('#encounterLearning').textContent='Win the fight. Get a clue.';speak(sky?dragonText(enemy.name+' is up in the sky. Fly, Pip!'):enemy.name+' is ready. Let’s play.');save();return;
   }
   $('#encounterLead').textContent=b.finalEncounter?'Last fight':b.fromAssessment?'Let’s play':'Ready?';
   $('#encounterTitle').textContent=Content.areas.find(area=>area.id===b.areaId)?.name||'Lantern Trail';renderChapter($('#encounterChapter'));
@@ -1243,7 +1253,7 @@ function openGrowth(){
   const meters=[['XP',Math.floor(g.xp),g.next?.xp||Math.max(1,Math.floor(g.xp))]];
   meters.forEach(([label,value,max])=>{const row=document.createElement('div');row.className='growthMeter';const heading=document.createElement('span');heading.textContent=label;const valueEl=document.createElement('strong');valueEl.textContent=Math.min(value,max)+' / '+max;const track=document.createElement('div');track.className='growthTrack';track.setAttribute('role','progressbar');track.setAttribute('aria-label',label);track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(max));track.setAttribute('aria-valuenow',String(Math.min(value,max)));const fill=document.createElement('span');fill.style.width=(Math.min(1,value/max)*100)+'%';track.append(fill);row.append(heading,valueEl,track);rows.append(row);});
   const track=rows.querySelector('.growthTrack');track.classList.add('steppedGrowth');track.querySelector('span').style.width=(g.fraction*100)+'%';track.setAttribute('aria-valuemin',String(g.startXP));track.setAttribute('aria-valuenow',String(Math.max(g.startXP,Math.min(g.xp,g.next?.xp||g.xp))));track.setAttribute('aria-valuetext',growthStepCaption(g)+'. '+xpText(g.xp)+' XP earned');
-  $('#growthChapterGate').hidden=!g.growthStory;$('#growthChapterGate').textContent=dragonText('Pip has 44,000 XP and is glowing. Read Pip’s story in the camp to help him grow. Until then, Pip’s XP waits at 44,000.');$('#renameDragon').hidden=g.stage<1;$('#renameDragon').textContent=state.dragon.named?'Change name':'Choose a name';
+  $('#growthChapterGate').hidden=!g.growthStory;{const gate=Core.Adventure.gate(state),hold=(gate?.holdXP||44000).toLocaleString('en-GB');$('#growthChapterGate').textContent=dragonText('Pip has '+hold+' XP and is glowing. Read Pip’s story in the camp to help him '+(gate?.verb||'grow')+'. Until then, Pip’s XP waits at '+hold+'.');}$('#renameDragon').hidden=g.stage<1;$('#renameDragon').textContent=state.dragon.named?'Change name':'Choose a name';
   $('#evolutionReplay').hidden=g.stage<1||!!(state.battle&&!state.battle.resolved)||!!(state.math.round&&state.math.round.status!=='result');
   $('#growthPanel').hidden=false;
 }

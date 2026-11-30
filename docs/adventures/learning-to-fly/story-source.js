@@ -1,0 +1,91 @@
+// Pip Learns to Fly (30 November 2026): the story chapter that opens at 69,000 XP. Five story-only parts,
+// no fights. The parent asked for it to feel sophisticated and grand. The last right answer takes Pip to
+// 70,000 XP, and he grows into Flying Pip.
+// Kept apart from the Grax arc on purpose: it can open in chapter 8 or 9, so it never names Jet, Grandma,
+// Oren or Grax, whose situation depends on where Artus is in that story.
+// Answers are written with the right one first ('0'); the game shuffles them.
+module.exports = {
+  names: ['artus', 'pip', 'rubi', 'flint'],
+  parts: [
+    {
+      id: 'fly-song', title: 'The Song in the Wind',
+      pages: [
+        ['It is late at night, and everyone is in bed. Everyone but Pip.', 'Pip sits on the hill and looks up at the moon. The wind is strong tonight. It moves the trees, and it sings in the grass.', 'Artus comes out of the house in his warm coat. “Pip, why are you not in bed?” he asks.', '“Listen,” says Pip. “Can you hear the wind?”'],
+        ['Artus listens. He can hear the trees, and he can hear an owl. That is all.', '“The wind is singing,” says Pip. “It is an old, old song. I don’t know where I heard it. But I know every word.”', 'Then Pip sings too, very quietly. His eyes shine, and the gold light comes back on his wings.', 'Artus has never heard Pip sing like that before.'],
+        ['Then a great shadow moves over the moon.', 'Artus looks up. It is a dragon, a very big red dragon. She is bigger than the house, bigger than the old tree, bigger than anything Artus has ever seen. Her wings are so big that the clouds move when she flies.', 'She flies once around the moon. Then she flies away over the mountains, and she is gone.', 'Something falls from the sky. It falls over and over, and it lands in the grass next to Pip.'],
+        ['It is a dragon scale, as big as a plate. It is warm, and it is red, the same deep red as Pip’s egg.', 'Pip holds it, and he does not say a word for a long time.', '“Artus,” he says at last. “I think she came for me. I think she is calling me.”', '“Then we will follow her,” says Artus.', '“But she went over the mountains,” says Pip. “That is too far to walk. We have to fly.”'],
+        ['So Pip tries. He opens his big wings, and he runs down the hill. He jumps, and he moves his wings up and down, up and down, very fast.', 'For a moment, his feet come off the ground.', 'Then, BOOM! He lands in a big pile of leaves.', 'Artus runs down the hill. Pip has leaves on his head and leaves in his mouth.', '“I have big wings,” says Pip sadly. “But I don’t know how to use them.”', '“Then we will find someone who does,” says Artus. “We will walk to the mountains. Tomorrow.”'],
+      ],
+      questions: [
+        ['Why is Pip awake at night?', 2, 'He can hear a song in the wind', 'He is hungry', 'An owl woke him up'],
+        ['What does Artus hear when he listens?', 2, 'The trees and an owl', 'An old song', 'A dragon'],
+        ['Why does Pip think the big dragon came for him?', 4, 'Her scale is the same red as his egg', 'She flew around the house', 'She said his name'],
+        ['What does Pip do when he tries to fly?', 5, 'He lands in the leaves', 'He flies over the moon', 'He falls in the river'],
+      ],
+    },
+    {
+      id: 'fly-road', title: 'The Road to the Sky',
+      pages: [
+        ['They walk to the mountains for five days.', 'Every day, the mountains get bigger. Every night, it gets colder. Artus sleeps next to Pip, and Pip keeps him warm with his fire.', 'On the fifth day, they see it. It is the tallest mountain in the world. Its top is so high that it goes into the clouds.', '“The red dragon went up there,” says Pip. “I can feel it.”'],
+        ['The path up the mountain is thin, and it goes up and up, with snow on every rock. The wind is cold and very strong.', 'Soon Artus is too tired to walk. So Pip puts him on his back, and Pip climbs. He holds on to the rocks with his big feet, and he does not stop.', 'They go up and up, over the trees, over the birds, over the last green grass.'],
+        ['Then the path stops. There is a deep, deep hole in the mountain. Far below, there is only ice.', 'Over the hole, there is a bridge of ice. It is very long and very thin.', '“Can it carry a dragon?” asks Artus.', '“We have to try,” says Pip.', 'Pip puts one foot on the ice, then another one. The bridge makes a little sound. Crack.', '“Go slowly,” says Artus. “One step at a time.”'],
+        ['Step by step, they go over the bridge. When Pip puts his last foot on the rock, the ice bridge breaks behind them. Crack! Boom! It falls down into the deep.', 'Artus holds on to Pip, and Pip holds on to Artus. For a long time, they do not say a word.', '“We can’t go back now,” says Artus.', '“Then we go up,” says Pip.'],
+        ['At last they come out of the clouds, and they stop.', 'The sky is very blue up here. Under them, the clouds are like a white sea. Then they see a huge gate of white stone. On each side of it, there is a stone dragon with gold eyes.', 'There are old words on the gate. They are small, and some letters are broken. Pip can’t read them.', 'But Artus can. He reads slowly, one word at a time.', '“Only two who trust each other can come in,” he reads.', 'Artus looks at Pip, and Pip looks at Artus. Then, with a deep sound, the gate opens.'],
+      ],
+      questions: [
+        ['Why is Artus warm at night on the long walk?', 1, 'Pip keeps him warm with his fire', 'He sleeps in a house', 'He has a big hat'],
+        ['How does Pip carry Artus up the mountain?', 2, 'On his back, holding on to the rocks', 'In his mouth', 'Over the clouds with his wings'],
+        ['What happens just after they go over the ice bridge?', 4, 'The bridge breaks and falls', 'Pip flies back', 'They see a dragon on the bridge'],
+        ['Why does the gate open?', 5, 'Artus reads the words, and they trust each other', 'Pip breaks it with his fire', 'The stone dragons open it'],
+      ],
+    },
+    {
+      id: 'fly-queen', title: 'The Dragons Above the Clouds',
+      pages: [
+        ['Behind the gate, there is a land that no one has ever seen.', 'There are dragons everywhere. Blue dragons sleep in the sun. Green dragons fly over a lake. Little gold dragons play in the clouds, as if the clouds are snow.', 'On the rocks, there are big round nests. In every nest there are eggs: red, blue, green and gold.', 'All the dragons stop and look at Pip. It is very quiet.'],
+        ['Then the red dragon comes down from the top of the mountain.', 'She is very old. Her eyes are gold, and they are kind. When she walks, the ground moves.', 'She puts her head down near Pip, and she looks at him for a long time.', '“I am Rubi,” she says. Her voice is deep, like thunder far away. “I am the queen of the sky dragons. And I know you, little one. You are my son.”'],
+        ['Pip can’t say anything. So Rubi tells the story.', '“Long ago, there was a very bad storm,” she says. “It was the worst storm in a hundred years. It came in the night, and it took one egg from my nest. A red egg. We looked for it over every forest and every river. We looked for a year. But we never found it.”', '“I found it,” says Artus quietly. “It was under an old tree.”', 'Rubi looks at Artus. “And you kept it warm,” she says. “And you kept him safe.”'],
+        ['That night, there is a party for Pip. The dragons make fire in the sky, and they sing the old song, the song in the wind. Now Pip knows where he heard it. He heard it in his egg, before he came out.', 'But later, when the party is over, Rubi asks him something.', '“This is your home, Pip,” she says. “Your family is here. Will you stay with us?”', 'Pip looks at the dragons, and the nests, and the beautiful sky. Then he looks at Artus.'],
+        ['“I am happy that I found you,” Pip says to Rubi. “But Artus found me first. I want to be with him. Where Artus goes, I go.”', 'Artus is so happy that he cries a little.', 'Rubi is quiet for a moment. Then she smiles.', '“Then you must learn to fly with him,” she says. “A dragon who can fly is never far from home. In the morning, when the sun comes up, you will do the Sky Jump. Every sky dragon does it, one time in his life.”'],
+      ],
+      questions: [
+        ['Why is it so quiet when Pip comes in?', 1, 'All the dragons stop and look at him', 'All the dragons are in bed', 'The dragons fly away'],
+        ['Who is Rubi?', 2, 'The queen of the sky dragons and Pip’s mother', 'A stone dragon on the gate', 'A little gold dragon'],
+        ['How did Pip’s egg get to the forest?', 3, 'A storm took it from Rubi’s nest', 'Rubi put it under the tree', 'Artus took it from the mountain'],
+        ['Why does Pip not stay with the dragons?', 5, 'He wants to be with Artus', 'He does not like the sky', 'Rubi tells him to go'],
+      ],
+    },
+    {
+      id: 'fly-test', title: 'The Sky Jump',
+      pages: [
+        ['Pip can’t sleep. He sits at the edge of the mountain and looks down at the clouds.', '“What if I can’t do it?” he asks. “What if I fall again?”', 'Artus sits next to him. “Do you remember when I could only read little words?” he asks. “Long words were hard. But then I learned to read them one piece at a time. Now I can read a whole story.”', '“So flying is like a long word?” asks Pip.', '“Maybe,” says Artus. “One piece at a time.”'],
+        ['When the sun comes up, all the dragons are there.', 'Rubi takes them to the highest rock. It is the edge of the world. Under it, there is nothing but clouds, deep and white.', '“Listen to me,” says Rubi. “Strong wings are not enough. You must not fight the wind. Open your wings, and let the wind carry you. And you, Artus, must hold on and trust him, even when you fall.”'],
+        ['Pip jumps. He moves his wings up and down, fast, faster, as fast as he can. But he is fighting the wind, and the wind is stronger.', 'They fall into the clouds, down and down, and Artus closes his eyes.', 'Then something big and warm catches them. It is Rubi. She carries them back up to the rock.', 'A young blue dragon called Flint laughs at them. “He flies like a stone!” he says.', 'Rubi looks at Flint, and Flint stops laughing.'],
+        ['Pip puts his head down. “I can’t do it,” he says.', '“You did not stop when the ice bridge broke,” says Artus. “You did not stop in the dark forest, or in the storm. You don’t stop. That is who you are.”', 'Pip looks at Artus for a long moment.', '“This time, don’t fight the wind,” says Artus. “Wait for it. I trust you.”', 'Pip goes back to the edge.'],
+        ['This time, Pip does not move his wings. He closes his eyes, and he listens. He can hear the wind. It is singing the old song.', 'Then he jumps.', 'They fall. They fall through the clouds, and the cold wind is in Artus’s ears. Down and down and down.', 'Artus holds on, and he does not close his eyes.', 'Then Pip opens his wings, big, bigger than ever before. And the wind catches them.'],
+      ],
+      questions: [
+        ['How does Artus help Pip when Pip can’t sleep?', 1, 'He tells him to do it one piece at a time, like a long word', 'He gives him some cake', 'He sings him the old song'],
+        ['What does Rubi say is not enough?', 2, 'Strong wings', 'A big jump', 'A warm fire'],
+        ['Why do they fall the first time?', 3, 'Pip is fighting the wind', 'Artus does not hold on', 'Flint makes them fall'],
+        ['What does Pip do the second time?', 5, 'He listens to the wind and waits', 'He moves his wings very fast', 'He jumps from a higher rock'],
+      ],
+    },
+    {
+      id: 'fly-wings', title: 'Wings of Gold',
+      pages: [
+        ['The wind carries them up.', 'Up through the clouds, up over the top of the mountain, up into the morning sun. Pip moves his wings slowly now, big and strong, like Rubi.', '“Artus!” Pip shouts. “I am flying! I am really flying!”', 'Artus can’t say anything. He is laughing too much.'],
+        ['From up here, they can see the whole world.', 'There is the forest, where the lights came back to the trees. There is the river, where they rang the bells. There is the snow where they found the stars, and Thunder Mountain, black and tall. Far away, there is the wizard’s tower, very small.', '“We walked all that way,” says Artus. “It took us so long.”', '“Now it is not far at all,” says Pip.'],
+        ['Then the sky is full of dragons.', 'Red ones and blue ones, green ones and gold ones, they all fly up around Pip and Artus in a great ring. Even Flint is there.', 'Then, all at the same time, they open their mouths, and they make fire. A great ring of fire shines in the morning sky.', '“That is how dragons say: you are one of us,” says Rubi.'],
+        ['When they land, Pip looks at his wings. The edges are not red now. They are gold, and they shine in the sun.', '“Only sky dragons have gold wings,” says Rubi. “You did it, my son.”', 'Then it is time to go. Pip puts his head next to Rubi’s head.', '“I will come back,” he says. “I can fly now. The mountain is not far.”', '“I know,” says Rubi. “Now you have two homes. And two homes are better than one.”'],
+        ['On the way home, the gold light comes back on Pip. It gets brighter and brighter. It is brighter than the sun.', '“Pip!” says Artus. “The gold light is back!”', '“I know,” says Pip, and he smiles. “I think I am going to grow one more time.”', 'Artus holds on to the saddle.', '“Hold on, Artus,” says Pip. “From now on, we can go anywhere. Anywhere in the whole sky.”'],
+      ],
+      questions: [
+        ['What can Artus and Pip see from up in the sky?', 2, 'All the places where they went before', 'Only the clouds', 'The inside of the tower'],
+        ['Why do the dragons make a ring of fire?', 3, 'To say that Pip is one of them', 'To make the sky warm', 'To stop Flint'],
+        ['How is Pip different after he flies?', 4, 'The edges of his wings are gold', 'He is very small', 'He has a new name'],
+        ['Why does Rubi say two homes are better than one?', 4, 'Pip can fly to both of them now', 'Her nest is too small', 'Artus wants a new house'],
+      ],
+    },
+  ],
+};

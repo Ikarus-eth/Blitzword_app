@@ -1,3 +1,7 @@
+## Pip Learns to Fly, Flying Pip and sky battles — 30 November 2026
+
+Implemented and tested on branch `claude/pip-learns-to-fly`, **not merged or deployed**: it waits for the parent's 15 ChatGPT pictures (Flying Pip, flying rider, three skies, ten story pictures; prompts in docs/adventures/learning-to-fly/CHATGPT_PICTURES.md). A second story gate holds Pip at 68,500 XP (or opens when chapter 9 is finished) until the five-part story is read (1,932 words, 20 questions); its last right answer makes Pip fly at exactly 70,000. From then the rider hovers in every fight, and quest fights against 21 flying creatures are sky battles. Chapter 10 now opens only after Flying Pip and two of its pages fly. All unit tests pass except the missing-pictures check; the browser flow passes at three sizes. Artus (48,431 XP on 30 November, 00:07 Bali time) is likely to reach 68,500 around 9–10 December. [Release record](adventures/learning-to-fly/RELEASE.md).
+
 ## Chapter 8 live; chapters 9–10 repeat every learning word — 30 November 2026
 
 Deployed and verified. PR #275 (merge d698de8) releases chapter 8, Pip and the Wizard's Fall, with the parent's 10 ChatGPT pictures. The merge message carried a bot's [skip ci], so the Pages workflow was started by hand (run 46306571415, success); live check run 46306800003 matched all 26 checked files (index.html, campaign.js, voice manifest, new clip, 22 pictures) byte for byte. The free Kokoro run re-recorded every clip; only the new “become” meaning clip was kept.

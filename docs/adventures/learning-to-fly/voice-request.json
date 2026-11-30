@@ -1,0 +1,2896 @@
+{
+ "version": "pip-flies-voice-20261130-r1",
+ "campaign": "pip-flies",
+ "voice": "af_heart",
+ "output": "assets/adventures/pip-flies/voice",
+ "say": {},
+ "slow": [
+  "w:artus",
+  "w:no",
+  "w:a",
+  "w:an",
+  "w:she",
+  "w:your",
+  "w:than",
+  "w:puts",
+  "w:too",
+  "w:be",
+  "w:her",
+  "w:took",
+  "w:egg"
+ ],
+ "items": [
+  {
+   "id": "w:it",
+   "text": "it"
+  },
+  {
+   "id": "w:is",
+   "text": "is"
+  },
+  {
+   "id": "w:late",
+   "text": "late"
+  },
+  {
+   "id": "m:late",
+   "text": "Late means after the right time."
+  },
+  {
+   "id": "w:at",
+   "text": "at"
+  },
+  {
+   "id": "w:night",
+   "text": "night"
+  },
+  {
+   "id": "m:night",
+   "text": "Night is when it is dark and you sleep."
+  },
+  {
+   "id": "w:and",
+   "text": "and"
+  },
+  {
+   "id": "w:everyone",
+   "text": "everyone"
+  },
+  {
+   "id": "m:everyone",
+   "text": "Everyone means all the people."
+  },
+  {
+   "id": "w:in",
+   "text": "in"
+  },
+  {
+   "id": "w:bed",
+   "text": "bed"
+  },
+  {
+   "id": "m:bed",
+   "text": "A bed is where you sleep at night."
+  },
+  {
+   "id": "w:but",
+   "text": "but"
+  },
+  {
+   "id": "w:pip",
+   "text": "Pip"
+  },
+  {
+   "id": "m:pip",
+   "text": "Pip is the little orange dragon. He is Artus’s friend."
+  },
+  {
+   "id": "w:sits",
+   "text": "sits"
+  },
+  {
+   "id": "m:sits",
+   "text": "Sits means sit."
+  },
+  {
+   "id": "w:on",
+   "text": "on"
+  },
+  {
+   "id": "w:the",
+   "text": "the"
+  },
+  {
+   "id": "w:hill",
+   "text": "hill"
+  },
+  {
+   "id": "m:hill",
+   "text": "A hill is like a little mountain."
+  },
+  {
+   "id": "w:looks",
+   "text": "looks"
+  },
+  {
+   "id": "m:looks",
+   "text": "Looks means look. He looks out of the window."
+  },
+  {
+   "id": "w:up",
+   "text": "up"
+  },
+  {
+   "id": "m:up",
+   "text": "Up means to a higher place."
+  },
+  {
+   "id": "w:moon",
+   "text": "moon"
+  },
+  {
+   "id": "m:moon",
+   "text": "The moon is big and round, and it gives light in the night sky."
+  },
+  {
+   "id": "w:wind",
+   "text": "wind"
+  },
+  {
+   "id": "m:wind",
+   "text": "Wind is air that moves. You can feel it blow."
+  },
+  {
+   "id": "w:strong",
+   "text": "strong"
+  },
+  {
+   "id": "m:strong",
+   "text": "Strong means you can carry big, heavy things."
+  },
+  {
+   "id": "w:tonight",
+   "text": "tonight"
+  },
+  {
+   "id": "m:tonight",
+   "text": "Tonight means this night."
+  },
+  {
+   "id": "w:moves",
+   "text": "moves"
+  },
+  {
+   "id": "m:moves",
+   "text": "Moves means move. The wind moves the trees."
+  },
+  {
+   "id": "w:trees",
+   "text": "trees"
+  },
+  {
+   "id": "m:trees",
+   "text": "Trees are big plants with leaves."
+  },
+  {
+   "id": "w:sings",
+   "text": "sings"
+  },
+  {
+   "id": "m:sings",
+   "text": "Sings means sing. The bird sings a song."
+  },
+  {
+   "id": "w:grass",
+   "text": "grass"
+  },
+  {
+   "id": "m:grass",
+   "text": "Grass is green, and it grows on the ground."
+  },
+  {
+   "id": "w:artus",
+   "text": "Artus"
+  },
+  {
+   "id": "m:artus",
+   "text": "Artus is the boy in the story."
+  },
+  {
+   "id": "w:comes",
+   "text": "comes"
+  },
+  {
+   "id": "m:comes",
+   "text": "Comes means come. The owl comes in."
+  },
+  {
+   "id": "w:out",
+   "text": "out"
+  },
+  {
+   "id": "m:out",
+   "text": "Out means not in. They went outside."
+  },
+  {
+   "id": "w:of",
+   "text": "of"
+  },
+  {
+   "id": "w:house",
+   "text": "house"
+  },
+  {
+   "id": "m:house",
+   "text": "A house is a home. People live in a house."
+  },
+  {
+   "id": "w:his",
+   "text": "his"
+  },
+  {
+   "id": "w:warm",
+   "text": "warm"
+  },
+  {
+   "id": "m:warm",
+   "text": "Warm means a little hot. Nice, not cold."
+  },
+  {
+   "id": "w:coat",
+   "text": "coat"
+  },
+  {
+   "id": "m:coat",
+   "text": "A coat is warm clothes you wear over your other clothes."
+  },
+  {
+   "id": "w:why",
+   "text": "why"
+  },
+  {
+   "id": "m:why",
+   "text": "Why asks for a reason. Why are you sad?"
+  },
+  {
+   "id": "w:are",
+   "text": "are"
+  },
+  {
+   "id": "w:you",
+   "text": "you"
+  },
+  {
+   "id": "w:not",
+   "text": "not"
+  },
+  {
+   "id": "w:he",
+   "text": "he"
+  },
+  {
+   "id": "w:asks",
+   "text": "asks"
+  },
+  {
+   "id": "m:asks",
+   "text": "Asks means ask. He asks a question."
+  },
+  {
+   "id": "w:listen",
+   "text": "listen"
+  },
+  {
+   "id": "m:listen",
+   "text": "To listen means to hear something on purpose."
+  },
+  {
+   "id": "w:says",
+   "text": "says"
+  },
+  {
+   "id": "m:says",
+   "text": "Says means say. “Look!” says Artus."
+  },
+  {
+   "id": "w:can",
+   "text": "can"
+  },
+  {
+   "id": "w:hear",
+   "text": "hear"
+  },
+  {
+   "id": "m:hear",
+   "text": "To hear is to use your ears."
+  },
+  {
+   "id": "w:listens",
+   "text": "listens"
+  },
+  {
+   "id": "m:listens",
+   "text": "To listen is to try to hear something."
+  },
+  {
+   "id": "w:an",
+   "text": "an"
+  },
+  {
+   "id": "w:owl",
+   "text": "owl"
+  },
+  {
+   "id": "m:owl",
+   "text": "An owl is a bird with big eyes. Owls fly at night."
+  },
+  {
+   "id": "w:that",
+   "text": "that"
+  },
+  {
+   "id": "w:all",
+   "text": "all"
+  },
+  {
+   "id": "w:singing",
+   "text": "singing"
+  },
+  {
+   "id": "m:singing",
+   "text": "Singing means making a song with your voice."
+  },
+  {
+   "id": "w:old",
+   "text": "old"
+  },
+  {
+   "id": "m:old",
+   "text": "Old means not new. It is from long ago."
+  },
+  {
+   "id": "w:song",
+   "text": "song"
+  },
+  {
+   "id": "m:song",
+   "text": "A song is music with words that you sing."
+  },
+  {
+   "id": "w:i",
+   "text": "i"
+  },
+  {
+   "id": "w:don't",
+   "text": "don't"
+  },
+  {
+   "id": "m:dont",
+   "text": "Don’t means do not."
+  },
+  {
+   "id": "w:know",
+   "text": "know"
+  },
+  {
+   "id": "m:know",
+   "text": "To know is to have it in your head. I know the way."
+  },
+  {
+   "id": "w:where",
+   "text": "where"
+  },
+  {
+   "id": "m:where",
+   "text": "Where asks about a place. Where is the moon?"
+  },
+  {
+   "id": "w:heard",
+   "text": "heard"
+  },
+  {
+   "id": "m:heard",
+   "text": "Heard means hear, but in the past. You hear with your ears."
+  },
+  {
+   "id": "w:every",
+   "text": "every"
+  },
+  {
+   "id": "m:every",
+   "text": "Every means all of them, one by one."
+  },
+  {
+   "id": "w:word",
+   "text": "word"
+  },
+  {
+   "id": "m:word",
+   "text": "A word is a group of letters that means something. Cat is a word."
+  },
+  {
+   "id": "w:then",
+   "text": "then"
+  },
+  {
+   "id": "w:too",
+   "text": "too"
+  },
+  {
+   "id": "w:very",
+   "text": "very"
+  },
+  {
+   "id": "m:very",
+   "text": "Very means a lot. Very big is bigger than big."
+  },
+  {
+   "id": "w:quietly",
+   "text": "quietly"
+  },
+  {
+   "id": "m:quietly",
+   "text": "Quietly means with very little sound."
+  },
+  {
+   "id": "w:eyes",
+   "text": "eyes"
+  },
+  {
+   "id": "m:eyes",
+   "text": "Your eyes are what you see with."
+  },
+  {
+   "id": "w:shine",
+   "text": "shine"
+  },
+  {
+   "id": "m:shine",
+   "text": "To shine is to give a bright light."
+  },
+  {
+   "id": "w:gold",
+   "text": "gold"
+  },
+  {
+   "id": "m:gold",
+   "text": "Gold is a yellow, very bright metal. Crowns and coins can be gold."
+  },
+  {
+   "id": "w:light",
+   "text": "light"
+  },
+  {
+   "id": "m:light",
+   "text": "Light helps you see. The sun gives light."
+  },
+  {
+   "id": "w:back",
+   "text": "back"
+  },
+  {
+   "id": "m:back",
+   "text": "On his back means behind him, on his body."
+  },
+  {
+   "id": "w:wings",
+   "text": "wings"
+  },
+  {
+   "id": "m:wings",
+   "text": "Wings help a bird or a dragon fly."
+  },
+  {
+   "id": "w:has",
+   "text": "has"
+  },
+  {
+   "id": "m:has",
+   "text": "Has means have. She has a castle."
+  },
+  {
+   "id": "w:never",
+   "text": "never"
+  },
+  {
+   "id": "m:never",
+   "text": "Never means not at any time."
+  },
+  {
+   "id": "w:sing",
+   "text": "sing"
+  },
+  {
+   "id": "m:sing",
+   "text": "To sing is to make music with your voice."
+  },
+  {
+   "id": "w:like",
+   "text": "like"
+  },
+  {
+   "id": "m:like",
+   "text": "To like something means you think it is nice."
+  },
+  {
+   "id": "w:before",
+   "text": "before"
+  },
+  {
+   "id": "m:before",
+   "text": "Before means earlier, not after."
+  },
+  {
+   "id": "w:a",
+   "text": "a"
+  },
+  {
+   "id": "w:great",
+   "text": "great"
+  },
+  {
+   "id": "m:great",
+   "text": "Great means very big, or very good."
+  },
+  {
+   "id": "w:shadow",
+   "text": "shadow"
+  },
+  {
+   "id": "m:shadow",
+   "text": "A shadow is a dark shape. It comes when something is in front of the light."
+  },
+  {
+   "id": "w:over",
+   "text": "over"
+  },
+  {
+   "id": "m:over",
+   "text": "Over means across, from one side to the other."
+  },
+  {
+   "id": "w:dragon",
+   "text": "dragon"
+  },
+  {
+   "id": "m:dragon",
+   "text": "A big animal with wings. Some dragons can make fire."
+  },
+  {
+   "id": "w:big",
+   "text": "big"
+  },
+  {
+   "id": "m:big",
+   "text": "Big means large. Not small."
+  },
+  {
+   "id": "w:red",
+   "text": "red"
+  },
+  {
+   "id": "m:red",
+   "text": "Red is the colour of fire and of some apples."
+  },
+  {
+   "id": "w:she",
+   "text": "she"
+  },
+  {
+   "id": "w:bigger",
+   "text": "bigger"
+  },
+  {
+   "id": "m:bigger",
+   "text": "Bigger means more big."
+  },
+  {
+   "id": "w:than",
+   "text": "than"
+  },
+  {
+   "id": "m:than",
+   "text": "Than helps you say which is more. Five is more than four."
+  },
+  {
+   "id": "w:tree",
+   "text": "tree"
+  },
+  {
+   "id": "m:tree",
+   "text": "A tree is a big plant with a trunk and leaves."
+  },
+  {
+   "id": "w:anything",
+   "text": "anything"
+  },
+  {
+   "id": "m:anything",
+   "text": "Anything means any thing at all."
+  },
+  {
+   "id": "w:ever",
+   "text": "ever"
+  },
+  {
+   "id": "m:ever",
+   "text": "Ever means at any time. For ever means for all time."
+  },
+  {
+   "id": "w:seen",
+   "text": "seen"
+  },
+  {
+   "id": "m:seen",
+   "text": "Seen means see, in the past. I have seen the sea."
+  },
+  {
+   "id": "w:her",
+   "text": "her"
+  },
+  {
+   "id": "w:so",
+   "text": "so"
+  },
+  {
+   "id": "w:clouds",
+   "text": "clouds"
+  },
+  {
+   "id": "m:clouds",
+   "text": "Clouds are white or grey, high up in the sky."
+  },
+  {
+   "id": "w:move",
+   "text": "move"
+  },
+  {
+   "id": "m:move",
+   "text": "To move is to go from one place to another."
+  },
+  {
+   "id": "w:when",
+   "text": "when"
+  },
+  {
+   "id": "w:flies",
+   "text": "flies"
+  },
+  {
+   "id": "m:flies",
+   "text": "Flies means fly. The owl flies up into the sky."
+  },
+  {
+   "id": "w:once",
+   "text": "once"
+  },
+  {
+   "id": "m:once",
+   "text": "At once means all of it, very fast."
+  },
+  {
+   "id": "w:around",
+   "text": "around"
+  },
+  {
+   "id": "m:around",
+   "text": "Around means all the way round. They fly around the room."
+  },
+  {
+   "id": "w:away",
+   "text": "away"
+  },
+  {
+   "id": "m:away",
+   "text": "Away means to another place, not here. Go away!"
+  },
+  {
+   "id": "w:mountains",
+   "text": "mountains"
+  },
+  {
+   "id": "m:mountains",
+   "text": "Mountains are very, very big hills."
+  },
+  {
+   "id": "w:gone",
+   "text": "gone"
+  },
+  {
+   "id": "m:gone",
+   "text": "Gone means not here any more."
+  },
+  {
+   "id": "w:something",
+   "text": "something"
+  },
+  {
+   "id": "m:something",
+   "text": "Something means a thing."
+  },
+  {
+   "id": "w:falls",
+   "text": "falls"
+  },
+  {
+   "id": "m:falls",
+   "text": "Falls means fall. It goes down fast."
+  },
+  {
+   "id": "w:from",
+   "text": "from"
+  },
+  {
+   "id": "w:sky",
+   "text": "sky"
+  },
+  {
+   "id": "m:sky",
+   "text": "The sky is above you. The sun and stars are in the sky."
+  },
+  {
+   "id": "w:lands",
+   "text": "lands"
+  },
+  {
+   "id": "m:lands",
+   "text": "To land is to come down to the ground after flying or jumping."
+  },
+  {
+   "id": "w:next",
+   "text": "next"
+  },
+  {
+   "id": "m:next",
+   "text": "Next means the one after this. Next to means close by."
+  },
+  {
+   "id": "w:to",
+   "text": "to"
+  },
+  {
+   "id": "w:scale",
+   "text": "scale"
+  },
+  {
+   "id": "m:scale",
+   "text": "A scale is a small, hard piece on the skin of a dragon, a fish or a snake."
+  },
+  {
+   "id": "w:as",
+   "text": "as"
+  },
+  {
+   "id": "m:as",
+   "text": "As big as means just the same size as. A tomato as big as Pip!"
+  },
+  {
+   "id": "w:plate",
+   "text": "plate"
+  },
+  {
+   "id": "m:plate",
+   "text": "A plate is a flat round dish for food."
+  },
+  {
+   "id": "w:same",
+   "text": "same"
+  },
+  {
+   "id": "m:same",
+   "text": "Same means not different."
+  },
+  {
+   "id": "w:deep",
+   "text": "deep"
+  },
+  {
+   "id": "m:deep",
+   "text": "Deep means a long way in or a long way down."
+  },
+  {
+   "id": "w:pip's",
+   "text": "Pip's"
+  },
+  {
+   "id": "w:egg",
+   "text": "egg"
+  },
+  {
+   "id": "m:egg",
+   "text": "An egg is round and has a shell. Baby birds and baby dragons come out of eggs."
+  },
+  {
+   "id": "w:holds",
+   "text": "holds"
+  },
+  {
+   "id": "m:holds",
+   "text": "Holds means hold. He holds the rope and does not let go."
+  },
+  {
+   "id": "w:does",
+   "text": "does"
+  },
+  {
+   "id": "m:does",
+   "text": "Does is a form of do. What does it do?"
+  },
+  {
+   "id": "w:say",
+   "text": "say"
+  },
+  {
+   "id": "m:say",
+   "text": "To say is to tell something with words."
+  },
+  {
+   "id": "w:for",
+   "text": "for"
+  },
+  {
+   "id": "w:long",
+   "text": "long"
+  },
+  {
+   "id": "m:long",
+   "text": "Long means it takes a lot of time, or it goes far."
+  },
+  {
+   "id": "w:time",
+   "text": "time"
+  },
+  {
+   "id": "m:time",
+   "text": "Time is how long something takes."
+  },
+  {
+   "id": "w:last",
+   "text": "last"
+  },
+  {
+   "id": "m:last",
+   "text": "Last means after all the others. The end."
+  },
+  {
+   "id": "w:think",
+   "text": "think"
+  },
+  {
+   "id": "m:think",
+   "text": "To think is to use your mind."
+  },
+  {
+   "id": "w:came",
+   "text": "came"
+  },
+  {
+   "id": "m:came",
+   "text": "Came means come, but in the past."
+  },
+  {
+   "id": "w:me",
+   "text": "me"
+  },
+  {
+   "id": "w:calling",
+   "text": "calling"
+  },
+  {
+   "id": "m:calling",
+   "text": "Calling means asking someone to come to you."
+  },
+  {
+   "id": "w:we",
+   "text": "we"
+  },
+  {
+   "id": "w:will",
+   "text": "will"
+  },
+  {
+   "id": "w:follow",
+   "text": "follow"
+  },
+  {
+   "id": "m:follow",
+   "text": "To follow means to go after someone or something."
+  },
+  {
+   "id": "w:went",
+   "text": "went"
+  },
+  {
+   "id": "m:went",
+   "text": "Went means go, but in the past."
+  },
+  {
+   "id": "w:far",
+   "text": "far"
+  },
+  {
+   "id": "m:far",
+   "text": "Far means a long way away. The moon is far."
+  },
+  {
+   "id": "w:walk",
+   "text": "walk"
+  },
+  {
+   "id": "m:walk",
+   "text": "To walk is to go on your feet, not fast."
+  },
+  {
+   "id": "w:have",
+   "text": "have"
+  },
+  {
+   "id": "w:fly",
+   "text": "fly"
+  },
+  {
+   "id": "m:fly",
+   "text": "To fly is to move in the air, like a bird."
+  },
+  {
+   "id": "w:tries",
+   "text": "tries"
+  },
+  {
+   "id": "m:tries",
+   "text": "Tries means try. He tries to do it."
+  },
+  {
+   "id": "w:opens",
+   "text": "opens"
+  },
+  {
+   "id": "m:opens",
+   "text": "Opens means open. She opens the window."
+  },
+  {
+   "id": "w:runs",
+   "text": "runs"
+  },
+  {
+   "id": "m:runs",
+   "text": "Runs means run. The boat runs into a rock: it hits the rock."
+  },
+  {
+   "id": "w:down",
+   "text": "down"
+  },
+  {
+   "id": "m:down",
+   "text": "Down means to a lower place."
+  },
+  {
+   "id": "w:jumps",
+   "text": "jumps"
+  },
+  {
+   "id": "m:jumps",
+   "text": "Jumps means jump."
+  },
+  {
+   "id": "w:fast",
+   "text": "fast"
+  },
+  {
+   "id": "m:fast",
+   "text": "Fast means quick. Not slow."
+  },
+  {
+   "id": "w:moment",
+   "text": "moment"
+  },
+  {
+   "id": "m:moment",
+   "text": "A moment is a very short time."
+  },
+  {
+   "id": "w:feet",
+   "text": "feet"
+  },
+  {
+   "id": "m:feet",
+   "text": "Your feet are at the end of your legs. You stand on your feet."
+  },
+  {
+   "id": "w:come",
+   "text": "come"
+  },
+  {
+   "id": "m:come",
+   "text": "To come is to move to here."
+  },
+  {
+   "id": "w:off",
+   "text": "off"
+  },
+  {
+   "id": "w:ground",
+   "text": "ground"
+  },
+  {
+   "id": "m:ground",
+   "text": "The ground is what you stand on outside."
+  },
+  {
+   "id": "w:boom",
+   "text": "boom"
+  },
+  {
+   "id": "m:boom",
+   "text": "Boom is a big, loud sound, like a giant walking."
+  },
+  {
+   "id": "w:pile",
+   "text": "pile"
+  },
+  {
+   "id": "m:pile",
+   "text": "A pile is a lot of things on top of each other. A pile of leaves."
+  },
+  {
+   "id": "w:leaves",
+   "text": "leaves"
+  },
+  {
+   "id": "m:leaves",
+   "text": "Leaves are the green parts of a tree. One leaf, two leaves."
+  },
+  {
+   "id": "w:head",
+   "text": "head"
+  },
+  {
+   "id": "m:head",
+   "text": "Your head is the top part of you, with your eyes, nose and mouth."
+  },
+  {
+   "id": "w:mouth",
+   "text": "mouth"
+  },
+  {
+   "id": "m:mouth",
+   "text": "Your mouth is where you eat and talk."
+  },
+  {
+   "id": "w:sadly",
+   "text": "sadly"
+  },
+  {
+   "id": "m:sadly",
+   "text": "Sadly means in a sad way."
+  },
+  {
+   "id": "w:how",
+   "text": "how"
+  },
+  {
+   "id": "m:how",
+   "text": "How asks the way to do something. How can we get there?"
+  },
+  {
+   "id": "w:use",
+   "text": "use"
+  },
+  {
+   "id": "m:use",
+   "text": "To use something means to do a job with it."
+  },
+  {
+   "id": "w:them",
+   "text": "them"
+  },
+  {
+   "id": "w:find",
+   "text": "find"
+  },
+  {
+   "id": "m:find",
+   "text": "To find is to look and then see the thing you want."
+  },
+  {
+   "id": "w:someone",
+   "text": "someone"
+  },
+  {
+   "id": "m:someone",
+   "text": "Someone means a person."
+  },
+  {
+   "id": "w:who",
+   "text": "who"
+  },
+  {
+   "id": "m:who",
+   "text": "Who asks about a person. Who are you?"
+  },
+  {
+   "id": "w:tomorrow",
+   "text": "tomorrow"
+  },
+  {
+   "id": "m:tomorrow",
+   "text": "Tomorrow means the day after today."
+  },
+  {
+   "id": "w:awake",
+   "text": "awake"
+  },
+  {
+   "id": "m:awake",
+   "text": "Awake means not sleeping."
+  },
+  {
+   "id": "w:what",
+   "text": "what"
+  },
+  {
+   "id": "m:what",
+   "text": "What is a question word. What is that?"
+  },
+  {
+   "id": "w:him",
+   "text": "him"
+  },
+  {
+   "id": "w:do",
+   "text": "do"
+  },
+  {
+   "id": "q:fly-song-q1",
+   "text": "Why is Pip awake at night?"
+  },
+  {
+   "id": "q:fly-song-q2",
+   "text": "What does Artus hear when he listens?"
+  },
+  {
+   "id": "q:fly-song-q3",
+   "text": "Why does Pip think the big dragon came for him?"
+  },
+  {
+   "id": "q:fly-song-q4",
+   "text": "What does Pip do when he tries to fly?"
+  },
+  {
+   "id": "w:they",
+   "text": "they"
+  },
+  {
+   "id": "w:five",
+   "text": "five"
+  },
+  {
+   "id": "m:five",
+   "text": "Five is 5."
+  },
+  {
+   "id": "w:days",
+   "text": "days"
+  },
+  {
+   "id": "m:days",
+   "text": "Days means more than one day."
+  },
+  {
+   "id": "w:day",
+   "text": "day"
+  },
+  {
+   "id": "m:day",
+   "text": "The time when the sun is up."
+  },
+  {
+   "id": "w:get",
+   "text": "get"
+  },
+  {
+   "id": "m:get",
+   "text": "To get means to go and take something."
+  },
+  {
+   "id": "w:gets",
+   "text": "gets"
+  },
+  {
+   "id": "m:gets",
+   "text": "Gets means get. He gets the rope."
+  },
+  {
+   "id": "w:colder",
+   "text": "colder"
+  },
+  {
+   "id": "m:colder",
+   "text": "Colder means more cold."
+  },
+  {
+   "id": "w:sleeps",
+   "text": "sleeps"
+  },
+  {
+   "id": "m:sleeps",
+   "text": "Sleeps means sleep. Pip sleeps in the pocket."
+  },
+  {
+   "id": "w:keeps",
+   "text": "keeps"
+  },
+  {
+   "id": "m:keeps",
+   "text": "Keeps means keep. She keeps the ship safe."
+  },
+  {
+   "id": "w:with",
+   "text": "with"
+  },
+  {
+   "id": "w:fire",
+   "text": "fire"
+  },
+  {
+   "id": "m:fire",
+   "text": "Hot, bright flames. A fire keeps you warm."
+  },
+  {
+   "id": "w:fifth",
+   "text": "fifth"
+  },
+  {
+   "id": "m:fifth",
+   "text": "Fifth means number five in a row: first, second, third, fourth, fifth."
+  },
+  {
+   "id": "w:see",
+   "text": "see"
+  },
+  {
+   "id": "m:see",
+   "text": "To see is to use your eyes."
+  },
+  {
+   "id": "w:tallest",
+   "text": "tallest"
+  },
+  {
+   "id": "m:tallest",
+   "text": "Tallest means more tall than all the others."
+  },
+  {
+   "id": "w:mountain",
+   "text": "mountain"
+  },
+  {
+   "id": "m:mountain",
+   "text": "A very, very big hill. It is high and has rocks."
+  },
+  {
+   "id": "w:world",
+   "text": "world"
+  },
+  {
+   "id": "m:world",
+   "text": "The world is all the land and all the oceans, everywhere."
+  },
+  {
+   "id": "w:its",
+   "text": "its"
+  },
+  {
+   "id": "m:its",
+   "text": "Its means it has it. The fox has a red tail: its tail is red."
+  },
+  {
+   "id": "w:top",
+   "text": "top"
+  },
+  {
+   "id": "m:top",
+   "text": "The top is the highest part."
+  },
+  {
+   "id": "w:high",
+   "text": "high"
+  },
+  {
+   "id": "m:high",
+   "text": "High means a long way up."
+  },
+  {
+   "id": "w:goes",
+   "text": "goes"
+  },
+  {
+   "id": "m:goes",
+   "text": "Goes means go. The boat goes down the river."
+  },
+  {
+   "id": "w:into",
+   "text": "into"
+  },
+  {
+   "id": "m:into",
+   "text": "Into means going inside."
+  },
+  {
+   "id": "w:there",
+   "text": "there"
+  },
+  {
+   "id": "w:feel",
+   "text": "feel"
+  },
+  {
+   "id": "m:feel",
+   "text": "To feel is to know something with your body or your heart. I feel cold. I feel happy."
+  },
+  {
+   "id": "w:path",
+   "text": "path"
+  },
+  {
+   "id": "m:path",
+   "text": "A path is a small way to walk on."
+  },
+  {
+   "id": "w:thin",
+   "text": "thin"
+  },
+  {
+   "id": "m:thin",
+   "text": "Thin means not fat. A thin stick."
+  },
+  {
+   "id": "w:snow",
+   "text": "snow"
+  },
+  {
+   "id": "m:snow",
+   "text": "Snow is soft and white and very cold. It comes down from the sky in winter."
+  },
+  {
+   "id": "w:rock",
+   "text": "rock"
+  },
+  {
+   "id": "m:rock",
+   "text": "A rock is a big, hard stone."
+  },
+  {
+   "id": "w:cold",
+   "text": "cold"
+  },
+  {
+   "id": "m:cold",
+   "text": "Not warm. Ice and snow are cold."
+  },
+  {
+   "id": "w:soon",
+   "text": "soon"
+  },
+  {
+   "id": "m:soon",
+   "text": "Soon means after a short time."
+  },
+  {
+   "id": "w:tired",
+   "text": "tired"
+  },
+  {
+   "id": "m:tired",
+   "text": "Tired means you want to rest or sleep."
+  },
+  {
+   "id": "w:puts",
+   "text": "puts"
+  },
+  {
+   "id": "m:puts",
+   "text": "Puts means put. He puts the map in his bag."
+  },
+  {
+   "id": "w:climbs",
+   "text": "climbs"
+  },
+  {
+   "id": "m:climbs",
+   "text": "To climb is to go up, with your hands and feet."
+  },
+  {
+   "id": "w:rocks",
+   "text": "rocks"
+  },
+  {
+   "id": "m:rocks",
+   "text": "Rocks are big, hard stones."
+  },
+  {
+   "id": "w:stop",
+   "text": "stop"
+  },
+  {
+   "id": "m:stop",
+   "text": "To stop is to not go on."
+  },
+  {
+   "id": "w:go",
+   "text": "go"
+  },
+  {
+   "id": "w:birds",
+   "text": "birds"
+  },
+  {
+   "id": "m:birds",
+   "text": "Birds are animals with wings and feathers."
+  },
+  {
+   "id": "w:green",
+   "text": "green"
+  },
+  {
+   "id": "m:green",
+   "text": "Green is the colour of grass and leaves."
+  },
+  {
+   "id": "w:stops",
+   "text": "stops"
+  },
+  {
+   "id": "m:stops",
+   "text": "Stops means stop. It does not go on."
+  },
+  {
+   "id": "w:hole",
+   "text": "hole"
+  },
+  {
+   "id": "m:hole",
+   "text": "A hole is an open place in something, where water can come in."
+  },
+  {
+   "id": "w:below",
+   "text": "below"
+  },
+  {
+   "id": "m:below",
+   "text": "Below means under, lower down. The stones are below the water."
+  },
+  {
+   "id": "w:only",
+   "text": "only"
+  },
+  {
+   "id": "m:only",
+   "text": "Only means just this one, no more."
+  },
+  {
+   "id": "w:ice",
+   "text": "ice"
+  },
+  {
+   "id": "m:ice",
+   "text": "Ice is water that is so cold it is hard."
+  },
+  {
+   "id": "w:bridge",
+   "text": "bridge"
+  },
+  {
+   "id": "m:bridge",
+   "text": "A bridge goes over water, so you can get to the other side."
+  },
+  {
+   "id": "w:carry",
+   "text": "carry"
+  },
+  {
+   "id": "m:carry",
+   "text": "To carry is to hold something and take it with you."
+  },
+  {
+   "id": "w:try",
+   "text": "try"
+  },
+  {
+   "id": "m:try",
+   "text": "To try means to do your best."
+  },
+  {
+   "id": "w:one",
+   "text": "one"
+  },
+  {
+   "id": "w:foot",
+   "text": "foot"
+  },
+  {
+   "id": "m:foot",
+   "text": "A foot is at the end of your leg. You stand on your feet."
+  },
+  {
+   "id": "w:another",
+   "text": "another"
+  },
+  {
+   "id": "m:another",
+   "text": "Another means one more."
+  },
+  {
+   "id": "w:makes",
+   "text": "makes"
+  },
+  {
+   "id": "m:makes",
+   "text": "Makes means make. The beaver makes a boat."
+  },
+  {
+   "id": "w:little",
+   "text": "little"
+  },
+  {
+   "id": "m:little",
+   "text": "Little means small."
+  },
+  {
+   "id": "w:sound",
+   "text": "sound"
+  },
+  {
+   "id": "m:sound",
+   "text": "A sound is something you hear."
+  },
+  {
+   "id": "w:crack",
+   "text": "crack"
+  },
+  {
+   "id": "m:crack",
+   "text": "A crack is a little line where something breaks. Crack! goes the egg."
+  },
+  {
+   "id": "w:slowly",
+   "text": "slowly"
+  },
+  {
+   "id": "m:slowly",
+   "text": "Slowly means not fast."
+  },
+  {
+   "id": "w:step",
+   "text": "step"
+  },
+  {
+   "id": "m:step",
+   "text": "A step is one move of your foot when you walk."
+  },
+  {
+   "id": "w:by",
+   "text": "by"
+  },
+  {
+   "id": "w:breaks",
+   "text": "breaks"
+  },
+  {
+   "id": "m:breaks",
+   "text": "Breaks means break. The rope breaks: now it is in two pieces."
+  },
+  {
+   "id": "w:behind",
+   "text": "behind"
+  },
+  {
+   "id": "m:behind",
+   "text": "Behind means at the back. Pip hides behind the door."
+  },
+  {
+   "id": "w:can't",
+   "text": "can't"
+  },
+  {
+   "id": "m:cant",
+   "text": "Can’t means can not."
+  },
+  {
+   "id": "w:now",
+   "text": "now"
+  },
+  {
+   "id": "w:blue",
+   "text": "blue"
+  },
+  {
+   "id": "m:blue",
+   "text": "Blue is the colour of the sky on a sunny day."
+  },
+  {
+   "id": "w:here",
+   "text": "here"
+  },
+  {
+   "id": "m:here",
+   "text": "Here means in this place."
+  },
+  {
+   "id": "w:under",
+   "text": "under"
+  },
+  {
+   "id": "m:under",
+   "text": "Under means below."
+  },
+  {
+   "id": "w:white",
+   "text": "white"
+  },
+  {
+   "id": "m:white",
+   "text": "White is the colour of snow and clouds."
+  },
+  {
+   "id": "w:sea",
+   "text": "sea"
+  },
+  {
+   "id": "m:sea",
+   "text": "The sea is a lot of salty water, as far as you can see."
+  },
+  {
+   "id": "w:huge",
+   "text": "huge"
+  },
+  {
+   "id": "m:huge",
+   "text": "Huge means very, very big."
+  },
+  {
+   "id": "w:gate",
+   "text": "gate"
+  },
+  {
+   "id": "m:gate",
+   "text": "A gate is a big door in a wall."
+  },
+  {
+   "id": "w:stone",
+   "text": "stone"
+  },
+  {
+   "id": "m:stone",
+   "text": "A stone is a little rock."
+  },
+  {
+   "id": "w:each",
+   "text": "each"
+  },
+  {
+   "id": "m:each",
+   "text": "Each means every one. They looked at each other."
+  },
+  {
+   "id": "w:side",
+   "text": "side"
+  },
+  {
+   "id": "m:side",
+   "text": "A side is the left or the right of something."
+  },
+  {
+   "id": "w:words",
+   "text": "words"
+  },
+  {
+   "id": "m:words",
+   "text": "Words are groups of letters that mean something."
+  },
+  {
+   "id": "w:small",
+   "text": "small"
+  },
+  {
+   "id": "m:small",
+   "text": "Small means little. Not big."
+  },
+  {
+   "id": "w:some",
+   "text": "some"
+  },
+  {
+   "id": "m:some",
+   "text": "Some means a few, or a little."
+  },
+  {
+   "id": "w:letters",
+   "text": "letters"
+  },
+  {
+   "id": "m:letters",
+   "text": "Letters make words: a, b, c. A letter is also a note you send."
+  },
+  {
+   "id": "w:broken",
+   "text": "broken"
+  },
+  {
+   "id": "m:broken",
+   "text": "Broken means in pieces. It does not work now."
+  },
+  {
+   "id": "w:read",
+   "text": "read"
+  },
+  {
+   "id": "m:read",
+   "text": "To read is to look at words and know what they say."
+  },
+  {
+   "id": "w:reads",
+   "text": "reads"
+  },
+  {
+   "id": "m:reads",
+   "text": "Reads means read. He reads a book."
+  },
+  {
+   "id": "w:two",
+   "text": "two"
+  },
+  {
+   "id": "m:two",
+   "text": "Two is the number after one."
+  },
+  {
+   "id": "w:trust",
+   "text": "trust"
+  },
+  {
+   "id": "m:trust",
+   "text": "To trust someone is to know that they will help you and not let you down."
+  },
+  {
+   "id": "w:other",
+   "text": "other"
+  },
+  {
+   "id": "m:other",
+   "text": "Other means a different one, not this one."
+  },
+  {
+   "id": "w:happens",
+   "text": "happens"
+  },
+  {
+   "id": "m:happens",
+   "text": "To happen is to take place. What happens next?"
+  },
+  {
+   "id": "w:just",
+   "text": "just"
+  },
+  {
+   "id": "m:just",
+   "text": "Just means only."
+  },
+  {
+   "id": "w:after",
+   "text": "after"
+  },
+  {
+   "id": "m:after",
+   "text": "After means later. First this, and after that, the next thing."
+  },
+  {
+   "id": "w:open",
+   "text": "open"
+  },
+  {
+   "id": "m:open",
+   "text": "To open is to make a way in. Open the door!"
+  },
+  {
+   "id": "q:fly-road-q1",
+   "text": "Why is Artus warm at night on the long walk?"
+  },
+  {
+   "id": "q:fly-road-q2",
+   "text": "How does Pip carry Artus up the mountain?"
+  },
+  {
+   "id": "q:fly-road-q3",
+   "text": "What happens just after they go over the ice bridge?"
+  },
+  {
+   "id": "q:fly-road-q4",
+   "text": "Why does the gate open?"
+  },
+  {
+   "id": "w:land",
+   "text": "land"
+  },
+  {
+   "id": "m:land",
+   "text": "Land is the ground, not the water."
+  },
+  {
+   "id": "w:no",
+   "text": "no"
+  },
+  {
+   "id": "w:dragons",
+   "text": "dragons"
+  },
+  {
+   "id": "m:dragons",
+   "text": "Dragons are big animals with wings. Some dragons can make fire."
+  },
+  {
+   "id": "w:everywhere",
+   "text": "everywhere"
+  },
+  {
+   "id": "m:everywhere",
+   "text": "Everywhere means in all places."
+  },
+  {
+   "id": "w:sleep",
+   "text": "sleep"
+  },
+  {
+   "id": "m:sleep",
+   "text": "To sleep is to close your eyes and rest at night."
+  },
+  {
+   "id": "w:sun",
+   "text": "sun"
+  },
+  {
+   "id": "m:sun",
+   "text": "The sun is the big bright light in the sky in the day."
+  },
+  {
+   "id": "w:lake",
+   "text": "lake"
+  },
+  {
+   "id": "m:lake",
+   "text": "A lake is a lot of still water with land all around it."
+  },
+  {
+   "id": "w:play",
+   "text": "play"
+  },
+  {
+   "id": "m:play",
+   "text": "To play means to have fun."
+  },
+  {
+   "id": "w:if",
+   "text": "if"
+  },
+  {
+   "id": "m:if",
+   "text": "If tells you what will happen when something else happens."
+  },
+  {
+   "id": "w:round",
+   "text": "round"
+  },
+  {
+   "id": "m:round",
+   "text": "Round is the shape of a ball or a coin. Round and round means in a circle."
+  },
+  {
+   "id": "w:nests",
+   "text": "nests"
+  },
+  {
+   "id": "m:nests",
+   "text": "A nest is a home that birds or dragons make for their eggs."
+  },
+  {
+   "id": "w:nest",
+   "text": "nest"
+  },
+  {
+   "id": "m:nest",
+   "text": "A nest is a bird’s home. Birds make nests with sticks."
+  },
+  {
+   "id": "w:eggs",
+   "text": "eggs"
+  },
+  {
+   "id": "m:eggs",
+   "text": "Eggs are round and have a shell. Baby birds and baby dragons come out of eggs."
+  },
+  {
+   "id": "w:look",
+   "text": "look"
+  },
+  {
+   "id": "m:look",
+   "text": "To look is to use your eyes."
+  },
+  {
+   "id": "w:quiet",
+   "text": "quiet"
+  },
+  {
+   "id": "m:quiet",
+   "text": "Quiet means with very little sound."
+  },
+  {
+   "id": "w:kind",
+   "text": "kind"
+  },
+  {
+   "id": "m:kind",
+   "text": "Kind means good to others. You help them."
+  },
+  {
+   "id": "w:walks",
+   "text": "walks"
+  },
+  {
+   "id": "m:walks",
+   "text": "Walks means walk."
+  },
+  {
+   "id": "w:near",
+   "text": "near"
+  },
+  {
+   "id": "m:near",
+   "text": "Near means close, not far."
+  },
+  {
+   "id": "w:am",
+   "text": "am"
+  },
+  {
+   "id": "w:rubi",
+   "text": "Rubi"
+  },
+  {
+   "id": "w:voice",
+   "text": "voice"
+  },
+  {
+   "id": "m:voice",
+   "text": "Your voice is the sound you make when you talk."
+  },
+  {
+   "id": "w:thunder",
+   "text": "thunder"
+  },
+  {
+   "id": "m:thunder",
+   "text": "The big BOOM you hear in a storm."
+  },
+  {
+   "id": "w:queen",
+   "text": "queen"
+  },
+  {
+   "id": "m:queen",
+   "text": "A queen is a woman who rules a land. She has a crown."
+  },
+  {
+   "id": "w:my",
+   "text": "my"
+  },
+  {
+   "id": "w:son",
+   "text": "son"
+  },
+  {
+   "id": "m:son",
+   "text": "A son is a boy child of a mother and father."
+  },
+  {
+   "id": "w:tells",
+   "text": "tells"
+  },
+  {
+   "id": "m:tells",
+   "text": "Tells means tell. She tells them a story."
+  },
+  {
+   "id": "w:story",
+   "text": "story"
+  },
+  {
+   "id": "m:story",
+   "text": "A story tells you about things that happen. You can read a story in a book."
+  },
+  {
+   "id": "w:ago",
+   "text": "ago"
+  },
+  {
+   "id": "m:ago",
+   "text": "Ago means before now. A long time ago."
+  },
+  {
+   "id": "w:was",
+   "text": "was"
+  },
+  {
+   "id": "w:bad",
+   "text": "bad"
+  },
+  {
+   "id": "m:bad",
+   "text": "Bad means not good."
+  },
+  {
+   "id": "w:storm",
+   "text": "storm"
+  },
+  {
+   "id": "m:storm",
+   "text": "A storm is a lot of wind and rain, and sometimes thunder."
+  },
+  {
+   "id": "w:worst",
+   "text": "worst"
+  },
+  {
+   "id": "m:worst",
+   "text": "Worst means more bad than all the others."
+  },
+  {
+   "id": "w:hundred",
+   "text": "hundred"
+  },
+  {
+   "id": "m:hundred",
+   "text": "A hundred is ten tens. 100."
+  },
+  {
+   "id": "w:years",
+   "text": "years"
+  },
+  {
+   "id": "m:years",
+   "text": "A year is a long time: 365 days. A hundred years is a very long time."
+  },
+  {
+   "id": "w:took",
+   "text": "took"
+  },
+  {
+   "id": "m:took",
+   "text": "Took means take, but in the past."
+  },
+  {
+   "id": "w:looked",
+   "text": "looked"
+  },
+  {
+   "id": "m:looked",
+   "text": "Looked means look, but in the past. Here: her face showed how she felt."
+  },
+  {
+   "id": "w:forest",
+   "text": "forest"
+  },
+  {
+   "id": "m:forest",
+   "text": "A forest is a place with lots and lots of trees."
+  },
+  {
+   "id": "w:river",
+   "text": "river"
+  },
+  {
+   "id": "m:river",
+   "text": "A river is a long, long line of water that goes to the ocean."
+  },
+  {
+   "id": "w:year",
+   "text": "year"
+  },
+  {
+   "id": "m:year",
+   "text": "A year is a long time: twelve months."
+  },
+  {
+   "id": "w:found",
+   "text": "found"
+  },
+  {
+   "id": "m:found",
+   "text": "Found means find, but in the past."
+  },
+  {
+   "id": "w:kept",
+   "text": "kept"
+  },
+  {
+   "id": "m:kept",
+   "text": "Kept means keep, in the past. He kept Jet warm."
+  },
+  {
+   "id": "w:safe",
+   "text": "safe"
+  },
+  {
+   "id": "m:safe",
+   "text": "Safe means nothing bad can happen to you."
+  },
+  {
+   "id": "w:party",
+   "text": "party"
+  },
+  {
+   "id": "m:party",
+   "text": "A party is a happy time with friends, food and games."
+  },
+  {
+   "id": "w:make",
+   "text": "make"
+  },
+  {
+   "id": "m:make",
+   "text": "To make is to put things together, so there is a new thing."
+  },
+  {
+   "id": "w:knows",
+   "text": "knows"
+  },
+  {
+   "id": "m:knows",
+   "text": "Knows means know. Grandma knows about the moon."
+  },
+  {
+   "id": "w:later",
+   "text": "later"
+  },
+  {
+   "id": "m:later",
+   "text": "Later means after now, at another time."
+  },
+  {
+   "id": "w:this",
+   "text": "this"
+  },
+  {
+   "id": "w:your",
+   "text": "your"
+  },
+  {
+   "id": "w:home",
+   "text": "home"
+  },
+  {
+   "id": "m:home",
+   "text": "Home is the place where you live."
+  },
+  {
+   "id": "w:family",
+   "text": "family"
+  },
+  {
+   "id": "m:family",
+   "text": "Your family is your mum, dad, brothers, sisters, grandma and more."
+  },
+  {
+   "id": "w:stay",
+   "text": "stay"
+  },
+  {
+   "id": "m:stay",
+   "text": "To stay means to not go away."
+  },
+  {
+   "id": "w:us",
+   "text": "us"
+  },
+  {
+   "id": "m:us",
+   "text": "Us means me and you, or me and my friends."
+  },
+  {
+   "id": "w:beautiful",
+   "text": "beautiful"
+  },
+  {
+   "id": "m:beautiful",
+   "text": "Beautiful means very, very nice to look at."
+  },
+  {
+   "id": "w:happy",
+   "text": "happy"
+  },
+  {
+   "id": "m:happy",
+   "text": "Happy means you feel good and glad."
+  },
+  {
+   "id": "w:first",
+   "text": "first"
+  },
+  {
+   "id": "m:first",
+   "text": "First means before all the others. Number one."
+  },
+  {
+   "id": "w:want",
+   "text": "want"
+  },
+  {
+   "id": "m:want",
+   "text": "To want something means you would like to have it."
+  },
+  {
+   "id": "w:be",
+   "text": "be"
+  },
+  {
+   "id": "w:cries",
+   "text": "cries"
+  },
+  {
+   "id": "m:cries",
+   "text": "Cries means cry. Tears come out of her eyes."
+  },
+  {
+   "id": "w:smiles",
+   "text": "smiles"
+  },
+  {
+   "id": "m:smiles",
+   "text": "Smiles means smile. He makes a happy face."
+  },
+  {
+   "id": "w:must",
+   "text": "must"
+  },
+  {
+   "id": "m:must",
+   "text": "Must means you have to."
+  },
+  {
+   "id": "w:learn",
+   "text": "learn"
+  },
+  {
+   "id": "m:learn",
+   "text": "To learn is to find out how to do something new."
+  },
+  {
+   "id": "w:morning",
+   "text": "morning"
+  },
+  {
+   "id": "m:morning",
+   "text": "Morning is the start of the day."
+  },
+  {
+   "id": "w:jump",
+   "text": "jump"
+  },
+  {
+   "id": "m:jump",
+   "text": "To jump is to go up into the air with your legs."
+  },
+  {
+   "id": "w:life",
+   "text": "life"
+  },
+  {
+   "id": "m:life",
+   "text": "Life is all the time you are alive."
+  },
+  {
+   "id": "w:did",
+   "text": "did"
+  },
+  {
+   "id": "q:fly-queen-q1",
+   "text": "Why is it so quiet when Pip comes in?"
+  },
+  {
+   "id": "q:fly-queen-q2",
+   "text": "Who is Rubi?"
+  },
+  {
+   "id": "q:fly-queen-q3",
+   "text": "How did Pip’s egg get to the forest?"
+  },
+  {
+   "id": "q:fly-queen-q4",
+   "text": "Why does Pip not stay with the dragons?"
+  },
+  {
+   "id": "w:edge",
+   "text": "edge"
+  },
+  {
+   "id": "m:edge",
+   "text": "The edge is the very end of something, where it stops. Do not stand on the edge."
+  },
+  {
+   "id": "w:fall",
+   "text": "fall"
+  },
+  {
+   "id": "m:fall",
+   "text": "To fall is to go down fast, by mistake."
+  },
+  {
+   "id": "w:again",
+   "text": "again"
+  },
+  {
+   "id": "m:again",
+   "text": "Again means one more time."
+  },
+  {
+   "id": "w:remember",
+   "text": "remember"
+  },
+  {
+   "id": "m:remember",
+   "text": "To remember is to think of something from before."
+  },
+  {
+   "id": "w:could",
+   "text": "could"
+  },
+  {
+   "id": "m:could",
+   "text": "Could not means he was not able to."
+  },
+  {
+   "id": "w:were",
+   "text": "were"
+  },
+  {
+   "id": "w:hard",
+   "text": "hard"
+  },
+  {
+   "id": "m:hard",
+   "text": "Hard means not easy. It can also mean not soft."
+  },
+  {
+   "id": "w:learned",
+   "text": "learned"
+  },
+  {
+   "id": "m:learned",
+   "text": "Learned means learn, in the past. He learned new words."
+  },
+  {
+   "id": "w:piece",
+   "text": "piece"
+  },
+  {
+   "id": "m:piece",
+   "text": "A piece is a small part of something."
+  },
+  {
+   "id": "w:whole",
+   "text": "whole"
+  },
+  {
+   "id": "m:whole",
+   "text": "Whole means all of it. The whole cake."
+  },
+  {
+   "id": "w:flying",
+   "text": "flying"
+  },
+  {
+   "id": "m:flying",
+   "text": "Flying means going through the air, like a bird."
+  },
+  {
+   "id": "w:maybe",
+   "text": "maybe"
+  },
+  {
+   "id": "m:maybe",
+   "text": "Maybe means it could happen."
+  },
+  {
+   "id": "w:takes",
+   "text": "takes"
+  },
+  {
+   "id": "m:takes",
+   "text": "Takes means take."
+  },
+  {
+   "id": "w:highest",
+   "text": "highest"
+  },
+  {
+   "id": "m:highest",
+   "text": "Highest means more high than all the others."
+  },
+  {
+   "id": "w:nothing",
+   "text": "nothing"
+  },
+  {
+   "id": "m:nothing",
+   "text": "Nothing means not one thing."
+  },
+  {
+   "id": "w:enough",
+   "text": "enough"
+  },
+  {
+   "id": "m:enough",
+   "text": "Enough means as much as you need."
+  },
+  {
+   "id": "w:fight",
+   "text": "fight"
+  },
+  {
+   "id": "m:fight",
+   "text": "A fight is when you try to win against someone."
+  },
+  {
+   "id": "w:let",
+   "text": "let"
+  },
+  {
+   "id": "m:let",
+   "text": "Let me help means please can I help."
+  },
+  {
+   "id": "w:hold",
+   "text": "hold"
+  },
+  {
+   "id": "m:hold",
+   "text": "To hold is to have something in your hands."
+  },
+  {
+   "id": "w:even",
+   "text": "even"
+  },
+  {
+   "id": "m:even",
+   "text": "Even shows a surprise. Even sharks are afraid of Gus!"
+  },
+  {
+   "id": "w:faster",
+   "text": "faster"
+  },
+  {
+   "id": "m:faster",
+   "text": "Faster means more fast."
+  },
+  {
+   "id": "w:fighting",
+   "text": "fighting"
+  },
+  {
+   "id": "m:fighting",
+   "text": "Fighting means trying to win against something."
+  },
+  {
+   "id": "w:stronger",
+   "text": "stronger"
+  },
+  {
+   "id": "m:stronger",
+   "text": "Stronger means more strong."
+  },
+  {
+   "id": "w:closes",
+   "text": "closes"
+  },
+  {
+   "id": "m:closes",
+   "text": "To close is to shut. He closes his eyes."
+  },
+  {
+   "id": "w:catches",
+   "text": "catches"
+  },
+  {
+   "id": "m:catches",
+   "text": "To catch is to take something that is moving or falling."
+  },
+  {
+   "id": "w:carries",
+   "text": "carries"
+  },
+  {
+   "id": "m:carries",
+   "text": "To carry is to hold something and take it with you."
+  },
+  {
+   "id": "w:young",
+   "text": "young"
+  },
+  {
+   "id": "m:young",
+   "text": "Young means not old."
+  },
+  {
+   "id": "w:called",
+   "text": "called"
+  },
+  {
+   "id": "m:called",
+   "text": "Called means call, but in the past. He shouted a name."
+  },
+  {
+   "id": "w:flint",
+   "text": "Flint"
+  },
+  {
+   "id": "w:laughs",
+   "text": "laughs"
+  },
+  {
+   "id": "m:laughs",
+   "text": "Laughs means laugh. Ha, ha!"
+  },
+  {
+   "id": "w:laughing",
+   "text": "laughing"
+  },
+  {
+   "id": "m:laughing",
+   "text": "Laughing means saying “ha, ha!” because something is funny."
+  },
+  {
+   "id": "w:broke",
+   "text": "broke"
+  },
+  {
+   "id": "m:broke",
+   "text": "Broke means went into pieces. The chain broke."
+  },
+  {
+   "id": "w:dark",
+   "text": "dark"
+  },
+  {
+   "id": "m:dark",
+   "text": "Dark means there is no light."
+  },
+  {
+   "id": "w:or",
+   "text": "or"
+  },
+  {
+   "id": "m:or",
+   "text": "Or means one thing, or the other thing."
+  },
+  {
+   "id": "w:wait",
+   "text": "wait"
+  },
+  {
+   "id": "m:wait",
+   "text": "To wait is to stay here until something happens."
+  },
+  {
+   "id": "w:through",
+   "text": "through"
+  },
+  {
+   "id": "m:through",
+   "text": "Through means in one side and out the other side."
+  },
+  {
+   "id": "w:artus's",
+   "text": "Artus's"
+  },
+  {
+   "id": "w:ears",
+   "text": "ears"
+  },
+  {
+   "id": "m:ears",
+   "text": "Ears are on your head. You hear with your ears."
+  },
+  {
+   "id": "w:close",
+   "text": "close"
+  },
+  {
+   "id": "m:close",
+   "text": "Close means near. Walk close to me."
+  },
+  {
+   "id": "w:help",
+   "text": "help"
+  },
+  {
+   "id": "m:help",
+   "text": "Help! means: please come and help me!"
+  },
+  {
+   "id": "w:second",
+   "text": "second"
+  },
+  {
+   "id": "m:second",
+   "text": "Second means number two. First, second. A second is also a very short time."
+  },
+  {
+   "id": "q:fly-test-q1",
+   "text": "How does Artus help Pip when Pip can’t sleep?"
+  },
+  {
+   "id": "q:fly-test-q2",
+   "text": "What does Rubi say is not enough?"
+  },
+  {
+   "id": "q:fly-test-q3",
+   "text": "Why do they fall the first time?"
+  },
+  {
+   "id": "q:fly-test-q4",
+   "text": "What does Pip do the second time?"
+  },
+  {
+   "id": "w:shouts",
+   "text": "shouts"
+  },
+  {
+   "id": "m:shouts",
+   "text": "Shouts means shout. He says it very, very loud."
+  },
+  {
+   "id": "w:really",
+   "text": "really"
+  },
+  {
+   "id": "m:really",
+   "text": "Really means very, or truly."
+  },
+  {
+   "id": "w:much",
+   "text": "much"
+  },
+  {
+   "id": "m:much",
+   "text": "Much means a lot."
+  },
+  {
+   "id": "w:lights",
+   "text": "lights"
+  },
+  {
+   "id": "m:lights",
+   "text": "Lights are things that shine and help you see."
+  },
+  {
+   "id": "w:rang",
+   "text": "rang"
+  },
+  {
+   "id": "m:rang",
+   "text": "Rang means ring, in the past. He rang the bell."
+  },
+  {
+   "id": "w:bells",
+   "text": "bells"
+  },
+  {
+   "id": "m:bells",
+   "text": "Bells are things that go ding, ding."
+  },
+  {
+   "id": "w:stars",
+   "text": "stars"
+  },
+  {
+   "id": "m:stars",
+   "text": "Stars are small bright lights in the night sky."
+  },
+  {
+   "id": "w:black",
+   "text": "black"
+  },
+  {
+   "id": "m:black",
+   "text": "Black is the colour of the night sky."
+  },
+  {
+   "id": "w:tall",
+   "text": "tall"
+  },
+  {
+   "id": "m:tall",
+   "text": "Tall means very high, like a big tree."
+  },
+  {
+   "id": "w:wizard's",
+   "text": "wizard's"
+  },
+  {
+   "id": "m:wizard",
+   "text": "A wizard is a person who can do magic."
+  },
+  {
+   "id": "w:tower",
+   "text": "tower"
+  },
+  {
+   "id": "m:tower",
+   "text": "A tower is a very tall, thin building."
+  },
+  {
+   "id": "w:walked",
+   "text": "walked"
+  },
+  {
+   "id": "m:walked",
+   "text": "Walked means walk, in the past."
+  },
+  {
+   "id": "w:way",
+   "text": "way"
+  },
+  {
+   "id": "m:way",
+   "text": "The way is how you go to a place."
+  },
+  {
+   "id": "w:full",
+   "text": "full"
+  },
+  {
+   "id": "m:full",
+   "text": "Full means there is no more room."
+  },
+  {
+   "id": "w:ones",
+   "text": "ones"
+  },
+  {
+   "id": "m:ones",
+   "text": "Ones means more than one of something. Red ones and blue ones."
+  },
+  {
+   "id": "w:ring",
+   "text": "ring"
+  },
+  {
+   "id": "m:ring",
+   "text": "To ring a bell is to make it go ding, ding."
+  },
+  {
+   "id": "w:their",
+   "text": "their"
+  },
+  {
+   "id": "m:their",
+   "text": "Their means it is for them. The owls can’t see their food."
+  },
+  {
+   "id": "w:mouths",
+   "text": "mouths"
+  },
+  {
+   "id": "m:mouths",
+   "text": "Mouths means more than one mouth."
+  },
+  {
+   "id": "w:shines",
+   "text": "shines"
+  },
+  {
+   "id": "m:shines",
+   "text": "To shine is to give out light."
+  },
+  {
+   "id": "w:edges",
+   "text": "edges"
+  },
+  {
+   "id": "m:edges",
+   "text": "The edges are the very ends of something."
+  },
+  {
+   "id": "w:rubi's",
+   "text": "Rubi's"
+  },
+  {
+   "id": "w:homes",
+   "text": "homes"
+  },
+  {
+   "id": "m:homes",
+   "text": "A home is where you live."
+  },
+  {
+   "id": "w:better",
+   "text": "better"
+  },
+  {
+   "id": "m:better",
+   "text": "Better means more good."
+  },
+  {
+   "id": "w:brighter",
+   "text": "brighter"
+  },
+  {
+   "id": "m:brighter",
+   "text": "Brighter means more bright, with more light."
+  },
+  {
+   "id": "w:going",
+   "text": "going"
+  },
+  {
+   "id": "m:going",
+   "text": "Going means moving to a place."
+  },
+  {
+   "id": "w:grow",
+   "text": "grow"
+  },
+  {
+   "id": "m:grow",
+   "text": "To grow is to get bigger."
+  },
+  {
+   "id": "w:more",
+   "text": "more"
+  },
+  {
+   "id": "m:more",
+   "text": "More means extra. A bigger amount."
+  },
+  {
+   "id": "w:saddle",
+   "text": "saddle"
+  },
+  {
+   "id": "m:saddle",
+   "text": "A saddle is a seat that goes on the back of a horse, or a big dragon, so you can ride."
+  },
+  {
+   "id": "w:anywhere",
+   "text": "anywhere"
+  },
+  {
+   "id": "m:anywhere",
+   "text": "Anywhere means in any place at all."
+  },
+  {
+   "id": "w:different",
+   "text": "different"
+  },
+  {
+   "id": "m:different",
+   "text": "Different means not the same."
+  },
+  {
+   "id": "q:fly-wings-q1",
+   "text": "What can Artus and Pip see from up in the sky?"
+  },
+  {
+   "id": "q:fly-wings-q2",
+   "text": "Why do the dragons make a ring of fire?"
+  },
+  {
+   "id": "q:fly-wings-q3",
+   "text": "How is Pip different after he flies?"
+  },
+  {
+   "id": "q:fly-wings-q4",
+   "text": "Why does Rubi say two homes are better than one?"
+  }
+ ]
+}

@@ -67,7 +67,8 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   9: { id: 'ring-memory', name: 'Pip and the Boy in the Ring', shortName: 'Boy in the Ring', prize: 'Finder of Grax’s Secret',
   intro: 'Oren is ill, and a ghost boy comes out of the black ring. Win two fights to learn new words, then read on.',
   ending: 'You finished chapter 9! Max is young Grax, and he took Oren to the old school.' },
-  10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring',
+  // Chapter 10 shows Pip flying (30 November 2026), so it opens only after Pip Learns to Fly (needsStage 3).
+  10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring', needsStage: 3,
   intro: 'Max took Oren under the sea. Win two fights to learn new words, then read on. Can you save Oren?',
   ending: 'You read the whole story by yourself! The ring is broken. But who has the last piece?' } };
 
@@ -93,7 +94,7 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
-  story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
+  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
 
 const src = `(function(root,factory){const data=factory();if(typeof module==='object'&&module.exports)module.exports=data;else root.BlitzDarkCampaign=data;})(typeof globalThis!=='undefined'?globalThis:this,function(){
   'use strict';

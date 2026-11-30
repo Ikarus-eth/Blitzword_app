@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../game-core'),Content=require('../content');
 const NOW=new Date(2026,8,23,12).getTime(),fresh=()=>C.migrate(C.fresh()),reload=s=>C.migrate(C.copy(s));
 // Riding at 45,000 XP waits for the Pip Grows Up story (12 November 2026); these fixtures have read it.
-const readGrowth=s=>{for(const id of C.Adventure.Data.campaigns.find(c=>c.growth).missions)C.Adventure.stats(s,id).completedAt=new Date(NOW).toISOString();return s;};
+const readGrowth=s=>{for(const id of C.Adventure.Data.campaigns.filter(c=>c.growth).flatMap(c=>c.missions))C.Adventure.stats(s,id).completedAt=new Date(NOW).toISOString();return s;};
 function response(s,word='on',{now=NOW,correct=true,support=false,retention=false,speed=null}={}){
  C.startBattle(s,now,{strength:5});const q=C.prepareBattle(s,now);Object.assign(q,{target:word,options:C.byWord[word].d,phase:'choices',supportReasons:support?['help-request']:[],retentionDue:retention,exposureMs:speed});
  return C.answerBattle(s,correct?word:q.options.find(x=>x!==word),now);

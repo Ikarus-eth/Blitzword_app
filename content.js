@@ -3190,11 +3190,27 @@
     // 12 November 2026: riding moves to 45,000 XP, after the Pip Grows Up story chapter. 70,000 XP is
     // kept for flying; until its own art exists, Flying Pip uses the saddled picture.
     {name:'Ride on Pip',xp:45000,crop:[869,464,657,533],scale:1.45},
+    // 30 November 2026: Flying Pip gets his own picture (src) once the parent's ChatGPT art is in; until then
+    // he keeps the saddled crop.
     {name:'Flying Pip',xp:70000,crop:[869,464,657,533],scale:1.45}
   ];
   // Pip Grows Up: at 44,000 XP quests pause and Pip's XP is held until this story chapter is read.
   // Its last right answer takes Pip to 45,000 XP and he grows into the form Artus rides.
   const growth={holdXP:44000,stage:2,campaign:'pip-grows'};
+  // Every story gate in order (30 November 2026). Pip Learns to Fly holds Pip at 68,500 XP: its 1,500 story XP
+  // end exactly at 70,000 on the last right answer. A gate whose campaign is not loaded is ignored, so Pip then
+  // grows by XP alone, as before.
+  const growths=[{...growth,verb:'grow',back:'Ride on Pip: back to '},
+    // Pip Learns to Fly also opens when chapter 9 is finished, because chapter 10 shows Pip flying (needsStage 3).
+    {holdXP:68500,stage:3,campaign:'pip-flies',verb:'fly',back:'Fly with Pip: back to ',orAfter:'ring-memory'}];
+  // Flying Pip in fights (30 November 2026). From stage 3 the rider hovers in every fight. A quest fight against
+  // one of these flying creatures is a sky battle: a sky picture instead of the place, and both sides hover.
+  // rider: the flying rider painting once the parent's ChatGPT picture is cut out; until then the saddled rider.
+  const flight={stage:3,rider:null,
+    families:['moon-moth','hollow-owl','briar-bat','storm-griffin','snow-owl','gale-falcon','willow-kingfisher','dusk-firefly','cattail-heron',
+      'marsh-crane','ink-raven','honey-wasp','red-phoenix','wave-pelican','wind-fish','lantern-wisp',
+      'drum-woodpecker','cape-puffin','storm-cockatoo','song-cicada','lake-swan'],
+    skies:[{src:'assets/sky/sky-morning.webp'},{src:'assets/sky/sky-sunset.webp'},{src:'assets/sky/sky-storm.webp'}]};
   // Which way each creature's painting looks (12 November 2026). Most creatures face left, towards the hero;
   // these face right in their art, so they are mirrored as enemies and not mirrored as guardians.
   const facesRight=new Set(['guard-okapi','ember-fox','rowan-stag','pine-marten','hazel-hare','cloak-raccoon','chestnut-squirrel','moss-bear','lily-otter','dam-beaver',
@@ -3212,5 +3228,5 @@
   const evolution={intro:"Look! Your dragon is glowing. Let's see what happens.",
     frames:[0,1,3,3].map(art=>'assets/evolution/pip-stage-'+art+'.webp'),
     lines:[null,['I am big.','I can help.'],['Hop on my back.','We can go far.'],['My wings are big.','I can help you.']]};
-  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, artFacing, chapterWordGoal:30};
+  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, flight, artFacing, chapterWordGoal:30};
 });

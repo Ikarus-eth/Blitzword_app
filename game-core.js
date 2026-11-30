@@ -302,14 +302,15 @@
   // While Pip waits for his growth story, ordinary XP stops at the hold (44,000); the story's own XP stops one
   // short of the next form, and only its last right answer (`final`) takes Pip there (12 November 2026).
   function xpRoom(s,kind,final){
-    if(!Adventure.growthHeld(s))return Infinity;
-    const G=Adventure.GROWTH,cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
+    const G=Adventure.gate(s);if(!G)return Infinity;
+    const cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
     return Math.max(0,cap-(s.dragon.xp||0));
   }
   function awardXP(s,base,kind,now,{boost=false,trackBattle=true,final=false}={}){
     let extra=boost&&bonusProgress(s,now).active?Math.round(base*XP_MULTIPLIER)-base:0,amount=base+extra;
     const room=xpRoom(s,kind,final);if(amount>room){amount=room;extra=Math.max(0,Math.min(extra,amount-base));base=amount-extra;}
-    if(kind==='growth'&&final)amount=Math.max(amount,Content.dragonStages[Adventure.GROWTH.stage].xp-(s.dragon.xp||0));
+    const story=kind==='growth'&&final?Adventure.growthOf(Adventure.of(s).current?.missionId):null;
+    if(story)amount=Math.max(amount,Content.dragonStages[story.stage].xp-(s.dragon.xp||0));
     s.dragon.xp+=amount;
     const day=s.rewards.xpDays[dayKey(now)] ||= {total:0,boost:0};day.total+=amount;day.boost+=extra;day[kind]=(day[kind]||0)+base;
     if(trackBattle&&s.battle&&!s.battle.demo)s.battle.xpEarned=(s.battle.xpEarned||0)+amount;
@@ -864,7 +865,7 @@
     }
     if(s.expedition?.context!=='mission')completeReviewChapter(s,now);
     for(let stage=s.dragon.stage+1;stage<Content.dragonStages.length;stage++){
-      if(stage===Adventure.GROWTH.stage&&!Adventure.growthRead(s))break;
+      const gate=Adventure.gateAt(stage);if(gate&&!Adventure.campaignComplete(s,gate.campaign))break;
       if(s.dragon.xp>=Content.dragonStages[stage].xp){s.dragon.stage=stage;s.dragon.growthOrigin={stage,xp:Content.dragonStages[stage].xp};}else break;
     }
   }

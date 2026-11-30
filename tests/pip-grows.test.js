@@ -38,7 +38,9 @@ test('the story chapter adds exactly 1,000 XP and its last right answer grows Pi
  assert.equal(C.beginEvolution(s).stage,2);
  // Replays give no XP; after growing, XP is no longer held; flying waits for 70,000 XP.
  C.finishEvolution(s)||0;s.dragon.evolution=null;assert.equal(C.startMission(s,'grow-egg',NOW),true);assert.deepEqual(readPart(s,'grow-egg'),[undefined,undefined,undefined,undefined]);
- s.screen='parentDashboard';assert.equal(C.grantParentXP(s,NOW),1000);s.dragon.xp=70000;assert.equal(C.migrate(C.copy(s)).dragon.stage,3);
+ s.screen='parentDashboard';assert.equal(C.grantParentXP(s,NOW),1000);
+ // Flying waits for its own story chapter now (Pip Learns to Fly, 30 November 2026).
+ s.dragon.xp=70000;assert.equal(C.migrate(C.copy(s)).dragon.stage,2);
 });
 test('the boost never pushes the story XP past the gate, and only the last answer crosses 45,000',()=>{
  const s=fresh(44000);C.recordTime(s,600000,'practice',NOW);assert.equal(C.bonusProgress(s,NOW).active,true);
@@ -57,6 +59,6 @@ test('a quest waiting at 44,000 XP is parked for the story and resumed afterward
 });
 test('older saves already past the riding stage are not held or sent back',()=>{
  const s=fresh(50000);s.dragon.stage=2;s.dragon.evolutionSeen=2;const r=C.migrate(C.copy(s));
- assert.equal(r.dragon.stage,2);assert.equal(A.growthHeld(r),false);assert.equal(A.unlocked(r,'mk-owl'),true);
- r.dragon.xp=70000;assert.equal(C.migrate(C.copy(r)).dragon.stage,3);
+ assert.equal(r.dragon.stage,2);assert.notEqual(A.gate(r)?.campaign,'pip-grows');assert.equal(A.growthDue(r),false);assert.equal(A.unlocked(r,'mk-owl'),true);
+ r.dragon.xp=70000;assert.equal(C.migrate(C.copy(r)).dragon.stage,2,'flying needs Pip Learns to Fly');
 });

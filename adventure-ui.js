@@ -87,11 +87,13 @@
       box.setAttribute('role','img');box.setAttribute('aria-label',Content.enemyAt(g.family).name+(g.kind==='shield'?' guards you with a shield':' companion'));
     }
     // ---- Pip Grows Up (12 November 2026): quests pause at 44,000 XP until Pip's story is read ----
-    function startGrowth(){const s=ctx.state(),next=A.growthNext(s);if(!next)return;A.of(s).selectedCampaign=A.GROWTH.campaign;ctx.launch(next);}
+    function startGrowth(){const s=ctx.state(),next=A.growthNext(s);if(!next)return;A.of(s).selectedCampaign=D.byId[next].campaign;ctx.launch(next);}
+    // The words for the gate Pip waits at: grow (Pip Grows Up) or fly (Pip Learns to Fly, 30 November 2026).
+    function gateVerb(s){return A.gate(s)?.verb||'grow';}
     function growthBanner(s,inQuest=false){
       const box=el('section','growthBanner parchment'),art=el('span','sceneSprite growthBannerPip');ctx.paintPip(art);art.setAttribute('aria-hidden','true');
       const copy=el('div','growthBannerCopy'),next=A.growthNext(s),stuck=next&&A.blocking(s,next);
-      copy.append(el('strong','',ctx.dragonText('Pip is glowing!')),el('p','',ctx.dragonText(inQuest?'Pip is ready to grow. Read Pip’s story now. Your quest will wait for you.':'Pip is ready to grow. Read Pip’s story first. Then your quests go on.')));
+      const verb=gateVerb(s);copy.append(el('strong','',ctx.dragonText('Pip is glowing!')),el('p','',ctx.dragonText(inQuest?'Pip is ready to '+verb+'. Read Pip’s story now. Your quest will wait for you.':'Pip is ready to '+verb+'. Read Pip’s story first. Then your quests go on.')));
       const go=button(ctx.dragonText('Read Pip’s story'),'greenButton',startGrowth);go.id=inQuest?'growthStartQuest':'growthStart';go.disabled=!next||stuck;copy.append(go);
       if(stuck)copy.append(el('small','growthBannerNote','Finish this fight first.'));
       box.append(art,copy);return box;
@@ -99,8 +101,8 @@
     function renderGrowthGate(screen,s,m){
       const top=el('div','missionTop');renderProgress(top);screen.append(top);
       const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');
-      const cover=D.campaigns.find(c=>c.id===A.GROWTH.campaign);image.src=cover.scene;image.alt=cover.coverAlt||'';image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);
-      const panel=el('div','missionReading parchment');panel.append(heading(m.name,ctx.dragonText('Pip is glowing!'),ctx.dragonText('Pip has 44,000 XP. He is ready to grow! First read his story with him. This quest will wait for you, and you can go on after the story.')));
+      const g=A.gate(s),cover=D.campaigns.find(c=>c.id===g.campaign);image.src=cover.scene;image.alt=cover.coverAlt||'';image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);
+      const panel=el('div','missionReading parchment');panel.append(heading(m.name,ctx.dragonText('Pip is glowing!'),ctx.dragonText('Pip has '+g.holdXP.toLocaleString('en-GB')+' XP. He is ready to '+g.verb+'! First read his story with him. This quest will wait for you, and you can go on after the story.')));
       panel.append(growthBanner(s,true),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
@@ -110,7 +112,7 @@
       const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');image.src=m.art;image.alt=m.artAlt;image.decoding='async';scene.append(image);scene.append(el('figcaption','',m.goal));
       const panel=el('div','missionReading parchment');
       panel.append(heading(campaign.name+' · Part '+part+' of '+campaign.missions.length,m.name,ctx.dragonText(m.intro)));
-      panel.append(el('p','storyTip','No fights in this story. Read it, then answer three questions.'));
+      panel.append(el('p','storyTip','No fights in this story. Read it, then answer '+(['no','one','two','three','four','five'][m.story.questions.length]||m.story.questions.length)+' questions.'));
       panel.append(button('Read the story','greenButton',()=>act(()=>A.beginStory(s,Date.now(),1))),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
@@ -120,7 +122,7 @@
       const c=D.campaigns.find(c=>c.id===e.selectedCampaign)||D.campaigns[0];
       screen.style.backgroundImage='linear-gradient(180deg,#10282088,#10282044 40%,#102820bb),url("'+c.scene+'")';
       const top=el('div','adventureTop'),tabs=el('nav','campaignTabs');tabs.setAttribute('aria-label','Choose a campaign');
-      D.campaigns.forEach((campaign,i)=>{if(campaign.growth&&!A.growthOpen(s))return;const open=campaign.growth||D.campaigns.slice(0,i).every(prior=>prior.growth||A.campaignComplete(s,prior.id));const b=button((i+1)+'. '+campaign.shortName,'campaignTab'+(c.id===campaign.id?' selected':''),()=>{e.selectedCampaign=campaign.id;if(ctx.save())renderHub();});b.disabled=!open;b.setAttribute('aria-pressed',String(c.id===campaign.id));if(!open)b.title='Finish '+D.campaigns[i-1].shortName+' to open this campaign.';if(campaign.growth)b.classList.add('growthTab');tabs.append(b);});
+      D.campaigns.forEach((campaign,i)=>{if(campaign.growth&&!A.growthOpen(s,campaign.id))return;const open=campaign.growth||A.stageReady(s,campaign.id)&&D.campaigns.slice(0,i).every(prior=>prior.growth||A.campaignComplete(s,prior.id));const b=button((i+1)+'. '+campaign.shortName,'campaignTab'+(c.id===campaign.id?' selected':''),()=>{e.selectedCampaign=campaign.id;if(ctx.save())renderHub();});b.disabled=!open;b.setAttribute('aria-pressed',String(c.id===campaign.id));if(!open)b.title=A.stageReady(s,campaign.id)?'Finish '+D.campaigns[i-1].shortName+' to open this campaign.':ctx.dragonText('Opens when Pip can fly.');if(campaign.growth)b.classList.add('growthTab');tabs.append(b);});
       const book=button('Creature Book · '+report.seen+'/'+Content.creatures.length,'bookLauncher',()=>openBook());book.insertAdjacentHTML('afterbegin',icon('leaf'));
       // Turtle Race is always offered: a separate page with its own stats, never the learner save.
       const race=button('Turtle race','raceLauncher',ctx.turtleRace);race.id='hubTurtleRace';race.setAttribute('aria-label','Open Turtle race: three reading races against the turtle');race.insertAdjacentHTML('afterbegin','<img src="assets/turtle-race/turtle.webp" alt="" aria-hidden="true">');
@@ -143,7 +145,7 @@
         const medal=el('span','missionNumber',complete?'✓':String(i+1));art.append(medal);
         const creatures=el('span','missionCreatures');for(const family of m.families){const face=el('span','missionCreature sceneSprite');ctx.paintEnemy(face,family,8);if(!e.book[family]?.seen)face.classList.add('undiscovered');creatures.append(face);}art.append(creatures);
         const copy=el('div','missionCardCopy');copy.append(el('h2','',m.name),el('p','',m.goal));
-        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?ctx.dragonText('After Pip’s story'):!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
+        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?ctx.dragonText('After Pip’s story'):!open&&!A.stageReady(s,m.campaign)?ctx.dragonText('When Pip can fly'):!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
       });screen.append(grid);
       const camp=el('footer','adventureCamp'),pip=button('','campPip',ctx.growth);pip.setAttribute('aria-label','See Pip’s growth');const pipArt=el('span','sceneSprite');ctx.paintPip(pipArt);pip.append(pipArt,el('span','',ctx.dragonText('Pip')+' · '+Math.floor(s.dragon.xp||0)+' XP'));camp.append(pip);
       if(A.companion(s)){const friend=button('','campFriend',()=>openBook(e.favourite));const art=el('span','sceneSprite');ctx.paintEnemy(art,e.favourite,8);friend.append(art,el('span','','Your team · '+Content.enemyAt(e.favourite).name));camp.append(friend);}
@@ -177,7 +179,7 @@
         const friends=el('div','missionFriends');for(const family of m.families){const b=button('','friendReward',()=>openBook(family));const art=el('span','sceneSprite');ctx.paintEnemy(art,family,8);b.append(art,el('strong','',Content.enemyAt(family).name),el('small','','Clue stamp earned'));friends.append(b);}panel.append(friends);
         const nextCampaign=all?D.campaigns[D.campaigns.indexOf(campaign)+1]:null,parked=e.parked&&D.byId[e.parked.missionId];
         if(m.storyOnly&&!all){const next=D.byId[campaign.missions[campaign.missions.indexOf(m.id)+1]];panel.append(button('Read part '+(campaign.missions.indexOf(m.id)+2)+': '+next.name,'greenButton',()=>ctx.launch(next.id)),button('Rest here','textButton',ctx.home));}
-        else if(campaign.growth&&parked)panel.append(button(ctx.dragonText('Ride on Pip: back to '+parked.name),'greenButton',()=>ctx.launch(parked.id)),button('Rest here','textButton',ctx.home));
+        else if(campaign.growth&&parked)panel.append(button(ctx.dragonText((A.growthOf(campaign.id)?.back||'Ride on Pip: back to ')+parked.name),'greenButton',()=>ctx.launch(parked.id)),button('Rest here','textButton',ctx.home));
         else if(campaign.growth)panel.append(button('Choose a quest','greenButton',()=>{e.selectedCampaign=D.campaigns.find(x=>!x.growth&&!A.campaignComplete(s,x.id))?.id||e.selectedCampaign;if(ctx.save())ctx.home();}),button('Rest here','textButton',ctx.home));
         else panel.append(button(nextCampaign&&!nextCampaign.growth?'Explore '+nextCampaign.shortName:'Choose another mission','greenButton',()=>{if(nextCampaign&&!nextCampaign.growth)e.selectedCampaign=nextCampaign.id;if(ctx.save())ctx.home();}),button('Rest here','textButton',ctx.home));
       }else if(!solving){

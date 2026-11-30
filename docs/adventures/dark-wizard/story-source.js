@@ -1728,8 +1728,8 @@ module.exports = {
       "“And I am coming too,” said Gus. “Oren is my friend. And a giant is good to have when there is trouble.”"
      ],
      [
-      "Grandma gave them bread, cheese and a bottle of hot soup. Then they walked to the sea. Gus took one step for every ten steps of Pip’s.",
-      "They walked beside a waterfall. Then they had to climb a big hill against the wind.",
+      "Grandma gave them bread, cheese and a bottle of hot soup. Then they went to the sea. Artus flew on Pip, and Jet flew next to them. Gus walked below, with very big steps.",
+      "They flew high over a waterfall. Then they had to climb over a big hill against the wind.",
       "At last they saw it: the old school on the rocks.",
       "But it was not a white school now. The walls were black and broken, and the garden was full of stones. Nobody had been there for a long, long time."
      ],
@@ -2155,7 +2155,7 @@ module.exports = {
       "Pip looked at his plate. It was already empty. “That was MY cake!” he said, and everybody laughed again."
      ],
      [
-      "After the party, Artus and Pip walked down to the lake. The moon and the stars were on the water.",
+      "After the party, Artus and Pip flew down to the lake. The moon and the stars were on the water.",
       "A gentle white swan swam across the lake, slowly, without a sound.",
       "“Do you think Grax will come back?” asked Pip."
      ],
