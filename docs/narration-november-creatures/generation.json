@@ -2,7 +2,7 @@
  "status": "complete",
  "model": "fal-ai/elevenlabs/tts/multilingual-v2",
  "voice": "JBFqnCBsd6RMkjVDRZzb",
- "characters": 1613,
+ "characters": 4512,
  "clips": {
   "Sun Tiger": {
    "file": "assets/narration/november-creatures/sun-tiger-name.mp3",
@@ -267,6 +267,486 @@
    "offset": 0,
    "duration": 3.004063,
    "sha256": "de7e5797acff8c4081081688c22f8e2c4733f9b15b938db5eebd3b07eca9a68f"
+  },
+  "Drum Woodpecker": {
+   "file": "assets/narration/november-creatures/drum-woodpecker-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "5bbf434d53c76a687b03ec83ae3e2a63513efcf27b0fb67b8177d48fb2af22d0"
+  },
+  "It hits old trees with its strong beak, like a little drum.": {
+   "file": "assets/narration/november-creatures/drum-woodpecker-lore.mp3",
+   "offset": 0,
+   "duration": 3.996688,
+   "sha256": "13b23a3223ecf3815eb774e204be7c52e0bc585c05491227c6bc975edf69b8b7"
+  },
+  "A Drum Woodpecker is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/drum-woodpecker-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.657125,
+   "sha256": "82402791e126a82c623bf1899d72bc975a6cba4d0b00457ae00a35d1ac005473"
+  },
+  "Drum Woodpecker is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/drum-woodpecker-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "eb70b4650271b27e71dc1114b8f09b055401719ad6715223c72210050883f1e0"
+  },
+  "Spine Echidna": {
+   "file": "assets/narration/november-creatures/spine-echidna-name.mp3",
+   "offset": 0,
+   "duration": 1.567313,
+   "sha256": "8f153eee6d6f75969693cc24dff3e19c99ed7fb137b9da1e53bf95268e6026f2"
+  },
+  "It has a long nose and a back full of spikes.": {
+   "file": "assets/narration/november-creatures/spine-echidna-lore.mp3",
+   "offset": 0,
+   "duration": 2.951813,
+   "sha256": "3096eddae1c5f4d9e67464fafc37d762d9196c47d52b588346d8ac5a2eba56f5"
+  },
+  "A Spine Echidna is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/spine-echidna-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.657125,
+   "sha256": "d2154334c730aaf2fa63b4dac5a5764701c59102c05e0d7f126795023c9d2005"
+  },
+  "Spine Echidna is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/spine-echidna-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.742813,
+   "sha256": "dd09da6597a10caa02554bef2f3d804d0411989a830e555488d0adfb37eb9135"
+  },
+  "Cape Puffin": {
+   "file": "assets/narration/november-creatures/cape-puffin-name.mp3",
+   "offset": 0,
+   "duration": 1.201625,
+   "sha256": "96d3b617dbc07dc119b6867d36fd083be315b722ed8e84e211c3f7264e4f97e6"
+  },
+  "It has an orange beak and a little green cape.": {
+   "file": "assets/narration/november-creatures/cape-puffin-lore.mp3",
+   "offset": 0,
+   "duration": 2.925688,
+   "sha256": "3388abd94f344c120eb20bd05ef2eb7eeb9ad4df0cec04a0924518462cccad30"
+  },
+  "A Cape Puffin is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/cape-puffin-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.160813,
+   "sha256": "e63e193f135fbbc463165e63182558733c947782ec54284b9e9fd2cc316d070a"
+  },
+  "Cape Puffin is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/cape-puffin-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.4555,
+   "sha256": "f06b95608f451067dc58c13b2e36e4533b28aa13bfb0ac32da527d941489e2f7"
+  },
+  "Surf Dolphin": {
+   "file": "assets/narration/november-creatures/surf-dolphin-name.mp3",
+   "offset": 0,
+   "duration": 1.253875,
+   "sha256": "ef13c0291d16c5e0693b860037992c3ff52d64562cefbd5ba36d25a7d117b424"
+  },
+  "It jumps over the waves, and the water shines around it.": {
+   "file": "assets/narration/november-creatures/surf-dolphin-lore.mp3",
+   "offset": 0,
+   "duration": 3.57875,
+   "sha256": "df6d10c5269787cbe18dbf36bd9e1862696ea8e8fd38e38e222a02ca6d0b4b61"
+  },
+  "A Surf Dolphin is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/surf-dolphin-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.36975,
+   "sha256": "c316c7d9c6990cf8ee1d3c7b3af9e1383283b7dbd358b37e9d29508cbad4e1a5"
+  },
+  "Surf Dolphin is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/surf-dolphin-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.50775,
+   "sha256": "12f405942b92325fd2052cbe5bbe3e87500c00c4a2a876ef85596878e751fdb6"
+  },
+  "Kelp Dugong": {
+   "file": "assets/narration/november-creatures/kelp-dugong-name.mp3",
+   "offset": 0,
+   "duration": 1.28,
+   "sha256": "47e6a64a031cb7bf186d4e3478eb8814f1f864b66d2a02af24387ca96dcd48f2"
+  },
+  "It is big and gentle, and green sea plants grow on its back.": {
+   "file": "assets/narration/november-creatures/kelp-dugong-lore.mp3",
+   "offset": 0,
+   "duration": 4.362438,
+   "sha256": "c0acda803f5ddc88d690d80d2ec758f5ef71c81e967227d3e8172c868364bdb6"
+  },
+  "A Kelp Dugong is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/kelp-dugong-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.343625,
+   "sha256": "a531c75240f478c87ffccddc6e3f693784d234f1b6625a94b97def84978e5227"
+  },
+  "Kelp Dugong is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/kelp-dugong-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.638313,
+   "sha256": "f285753292943abb7585691ba8f003114f1f88b74ce51ad1e1198510783c22aa"
+  },
+  "Blue Swordfish": {
+   "file": "assets/narration/november-creatures/blue-swordfish-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "eb629d229c4b3a636245174243b8c31ec197c26dfa8ceeba154baffc3a9dcf1f"
+  },
+  "It is as fast as a knife in the sea.": {
+   "file": "assets/narration/november-creatures/blue-swordfish-lore.mp3",
+   "offset": 0,
+   "duration": 2.533875,
+   "sha256": "6e570a3cc8dd80ccd7f43d5f1c69f25240d7be21300c2d7811a4db87b875cef4"
+  },
+  "A Blue Swordfish is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/blue-swordfish-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.36975,
+   "sha256": "58434cadf2619ef2416d076d5d4774be91595a6ddc2c394cf232739475f49f21"
+  },
+  "Blue Swordfish is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/blue-swordfish-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "c23dfd0fde594b454e1cfa3b05e732eceb4ef5e4b76c6a7a332d36ff17381c0e"
+  },
+  "Stripe Zebra": {
+   "file": "assets/narration/november-creatures/stripe-zebra-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "76abf533258a504fb8cd1adc4adf2750e68597cc4556765f9da2549d8c3b245c"
+  },
+  "It has black and white stripes and a brave heart.": {
+   "file": "assets/narration/november-creatures/stripe-zebra-lore.mp3",
+   "offset": 0,
+   "duration": 3.004063,
+   "sha256": "3900506f424bc930b88ea010086c610e04b24c089469ed58e47431de9b4bd737"
+  },
+  "A Stripe Zebra is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/stripe-zebra-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "a84d249612a76fbd78c28595eb6abea7f33f09b772839ac9a62c148dbc3d155d"
+  },
+  "Stripe Zebra is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/stripe-zebra-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.768938,
+   "sha256": "72e476e30f7b10b3d683787f5324b6e9350ef8c0c2c5c9d21439e5b4f7b0d8f7"
+  },
+  "Dusk Hyena": {
+   "file": "assets/narration/november-creatures/dusk-hyena-name.mp3",
+   "offset": 0,
+   "duration": 1.28,
+   "sha256": "9232e95f613b001b412da4a16f2ea812523098a4e79f6f0dab358eca18e76e96"
+  },
+  "It comes out in the evening, and its laugh is very loud.": {
+   "file": "assets/narration/november-creatures/dusk-hyena-lore.mp3",
+   "offset": 0,
+   "duration": 3.604875,
+   "sha256": "15018d15f943cb88627d7a8132c2ff2a19a66ef8a4f074f1ca29a6d55abbf17a"
+  },
+  "A Dusk Hyena is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/dusk-hyena-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.291375,
+   "sha256": "d6f5a00e760bcd889de7e68056a84e5e1fef5c6d7809f472983236eced3b42e6"
+  },
+  "Dusk Hyena is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/dusk-hyena-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "ef1f67b12a4cf59b1dd9f97ebca42feaab8a95bd7da07c84ca655b63a3884ea4"
+  },
+  "Sand Jerboa": {
+   "file": "assets/narration/november-creatures/sand-jerboa-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "c932521625987dcd7994a3e59c23433adfcdb7fb2ea5bbe83dec58d376585dd0"
+  },
+  "It jumps across the hot sand on its long back legs.": {
+   "file": "assets/narration/november-creatures/sand-jerboa-lore.mp3",
+   "offset": 0,
+   "duration": 3.47425,
+   "sha256": "36397d14530483d56b2fa26b26818604300325d13cb39abf07e2caeaf107a36c"
+  },
+  "A Sand Jerboa is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/sand-jerboa-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "d1825469250503bc93420fcdd85a35505907effd5ed27cf5e40caeb11e04044f"
+  },
+  "Sand Jerboa is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/sand-jerboa-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.768938,
+   "sha256": "a47108b6b81a6e7a5368789c97978d8d327d0ae63ac70db9925b469dee9ca8cb"
+  },
+  "Dust Saiga": {
+   "file": "assets/narration/november-creatures/dust-saiga-name.mp3",
+   "offset": 0,
+   "duration": 1.332188,
+   "sha256": "f3c9dc190d73a8ff78a2b427c500715ef5968bcbb1ae6dc6ae000962d19ce4bc"
+  },
+  "It has a big soft nose, and it runs in big groups.": {
+   "file": "assets/narration/november-creatures/dust-saiga-lore.mp3",
+   "offset": 0,
+   "duration": 3.291375,
+   "sha256": "7c77fb5e3f1a10ef64e78d262a62060393bbc4d8776db1a970cbdad08ab27f9c"
+  },
+  "A Dust Saiga is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/dust-saiga-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.291375,
+   "sha256": "6229d561fc6be6416dd0f320d3871eee578f5accc40eee2c14b05422fdfbf911"
+  },
+  "Dust Saiga is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/dust-saiga-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.638313,
+   "sha256": "bfca49888f262939b49b2771a178a2237f17287179758aa5c9b4ead540c49dfa"
+  },
+  "Glow Starfish": {
+   "file": "assets/narration/november-creatures/glow-starfish-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "7ecdd3a77f4bbe3b308b5b29aa96aba76547b062e8e518d05f4f613b3a3a183f"
+  },
+  "It has five arms and little stars that shine at night.": {
+   "file": "assets/narration/november-creatures/glow-starfish-lore.mp3",
+   "offset": 0,
+   "duration": 3.5265,
+   "sha256": "713a4b07da70fc96f8cc3b9176ed55b50ec53ee1f179f2b164f8c615e9d68288"
+  },
+  "A Glow Starfish is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/glow-starfish-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.36975,
+   "sha256": "3c2d10ecc8f6c67a27d7fb64e45f9dbb74ba40c3efae00a22b1011c820ce4fea"
+  },
+  "Glow Starfish is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/glow-starfish-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.638313,
+   "sha256": "2e4cc018f90ac056d42abab8ab19f80d29ad7aba2f400d6c9293f22ae58266ae"
+  },
+  "Coral Sea Slug": {
+   "file": "assets/narration/november-creatures/coral-slug-name.mp3",
+   "offset": 0,
+   "duration": 1.515063,
+   "sha256": "546f4d2a28f04d5412664df82400d4d333d28b7f6fb98853b5d407f19372ac03"
+  },
+  "It is small and soft, and its colours tell everybody to stay away.": {
+   "file": "assets/narration/november-creatures/coral-slug-lore.mp3",
+   "offset": 0,
+   "duration": 4.493063,
+   "sha256": "b60e3beea30edaabcbeb95a59b829363140051556f8cf2b7722d237f8a9f7990"
+  },
+  "A Coral Sea Slug is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/coral-slug-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.47425,
+   "sha256": "027ff552fcd3c0417889072d83728ae1f66e77119459519172b803b96c191f1b"
+  },
+  "Coral Sea Slug is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/coral-slug-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.638313,
+   "sha256": "a69844af79e45cdb10a17d556cfe491e22f675c36407c2a928dddc11839ab288"
+  },
+  "Puff Skunk": {
+   "file": "assets/narration/november-creatures/puff-skunk-name.mp3",
+   "offset": 0,
+   "duration": 1.097125,
+   "sha256": "7f1dfc63bc63a8253b12ee5e93f15d30c2a9d8e92a28da3ece2e30dc31c2326d"
+  },
+  "It is small and friendly, but do not make it afraid!": {
+   "file": "assets/narration/november-creatures/puff-skunk-lore.mp3",
+   "offset": 0,
+   "duration": 3.5265,
+   "sha256": "928820912fa51f3d91537e9bb43978d8dec239d58bfe02a7337087b684d48195"
+  },
+  "A Puff Skunk is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/puff-skunk-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.056313,
+   "sha256": "66d5113e47d63612c8421771df6c2ac0e51af2ee11523aac12a014bb8dcec160"
+  },
+  "Puff Skunk is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/puff-skunk-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.50775,
+   "sha256": "7c2f3589d0866dd8e8a1d3d386888abecb0925803d10a03232a85cb1ae379936"
+  },
+  "Tide Hammerhead": {
+   "file": "assets/narration/november-creatures/tide-hammerhead-name.mp3",
+   "offset": 0,
+   "duration": 1.253875,
+   "sha256": "4ea66b3960e9cc14202043bca3f211a443d4f1f288ac68c685ac3f96eb27c774"
+  },
+  "Its head is long from side to side, like a hammer.": {
+   "file": "assets/narration/november-creatures/tide-hammerhead-lore.mp3",
+   "offset": 0,
+   "duration": 3.343625,
+   "sha256": "d043fb7992589a8a5b64741a95994a3e6dee3dfd72a44afd5447bd436c44f8bd"
+  },
+  "A Tide Hammerhead is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/tide-hammerhead-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.5265,
+   "sha256": "ad9be5b12f0952aeb453d181a3032b131194502304f99a90cfbc81d7d3a24470"
+  },
+  "Tide Hammerhead is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/tide-hammerhead-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.533875,
+   "sha256": "7658c9a58d90bc058b50b8ce752fc664668d29f11bab87d21530a81b3794a743"
+  },
+  "Crystal Stegosaurus": {
+   "file": "assets/narration/november-creatures/crystal-stegosaurus-name.mp3",
+   "offset": 0,
+   "duration": 1.802438,
+   "sha256": "f0afb81dcb2e217c19d762923c2e169a58907bb25b6ad0cb823a4da665fe337b"
+  },
+  "It has big purple stones on its back and a tail with horns.": {
+   "file": "assets/narration/november-creatures/crystal-stegosaurus-lore.mp3",
+   "offset": 0,
+   "duration": 4.127313,
+   "sha256": "d4278f99edc35790a24821ca25971351822a571d4e47220ea316ade39f3a643f"
+  },
+  "A Crystal Stegosaurus is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/crystal-stegosaurus-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.84,
+   "sha256": "972cc2917865b7c211336269a3345608daeda60c1e3f7647ef1e191069012c3a"
+  },
+  "Crystal Stegosaurus is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/crystal-stegosaurus-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 3.056313,
+   "sha256": "f8c43829328af60117c37595fdc96009d26a367dfda0dcf953156da624d1a8c8"
+  },
+  "Storm Cockatoo": {
+   "file": "assets/narration/november-creatures/storm-cockatoo-name.mp3",
+   "offset": 0,
+   "duration": 1.515063,
+   "sha256": "6f5dfce446f75bc539c7c39425290ad522a26603c9f812cb4874a762cde3f039"
+  },
+  "It has a yellow crown, and it can talk.": {
+   "file": "assets/narration/november-creatures/storm-cockatoo-lore.mp3",
+   "offset": 0,
+   "duration": 2.638313,
+   "sha256": "64157c78470815d91e373c772fc7a2ce6d9b15ac6537b64ddcab914782af056e"
+  },
+  "A Storm Cockatoo is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/storm-cockatoo-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.604875,
+   "sha256": "974557f94c64e3208e3b3f7defa53fde1c27125d24af9f9e630042176516b540"
+  },
+  "Storm Cockatoo is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/storm-cockatoo-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "880c2ef2c95df8dbc9762f8d7326a785c57a561be775540cc61a889da080f8c3"
+  },
+  "Leaf Mantis": {
+   "file": "assets/narration/november-creatures/leaf-mantis-name.mp3",
+   "offset": 0,
+   "duration": 1.28,
+   "sha256": "8aa543eacbaa578a016410e1b5dca93b365e7587703c0c6eb1217ed3545510a7"
+  },
+  "It stands very still, and it looks like a green leaf.": {
+   "file": "assets/narration/november-creatures/leaf-mantis-lore.mp3",
+   "offset": 0,
+   "duration": 3.343625,
+   "sha256": "2567c6f0eda40dcd15d01420829501f55eb977cf87e1ad6ecdb643ac4cda7ae4"
+  },
+  "A Leaf Mantis is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/leaf-mantis-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.47425,
+   "sha256": "3748efcde78f52939ce2d078f865753bd99d9cb1900682699bb5ad2533289ba9"
+  },
+  "Leaf Mantis is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/leaf-mantis-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.586063,
+   "sha256": "c4d70dbf3ea681d609c7d2420ea6a1ec7e69a4b9e565ed3c8a6e7d76bfa5b4f5"
+  },
+  "Song Cicada": {
+   "file": "assets/narration/november-creatures/song-cicada-name.mp3",
+   "offset": 0,
+   "duration": 1.201625,
+   "sha256": "514ed795cc65696ae02cd879875df42b90e41e00d499ccc168714302b4f83e40"
+  },
+  "It sings a loud song on hot summer days.": {
+   "file": "assets/narration/november-creatures/song-cicada-lore.mp3",
+   "offset": 0,
+   "duration": 2.925688,
+   "sha256": "edd4e3b8a5cf055a87d5d2faa7d60848c020bc031214b4677fc0b13d3eb7315a"
+  },
+  "A Song Cicada is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/song-cicada-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.5265,
+   "sha256": "77d7d49f159506c77d81f8d97b3e1773dad27b2e8cf5ca407f4b7e6e5f556090"
+  },
+  "Song Cicada is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/song-cicada-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "1462f15efeb0996d8a396ac1e22e4f8fb4d290a067cc098c37d1dab9ef065567"
+  },
+  "Night Kiwi": {
+   "file": "assets/narration/november-creatures/night-kiwi-name.mp3",
+   "offset": 0,
+   "duration": 1.201625,
+   "sha256": "7dd7434c69dcd39c3a8e9bf8fdfa69cc303177dff70aad98ff94714f2ec69353"
+  },
+  "It can not fly, and it looks for food at night with its long nose.": {
+   "file": "assets/narration/november-creatures/night-kiwi-lore.mp3",
+   "offset": 0,
+   "duration": 4.257938,
+   "sha256": "18975685746b53a1e809a06d6390e42f6459885f37145146ddc916bacf58956d"
+  },
+  "A Night Kiwi is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/night-kiwi-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.291375,
+   "sha256": "aaeb1cd416fbdb328dca35f2756e52a8b9d6c74f3422fea56696cd233645684e"
+  },
+  "Night Kiwi is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/night-kiwi-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.533875,
+   "sha256": "508cd1ea471e808aa342c6d07209408727e8daaba093b8421c640ed84451e621"
+  },
+  "Lake Swan": {
+   "file": "assets/narration/november-creatures/lake-swan-name.mp3",
+   "offset": 0,
+   "duration": 1.201625,
+   "sha256": "6b6bccf4f14a941c94634d8d130051952848f212f0abcee356f073736e8854a4"
+  },
+  "It swims on the lake without a sound.": {
+   "file": "assets/narration/november-creatures/lake-swan-lore.mp3",
+   "offset": 0,
+   "duration": 2.4555,
+   "sha256": "383d04938508ec1541e8badfacd230617888b482994d5515aae0d1278ea3d074"
+  },
+  "A Lake Swan is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/lake-swan-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 2.873438,
+   "sha256": "6bb1c3e62d849ffdd5e0422cd38f74d9b9b04a697ca338f89cafa0fcb166a8c0"
+  },
+  "Lake Swan is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/lake-swan-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.40325,
+   "sha256": "9b4c12c66eec23ab8f50d4d565ae6a059083d0eee5d84e9b1ecf7fea7b0a177d"
   }
  }
 }
