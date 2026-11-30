@@ -956,6 +956,8 @@ console.log('PASS timed and self-paced battle audio stays open through every que
   const s=impactSave();Object.assign(s.dragon,{stage,xp:Content.dragonStages[stage].xp,evolutionSeen:stage,named:true,namingPromptSeen:true});
   const ui=boot(s);ui.click(ui.get('dragonPanel'));
   for(const id of ['growthPip','growthNextPip']){
+   // Flying Pip (stage 3) is his own painting since 30 November 2026, not an atlas crop.
+   const own=ui.get(id).querySelector('img.pipStageArt');if(own){assert.equal(own.getAttribute('src'),Content.dragonStages[3].src);continue;}
    const svg=ui.get(id).querySelector('svg'),image=svg.querySelector('image'),rect=svg.querySelector('clipPath rect');
    assert.ok(rect,id+' needs an explicit atlas crop even when the viewport is letterboxed');
    assert.deepEqual(['x','y','width','height'].map(k=>Number(rect.getAttribute(k))),svg.getAttribute('viewBox').split(' ').map(Number));

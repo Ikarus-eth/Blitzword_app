@@ -1,3 +1,7 @@
+## Pip Learns to Fly, Flying Pip and sky battles — 30 November 2026
+
+Merged to main with the parent's 15 ChatGPT pictures (PR #277); deployment recorded below once verified. Parent's rule: Pip flies only after chapter 9, independent of XP; no XP hold, his XP keeps growing. When chapter 9 is finished, the five-part story (1,973 words, 20 questions) opens and quests pause until it is read; its last right answer makes Pip fly (topped up to 70,000 XP if lower). Chapter 10 opens only after Flying Pip. From then the rider hovers in every fight (new flying rider painting), and quest fights against 21 flying creatures are sky battles on three new sky pictures. Artus (51,920 XP, chapter 8, 30 November 23:21 Bali time) is not affected until he finishes chapter 9. [Release record](adventures/learning-to-fly/RELEASE.md).
+
 ## Chapter 10 live; the young-Grax arc is complete — 30 November 2026
 
 Deployed and verified. PR #280 (merge 15f0210) releases chapter 10, Pip and the Secret Garden, with its 10 ChatGPT pictures. Pages run 46441942305; live check run 46442723456 matched all 23 checked files byte for byte. A stray Kokoro run on the release branch (46441903237) was cancelled; no clips were missing.

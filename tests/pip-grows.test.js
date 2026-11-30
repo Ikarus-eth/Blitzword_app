@@ -3,8 +3,9 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../game-core'),A=C.Adventure,Content=require('../content'),G=require('../assets/adventures/pip-grows/campaign');
 const NOW=Date.UTC(2026,10,12,1);
+// Chapters 9-10 stay open so that the flying story (it opens after chapter 9) does not pause these quests.
 function fresh(xp=43990){const s=C.migrate(C.fresh());s.profile={name:'A',age:7,gender:'boy',heroClass:'Mage',heroIndex:0};s.assessment.done=true;
- for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&m.campaign!=='moon-key')A.stats(s,m.id).completedAt=new Date(NOW).toISOString();Object.assign(s.dragon,{xp,stage:1,evolutionSeen:1});return s;}
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['moon-key','ring-memory','hidden-garden'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();Object.assign(s.dragon,{xp,stage:1,evolutionSeen:1});return s;}
 function readPart(s,id,{wrongFirst=false}={}){
  if(A.of(s).current?.missionId!==id)assert.equal(C.startMission(s,id,NOW),true);
  A.beginStory(s,NOW,1);const st=A.currentStory(s);for(let p=1;p<st.pages.length;p++)A.turnStoryPage(s,p);
@@ -38,7 +39,9 @@ test('the story chapter adds exactly 1,000 XP and its last right answer grows Pi
  assert.equal(C.beginEvolution(s).stage,2);
  // Replays give no XP; after growing, XP is no longer held; flying waits for 70,000 XP.
  C.finishEvolution(s)||0;s.dragon.evolution=null;assert.equal(C.startMission(s,'grow-egg',NOW),true);assert.deepEqual(readPart(s,'grow-egg'),[undefined,undefined,undefined,undefined]);
- s.screen='parentDashboard';assert.equal(C.grantParentXP(s,NOW),1000);s.dragon.xp=70000;assert.equal(C.migrate(C.copy(s)).dragon.stage,3);
+ s.screen='parentDashboard';assert.equal(C.grantParentXP(s,NOW),1000);
+ // Flying waits for its own story chapter now (Pip Learns to Fly, 30 November 2026).
+ s.dragon.xp=70000;assert.equal(C.migrate(C.copy(s)).dragon.stage,2);
 });
 test('the boost never pushes the story XP past the gate, and only the last answer crosses 45,000',()=>{
  const s=fresh(44000);C.recordTime(s,600000,'practice',NOW);assert.equal(C.bonusProgress(s,NOW).active,true);
@@ -57,6 +60,6 @@ test('a quest waiting at 44,000 XP is parked for the story and resumed afterward
 });
 test('older saves already past the riding stage are not held or sent back',()=>{
  const s=fresh(50000);s.dragon.stage=2;s.dragon.evolutionSeen=2;const r=C.migrate(C.copy(s));
- assert.equal(r.dragon.stage,2);assert.equal(A.growthHeld(r),false);assert.equal(A.unlocked(r,'mk-owl'),true);
- r.dragon.xp=70000;assert.equal(C.migrate(C.copy(r)).dragon.stage,3);
+ assert.equal(r.dragon.stage,2);assert.notEqual(A.gate(r)?.campaign,'pip-grows');assert.equal(A.growthDue(r),false);assert.equal(A.unlocked(r,'mk-owl'),true);
+ r.dragon.xp=70000;assert.equal(C.migrate(C.copy(r)).dragon.stage,2,'flying needs Pip Learns to Fly');
 });

@@ -1,0 +1,2831 @@
+{
+ "model": "whisper small.en",
+ "checked": 377,
+ "matched_in_group": 346,
+ "matched_either": 351,
+ "retake": [
+  {
+   "id": "story:pip-flies:w:sits",
+   "word": "sits",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:artus",
+   "word": "Artus",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:how",
+   "word": "how",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:you",
+   "word": "you",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:all",
+   "word": "all",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:i",
+   "word": "i",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:a",
+   "word": "a",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:she",
+   "word": "she",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:than",
+   "word": "than",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:ever",
+   "word": "ever",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:seen",
+   "word": "seen",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:her",
+   "word": "her",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:egg",
+   "word": "egg",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:for",
+   "word": "for",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:mouth",
+   "word": "mouth",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:carry",
+   "word": "carry",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:under",
+   "word": "under",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:each",
+   "word": "each",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:two",
+   "word": "two",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:no",
+   "word": "no",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:round",
+   "word": "round",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:rubi",
+   "word": "Rubi",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:first",
+   "word": "first",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:artus's",
+   "word": "Artus's",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:ears",
+   "word": "ears",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:rubi's",
+   "word": "Rubi's",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:pip-flies:w:it",
+   "word": "it",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:is",
+   "word": "is",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:late",
+   "word": "late",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:at",
+   "word": "at",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:night",
+   "word": "night",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:max",
+   "word": "max",
+   "heard_in_group": "It is late at night, Max.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:has",
+   "word": "has",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:taken",
+   "word": "taken",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:oren",
+   "word": "oren",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:to",
+   "word": "to",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:the",
+   "word": "the",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:old",
+   "word": "old",
+   "heard_in_group": "has taken Oren to the old.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:school",
+   "word": "school",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:on",
+   "word": "on",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:other",
+   "word": "other",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:side",
+   "word": "side",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:of",
+   "word": "of",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sea",
+   "word": "sea",
+   "heard_in_group": "School on the other side of a sea",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:and",
+   "word": "and",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:nobody",
+   "word": "nobody",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:can",
+   "word": "can",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sleep",
+   "word": "sleep",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:pip",
+   "word": "Pip",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:sits",
+   "word": "sits",
+   "heard_in_group": "And nobody can sleep PIP is it",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:hill",
+   "word": "hill",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:looks",
+   "word": "looks",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:dark",
+   "word": "dark",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:wind",
+   "word": "wind",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:strong",
+   "word": "strong",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tonight",
+   "word": "tonight",
+   "heard_in_group": "Hill looks dark, wind strong tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:moves",
+   "word": "moves",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:trees",
+   "word": "trees",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sings",
+   "word": "sings",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:in",
+   "word": "in",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:grass",
+   "word": "grass",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:artus",
+   "word": "Artus",
+   "heard_in_group": "moves, trees, things, skin, grass, artists.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:comes",
+   "word": "comes",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:out",
+   "word": "out",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:house",
+   "word": "house",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:his",
+   "word": "his",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:warm",
+   "word": "warm",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:coat",
+   "word": "coat",
+   "heard_in_group": "comes out house his warm coat",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:too",
+   "word": "too",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:big",
+   "word": "big",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:he",
+   "word": "he",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:says",
+   "word": "says",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:we",
+   "word": "we",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:can't",
+   "word": "can't",
+   "heard_in_group": "Too big he says we can't",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:walk",
+   "word": "walk",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:over",
+   "word": "over",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:how",
+   "word": "how",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:help",
+   "word": "help",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:listen",
+   "word": "listen",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:you",
+   "word": "you",
+   "heard_in_group": "Walk. Over. Ow. Help. Listen. Yo.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:hear",
+   "word": "hear",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:listens",
+   "word": "listens",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:an",
+   "word": "an",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:owl",
+   "word": "owl",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:that",
+   "word": "that",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:all",
+   "word": "all",
+   "heard_in_group": "hear, listens, an, owl, that, I'll",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:singing",
+   "word": "singing",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:song",
+   "word": "song",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:i",
+   "word": "i",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:don't",
+   "word": "don't",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:know",
+   "word": "know",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:where",
+   "word": "where",
+   "heard_in_group": "Singing song sigh don't know where",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:heard",
+   "word": "heard",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:but",
+   "word": "but",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:every",
+   "word": "every",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:word",
+   "word": "word",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:then",
+   "word": "then",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:very",
+   "word": "very",
+   "heard_in_group": "Heard, but, every, word, then, very.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:quietly",
+   "word": "quietly",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:eyes",
+   "word": "eyes",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:shine",
+   "word": "shine",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:gold",
+   "word": "gold",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:light",
+   "word": "light",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:back",
+   "word": "back",
+   "heard_in_group": "Quietly. Eyes. Shine. Gold. Light. Back.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:wings",
+   "word": "wings",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:never",
+   "word": "never",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sing",
+   "word": "sing",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:like",
+   "word": "like",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:before",
+   "word": "before",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:a",
+   "word": "a",
+   "heard_in_group": "Wings. Never. Sing. Like. Before. They.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:great",
+   "word": "great",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:shadow",
+   "word": "shadow",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:moon",
+   "word": "moon",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:up",
+   "word": "up",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:dragon",
+   "word": "dragon",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:red",
+   "word": "red",
+   "heard_in_group": "Great. Shadow. Moon. Up. Dragon. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:she",
+   "word": "she",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:bigger",
+   "word": "bigger",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:than",
+   "word": "than",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:tree",
+   "word": "tree",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:anything",
+   "word": "anything",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:ever",
+   "word": "ever",
+   "heard_in_group": "Ashi. Bigger. Then. Tree. Anything. Never.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:seen",
+   "word": "seen",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:her",
+   "word": "her",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:are",
+   "word": "are",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:so",
+   "word": "so",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:clouds",
+   "word": "clouds",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:move",
+   "word": "move",
+   "heard_in_group": "A scene, if or, are, so, clouds, move.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:when",
+   "word": "when",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:flies",
+   "word": "flies",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:once",
+   "word": "once",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:around",
+   "word": "around",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:away",
+   "word": "away",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:mountains",
+   "word": "mountains",
+   "heard_in_group": "When, flies, once, around, away, mountains",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:gone",
+   "word": "gone",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:something",
+   "word": "something",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:falls",
+   "word": "falls",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:from",
+   "word": "from",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sky",
+   "word": "sky",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:lands",
+   "word": "lands",
+   "heard_in_group": "Gone. Something. Falls. From. Sky. Lands.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:next",
+   "word": "next",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:scale",
+   "word": "scale",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:as",
+   "word": "as",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:plate",
+   "word": "plate",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:same",
+   "word": "same",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:deep",
+   "word": "deep",
+   "heard_in_group": "Next, scale as a plate, same, deep.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:pip's",
+   "word": "Pip's",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:egg",
+   "word": "egg",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:holds",
+   "word": "holds",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:does",
+   "word": "does",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:not",
+   "word": "not",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:say",
+   "word": "say",
+   "heard_in_group": "Pips, zag, holds, does, not, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:for",
+   "word": "for",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:long",
+   "word": "long",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:time",
+   "word": "time",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:last",
+   "word": "last",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:think",
+   "word": "think",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:came",
+   "word": "came",
+   "heard_in_group": "Before. Long. Time. Last. Think. Came.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:me",
+   "word": "me",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:calling",
+   "word": "calling",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:who",
+   "word": "who",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:fly",
+   "word": "fly",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:maybe",
+   "word": "maybe",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:us",
+   "word": "us",
+   "heard_in_group": "Me, calling, who, fly, maybe, us is",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:get",
+   "word": "get",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:have",
+   "word": "have",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:tries",
+   "word": "tries",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:opens",
+   "word": "opens",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:runs",
+   "word": "runs",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:down",
+   "word": "down",
+   "heard_in_group": "Get, have, tries, opens, runs, down.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:jumps",
+   "word": "jumps",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fast",
+   "word": "fast",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:moment",
+   "word": "moment",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:feet",
+   "word": "feet",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:come",
+   "word": "come",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:off",
+   "word": "off",
+   "heard_in_group": "Jumps, vast, moment, feet, come, off.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:ground",
+   "word": "ground",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:boom",
+   "word": "boom",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:pile",
+   "word": "pile",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:leaves",
+   "word": "leaves",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:head",
+   "word": "head",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:mouth",
+   "word": "mouth",
+   "heard_in_group": "Ground.  Boom.  Pile.  Leaves.  Head.  Mouse.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:sadly",
+   "word": "sadly",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:use",
+   "word": "use",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:them",
+   "word": "them",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:will",
+   "word": "will",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:find",
+   "word": "find",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:someone",
+   "word": "someone",
+   "heard_in_group": "Sadly, use them, will find someone.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:go",
+   "word": "go",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:after",
+   "word": "after",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:now",
+   "word": "now",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:why",
+   "word": "why",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:awake",
+   "word": "awake",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:what",
+   "word": "what",
+   "heard_in_group": "Go. After. Now. Why? Awake. What?",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:him",
+   "word": "him",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:do",
+   "word": "do",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:they",
+   "word": "they",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:day",
+   "word": "day",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:walks",
+   "word": "walks",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:rides",
+   "word": "rides",
+   "heard_in_group": "Him. Do. They. Day. Walks. Rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:gets",
+   "word": "gets",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:colder",
+   "word": "colder",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:cold",
+   "word": "cold",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:keeps",
+   "word": "keeps",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:with",
+   "word": "with",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fire",
+   "word": "fire",
+   "heard_in_group": "gets, colder, cold, keeps, with, fire.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:evening",
+   "word": "evening",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:see",
+   "word": "see",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:tallest",
+   "word": "tallest",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:mountain",
+   "word": "mountain",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:world",
+   "word": "world",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:its",
+   "word": "its",
+   "heard_in_group": "Evening. A sea. Tallest. Mountain. World. It's...",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:top",
+   "word": "top",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:high",
+   "word": "high",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:goes",
+   "word": "goes",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:into",
+   "word": "into",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:went",
+   "word": "went",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:there",
+   "word": "there",
+   "heard_in_group": "Top, high, goes, into, went, there.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:feel",
+   "word": "feel",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:path",
+   "word": "path",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:thin",
+   "word": "thin",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:snow",
+   "word": "snow",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:rock",
+   "word": "rock",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:soon",
+   "word": "soon",
+   "heard_in_group": "Feel. Path. Thin. Snow. Rock. Soon.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tired",
+   "word": "tired",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:puts",
+   "word": "puts",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:climbs",
+   "word": "climbs",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:rocks",
+   "word": "rocks",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:stop",
+   "word": "stop",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:birds",
+   "word": "birds",
+   "heard_in_group": "Tired. Puts. Climbs. Rocks. Stop. Birds.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:green",
+   "word": "green",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:stops",
+   "word": "stops",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:hole",
+   "word": "hole",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:far",
+   "word": "far",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:below",
+   "word": "below",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:only",
+   "word": "only",
+   "heard_in_group": "A green. It stops. A hole. Far. Below. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:ice",
+   "word": "ice",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:bridge",
+   "word": "bridge",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:carry",
+   "word": "carry",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:asks",
+   "word": "asks",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:try",
+   "word": "try",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:one",
+   "word": "one",
+   "heard_in_group": "ICE, BRIDGE, TARY, ASKS, TRY, 1",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:foot",
+   "word": "foot",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:another",
+   "word": "another",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:makes",
+   "word": "makes",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:little",
+   "word": "little",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sound",
+   "word": "sound",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:crack",
+   "word": "crack",
+   "heard_in_group": "Foot and other makes little sound crack",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:slowly",
+   "word": "slowly",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:step",
+   "word": "step",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:by",
+   "word": "by",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:breaks",
+   "word": "breaks",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:behind",
+   "word": "behind",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:blue",
+   "word": "blue",
+   "heard_in_group": "Slowly, step, by, breaks, behind, blue.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:here",
+   "word": "here",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:under",
+   "word": "under",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:white",
+   "word": "white",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:huge",
+   "word": "huge",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:gate",
+   "word": "gate",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:stone",
+   "word": "stone",
+   "heard_in_group": "Here, Lunder, White, Huge, Gate, Stone",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:each",
+   "word": "each",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:words",
+   "word": "words",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:small",
+   "word": "small",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:some",
+   "word": "some",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:letters",
+   "word": "letters",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:broken",
+   "word": "broken",
+   "heard_in_group": "Neat, words, small, some, letters, broken.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:read",
+   "word": "read",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:reads",
+   "word": "reads",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:two",
+   "word": "two",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:trust",
+   "word": "trust",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:stay",
+   "word": "stay",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:way",
+   "word": "way",
+   "heard_in_group": "Read. Reads. 2. Trust. Stay. Way.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:happens",
+   "word": "happens",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:just",
+   "word": "just",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:open",
+   "word": "open",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:land",
+   "word": "land",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:no",
+   "word": "no",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:dragons",
+   "word": "dragons",
+   "heard_in_group": "Happens. Just. Open. Land. Now. Dragons.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:everywhere",
+   "word": "everywhere",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:sun",
+   "word": "sun",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:lake",
+   "word": "lake",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:play",
+   "word": "play",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:if",
+   "word": "if",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:round",
+   "word": "round",
+   "heard_in_group": "Everywhere. A sun. A lake. A play. If. Around.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:nests",
+   "word": "nests",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:nest",
+   "word": "nest",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:eggs",
+   "word": "eggs",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:look",
+   "word": "look",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:quiet",
+   "word": "quiet",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:kind",
+   "word": "kind",
+   "heard_in_group": "Nests, nest, eggs, look, quiet, kind",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:near",
+   "word": "near",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:am",
+   "word": "am",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:rubi",
+   "word": "Rubi",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:voice",
+   "word": "voice",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:thunder",
+   "word": "thunder",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:queen",
+   "word": "queen",
+   "heard_in_group": "Near, AM, Rube, Voice, Thunder, Queen",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:my",
+   "word": "my",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:son",
+   "word": "son",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tells",
+   "word": "tells",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:story",
+   "word": "story",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:ago",
+   "word": "ago",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:was",
+   "word": "was",
+   "heard_in_group": "My son tells a story ago was",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:bad",
+   "word": "bad",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:storm",
+   "word": "storm",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:worst",
+   "word": "worst",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:hundred",
+   "word": "hundred",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:years",
+   "word": "years",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:took",
+   "word": "took",
+   "heard_in_group": "Bad. Storm. Worst. Hundred. Years. Took.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:looked",
+   "word": "looked",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:forest",
+   "word": "forest",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:river",
+   "word": "river",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:year",
+   "word": "year",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:found",
+   "word": "found",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:kept",
+   "word": "kept",
+   "heard_in_group": "Looked, forest, river, year, found, kept",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:safe",
+   "word": "safe",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:party",
+   "word": "party",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:make",
+   "word": "make",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:knows",
+   "word": "knows",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:later",
+   "word": "later",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:this",
+   "word": "this",
+   "heard_in_group": "safe, party, make, knows, later, this",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:your",
+   "word": "your",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:home",
+   "word": "home",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:family",
+   "word": "family",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:beautiful",
+   "word": "beautiful",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:happy",
+   "word": "happy",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:first",
+   "word": "first",
+   "heard_in_group": "Your home, family, beautiful, happy, versed.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:our",
+   "word": "our",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:friend",
+   "word": "friend",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:needs",
+   "word": "needs",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:cries",
+   "word": "cries",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:smiles",
+   "word": "smiles",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:must",
+   "word": "must",
+   "heard_in_group": "Our friend needs, cries, smiles, must",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:learn",
+   "word": "learn",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:morning",
+   "word": "morning",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:jump",
+   "word": "jump",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:life",
+   "word": "life",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:did",
+   "word": "did",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:edge",
+   "word": "edge",
+   "heard_in_group": "Learn. Morning. Jump. Life. Did. Edge.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fall",
+   "word": "fall",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:again",
+   "word": "again",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:remember",
+   "word": "remember",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:could",
+   "word": "could",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:were",
+   "word": "were",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:hard",
+   "word": "hard",
+   "heard_in_group": "Fall. Again. Remember. Could. Were. Hard.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:learned",
+   "word": "learned",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:piece",
+   "word": "piece",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:whole",
+   "word": "whole",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:flying",
+   "word": "flying",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:takes",
+   "word": "takes",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:highest",
+   "word": "highest",
+   "heard_in_group": "learned, peace, whole, flying, takes, highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:nothing",
+   "word": "nothing",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:enough",
+   "word": "enough",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fight",
+   "word": "fight",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:let",
+   "word": "let",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:hold",
+   "word": "hold",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:even",
+   "word": "even",
+   "heard_in_group": "Nothing, enough, fight, let, hold, even.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:faster",
+   "word": "faster",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fighting",
+   "word": "fighting",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:stronger",
+   "word": "stronger",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:closes",
+   "word": "closes",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:catches",
+   "word": "catches",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:carries",
+   "word": "carries",
+   "heard_in_group": "Faster. Fighting. Stronger. Closes. Catches. Carries.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:young",
+   "word": "young",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:called",
+   "word": "called",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:flint",
+   "word": "Flint",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:laughs",
+   "word": "laughs",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:laughing",
+   "word": "laughing",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:broke",
+   "word": "broke",
+   "heard_in_group": "Young, called, flint, laughs, laughing, broke.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:or",
+   "word": "or",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:wait",
+   "word": "wait",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:through",
+   "word": "through",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:artus's",
+   "word": "Artus's",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:ears",
+   "word": "ears",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:close",
+   "word": "close",
+   "heard_in_group": "or wait through artises, years close.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:second",
+   "word": "second",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:shouts",
+   "word": "shouts",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:really",
+   "word": "really",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:much",
+   "word": "much",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:lights",
+   "word": "lights",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:rang",
+   "word": "rang",
+   "heard_in_group": "A second, a shouts, really, much, lights, rang.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:bells",
+   "word": "bells",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:stars",
+   "word": "stars",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:black",
+   "word": "black",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tall",
+   "word": "tall",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:wizard's",
+   "word": "wizard's",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tower",
+   "word": "tower",
+   "heard_in_group": "Bells, stars, black, tall, wizards, tower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:full",
+   "word": "full",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:ones",
+   "word": "ones",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:ring",
+   "word": "ring",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:their",
+   "word": "their",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:mouths",
+   "word": "mouths",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:shines",
+   "word": "shines",
+   "heard_in_group": "Full. Ones. Ring. Their. Mouths. Shines.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:edges",
+   "word": "edges",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:rubi's",
+   "word": "Rubi's",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:homes",
+   "word": "homes",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:better",
+   "word": "better",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:brighter",
+   "word": "brighter",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:going",
+   "word": "going",
+   "heard_in_group": "edges, rubies, homes, better, brighter, going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:grow",
+   "word": "grow",
+   "heard_in_group": "Grow. More. Saddle. Anywhere. Different.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:more",
+   "word": "more",
+   "heard_in_group": "Grow. More. Saddle. Anywhere. Different.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:saddle",
+   "word": "saddle",
+   "heard_in_group": "Grow. More. Saddle. Anywhere. Different.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:anywhere",
+   "word": "anywhere",
+   "heard_in_group": "Grow. More. Saddle. Anywhere. Different.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:different",
+   "word": "different",
+   "heard_in_group": "Grow. More. Saddle. Anywhere. Different.",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}

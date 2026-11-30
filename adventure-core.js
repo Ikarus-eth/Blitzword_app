@@ -42,20 +42,31 @@
     return of(s).missions[id] ||= {wins:0,attempts:0,correct:0,activeMs:0,duels:0,riddles:{},completedAt:null,plays:0};
   }
   function campaignComplete(s,id){return Data.campaigns.find(c=>c.id===id)?.missions.every(id=>of(s).missions[id]?.completedAt)||false;}
-  // Pip Grows Up (12 November 2026). From 44,000 XP, until its story is read, Pip's XP is held and quests pause.
-  const GROWTH=Content.growth||{holdXP:Infinity,stage:Infinity,campaign:null};
-  function isGrowth(id){return !!GROWTH.campaign&&Data.byId[id]?.campaign===GROWTH.campaign;}
-  function growthRead(s){return !!GROWTH.campaign&&campaignComplete(s,GROWTH.campaign);}
-  function growthHeld(s){return (s.dragon?.stage||0)<GROWTH.stage&&!growthRead(s);}
-  function growthDue(s){return growthHeld(s)&&(s.dragon?.xp||0)>=GROWTH.holdXP;}
-  function growthOpen(s){return growthRead(s)||(s.dragon?.xp||0)>=GROWTH.holdXP;}
-  function growthNext(s){return Data.campaigns.find(c=>c.id===GROWTH.campaign)?.missions.find(id=>!of(s).missions[id]?.completedAt)||null;}
+  // Story gates (Pip Grows Up, 12 November 2026; Pip Learns to Fly, 30 November 2026). A gate opens at its hold XP
+  // (Pip's XP is held there) or, with no hold, when its `after` campaign is finished; until its story is read,
+  // quests pause and Pip cannot reach its form. Only gates whose own campaign is loaded count.
+  const GROWTHS=(Content.growths||(Content.growth?[Content.growth]:[])).filter(g=>Data.campaigns.some(c=>c.id===g.campaign));
+  const GROWTH=GROWTHS[0]||{holdXP:Infinity,stage:Infinity,campaign:null};
+  function growthOf(id){const campaign=Data.byId[id]?.campaign||id;return GROWTHS.find(g=>g.campaign===campaign)||null;}
+  function gateAt(stage){return GROWTHS.find(g=>g.stage===stage)||null;}
+  // The gate Pip is waiting at now: the first whose form he has not reached and whose story is unread.
+  function gate(s){const stage=s.dragon?.stage||0;return GROWTHS.find(g=>stage<g.stage&&!campaignComplete(s,g.campaign))||null;}
+  function isGrowth(id){return !!growthOf(id)&&!!Data.byId[id];}
+  function growthCampaign(s){const c=of(s).current;return growthOf(c?.missionId)?.campaign||gate(s)?.campaign||GROWTH.campaign;}
+  function growthRead(s,campaign=growthCampaign(s)){return !!campaign&&campaignComplete(s,campaign);}
+  function growthHeld(s){return !!gate(s);}
+  function gateReached(s,g){return g.holdXP!=null?(s.dragon?.xp||0)>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
+  function growthDue(s){const g=gate(s);return !!g&&gateReached(s,g);}
+  function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||(g.holdXP==null?gate(s)===g:true)&&gateReached(s,g));}
+  // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.
+  function stageReady(s,campaign){const need=Data.campaigns.find(c=>c.id===campaign)?.needsStage;return !need||!gateAt(need)||(s.dragon?.stage||0)>=need;}
+  function growthNext(s){const g=gate(s);return g&&Data.campaigns.find(c=>c.id===g.campaign)?.missions.find(id=>!of(s).missions[id]?.completedAt)||null;}
   function unlocked(s,id){
     const m=Data.byId[id];if(!m)return false;
-    if(isGrowth(id))return growthOpen(s)&&m.requires.every(id=>of(s).missions[id]?.completedAt);
+    if(isGrowth(id))return growthOpen(s,m.campaign)&&m.requires.every(id=>of(s).missions[id]?.completedAt);
     if(growthDue(s))return false;
     const index=Data.campaigns.findIndex(c=>c.id===m.campaign);
-    return index>=0&&Data.campaigns.slice(0,index).every(c=>c.growth||campaignComplete(s,c.id))&&m.requires.every(id=>of(s).missions[id]?.completedAt);
+    return index>=0&&stageReady(s,m.campaign)&&Data.campaigns.slice(0,index).every(c=>c.growth||campaignComplete(s,c.id))&&m.requires.every(id=>of(s).missions[id]?.completedAt);
   }
   function snapshot(s){return copy({battle:s.battle,result:s.result,teaching:s.teaching,handoff:s.handoff,round:s.math.round,scene:s.story.scene,mapPending:s.story.mapPending,activity:s.activity,session:s.session});}
   function restore(s,r){
@@ -385,5 +396,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {guardian,secondFriend,GROWTH,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });

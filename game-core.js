@@ -302,14 +302,15 @@
   // While Pip waits for his growth story, ordinary XP stops at the hold (44,000); the story's own XP stops one
   // short of the next form, and only its last right answer (`final`) takes Pip there (12 November 2026).
   function xpRoom(s,kind,final){
-    if(!Adventure.growthHeld(s))return Infinity;
-    const G=Adventure.GROWTH,cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
+    const G=Adventure.gate(s);if(!G||G.holdXP==null)return Infinity;
+    const cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
     return Math.max(0,cap-(s.dragon.xp||0));
   }
   function awardXP(s,base,kind,now,{boost=false,trackBattle=true,final=false}={}){
     let extra=boost&&bonusProgress(s,now).active?Math.round(base*XP_MULTIPLIER)-base:0,amount=base+extra;
     const room=xpRoom(s,kind,final);if(amount>room){amount=room;extra=Math.max(0,Math.min(extra,amount-base));base=amount-extra;}
-    if(kind==='growth'&&final)amount=Math.max(amount,Content.dragonStages[Adventure.GROWTH.stage].xp-(s.dragon.xp||0));
+    const story=kind==='growth'&&final?Adventure.growthOf(Adventure.of(s).current?.missionId):null;
+    if(story)amount=Math.max(amount,Content.dragonStages[story.stage].xp-(s.dragon.xp||0));
     s.dragon.xp+=amount;
     const day=s.rewards.xpDays[dayKey(now)] ||= {total:0,boost:0};day.total+=amount;day.boost+=extra;day[kind]=(day[kind]||0)+base;
     if(trackBattle&&s.battle&&!s.battle.demo)s.battle.xpEarned=(s.battle.xpEarned||0)+amount;
@@ -845,7 +846,9 @@
     return {xp,stage,current:Content.dragonStages[stage],next,remaining:next?Math.max(0,next.xp-xp):0,activeMs,
       minutesRemaining:0,daysRemaining:0,elapsedDays:0,
       fraction,startXP:start,steps,nextStepXP,stepRemaining:next?Math.ceil(Math.max(0,nextStepXP-xp)):0,
-      growthStory:Adventure.growthDue(s)};
+      growthStory:Adventure.growthDue(s),
+      // Enough XP for the next form, but its story gate is not open yet (Pip Learns to Fly waits for chapter 9).
+      storyWait:next&&xp>=next.xp&&!Adventure.growthDue(s)&&Adventure.gate(s)?.stage===stage+1?Adventure.gate(s).wait||null:null};
   }
   function syncProgress(s,now=Date.now()){
     for (let i=0;i<Content.areas.length&&s.expedition?.context!=='mission';i++){
@@ -864,7 +867,7 @@
     }
     if(s.expedition?.context!=='mission')completeReviewChapter(s,now);
     for(let stage=s.dragon.stage+1;stage<Content.dragonStages.length;stage++){
-      if(stage===Adventure.GROWTH.stage&&!Adventure.growthRead(s))break;
+      const gate=Adventure.gateAt(stage);if(gate&&!Adventure.campaignComplete(s,gate.campaign))break;
       if(s.dragon.xp>=Content.dragonStages[stage].xp){s.dragon.stage=stage;s.dragon.growthOrigin={stage,xp:Content.dragonStages[stage].xp};}else break;
     }
   }

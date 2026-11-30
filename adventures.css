@@ -224,6 +224,26 @@
  #battle.riding.hasQuestCompanion{--rider-h:37%}
 }
 @media(prefers-reduced-motion:reduce){#battle.riding .battleHero .riderArt,#battle.riding .battleHero.riderCast{animation:none}.teamStrike.pipStrike .pipEmber{display:none}}
+/* Flying Pip, 30 November 2026: after Pip Learns to Fly the rider hovers in every fight, a little above the
+   ground, with a soft shadow below him. A quest fight with a flying creature is a sky battle: a sky picture
+   instead of the place, no ground shadow, the creature hovers too, and a guardian stands on a little cloud. */
+#battle.flying{--hover-lift:46px}
+#battle.flying .battleHero{bottom:calc(var(--rider-bottom,128px) + var(--hover-lift));aspect-ratio:var(--rider-ratio,777/617)}
+#battle.flying .battleHero .riderArt{animation:rider-hover 3.4s ease-in-out infinite}
+#battle.flying .battleHero::after{content:'';position:absolute;left:14%;right:24%;bottom:calc(-1 * var(--hover-lift) - 6px);height:16px;border-radius:50%;
+ background:radial-gradient(closest-side,#0b1e1659,#0b1e1600);pointer-events:none;animation:hover-shadow 3.4s ease-in-out infinite}
+#battle.skyBattle .battleHero::after{display:none}
+#battle.skyBattle #enemyFace:not(.enemyHit):not(.enemyAttack):not(.enemyDefeated){animation:sky-enemy 3s ease-in-out infinite}
+#battle.skyBattle .battleCompanion::after{content:'';position:absolute;left:-6%;right:-6%;bottom:-10px;height:26px;border-radius:999px;pointer-events:none;z-index:-1;
+ background:radial-gradient(ellipse at 30% 40%,#fff 0 38%,#fff0 40%),radial-gradient(ellipse at 62% 35%,#fff 0 42%,#fff0 44%),linear-gradient(#f4f8ff,#d9e7f7);
+ box-shadow:0 4px 10px #3d6f9a33}
+@keyframes rider-hover{0%,100%{translate:0 0;rotate:-.6deg}50%{translate:0 -14px;rotate:.8deg}}
+@keyframes hover-shadow{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.82);opacity:.6}}
+@keyframes sky-enemy{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@media(orientation:portrait){#battle.flying{--hover-lift:38px}}
+@media(max-height:580px) and (orientation:landscape){#battle.flying{--hover-lift:22px}}
+@media(max-width:700px) and (orientation:portrait){#battle.flying{--hover-lift:26px}}
+@media(prefers-reduced-motion:reduce){#battle.flying .battleHero .riderArt,#battle.flying .battleHero::after,#battle.skyBattle #enemyFace{animation:none}}
 /* Pip Grows Up banner: shown in camp and before a waiting quest while Pip's XP is held at 44,000. */
 .growthBanner{display:grid;grid-template-columns:clamp(96px,14vw,150px) 1fr;gap:6px 18px;align-items:center;margin:4px 0 18px;padding:14px 18px;border-radius:18px;color:#26472c;box-shadow:0 0 0 3px #f5c56588,0 0 26px #f5c56566}
 .growthBannerPip{display:block;width:100%;aspect-ratio:1.25;filter:drop-shadow(0 0 12px #ffd36e) drop-shadow(0 0 4px #ffe9a8);animation:growth-glow 2.4s ease-in-out infinite}

@@ -7,7 +7,7 @@ const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
 const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
 const ids=new Set(M.missions.map(m=>m.id));
-function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
+function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)&&m.campaign!=='pip-flies'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
 function win(s,now=NOW){
   assert.equal(C.startMissionBattle(s,now),true);s.battle.introPending=false;
   while(s.battle.enemyHealth>0){const q=C.prepareBattle(s,now);q.phase='choices';assert.equal(C.answerBattle(s,q.target,now+=8000).correct,true);}
@@ -65,6 +65,8 @@ test('Dark Wizard: every story word can be heard and every content word has a si
 test('Dark Wizard: the released chapters play through fight, fight, story, fight, fight, story and survive saves',()=>{
   let s=fresh(),now=NOW;
   for(const id of M.missions.map(m=>m.id)){
+    // After chapter 9 the flying story opens and chapter 10 waits for Flying Pip (tested in pip-flies tests).
+    if(A.growthDue(s)){for(const f of A.Data.campaigns.find(c=>c.id===A.gate(s).campaign).missions)A.stats(s,f).completedAt=new Date(now).toISOString();s.dragon.xp=Math.max(s.dragon.xp,70000);s=C.migrate(JSON.parse(JSON.stringify(s)));}
     assert.equal(C.startMission(s,id,now),true,id);
     for(let k=0;k<2;k++)now=win(s,now);
     assert.equal(A.story(s).which,0);readAll(s,now);assert.equal(answerAll(s,now).storyDone,'mid');
