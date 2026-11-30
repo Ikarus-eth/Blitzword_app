@@ -21,8 +21,7 @@ jobs:
             sleep 30
           done
           bad=0; n=0
-          for f in index.html narration.js content.js missions.js enemy-art.js assets/battle-motion/runtime.js assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice/manifest.js $(git ls-files "assets/adventures/dark-wizard/rm-*.webp" "assets/enemies/approved-20261129/*" "assets/narration/november-creatures/drum-woodpecker-*" | tr "
-" " "); do
+          for f in index.html narration.js content.js missions.js enemy-art.js assets/battle-motion/runtime.js assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice/manifest.js $(git ls-files "assets/adventures/dark-wizard/rm-*.webp" "assets/enemies/approved-20261129/*" "assets/narration/november-creatures/drum-woodpecker-*"); do
             n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
             if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
           done
