@@ -4180,6 +4180,1194 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "hr-door",
+  "campaign": "hidden-garden",
+  "voiceSet": "dark-wizard",
+  "name": "The Door Under the Sea",
+  "place": "The Old School",
+  "families": [
+   "glow-starfish",
+   "coral-slug"
+  ],
+  "goal": "Find a way into the school.",
+  "item": "A stone starfish",
+  "symbol": "stone",
+  "intro": "The old school is black and broken. Learn the new words, then read part 1 of chapter 10.",
+  "ending": "You read part 1! The stairs go down under the sea.",
+  "requires": [],
+  "area": "dark-ch17",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "Back to the Sea",
+   "pages": [
+    [
+     "When Artus and Pip came home, Artus told Grandma and Jet everything.",
+     "“I am coming with you,” said Jet. “That wizard took my fire once. He won’t take Pip’s fire.”",
+     "“And I am coming too,” said Gus. “Oren is my friend. And a giant is good to have when there is trouble.”"
+    ],
+    [
+     "Grandma gave them bread, cheese and a bottle of hot soup. Then they went to the sea. Artus flew on Pip, and Jet flew next to them. Gus walked below, with very big steps.",
+     "They flew high over a waterfall, and Gus walked beside it. Then they had to climb over a big hill against the wind.",
+     "At last they saw it: the old school on the rocks.",
+     "But it was not a white school now. The walls were black and broken, and the garden was full of stones. Nobody had been there for a long, long time."
+    ],
+    [
+     "There was black smoke over the door, like a wall.",
+     "Artus held up the silver torch. Its light went into the smoke, and the smoke turned into thin grey air.",
+     "But behind the smoke there was no door. There was only a wall of stone."
+    ],
+    [
+     "“There must be a way in,” said Artus. “Look everywhere.”",
+     "Jet flew over the roof. Gus looked behind the school. Pip looked in the old garden.",
+     "Then Pip called them. “Come and see this!”"
+    ],
+    [
+     "On a big rock by the sea, there was a starfish made of stone. It was as big as a table, and it had five long legs.",
+     "Under it there were some words: Only a friend of the sea can come in.",
+     "“A friend of the sea?” said Gus. “Who is that?”",
+     "Artus looked at the stone starfish for a long time. Then he had an idea."
+    ]
+   ],
+   "stretch": [
+    "starfish"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-door-a.webp",
+    "assets/adventures/dark-wizard/hr-door-a.webp",
+    "assets/adventures/dark-wizard/hr-door-a.webp",
+    "assets/adventures/dark-wizard/hr-door-a.webp",
+    "assets/adventures/dark-wizard/hr-door-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-door-m1",
+     "prompt": "Why did Gus want to come?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren is his friend"
+      },
+      {
+       "id": "1",
+       "label": "He wanted some soup"
+      },
+      {
+       "id": "2",
+       "label": "Grandma told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "hr-door-m2",
+     "prompt": "What was behind the smoke at the door of the school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A wall of stone"
+      },
+      {
+       "id": "1",
+       "label": "A secret door"
+      },
+      {
+       "id": "2",
+       "label": "Max"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    }
+   ]
+  },
+  "story": {
+   "title": "The Door Under the Sea",
+   "targets": [
+    "step",
+    "turned",
+    "air",
+    "soft",
+    "trouble",
+    "turn",
+    "wheel",
+    "orange"
+   ],
+   "pages": [
+    [
+     "“Max had only one friend,” said Artus. “The puffin. A bird of the sea.”",
+     "“But the puffin is not here,” said Jet.",
+     "“No,” said Artus. “But the sea is here.”"
+    ],
+    [
+     "Artus took water from the sea in his hands. He put the water on the stone starfish, on all five legs.",
+     "For a moment, it did nothing. Then the starfish began to turn, like a big wheel.",
+     "With a big sound, the rock opened. Under it there were old stone stairs. They went down and down, under the sea."
+    ],
+    [
+     "It was very dark on the stairs. Artus held up the silver torch, and Jet made a little fire in his mouth.",
+     "On the wall there was a sea slug. It was orange and white, and it was as small as a cookie. When the light hit it, it began to make its own light.",
+     "Then there was another one, and another one. Soon there were hundreds of little sea slugs on the walls, and they all made a soft light."
+    ],
+    [
+     "“They show us the way,” said Pip.",
+     "On the walls there were pictures, old pictures made with a stick in the stone. A house by the sea. A big wave. A boy alone on the rocks.",
+     "“Max made these,” said Artus in a quiet voice. “When he was a boy.”"
+    ],
+    [
+     "Then they heard a voice. It came from deep down the stairs.",
+     "“Good, Artus,” said the voice of Max. “You found my secret door. I knew you could. Come down. Oren is here.”",
+     "Then he laughed, and the laugh came back from the walls, again and again."
+    ],
+    [
+     "Gus looked down the dark stairs. He was so big that he had to go down on his hands.",
+     "“I don’t like this place,” he said.",
+     "“Nobody likes this place,” said Jet.",
+     "But they went down the stairs together, one step at a time, into the dark under the sea."
+    ]
+   ],
+   "stretch": [
+    "puffin",
+    "slug",
+    "slugs",
+    "starfish"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-door-b.webp",
+    "assets/adventures/dark-wizard/hr-door-b.webp",
+    "assets/adventures/dark-wizard/hr-door-b.webp",
+    "assets/adventures/dark-wizard/hr-door-b.webp",
+    "assets/adventures/dark-wizard/hr-door-b.webp",
+    "assets/adventures/dark-wizard/hr-door-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-door-q1",
+     "prompt": "What did the stone starfish do when it was wet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It began to turn like a wheel"
+      },
+      {
+       "id": "1",
+       "label": "It began to sing"
+      },
+      {
+       "id": "2",
+       "label": "It jumped into the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "hr-door-q2",
+     "prompt": "What made the light on the stairs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Hundreds of little sea slugs"
+      },
+      {
+       "id": "1",
+       "label": "Max’s black ring"
+      },
+      {
+       "id": "2",
+       "label": "The moon"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-door-q3",
+     "prompt": "Who made the pictures on the walls?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max, when he was a boy"
+      },
+      {
+       "id": "1",
+       "label": "Oren"
+      },
+      {
+       "id": "2",
+       "label": "Gus"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "hr-dark",
+  "campaign": "hidden-garden",
+  "voiceSet": "dark-wizard",
+  "name": "The Deep Water",
+  "place": "The Tunnels",
+  "families": [
+   "puff-skunk",
+   "tide-hammerhead"
+  ],
+  "goal": "Get through the tunnels.",
+  "item": "A very bad smell",
+  "symbol": "map",
+  "intro": "The tunnels are wet and dark. Learn the new words, then read part 2.",
+  "ending": "You read part 2! Something big is behind the door.",
+  "requires": [
+   "hr-door"
+  ],
+  "area": "dark-ch18",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "A Smell in the Dark",
+   "pages": [
+    [
+     "At the end of the stairs there was a long tunnel. It was wet and cold, and it was very dark.",
+     "Lots of tiny mice ran by their feet, and water fell from the roof.",
+     "“Are you sure this is the way?” asked Gus.",
+     "“Really sure?” asked Jet.",
+     "“No,” said Artus. “But it is the only way.”",
+     "“Whisper,” said Artus. “Max must not hear us.”",
+     "They walked for a long time. Then Pip stopped.",
+     "“There is something in the tunnel with us,” he whispered. “Something black and white.”"
+    ],
+    [
+     "Artus held up the torch. In the tunnel there was a small animal with a long black and white tail.",
+     "“Oh,” said Gus. “It is just a little skunk.”",
+     "“Don’t make it afraid!” said Artus. But it was too late."
+    ],
+    [
+     "Pip was so scared that a big flame came out of his mouth.",
+     "The skunk jumped. Then it turned around and put its tail up.",
+     "And then there was a smell. It was the worst smell in the world."
+    ],
+    [
+     "Gus held his nose. Jet fell out of the air. Pip’s eyes were full of water.",
+     "“Run!” shouted Artus.",
+     "They ran and ran down the tunnel, and the skunk went the other way, very happy."
+    ],
+    [
+     "At last, they stopped. They all had the smell of skunk now.",
+     "Jet began to laugh. Then Pip began to laugh. Then Gus laughed so much that stones fell from the roof.",
+     "“That was the worst thing in the tunnel,” said Jet. Then they were quiet, because at the end of the tunnel there was black water."
+    ]
+   ],
+   "stretch": [
+    "skunk",
+    "smell"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-dark-a.webp",
+    "assets/adventures/dark-wizard/hr-dark-a.webp",
+    "assets/adventures/dark-wizard/hr-dark-a.webp",
+    "assets/adventures/dark-wizard/hr-dark-a.webp",
+    "assets/adventures/dark-wizard/hr-dark-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-dark-m1",
+     "prompt": "Why did the skunk put its tail up?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Pip scared it with his flame"
+      },
+      {
+       "id": "1",
+       "label": "It was happy to see them"
+      },
+      {
+       "id": "2",
+       "label": "Gus pushed it"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-dark-m2",
+     "prompt": "How did they all feel after they ran from the skunk?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They laughed, because it was funny"
+      },
+      {
+       "id": "1",
+       "label": "They cried, because they were lost"
+      },
+      {
+       "id": "2",
+       "label": "They were angry with Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Deep Water",
+   "targets": [
+    "sure",
+    "side",
+    "tiny",
+    "mice",
+    "really",
+    "whisper",
+    "late",
+    "escape"
+   ],
+   "pages": [
+    [
+     "The tunnel was full of water now. It was black and deep and very cold.",
+     "“I can’t swim very well,” said Pip in a small voice.",
+     "“I can’t swim at all,” said Jet."
+    ],
+    [
+     "“But I can walk,” said Gus. “The water only comes up to my legs.”",
+     "So Gus put Pip on his back. Then Artus and Jet climbed on Pip.",
+     "Gus walked into the black water, slowly, with careful steps."
+    ],
+    [
+     "In the middle of the water, something swam under them. Something long and grey.",
+     "Then a head came up out of the water. It was the head of a shark, but it was a very funny head. It was long from side to side, like a big hammer.",
+     "“A hammerhead!” shouted Artus."
+    ],
+    [
+     "The hammerhead swam around Gus, again and again. “Quickly, Gus!” said Jet. Then it came at his legs, very fast, with its mouth open.",
+     "Artus looked around. There was no way to escape.",
+     "But Gus was a giant. He just looked down at the shark.",
+     "“No,” he said, in a very big voice. “Go away. Now.”"
+    ],
+    [
+     "The shark looked up at Gus. Gus looked down at the shark.",
+     "Then the shark turned around and swam away into the dark, as fast as it could.",
+     "Jet laughed. “Even sharks are afraid of Gus,” he said.",
+     "At last, Gus put Pip down on a big rock. Pip was wet, and he still had the smell of skunk.",
+     "“This is the worst journey ever,” said Pip.",
+     "“No,” said Jet. “The worst journey was in Grax’s cage.” And Pip had to laugh."
+    ],
+    [
+     "At the end of the water there were more stairs. They climbed up, and they came to a big round door.",
+     "On the door there was a picture of a big animal with big stone plates on its back.",
+     "And from behind the door, they heard it: a very big sound, like a mountain that woke up."
+    ]
+   ],
+   "stretch": [
+    "cage",
+    "hammer",
+    "hammerhead",
+    "skunk",
+    "smell"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-dark-b.webp",
+    "assets/adventures/dark-wizard/hr-dark-b.webp",
+    "assets/adventures/dark-wizard/hr-dark-b.webp",
+    "assets/adventures/dark-wizard/hr-dark-b.webp",
+    "assets/adventures/dark-wizard/hr-dark-b.webp",
+    "assets/adventures/dark-wizard/hr-dark-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-dark-q1",
+     "prompt": "How did they get over the deep water?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Gus walked through it with them on his back"
+      },
+      {
+       "id": "1",
+       "label": "They swam"
+      },
+      {
+       "id": "2",
+       "label": "Jet flew with them"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "hr-dark-q2",
+     "prompt": "Why was the head of the shark funny?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was long from side to side"
+      },
+      {
+       "id": "1",
+       "label": "It was red"
+      },
+      {
+       "id": "2",
+       "label": "It had a crown"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-dark-q3",
+     "prompt": "Why did the shark swim away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was afraid of Gus"
+      },
+      {
+       "id": "1",
+       "label": "Pip made a flame"
+      },
+      {
+       "id": "2",
+       "label": "Artus held up the silver torch"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "hr-guard",
+  "campaign": "hidden-garden",
+  "voiceSet": "dark-wizard",
+  "name": "The Stone Guard",
+  "place": "The Big Room",
+  "families": [
+   "crystal-stegosaurus",
+   "storm-cockatoo"
+  ],
+  "goal": "Get past the stone guard.",
+  "item": "A song of the phoenix",
+  "symbol": "chest",
+  "intro": "A bird that can talk knows a secret. Learn the new words, then read part 3.",
+  "ending": "You read part 3! The last door is open.",
+  "requires": [
+   "hr-dark"
+  ],
+  "area": "dark-ch19",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "The Talking Bird",
+   "pages": [
+    [
+     "Before they could open the door, a bird flew down from the roof of the tunnel.",
+     "It was white, with a big yellow crown on its head. It sat on Gus’s hand.",
+     "It was a lovely bird.",
+     "“Good morning!” said the bird. “Good morning! Good morning!”"
+    ],
+    [
+     "“A cockatoo!” said Artus. “Some of these birds can talk.”",
+     "The cockatoo looked at them with its black eyes. Then it said, “Max is sad. Max is sad.”",
+     "Artus looked at Pip. “Max said that,” he whispered. “Long ago. The bird heard him.”"
+    ],
+    [
+     "“What else did Max say?” asked Artus.",
+     "The cockatoo jumped up and down. Then it said, in the voice of a boy: “Don’t look at its eyes. Never look at its eyes.”",
+     "“Whose eyes?” said Jet. But the cockatoo flew away."
+    ],
+    [
+     "The big round door began to open, on its own.",
+     "Behind it was a huge room. In the middle of the room there was a stone animal, as big as a house. It had big plates on its back and a tail with four long horns.",
+     "“A stegosaurus,” said Artus. “A stone stegosaurus.”"
+    ],
+    [
+     "Then the stone stegosaurus began to move. It turned its big head, very slowly. Its eyes began to open.",
+     "“Don’t look at its eyes!” shouted Artus. “Close your eyes! Everybody!”",
+     "But Gus did not close his eyes in time. He looked, just for a moment, and at once his legs were grey and hard. His legs were stone!"
+    ]
+   ],
+   "stretch": [
+    "cockatoo",
+    "horns",
+    "stegosaurus"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-guard-a.webp",
+    "assets/adventures/dark-wizard/hr-guard-a.webp",
+    "assets/adventures/dark-wizard/hr-guard-a.webp",
+    "assets/adventures/dark-wizard/hr-guard-a.webp",
+    "assets/adventures/dark-wizard/hr-guard-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-guard-m1",
+     "prompt": "Who did the cockatoo hear long ago?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max"
+      },
+      {
+       "id": "1",
+       "label": "Oren"
+      },
+      {
+       "id": "2",
+       "label": "Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "hr-guard-m2",
+     "prompt": "What did the stone eyes of the stegosaurus do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They made Gus’s legs into stone"
+      },
+      {
+       "id": "1",
+       "label": "They made a big fire"
+      },
+      {
+       "id": "2",
+       "label": "They made Gus sleep"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Stone Guard",
+   "targets": [
+    "close",
+    "talk",
+    "whose",
+    "dream",
+    "beautiful",
+    "nearly",
+    "push",
+    "finally"
+   ],
+   "pages": [
+    [
+     "“I can’t move!” shouted Gus. The stone went up his legs, slowly, to his middle.",
+     "Artus, Pip and Jet closed their eyes. But now they couldn’t see anything. And they could hear the stegosaurus coming, step by step.",
+     "Boom. Boom. Boom.",
+     "Gus felt like he was in a bad dream."
+    ],
+    [
+     "Then there was a new sound. It was the song of a bird. The song was so beautiful that Artus nearly opened his eyes.",
+     "Artus wanted to sing with it.",
+     "“The phoenix!” shouted Jet. “It is the red phoenix!”",
+     "The red and gold phoenix flew around the room with its song. Its wings were as bright as the sun."
+    ],
+    [
+     "The phoenix flew at the head of the stegosaurus. It put its fire wings over the stone eyes.",
+     "Now the stegosaurus couldn’t see. It turned around and around, and its tail hit the walls.",
+     "“Now, Pip!” shouted Artus. “Open your eyes and push!”"
+    ],
+    [
+     "Pip ran at the stone stegosaurus as fast as he could. He pushed it with his head, as hard as he could.",
+     "The stegosaurus went back. One step. Two steps. Then its back feet went into the deep black water.",
+     "With a huge sound, it fell into the water and broke into a hundred pieces."
+    ],
+    [
+     "The room was quiet. The phoenix sat on Gus’s head, with a soft song.",
+     "Slowly, the grey stone went down Gus’s legs, and his legs were legs again.",
+     "“Thank you, little bird,” said Gus. He was so happy that he cried.",
+     "“You came to rescue me.”",
+     "Finally, the giant could walk again. He jumped up and down,."
+    ],
+    [
+     "Then the cockatoo came back. It sat on a door at the end of the room, and it said, in Max’s voice:",
+     "“Come in, Artus. Come in. I am here.”",
+     "Artus looked at his friends. Pip stood next to him. Jet sat on Pip’s head. Gus held up his big hands.",
+     "“Together,” said Artus, and he opened the last door."
+    ]
+   ],
+   "stretch": [
+    "boom",
+    "cockatoo",
+    "phoenix",
+    "stegosaurus"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-guard-b.webp",
+    "assets/adventures/dark-wizard/hr-guard-b.webp",
+    "assets/adventures/dark-wizard/hr-guard-b.webp",
+    "assets/adventures/dark-wizard/hr-guard-b.webp",
+    "assets/adventures/dark-wizard/hr-guard-b.webp",
+    "assets/adventures/dark-wizard/hr-guard-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-guard-q1",
+     "prompt": "How did the phoenix help?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It put its wings over the stone eyes"
+      },
+      {
+       "id": "1",
+       "label": "It made Gus small"
+      },
+      {
+       "id": "2",
+       "label": "It took Artus home"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-guard-q2",
+     "prompt": "Why could Pip open his eyes at last?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The stegosaurus could not see"
+      },
+      {
+       "id": "1",
+       "label": "The room was dark"
+      },
+      {
+       "id": "2",
+       "label": "The cockatoo told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-guard-q3",
+     "prompt": "What made Gus’s legs into legs again?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The song of the phoenix"
+      },
+      {
+       "id": "1",
+       "label": "Water from the sea"
+      },
+      {
+       "id": "2",
+       "label": "Pip’s fire"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "hr-ring",
+  "campaign": "hidden-garden",
+  "voiceSet": "dark-wizard",
+  "name": "The Thing the Ring Can’t Take",
+  "place": "The Secret Garden",
+  "families": [
+   "leaf-mantis",
+   "song-cicada"
+  ],
+  "goal": "Save Oren from the ring.",
+  "item": "A broken ring",
+  "symbol": "leaf",
+  "intro": "Max is waiting in his secret garden. Learn the new words, then read part 4.",
+  "ending": "You read part 4! The ring is broken.",
+  "requires": [
+   "hr-guard"
+  ],
+  "area": "dark-ch20",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "The Secret Garden",
+   "pages": [
+    [
+     "Behind the last door there was a garden, deep under the sea.",
+     "There were tall green plants with flowers that made their own light. A green mantis sat on a leaf. Everywhere there were cicadas, with a song that went up and down.",
+     "“This was my secret place,” said a voice. “I came here when the big boys laughed at me. Nobody ever found me here.”"
+    ],
+    [
+     "Max stood in the middle of the garden. He was not like a ghost now at all. He was a real boy, with real black hair and a real grey coat.",
+     "On a stone table next to him, Oren was sleeping. His face was as grey as the stone.",
+     "“Let him go, Max,” said Artus."
+    ],
+    [
+     "“Why should I?” said Max. “He didn’t help me when I called. In the storm, I called and called. Nobody came.”",
+     "“He didn’t hear you,” said Artus. “The wind was too noisy. You saw it in the ring. I saw it too.”",
+     "For a moment Max said nothing. A cicada stopped its song."
+    ],
+    [
+     "“So what?” said Max at last. “Nobody came to help me, so I did it on my own. The ring made me strong. Strong people don’t need friends.”",
+     "“Don’t pretend, Max,” said Artus. “I saw you with the puffin. You wanted a friend.”",
+     "“I don’t believe you,” said Max.",
+     "Max held up the black ring. A dark light came out of it.",
+     "“Now, Pip,” said Max. “Give me your fire.”"
+    ],
+    [
+     "“Never!” said Pip, and Jet stood next to him.",
+     "“Then I will take it,” said Max.",
+     "Black smoke came out of the ring. It went around Pip and Jet like a big black hand. The two dragons shouted, and fire came out of their mouths. And all the fire went into the ring."
+    ]
+   ],
+   "stretch": [
+    "cicada",
+    "cicadas",
+    "mantis",
+    "puffin",
+    "ring",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-ring-a.webp",
+    "assets/adventures/dark-wizard/hr-ring-a.webp",
+    "assets/adventures/dark-wizard/hr-ring-a.webp",
+    "assets/adventures/dark-wizard/hr-ring-a.webp",
+    "assets/adventures/dark-wizard/hr-ring-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-ring-m1",
+     "prompt": "Why was the garden a secret place for Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He came there when the big boys laughed at him"
+      },
+      {
+       "id": "1",
+       "label": "He made the flowers there"
+      },
+      {
+       "id": "2",
+       "label": "Oren gave it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "hr-ring-m2",
+     "prompt": "What did Artus see in the ring that Max did not believe?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren did not hear Max in the storm"
+      },
+      {
+       "id": "1",
+       "label": "Oren was in the storm"
+      },
+      {
+       "id": "2",
+       "label": "The puffin was ill"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    }
+   ]
+  },
+  "story": {
+   "title": "The Thing the Ring Can’t Take",
+   "targets": [
+    "lose",
+    "plant",
+    "leaf",
+    "pretend",
+    "fight",
+    "feel",
+    "become",
+    "forget"
+   ],
+   "pages": [
+    [
+     "Every time the dragons made fire, the light of the ring got bigger, and so did Max’s magic.",
+     "“Stop!” shouted Artus. “Pip, Jet, stop the fire! The ring eats it! It wants you to fight!”",
+     "The dragons closed their mouths. The black smoke still held them, but no more fire went into the ring."
+    ],
+    [
+     "Max looked at Artus. “So what?” he said. “I have enough now. Soon I will be real. Then I will find the old Grax, and the two of us will be one again.”",
+     "Artus put down the silver torch. He walked slowly across the garden, to Max.",
+     "“What are you doing?” said Max. “Stop! Stay where you are!”"
+    ],
+    [
+     "But Artus didn’t stop. “You were not weak in the storm,” he said. “You were a boy. Just a boy who was alone and scared.”",
+     "Max didn’t move. His eyes were wet.",
+     "“Oren wanted to help you,” said Artus. “I want to help you too. You don’t have to be alone, Max.” And he put out his hand."
+    ],
+    [
+     "Max looked at the hand for a long time.",
+     "“I can’t,” whispered Max. “You don’t understand. If I take your hand, I will lose everything.”",
+     "“You will lose the ring,” said Artus. “That is all. Don’t you feel it? You don’t want to become Grax again.”",
+     "“Don’t,” whispered the ring. “Don’t take it. Friends leave. Friends make you weak.”",
+     "Then, very slowly, Max put out his hand too, and he took Artus’s hand."
+    ],
+    [
+     "Max smiled. It was not the thin, cold smile of Grax. It was the old, happy smile of a boy in a school by the sea.",
+     "And the black ring began to break, a little, then more, then more.",
+     "“It is true,” whispered Max. “The ring can’t keep a kind thing.” “The ring can’t keep it.” With a sound like ice, the ring broke into small black pieces."
+    ],
+    [
+     "The black smoke was gone. Pip and Jet could move again. On the stone table, Oren opened his eyes.",
+     "But now Max was only light, like the moon on the water.",
+     "“Thank you, Artus,” he said. “But be careful. The old Grax is still out there. He is not me any more.”",
+     "“I won’t forget you,” said Artus.",
+     "Then he was gone, and in the garden the cicadas began their song again."
+    ]
+   ],
+   "stretch": [
+    "cicadas",
+    "ring",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-ring-b.webp",
+    "assets/adventures/dark-wizard/hr-ring-b.webp",
+    "assets/adventures/dark-wizard/hr-ring-b.webp",
+    "assets/adventures/dark-wizard/hr-ring-b.webp",
+    "assets/adventures/dark-wizard/hr-ring-b.webp",
+    "assets/adventures/dark-wizard/hr-ring-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-ring-q1",
+     "prompt": "Why did Artus tell the dragons to stop the fire?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The ring eats the fire"
+      },
+      {
+       "id": "1",
+       "label": "The fire was too hot for Max"
+      },
+      {
+       "id": "2",
+       "label": "Oren was cold"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "hr-ring-q2",
+     "prompt": "What did Artus give Max that the ring could not take?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His hand, as a friend"
+      },
+      {
+       "id": "1",
+       "label": "The silver torch"
+      },
+      {
+       "id": "2",
+       "label": "Dragon fire"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-ring-q3",
+     "prompt": "What made the ring break?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max smiled his old, happy smile"
+      },
+      {
+       "id": "1",
+       "label": "Pip pushed it"
+      },
+      {
+       "id": "2",
+       "label": "Artus hit it with the torch"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "hr-home",
+  "campaign": "hidden-garden",
+  "voiceSet": "dark-wizard",
+  "name": "A Swan on the Lake",
+  "place": "Grandma’s House",
+  "families": [
+   "night-kiwi",
+   "lake-swan"
+  ],
+  "goal": "Take Oren home.",
+  "item": "A piece of cake",
+  "symbol": "star",
+  "intro": "It is time to go home. Learn the last words, then read the end of the story.",
+  "ending": "You read the whole story by yourself! But who has the last piece of the ring?",
+  "requires": [
+   "hr-ring"
+  ],
+  "finale": true,
+  "area": "dark-ch21",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "Oren’s Story",
+   "pages": [
+    [
+     "They took Oren home. Gus held him in his big hands all the way, very slowly, and the phoenix flew over them.",
+     "For three days, Oren slept in his bed in the tower. Artus and Pip were with him, and Grandma brought soup every day.",
+     "On the fourth day, Oren woke up. His face was not grey now. His eyes were bright again."
+    ],
+    [
+     "“Max,” said Oren. “Where is Max?”",
+     "Artus told him everything: the ring, the pictures from long ago, the secret garden, and Max’s happy smile at the end.",
+     "Oren heard it all, and he did not say anything for a long time."
+    ],
+    [
+     "Then he said in a quiet voice, “I didn’t hear him in the storm. But after the storm, I could see he was sad. I should have done more for him. I was his teacher, and I sent him away.”",
+     "“You didn’t know,” said Artus.",
+     "“No,” said Oren. “But I should have asked.”"
+    ],
+    [
+     "Oren looked out of the window, at the sea.",
+     "“Every child needs somebody,” he said. “Max had nobody, so the ring was his friend. That is how it starts. Not with a bad boy, but with a sad one.”",
+     "Pip put his big head on Oren’s bed. “He wasn’t alone at the end,” he said. “Artus was his friend.”"
+    ],
+    [
+     "Oren smiled for the first time in many days.",
+     "“Then the end was a good one,” he said. “Now, help me out of this bed. I can smell Grandma’s cake from here.”",
+     "Pip’s eyes went very big. “Cake?” he said. And everybody laughed.",
+     "“And tomorrow,” said Grandma, “there will be a surprise for everybody.”"
+    ]
+   ],
+   "stretch": [
+    "phoenix",
+    "ring",
+    "smell",
+    "storm",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-home-a.webp",
+    "assets/adventures/dark-wizard/hr-home-a.webp",
+    "assets/adventures/dark-wizard/hr-home-a.webp",
+    "assets/adventures/dark-wizard/hr-home-a.webp",
+    "assets/adventures/dark-wizard/hr-home-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-home-m1",
+     "prompt": "What does Oren say he should have done?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Asked Max how he felt after the storm"
+      },
+      {
+       "id": "1",
+       "label": "Hidden the black book"
+      },
+      {
+       "id": "2",
+       "label": "Broken the ring"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "hr-home-m2",
+     "prompt": "How does Oren say it starts?",
+     "options": [
+      {
+       "id": "0",
+       "label": "With a sad child, not a bad one"
+      },
+      {
+       "id": "1",
+       "label": "With a black book"
+      },
+      {
+       "id": "2",
+       "label": "With a big storm"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "A Swan on the Lake",
+   "targets": [
+    "bush",
+    "done",
+    "sent",
+    "wasn't",
+    "tomorrow",
+    "surprise",
+    "answer",
+    "empty"
+   ],
+   "pages": [
+    [
+     "That evening, everyone came to Grandma’s house for a big party: Oren, Gus, Jet, Pip and Artus. Even the phoenix sat on the roof.",
+     "There was soup and bread and cheese, and there was a big chocolate cake.",
+     "In the garden, a little brown kiwi came out of the bushes. It looked at the cake with its long nose."
+    ],
+    [
+     "“Who are you?” asked Jet.",
+     "The kiwi didn’t answer. It just ran to the table, took a big piece of cake, and ran back into the bushes.",
+     "Pip looked at his plate. It was already empty. “That was MY cake!” he said, and everybody laughed again."
+    ],
+    [
+     "After the party, Artus and Pip flew down to the lake. The moon and the stars were on the water.",
+     "A gentle white swan swam across the lake, slowly, without a sound.",
+     "“Do you think Grax will come back?” asked Pip."
+    ],
+    [
+     "Artus thought about it for a long time. “I wonder where he is now,” he said.",
+     "“Maybe he will come back. Max said the old Grax is still out there. But the ring is broken now, and Max was happy at the end.”",
+     "“And we will be ready,” said Pip."
+    ],
+    [
+     "A long way away, on a black island in the sea, an old man in a black coat sat alone in a broken castle.",
+     "He held a small black stone in his hand. It was a piece of the ring.",
+     "For a moment, a dark light came from the stone. Then the light went out."
+    ],
+    [
+     "But Artus didn’t know that. Not yet.",
+     "On the lake, the swan put its head under its wing. Pip put his head on Artus’s back.",
+     "“Good night, Pip,” said Artus.",
+     "“Good night, Artus,” said Pip. And they looked at the moon on the water until they were sleeping."
+    ]
+   ],
+   "stretch": [
+    "kiwi",
+    "phoenix",
+    "ring",
+    "swan",
+    "wonder"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/hr-home-b.webp",
+    "assets/adventures/dark-wizard/hr-home-b.webp",
+    "assets/adventures/dark-wizard/hr-home-b.webp",
+    "assets/adventures/dark-wizard/hr-home-b.webp",
+    "assets/adventures/dark-wizard/hr-home-b.webp",
+    "assets/adventures/dark-wizard/hr-home-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "hr-home-q1",
+     "prompt": "Why was Pip’s plate empty?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The kiwi took his cake"
+      },
+      {
+       "id": "1",
+       "label": "He ate all his cake"
+      },
+      {
+       "id": "2",
+       "label": "Jet ate it"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "hr-home-q2",
+     "prompt": "What did Pip say about Grax?",
+     "options": [
+      {
+       "id": "0",
+       "label": "We will be ready"
+      },
+      {
+       "id": "1",
+       "label": "Grax is gone for ever"
+      },
+      {
+       "id": "2",
+       "label": "Let’s go and find him"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "hr-home-q3",
+     "prompt": "What did the old man in the castle have in his hand?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A piece of the ring"
+      },
+      {
+       "id": "1",
+       "label": "A black book"
+      },
+      {
+       "id": "2",
+       "label": "A broken staff"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -4236,6 +5424,25 @@
    "rm-storm",
    "rm-sand",
    "rm-name"
+  ]
+ },
+ {
+  "id": "hidden-garden",
+  "name": "Pip and the Secret Garden",
+  "shortName": "Secret Garden",
+  "scene": "assets/adventures/dark-wizard/hr-ring-b.webp",
+  "coverAlt": "Artus holds out his hand to Max in the secret garden; the black ring breaks.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Max took Oren under the sea. Win two fights to learn new words, then read on. Can you save Oren?",
+  "ending": "You read the whole story by yourself! The ring is broken. But who has the last piece?",
+  "prize": "Friend of the Boy in the Ring",
+  "missions": [
+   "hr-door",
+   "hr-dark",
+   "hr-guard",
+   "hr-ring",
+   "hr-home"
   ]
  }
 ];

@@ -5,7 +5,8 @@ const path = require('path');
 const story = require('./story-source.js');
 const Qs = require('./questions-source.js');
 const glossary = require('./glossary-source.js');
-const OUT = path.join(__dirname, '../../../assets/adventures/dark-wizard/campaign.js');
+// BLITZ_OUT and BLITZ_CHAPTERS (e.g. 7,8,9,10) build a trial copy elsewhere for tests; the default is the live file.
+const OUT = process.env.BLITZ_OUT || path.join(__dirname, '../../../assets/adventures/dark-wizard/campaign.js');
 const dir = 'assets/adventures/dark-wizard/';
 
 const meta = {
@@ -67,13 +68,14 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   9: { id: 'ring-memory', name: 'Pip and the Boy in the Ring', shortName: 'Boy in the Ring', prize: 'Finder of Grax’s Secret',
   intro: 'Oren is ill, and a ghost boy comes out of the black ring. Win two fights to learn new words, then read on.',
   ending: 'You finished chapter 9! Max is young Grax, and he took Oren to the old school.' },
-  10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring',
+  // Chapter 10 shows Pip flying (30 November 2026), so it opens only after Pip Learns to Fly (needsStage 3).
+  10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring', needsStage: 3,
   intro: 'Max took Oren under the sea. Win two fights to learn new words, then read on. Can you save Oren?',
   ending: 'You read the whole story by yourself! The ring is broken. But who has the last piece?' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
-// chapters 9 and 10, written 30 November 2026, wait for their 20 pictures).
-const RELEASED = [7, 8, 9];
+// chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures).
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10];
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
   if (!m) throw new Error('No meta for ' + q.id);
@@ -93,7 +95,7 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
-  story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
+  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
 
 const src = `(function(root,factory){const data=factory();if(typeof module==='object'&&module.exports)module.exports=data;else root.BlitzDarkCampaign=data;})(typeof globalThis!=='undefined'?globalThis:this,function(){
   'use strict';
