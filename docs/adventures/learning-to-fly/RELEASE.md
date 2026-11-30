@@ -36,4 +36,6 @@ Merged with main after chapters 9 and 10 went live (#278, #280): chapter 10 alre
 One fix found by the UI flow: with chapter 9 finished but Pip Grows Up unread, the flying tab no longer shows; a no-hold gate shows only when it is the gate Pip waits at.
 
 ## Status
-Tested: 506 unit tests, 133 UI-flow groups, `tests/pip-flies-browser.cjs` at 1194×834, 820×1180 and 844×390 with the real pictures. On the 844×390 phone size the quest card overlaps the top of the hovering rider; the iPad sizes are clear. Physical iPad not checked. Deployment: see the PR and CURRENT_STATUS.
+Tested: 506 unit tests, 133 UI-flow groups, `tests/pip-flies-browser.cjs` at 1194×834, 820×1180 and 844×390 with the real pictures. On the 844×390 phone size the quest card overlaps the top of the hovering rider; the iPad sizes are clear. Physical iPad not checked.
+
+Deployed 30 November 2026: PR #277, merge 585250b, Pages run 46509845874, live check run 46510483427 (29 files byte for byte).
