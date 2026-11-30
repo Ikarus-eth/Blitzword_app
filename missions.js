@@ -1,5 +1,5 @@
 (function(root,factory){
-  if(typeof module==='object'&&module.exports)module.exports=factory(require('./assets/enemies/approved-20261121/roster.js'),require('./assets/adventures/star-trail/campaign.js'),require('./assets/adventures/thunder-mountain/campaign.js'),require('./assets/adventures/moon-key/campaign.js'),require('./assets/adventures/pip-grows/campaign.js'),require('./assets/adventures/wizard-tower/campaign.js'),require('./assets/adventures/dark-wizard/campaign.js'));
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./assets/enemies/approved-20261129/roster.js'),require('./assets/adventures/star-trail/campaign.js'),require('./assets/adventures/thunder-mountain/campaign.js'),require('./assets/adventures/moon-key/campaign.js'),require('./assets/adventures/pip-grows/campaign.js'),require('./assets/adventures/wizard-tower/campaign.js'),require('./assets/adventures/dark-wizard/campaign.js'));
   else root.BlitzMissions=factory(root.BlitzApprovedEnemies,root.BlitzStarCampaign,root.BlitzThunderCampaign,root.BlitzMoonCampaign,root.BlitzGrowCampaign,root.BlitzTowerCampaign,root.BlitzDarkCampaign);
 })(typeof globalThis!=='undefined'?globalThis:this,function(Approved,Stars,Thunder,Moon,Grow,Tower,Dark){
   'use strict';

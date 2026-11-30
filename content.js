@@ -1,5 +1,5 @@
 (function(root, factory) {
-  const content = factory(typeof module==='object'&&module.exports?require('./assets/enemies/approved-20261121/roster.js'):root.BlitzApprovedEnemies,typeof module==='object'&&module.exports?require('./assets/teaching/200-400/visuals.js'):root.BlitzTeachingVisuals);
+  const content = factory(typeof module==='object'&&module.exports?require('./assets/enemies/approved-20261129/roster.js'):root.BlitzApprovedEnemies,typeof module==='object'&&module.exports?require('./assets/teaching/200-400/visuals.js'):root.BlitzTeachingVisuals);
   if (typeof module === 'object' && module.exports) module.exports = content;
   else root.BlitzContent = content;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function(Approved, TeachingVisuals) {

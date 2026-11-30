@@ -16,12 +16,12 @@ function win(s,now=NOW){
 function readAll(s,now=NOW){const st=A.currentStory(s);for(let p=0;p<st.pages.length;p++)assert.equal(A.turnStoryPage(s,p),true);return C.finishStoryReading(s,now,()=>0.3);}
 function answerAll(s,now=NOW){let r;for(const q of A.currentStory(s).questions){A.chooseStory(s,'0',q.id);r=C.checkStory(s,now,q.id);assert.equal(r.correct,true);}return r;}
 
-// Chapter 7 is released first (27 November 2026); chapter 8 joins when its pictures exist.
+// Chapters are released as their pictures arrive: 7 on 27 November, 8 and 9 on 30 November 2026.
 const CH8=M.campaigns.some(c=>c.id==='wizard-fall');
 test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, new curriculum targets, longer stories',()=>{
   const i=D.campaigns.findIndex(c=>c.id==='dark-wizard');assert.equal(D.campaigns[i-1].id,'wizard-tower');if(CH8)assert.equal(D.campaigns[i+1].id,'wizard-fall');
-  assert.deepEqual(M.campaigns.map(c=>c.missions.length),CH8?[6,5]:[6]);
-  const targets=M.missions.flatMap(m=>m.story.targets);assert.equal(new Set(targets).size,targets.length);assert.ok(targets.length>=(CH8?80:45));
+  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5].slice(0,M.campaigns.length));
+  const targets=M.missions.flatMap(m=>m.story.targets);assert.equal(new Set(targets).size,targets.length);assert.ok(targets.length>=M.missions.length*7);
   for(const w of targets)assert.ok(Content.words.some(i=>i.w===w),w);
   const earlier=D.missions.filter(m=>!ids.has(m.id)).flatMap(m=>m.targets||m.story?.targets||[]);
   for(const w of targets)assert.ok(!earlier.includes(w),'already taught: '+w);
@@ -36,7 +36,7 @@ test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, n
     for(const st of m.stories)for(const q of st.questions){qids.add(q.id);assert.equal(new Set(q.options.map(o=>o.id)).size,3);assert.ok(q.options.some(o=>o.id===q.answer));assert.ok(q.page>=1&&q.page<=st.pages.length);}
     for(const f of m.families)assert.ok(Content.creatures.some(e=>e.id===f),f);
   }
-  assert.ok(total>=(CH8?6500:3500),String(total));assert.equal(qids.size,CH8?55:30);
+  assert.ok(total>=M.missions.length*580,String(total));assert.equal(qids.size,M.missions.length*5);
 });
 test('Dark Wizard: every word is a name, a pre-taught target, a curriculum word or a listed story word',()=>{
   const curriculum=new Set(Content.words.map(i=>i.w.toLowerCase())),known=new Set([...NAMES,...EXTRA]);
