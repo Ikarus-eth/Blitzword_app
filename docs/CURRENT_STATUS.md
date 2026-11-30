@@ -1,3 +1,8 @@
+## Chapter 9 live — 30 November 2026
+
+Deployed and verified. PR #278 (merge 0de830e) releases chapter 9, Pip and the Boy in the Ring, with the parent's 10 ChatGPT pictures, the 20-creature roster (approved-20261129), 1,505 Kokoro story clips and 80 George creature lines. Pages run 46395136252; live check run 46395826681 matched all 43 checked files byte for byte. Chapter 10 waits for 7 pictures (hr-door-a redone with Pip flying, hr-guard-a/b, hr-ring-a/b, hr-home-a/b; prompts and reference board given to the parent) and for Pip Learns to Fly.
+Note for the open branch `claude/pip-learns-to-fly`: main now has `RELEASED = [7, 8, 9]`, the approved-20261129 roster loaded and new test counts (campaigns 10/62, creatures 96, UI tabs 9/10); rebase before merging, keep chapter 10's `needsStage: 3`, and put the learning word “beside” back into hr-door when chapter 10 is released.
+
 ## Chapter 8 live; chapters 9–10 repeat every learning word — 30 November 2026
 
 Deployed and verified. PR #275 (merge d698de8) releases chapter 8, Pip and the Wizard's Fall, with the parent's 10 ChatGPT pictures. The merge message carried a bot's [skip ci], so the Pages workflow was started by hand (run 46306571415, success); live check run 46306800003 matched all 26 checked files (index.html, campaign.js, voice manifest, new clip, 22 pictures) byte for byte. The free Kokoro run re-recorded every clip; only the new “become” meaning clip was kept.
