@@ -1,4 +1,4 @@
-"""Converts the ChatGPT pictures for chapters 7 and 8 into the reader's WebP files.
+"""Converts the ChatGPT pictures for chapters 7 to 10 into the reader's WebP files.
 
 Usage: python3 docs/adventures/dark-wizard/add-pictures.py FOLDER
 FOLDER holds dw-storm-a.png (or .webp/.jpg) … wf-home-b.png. Each is cropped to 3:2 from the centre,
@@ -10,7 +10,8 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / 'assets/adventures/dark-wizard'
-QUESTS = ['dw-storm', 'dw-trail', 'dw-jungle', 'dw-camp', 'dw-tunnel', 'dw-trap', 'wf-room', 'wf-stairs', 'wf-hall', 'wf-ring', 'wf-home']
+QUESTS = ['dw-storm', 'dw-trail', 'dw-jungle', 'dw-camp', 'dw-tunnel', 'dw-trap', 'wf-room', 'wf-stairs', 'wf-hall', 'wf-ring', 'wf-home',
+          'rm-sleep', 'rm-school', 'rm-storm', 'rm-sand', 'rm-name', 'hr-door', 'hr-dark', 'hr-guard', 'hr-ring', 'hr-home']
 NAMES = [q + s for q in QUESTS for s in ('-a', '-b')]
 src = Path(sys.argv[1])
 missing = []

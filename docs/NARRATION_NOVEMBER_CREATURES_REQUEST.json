@@ -1,5 +1,5 @@
 {
- "version": "november-creatures-20261121-r1",
+ "version": "november-creatures-20261130-r1",
  "model": "fal-ai/elevenlabs/tts/multilingual-v2",
  "voice": "JBFqnCBsd6RMkjVDRZzb",
  "voiceName": "George - Warm, Captivating Storyteller",
@@ -9,9 +9,9 @@
   "style": 0,
   "speed": 0.9
  },
- "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026.",
- "maxCharacters": 2000,
- "characters": 1613,
+ "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026. 30 November 2026: names, lore and encounter lines for the twenty creatures Artus chose on 29 November (chapters 9-10) added; the earlier lines are already recorded and are not sent again.",
+ "maxCharacters": 4512,
+ "characters": 4512,
  "items": [
   {
    "id": "sun-tiger-name",
@@ -320,6 +320,566 @@
    "text": "Lava Triceratops is ready. Let’s play.",
    "kind": "mission-encounter",
    "family": "lava-triceratops"
+  },
+  {
+   "id": "drum-woodpecker-name",
+   "key": "Drum Woodpecker",
+   "text": "Drum Woodpecker",
+   "kind": "name",
+   "family": "drum-woodpecker"
+  },
+  {
+   "id": "drum-woodpecker-lore",
+   "key": "It hits old trees with its strong beak, like a little drum.",
+   "text": "It hits old trees with its strong beak, like a little drum.",
+   "kind": "lore",
+   "family": "drum-woodpecker"
+  },
+  {
+   "id": "drum-woodpecker-trail-encounter",
+   "key": "A Drum Woodpecker is on the path. Ready to battle?",
+   "text": "A Drum Woodpecker is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "drum-woodpecker"
+  },
+  {
+   "id": "drum-woodpecker-mission-encounter",
+   "key": "Drum Woodpecker is ready. Let’s play.",
+   "text": "Drum Woodpecker is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "drum-woodpecker"
+  },
+  {
+   "id": "spine-echidna-name",
+   "key": "Spine Echidna",
+   "text": "Spine Echidna",
+   "kind": "name",
+   "family": "spine-echidna"
+  },
+  {
+   "id": "spine-echidna-lore",
+   "key": "It has a long nose and a back full of spikes.",
+   "text": "It has a long nose and a back full of spikes.",
+   "kind": "lore",
+   "family": "spine-echidna"
+  },
+  {
+   "id": "spine-echidna-trail-encounter",
+   "key": "A Spine Echidna is on the path. Ready to battle?",
+   "text": "A Spine Echidna is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "spine-echidna"
+  },
+  {
+   "id": "spine-echidna-mission-encounter",
+   "key": "Spine Echidna is ready. Let’s play.",
+   "text": "Spine Echidna is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "spine-echidna"
+  },
+  {
+   "id": "cape-puffin-name",
+   "key": "Cape Puffin",
+   "text": "Cape Puffin",
+   "kind": "name",
+   "family": "cape-puffin"
+  },
+  {
+   "id": "cape-puffin-lore",
+   "key": "It has an orange beak and a little green cape.",
+   "text": "It has an orange beak and a little green cape.",
+   "kind": "lore",
+   "family": "cape-puffin"
+  },
+  {
+   "id": "cape-puffin-trail-encounter",
+   "key": "A Cape Puffin is on the path. Ready to battle?",
+   "text": "A Cape Puffin is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "cape-puffin"
+  },
+  {
+   "id": "cape-puffin-mission-encounter",
+   "key": "Cape Puffin is ready. Let’s play.",
+   "text": "Cape Puffin is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "cape-puffin"
+  },
+  {
+   "id": "surf-dolphin-name",
+   "key": "Surf Dolphin",
+   "text": "Surf Dolphin",
+   "kind": "name",
+   "family": "surf-dolphin"
+  },
+  {
+   "id": "surf-dolphin-lore",
+   "key": "It jumps over the waves, and the water shines around it.",
+   "text": "It jumps over the waves, and the water shines around it.",
+   "kind": "lore",
+   "family": "surf-dolphin"
+  },
+  {
+   "id": "surf-dolphin-trail-encounter",
+   "key": "A Surf Dolphin is on the path. Ready to battle?",
+   "text": "A Surf Dolphin is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "surf-dolphin"
+  },
+  {
+   "id": "surf-dolphin-mission-encounter",
+   "key": "Surf Dolphin is ready. Let’s play.",
+   "text": "Surf Dolphin is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "surf-dolphin"
+  },
+  {
+   "id": "kelp-dugong-name",
+   "key": "Kelp Dugong",
+   "text": "Kelp Dugong",
+   "kind": "name",
+   "family": "kelp-dugong"
+  },
+  {
+   "id": "kelp-dugong-lore",
+   "key": "It is big and gentle, and green sea plants grow on its back.",
+   "text": "It is big and gentle, and green sea plants grow on its back.",
+   "kind": "lore",
+   "family": "kelp-dugong"
+  },
+  {
+   "id": "kelp-dugong-trail-encounter",
+   "key": "A Kelp Dugong is on the path. Ready to battle?",
+   "text": "A Kelp Dugong is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "kelp-dugong"
+  },
+  {
+   "id": "kelp-dugong-mission-encounter",
+   "key": "Kelp Dugong is ready. Let’s play.",
+   "text": "Kelp Dugong is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "kelp-dugong"
+  },
+  {
+   "id": "blue-swordfish-name",
+   "key": "Blue Swordfish",
+   "text": "Blue Swordfish",
+   "kind": "name",
+   "family": "blue-swordfish"
+  },
+  {
+   "id": "blue-swordfish-lore",
+   "key": "It is as fast as a knife in the sea.",
+   "text": "It is as fast as a knife in the sea.",
+   "kind": "lore",
+   "family": "blue-swordfish"
+  },
+  {
+   "id": "blue-swordfish-trail-encounter",
+   "key": "A Blue Swordfish is on the path. Ready to battle?",
+   "text": "A Blue Swordfish is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "blue-swordfish"
+  },
+  {
+   "id": "blue-swordfish-mission-encounter",
+   "key": "Blue Swordfish is ready. Let’s play.",
+   "text": "Blue Swordfish is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "blue-swordfish"
+  },
+  {
+   "id": "stripe-zebra-name",
+   "key": "Stripe Zebra",
+   "text": "Stripe Zebra",
+   "kind": "name",
+   "family": "stripe-zebra"
+  },
+  {
+   "id": "stripe-zebra-lore",
+   "key": "It has black and white stripes and a brave heart.",
+   "text": "It has black and white stripes and a brave heart.",
+   "kind": "lore",
+   "family": "stripe-zebra"
+  },
+  {
+   "id": "stripe-zebra-trail-encounter",
+   "key": "A Stripe Zebra is on the path. Ready to battle?",
+   "text": "A Stripe Zebra is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "stripe-zebra"
+  },
+  {
+   "id": "stripe-zebra-mission-encounter",
+   "key": "Stripe Zebra is ready. Let’s play.",
+   "text": "Stripe Zebra is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "stripe-zebra"
+  },
+  {
+   "id": "dusk-hyena-name",
+   "key": "Dusk Hyena",
+   "text": "Dusk Hyena",
+   "kind": "name",
+   "family": "dusk-hyena"
+  },
+  {
+   "id": "dusk-hyena-lore",
+   "key": "It comes out in the evening, and its laugh is very loud.",
+   "text": "It comes out in the evening, and its laugh is very loud.",
+   "kind": "lore",
+   "family": "dusk-hyena"
+  },
+  {
+   "id": "dusk-hyena-trail-encounter",
+   "key": "A Dusk Hyena is on the path. Ready to battle?",
+   "text": "A Dusk Hyena is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "dusk-hyena"
+  },
+  {
+   "id": "dusk-hyena-mission-encounter",
+   "key": "Dusk Hyena is ready. Let’s play.",
+   "text": "Dusk Hyena is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "dusk-hyena"
+  },
+  {
+   "id": "sand-jerboa-name",
+   "key": "Sand Jerboa",
+   "text": "Sand Jerboa",
+   "kind": "name",
+   "family": "sand-jerboa"
+  },
+  {
+   "id": "sand-jerboa-lore",
+   "key": "It jumps across the hot sand on its long back legs.",
+   "text": "It jumps across the hot sand on its long back legs.",
+   "kind": "lore",
+   "family": "sand-jerboa"
+  },
+  {
+   "id": "sand-jerboa-trail-encounter",
+   "key": "A Sand Jerboa is on the path. Ready to battle?",
+   "text": "A Sand Jerboa is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "sand-jerboa"
+  },
+  {
+   "id": "sand-jerboa-mission-encounter",
+   "key": "Sand Jerboa is ready. Let’s play.",
+   "text": "Sand Jerboa is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "sand-jerboa"
+  },
+  {
+   "id": "dust-saiga-name",
+   "key": "Dust Saiga",
+   "text": "Dust Saiga",
+   "kind": "name",
+   "family": "dust-saiga"
+  },
+  {
+   "id": "dust-saiga-lore",
+   "key": "It has a big soft nose, and it runs in big groups.",
+   "text": "It has a big soft nose, and it runs in big groups.",
+   "kind": "lore",
+   "family": "dust-saiga"
+  },
+  {
+   "id": "dust-saiga-trail-encounter",
+   "key": "A Dust Saiga is on the path. Ready to battle?",
+   "text": "A Dust Saiga is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "dust-saiga"
+  },
+  {
+   "id": "dust-saiga-mission-encounter",
+   "key": "Dust Saiga is ready. Let’s play.",
+   "text": "Dust Saiga is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "dust-saiga"
+  },
+  {
+   "id": "glow-starfish-name",
+   "key": "Glow Starfish",
+   "text": "Glow Starfish",
+   "kind": "name",
+   "family": "glow-starfish"
+  },
+  {
+   "id": "glow-starfish-lore",
+   "key": "It has five arms and little stars that shine at night.",
+   "text": "It has five arms and little stars that shine at night.",
+   "kind": "lore",
+   "family": "glow-starfish"
+  },
+  {
+   "id": "glow-starfish-trail-encounter",
+   "key": "A Glow Starfish is on the path. Ready to battle?",
+   "text": "A Glow Starfish is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "glow-starfish"
+  },
+  {
+   "id": "glow-starfish-mission-encounter",
+   "key": "Glow Starfish is ready. Let’s play.",
+   "text": "Glow Starfish is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "glow-starfish"
+  },
+  {
+   "id": "coral-slug-name",
+   "key": "Coral Sea Slug",
+   "text": "Coral Sea Slug",
+   "kind": "name",
+   "family": "coral-slug"
+  },
+  {
+   "id": "coral-slug-lore",
+   "key": "It is small and soft, and its colours tell everybody to stay away.",
+   "text": "It is small and soft, and its colours tell everybody to stay away.",
+   "kind": "lore",
+   "family": "coral-slug"
+  },
+  {
+   "id": "coral-slug-trail-encounter",
+   "key": "A Coral Sea Slug is on the path. Ready to battle?",
+   "text": "A Coral Sea Slug is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "coral-slug"
+  },
+  {
+   "id": "coral-slug-mission-encounter",
+   "key": "Coral Sea Slug is ready. Let’s play.",
+   "text": "Coral Sea Slug is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "coral-slug"
+  },
+  {
+   "id": "puff-skunk-name",
+   "key": "Puff Skunk",
+   "text": "Puff Skunk",
+   "kind": "name",
+   "family": "puff-skunk"
+  },
+  {
+   "id": "puff-skunk-lore",
+   "key": "It is small and friendly, but do not make it afraid!",
+   "text": "It is small and friendly, but do not make it afraid!",
+   "kind": "lore",
+   "family": "puff-skunk"
+  },
+  {
+   "id": "puff-skunk-trail-encounter",
+   "key": "A Puff Skunk is on the path. Ready to battle?",
+   "text": "A Puff Skunk is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "puff-skunk"
+  },
+  {
+   "id": "puff-skunk-mission-encounter",
+   "key": "Puff Skunk is ready. Let’s play.",
+   "text": "Puff Skunk is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "puff-skunk"
+  },
+  {
+   "id": "tide-hammerhead-name",
+   "key": "Tide Hammerhead",
+   "text": "Tide Hammerhead",
+   "kind": "name",
+   "family": "tide-hammerhead"
+  },
+  {
+   "id": "tide-hammerhead-lore",
+   "key": "Its head is long from side to side, like a hammer.",
+   "text": "Its head is long from side to side, like a hammer.",
+   "kind": "lore",
+   "family": "tide-hammerhead"
+  },
+  {
+   "id": "tide-hammerhead-trail-encounter",
+   "key": "A Tide Hammerhead is on the path. Ready to battle?",
+   "text": "A Tide Hammerhead is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "tide-hammerhead"
+  },
+  {
+   "id": "tide-hammerhead-mission-encounter",
+   "key": "Tide Hammerhead is ready. Let’s play.",
+   "text": "Tide Hammerhead is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "tide-hammerhead"
+  },
+  {
+   "id": "crystal-stegosaurus-name",
+   "key": "Crystal Stegosaurus",
+   "text": "Crystal Stegosaurus",
+   "kind": "name",
+   "family": "crystal-stegosaurus"
+  },
+  {
+   "id": "crystal-stegosaurus-lore",
+   "key": "It has big purple stones on its back and a tail with horns.",
+   "text": "It has big purple stones on its back and a tail with horns.",
+   "kind": "lore",
+   "family": "crystal-stegosaurus"
+  },
+  {
+   "id": "crystal-stegosaurus-trail-encounter",
+   "key": "A Crystal Stegosaurus is on the path. Ready to battle?",
+   "text": "A Crystal Stegosaurus is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "crystal-stegosaurus"
+  },
+  {
+   "id": "crystal-stegosaurus-mission-encounter",
+   "key": "Crystal Stegosaurus is ready. Let’s play.",
+   "text": "Crystal Stegosaurus is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "crystal-stegosaurus"
+  },
+  {
+   "id": "storm-cockatoo-name",
+   "key": "Storm Cockatoo",
+   "text": "Storm Cockatoo",
+   "kind": "name",
+   "family": "storm-cockatoo"
+  },
+  {
+   "id": "storm-cockatoo-lore",
+   "key": "It has a yellow crown, and it can talk.",
+   "text": "It has a yellow crown, and it can talk.",
+   "kind": "lore",
+   "family": "storm-cockatoo"
+  },
+  {
+   "id": "storm-cockatoo-trail-encounter",
+   "key": "A Storm Cockatoo is on the path. Ready to battle?",
+   "text": "A Storm Cockatoo is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "storm-cockatoo"
+  },
+  {
+   "id": "storm-cockatoo-mission-encounter",
+   "key": "Storm Cockatoo is ready. Let’s play.",
+   "text": "Storm Cockatoo is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "storm-cockatoo"
+  },
+  {
+   "id": "leaf-mantis-name",
+   "key": "Leaf Mantis",
+   "text": "Leaf Mantis",
+   "kind": "name",
+   "family": "leaf-mantis"
+  },
+  {
+   "id": "leaf-mantis-lore",
+   "key": "It stands very still, and it looks like a green leaf.",
+   "text": "It stands very still, and it looks like a green leaf.",
+   "kind": "lore",
+   "family": "leaf-mantis"
+  },
+  {
+   "id": "leaf-mantis-trail-encounter",
+   "key": "A Leaf Mantis is on the path. Ready to battle?",
+   "text": "A Leaf Mantis is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "leaf-mantis"
+  },
+  {
+   "id": "leaf-mantis-mission-encounter",
+   "key": "Leaf Mantis is ready. Let’s play.",
+   "text": "Leaf Mantis is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "leaf-mantis"
+  },
+  {
+   "id": "song-cicada-name",
+   "key": "Song Cicada",
+   "text": "Song Cicada",
+   "kind": "name",
+   "family": "song-cicada"
+  },
+  {
+   "id": "song-cicada-lore",
+   "key": "It sings a loud song on hot summer days.",
+   "text": "It sings a loud song on hot summer days.",
+   "kind": "lore",
+   "family": "song-cicada"
+  },
+  {
+   "id": "song-cicada-trail-encounter",
+   "key": "A Song Cicada is on the path. Ready to battle?",
+   "text": "A Song Cicada is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "song-cicada"
+  },
+  {
+   "id": "song-cicada-mission-encounter",
+   "key": "Song Cicada is ready. Let’s play.",
+   "text": "Song Cicada is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "song-cicada"
+  },
+  {
+   "id": "night-kiwi-name",
+   "key": "Night Kiwi",
+   "text": "Night Kiwi",
+   "kind": "name",
+   "family": "night-kiwi"
+  },
+  {
+   "id": "night-kiwi-lore",
+   "key": "It can not fly, and it looks for food at night with its long nose.",
+   "text": "It can not fly, and it looks for food at night with its long nose.",
+   "kind": "lore",
+   "family": "night-kiwi"
+  },
+  {
+   "id": "night-kiwi-trail-encounter",
+   "key": "A Night Kiwi is on the path. Ready to battle?",
+   "text": "A Night Kiwi is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "night-kiwi"
+  },
+  {
+   "id": "night-kiwi-mission-encounter",
+   "key": "Night Kiwi is ready. Let’s play.",
+   "text": "Night Kiwi is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "night-kiwi"
+  },
+  {
+   "id": "lake-swan-name",
+   "key": "Lake Swan",
+   "text": "Lake Swan",
+   "kind": "name",
+   "family": "lake-swan"
+  },
+  {
+   "id": "lake-swan-lore",
+   "key": "It swims on the lake without a sound.",
+   "text": "It swims on the lake without a sound.",
+   "kind": "lore",
+   "family": "lake-swan"
+  },
+  {
+   "id": "lake-swan-trail-encounter",
+   "key": "A Lake Swan is on the path. Ready to battle?",
+   "text": "A Lake Swan is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "lake-swan"
+  },
+  {
+   "id": "lake-swan-mission-encounter",
+   "key": "Lake Swan is ready. Let’s play.",
+   "text": "Lake Swan is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "lake-swan"
   }
  ]
 }

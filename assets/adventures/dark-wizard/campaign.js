@@ -279,7 +279,9 @@
   "woodpecker":["A woodpecker is a bird that hits trees with its beak.","wood|peck|er","oo"],
   "yellow":["Yellow is the colour of the sun and lemons.","yel|low","ow"],
   "zebra":["A zebra is like a horse with black and white stripes.","ze|bra","e"],
-  "zebras":["Zebras are like horses with black and white stripes.","ze|bras","e"]};
+  "zebras":["Zebras are like horses with black and white stripes.","ze|bras","e"],
+  "cakes":["Cakes are sweet things you bake for a party.","","a_e"],
+  "potato":["A potato is a vegetable that grows in the ground. Chips are made from potatoes.","po|ta|to","o"]};
   const missions=[
  {
   "id": "dw-storm",
@@ -2987,6 +2989,1197 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "rm-sleep",
+  "campaign": "ring-memory",
+  "voiceSet": "dark-wizard",
+  "name": "The Boy in the Ring",
+  "place": "Oren’s Tower",
+  "families": [
+   "drum-woodpecker",
+   "spine-echidna"
+  ],
+  "goal": "Find out why Oren is ill.",
+  "item": "A ghost boy called Max",
+  "symbol": "lamp",
+  "intro": "Oren is ill, and the black ring is in his tower. Learn the new words, then read part 1 of chapter 9.",
+  "ending": "You read part 1! Artus went into the ring with Max.",
+  "requires": [],
+  "area": "dark-ch12",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "Oren Is Ill",
+   "pages": [
+    [
+     "Jet was home again, and Grandma’s house was a happy place. Every morning Jet flew over the trees. Every night he slept by the window, so he could see the moon.",
+     "Pip was happy too. He ate cake for breakfast, cake for lunch and cake for dinner.",
+     "“I could eat a thousand cakes,” he said.",
+     "“If you eat any more cake, you will get as big as a mountain,” laughed Grandma."
+    ],
+    [
+     "But one morning, Gus came to the door. The giant looked worried.",
+     "He held his big hat in his hands.",
+     "“It is Oren,” said Gus. “He is ill. He sleeps all day, and he is cold, even by the fire. I don’t know what to do.”",
+     "Artus jumped on Pip’s back, and they went to Oren’s tower at once. Jet flew next to them."
+    ],
+    [
+     "Oren sat by the window. His face was grey, and his hands were cold.",
+     "“Artus,” he said in a weak voice. “Don’t be afraid. I am just a little tired.”",
+     "On the table next to him there was a small black box. In the box was Grax’s black ring."
+    ],
+    [
+     "“Is that the ring from the sea rocks?” asked Artus.",
+     "“Yes,” said Oren. “I keep it here, because it is not safe anywhere else. I tried to break it. Fire can’t break it. Water can’t break it. My best spells can’t break it.”",
+     "He closed the box. “Never touch this ring, Artus. Never.”"
+    ],
+    [
+     "That night, Artus and Pip did not go home. They slept in the tower, so they could help Oren. Jet went back to Grandma.",
+     "Pip was on the floor by the door. Artus was in a small bed under the window. Outside, a woodpecker hit the bark of an old tree, and then it was quiet.",
+     "But in the middle of the night, Artus heard something. It was a small sound, like a child who cried."
+    ]
+   ],
+   "stretch": [
+    "ring",
+    "tower",
+    "woodpecker"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-sleep-a.webp",
+    "assets/adventures/dark-wizard/rm-sleep-a.webp",
+    "assets/adventures/dark-wizard/rm-sleep-a.webp",
+    "assets/adventures/dark-wizard/rm-sleep-a.webp",
+    "assets/adventures/dark-wizard/rm-sleep-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-sleep-m1",
+     "prompt": "Why did Gus come to Grandma’s house?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren was ill, and Gus did not know what to do"
+      },
+      {
+       "id": "1",
+       "label": "Gus wanted some of Pip’s cake"
+      },
+      {
+       "id": "2",
+       "label": "Jet was not home"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-sleep-m2",
+     "prompt": "Why does Oren keep the ring in his tower?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is not safe anywhere else"
+      },
+      {
+       "id": "1",
+       "label": "He wants to put it on his hand"
+      },
+      {
+       "id": "2",
+       "label": "Grax asked him to keep it"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Boy in the Ring",
+   "targets": [
+    "bed",
+    "face",
+    "ago",
+    "nose",
+    "tried",
+    "touch",
+    "else",
+    "anywhere"
+   ],
+   "pages": [
+    [
+     "Artus got out of bed. The sound came from the table. It came from the box.",
+     "He looked at Pip. Pip was sleeping. He looked at Oren. Oren was sleeping too.",
+     "Very slowly, Artus opened the box."
+    ],
+    [
+     "The ring was not black now. There was a grey light in it, like smoke under the moon.",
+     "Then the light came out of the ring, and it made a boy.",
+     "He was as big as Artus. He had black hair, green eyes and an old grey coat. Artus could see the wall through him, like a ghost."
+    ],
+    [
+     "“Please don’t be scared,” said the boy. “I won’t hurt you. My name is Max.”",
+     "“Are you a ghost?” whispered Artus.",
+     "“No,” said Max. “I am a boy from long ago. The ring took me, and now it keeps me in the dark, all alone. It is so cold in there.”"
+    ],
+    [
+     "Artus felt sad for him. “Who put you in the ring?” he asked.",
+     "Max looked at the floor. “The man who made the ring bad,” he said. “You know him. His name is Grax.”",
+     "Then Max looked at Oren. “Oren was my teacher,” he said. “He was a good teacher. Is he ill?”"
+    ],
+    [
+     "“Yes,” said Artus. “He sleeps all the time.”",
+     "“It is the ring,” said Max. “The ring makes people weak. But I can help you, Artus. I can show you where the ring came from. Then we can find out how to break it.”",
+     "“How?” asked Artus.",
+     "Max smiled. “Come into the ring with me. Just for a little while. I will show you everything.”"
+    ],
+    [
+     "Artus did not know what to do. Oren said never to touch the ring. But Oren was ill, and Max wanted to help.",
+     "Artus woke Pip. “Pip,” he whispered, “we are going on a journey. But it is not a long one.”",
+     "Pip looked at the ghost boy. A little smoke came out of his nose. “I don’t like this,” he said.",
+     "But he put his head next to Artus. Artus put one hand on Pip and one hand on the ring, and the room went white."
+    ]
+   ],
+   "stretch": [
+    "ring"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-sleep-b.webp",
+    "assets/adventures/dark-wizard/rm-sleep-b.webp",
+    "assets/adventures/dark-wizard/rm-sleep-b.webp",
+    "assets/adventures/dark-wizard/rm-sleep-b.webp",
+    "assets/adventures/dark-wizard/rm-sleep-b.webp",
+    "assets/adventures/dark-wizard/rm-sleep-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-sleep-q1",
+     "prompt": "Where did the boy come from?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Out of the light in the ring"
+      },
+      {
+       "id": "1",
+       "label": "In through the window"
+      },
+      {
+       "id": "2",
+       "label": "Up from under the bed"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-sleep-q2",
+     "prompt": "What did Max say made Oren ill?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The ring"
+      },
+      {
+       "id": "1",
+       "label": "The cold night"
+      },
+      {
+       "id": "2",
+       "label": "Grax’s black smoke"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "rm-sleep-q3",
+     "prompt": "Why did Artus go into the ring, when Oren said never to touch it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren was ill, and Max wanted to help"
+      },
+      {
+       "id": "1",
+       "label": "Pip wanted to go"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to find Grax’s gold"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "rm-school",
+  "campaign": "ring-memory",
+  "voiceSet": "dark-wizard",
+  "name": "The School by the Sea",
+  "place": "Oren’s Old School",
+  "families": [
+   "cape-puffin",
+   "surf-dolphin"
+  ],
+  "goal": "See Max as a boy.",
+  "item": "An ice tree",
+  "symbol": "book",
+  "intro": "The ring shows a school from long ago. Learn the new words, then read part 2.",
+  "ending": "You read part 2! Max was the best child in the school, and the most alone.",
+  "requires": [
+   "rm-sleep"
+  ],
+  "area": "dark-ch13",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "The School by the Sea",
+   "pages": [
+    [
+     "When the white light went away, they were outside in the sun. Artus could hear the sea.",
+     "Next to the sea was a big old house of white stone, with a garden. Children were playing in the garden. Some of them were doing magic with small sticks.",
+     "Below the garden, a little stream ran down to the sea.",
+     "“This is Oren’s school,” said Max. “A long time ago, this was my home.”"
+    ],
+    [
+     "“Can they see us?” asked Pip.",
+     "“No,” said Max. “This is a picture from long ago, a picture in the ring. We can see them and hear them, but they can’t see us.”",
+     "A man came out of the school. He was tall, with brown hair and a kind face.",
+     "Artus looked at him. Then he looked again. “That is Oren!” he said. “Oren when he was young!”"
+    ],
+    [
+     "Young Oren called the children. “Time for your lesson!” he said. The children ran into the school.",
+     "But one boy did not run with the others. He sat alone by the wall, with a book in his hands. It was a story about a wild dragon.",
+     "He had black hair, green eyes and an old grey coat. It was Max."
+    ],
+    [
+     "Two big boys walked by him. “Look at his coat,” said one boy. “It has holes in it! And look at his ears!”",
+     "The other boy laughed. He took Max’s book and threw it in the mud.",
+     "Max did not cry. He did not shout. He just looked at them with his green eyes.",
+     "Then the mud jumped up, on its own, and it went all over the two boys."
+    ],
+    [
+     "The big boys shouted and ran away. Max took his book out of the mud.",
+     "Next to Artus, the ghost Max smiled. “They never laughed at me again,” he said.",
+     "Pip laughed a little, because it was a funny trick. But Artus didn’t laugh. Max’s eyes were not funny at all."
+    ]
+   ],
+   "stretch": [
+    "playing",
+    "ring",
+    "threw"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-school-a.webp",
+    "assets/adventures/dark-wizard/rm-school-a.webp",
+    "assets/adventures/dark-wizard/rm-school-a.webp",
+    "assets/adventures/dark-wizard/rm-school-a.webp",
+    "assets/adventures/dark-wizard/rm-school-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-school-m1",
+     "prompt": "Who was the tall man with brown hair?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren, when he was young"
+      },
+      {
+       "id": "1",
+       "label": "Max’s father"
+      },
+      {
+       "id": "2",
+       "label": "Grax"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-school-m2",
+     "prompt": "How did the mud get on the two big boys?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max made it jump up with magic"
+      },
+      {
+       "id": "1",
+       "label": "They fell in it"
+      },
+      {
+       "id": "2",
+       "label": "Pip pushed them"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Best Child in the School",
+   "targets": [
+    "nobody",
+    "garden",
+    "children",
+    "ice",
+    "laugh",
+    "roof",
+    "doing",
+    "stay"
+   ],
+   "pages": [
+    [
+     "In the classroom, young Oren had a big glass bowl of water on his table.",
+     "“Today you will make this water into ice,” he said. “It is very hard, so don’t be sad if you can’t do it.”",
+     "The children tried and tried. Some of them made the water a little cold. One girl made it a little white. Nobody made ice."
+    ],
+    [
+     "Then Max put his hand over the bowl. The water went white at once. Then it was ice, as hard as stone.",
+     "And then the ice began to grow. It went up and up, like a tree, until it hit the roof.",
+     "It was so heavy that the table began to break.",
+     "The children were very quiet. Young Oren looked at the ice tree for a long time."
+    ],
+    [
+     "After the lesson, Oren asked Max to stay.",
+     "“That was very good, Max,” he said. “You are the best child in this school. One day, you can be a great wizard.”",
+     "Max’s face went red, and he smiled. It was a real smile, a happy one."
+    ],
+    [
+     "“But listen to me,” said Oren. “Magic is not to win. It is not to make people afraid of you. Magic is to help. Use it to help people.”",
+     "Max did not smile now. “Nobody helps me,” he said. “Why should I help them?”",
+     "“Because that is what a good wizard does,” said Oren in a kind voice."
+    ],
+    [
+     "That evening, Max sat on the rocks by the sea. Two dolphins jumped in the waves, and a little puffin sat next to him.",
+     "Max gave the puffin a piece of his bread. “You are my only friend,” he said to the bird.",
+     "Artus felt sad. Nobody should be that alone."
+    ],
+    [
+     "“Was Oren kind to you?” asked Artus.",
+     "“Oh yes,” said the ghost Max, but his voice was cold. “Oren was always very kind. Until the storm.”",
+     "The sky went dark. A long way away over the sea, there was a sound of thunder.",
+     "“Come,” said Max. “I will show you.”"
+    ]
+   ],
+   "stretch": [
+    "dolphins",
+    "glass",
+    "grow",
+    "listen",
+    "puffin",
+    "storm",
+    "win"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-school-b.webp",
+    "assets/adventures/dark-wizard/rm-school-b.webp",
+    "assets/adventures/dark-wizard/rm-school-b.webp",
+    "assets/adventures/dark-wizard/rm-school-b.webp",
+    "assets/adventures/dark-wizard/rm-school-b.webp",
+    "assets/adventures/dark-wizard/rm-school-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-school-q1",
+     "prompt": "What did Max do that nobody else could do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made the water into ice"
+      },
+      {
+       "id": "1",
+       "label": "He made the water a little cold"
+      },
+      {
+       "id": "2",
+       "label": "He made the water a little white"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-school-q2",
+     "prompt": "What did Oren say magic is for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To help"
+      },
+      {
+       "id": "1",
+       "label": "To win"
+      },
+      {
+       "id": "2",
+       "label": "To make people afraid"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "rm-school-q3",
+     "prompt": "How did Artus feel when Max sat with the puffin?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Sad, because Max was so alone"
+      },
+      {
+       "id": "1",
+       "label": "Happy, because Max had a friend"
+      },
+      {
+       "id": "2",
+       "label": "Angry, because Max gave away his bread"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "rm-storm",
+  "campaign": "ring-memory",
+  "voiceSet": "dark-wizard",
+  "name": "The Night of the Storm",
+  "place": "The Sand by the Sea",
+  "families": [
+   "kelp-dugong",
+   "blue-swordfish"
+  ],
+  "goal": "See what the storm took.",
+  "item": "The black book",
+  "symbol": "water",
+  "intro": "A big storm is coming. Learn the new words, then read part 3.",
+  "ending": "You read part 3! Max wanted the black ring.",
+  "requires": [
+   "rm-school"
+  ],
+  "area": "dark-ch14",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "The Night of the Storm",
+   "pages": [
+    [
+     "Now it was night. Rain fell, and the wind was very strong. Big waves hit the rocks.",
+     "Young Max ran along the sand in the rain.",
+     "“Where is he going?” asked Pip.",
+     "“Home,” said the ghost Max. “I had a home once. A small house by the sea, with my grandma.”"
+    ],
+    [
+     "They saw a small house near the water. There was a light in the window.",
+     "But the sea was coming up, more and more. The waves were as big as houses.",
+     "Soon the water was above the door.",
+     "Young Max held up his hands, and he shouted a spell at the sea. The waves stopped for a moment. Then they came again, bigger than before."
+    ],
+    [
+     "“Help!” shouted Max. “Oren! Somebody! Please help!”",
+     "But the wind was too noisy, and nobody heard him.",
+     "Then a dugong came up out of the waves. It swam to the house and pushed the door open with its head. Max’s grandma climbed on its back."
+    ],
+    [
+     "The dugong swam away with her, out of the storm, to the safe rocks.",
+     "But the next wave hit the house, and the house fell into the sea.",
+     "Max stood on the sand in the rain. Everything was gone. His home, his books, his bed. Everything."
+    ],
+    [
+     "In the morning, the sea was quiet again. Max’s grandma was safe, but she was ill and very sad. Soon she went a long way away, to her family in the mountains.",
+     "Max looked at the sea for a long time.",
+     "“I was too weak,” he said. “I could not stop it. I will never be weak again. Never.”"
+    ]
+   ],
+   "stretch": [
+    "dugong",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-storm-a.webp",
+    "assets/adventures/dark-wizard/rm-storm-a.webp",
+    "assets/adventures/dark-wizard/rm-storm-a.webp",
+    "assets/adventures/dark-wizard/rm-storm-a.webp",
+    "assets/adventures/dark-wizard/rm-storm-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-storm-m1",
+     "prompt": "Why did nobody hear Max when he called for help?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The wind was too noisy"
+      },
+      {
+       "id": "1",
+       "label": "Everybody was sleeping"
+      },
+      {
+       "id": "2",
+       "label": "He called in a small voice"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "rm-storm-m2",
+     "prompt": "What did Max say after the storm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "I will never be weak again"
+      },
+      {
+       "id": "1",
+       "label": "I will go to the mountains"
+      },
+      {
+       "id": "2",
+       "label": "I will make a new house"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Black Book",
+   "targets": [
+    "swam",
+    "couldn't",
+    "somebody",
+    "noisy",
+    "anyone",
+    "care",
+    "family",
+    "different"
+   ],
+   "pages": [
+    [
+     "After the storm, Max was different. He did not play. He did not eat much. He read books, day and night.",
+     "But they were not the books from his lessons. They were old books, dark books.",
+     "“Where did he find them?” asked Artus.",
+     "“Wait,” said the ghost Max. “You will see.”"
+    ],
+    [
+     "One night, young Max went into Oren’s room. Oren was sleeping.",
+     "Max opened an old box under Oren’s bed. In it was a black book.",
+     "Max opened the book. On the first page there was a picture of a ring."
+    ],
+    [
+     "Max read the page by the light of a candle.",
+     "“The Black Ring is in a cave, a long way away, under the hot sand. It can take the magic of anything: the sea, the wind, the fire. If you have the ring, nobody can ever stop you.”",
+     "Max closed the book. His green eyes were bright."
+    ],
+    [
+     "Then there was a hand on his back. It was Oren.",
+     "“What are you doing?” said Oren, and he took the book. “This book is not for children. It is not for anyone.”",
+     "“But the ring can make me strong!” said Max. “If I was strong, the storm couldn’t take my home!”"
+    ],
+    [
+     "“Max,” said Oren, “that ring is very bad. It gives you magic, yes. But every time, it takes something from you. Something you can’t get back.”",
+     "“I don’t care,” said Max.",
+     "“I know you are sad,” said Oren. “But you must not look for that ring. Tell me you won’t.”"
+    ],
+    [
+     "Max looked at the floor. “I won’t look for it,” he said.",
+     "Next to Artus, the ghost Max laughed a little. “That was a lie,” he said. “The next morning, I went to find the ring.”",
+     "Out in the sea, a swordfish jumped out of the water, as fast as a knife.",
+     "Artus looked at the ghost boy. For the first time, he was a little afraid of him."
+    ]
+   ],
+   "stretch": [
+    "knife",
+    "ring",
+    "storm",
+    "swordfish"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-storm-b.webp",
+    "assets/adventures/dark-wizard/rm-storm-b.webp",
+    "assets/adventures/dark-wizard/rm-storm-b.webp",
+    "assets/adventures/dark-wizard/rm-storm-b.webp",
+    "assets/adventures/dark-wizard/rm-storm-b.webp",
+    "assets/adventures/dark-wizard/rm-storm-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-storm-q1",
+     "prompt": "What was on the first page of the black book?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A picture of a ring"
+      },
+      {
+       "id": "1",
+       "label": "A picture of a cave"
+      },
+      {
+       "id": "2",
+       "label": "A picture of the storm"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-storm-q2",
+     "prompt": "What does the ring do every time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It takes something from you"
+      },
+      {
+       "id": "1",
+       "label": "It gives you a new house"
+      },
+      {
+       "id": "2",
+       "label": "It makes you hot"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "rm-storm-q3",
+     "prompt": "What did Max do the next morning?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He went to find the ring"
+      },
+      {
+       "id": "1",
+       "label": "He told Oren everything"
+      },
+      {
+       "id": "2",
+       "label": "He went to his grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "rm-sand",
+  "campaign": "ring-memory",
+  "voiceSet": "dark-wizard",
+  "name": "The Voice in the Sand",
+  "place": "The Dry Land",
+  "families": [
+   "stripe-zebra",
+   "dusk-hyena"
+  ],
+  "goal": "Follow Max to the cave.",
+  "item": "The black ring",
+  "symbol": "star",
+  "intro": "Max walks for ten days, alone. Learn the new words, then read part 4.",
+  "ending": "You read part 4! Max took the ring.",
+  "requires": [
+   "rm-storm"
+  ],
+  "area": "dark-ch15",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "The Long Walk",
+   "pages": [
+    [
+     "The white light came again. Now they were in a big, dry land of yellow grass. The sun was very hot.",
+     "A long way away, a group of zebras walked to a river.",
+     "Young Max walked alone, with a bag on his back. His feet hurt, and he was thirsty.",
+     "In his pocket there was a letter from his grandma.",
+     "“I walked for ten days,” said the ghost Max. “Ten days, alone.”",
+     "On the first day, a farmer gave him a potato and some bread. After that, he saw nobody."
+    ],
+    [
+     "A young zebra looked at the boy. She walked to him slowly and put her nose on his hand.",
+     "Max gave her some water from his bottle, and he smiled at her.",
+     "“You see?” said Artus. “He was kind. He gave her his water.”",
+     "The ghost Max said nothing."
+    ],
+    [
+     "That night, Max made a small fire. But in the dark, there were eyes. Many eyes.",
+     "Hyenas! They came near the fire, and they made a sound like people who laughed.",
+     "Pip wanted to help, but he couldn’t. This was only a picture from long ago."
+    ],
+    [
+     "Young Max stood up. He was scared, but he held up his hand.",
+     "“Go away!” he shouted. A big flame came out of his hand, and the grass was on fire.",
+     "The hyenas ran away. But the fire ran too. It ran over the grass, very fast, to the river, to the zebras."
+    ],
+    [
+     "The zebras ran into the river, and they were safe. But all the grass was black.",
+     "Young Max looked at the black land. Then he laughed. It was a small, cold laugh.",
+     "“I did that,” he said. “Me. And I am only a boy.”",
+     "Pip came next to Artus. They didn’t say anything."
+    ]
+   ],
+   "stretch": [
+    "hyenas",
+    "zebra",
+    "zebras"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-sand-a.webp",
+    "assets/adventures/dark-wizard/rm-sand-a.webp",
+    "assets/adventures/dark-wizard/rm-sand-a.webp",
+    "assets/adventures/dark-wizard/rm-sand-a.webp",
+    "assets/adventures/dark-wizard/rm-sand-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-sand-m1",
+     "prompt": "How did young Max show that he was kind?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He gave the zebra his water"
+      },
+      {
+       "id": "1",
+       "label": "He made a fire for the zebras"
+      },
+      {
+       "id": "2",
+       "label": "He ran from the hyenas"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-sand-m2",
+     "prompt": "What did Max’s flame do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The grass was on fire"
+      },
+      {
+       "id": "1",
+       "label": "The grass was wet"
+      },
+      {
+       "id": "2",
+       "label": "The hyenas began to laugh"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Voice in the Sand",
+   "targets": [
+    "grass",
+    "mouth",
+    "deep",
+    "feet",
+    "group",
+    "bottle",
+    "dry",
+    "tenth"
+   ],
+   "pages": [
+    [
+     "On the tenth day, Max came to the hot sand. There was nothing there. There were no trees, no water and no birds.",
+     "Only a little jerboa jumped across the sand on its long legs.",
+     "The ground was hot, and there was dirt and sand everywhere.",
+     "“Follow it,” said a voice. Young Max looked around. There was nobody there."
+    ],
+    [
+     "Max followed the jerboa. It went over a hill of sand and into a hole between two black rocks.",
+     "Max climbed into the hole. It was a cave, deep and dark and cold.",
+     "At the end of the cave there was a ring on a stone. It was black, and it was very small."
+    ],
+    [
+     "“At last, Max,” said the voice. It came from the ring. “At last you are here.”",
+     "“How do you know my name?” asked Max.",
+     "“I know everything about you,” said the ring. “I know about the storm. I know about the boys who laughed at you. I know you are alone. But you don’t have to be weak, Max. Take me, and you will never be weak again.”"
+    ],
+    [
+     "“Don’t take it!” shouted Artus. But young Max couldn’t hear him.",
+     "Max put out his hand. Then he stopped. He thought of Oren’s words: every time, it takes something from you.",
+     "Then he thought of the storm, and the sea, and his home as it fell into the water."
+    ],
+    [
+     "Max took the ring and put it on his hand.",
+     "At once, the cave was full of black smoke. The smoke went into Max’s mouth and nose and eyes, and he fell to the floor.",
+     "When he stood up, he was not tired. He was not hot. He was not afraid. He felt as strong as the sea."
+    ],
+    [
+     "“What do I have to give you?” whispered Max.",
+     "“Just a small thing,” said the ring. “You won’t need it.”",
+     "Young Max smiled. But it was not his old smile. It was a thin, cold smile, and Artus knew it.",
+     "He looked at the ghost boy next to him. The ghost boy had the same smile on his face."
+    ]
+   ],
+   "stretch": [
+    "between",
+    "follow",
+    "followed",
+    "jerboa",
+    "ring",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-sand-b.webp",
+    "assets/adventures/dark-wizard/rm-sand-b.webp",
+    "assets/adventures/dark-wizard/rm-sand-b.webp",
+    "assets/adventures/dark-wizard/rm-sand-b.webp",
+    "assets/adventures/dark-wizard/rm-sand-b.webp",
+    "assets/adventures/dark-wizard/rm-sand-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-sand-q1",
+     "prompt": "Who led Max to the cave?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little jerboa"
+      },
+      {
+       "id": "1",
+       "label": "A young zebra"
+      },
+      {
+       "id": "2",
+       "label": "Oren"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-sand-q2",
+     "prompt": "Why did Max stop before he took the ring?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thought of Oren’s words"
+      },
+      {
+       "id": "1",
+       "label": "He was too tired"
+      },
+      {
+       "id": "2",
+       "label": "He heard Artus shout"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "rm-sand-q3",
+     "prompt": "Who had the same smile as young Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The ghost boy next to Artus"
+      },
+      {
+       "id": "1",
+       "label": "Oren"
+      },
+      {
+       "id": "2",
+       "label": "Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "rm-name",
+  "campaign": "ring-memory",
+  "voiceSet": "dark-wizard",
+  "name": "Max or Grax?",
+  "place": "Oren’s Tower",
+  "families": [
+   "sand-jerboa",
+   "dust-saiga"
+  ],
+  "goal": "Find out who Max is.",
+  "item": "A name that was lost",
+  "symbol": "key",
+  "intro": "The ring took more and more. Learn the new words, then read the end of chapter 9.",
+  "ending": "You finished chapter 9! Max is young Grax, and he took Oren.",
+  "requires": [
+   "rm-sand"
+  ],
+  "finale": true,
+  "area": "dark-ch16",
+  "health": [
+   13,
+   14,
+   16,
+   17
+  ],
+  "mid": {
+   "title": "What the Ring Took",
+   "pages": [
+    [
+     "Now the pictures went fast, like pages in a book.",
+     "Max went back to the school. He was bigger now, and the black ring was on his hand.",
+     "He went to the rocks by the sea, to his puffin friend. But the puffin looked at him, and it flew away."
+    ],
+    [
+     "“Why did it fly away?” asked Pip.",
+     "“Animals can see what people can’t,” said the ghost Max. “First the ring took my smile. Then it took my friends.”",
+     "On the hills, a group of saigas saw Max, and they ran."
+    ],
+    [
+     "In the classroom, Max did not need any lessons now. He could make fire with one look. He could stop the wind. He could make water into stone.",
+     "The other children were afraid of him. Even the big boys. Most of all the big boys.",
+     "He did everything by himself now.",
+     "And that made Max happy."
+    ],
+    [
+     "One day, young Oren saw the ring on Max’s hand. His face went white.",
+     "“Max,” he said, “give me that ring. Now.”",
+     "“No,” said Max. “It is my ring. You told me magic is to help. Well, this ring helps me.”"
+    ],
+    [
+     "“Then you have to leave the school,” said Oren in a sad voice. “You will hurt somebody.”",
+     "Max looked at his teacher for a long time.",
+     "“You never came to help me,” he said. “Not in the storm. Not ever. One day I will come back, Oren. And then you will be the weak one.”",
+     "Then he walked out of the school, and he never came back."
+    ],
+    [
+     "And then the ring took one more thing. One morning, Max woke up, and his name was gone. He couldn’t remember it at all.",
+     "“Grax,” whispered the ring. “Your name is Grax.”",
+     "So the boy forgot his old name, and he became Grax. And Grax didn’t care about anyone."
+    ]
+   ],
+   "stretch": [
+    "puffin",
+    "ring",
+    "saigas",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-name-a.webp",
+    "assets/adventures/dark-wizard/rm-name-a.webp",
+    "assets/adventures/dark-wizard/rm-name-a.webp",
+    "assets/adventures/dark-wizard/rm-name-a.webp",
+    "assets/adventures/dark-wizard/rm-name-a.webp",
+    "assets/adventures/dark-wizard/rm-name-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-name-m1",
+     "prompt": "What did the ring take first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max’s smile"
+      },
+      {
+       "id": "1",
+       "label": "Max’s friends"
+      },
+      {
+       "id": "2",
+       "label": "Max’s name"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-name-m2",
+     "prompt": "Why did Oren tell Max to leave the school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was afraid Max would hurt somebody"
+      },
+      {
+       "id": "1",
+       "label": "Max did not do his lessons"
+      },
+      {
+       "id": "2",
+       "label": "Max took Oren’s book"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Max or Grax?",
+   "targets": [
+    "broken",
+    "leave",
+    "understand",
+    "forgot",
+    "became",
+    "kept",
+    "enemy",
+    "hope"
+   ],
+   "pages": [
+    [
+     "The white light went away. Artus and Pip were back in Oren’s tower. It was night, and the fire was out.",
+     "Oren sat by the window. His face was very grey now, as grey as stone. His eyes were closed.",
+     "“Oren!” said Artus. But Oren didn’t move."
+    ],
+    [
+     "The boy stood by the window. But he was not like a ghost now. Artus couldn’t see the wall through him.",
+     "“Thank you, Artus,” said Max. “Every moment you were in the ring, Oren lost a little more magic. And I took it.”"
+    ],
+    [
+     "Artus looked at the boy’s black hair. He looked at his thin, cold smile. He looked at his green eyes, like the eyes of a cat.",
+     "Then he knew.",
+     "“Grax didn’t put you in the ring,” he said. “You are Grax!”"
+    ],
+    [
+     "The boy laughed. “Yes and no,” he said. “I am Max, the boy Grax was long ago. The ring took my name, and it kept me. And now, with Oren’s magic, I am almost real.”",
+     "“But Grax is old,” said Pip. “And his staff is broken.”",
+     "“Yes,” said Max. “The old Grax is weak now. But I am young. Soon I will be strong, very strong.”",
+     "“Oren was never your enemy,” said Artus. “He tried to help you. You just didn’t understand.”"
+    ],
+    [
+     "“I just need one more thing,” said Max, and he looked at Pip. “Dragon fire. Then I will be real, and nobody can stop me.”",
+     "Pip opened his mouth, and a big flame came out. But Max held up the ring, and the flame went into it.",
+     "“Thank you, Pip,” said Max. “That was a good start.”",
+     "“I hope you are not right,” said Artus. But suddenly he was very scared."
+    ],
+    [
+     "Then black smoke came out of the ring. It went around Oren, and Oren and Max were gone.",
+     "Artus ran to the window. A long way away by the sea, there was a light in the old school.",
+     "“He has taken Oren to the school,” said Artus. “We have to go after him.”",
+     "Pip looked at the dark sea. Then he looked at Artus. “Then we go,” he said."
+    ]
+   ],
+   "stretch": [
+    "ring",
+    "staff",
+    "suddenly",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/rm-name-b.webp",
+    "assets/adventures/dark-wizard/rm-name-b.webp",
+    "assets/adventures/dark-wizard/rm-name-b.webp",
+    "assets/adventures/dark-wizard/rm-name-b.webp",
+    "assets/adventures/dark-wizard/rm-name-b.webp",
+    "assets/adventures/dark-wizard/rm-name-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "rm-name-q1",
+     "prompt": "Where did Oren’s magic go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Into Max, while Artus was in the ring"
+      },
+      {
+       "id": "1",
+       "label": "Into Pip"
+      },
+      {
+       "id": "2",
+       "label": "Into the fire"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "rm-name-q2",
+     "prompt": "How did Artus know the boy was Grax?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His cold smile and his green cat eyes"
+      },
+      {
+       "id": "1",
+       "label": "The boy told him at the start"
+      },
+      {
+       "id": "2",
+       "label": "Oren told him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "rm-name-q3",
+     "prompt": "What did Max need to be real?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Dragon fire"
+      },
+      {
+       "id": "1",
+       "label": "Oren’s black book"
+      },
+      {
+       "id": "2",
+       "label": "Water from the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -3025,6 +4218,24 @@
    "wf-hall",
    "wf-ring",
    "wf-home"
+  ]
+ },
+ {
+  "id": "ring-memory",
+  "name": "Pip and the Boy in the Ring",
+  "shortName": "Boy in the Ring",
+  "scene": "assets/adventures/dark-wizard/rm-sleep-b.webp",
+  "coverAlt": "A ghost boy comes out of the black ring in Oren’s tower at night.",
+  "story": true,
+  "intro": "Oren is ill, and a ghost boy comes out of the black ring. Win two fights to learn new words, then read on.",
+  "ending": "You finished chapter 9! Max is young Grax, and he took Oren to the old school.",
+  "prize": "Finder of Grax’s Secret",
+  "missions": [
+   "rm-sleep",
+   "rm-school",
+   "rm-storm",
+   "rm-sand",
+   "rm-name"
   ]
  }
 ];
