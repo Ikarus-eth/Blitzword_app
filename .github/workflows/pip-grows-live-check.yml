@@ -1,4 +1,4 @@
-name: Verify live chapter 10
+name: Verify live Pip Learns to Fly
 on:
   push:
     branches: [claude/pip-grows-live-check]
@@ -11,17 +11,20 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 15f0210822b74215a22a808ee5c5704f6cffcf91
-      - name: Compare live chapter 10 files with merge 15f0210
+          ref: 585250b5f62381c06f76784e82c31847a050e14c
+      - name: Compare live Pip Learns to Fly files with merge 585250b
         run: |
           B=https://ikarus-eth.github.io/Blitzword_app
           for attempt in $(seq 1 30); do
-            curl -s -o probe "$B/assets/adventures/dark-wizard/campaign.js?cb=$GITHUB_RUN_ID-$attempt"
-            if cmp -s probe assets/adventures/dark-wizard/campaign.js; then echo "live after attempt $attempt"; break; fi
+            curl -s -o probe "$B/assets/adventures/pip-flies/campaign.js?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe assets/adventures/pip-flies/campaign.js; then echo "live after attempt $attempt"; break; fi
             sleep 30
           done
           bad=0; n=0
-          for f in index.html assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice/manifest.js $(git ls-files "assets/adventures/dark-wizard/hr-*.webp" "assets/adventures/dark-wizard/rm-*.webp"); do
+          for f in index.html content.js missions.js adventure-core.js game-core.js adventure-ui.js app.js adventures.css \
+            assets/adventures/dark-wizard/campaign.js assets/adventures/pip-flies/campaign.js assets/adventures/pip-flies/voice/manifest.js \
+            assets/evolution/pip-stage-4.webp assets/battle-rider/rider-flying.webp $(git ls-files "assets/sky/*.webp" "assets/adventures/pip-flies/*.webp") \
+            $(git ls-files "assets/adventures/pip-flies/voice/*.mp3" | head -3); do
             n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
             if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
           done
