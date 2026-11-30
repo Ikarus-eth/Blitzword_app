@@ -1,4 +1,4 @@
-name: Verify live chapter 9
+name: Verify live chapter 10
 on:
   push:
     branches: [claude/pip-grows-live-check]
@@ -11,8 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 0de830ee8fa348f92f5dbb5362451e65c8cc2a16
-      - name: Compare live chapter 9 files with merge 0de830e
+          ref: 15f0210822b74215a22a808ee5c5704f6cffcf91
+      - name: Compare live chapter 10 files with merge 15f0210
         run: |
           B=https://ikarus-eth.github.io/Blitzword_app
           for attempt in $(seq 1 30); do
@@ -21,7 +21,7 @@ jobs:
             sleep 30
           done
           bad=0; n=0
-          for f in index.html narration.js content.js missions.js enemy-art.js assets/battle-motion/runtime.js assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice/manifest.js $(git ls-files "assets/adventures/dark-wizard/rm-*.webp" "assets/enemies/approved-20261129/*" "assets/narration/november-creatures/drum-woodpecker-*"); do
+          for f in index.html assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice/manifest.js $(git ls-files "assets/adventures/dark-wizard/hr-*.webp" "assets/adventures/dark-wizard/rm-*.webp"); do
             n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
             if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
           done
