@@ -17,7 +17,7 @@ Use separate task branches and pull requests. Check current main before merging,
 
 ## Voice recordings run on GitHub
 
-Record voice on GitHub Actions, never in the session: the recording runs there, then commits the clips to the branch it ran on. Review them there, then merge. Main is protected, so never push a recording request to main.
+Record voice on GitHub Actions, never in the session: the recording runs there, then commits the clips to the branch it ran on. Review them there, then merge. Never push a recording request to main.
 
 - Story voice (free, Kokoro af_heart, `story-voice.yml`): write the chapter's `docs/adventures/<chapter>/voice-request.json` with its `make-voice-request.js` and push it on a task branch. The workflow records the words, meanings and questions, checks every clip with Whisper (`voice-asr-report.json`) and commits the clips and `voice/manifest.js` to that branch. Load the manifest in `index.html` with a cache version. Whisper often mishears single short words; that is a listening check, not proof of a bad clip.
 - Creature lines (paid, George via fal.ai, `creature-narration-fal.yml`, `secrets.AL_AI_API`): edit `docs/NARRATION_NOVEMBER_CREATURES_REQUEST.json` on a `claude/**` or `codex/**` branch. Its ledger skips clips already downloaded. Stay under about $1 per request unless the user approves more.
