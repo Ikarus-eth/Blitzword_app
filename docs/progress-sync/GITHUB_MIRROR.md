@@ -13,3 +13,14 @@ POST `/api/mirror/refresh` accepts the reading key as an Authorization Bearer he
 Deletion removes the latest encrypted GitHub file before revoking the device and deleting server records; failed remote removal retains the existing retry intent. Prior encrypted commits remain in Git history and can be decrypted by anyone who retains the reading key. The parent confirmation states this limitation. Pausing leaves already-shared copies intact.
 
 Tests cover authenticated encryption/tampering, selected-device routing, idempotence, failure retry, stale sequence protection, serialization/deletion, authorization and reopening without new answers. Deployment evidence is recorded in CURRENT_STATUS.md.
+
+## Dated answer history — 1 December 2026
+
+Accepted 1 December 2026: keep dated recognition answers readable for 365 days without growing the repository by a large file per commit.
+
+- `latest.enc.json` gains `history`: a 40-day window starting at Bali midnight (`window.columns` and compact `window.rows`: id, at, task, target, firstResponse, correct, supported, responseMs, timingValid, practiceKind, challengeMode, retentionCheck, sessionId), `firstAnswerAt`, `rebuiltAt` and the list of sealed `months`.
+- The window is rebuilt from the uploaded `progress_events` answers at most once a day (catching late offline uploads); between rebuilds the previous window is carried forward and the snapshot's last 500 answers are merged in. Only answer events are read, by primary-key prefix.
+- Each closed Bali-time month is sealed once, 7 days after it ends, as `history/answers-YYYY-MM.enc.json` (format `blitzword-answer-history-month-v1`, same AES-GCM envelope), at most one month per run and only within the last 12 months. Months without answers are listed with `file: null`. A file left by an interrupted run is adopted, never overwritten. Sealing failures never block the latest report. Answers uploaded more than 7 days after their month ends stay only in the Sites database.
+- `scripts/read-progress.mjs` fetches the sealed files for the last 12 months and adds `history.combined` (deduplicated, sorted by time) with `loadedMonths` and `missingMonths`. `--months N` changes the range; `--latest-only` skips the month files. With a local file argument only that file is read.
+- Deleting sharing also deletes the month files; their earlier versions remain in Git history like the latest report's.
+- Answers from before the first uploaded event exist only as totals in `progress.archive`.
