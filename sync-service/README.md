@@ -36,4 +36,4 @@ The receiver additionally maintains bounded `progress_*` tables and accepts auth
 
 ## Encrypted GitHub mirror
 
-The optional automatic mirror is maintained in lib/github-mirror.mjs. Runtime secrets: GITHUB_MIRROR_TOKEN, PROGRESS_READING_KEY, GITHUB_MIRROR_DEVICE_ID. It publishes ciphertext only to the existing repository’s progress-data branch. The paired app calls /mirror after uploads and while unchanged; reading-key holders may refresh the already-stored report. See ../docs/progress-sync/GITHUB_MIRROR.md.
+The optional automatic mirror is maintained in lib/github-mirror.mjs, with the dated answer history (40-day window, sealed monthly files) in lib/answer-history.mjs; deploy both. Runtime secrets: GITHUB_MIRROR_TOKEN, PROGRESS_READING_KEY, GITHUB_MIRROR_DEVICE_ID. It publishes ciphertext only to the existing repository’s progress-data branch. The paired app calls /mirror after uploads and while unchanged; reading-key holders may refresh the already-stored report. See ../docs/progress-sync/GITHUB_MIRROR.md.

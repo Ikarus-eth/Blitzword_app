@@ -22,7 +22,7 @@ export async function handle(request,env,now=Date.now(),send=fetch){
   const reply=(body,status=200)=>new Response(JSON.stringify(body),{status,headers});
   if(origin&&origin!==GAME_ORIGIN)return reply({error:'Origin not allowed'},403);
   if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
-  if(path==='/api/health'&&request.method==='GET')return reply({service:'BlitzWord progress',version:3,githubMirror:true});
+  if(path==='/api/health'&&request.method==='GET')return reply({service:'BlitzWord progress',version:3,githubMirror:true,answerHistory:1});
   const bearer=request.headers.get('authorization')?.replace(/^Bearer /,'');
   try{
     if(path==='/api/mirror/refresh'&&request.method==='POST'){
