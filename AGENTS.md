@@ -15,6 +15,15 @@ Continue the existing app. Retired mockups and historical release notes are not 
 
 Use separate task branches and pull requests. Check current main before merging, preserve intervening changes and coordinate so only one assistant merges or deploys at a time. No force pushes or direct main commits. Use the existing GitHub Pages workflow. For changed runtime files, update cache versions and the build marker. Run npm ci --ignore-scripts and npm test for code changes. Distinguish proposed, implemented, tested and deployed; verify deployment before claiming it is live. Report exact access failures and retry only with new evidence or a concrete fix.
 
+## Voice recordings run on GitHub
+
+Record voice on GitHub Actions, never in the session: the recording runs there, then commits the clips to the branch it ran on. Review them there, then merge. Main is protected, so never push a recording request to main.
+
+- Story voice (free, Kokoro af_heart, `story-voice.yml`): write the chapter's `docs/adventures/<chapter>/voice-request.json` with its `make-voice-request.js` and push it on a task branch. The workflow records the words, meanings and questions, checks every clip with Whisper (`voice-asr-report.json`) and commits the clips and `voice/manifest.js` to that branch. Load the manifest in `index.html` with a cache version. Whisper often mishears single short words; that is a listening check, not proof of a bad clip.
+- Creature lines (paid, George via fal.ai, `creature-narration-fal.yml`, `secrets.AL_AI_API`): edit `docs/NARRATION_NOVEMBER_CREATURES_REQUEST.json` on a `claude/**` or `codex/**` branch. Its ledger skips clips already downloaded. Stay under about $1 per request unless the user approves more.
+- Any push that changes a request file starts its workflow again, including a merge of main into a task branch. Check the branch's Actions runs after such a push and cancel a run that is not wanted. The workflow commits to the branch, so pull before pushing again.
+- Report the run id, how many clips were recorded and anything the listening check flagged.
+
 ## Reading Artus's automatically shared progress
 
 The existing paired iPad uploads redacted progress to the protected service. The service encrypts a readable report and writes it to the **progress-data** branch of the same repository, file **latest.enc.json**. This branch is data only; never merge it into main. Reopening/resuming the updated app and foreground sync request an update, including when the saved answers have not changed. No new pairing is needed for the already-connected iPad.
