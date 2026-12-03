@@ -100,6 +100,33 @@ test('story reading time is capped per page by its length and counts towards dai
   assert.equal(credited,words*A.STORY_PAGE_MS_PER_WORD);assert.equal(C.recordRiddleTime(s,5000,now+605000),0);
   A.turnStoryPage(s,1);assert.ok(C.recordRiddleTime(s,5000,now+610000)>0);
 });
+test('story reading speed: first-read page times are saved uncapped, without question time, and survive a save',()=>{
+  let s=fresh();const {now}=toMid(s,'tm-jet-missing'),st=A.currentStory(s);
+  const pageWords=st.pages.map((_,i)=>st.pages[i].join(' ').split(/\s+/).filter(w=>/[A-Za-z]/.test(w)).length);
+  const long=pageWords[0]*A.STORY_PAGE_MS_PER_WORD+30000;// beyond the play-time cap
+  assert.ok(C.recordRiddleTime(s,long,now+long)<long);
+  C.noteStoryTap(s,'cousin','sound',now);
+  A.turnStoryPage(s,1);C.recordRiddleTime(s,40000,now+long+40000);
+  A.turnStoryPage(s,0);C.recordRiddleTime(s,5000,now+long+45000);A.turnStoryPage(s,1);// rereading a page counts
+  C.finishStoryReading(s,now+long+50000,()=>0.3);
+  C.recordRiddleTime(s,60000,now+long+110000);// question time is not reading time
+  const r=A.stats(s,'tm-jet-missing').storyReadings;assert.equal(r.length,1);
+  const e=r[0];assert.equal(e.part,'mid');assert.equal(e.ms,long+45000);assert.deepEqual(e.pages.map(p=>p.ms),[long+5000,40000]);
+  assert.equal(e.words,pageWords[0]+pageWords[1]);assert.equal(e.wpm,Math.round(e.words/((long+45000)/60000)));
+  assert.equal(e.taps,1);assert.equal(e.complete,true);assert.equal(e.replay,false);
+  s=C.migrate(C.unpackSave(JSON.parse(JSON.stringify(C.packSave(s)))));
+  assert.deepEqual(A.stats(s,'tm-jet-missing').storyReadings[0],e);
+});
+test('story reading speed: a page that lost a long gap is marked incomplete and only 20 readings are kept',()=>{
+  const s=fresh();const {now}=toMid(s,'tm-jet-missing');
+  C.recordRiddleTime(s,2000,now+2000);A.turnStoryPage(s,1);C.recordRiddleTime(s,30000,now+32000);
+  C.finishStoryReading(s,now+33000,()=>0.3);
+  const e=A.stats(s,'tm-jet-missing').storyReadings[0];assert.equal(e.complete,false);assert.ok(e.floor>=1);
+  const list=A.stats(s,'tm-jet-missing').storyReadings;for(let i=0;i<25;i++)list.push({...e});
+  answerAll(s,now+40000);let t=now+40000;for(let step=2;step<4;step++)({now:t}=win(s,t));
+  assert.equal(A.story(s).which,1);readAll(s,t);
+  const kept=A.stats(s,'tm-jet-missing').storyReadings;assert.equal(kept.length,20);assert.equal(kept.at(-1).part,'end');
+});
 test('an in-progress Star Trail save migrates unchanged and the whole story campaign can be played after it',()=>{
   let s=fresh();delete s.expedition.missions['aurora-crown'];C.startMission(s,'aurora-crown',NOW);
   const before=JSON.stringify(s.expedition.current);s=C.migrate(JSON.parse(JSON.stringify(s)));assert.equal(JSON.stringify(s.expedition.current),before);

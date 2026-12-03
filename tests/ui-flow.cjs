@@ -1561,6 +1561,9 @@ console.log('PASS failed expansion illustration retains listening and Continue')
   const read=missionButton(ui,'I read it! Answer 2 questions');assert.ok(read.disabled,'the last page waits too');read.onclick();assert.equal(ui.state().expedition.current.read.stage,'read');
   ui.click(missionButton(ui,'← Page 1'));assert.ok(!next().disabled,'a page read before is not held again');ui.click(next());assert.ok(missionButton(ui,'I read it! Answer 2 questions').disabled,'going back does not reset the newest page');}
  ui.elapse(30000);turnPage(ui,'I read it! Answer 2 questions');assert.equal(ui.get('questDialogTitle').textContent,'You read “Jet Goes Out”!');ui.click(ui.document.querySelector('.questDialogButton'));
+ // Story reading speed: the first read is saved with active time per page (3 December 2026).
+ {const r=ui.state().expedition.missions['tm-jet-missing'].storyReadings;assert.equal(r.length,1);assert.equal(r[0].part,'mid');assert.equal(r[0].pages.length,2);
+  assert.ok(r[0].pages.every(p=>p.ms>=p.waitMs*0.9),'each page has at least its Next wait');assert.equal(r[0].complete,true);assert.ok(r[0].wpm>0&&r[0].wpm<=120);}
  assert.match(ui.get('mission').querySelector('.missionScene img').getAttribute('src'),/cover\.webp/);
  for(let i=0;i<2;i++){ui.click(ui.get('mission').querySelector('[data-story-choice="0"]'));ui.click(missionButton(ui,'Check my answer'));assert.match(ui.get('questDialogTitle').textContent,i<1?/That’s right/:/You finished the story!/);if(i)assert.equal(ui.document.querySelector('.questDialogButton').textContent,'Next fight');ui.click(ui.document.querySelector('.questDialogButton'));}
  assert.match(ui.get('mission').textContent,/Fight 3 of 4/);assert.deepEqual([ui.state().expedition.current.phase,ui.state().expedition.current.step],['intro',2]);
