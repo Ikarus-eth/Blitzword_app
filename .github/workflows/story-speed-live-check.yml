@@ -1,0 +1,30 @@
+name: Verify live story reading speed
+on:
+  push:
+    branches: [claude/story-speed-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ba06764fa91188ace00dc98a286a968da372aa21
+      - name: Compare live runtime files with merge ba06764
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/adventure-core.js?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe adventure-core.js; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html content.js missions.js adventure-core.js game-core.js adventure-ui.js app.js adventures.css styles.css storage.js \
+            assets/adventures/dark-wizard/campaign.js assets/adventures/pip-flies/campaign.js; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="story-speed-20261203-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
