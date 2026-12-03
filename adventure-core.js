@@ -328,8 +328,26 @@
     if(r.stage==='quiz')return false;
     r.page=page;r.reached=Math.max(r.reached,page);return true;
   }
+  // Story reading speed (3 December 2026): active time on each page during the first read, before the questions,
+  // without the 3 s-per-word play-time cap. Word pop-ups, hidden app time and gaps over 3 minutes are left out by
+  // the reader's timing. A page whose time is below its Next-button wait lost a gap, so the reading is incomplete.
+  const STORY_READINGS_KEPT=20;
+  function noteStoryReadTime(s,ms){
+    const r=story(s);if(!r||r.stage!=='read'||!Number.isFinite(ms)||ms<=0||of(s).context!=='mission')return;
+    const t=r.readMs ||= {};t[r.page]=(t[r.page]||0)+ms;
+  }
+  function saveStoryReading(s,r,st,now){
+    const pages=st.pages.map((_,i)=>({words:storyPageWords(st,i),ms:Math.round(r.readMs?.[i]||0),waitMs:storyPageWait(st,i)}));
+    const words=pages.reduce((n,p)=>n+p.words,0),ms=pages.reduce((n,p)=>n+p.ms,0);
+    const entry={part:r.which===0?'mid':'end',title:st.title||null,startedAt:r.startedAt||null,at:date(now),words,ms,
+      wpm:ms>0?Math.round(words/(ms/60000)):null,taps:Object.values(r.taps||{}).reduce((a,b)=>a+b,0),
+      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,replay:!!of(s).current?.replay,pages};
+    const list=stats(s).storyReadings ||= [];list.push(entry);while(list.length>STORY_READINGS_KEPT)list.shift();
+    return entry;
+  }
   function finishReading(s,now,random=Math.random){
     const r=story(s),st=currentStory(s);if(!r||r.stage!=='read'||r.reached<st.pages.length-1)return false;
+    if(!r.readAt)saveStoryReading(s,r,st,now);
     r.readAt ||= date(now);r.stage='quiz';
     r.orders ||= st.questions.map(q=>{const o=q.options.map(x=>x.id);for(let i=o.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}return o;});
     // Reading XP once per story; quests finished before 4 November already earned it for the end story.
@@ -379,6 +397,7 @@
   const RIDDLE_CAP_MS=180000,MAP_READING_CAP_MS=30000;
   function recordRiddleTime(s,ms,now){
     const c=of(s).current,p=c?.phase==='search'?{id:mapQuestion(s)?.id}:c?.phase==='story'?{id:storyTimeId(s)}:c?.puzzle;
+    if(c?.phase==='story')noteStoryReadTime(s,ms);
     if(!Number.isFinite(ms)||ms<=0||!Number.isFinite(now)||of(s).context!=='mission'||!['puzzle','search','story'].includes(c?.phase)||!p?.id||p.solved)return [];
     const cap=c.phase==='search'?MAP_READING_CAP_MS:c.phase==='story'?storyTimeCap(s):RIDDLE_CAP_MS;
     const used=c.riddleTimeById ||= {},credit=Math.min(ms,Math.max(0,cap-(used[p.id]||0)));
