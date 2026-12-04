@@ -24,7 +24,7 @@
       timing:{version:1,days:{},firstPracticeAt:null},
       math:{best:null,winStreak:0,round:null,records:[]},
       rewards:{shield:false,shields:0,readingWins:0,shieldEarnedAt:null,xpDays:{},speedHistory:{}},
-      settings:{storiesEnabled:false,legacyEnabled:false,selfPaced:false,speed:null,soundscape:true}, activity:'route', screen:'setup', battle:null,
+      settings:{storiesEnabled:false,legacyEnabled:false,storyFights:false,selfPaced:false,speed:null,soundscape:true}, activity:'route', screen:'setup', battle:null,
       teaching:null, handoff:null, result:null, session:null, sessions:[], demoComplete:false, archive:archiveBase()};
   }
   // Lossless row tables store repeated per-word field names once. In-memory
@@ -916,6 +916,8 @@
   function startMissionBattle(s,now){
     const e=Adventure.of(s),c=e.current;
     if(e.context!=='mission'||!c||!['intro','retry'].includes(c.phase))return false;
+    // Word fights switched off (4 December 2026): go straight to the next story instead.
+    if(Adventure.fightsSkipped(s))return Adventure.skipToStory(s,now);
     if(c.phase==='retry'){Adventure.retry(s);if(c.phase==='puzzle')return true;}
     const plan=Adventure.fight(s);c.phase='battle';
     startBattle(s,now,{strength:plan.health,enemyId:plan.family,mission:plan});return true;

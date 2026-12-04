@@ -4,7 +4,7 @@ const NOW=Date.UTC(2026,10,2,9);
 const NAMES=new Set(['artus','pip','jet','grandma']);
 const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
 const key=w=>w.toLowerCase().replace(/[’']s$/,'');
-function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;for(const m of D.missions.filter(m=>m.campaign!=='thunder-mountain'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
+function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=true;for(const m of D.missions.filter(m=>m.campaign!=='thunder-mountain'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
 function win(s,now=NOW){
   assert.equal(C.startMissionBattle(s,now),true);s.battle.introPending=false;const seen=[];
   while(s.battle.enemyHealth>0){const q=C.prepareBattle(s,now);q.phase='choices';seen.push(q);assert.equal(C.answerBattle(s,q.target,now+=8000).correct,true);}
@@ -165,4 +165,27 @@ test('first-release saves continue in the new order without losing a won fight o
   // A quest finished under the old order keeps its end-story reading XP: replaying it awards only the new mid story.
   s=fresh();C.startMission(s,'tm-jet-missing',NOW);A.stats(s,'tm-jet-missing').completedAt=new Date(NOW).toISOString();A.stats(s,'tm-jet-missing').storyReads=1;
   let now=NOW;for(let i=0;i<2;i++)({now}=win(s,now));assert.equal(readAll(s,now).first,true);answerAll(s,now);for(let i=0;i<2;i++)({now}=win(s,now));assert.equal(readAll(s,now).first,false);
+});
+
+// Word fights switched off by a parent (4 December 2026).
+test('with word fights off a story quest is its two stories; a running fight finishes first; a lost fight goes on to the story',()=>{
+  const s=fresh();s.settings.storyFights=false;assert.equal(C.startMission(s,'tm-jet-missing',NOW),true);
+  assert.deepEqual(A.progress(s).labels,['Story','Story']);assert.equal(A.progress(s).total,2);
+  assert.equal(C.startMissionBattle(s,NOW),true);assert.equal(s.battle,null);assert.equal(A.of(s).current.phase,'story');assert.equal(A.of(s).current.read.which,0);
+  // A fight already running when fights are switched off is finished, then the story follows.
+  const t=fresh();C.startMission(t,'tm-jet-missing',NOW);assert.equal(C.startMissionBattle(t,NOW),true);assert.equal(A.of(t).current.phase,'battle');
+  t.settings.storyFights=false;assert.equal(A.won(t,true,NOW),true);assert.equal(A.of(t).current.phase,'story');assert.equal(A.of(t).current.read.which,0);
+  // After the first story is read, a lost third fight (started while fights were on) moves on to the second story.
+  const u=fresh();C.startMission(u,'tm-jet-missing',NOW);const c=A.of(u).current;c.step=2;c.midRead={words:1,taps:0,meanings:0,firstTry:2,questions:2};
+  assert.equal(C.startMissionBattle(u,NOW),true);u.settings.storyFights=false;A.won(u,false,NOW);assert.equal(c.phase,'retry');
+  assert.equal(C.startMissionBattle(u,NOW),true);assert.equal(c.phase,'story');assert.equal(c.read.which,1);assert.equal(c.hearts,A.QUEST_HEARTS);
+  assert.equal(A.progress(u).done,1);
+  // Switching fights back on returns to the six-step quest.
+  u.settings.storyFights=true;assert.equal(A.progress(u).total,6);
+});
+test('rewritten questions keep saved answer orders that still fit and reshuffle the others',()=>{
+  const s=fresh();s.settings.storyFights=false;C.startMission(s,'tm-jet-missing',NOW);C.startMissionBattle(s,NOW);
+  const r=A.of(s).current.read;r.reached=A.currentStory(s).pages.length-1;A.finishReading(s,NOW);
+  r.orders=[r.orders[0]];assert.ok(A.storyQuestion(s));assert.equal(r.orders.length,A.currentStory(s).questions.length);
+  for(const [i,q] of A.currentStory(s).questions.entries())assert.deepEqual([...r.orders[i]].sort(),q.options.map(o=>o.id).sort());
 });

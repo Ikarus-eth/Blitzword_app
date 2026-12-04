@@ -48,7 +48,7 @@
       element.classList.add('questProgress');element.classList.toggle('compactQuest',compact);
       if(!p||!m)return;
       element.append(el('strong','questProgressTitle',compact?'Quest':m.name),el('span','questProgressCount',p.done+' of '+p.total+' steps done · '+p.left+' left'));
-      const track=el('div','questSteps');if(compact)track.style.gridTemplateColumns='repeat('+p.total+',minmax(0,1fr))';track.setAttribute('role','progressbar');track.setAttribute('aria-label',p.labels?'Quest: two fights and a story, then two fights and a story':p.total===9?(m.story?'Quest: four fights, four clues and a story to read':'Quest: four fights, four clues and a map search'):'Quest: four fights and four clues');track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(p.total));track.setAttribute('aria-valuenow',String(p.done));
+      const track=el('div','questSteps');if(compact)track.style.gridTemplateColumns='repeat('+p.total+',minmax(0,1fr))';track.setAttribute('role','progressbar');track.setAttribute('aria-label',p.readOnly?'Quest: two stories to read':p.labels?'Quest: two fights and a story, then two fights and a story':p.total===9?(m.story?'Quest: four fights, four clues and a story to read':'Quest: four fights, four clues and a map search'):'Quest: four fights and four clues');track.setAttribute('aria-valuemin','0');track.setAttribute('aria-valuemax',String(p.total));track.setAttribute('aria-valuenow',String(p.done));
       for(let i=0;i<p.total;i++){const step=el('span','questStep'+(i<p.done?' done':i===p.done?' current':''),compact?'':p.labels?p.labels[i]:(i===8?(m.story?'Story':'Map'):i%2?'Clue':'Fight'));step.setAttribute('aria-hidden','true');track.append(step);}element.append(track);
       if(!compact)element.append(el('small','questNext',p.left?'Next: '+p.next.toLowerCase()+' · Treasure after step '+p.total:'All done! Your treasure is ready.'));
     }
@@ -116,6 +116,19 @@
       panel.append(button('Read the story','greenButton',()=>act(()=>A.beginStory(s,Date.now(),1))),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
+    // Word fights switched off (4 December 2026): the quest is its two stories; its new words glow gold inside them.
+    function fightless(text){return String(text||'').replace(/Learn the ([a-z]+ )?words, then read/g,'Read').split(/(?<=[.!?])\s+/).filter(x=>!/\bfights?\b/i.test(x)).join(' ');}
+    function renderStoryQuestIntro(screen,s,c,m){
+      const top=el('div','missionTop');renderProgress(top);screen.append(top);
+      const second=!!(c.midRead||c.step>=2),st=second?m.story:m.mid||m.story,campaign=D.campaigns.find(x=>x.id===m.campaign),part=campaign.missions.indexOf(m.id)+1;
+      const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');image.src=st?.art?.[0]||missionArt(m);image.alt=m.artAlt||m.place;image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);scene.append(el('figcaption','','Your goal: '+m.goal));
+      const panel=el('div','missionReading parchment');
+      panel.append(heading(campaign.name+' · Part '+part+' of '+campaign.missions.length,second?st.title:m.name,ctx.dragonText(second?'Read the next story. Then your treasure is ready.':fightless(m.intro)||'Read the story by yourself.')));
+      panel.append(storyWordPreview(m,'New words in this quest. They glow gold in the story:',true));
+      panel.append(el('p','storyTip','No fights. Read the story, then answer the questions. Tap any word to hear it.'));
+      panel.append(button(second?'Read story 2 of 2':c.read?.which===0?'Go on with the story':'Read the story','greenButton',()=>act(()=>A.skipToStory(s,Date.now()))),button('Back to camp','textButton',ctx.home));
+      const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
+    }
     function renderHub(){
       stopTiming();if(mapViewer){mapCamera=mapViewer.snapshot();mapViewer.destroy();mapViewer=null;}const s=ctx.state(),e=A.of(s),report=A.report(s);ctx.show('adventureHub');
       const screen=$('#adventureHub');screen.replaceChildren();
@@ -128,7 +141,7 @@
       const race=button('Turtle race','raceLauncher',ctx.turtleRace);race.id='hubTurtleRace';race.setAttribute('aria-label','Open Turtle race: three reading races against the turtle');race.insertAdjacentHTML('afterbegin','<img src="assets/turtle-race/turtle.webp" alt="" aria-hidden="true">');
       const launchers=el('div','hubLaunchers');launchers.append(race,book);top.append(tabs,launchers);screen.append(top);
       const done=c.missions.filter(id=>e.missions[id]?.completedAt).length;
-      screen.append(heading('Adventure '+(D.campaigns.indexOf(c)+1)+' · '+done+'/'+c.missions.length+' treasures',c.name,done===c.missions.length?c.ending:c.intro));
+      screen.append(heading('Adventure '+(D.campaigns.indexOf(c)+1)+' · '+done+'/'+c.missions.length+' treasures',c.name,done===c.missions.length?c.ending:c.story&&!c.growth&&c.missions.some(id=>A.fightsSkipped(s,D.byId[id]))?fightless(c.intro):c.intro));
       if(c.id==='star-trail')screen.append(button('Read a star message · about 1 minute','greenButton',()=>{if(ctx.save())location.href='assets/oral-reading/?sky='+encodeURIComponent(e.current?.missionId&&c.missions.includes(e.current.missionId)?e.current.missionId:c.missions.find(id=>!e.missions[id]?.completedAt)||c.missions[0]);}));
       if(A.growthDue(s))screen.append(growthBanner(s));
       if(e.current&&e.current.phase!=='complete'){
@@ -161,6 +174,7 @@
       if(c.phase==='story'){renderStory(screen,s,c,m);screen.scrollTop=scroll;return;}
       if(c.phase==='intro'&&A.growthDue(s)&&!A.isGrowth(m.id)){renderGrowthGate(screen,s,m);return;}
       if(c.phase==='intro'&&m.storyOnly){renderReadIntro(screen,s,c,m);return;}
+      if(['intro','retry'].includes(c.phase)&&A.fightsSkipped(s,m)){renderStoryQuestIntro(screen,s,c,m);return;}
       const complete=c.phase==='complete',p=c.puzzle,q=D.puzzles[p?.id],solving=c.phase==='puzzle';
       const top=el('div','missionTop');renderProgress(top);screen.append(top);
       const body=el('div','missionBody'),scene=el('figure','missionScene');
@@ -241,24 +255,27 @@
       const content=el('div','storyWordCard');content.append(chunked(spoken.replace(/'s$/,''),entry));
       const tools=el('div','storyWordTools');
       tools.append(button('Hear it again','secondaryButton',()=>sayStory(spoken,wordClip)));
-      const meaning=el('p','storyMeaning');meaning.hidden=true;
-      if(entry&&!STORY_FUNCTION_WORDS.has(key)){tools.append(button('What does it mean?','secondaryButton',()=>{if(!ctx.active())return;Core.noteStoryTap(ctx.state(),word,'meaning',Date.now());ctx.save();meaning.hidden=false;meaning.textContent=ctx.dragonText(entry[0]);sayStory(entry[0],'m:'+key);}));}
+      const meaning=el('p','storyMeaning');meaning.hidden=true;const isNew=newWords().has(key);
+      if(entry&&!STORY_FUNCTION_WORDS.has(key)){tools.append(button(isNew?'Hear what it means':'What does it mean?','secondaryButton',()=>{if(!ctx.active())return;Core.noteStoryTap(ctx.state(),word,'meaning',Date.now());ctx.save();meaning.hidden=false;meaning.textContent=ctx.dragonText(entry[0]);sayStory(entry[0],'m:'+key);}));
+        if(isNew){meaning.hidden=false;meaning.textContent=ctx.dragonText(entry[0]);}}
       content.append(tools,meaning);
-      window.BlitzFeedback.show({kind:'success',title:spoken,message:'Tap a button to hear it again or find out what it means.',content,actions:[{label:'Back to the story'}],onClose:()=>{stamp=performance.now();}});
+      window.BlitzFeedback.show({kind:'success',title:isNew?'New word: '+spoken:spoken,message:isNew?'This is a new word in this story. Say it, then read what it means.':'Tap a button to hear it again or find out what it means.',content,actions:[{label:'Back to the story'}],onClose:()=>{stamp=performance.now();}});
     }
     // Harder words a story deliberately stretches with (21 November 2026): a dotted underline invites a tap
     // instead of a guess. Words taught in this quest's fights stay unmarked so he reads them by himself.
     function stretchWords(){try{return new Set(A.currentStory(ctx.state())?.stretch||[]);}catch(e){return new Set();}}
+    // With fights off the quest's own new words are introduced in the story itself: a gold glow and a word card with the meaning.
+    function newWords(){try{const s=ctx.state(),m=A.current(s);return A.fightsSkipped(s,m)?new Set((m.targets||[]).map(storyKey)):new Set();}catch(e){return new Set();}}
     function tappableText(text,cls='storyParagraph'){
-      const row=el('p',cls),stretch=stretchWords();ctx.dragonText(text).split(/(\s+)/).forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){row.append(document.createTextNode(token));return;}
+      const row=el('p',cls),stretch=stretchWords(),fresh=newWords();ctx.dragonText(text).split(/(\s+)/).forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){row.append(document.createTextNode(token));return;}
         if(!/[A-Za-z]/.test(token)){row.append(document.createTextNode(token));return;}
-        const b=button(token,stretch.has(storyKey(token))?'storyWord stretchWord':'storyWord',()=>openStoryWord(token));b.setAttribute('aria-label','Hear '+token.replace(/[^A-Za-z’']/g,''));row.append(b);});
+        const key=storyKey(token),isNew=fresh.has(key),b=button(token,isNew?'storyWord newWord':stretch.has(key)?'storyWord stretchWord':'storyWord',()=>openStoryWord(token));b.setAttribute('aria-label',(isNew?'New word. Hear ':'Hear ')+token.replace(/[^A-Za-z’']/g,''));row.append(b);});
       return row;
     }
     function previewClip(m,w){const key='story:'+(m.voiceSet||m.campaign)+':w:'+w.toLowerCase();return window.BlitzStoryVoice?.clips?.[key]?key:null;}
-    function storyWordPreview(m){
-      const box=el('div','storyPreview');box.append(el('p','storyPreviewLabel','Words for the next part of the story:'));
-      const list=el('div','storyPreviewWords');for(const w of m.targets){const b=button(w,'storyPreviewWord',()=>{if(ctx.active())ctx.speak(w,{clip:previewClip(m,w)});});b.setAttribute('aria-label','Hear '+w);list.append(b);}box.append(list);return box;
+    function storyWordPreview(m,label='Words for the next part of the story:',gold=false){
+      const box=el('div','storyPreview');box.append(el('p','storyPreviewLabel',label));
+      const list=el('div','storyPreviewWords');for(const w of m.targets){const b=button(w,'storyPreviewWord'+(gold?' newWord':''),()=>{if(ctx.active())ctx.speak(w,{clip:previewClip(m,w)});});b.setAttribute('aria-label','Hear '+w);list.append(b);}box.append(list);return box;
     }
     function storySummary(m,read,all,campaign){
       const box=el('div','storySummary');
@@ -270,7 +287,7 @@
     function storyFeedback(result,q){
       if(!result)return;const s=ctx.state(),done=result.storyDone==='end',mid=result.storyDone==='mid';
       if(result.correct&&result.grows)window.BlitzFeedback.show({kind:'success',title:ctx.dragonText('Pip is growing!'),message:'You read the whole story!'+(result.xpEarned?' +'+result.xpEarned+' XP':'')+ctx.dragonText(' Pip has 45,000 XP now.'),actions:[{label:'Watch Pip grow'}],onClose:()=>{if(!ctx.evolve())renderMission();}});
-      else if(result.correct)window.BlitzFeedback.show({kind:'success',title:done?'You finished the story part!':mid?'You finished the story!':'That’s right!',message:(done||mid?'You read it and you understood it.':'Great reading.')+(result.xpEarned?' +'+result.xpEarned+' XP':''),actions:[{label:done?'See my treasure':mid?'Next fight':'Next question'}],onClose:()=>renderMission()});
+      else if(result.correct)window.BlitzFeedback.show({kind:'success',title:done?'You finished the story part!':mid?'You finished the story!':'That’s right!',message:(done||mid?'You read it and you understood it.':'Great reading.')+(result.xpEarned?' +'+result.xpEarned+' XP':''),actions:[{label:done?'See my treasure':mid?(A.fightsSkipped(s)?'Next story':'Next fight'):'Next question'}],onClose:()=>renderMission()});
       else window.BlitzFeedback.show({kind:'retry',title:'Not quite',message:'The answer is on page '+result.page+'. Let’s look again.',actions:[{label:'Look at page '+result.page,run:()=>{if(!ctx.active()||!A.lookBack(s)||!ctx.save())return false;return true;}}],onClose:()=>renderMission()});
     }
     function renderStory(screen,s,c,m){
@@ -285,7 +302,7 @@
         if(r.stage==='lookback'){const q=A.storyQuestion(s),hint=el('div','storyLookback');hint.append(el('strong','','Find the answer:'),tappableText(q.prompt,'storyLookbackQuestion'));panel.append(hint);}
         panel.append(heading(label+' · Page '+(r.page+1)+' of '+st.pages.length,st.title));
         const text=el('div','storyText');st.pages[r.page].forEach(p=>text.append(tappableText(p)));panel.append(text);
-        panel.append(el('p','storyTip',st.stretch?.length?'Tap any word to hear it. Words with dots under them are new and tricky.':'Tap any word to hear it.'));
+        panel.append(el('p','storyTip',(newWords().size?'Tap any word to hear it. Gold words are new words for this quest: tap them to learn them.':'Tap any word to hear it.')+(st.stretch?.length?' Words with dots under them are new and tricky.':'')));
         const nav=el('div','storyNav');let forward=null;
         if(r.page>0)nav.append(button('← Page '+r.page,'secondaryButton',()=>act(()=>A.turnStoryPage(s,r.page-1))));
         if(r.stage==='lookback')nav.append(button('Back to the question','greenButton',()=>act(()=>A.backToQuestion(s))));
@@ -303,7 +320,11 @@
         const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,'What happened?'));
         panel.append(tappableText(q.prompt,'storyQuestion'));
         const choices=el('div','storyAnswers');choices.setAttribute('role','group');choices.setAttribute('aria-label',q.prompt);
-        r.orders[r.index].forEach(id=>{const o=q.options.find(x=>x.id===id),b=button(ctx.dragonText(o.label),'searchAnswer storyAnswer'+(r.selection===id?' selected':''),()=>{if(!b.isConnected||!ctx.active())return;act(()=>A.chooseStory(s,id,q.id));});b.dataset.storyChoice=id;b.setAttribute('aria-pressed',String(r.selection===id));choices.append(b);});panel.append(choices);
+        // Every word in an answer can be tapped to hear it (4 December 2026); the round button or the empty part of the row chooses it.
+        r.orders[r.index].forEach(id=>{const o=q.options.find(x=>x.id===id),label=ctx.dragonText(o.label),picked=r.selection===id,pick=()=>{if(!b.isConnected||!ctx.active())return;act(()=>A.chooseStory(s,id,q.id));};
+          const row=el('div','storyAnswer'+(picked?' selected':'')),b=button(picked?'●':'○','storyChoose',pick);b.dataset.storyChoice=id;b.setAttribute('aria-pressed',String(picked));b.setAttribute('aria-label','Choose this answer: '+label);
+          const words=tappableText(label,'storyAnswerText');row.append(b,words);row.addEventListener('click',event=>{if(event.target===row||event.target===words)pick();});choices.append(row);});panel.append(choices);
+        panel.append(el('p','storyTip','Tap a word to hear it. Tap the round button to choose your answer.'));
         const actions=el('div','storyNav'),submit=button('Check my answer','greenButton',()=>{if(!submit.isConnected||!ctx.active())return;let result;act(()=>{result=Core.checkStory(s,Date.now(),q.id);});if(ctx.active())storyFeedback(result,q);});submit.disabled=!r.selection||r.wrong;
         actions.append(submit,button('Listen to the question','textButton',()=>{if(ctx.active())sayStory(q.prompt,'q:'+q.id);}));panel.append(actions);
       }
@@ -332,7 +353,8 @@
       if(m.stories){const reading=c.phase==='story';
         $('#resultMessage').textContent=r.victory?(r.newDiscovery?'New creature discovered! ':'')+(reading?'Now read the story!':'On to the next fight!'):'No hearts left. Try this fight again with four hearts. Your XP stays safe.';
         $('#checkpoint').textContent='';const box=$('#opponents');box.replaceChildren();box.classList.add('missionResultActions');
-        box.append(button(r.victory?(reading?'Read the story':'Next fight'):'Try again · 4 hearts','greenButton',()=>{if(!ctx.active())return;if(!r.victory)Core.startMissionBattle(s,Date.now());else s.activity='mission';if(ctx.save())ctx.enter();}));
+        const skipped=A.fightsSkipped(s,m);if(!r.victory&&skipped)$('#resultMessage').textContent='No hearts left. That is fine: go on with the story.';
+        box.append(button(r.victory?(reading?'Read the story':'Next fight'):skipped?'Go on with the story':'Try again · 4 hearts','greenButton',()=>{if(!ctx.active())return;if(!r.victory)Core.startMissionBattle(s,Date.now());else s.activity='mission';if(ctx.save())ctx.enter();}));
         const family=A.companion(s),friend=$('#resultCompanion');friend.hidden=!family;if(family)ctx.paintEnemy(friend,family,8);
         $('#resultNext').textContent='Back to camp';return true;
       }

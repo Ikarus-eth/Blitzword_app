@@ -152,6 +152,16 @@
 .storyLookback{background:#f4ead3;border-radius:12px;padding:12px 16px;margin:0 0 16px;font:19px/1.5 var(--reading-font)}.storyLookback strong{display:block}.storyLookbackQuestion{margin:4px 0 0;font-size:22px}
 .storyQuestion{font:clamp(23px,2.2vw,29px)/1.6 var(--reading-font);margin:0 0 16px}
 .storyAnswers{display:grid;gap:10px}.storyAnswer{text-align:left;font:21px/1.4 var(--reading-font);min-height:60px;padding:12px 16px}
+/* Answers whose words can be tapped (4 December 2026): a round choose button and a row of word buttons. */
+.storyAnswers .storyAnswer{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;color:#2c4734;background:#fffaf0;border:2px solid #cbbb94;border-radius:15px;box-shadow:0 3px 0 #d5c49a55;cursor:pointer}
+.storyAnswers .storyAnswer.selected{background:#e4ebd6;border-color:#426345;box-shadow:inset 5px 0 #426345}
+.storyChoose{flex:none;width:52px;height:52px;min-height:52px;border-radius:50%;border:2px solid #8a9a6e;background:#fff;color:#426345;font:700 26px/1 sans-serif;padding:0;cursor:pointer}
+.storyAnswer.selected .storyChoose{background:#426345;border-color:#426345;color:#fff}
+.storyChoose:focus-visible{outline:3px solid #ad7d20;outline-offset:3px}
+.storyAnswerText{margin:0;font:700 22px/1.5 var(--reading-font);flex:1;min-width:0}
+/* New words introduced inside the story when word fights are off (4 December 2026). */
+.storyWord.newWord{background:#fbe7a6;box-shadow:0 0 0 2px #e6c25a inset;border-radius:7px;padding:0 4px;font-weight:700}
+.storyPreviewWord.newWord{background:#fbe7a6;border-color:#d9b24a;font-weight:700}
 .storyWordCard{display:grid;gap:14px;justify-items:center;margin:6px 0 4px}
 .storyChunks{display:flex;align-items:baseline;gap:6px;font:700 46px/1.1 var(--reading-font);color:#22362a}.storyChunkDot{color:#a69466;font-weight:400}
 .storyLetter.tricky{color:#b0452f;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}

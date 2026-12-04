@@ -11,6 +11,7 @@ module.exports = {
   apples: ['Apples are round fruit. They can be red or green.', 'ap|ples', 'pp'],
   beautiful: ['Beautiful means very, very nice to look at.', 'beau|ti|ful', 'eau'],
   bed: ['A bed is where you sleep at night.'],
+  bush: ['A bush is a small, low tree with lots of leaves.', '', 'sh'],
   before: ['Before means earlier, not after.', 'be|fore', 'ore'],
   believe: ['To believe someone means to think that what they say is true.', 'be|lieve', 'ie'],
   both: ['Both means the two of them.', '', 'th'],
@@ -281,4 +282,5 @@ module.exports = {
   zebras: ['Zebras are like horses with black and white stripes.', 'ze|bras', 'e'],
   cakes: ['Cakes are sweet things you bake for a party.', '', 'a_e'],
   potato: ['A potato is a vegetable that grows in the ground. Chips are made from potatoes.', 'po|ta|to', 'o'],
+  plant: ['A plant is a living thing that grows in the ground, like a flower, a bush or a tree.', '', 'pl'],
 };

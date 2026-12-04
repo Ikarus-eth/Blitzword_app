@@ -196,6 +196,19 @@
   }
   // Story quests run fight, fight, story, fight, fight, story (4 November 2026).
   const STORY_STEPS=['Fight','Fight','Story','Fight','Fight','Story'];
+  // Word fights in story quests can be switched off by a parent (4 December 2026, off by default): the quest is then
+  // just its two stories, and the quest's new words are introduced inside the story with a gold glow. A fight that is
+  // already running when they are switched off is finished first; every later step skips to the next story.
+  const READ_ONLY_STEPS=['Story','Story'];
+  function fightsOn(s){return s?.settings?.storyFights===true;}
+  function fightsSkipped(s,m=current(s)){return !!m?.stories&&!m.storyOnly&&!fightsOn(s);}
+  function readOnlyIndex(c){if(c.phase==='complete')return 2;if(c.phase==='story')return c.read?.which===0?0:1;return c.midRead||c.step>=2?1:0;}
+  function skipToStory(s,now){
+    const c=of(s).current,m=current(s);if(!c||!m||!fightsSkipped(s,m)||!['intro','retry'].includes(c.phase))return false;
+    if(c.phase==='retry'){c.hearts=QUEST_HEARTS;c.maxHearts=QUEST_HEARTS;c.supportEarned=0;delete c.retryFromStep;delete c.retryTargetStep;delete c.storyRetry;s.battle=null;s.result=null;s.teaching=null;}
+    c.puzzle=null;const which=c.midRead||c.step>=2?1:0;if(which===1&&c.step<2)c.step=2;
+    return beginStory(s,now,which);
+  }
   function storyIndex(c){
     if(c.phase==='complete')return 6;
     if(c.phase==='story')return c.read?.which===0?2:5;
@@ -205,6 +218,7 @@
   function progress(s){
     const c=of(s).current;if(!c)return null;
     if(current(s)?.storyOnly){const done=c.phase==='complete'?2:c.phase==='story'&&c.read?.stage!=='read'?1:0;return {done,left:2-done,total:2,labels:READ_STEPS,next:done===2?'Treasure':READ_STEPS[done]};}
+    if(fightsSkipped(s)&&c.phase!=='battle'){const done=readOnlyIndex(c);return {done,left:2-done,total:2,labels:READ_ONLY_STEPS,readOnly:true,next:done===2?'Treasure':READ_ONLY_STEPS[done]};}
     if(current(s)?.stories){const done=storyIndex(c);return {done,left:6-done,total:6,labels:STORY_STEPS,next:done===6?'Treasure':STORY_STEPS[done]};}
     const total=c.ninthRequired?9:8;
     const done=c.phase==='complete'?total:['search','story'].includes(c.phase)?8:c.phase==='retry'&&Number.isInteger(c.retryFromStep)?c.retryFromStep:c.step*2+(['spoils','puzzle'].includes(c.phase)?1:0)+(c.phase==='puzzle'&&c.puzzle?.solved?1:0);
@@ -214,7 +228,8 @@
     const c=of(s).current,m=current(s);if(!c||!m||c.phase!=='battle')return false;
     if(victory){stats(s).wins++;c.phase='spoils';if(c.step>=2){const b=of(s).book[m.encounters[c.step]];b.champion=true;b.championAt ||=date(now);}
       // Story quests have no clues: after the second and fourth fight a story follows, otherwise the next fight.
-      if(m.stories){if(c.step===1||c.step===3)beginStory(s,now,c.step===1?0:1);else{c.step++;c.phase='intro';}}}
+      if(m.stories&&fightsSkipped(s,m))beginStory(s,now,c.midRead||c.step>=2?1:0);
+      else if(m.stories){if(c.step===1||c.step===3)beginStory(s,now,c.step===1?0:1);else{c.step++;c.phase='intro';}}}
     else retreat(s,false);
     return true;
   }
@@ -281,7 +296,10 @@
     else {c.step++;c.phase='intro';c.puzzle=null;s.activity='mission';}
     return true;
   }
-  function complete(s,now){const c=of(s).current;stats(s).completedAt ||=date(now);c.phase='complete';c.completedAt=date(now);s.activity='mission';}
+  function complete(s,now){const c=of(s).current;stats(s).completedAt ||=date(now);
+    // Without fights the quest's creatures are still met in its story, so the Creature Book keeps filling.
+    if(fightsSkipped(s))for(const family of current(s).families||[])reveal(s,family,now);
+   c.phase='complete';c.completedAt=date(now);s.activity='mission';}
   function mapQuestion(s){const c=of(s).current;return c?.phase==='search'?Maps?.[c.missionId]?.questions[c.search?.index||0]:null;}
   function chooseMap(s,id,expected){
     const c=of(s).current,q=mapQuestion(s);if(!q||c.hearts<=0||q.id!==expected||!q.options.some(o=>o.id===id))return false;
@@ -354,7 +372,14 @@
     const t=stats(s);t.storyReads=(t.storyReads||0)+1;const rewarded=t.storyReadXP ||= (t.completedAt?{end:true}:{});
     const first=!rewarded[st.id||'end'];rewarded[st.id||'end']=true;return {first};
   }
-  function storyQuestion(s){const r=story(s);return r?.stage==='quiz'||r?.stage==='lookback'?currentStory(s).questions[r.index]:null;}
+  function storyQuestion(s){const r=story(s);if(!(r?.stage==='quiz'||r?.stage==='lookback'))return null;const st=currentStory(s);fixOrders(r,st);return st.questions[r.index]||null;}
+  // Questions rewritten after a story was read (4 December 2026): keep saved orders that still match, reshuffle the rest.
+  function fixOrders(r,st,random=Math.random){
+    if(!Array.isArray(r.orders))return;
+    st.questions.forEach((q,i)=>{const ids=q.options.map(x=>x.id),o=r.orders[i];if(Array.isArray(o)&&o.length===ids.length&&ids.every(id=>o.includes(id)))return;
+      const n=[...ids];for(let k=n.length-1;k>0;k--){const j=Math.floor(random()*(k+1));[n[k],n[j]]=[n[j],n[k]];}r.orders[i]=n;});
+    r.orders.length=st.questions.length;if(r.index>st.questions.length)r.index=st.questions.length;
+  }
   function lookBack(s){const r=story(s),q=storyQuestion(s);if(!r||r.stage!=='quiz'||!q)return false;r.stage='lookback';r.page=q.page-1;return true;}
   function backToQuestion(s){const r=story(s);if(!r||r.stage!=='lookback')return false;r.stage='quiz';r.wrong=false;r.selection=null;return true;}
   function chooseStory(s,id,expected){
@@ -415,5 +440,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });

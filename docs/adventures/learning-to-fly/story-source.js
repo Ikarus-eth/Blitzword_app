@@ -18,10 +18,11 @@ module.exports = {
         ['So Pip tries. He opens his big wings, and he runs down the hill. He jumps, and he moves his wings up and down, up and down, very fast.', 'For a moment, his feet come off the ground.', 'Then, BOOM! He lands in a big pile of leaves.', 'Artus runs down the hill. Pip has leaves on his head and leaves in his mouth.', '“I have big wings,” says Pip sadly. “But I don’t know how to use them.”', '“Then we will find someone who does,” says Artus. “We will go after the red dragon. Now.”'],
       ],
       questions: [
-        ['Why is Pip awake at night?', 2, 'He can hear a song in the wind', 'He is hungry', 'An owl woke him up'],
-        ['What does Artus hear when he listens?', 2, 'The trees and an owl', 'An old song', 'A dragon'],
-        ['Why does Pip think the big dragon came for him?', 4, 'Her scale is the same red as his egg', 'She flew around the house', 'She said his name'],
-        ['What does Pip do when he tries to fly?', 5, 'He lands in the leaves', 'He flies over the moon', 'He falls in the river'],
+        // Harder questions from 4 December 2026 (parent's request).
+        ['Why can’t Artus and Pip go and help Oren?', 1, 'Oren is on the other side of the sea, and they can’t walk over it', 'Oren told them to stay at home', 'It is too dark to go out'],
+        ['Why does Artus not hear the song?', 2, 'Only Pip can hear the song in the wind', 'The owl is too noisy', 'Pip sings too quietly'],
+        ['Why is Pip quiet for a long time when he holds the scale?', 4, 'The scale is the same red as his egg', 'The scale is very hot', 'The scale hit his head'],
+        ['Why does Pip say he has to fly too?', 4, 'Then they can follow the red dragon and get over the sea', 'Then he can give the scale back', 'Then he can catch the owl'],
       ],
     },
     {
@@ -34,10 +35,11 @@ module.exports = {
         ['At last they come out of the clouds, and they stop.', 'The sky is very blue up here. Under them, the clouds are like a white sea. Then they see a huge gate of white stone. On each side of it, there is a stone dragon with gold eyes.', 'There are old words on the gate. They are small, and some letters are broken. Pip can’t read them.', 'But Artus can. He reads slowly, one word at a time.', '“Only two who trust each other can come in,” he reads.', 'Artus looks at Pip, and Pip looks at Artus. Then, with a deep sound, the gate opens.'],
       ],
       questions: [
-        ['How does Artus stay warm on the way to the mountain?', 1, 'Pip keeps him warm with his fire', 'He sleeps in a house', 'He has a big hat'],
-        ['How does Pip carry Artus up the mountain?', 2, 'On his back, holding on to the rocks', 'In his mouth', 'Over the clouds with his wings'],
-        ['What happens just after they go over the ice bridge?', 4, 'The bridge breaks and falls', 'Pip flies back', 'They see a dragon on the bridge'],
-        ['Why does the gate open?', 5, 'Artus reads the words, and they trust each other', 'Pip breaks it with his fire', 'The stone dragons open it'],
+        // Harder questions from 4 December 2026 (parent's request).
+        ['Why does Pip carry Artus up the mountain?', 2, 'Artus is too tired to walk', 'Artus is afraid of the snow', 'The path is too thin for two'],
+        ['Why does Artus say, “One step at a time”?', 3, 'The ice bridge is thin, and it makes a cracking sound', 'Pip is walking too slowly', 'He wants to count the steps'],
+        ['Why do they have to go up after the bridge?', 4, 'The bridge broke, so they can’t go back', 'Pip can see the red dragon at the top', 'Artus wants to see the clouds'],
+        ['Why does the gate open?', 5, 'Artus reads the words, and he and Pip trust each other', 'Pip reads the broken letters', 'The stone dragons open it'],
       ],
     },
     {
@@ -50,10 +52,11 @@ module.exports = {
         ['“I am happy that I found you,” Pip says to Rubi. “But Artus found me first. And our friend Oren needs us. Where Artus goes, I go.”', 'Artus is so happy that he cries a little.', 'Rubi is quiet for a moment. Then she smiles.', '“Then you must learn to fly with him,” she says. “A dragon who can fly is never far from home. In the morning, when the sun comes up, you will do the Sky Jump. Every sky dragon does it, one time in his life.”'],
       ],
       questions: [
-        ['Why is it so quiet when Pip comes in?', 1, 'All the dragons stop and look at him', 'All the dragons are in bed', 'The dragons fly away'],
-        ['Who is Rubi?', 2, 'The queen of the sky dragons and Pip’s mother', 'A stone dragon on the gate', 'A little gold dragon'],
-        ['How did Pip’s egg get to the forest?', 3, 'A storm took it from Rubi’s nest', 'Rubi put it under the tree', 'Artus took it from the mountain'],
-        ['Why does Pip not stay with the dragons?', 5, 'He wants to be with Artus', 'He does not like the sky', 'Rubi tells him to go'],
+        // Harder questions from 4 December 2026 (parent's request).
+        ['How did Pip’s egg end up under an old tree?', 3, 'A storm took it from Rubi’s nest long ago', 'Rubi hid it there', 'Artus took it from the mountain'],
+        ['Where did Pip hear the old song before?', 4, 'In his egg, before he came out', 'In the wind on the hill', 'At Grandma’s house'],
+        ['Why is it hard for Pip to answer Rubi?', 4, 'His family is here, but Artus and Oren need him', 'He does not like the sky dragons', 'Rubi is angry with him'],
+        ['Why does Rubi say Pip must learn to fly?', 5, 'A dragon who can fly is never far from home', 'Every young dragon has to fly away', 'So he can fight Flint'],
       ],
     },
     {
@@ -66,10 +69,11 @@ module.exports = {
         ['This time, Pip does not move his wings. He closes his eyes, and he listens. He can hear the wind. It is singing the old song.', 'Then he jumps.', 'They fall. They fall through the clouds, and the cold wind is in Artus’s ears. Down and down and down.', 'Artus holds on, and he does not close his eyes.', 'Then Pip opens his wings, big, bigger than ever before. And the wind catches them.'],
       ],
       questions: [
-        ['How does Artus help Pip when Pip can’t sleep?', 1, 'He tells him to do it one piece at a time, like a long word', 'He gives him some cake', 'He sings him the old song'],
-        ['What does Rubi say is not enough?', 2, 'Strong wings', 'A big jump', 'A warm fire'],
-        ['Why do they fall the first time?', 3, 'Pip is fighting the wind', 'Artus does not hold on', 'Flint makes them fall'],
-        ['What does Pip do the second time?', 5, 'He listens to the wind and waits', 'He moves his wings very fast', 'He jumps from a higher rock'],
+        // Harder questions from 4 December 2026 (parent's request).
+        ['How does Artus help Pip when Pip is afraid?', 1, 'He says flying is like reading a long word: one piece at a time', 'He sings him the old song', 'He says Rubi will catch them'],
+        ['What does Rubi tell Artus to do?', 2, 'Hold on and trust Pip, even when they fall', 'Close his eyes', 'Help Pip move his wings'],
+        ['Why do they fall the first time?', 3, 'Pip fights the wind, and the wind is stronger', 'Artus closes his eyes', 'Flint pushes them'],
+        ['What does Pip do differently the second time?', 5, 'He waits and listens to the wind before he opens his wings', 'He moves his wings faster', 'Rubi carries him'],
       ],
     },
     {
@@ -82,10 +86,11 @@ module.exports = {
         ['On the way home, the gold light comes back on Pip. It gets brighter and brighter. It is brighter than the sun.', '“Pip!” says Artus. “The gold light is back!”', '“I know,” says Pip, and he smiles. “I think I am going to grow one more time.”', 'Artus holds on to the saddle.', '“Hold on, Artus,” says Pip. “Now we can go anywhere, even over the sea. First we fly home. Then we go and get Oren.”'],
       ],
       questions: [
-        ['What can Artus and Pip see from up in the sky?', 2, 'All the places where they went before', 'Only the clouds', 'The inside of the tower'],
-        ['Why do the dragons make a ring of fire?', 3, 'To say that Pip is one of them', 'To make the sky warm', 'To stop Flint'],
-        ['How is Pip different after he flies?', 4, 'The edges of his wings are gold', 'He is very small', 'He has a new name'],
-        ['Why does Rubi say two homes are better than one?', 4, 'Pip can fly to both of them now', 'Her nest is too small', 'Artus wants a new house'],
+        // Harder questions from 4 December 2026 (parent's request).
+        ['What can they see from the sky?', 2, 'The places of their old adventures, and the school across the sea', 'Only clouds', 'Rubi’s nest'],
+        ['What does the ring of fire mean?', 3, 'The dragons say that Pip is one of them', 'The dragons are angry', 'A storm is coming'],
+        ['Why are the edges of Pip’s wings gold now?', 4, 'Only sky dragons have gold wings', 'The sun made them gold', 'Rubi gave him gold'],
+        ['What does Rubi mean by “two homes”?', 4, 'Pip can live with Artus and still come back to the dragons', 'Pip has two houses at Grandma’s', 'Pip must choose one home'],
       ],
     },
   ],

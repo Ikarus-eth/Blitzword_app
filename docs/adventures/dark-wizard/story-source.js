@@ -36,6 +36,8 @@ module.exports = {
   "grax",
   "max"
  ],
+ // Harder questions (4 December 2026) may use a few more words: every word in a question or answer can be tapped to hear it.
+ questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong'],
  storyWords: [
   "tower",
   "cage",

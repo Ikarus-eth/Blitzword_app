@@ -7,7 +7,7 @@ const EXTRA=new Set(['tower','beard','boom','hello']);
 const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
 const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
-function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;for(const m of D.missions.filter(m=>m.campaign!=='wizard-tower'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
+function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=true;for(const m of D.missions.filter(m=>m.campaign!=='wizard-tower'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
 function win(s,now=NOW){
   assert.equal(C.startMissionBattle(s,now),true);s.battle.introPending=false;
   while(s.battle.enemyHealth>0){const q=C.prepareBattle(s,now);q.phase='choices';assert.equal(C.answerBattle(s,q.target,now+=8000).correct,true);}
