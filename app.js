@@ -1322,7 +1322,11 @@ $('#speedClose').onclick=()=>closeSpeed();
 document.addEventListener('click',event=>{if(!$('#speedPanel').hidden&&$('#speedPanel').classList.contains('mapSpeedMenu')&&!event.target.closest?.('#speedPanel,#mapSpeed'))closeSpeed(false);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('#speedPanel').hidden){event.preventDefault();closeSpeed();}});
 $('#soundBtn').onclick=()=>{state.settings.soundscape=state.settings.soundscape===false;syncSound();if(state.settings.soundscape)sound.unlock();$('#soundBtn').setAttribute('aria-pressed',String(state.settings.soundscape));$('#soundBtn').setAttribute('aria-label',state.settings.soundscape?'Mute soundscape':'Enable soundscape');save();};
-function unlockAudio(){sound.unlock();narrator.unlock();}
+// iPad (4 December 2026): Web Audio follows the iPad's silent mode unless the page asks for playback audio,
+// so tapped words were silent while videos still played. Safari 17+ supports this; older browsers ignore it.
+function playbackSession(){try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback';}catch{}}
+playbackSession();
+function unlockAudio(){playbackSession();sound.unlock();narrator.unlock();}
 document.addEventListener('click',event=>{if(event.target.closest('#mapContinue,#setupNext,#heroNext,#tryBattle,#checkFirst,#continueAdventure,#resultNext'))sound.cue('select');});
 document.addEventListener('pointerdown',unlockAudio,{passive:true});document.addEventListener('keydown',unlockAudio);
 
@@ -1404,7 +1408,9 @@ $('#resetBtn').onclick=()=>{if(confirm('Erase the profile and all saved reading 
   progressSync?.detach();
   for(const suffix of ['','_backup','_legacy_backup','_unreadable_backup','_before_restore'])localStorage.removeItem(KEY+suffix);location.reload();
 }};
-document.addEventListener('visibilitychange',()=>{if(document.hidden){account();pause('away');narrator.cancel();}else raceTodayCache=null;});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){account();pause('away');narrator.cancel();narrator.retire?.();}else raceTodayCache=null;});
+// Returning from the back/forward cache or a locked iPad: the next tap starts a fresh narrator audio context (4 December 2026).
+window.addEventListener('pageshow',event=>{if(event.persisted)narrator.retire?.();});
 window.addEventListener('pagehide',()=>{narrator.cancel();if(!blocked){account();pause('away');if(!playing)save();void progressSync?.flush(true);}});
 window.addEventListener('blur',()=>{windowFocused=false;account();pause('away');narrator.cancel();});
 window.addEventListener('focus',()=>{windowFocused=true;});

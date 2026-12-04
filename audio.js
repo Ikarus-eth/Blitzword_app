@@ -65,10 +65,21 @@
   }
   // Completion and word timing stay independent of the question/animation timer.
   function narrator({synth,Utterance,AudioContext,fetchAudio,clips={},schedule=setTimeout,unschedule=clearTimeout}) {
-    let generation=0,watchdog=null,boundaryTimer=null,context=null,source=null,output=null,volume=1;
+    let generation=0,watchdog=null,boundaryTimer=null,context=null,source=null,output=null,volume=1,stale=false;
     const buffers=new Map();
+    // iPad (4 December 2026): after the screen locks or the app goes to the background, iOS can leave a
+    // long-lived AudioContext interrupted, closed or silent while it still reports 'running', so tapped words
+    // stop sounding until the page is reloaded. A context used before the app was hidden is replaced by a
+    // fresh one inside the next tap; its decoded clips are dropped with it and load again from the cache.
+    function dropContext(){
+      stopRecording();const old=context;context=null;output=null;buffers.clear();
+      if(old){try{old.close?.()?.catch?.(()=>{});}catch{}}
+    }
+    function retire(){stale=true;}
     function unlock(){
       if(!AudioContext||!fetchAudio)return;
+      if(context&&(stale||context.state==='closed'||context.state==='interrupted'))dropContext();
+      stale=false;
       try{context=context||new AudioContext();if(!output&&context.createGain){output=context.createGain();output.gain.value=volume;output.connect(context.destination);}context.resume()?.catch(()=>{});}catch{}
     }
     function stopRecording(){unschedule(boundaryTimer);boundaryTimer=null;if(source){source.onended=null;try{source.stop();}catch{}source.disconnect();source=null;}}
@@ -99,11 +110,12 @@
       unlock();if(!context){fallback();return;}
       // Download every clause before starting, so failure speaks the whole correction once.
       watchdog=schedule(fallback,4500);
+      const audio=context;
       function load(clip){
         if(!buffers.has(clip.file)){
           const loading=Promise.resolve().then(()=>fetchAudio(clip.file)).then(response=>{
             if(!response.ok)throw new Error('Narration unavailable');return response.arrayBuffer();
-          }).then(bytes=>context.decodeAudioData(bytes)).catch(error=>{if(buffers.get(clip.file)===loading)buffers.delete(clip.file);throw error;});
+          }).then(bytes=>audio.decodeAudioData(bytes)).catch(error=>{if(buffers.get(clip.file)===loading)buffers.delete(clip.file);throw error;});
           buffers.set(clip.file,loading);
           // Batch MP3s decode to larger buffers; bound memory during long iPad sessions.
           while(buffers.size>16)buffers.delete(buffers.keys().next().value);
@@ -113,7 +125,16 @@
       }
       Promise.all(parts.map(part=>load(clips[part]))).then(decoded=>{
         if(!current()||fallbackStarted)return;
-        if(context.state!=='running'){fallback();return;}
+        if(audio!==context){fallback();return;}
+        // resume() from the tap is asynchronous on iOS: clips already in memory decode before it has finished,
+        // so wait briefly for it instead of dropping straight to the speech-synthesis backup.
+        if(audio.state!=='running'){
+          let waited=false;const proceed=()=>{if(waited)return;waited=true;if(!current()||fallbackStarted)return;if(audio!==context||audio.state!=='running'){fallback();return;}play(decoded);};
+          schedule(proceed,900);Promise.resolve().then(()=>audio.resume?.()).then(proceed,proceed);return;
+        }
+        play(decoded);
+      }).catch(fallback);
+      function play(decoded){
         // Validate the entire sequence before speaking; a broken later segment
         // must use one complete fallback, never leave a half-spoken correction.
         if(parts.some((part,i)=>{
@@ -154,9 +175,9 @@
           if(clip.words?.length)boundary();
         }
         playPart();
-      }).catch(fallback);
+      }
     }
-    return {speak,cancel,unlock,configure(options={}){if(typeof options.volume==='number'&&Number.isFinite(options.volume))volume=Math.max(0,Math.min(1,options.volume));if(output)output.gain.value=volume;}};
+    return {speak,cancel,unlock,retire,configure(options={}){if(typeof options.volume==='number'&&Number.isFinite(options.volume))volume=Math.max(0,Math.min(1,options.volume));if(output)output.gain.value=volume;}};
   }
   return {chooseVoice,rankVoice,narrator,recordedParts};
 });

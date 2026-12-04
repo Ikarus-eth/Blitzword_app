@@ -151,3 +151,38 @@ test('ate uses the clear eight recording and standalone speech fallback without 
  n.speak('Ate.');assert.equal(spoken,'eight.');
  n.speak('The cat ate fish.');assert.equal(spoken,'The cat ate fish.');
 });
+
+// iPad (4 December 2026): a context left over from before the app was hidden is replaced inside the next tap,
+// and a resume that finishes after the clip has decoded still plays the recording instead of the backup voice.
+function contextHarness({lateResume=false}={}){
+ const made=[];let started=0,synth=0,done=0;
+ class Context{
+  constructor(){made.push(this);this.state=lateResume?'suspended':'running';this.closed=0;this.destination={};}
+  resume(){if(lateResume)return new Promise(r=>setImmediate(()=>{this.state='running';r();}));this.state='running';return Promise.resolve();}
+  close(){this.closed++;this.state='closed';return Promise.resolve();}
+  createGain(){return {gain:{value:1},connect(){}};}
+  decodeAudioData(){return Promise.resolve({duration:.5});}
+  createBufferSource(){const ctx=this;return {buffer:null,onended:null,connect(){},disconnect(){},stop(){},start(){started++;ctx.lastStart=started;queueMicrotask(()=>this.onended&&this.onended());}};}
+ }
+ const n=narrator({clips:{fox:{file:'fox.mp3'}},AudioContext:Context,fetchAudio:async()=>({ok:true,arrayBuffer:async()=>new ArrayBuffer(8)}),synth:{cancel(){},resume(){},getVoices(){return[];},speak(){synth++;}},Utterance:function(t){this.text=t;},schedule:()=>1,unschedule(){}});
+ return {n,made,counts:()=>({started,synth,done}),end:()=>done++};
+}
+const settle=()=>new Promise(r=>setImmediate(()=>setImmediate(r)));
+test('a narrator context used before the app was hidden is replaced on the next tap',async()=>{
+ const h=contextHarness();h.n.unlock();h.n.speak('fox',{onEnd:h.end});await settle();
+ assert.equal(h.made.length,1);assert.deepEqual(h.counts(),{started:1,synth:0,done:1});
+ h.n.unlock();assert.equal(h.made.length,1,'an ordinary tap keeps the same context');
+ h.n.retire();h.n.unlock();h.n.speak('fox',{onEnd:h.end});await settle();
+ assert.equal(h.made.length,2);assert.equal(h.made[0].closed,1);assert.equal(h.made[1].lastStart,2);
+ assert.deepEqual(h.counts(),{started:2,synth:0,done:2});
+});
+test('an interrupted or closed narrator context is replaced',async()=>{
+ for(const state of ['interrupted','closed']){
+  const h=contextHarness();h.n.unlock();h.made[0].state=state;h.n.speak('fox',{onEnd:h.end});await settle();
+  assert.equal(h.made.length,2,state);assert.deepEqual(h.counts(),{started:1,synth:0,done:1},state);
+ }
+});
+test('a clip waits for a slow resume instead of falling back to the backup voice',async()=>{
+ const h=contextHarness({lateResume:true});h.n.speak('fox',{onEnd:h.end});await settle();await settle();
+ assert.deepEqual(h.counts(),{started:1,synth:0,done:1});
+});
