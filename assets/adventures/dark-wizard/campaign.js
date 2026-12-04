@@ -13,6 +13,7 @@
   "apples":["Apples are round fruit. They can be red or green.","ap|ples","pp"],
   "beautiful":["Beautiful means very, very nice to look at.","beau|ti|ful","eau"],
   "bed":["A bed is where you sleep at night."],
+  "bush":["A bush is a small, low tree with lots of leaves.","","sh"],
   "before":["Before means earlier, not after.","be|fore","ore"],
   "believe":["To believe someone means to think that what they say is true.","be|lieve","ie"],
   "both":["Both means the two of them.","","th"],
@@ -281,7 +282,8 @@
   "zebra":["A zebra is like a horse with black and white stripes.","ze|bra","e"],
   "zebras":["Zebras are like horses with black and white stripes.","ze|bras","e"],
   "cakes":["Cakes are sweet things you bake for a party.","","a_e"],
-  "potato":["A potato is a vegetable that grows in the ground. Chips are made from potatoes.","po|ta|to","o"]};
+  "potato":["A potato is a vegetable that grows in the ground. Chips are made from potatoes.","po|ta|to","o"],
+  "plant":["A plant is a living thing that grows in the ground, like a flower, a bush or a tree.","","pl"]};
   const missions=[
  {
   "id": "dw-storm",
@@ -4119,19 +4121,19 @@
    "questions": [
     {
      "id": "rm-name-q1",
-     "prompt": "Where did Oren’s magic go?",
+     "prompt": "Why was Oren’s face as grey as stone?",
      "options": [
       {
        "id": "0",
-       "label": "Into Max, while Artus was in the ring"
+       "label": "Max took Oren’s magic while Artus was in the ring"
       },
       {
        "id": "1",
-       "label": "Into Pip"
+       "label": "The fire was out, so Oren was very cold"
       },
       {
        "id": "2",
-       "label": "Into the fire"
+       "label": "Oren was asleep by the window"
       }
      ],
      "answer": "0",
@@ -4139,19 +4141,19 @@
     },
     {
      "id": "rm-name-q2",
-     "prompt": "How did Artus know the boy was Grax?",
+     "prompt": "How did Artus work out that the boy was Grax?",
      "options": [
       {
        "id": "0",
-       "label": "His cold smile and his green cat eyes"
+       "label": "The boy had Grax’s thin, cold smile and green cat eyes"
       },
       {
        "id": "1",
-       "label": "The boy told him at the start"
+       "label": "The boy said his name was Grax at the start"
       },
       {
        "id": "2",
-       "label": "Oren told him"
+       "label": "The boy had a broken staff"
       }
      ],
      "answer": "0",
@@ -4159,19 +4161,39 @@
     },
     {
      "id": "rm-name-q3",
-     "prompt": "What did Max need to be real?",
+     "prompt": "Max says, “Yes and no.” What does he mean?",
      "options": [
       {
        "id": "0",
-       "label": "Dragon fire"
+       "label": "He is the boy Grax was long ago, not the old Grax"
       },
       {
        "id": "1",
-       "label": "Oren’s black book"
+       "label": "He is Grax’s son"
       },
       {
        "id": "2",
-       "label": "Water from the sea"
+       "label": "He does not know who he is"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "rm-name-q4",
+     "prompt": "Why did Max say, “Thank you, Pip”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Pip’s flame went into the ring and made Max stronger"
+      },
+      {
+       "id": "1",
+       "label": "Pip gave him a present"
+      },
+      {
+       "id": "2",
+       "label": "Pip did not make a flame"
       }
      ],
      "answer": "0",
@@ -4248,19 +4270,19 @@
    "questions": [
     {
      "id": "hr-door-m1",
-     "prompt": "Why did Gus want to come?",
+     "prompt": "Why did Jet want to come?",
      "options": [
       {
        "id": "0",
-       "label": "Oren is his friend"
+       "label": "The wizard once took his fire, and Jet will not let him take Pip’s"
       },
       {
        "id": "1",
-       "label": "He wanted some soup"
+       "label": "Oren is his friend"
       },
       {
        "id": "2",
-       "label": "Grandma told him to"
+       "label": "Grandma told him to go"
       }
      ],
      "answer": "0",
@@ -4268,23 +4290,43 @@
     },
     {
      "id": "hr-door-m2",
-     "prompt": "What was behind the smoke at the door of the school?",
+     "prompt": "How could they tell that nobody had been at the school for a long time?",
      "options": [
       {
        "id": "0",
-       "label": "A wall of stone"
+       "label": "The walls were black and broken, and the garden was full of stones"
       },
       {
        "id": "1",
-       "label": "A secret door"
+       "label": "There was black smoke over the door"
       },
       {
        "id": "2",
-       "label": "Max"
+       "label": "Max told them"
       }
      ],
      "answer": "0",
-     "page": 3
+     "page": 2
+    },
+    {
+     "id": "hr-door-m3",
+     "prompt": "Why did Artus look at the stone starfish for a long time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was trying to work out who a friend of the sea could be"
+      },
+      {
+       "id": "1",
+       "label": "He liked its five long legs"
+      },
+      {
+       "id": "2",
+       "label": "He was afraid of it"
+      }
+     ],
+     "answer": "0",
+     "page": 5
     }
    ]
   },
@@ -4350,63 +4392,83 @@
    "questions": [
     {
      "id": "hr-door-q1",
-     "prompt": "What did the stone starfish do when it was wet?",
+     "prompt": "Why did Artus think of the puffin?",
      "options": [
       {
        "id": "0",
-       "label": "It began to turn like a wheel"
+       "label": "The puffin was Max’s only friend, and it is a bird of the sea"
       },
       {
        "id": "1",
-       "label": "It began to sing"
+       "label": "The puffin was on the rock"
       },
       {
        "id": "2",
-       "label": "It jumped into the sea"
+       "label": "Jet saw the puffin fly by"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "hr-door-q2",
+     "prompt": "What did Artus do to make the starfish turn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He put sea water on all five of its legs"
+      },
+      {
+       "id": "1",
+       "label": "He said, “Friend of the sea”"
+      },
+      {
+       "id": "2",
+       "label": "He held up the silver torch"
       }
      ],
      "answer": "0",
      "page": 2
     },
     {
-     "id": "hr-door-q2",
-     "prompt": "What made the light on the stairs?",
-     "options": [
-      {
-       "id": "0",
-       "label": "Hundreds of little sea slugs"
-      },
-      {
-       "id": "1",
-       "label": "Max’s black ring"
-      },
-      {
-       "id": "2",
-       "label": "The moon"
-      }
-     ],
-     "answer": "0",
-     "page": 3
-    },
-    {
      "id": "hr-door-q3",
-     "prompt": "Who made the pictures on the walls?",
+     "prompt": "What do the pictures on the wall tell Artus about Max?",
      "options": [
       {
        "id": "0",
-       "label": "Max, when he was a boy"
+       "label": "Max was alone when he was a boy"
       },
       {
        "id": "1",
-       "label": "Oren"
+       "label": "Max is behind the next door"
       },
       {
        "id": "2",
-       "label": "Gus"
+       "label": "Max made the door under the sea"
       }
      ],
      "answer": "0",
      "page": 4
+    },
+    {
+     "id": "hr-door-q4",
+     "prompt": "Why did Gus have to go down the stairs on his hands?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was too big for the stairs"
+      },
+      {
+       "id": "1",
+       "label": "He was afraid of the dark"
+      },
+      {
+       "id": "2",
+       "label": "The stairs were wet"
+      }
+     ],
+     "answer": "0",
+     "page": 6
     }
    ]
   },
@@ -4485,39 +4547,59 @@
    "questions": [
     {
      "id": "hr-dark-m1",
-     "prompt": "Why did the skunk put its tail up?",
+     "prompt": "Why did Artus tell everybody to whisper?",
      "options": [
       {
        "id": "0",
-       "label": "Pip scared it with his flame"
+       "label": "So that Max would not hear them"
       },
       {
        "id": "1",
-       "label": "It was happy to see them"
+       "label": "So that the mice would not run"
       },
       {
        "id": "2",
-       "label": "Gus pushed it"
+       "label": "So that the skunk would not wake up"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "hr-dark-m2",
+     "prompt": "Why did Artus say, “Don’t make it afraid!”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "An afraid skunk makes a terrible smell"
+      },
+      {
+       "id": "1",
+       "label": "Skunks bite when they are afraid"
+      },
+      {
+       "id": "2",
+       "label": "The skunk was Max’s friend"
       }
      ],
      "answer": "0",
      "page": 3
     },
     {
-     "id": "hr-dark-m2",
-     "prompt": "How did they all feel after they ran from the skunk?",
+     "id": "hr-dark-m3",
+     "prompt": "Why did they stop laughing?",
      "options": [
       {
        "id": "0",
-       "label": "They laughed, because it was funny"
+       "label": "They saw black water at the end of the tunnel"
       },
       {
        "id": "1",
-       "label": "They cried, because they were lost"
+       "label": "The skunk came back"
       },
       {
        "id": "2",
-       "label": "They were angry with Pip"
+       "label": "Stones fell on Gus"
       }
      ],
      "answer": "0",
@@ -4591,19 +4673,19 @@
    "questions": [
     {
      "id": "hr-dark-q1",
-     "prompt": "How did they get over the deep water?",
+     "prompt": "Why did Gus carry the others?",
      "options": [
       {
        "id": "0",
-       "label": "Gus walked through it with them on his back"
+       "label": "Pip and Jet can’t swim, but the water only came up to Gus’s legs"
       },
       {
        "id": "1",
-       "label": "They swam"
+       "label": "Gus wanted to go first"
       },
       {
        "id": "2",
-       "label": "Jet flew with them"
+       "label": "Artus was too tired to walk"
       }
      ],
      "answer": "0",
@@ -4611,19 +4693,19 @@
     },
     {
      "id": "hr-dark-q2",
-     "prompt": "Why was the head of the shark funny?",
+     "prompt": "Why is this shark called a hammerhead?",
      "options": [
       {
        "id": "0",
-       "label": "It was long from side to side"
+       "label": "Its head is long from side to side, like a hammer"
       },
       {
        "id": "1",
-       "label": "It was red"
+       "label": "It hits the water like a hammer"
       },
       {
        "id": "2",
-       "label": "It had a crown"
+       "label": "It is grey like a hammer"
       }
      ],
      "answer": "0",
@@ -4631,23 +4713,43 @@
     },
     {
      "id": "hr-dark-q3",
-     "prompt": "Why did the shark swim away?",
+     "prompt": "What made Pip laugh at the end of the water?",
      "options": [
       {
        "id": "0",
-       "label": "It was afraid of Gus"
+       "label": "Jet said Grax’s cage was worse than this"
       },
       {
        "id": "1",
-       "label": "Pip made a flame"
+       "label": "The smell of skunk"
       },
       {
        "id": "2",
-       "label": "Artus held up the silver torch"
+       "label": "Gus fell into the water"
       }
      ],
      "answer": "0",
      "page": 5
+    },
+    {
+     "id": "hr-dark-q4",
+     "prompt": "What do they think is behind the round door?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A big animal with stone plates on its back"
+      },
+      {
+       "id": "1",
+       "label": "A mountain that woke up"
+      },
+      {
+       "id": "2",
+       "label": "Max and Oren"
+      }
+     ],
+     "answer": "0",
+     "page": 6
     }
    ]
   },
@@ -4723,19 +4825,19 @@
    "questions": [
     {
      "id": "hr-guard-m1",
-     "prompt": "Who did the cockatoo hear long ago?",
+     "prompt": "Why did the cockatoo say, “Max is sad”?",
      "options": [
       {
        "id": "0",
-       "label": "Max"
+       "label": "It heard Max say it long ago"
       },
       {
        "id": "1",
-       "label": "Oren"
+       "label": "It could see that Max was sad"
       },
       {
        "id": "2",
-       "label": "Grandma"
+       "label": "Artus taught it to say that"
       }
      ],
      "answer": "0",
@@ -4743,19 +4845,39 @@
     },
     {
      "id": "hr-guard-m2",
-     "prompt": "What did the stone eyes of the stegosaurus do?",
+     "prompt": "Whose eyes did the cockatoo mean?",
      "options": [
       {
        "id": "0",
-       "label": "They made Gus’s legs into stone"
+       "label": "The eyes of the stone stegosaurus"
       },
       {
        "id": "1",
-       "label": "They made a big fire"
+       "label": "Max’s eyes"
       },
       {
        "id": "2",
-       "label": "They made Gus sleep"
+       "label": "The cockatoo’s own eyes"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "hr-guard-m3",
+     "prompt": "Why did Gus’s legs turn into stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not close his eyes in time, and he looked"
+      },
+      {
+       "id": "1",
+       "label": "The cockatoo did it"
+      },
+      {
+       "id": "2",
+       "label": "He stood in the deep water"
       }
      ],
      "answer": "0",
@@ -4829,7 +4951,27 @@
    "questions": [
     {
      "id": "hr-guard-q1",
-     "prompt": "How did the phoenix help?",
+     "prompt": "Why did Artus nearly open his eyes?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The song of the bird was so beautiful"
+      },
+      {
+       "id": "1",
+       "label": "He heard the stegosaurus coming"
+      },
+      {
+       "id": "2",
+       "label": "Jet shouted his name"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "hr-guard-q2",
+     "prompt": "How did the phoenix make it safe for Pip to open his eyes?",
      "options": [
       {
        "id": "0",
@@ -4837,31 +4979,11 @@
       },
       {
        "id": "1",
-       "label": "It made Gus small"
+       "label": "It sang the stegosaurus to sleep"
       },
       {
        "id": "2",
-       "label": "It took Artus home"
-      }
-     ],
-     "answer": "0",
-     "page": 3
-    },
-    {
-     "id": "hr-guard-q2",
-     "prompt": "Why could Pip open his eyes at last?",
-     "options": [
-      {
-       "id": "0",
-       "label": "The stegosaurus could not see"
-      },
-      {
-       "id": "1",
-       "label": "The room was dark"
-      },
-      {
-       "id": "2",
-       "label": "The cockatoo told him to"
+       "label": "It made the room dark"
       }
      ],
      "answer": "0",
@@ -4869,19 +4991,39 @@
     },
     {
      "id": "hr-guard-q3",
-     "prompt": "What made Gus’s legs into legs again?",
+     "prompt": "What made the stegosaurus break?",
      "options": [
       {
        "id": "0",
-       "label": "The song of the phoenix"
+       "label": "Pip pushed it into the deep water"
       },
       {
        "id": "1",
-       "label": "Water from the sea"
+       "label": "The fire of the phoenix"
       },
       {
        "id": "2",
-       "label": "Pip’s fire"
+       "label": "Its tail hit the walls"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "hr-guard-q4",
+     "prompt": "Why did Gus cry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was so happy that he could walk again"
+      },
+      {
+       "id": "1",
+       "label": "His legs hurt"
+      },
+      {
+       "id": "2",
+       "label": "The phoenix flew away"
       }
      ],
      "answer": "0",
@@ -4965,19 +5107,19 @@
    "questions": [
     {
      "id": "hr-ring-m1",
-     "prompt": "Why was the garden a secret place for Max?",
+     "prompt": "Why was the garden a good secret place for Max?",
      "options": [
       {
        "id": "0",
-       "label": "He came there when the big boys laughed at him"
+       "label": "He could hide there when the big boys laughed at him"
       },
       {
        "id": "1",
-       "label": "He made the flowers there"
+       "label": "Oren gave it to him"
       },
       {
        "id": "2",
-       "label": "Oren gave it to him"
+       "label": "The flowers made their own light"
       }
      ],
      "answer": "0",
@@ -4985,23 +5127,43 @@
     },
     {
      "id": "hr-ring-m2",
-     "prompt": "What did Artus see in the ring that Max did not believe?",
+     "prompt": "Why is Max angry with Oren?",
      "options": [
       {
        "id": "0",
-       "label": "Oren did not hear Max in the storm"
+       "label": "Oren did not come when Max called in the storm"
       },
       {
        "id": "1",
-       "label": "Oren was in the storm"
+       "label": "Oren sent the puffin away"
       },
       {
        "id": "2",
-       "label": "The puffin was ill"
+       "label": "Oren took Max’s ring"
       }
      ],
      "answer": "0",
      "page": 3
+    },
+    {
+     "id": "hr-ring-m3",
+     "prompt": "How does Artus know that Max wanted a friend?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He saw Max with the puffin in the ring"
+      },
+      {
+       "id": "1",
+       "label": "Max told him"
+      },
+      {
+       "id": "2",
+       "label": "The cockatoo said it"
+      }
+     ],
+     "answer": "0",
+     "page": 4
     }
    ]
   },
@@ -5073,15 +5235,15 @@
      "options": [
       {
        "id": "0",
-       "label": "The ring eats the fire"
+       "label": "Every flame made the ring and Max stronger"
       },
       {
        "id": "1",
-       "label": "The fire was too hot for Max"
+       "label": "The fire was too hot for Oren"
       },
       {
        "id": "2",
-       "label": "Oren was cold"
+       "label": "The dragons had no more fire"
       }
      ],
      "answer": "0",
@@ -5089,31 +5251,51 @@
     },
     {
      "id": "hr-ring-q2",
-     "prompt": "What did Artus give Max that the ring could not take?",
+     "prompt": "What does Max want to do when he is real?",
      "options": [
       {
        "id": "0",
-       "label": "His hand, as a friend"
+       "label": "Find the old Grax, so the two of them are one again"
       },
       {
        "id": "1",
-       "label": "The silver torch"
+       "label": "Go back to the school by the sea"
       },
       {
        "id": "2",
-       "label": "Dragon fire"
+       "label": "Take Oren home"
       }
      ],
      "answer": "0",
-     "page": 3
+     "page": 2
     },
     {
      "id": "hr-ring-q3",
-     "prompt": "What made the ring break?",
+     "prompt": "What did the ring want Max to believe?",
      "options": [
       {
        "id": "0",
-       "label": "Max smiled his old, happy smile"
+       "label": "That friends leave and make you weak"
+      },
+      {
+       "id": "1",
+       "label": "That Artus is his friend"
+      },
+      {
+       "id": "2",
+       "label": "That Oren made the storm"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "hr-ring-q4",
+     "prompt": "Why did the ring break?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max took Artus’s hand and smiled his old, happy smile"
       },
       {
        "id": "1",
@@ -5121,7 +5303,7 @@
       },
       {
        "id": "2",
-       "label": "Artus hit it with the torch"
+       "label": "Artus hit it with the silver torch"
       }
      ],
      "answer": "0",
@@ -5204,19 +5386,19 @@
    "questions": [
     {
      "id": "hr-home-m1",
-     "prompt": "What does Oren say he should have done?",
+     "prompt": "What does Oren think he did wrong?",
      "options": [
       {
        "id": "0",
-       "label": "Asked Max how he felt after the storm"
+       "label": "He sent Max away and never asked how he felt"
       },
       {
        "id": "1",
-       "label": "Hidden the black book"
+       "label": "He did not hear Max in the storm"
       },
       {
        "id": "2",
-       "label": "Broken the ring"
+       "label": "He gave Max the black ring"
       }
      ],
      "answer": "0",
@@ -5224,19 +5406,39 @@
     },
     {
      "id": "hr-home-m2",
-     "prompt": "How does Oren say it starts?",
+     "prompt": "Oren says, “Not with a bad boy, but with a sad one.” What does he mean?",
      "options": [
       {
        "id": "0",
-       "label": "With a sad child, not a bad one"
+       "label": "Max did bad things because he was sad and alone"
       },
       {
        "id": "1",
-       "label": "With a black book"
+       "label": "Max was a bad boy from the start"
       },
       {
        "id": "2",
-       "label": "With a big storm"
+       "label": "Sad children are always bad"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "hr-home-m3",
+     "prompt": "Why did Oren smile for the first time in many days?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Pip said Max was not alone at the end"
+      },
+      {
+       "id": "1",
+       "label": "He could smell cake"
+      },
+      {
+       "id": "2",
+       "label": "Grandma had a surprise"
       }
      ],
      "answer": "0",
@@ -5307,19 +5509,19 @@
    "questions": [
     {
      "id": "hr-home-q1",
-     "prompt": "Why was Pip’s plate empty?",
+     "prompt": "Why did everybody laugh at the party?",
      "options": [
       {
        "id": "0",
-       "label": "The kiwi took his cake"
+       "label": "The kiwi ran off with Pip’s cake"
       },
       {
        "id": "1",
-       "label": "He ate all his cake"
+       "label": "Jet fell off the roof"
       },
       {
        "id": "2",
-       "label": "Jet ate it"
+       "label": "Pip ate all the cake"
       }
      ],
      "answer": "0",
@@ -5327,19 +5529,19 @@
     },
     {
      "id": "hr-home-q2",
-     "prompt": "What did Pip say about Grax?",
+     "prompt": "Why is Artus not sure that Grax is gone?",
      "options": [
       {
        "id": "0",
-       "label": "We will be ready"
+       "label": "Max said the old Grax is still out there"
       },
       {
        "id": "1",
-       "label": "Grax is gone for ever"
+       "label": "He saw Grax at the lake"
       },
       {
        "id": "2",
-       "label": "Let’s go and find him"
+       "label": "The swan told him"
       }
      ],
      "answer": "0",
@@ -5347,23 +5549,43 @@
     },
     {
      "id": "hr-home-q3",
-     "prompt": "What did the old man in the castle have in his hand?",
+     "prompt": "Who do you think the old man in the black coat is?",
      "options": [
       {
        "id": "0",
-       "label": "A piece of the ring"
+       "label": "Grax"
       },
       {
        "id": "1",
-       "label": "A black book"
+       "label": "Oren"
       },
       {
        "id": "2",
-       "label": "A broken staff"
+       "label": "Max"
       }
      ],
      "answer": "0",
      "page": 5
+    },
+    {
+     "id": "hr-home-q4",
+     "prompt": "The story says, “But Artus didn’t know that. Not yet.” What does it tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus will find out about the piece of the ring later"
+      },
+      {
+       "id": "1",
+       "label": "Artus was asleep at the party"
+      },
+      {
+       "id": "2",
+       "label": "Artus forgot about the ring"
+      }
+     ],
+     "answer": "0",
+     "page": 6
     }
    ]
   },

@@ -1528,6 +1528,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click(ui.document.querySelector('[data-parent-panel="parentSettingsPanel"]'));
  assert.equal(ui.get('parentSettingsPanel').hidden,false);assert.equal(ui.get('parentOverviewPanel').hidden,true);
  const before=ui.state();
+ assert.equal(ui.get('parentStoryFights').checked,false);ui.get('parentStoryFights').checked=true;ui.get('parentStoryFights').onchange();assert.equal(ui.state().settings.storyFights,true);ui.get('parentStoryFights').checked=false;ui.get('parentStoryFights').onchange();assert.equal(ui.state().settings.storyFights,false);
  for(const id of ['parentStoriesEnabled','parentLegacyEnabled']){ui.get(id).checked=true;ui.get(id).onchange();}
  const after=ui.state();for(const key of ['learning','campaign','story','dragon','battle','expedition'])assert.deepEqual(after[key],before[key]);
  ui=boot(after,{adventures:true,activityDefaults:true});assert.ok(ui.get('campaignMap').classList.contains('active'));
@@ -1541,7 +1542,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
 }
 {
  // Story quest reader: tap-to-hear words, meanings, page turns, look-back after a miss and the reading summary.
- const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,10,2);s.profile.name='Reader';s.assessment.done=true;s.dragon.name='Ron';s.dragon.named=true;
+ const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,10,2);s.profile.name='Reader';s.assessment.done=true;s.settings.storyFights=true;s.dragon.name='Ron';s.dragon.named=true;
  for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='thunder-mountain';
  let ui=boot(s,{adventures:true,heldNarration:true});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,10);assert.ok(!tabs[3].disabled);assert.ok(tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
@@ -1594,6 +1595,47 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  assert.equal(ui.state().expedition.current.phase,'complete');const summary=ui.get('mission').querySelector('.storySummary').textContent;
  assert.match(summary,/You read two stories, 238 words, by yourself!/);assert.match(summary,/You tapped 3 words/);assert.match(summary,/4 of 5 questions right the first time/);
  console.log('PASS story quest reader: hub tab, word preview, mid story then next fight, cover during questions, tappable words with chunks and meanings, page turns, reload, look-back and summary');
+}
+{
+ // Word fights off (4 December 2026, the default): a story quest is just its two stories; its new words glow gold in the
+ // text and their card shows the meaning; every word in an answer can be tapped without choosing it.
+ const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,11,4);s.profile.name='Reader';s.assessment.done=true;s.dragon.name='Ron';s.dragon.named=true;
+ assert.equal(s.settings.storyFights,false,'word fights in story quests are off by default');
+ for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ s.expedition.selectedCampaign='thunder-mountain';
+ let ui=boot(s,{adventures:true,heldNarration:true});assert.doesNotMatch(ui.get('adventureHub').querySelector('.adventureIntro').textContent,/\bfights?\b/i);
+ ui.click(ui.get('adventureHub').querySelector('[data-mission="tm-jet-missing"]'));
+ let screen=ui.get('mission');assert.match(screen.textContent,/No fights/);assert.doesNotMatch(screen.querySelector('.adventureIntro').textContent,/\bfights?\b|Learn the/i);
+ assert.equal(screen.querySelector('.questSteps').textContent,'StoryStory');assert.equal(screen.querySelector('[role="progressbar"]').getAttribute('aria-valuemax'),'2');
+ assert.equal(screen.querySelectorAll('.storyPreviewWord.newWord').length,8);
+ ui.click(missionButton(ui,'Read the story'));screen=ui.get('mission');
+ assert.equal(ui.state().expedition.current.phase,'story');assert.equal(ui.state().expedition.current.read.which,0);assert.equal(ui.state().battle,null);
+ assert.match(screen.textContent,/Story 1 of 2 · Page 1 of 2/);assert.match(screen.querySelector('.storyTip').textContent,/Gold words are new/);
+ const m=A.current(ui.state()),targets=new Set(m.targets);
+ const gold=[...screen.querySelectorAll('.storyWord.newWord')];assert.ok(gold.length>0,'the quest words glow gold in the story');
+ assert.ok(gold.every(b=>targets.has(b.textContent.toLowerCase().replace(/[^a-z’']/g,''))));
+ ui.click(gold[0]);ui.finishSpeech();assert.match(ui.get('questDialogTitle').textContent,/^New word: /);
+ assert.equal(ui.document.querySelector('.storyMeaning').hidden,false);assert.ok(ui.document.querySelector('.storyMeaning').textContent.length>5,'the meaning is shown at once');
+ ui.click(ui.document.querySelector('.questDialogButton'));
+ turnPage(ui,'Next page →');turnPage(ui,'I read it! Answer 2 questions');ui.click(ui.document.querySelector('.questDialogButton'));
+ for(let i=0;i<2;i++){
+  const q=A.storyQuestion(ui.state()),rows=[...ui.get('mission').querySelectorAll('.storyAnswers .storyAnswer')];assert.equal(rows.length,q.options.length);
+  const word=rows[0].querySelector('.storyAnswerText .storyWord');ui.click(word);ui.finishSpeech();
+  assert.equal(ui.speechTexts.at(-1),word.textContent.replace(/[^A-Za-z’']/g,'').replace(/’/g,"'"));assert.equal(ui.state().expedition.current.read.selection,null,'tapping a word in an answer does not choose it');
+  ui.click(ui.document.querySelector('.questDialogButton'));
+  ui.click(ui.get('mission').querySelector('[data-story-choice="'+q.answer+'"]'));assert.equal(ui.state().expedition.current.read.selection,q.answer);
+  assert.ok(ui.get('mission').querySelector('.storyAnswer.selected [data-story-choice="'+q.answer+'"]'));
+  ui.click(missionButton(ui,'Check my answer'));if(i)assert.equal(ui.document.querySelector('.questDialogButton').textContent,'Next story');ui.click(ui.document.querySelector('.questDialogButton'));
+ }
+ screen=ui.get('mission');assert.match(screen.textContent,/1 of 2 steps done/);assert.ok(missionButton(ui,'Read story 2 of 2'));
+ ui=boot(ui.state(),{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));ui.click(missionButton(ui,'Read story 2 of 2'));
+ assert.match(ui.get('mission').textContent,/Story 2 of 2 · Page 1 of 3/);
+ turnPage(ui,'Next page →');turnPage(ui,'Next page →');turnPage(ui,'I read it! Answer 3 questions');ui.click(ui.document.querySelector('.questDialogButton'));
+ for(let i=0;i<3;i++){const q=A.storyQuestion(ui.state());ui.click(ui.get('mission').querySelector('[data-story-choice="'+q.answer+'"]'));ui.click(missionButton(ui,'Check my answer'));ui.click(ui.document.querySelector('.questDialogButton'));}
+ const done=ui.state();assert.equal(done.expedition.current.phase,'complete');assert.equal(done.campaign.battleRecords.length,0,'no fights were played');
+ for(const family of m.families)assert.equal(done.expedition.book[family]?.seen,true,'the quest creatures are met in the story');
+ assert.match(ui.get('mission').querySelector('.storySummary').textContent,/You read two stories/);
+ console.log('PASS word fights off: quest is two stories, gold new words with meanings, tappable answer words, creature book, reload');
 }
 {
  // Moon Key (8 November 2026): campaign 5 opens after Thunder Mountain; long stories use their own recorded word,

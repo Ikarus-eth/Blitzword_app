@@ -1,0 +1,338 @@
+{
+ "voice": "af_heart",
+ "checked": 37,
+ "matched": 27,
+ "mismatches": [
+  {
+   "id": "story:pip-flies:w:oren",
+   "word": "Oren",
+   "heard": "Lauren.",
+   "match": false,
+   "confidence": -1.02
+  },
+  {
+   "id": "story:pip-flies:w:hot",
+   "word": "hot",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.615
+  },
+  {
+   "id": "story:pip-flies:w:wants",
+   "word": "wants",
+   "heard": "Once.",
+   "match": false,
+   "confidence": -0.708
+  },
+  {
+   "id": "story:pip-flies:w:steps",
+   "word": "steps",
+   "heard": "It's Dapsa.",
+   "match": false,
+   "confidence": -1.027
+  },
+  {
+   "id": "story:pip-flies:w:hid",
+   "word": "hid",
+   "heard": "Head.",
+   "match": false,
+   "confidence": -0.501
+  },
+  {
+   "id": "story:pip-flies:w:fights",
+   "word": "fights",
+   "heard": "Vites.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:pip-flies:w:across",
+   "word": "across",
+   "heard": "It crossed.",
+   "match": false,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:pip-flies:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.687
+  },
+  {
+   "id": "story:pip-flies:w:gave",
+   "word": "gave",
+   "heard": "Gabe.",
+   "match": false,
+   "confidence": -0.988
+  },
+  {
+   "id": "story:pip-flies:w:choose",
+   "word": "choose",
+   "heard": "Jews.",
+   "match": false,
+   "confidence": -0.648
+  }
+ ],
+ "words": [
+  {
+   "id": "story:pip-flies:w:oren",
+   "word": "Oren",
+   "heard": "Lauren.",
+   "match": false,
+   "confidence": -1.02
+  },
+  {
+   "id": "story:pip-flies:w:told",
+   "word": "told",
+   "heard": "Told.",
+   "match": true,
+   "confidence": -0.301
+  },
+  {
+   "id": "story:pip-flies:w:noisy",
+   "word": "noisy",
+   "heard": "Noisy.",
+   "match": true,
+   "confidence": -0.668
+  },
+  {
+   "id": "story:pip-flies:w:hot",
+   "word": "hot",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.615
+  },
+  {
+   "id": "story:pip-flies:w:hit",
+   "word": "hit",
+   "heard": "Hit.",
+   "match": true,
+   "confidence": -0.267
+  },
+  {
+   "id": "story:pip-flies:w:follow",
+   "word": "follow",
+   "heard": "follow.",
+   "match": true,
+   "confidence": -0.762
+  },
+  {
+   "id": "story:pip-flies:w:give",
+   "word": "give",
+   "heard": "Give.",
+   "match": true,
+   "confidence": -0.984
+  },
+  {
+   "id": "story:pip-flies:w:catch",
+   "word": "catch",
+   "heard": "Catch.",
+   "match": true,
+   "confidence": -0.616
+  },
+  {
+   "id": "story:pip-flies:w:afraid",
+   "word": "afraid",
+   "heard": "Afraid.",
+   "match": true,
+   "confidence": -0.277
+  },
+  {
+   "id": "story:pip-flies:w:cracking",
+   "word": "cracking",
+   "heard": "Cracking.",
+   "match": true,
+   "confidence": -0.802
+  },
+  {
+   "id": "story:pip-flies:w:walking",
+   "word": "walking",
+   "heard": "Walking.",
+   "match": true,
+   "confidence": -0.686
+  },
+  {
+   "id": "story:pip-flies:w:wants",
+   "word": "wants",
+   "heard": "Once.",
+   "match": false,
+   "confidence": -0.708
+  },
+  {
+   "id": "story:pip-flies:w:count",
+   "word": "count",
+   "heard": "Count.",
+   "match": true,
+   "confidence": -0.808
+  },
+  {
+   "id": "story:pip-flies:w:steps",
+   "word": "steps",
+   "heard": "It's Dapsa.",
+   "match": false,
+   "confidence": -1.027
+  },
+  {
+   "id": "story:pip-flies:w:end",
+   "word": "end",
+   "heard": "End.",
+   "match": true,
+   "confidence": -0.538
+  },
+  {
+   "id": "story:pip-flies:w:hid",
+   "word": "hid",
+   "heard": "Head.",
+   "match": false,
+   "confidence": -0.501
+  },
+  {
+   "id": "story:pip-flies:w:grandma's",
+   "word": "grandma's",
+   "heard": "Grandmas.",
+   "match": true,
+   "confidence": -0.376
+  },
+  {
+   "id": "story:pip-flies:w:answer",
+   "word": "answer",
+   "heard": "Answer.",
+   "match": true,
+   "confidence": -0.689
+  },
+  {
+   "id": "story:pip-flies:w:need",
+   "word": "need",
+   "heard": "Need.",
+   "match": true,
+   "confidence": -0.534
+  },
+  {
+   "id": "story:pip-flies:w:angry",
+   "word": "angry",
+   "heard": "Angry.",
+   "match": true,
+   "confidence": -0.667
+  },
+  {
+   "id": "story:pip-flies:w:reading",
+   "word": "reading",
+   "heard": "Reading.",
+   "match": true,
+   "confidence": -0.633
+  },
+  {
+   "id": "story:pip-flies:w:tell",
+   "word": "tell",
+   "heard": "Tell.",
+   "match": true,
+   "confidence": -0.583
+  },
+  {
+   "id": "story:pip-flies:w:fights",
+   "word": "fights",
+   "heard": "Vites.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:pip-flies:w:pushes",
+   "word": "pushes",
+   "heard": "Pushes",
+   "match": true,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:pip-flies:w:differently",
+   "word": "differently",
+   "heard": "Differently.",
+   "match": true,
+   "confidence": -0.504
+  },
+  {
+   "id": "story:pip-flies:w:waits",
+   "word": "waits",
+   "heard": "Waits.",
+   "match": true,
+   "confidence": -0.936
+  },
+  {
+   "id": "story:pip-flies:w:places",
+   "word": "places",
+   "heard": "Places.",
+   "match": true,
+   "confidence": -0.769
+  },
+  {
+   "id": "story:pip-flies:w:adventures",
+   "word": "adventures",
+   "heard": "adventures.",
+   "match": true,
+   "confidence": -0.664
+  },
+  {
+   "id": "story:pip-flies:w:across",
+   "word": "across",
+   "heard": "It crossed.",
+   "match": false,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:pip-flies:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.687
+  },
+  {
+   "id": "story:pip-flies:w:coming",
+   "word": "coming",
+   "heard": "Coming.",
+   "match": true,
+   "confidence": -0.379
+  },
+  {
+   "id": "story:pip-flies:w:made",
+   "word": "made",
+   "heard": "Made.",
+   "match": true,
+   "confidence": -0.358
+  },
+  {
+   "id": "story:pip-flies:w:gave",
+   "word": "gave",
+   "heard": "Gabe.",
+   "match": false,
+   "confidence": -0.988
+  },
+  {
+   "id": "story:pip-flies:w:live",
+   "word": "live",
+   "heard": "live.",
+   "match": true,
+   "confidence": -0.817
+  },
+  {
+   "id": "story:pip-flies:w:still",
+   "word": "still",
+   "heard": "Still.",
+   "match": true,
+   "confidence": -0.547
+  },
+  {
+   "id": "story:pip-flies:w:houses",
+   "word": "houses",
+   "heard": "houses",
+   "match": true,
+   "confidence": -0.732
+  },
+  {
+   "id": "story:pip-flies:w:choose",
+   "word": "choose",
+   "heard": "Jews.",
+   "match": false,
+   "confidence": -0.648
+  }
+ ]
+}

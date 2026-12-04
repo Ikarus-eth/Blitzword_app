@@ -1,0 +1,278 @@
+{
+ "version": "dark-wizard-questions-20261204-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-questions",
+ "say": {},
+ "slow": [],
+ "items": [
+  {
+   "id": "w:max's",
+   "text": "Max's"
+  },
+  {
+   "id": "w:max",
+   "text": "Max"
+  },
+  {
+   "id": "w:would",
+   "text": "would"
+  },
+  {
+   "id": "m:would",
+   "text": "I would like means I want, said in a kind way."
+  },
+  {
+   "id": "q:rm-name-q1",
+   "text": "Why was Oren’s face as grey as stone?"
+  },
+  {
+   "id": "w:asleep",
+   "text": "asleep"
+  },
+  {
+   "id": "q:rm-name-q2",
+   "text": "How did Artus work out that the boy was Grax?"
+  },
+  {
+   "id": "q:rm-name-q3",
+   "text": "Max says, “Yes and no.” What does he mean?"
+  },
+  {
+   "id": "w:mean",
+   "text": "mean"
+  },
+  {
+   "id": "w:son",
+   "text": "son"
+  },
+  {
+   "id": "m:son",
+   "text": "A son is a boy child of a mother and father."
+  },
+  {
+   "id": "q:rm-name-q4",
+   "text": "Why did Max say, “Thank you, Pip”?"
+  },
+  {
+   "id": "w:stronger",
+   "text": "stronger"
+  },
+  {
+   "id": "m:stronger",
+   "text": "Stronger means more strong."
+  },
+  {
+   "id": "w:present",
+   "text": "present"
+  },
+  {
+   "id": "q:hr-door-m1",
+   "text": "Why did Jet want to come?"
+  },
+  {
+   "id": "q:hr-door-m2",
+   "text": "How could they tell that nobody had been at the school for a long time?"
+  },
+  {
+   "id": "q:hr-door-m3",
+   "text": "Why did Artus look at the stone starfish for a long time?"
+  },
+  {
+   "id": "w:trying",
+   "text": "trying"
+  },
+  {
+   "id": "w:liked",
+   "text": "liked"
+  },
+  {
+   "id": "q:hr-door-q1",
+   "text": "Why did Artus think of the puffin?"
+  },
+  {
+   "id": "q:hr-door-q2",
+   "text": "What did Artus do to make the starfish turn?"
+  },
+  {
+   "id": "q:hr-door-q3",
+   "text": "What do the pictures on the wall tell Artus about Max?"
+  },
+  {
+   "id": "q:hr-door-q4",
+   "text": "Why did Gus have to go down the stairs on his hands?"
+  },
+  {
+   "id": "q:hr-dark-m1",
+   "text": "Why did Artus tell everybody to whisper?"
+  },
+  {
+   "id": "q:hr-dark-m2",
+   "text": "Why did Artus say, “Don’t make it afraid!”?"
+  },
+  {
+   "id": "w:terrible",
+   "text": "terrible"
+  },
+  {
+   "id": "w:skunks",
+   "text": "skunks"
+  },
+  {
+   "id": "w:bite",
+   "text": "bite"
+  },
+  {
+   "id": "q:hr-dark-m3",
+   "text": "Why did they stop laughing?"
+  },
+  {
+   "id": "w:laughing",
+   "text": "laughing"
+  },
+  {
+   "id": "m:laughing",
+   "text": "Laughing means saying “ha, ha!” because something is funny."
+  },
+  {
+   "id": "q:hr-dark-q1",
+   "text": "Why did Gus carry the others?"
+  },
+  {
+   "id": "w:carry",
+   "text": "carry"
+  },
+  {
+   "id": "m:carry",
+   "text": "To carry is to hold something and take it with you."
+  },
+  {
+   "id": "q:hr-dark-q2",
+   "text": "Why is this shark called a hammerhead?"
+  },
+  {
+   "id": "w:hits",
+   "text": "hits"
+  },
+  {
+   "id": "q:hr-dark-q3",
+   "text": "What made Pip laugh at the end of the water?"
+  },
+  {
+   "id": "w:worse",
+   "text": "worse"
+  },
+  {
+   "id": "q:hr-dark-q4",
+   "text": "What do they think is behind the round door?"
+  },
+  {
+   "id": "q:hr-guard-m1",
+   "text": "Why did the cockatoo say, “Max is sad”?"
+  },
+  {
+   "id": "w:taught",
+   "text": "taught"
+  },
+  {
+   "id": "q:hr-guard-m2",
+   "text": "Whose eyes did the cockatoo mean?"
+  },
+  {
+   "id": "w:cockatoo's",
+   "text": "cockatoo's"
+  },
+  {
+   "id": "q:hr-guard-m3",
+   "text": "Why did Gus’s legs turn into stone?"
+  },
+  {
+   "id": "q:hr-guard-q1",
+   "text": "Why did Artus nearly open his eyes?"
+  },
+  {
+   "id": "q:hr-guard-q2",
+   "text": "How did the phoenix make it safe for Pip to open his eyes?"
+  },
+  {
+   "id": "w:sang",
+   "text": "sang"
+  },
+  {
+   "id": "q:hr-guard-q3",
+   "text": "What made the stegosaurus break?"
+  },
+  {
+   "id": "q:hr-guard-q4",
+   "text": "Why did Gus cry?"
+  },
+  {
+   "id": "q:hr-ring-m1",
+   "text": "Why was the garden a good secret place for Max?"
+  },
+  {
+   "id": "q:hr-ring-m2",
+   "text": "Why is Max angry with Oren?"
+  },
+  {
+   "id": "q:hr-ring-m3",
+   "text": "How does Artus know that Max wanted a friend?"
+  },
+  {
+   "id": "q:hr-ring-q2",
+   "text": "What does Max want to do when he is real?"
+  },
+  {
+   "id": "q:hr-ring-q3",
+   "text": "What did the ring want Max to believe?"
+  },
+  {
+   "id": "q:hr-ring-q4",
+   "text": "Why did the ring break?"
+  },
+  {
+   "id": "q:hr-home-m1",
+   "text": "What does Oren think he did wrong?"
+  },
+  {
+   "id": "w:wrong",
+   "text": "wrong"
+  },
+  {
+   "id": "q:hr-home-m2",
+   "text": "Oren says, “Not with a bad boy, but with a sad one.” What does he mean?"
+  },
+  {
+   "id": "q:hr-home-m3",
+   "text": "Why did Oren smile for the first time in many days?"
+  },
+  {
+   "id": "q:hr-home-q1",
+   "text": "Why did everybody laugh at the party?"
+  },
+  {
+   "id": "w:off",
+   "text": "off"
+  },
+  {
+   "id": "q:hr-home-q2",
+   "text": "Why is Artus not sure that Grax is gone?"
+  },
+  {
+   "id": "q:hr-home-q3",
+   "text": "Who do you think the old man in the black coat is?"
+  },
+  {
+   "id": "q:hr-home-q4",
+   "text": "The story says, “But Artus didn’t know that. Not yet.” What does it tell you?"
+  },
+  {
+   "id": "m:plant",
+   "text": "A plant is a living thing that grows in the ground, like a flower, a bush or a tree."
+  },
+  {
+   "id": "m:bush",
+   "text": "A bush is a small, low tree with lots of leaves."
+  }
+ ]
+}

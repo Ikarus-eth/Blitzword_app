@@ -1,0 +1,290 @@
+{
+ "model": "whisper small.en",
+ "checked": 37,
+ "matched_in_group": 33,
+ "matched_either": 34,
+ "retake": [
+  {
+   "id": "story:pip-flies:w:wants",
+   "word": "wants",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:fights",
+   "word": "fights",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:across",
+   "word": "across",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:pip-flies:w:oren",
+   "word": "Oren",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:told",
+   "word": "told",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:noisy",
+   "word": "noisy",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:hot",
+   "word": "hot",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:hit",
+   "word": "hit",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:follow",
+   "word": "follow",
+   "heard_in_group": "Oren, told, noisy, hot, hit, follow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:give",
+   "word": "give",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:catch",
+   "word": "catch",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:afraid",
+   "word": "afraid",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:cracking",
+   "word": "cracking",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:walking",
+   "word": "walking",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:wants",
+   "word": "wants",
+   "heard_in_group": "Give, catch, afraid, cracking, walking, once.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:count",
+   "word": "count",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:steps",
+   "word": "steps",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:end",
+   "word": "end",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:hid",
+   "word": "hid",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:grandma's",
+   "word": "grandma's",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:answer",
+   "word": "answer",
+   "heard_in_group": "Count, steps, end, hid, grandmas, answer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:need",
+   "word": "need",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:angry",
+   "word": "angry",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:reading",
+   "word": "reading",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:tell",
+   "word": "tell",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:fights",
+   "word": "fights",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:pushes",
+   "word": "pushes",
+   "heard_in_group": "need, angry, reading, tell, bites, pushes",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:differently",
+   "word": "differently",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:waits",
+   "word": "waits",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:places",
+   "word": "places",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:adventures",
+   "word": "adventures",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:across",
+   "word": "across",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:mean",
+   "word": "mean",
+   "heard_in_group": "Differently. Weights. Places. Adventures. Ecross. Mean.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:coming",
+   "word": "coming",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:made",
+   "word": "made",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:gave",
+   "word": "gave",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:pip-flies:w:live",
+   "word": "live",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:still",
+   "word": "still",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:houses",
+   "word": "houses",
+   "heard_in_group": "Coming made gave live still houses",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:pip-flies:w:choose",
+   "word": "choose",
+   "heard_in_group": "Choose.",
+   "match_in_group": true,
+   "match_alone": false
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "model": "whisper small.en",
+ "checked": 22,
+ "matched_in_group": 20,
+ "matched_either": 20,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:mean",
+   "word": "mean",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:skunks",
+   "word": "skunks",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:max",
+   "word": "Max",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:would",
+   "word": "would",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:asleep",
+   "word": "asleep",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:mean",
+   "word": "mean",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:son",
+   "word": "son",
+   "heard_in_group": "Max's, Max, Wood, Asleep, Man, Son",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stronger",
+   "word": "stronger",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:present",
+   "word": "present",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:trying",
+   "word": "trying",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:liked",
+   "word": "liked",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:terrible",
+   "word": "terrible",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:skunks",
+   "word": "skunks",
+   "heard_in_group": "Stronger. Present. Trying. Liked. Terrible. Iskunks.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:bite",
+   "word": "bite",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:laughing",
+   "word": "laughing",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:carry",
+   "word": "carry",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hits",
+   "word": "hits",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:worse",
+   "word": "worse",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:taught",
+   "word": "taught",
+   "heard_in_group": "Bite. Laughing. Carry. Hits. Worse. Taught.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:cockatoo's",
+   "word": "cockatoo's",
+   "heard_in_group": "Cockatoos. Sang. Wrong. Off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sang",
+   "word": "sang",
+   "heard_in_group": "Cockatoos. Sang. Wrong. Off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wrong",
+   "word": "wrong",
+   "heard_in_group": "Cockatoos. Sang. Wrong. Off.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:off",
+   "word": "off",
+   "heard_in_group": "Cockatoos. Sang. Wrong. Off.",
+   "match_in_group": true,
+   "match_alone": false
+  }
+ ]
+}

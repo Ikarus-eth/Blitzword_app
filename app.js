@@ -309,6 +309,7 @@ function openParentGate(){
 function renderParent(){
   $('#parentStoriesEnabled').checked=state.settings.storiesEnabled===true;
   $('#parentLegacyEnabled').checked=state.settings.legacyEnabled===true;
+  $('#parentStoryFights').checked=state.settings.storyFights===true;
   const p=Core.parentProgress(state,Date.now()),g=Core.dragonProgress(state);show('parentDashboard');
   // Turtle Race reading time (its own device-local save) counts as active play; it never earns the daily boost.
   let raceText=null;try{raceText=window.localStorage.getItem(Core.RACE_KEY);}catch{}
@@ -1360,7 +1361,7 @@ $('#parentCancel').onclick=()=>{$('#parentGate').hidden=true;parentAnswer=null;$
 $('#parentUnlock').onclick=()=>{if($('#parentGate').hidden||parentAnswer===null)return;const answer=$('#parentAnswer').value.trim();if(!/^\d+$/.test(answer)||Number(answer)!==parentAnswer){$('#parentGateMessage').textContent='Please try again.';return;}$('#parentGate').hidden=true;parentAnswer=null;renderParent();};
 $('#parentAnswer').addEventListener('keydown',e=>{if(e.key==='Enter')$('#parentUnlock').click();});
 $('#parentHome').onclick=home;
-for(const [id,key] of [['parentStoriesEnabled','storiesEnabled'],['parentLegacyEnabled','legacyEnabled']]){
+for(const [id,key] of [['parentStoriesEnabled','storiesEnabled'],['parentLegacyEnabled','legacyEnabled'],['parentStoryFights','storyFights']]){
   $('#'+id).onchange=()=>{
     if(blocked||state.screen!=='parentDashboard')return;
     state.settings[key]=$('#'+id).checked;

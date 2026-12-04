@@ -7,7 +7,7 @@ const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
 const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
 const ids=new Set(M.missions.map(m=>m.id));
-function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)&&m.campaign!=='pip-flies'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
+function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)&&m.campaign!=='pip-flies'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
 function win(s,now=NOW){
   assert.equal(C.startMissionBattle(s,now),true);s.battle.introPending=false;
   while(s.battle.enemyHealth>0){const q=C.prepareBattle(s,now);q.phase='choices';assert.equal(C.answerBattle(s,q.target,now+=8000).correct,true);}
@@ -30,20 +30,21 @@ test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, n
   let total=0;const qids=new Set();
   for(const m of M.missions){
     assert.equal(m.riddles.length,0);assert.deepEqual(m.stories,[m.mid,m.story]);assert.equal(m.voiceSet,'dark-wizard');
-    assert.ok(m.mid.pages.length>=4&&m.story.pages.length>=6,m.id);assert.equal(m.mid.questions.length,2);assert.equal(m.story.questions.length,3);
+    assert.ok(m.mid.pages.length>=4&&m.story.pages.length>=6,m.id);// Harder questions from 4 December 2026: chapter 10 has three per mid story and four per end story, the chapter 9 finale four at the end.
+    const harder=m.campaign==='hidden-garden';assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
     // Longer than the Wizard’s Tower (parent, 21 November 2026): mid stories at least 190 words, end stories at least 290.
     assert.ok(m.mid.words>=190,m.id+' mid '+m.mid.words);assert.ok(m.story.words>=290,m.id+' end '+m.story.words);total+=m.mid.words+m.story.words;
     for(const st of m.stories)for(const q of st.questions){qids.add(q.id);assert.equal(new Set(q.options.map(o=>o.id)).size,3);assert.ok(q.options.some(o=>o.id===q.answer));assert.ok(q.page>=1&&q.page<=st.pages.length);}
     for(const f of m.families)assert.ok(Content.creatures.some(e=>e.id===f),f);
   }
-  assert.ok(total>=M.missions.length*580,String(total));assert.equal(qids.size,M.missions.length*5);
+  assert.ok(total>=M.missions.length*580,String(total));assert.equal(qids.size,M.missions.reduce((n,m)=>n+m.mid.questions.length+m.story.questions.length,0));
 });
 test('Dark Wizard: every word is a name, a pre-taught target, a curriculum word or a listed story word',()=>{
   const curriculum=new Set(Content.words.map(i=>i.w.toLowerCase())),known=new Set([...NAMES,...EXTRA]);
   const ok=k=>forms(k).some(f=>known.has(f)||curriculum.has(f));
   for(const m of M.missions){m.targets.forEach(w=>known.add(w));for(const st of m.stories){
     for(const p of st.pages.flat())for(const w of words(p))assert.ok(ok(key(w)),m.id+' '+st.id+': '+w);
-    for(const q of st.questions)for(const w of words(q.prompt+' '+q.options.map(o=>o.label).join(' ')))assert.ok(ok(key(w)),m.id+' question: '+w);
+    for(const q of st.questions)for(const w of words(q.prompt+' '+q.options.map(o=>o.label).join(' ')))assert.ok(ok(key(w))||S.questionWords.includes(key(w)),m.id+' question: '+w);
   }}
 });
 test('Dark Wizard: stretch words are real story words, never this quest’s targets, and story words are always marked',()=>{

@@ -1,0 +1,226 @@
+{
+ "voice": "af_heart",
+ "checked": 22,
+ "matched": 13,
+ "mismatches": [
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "heard": "Maxes.",
+   "match": false,
+   "confidence": -0.701
+  },
+  {
+   "id": "story:dark-wizard:w:would",
+   "word": "would",
+   "heard": "Wood.",
+   "match": false,
+   "confidence": -0.539
+  },
+  {
+   "id": "story:dark-wizard:w:asleep",
+   "word": "asleep",
+   "heard": "and sleep.",
+   "match": false,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:dark-wizard:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:dark-wizard:w:skunks",
+   "word": "skunks",
+   "heard": "It's Gungs.",
+   "match": false,
+   "confidence": -0.715
+  },
+  {
+   "id": "story:dark-wizard:w:bite",
+   "word": "bite",
+   "heard": "Buy it.",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:dark-wizard:w:carry",
+   "word": "carry",
+   "heard": "Terry",
+   "match": false,
+   "confidence": -0.985
+  },
+  {
+   "id": "story:dark-wizard:w:taught",
+   "word": "taught",
+   "heard": "Tarte.",
+   "match": false,
+   "confidence": -0.9
+  },
+  {
+   "id": "story:dark-wizard:w:off",
+   "word": "off",
+   "heard": "Nice.",
+   "match": false,
+   "confidence": -1.0
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "heard": "Maxes.",
+   "match": false,
+   "confidence": -0.701
+  },
+  {
+   "id": "story:dark-wizard:w:max",
+   "word": "Max",
+   "heard": "Max.",
+   "match": true,
+   "confidence": -0.429
+  },
+  {
+   "id": "story:dark-wizard:w:would",
+   "word": "would",
+   "heard": "Wood.",
+   "match": false,
+   "confidence": -0.539
+  },
+  {
+   "id": "story:dark-wizard:w:asleep",
+   "word": "asleep",
+   "heard": "and sleep.",
+   "match": false,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:dark-wizard:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:dark-wizard:w:son",
+   "word": "son",
+   "heard": "A son.",
+   "match": true,
+   "confidence": -0.889
+  },
+  {
+   "id": "story:dark-wizard:w:stronger",
+   "word": "stronger",
+   "heard": "Stronger.",
+   "match": true,
+   "confidence": -0.304
+  },
+  {
+   "id": "story:dark-wizard:w:present",
+   "word": "present",
+   "heard": "Present.",
+   "match": true,
+   "confidence": -0.704
+  },
+  {
+   "id": "story:dark-wizard:w:trying",
+   "word": "trying",
+   "heard": "Trying.",
+   "match": true,
+   "confidence": -0.606
+  },
+  {
+   "id": "story:dark-wizard:w:liked",
+   "word": "liked",
+   "heard": "I liked.",
+   "match": true,
+   "confidence": -0.7
+  },
+  {
+   "id": "story:dark-wizard:w:terrible",
+   "word": "terrible",
+   "heard": "Terrible.",
+   "match": true,
+   "confidence": -0.236
+  },
+  {
+   "id": "story:dark-wizard:w:skunks",
+   "word": "skunks",
+   "heard": "It's Gungs.",
+   "match": false,
+   "confidence": -0.715
+  },
+  {
+   "id": "story:dark-wizard:w:bite",
+   "word": "bite",
+   "heard": "Buy it.",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:dark-wizard:w:laughing",
+   "word": "laughing",
+   "heard": "The laughing.",
+   "match": true,
+   "confidence": -0.818
+  },
+  {
+   "id": "story:dark-wizard:w:carry",
+   "word": "carry",
+   "heard": "Terry",
+   "match": false,
+   "confidence": -0.985
+  },
+  {
+   "id": "story:dark-wizard:w:hits",
+   "word": "hits",
+   "heard": "It hits.",
+   "match": true,
+   "confidence": -0.87
+  },
+  {
+   "id": "story:dark-wizard:w:worse",
+   "word": "worse",
+   "heard": "Worse.",
+   "match": true,
+   "confidence": -0.334
+  },
+  {
+   "id": "story:dark-wizard:w:taught",
+   "word": "taught",
+   "heard": "Tarte.",
+   "match": false,
+   "confidence": -0.9
+  },
+  {
+   "id": "story:dark-wizard:w:cockatoo's",
+   "word": "cockatoo's",
+   "heard": "Cockatoos",
+   "match": true,
+   "confidence": -0.417
+  },
+  {
+   "id": "story:dark-wizard:w:sang",
+   "word": "sang",
+   "heard": "Sang.",
+   "match": true,
+   "confidence": -1.106
+  },
+  {
+   "id": "story:dark-wizard:w:wrong",
+   "word": "wrong",
+   "heard": "Wrong.",
+   "match": true,
+   "confidence": -0.216
+  },
+  {
+   "id": "story:dark-wizard:w:off",
+   "word": "off",
+   "heard": "Nice.",
+   "match": false,
+   "confidence": -1.0
+  }
+ ]
+}

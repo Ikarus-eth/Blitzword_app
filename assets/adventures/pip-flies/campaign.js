@@ -89,39 +89,39 @@
    "questions": [
     {
      "id": "fly-song-q1",
-     "prompt": "Why is Pip awake at night?",
+     "prompt": "Why can’t Artus and Pip go and help Oren?",
      "options": [
       {
        "id": "0",
-       "label": "He can hear a song in the wind"
+       "label": "Oren is on the other side of the sea, and they can’t walk over it"
       },
       {
        "id": "1",
-       "label": "He is hungry"
+       "label": "Oren told them to stay at home"
       },
       {
        "id": "2",
-       "label": "An owl woke him up"
+       "label": "It is too dark to go out"
       }
      ],
      "answer": "0",
-     "page": 2
+     "page": 1
     },
     {
      "id": "fly-song-q2",
-     "prompt": "What does Artus hear when he listens?",
+     "prompt": "Why does Artus not hear the song?",
      "options": [
       {
        "id": "0",
-       "label": "The trees and an owl"
+       "label": "Only Pip can hear the song in the wind"
       },
       {
        "id": "1",
-       "label": "An old song"
+       "label": "The owl is too noisy"
       },
       {
        "id": "2",
-       "label": "A dragon"
+       "label": "Pip sings too quietly"
       }
      ],
      "answer": "0",
@@ -129,19 +129,19 @@
     },
     {
      "id": "fly-song-q3",
-     "prompt": "Why does Pip think the big dragon came for him?",
+     "prompt": "Why is Pip quiet for a long time when he holds the scale?",
      "options": [
       {
        "id": "0",
-       "label": "Her scale is the same red as his egg"
+       "label": "The scale is the same red as his egg"
       },
       {
        "id": "1",
-       "label": "She flew around the house"
+       "label": "The scale is very hot"
       },
       {
        "id": "2",
-       "label": "She said his name"
+       "label": "The scale hit his head"
       }
      ],
      "answer": "0",
@@ -149,23 +149,23 @@
     },
     {
      "id": "fly-song-q4",
-     "prompt": "What does Pip do when he tries to fly?",
+     "prompt": "Why does Pip say he has to fly too?",
      "options": [
       {
        "id": "0",
-       "label": "He lands in the leaves"
+       "label": "Then they can follow the red dragon and get over the sea"
       },
       {
        "id": "1",
-       "label": "He flies over the moon"
+       "label": "Then he can give the scale back"
       },
       {
        "id": "2",
-       "label": "He falls in the river"
+       "label": "Then he can catch the owl"
       }
      ],
      "answer": "0",
-     "page": 5
+     "page": 4
     }
    ],
    "words": 413
@@ -270,59 +270,59 @@
    "questions": [
     {
      "id": "fly-road-q1",
-     "prompt": "How does Artus stay warm on the way to the mountain?",
+     "prompt": "Why does Pip carry Artus up the mountain?",
      "options": [
       {
        "id": "0",
-       "label": "Pip keeps him warm with his fire"
+       "label": "Artus is too tired to walk"
       },
       {
        "id": "1",
-       "label": "He sleeps in a house"
+       "label": "Artus is afraid of the snow"
       },
       {
        "id": "2",
-       "label": "He has a big hat"
-      }
-     ],
-     "answer": "0",
-     "page": 1
-    },
-    {
-     "id": "fly-road-q2",
-     "prompt": "How does Pip carry Artus up the mountain?",
-     "options": [
-      {
-       "id": "0",
-       "label": "On his back, holding on to the rocks"
-      },
-      {
-       "id": "1",
-       "label": "In his mouth"
-      },
-      {
-       "id": "2",
-       "label": "Over the clouds with his wings"
+       "label": "The path is too thin for two"
       }
      ],
      "answer": "0",
      "page": 2
     },
     {
-     "id": "fly-road-q3",
-     "prompt": "What happens just after they go over the ice bridge?",
+     "id": "fly-road-q2",
+     "prompt": "Why does Artus say, “One step at a time”?",
      "options": [
       {
        "id": "0",
-       "label": "The bridge breaks and falls"
+       "label": "The ice bridge is thin, and it makes a cracking sound"
       },
       {
        "id": "1",
-       "label": "Pip flies back"
+       "label": "Pip is walking too slowly"
       },
       {
        "id": "2",
-       "label": "They see a dragon on the bridge"
+       "label": "He wants to count the steps"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "fly-road-q3",
+     "prompt": "Why do they have to go up after the bridge?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The bridge broke, so they can’t go back"
+      },
+      {
+       "id": "1",
+       "label": "Pip can see the red dragon at the top"
+      },
+      {
+       "id": "2",
+       "label": "Artus wants to see the clouds"
       }
      ],
      "answer": "0",
@@ -334,11 +334,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Artus reads the words, and they trust each other"
+       "label": "Artus reads the words, and he and Pip trust each other"
       },
       {
        "id": "1",
-       "label": "Pip breaks it with his fire"
+       "label": "Pip reads the broken letters"
       },
       {
        "id": "2",
@@ -446,55 +446,15 @@
    "questions": [
     {
      "id": "fly-queen-q1",
-     "prompt": "Why is it so quiet when Pip comes in?",
+     "prompt": "How did Pip’s egg end up under an old tree?",
      "options": [
       {
        "id": "0",
-       "label": "All the dragons stop and look at him"
+       "label": "A storm took it from Rubi’s nest long ago"
       },
       {
        "id": "1",
-       "label": "All the dragons are in bed"
-      },
-      {
-       "id": "2",
-       "label": "The dragons fly away"
-      }
-     ],
-     "answer": "0",
-     "page": 1
-    },
-    {
-     "id": "fly-queen-q2",
-     "prompt": "Who is Rubi?",
-     "options": [
-      {
-       "id": "0",
-       "label": "The queen of the sky dragons and Pip’s mother"
-      },
-      {
-       "id": "1",
-       "label": "A stone dragon on the gate"
-      },
-      {
-       "id": "2",
-       "label": "A little gold dragon"
-      }
-     ],
-     "answer": "0",
-     "page": 2
-    },
-    {
-     "id": "fly-queen-q3",
-     "prompt": "How did Pip’s egg get to the forest?",
-     "options": [
-      {
-       "id": "0",
-       "label": "A storm took it from Rubi’s nest"
-      },
-      {
-       "id": "1",
-       "label": "Rubi put it under the tree"
+       "label": "Rubi hid it there"
       },
       {
        "id": "2",
@@ -505,20 +465,60 @@
      "page": 3
     },
     {
-     "id": "fly-queen-q4",
-     "prompt": "Why does Pip not stay with the dragons?",
+     "id": "fly-queen-q2",
+     "prompt": "Where did Pip hear the old song before?",
      "options": [
       {
        "id": "0",
-       "label": "He wants to be with Artus"
+       "label": "In his egg, before he came out"
       },
       {
        "id": "1",
-       "label": "He does not like the sky"
+       "label": "In the wind on the hill"
       },
       {
        "id": "2",
-       "label": "Rubi tells him to go"
+       "label": "At Grandma’s house"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "fly-queen-q3",
+     "prompt": "Why is it hard for Pip to answer Rubi?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His family is here, but Artus and Oren need him"
+      },
+      {
+       "id": "1",
+       "label": "He does not like the sky dragons"
+      },
+      {
+       "id": "2",
+       "label": "Rubi is angry with him"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "fly-queen-q4",
+     "prompt": "Why does Rubi say Pip must learn to fly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A dragon who can fly is never far from home"
+      },
+      {
+       "id": "1",
+       "label": "Every young dragon has to fly away"
+      },
+      {
+       "id": "2",
+       "label": "So he can fight Flint"
       }
      ],
      "answer": "0",
@@ -628,19 +628,19 @@
    "questions": [
     {
      "id": "fly-test-q1",
-     "prompt": "How does Artus help Pip when Pip can’t sleep?",
+     "prompt": "How does Artus help Pip when Pip is afraid?",
      "options": [
       {
        "id": "0",
-       "label": "He tells him to do it one piece at a time, like a long word"
+       "label": "He says flying is like reading a long word: one piece at a time"
       },
       {
        "id": "1",
-       "label": "He gives him some cake"
+       "label": "He sings him the old song"
       },
       {
        "id": "2",
-       "label": "He sings him the old song"
+       "label": "He says Rubi will catch them"
       }
      ],
      "answer": "0",
@@ -648,19 +648,19 @@
     },
     {
      "id": "fly-test-q2",
-     "prompt": "What does Rubi say is not enough?",
+     "prompt": "What does Rubi tell Artus to do?",
      "options": [
       {
        "id": "0",
-       "label": "Strong wings"
+       "label": "Hold on and trust Pip, even when they fall"
       },
       {
        "id": "1",
-       "label": "A big jump"
+       "label": "Close his eyes"
       },
       {
        "id": "2",
-       "label": "A warm fire"
+       "label": "Help Pip move his wings"
       }
      ],
      "answer": "0",
@@ -672,15 +672,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Pip is fighting the wind"
+       "label": "Pip fights the wind, and the wind is stronger"
       },
       {
        "id": "1",
-       "label": "Artus does not hold on"
+       "label": "Artus closes his eyes"
       },
       {
        "id": "2",
-       "label": "Flint makes them fall"
+       "label": "Flint pushes them"
       }
      ],
      "answer": "0",
@@ -688,19 +688,19 @@
     },
     {
      "id": "fly-test-q4",
-     "prompt": "What does Pip do the second time?",
+     "prompt": "What does Pip do differently the second time?",
      "options": [
       {
        "id": "0",
-       "label": "He listens to the wind and waits"
+       "label": "He waits and listens to the wind before he opens his wings"
       },
       {
        "id": "1",
-       "label": "He moves his wings very fast"
+       "label": "He moves his wings faster"
       },
       {
        "id": "2",
-       "label": "He jumps from a higher rock"
+       "label": "Rubi carries him"
       }
      ],
      "answer": "0",
@@ -810,19 +810,19 @@
    "questions": [
     {
      "id": "fly-wings-q1",
-     "prompt": "What can Artus and Pip see from up in the sky?",
+     "prompt": "What can they see from the sky?",
      "options": [
       {
        "id": "0",
-       "label": "All the places where they went before"
+       "label": "The places of their old adventures, and the school across the sea"
       },
       {
        "id": "1",
-       "label": "Only the clouds"
+       "label": "Only clouds"
       },
       {
        "id": "2",
-       "label": "The inside of the tower"
+       "label": "Rubi’s nest"
       }
      ],
      "answer": "0",
@@ -830,19 +830,19 @@
     },
     {
      "id": "fly-wings-q2",
-     "prompt": "Why do the dragons make a ring of fire?",
+     "prompt": "What does the ring of fire mean?",
      "options": [
       {
        "id": "0",
-       "label": "To say that Pip is one of them"
+       "label": "The dragons say that Pip is one of them"
       },
       {
        "id": "1",
-       "label": "To make the sky warm"
+       "label": "The dragons are angry"
       },
       {
        "id": "2",
-       "label": "To stop Flint"
+       "label": "A storm is coming"
       }
      ],
      "answer": "0",
@@ -850,19 +850,19 @@
     },
     {
      "id": "fly-wings-q3",
-     "prompt": "How is Pip different after he flies?",
+     "prompt": "Why are the edges of Pip’s wings gold now?",
      "options": [
       {
        "id": "0",
-       "label": "The edges of his wings are gold"
+       "label": "Only sky dragons have gold wings"
       },
       {
        "id": "1",
-       "label": "He is very small"
+       "label": "The sun made them gold"
       },
       {
        "id": "2",
-       "label": "He has a new name"
+       "label": "Rubi gave him gold"
       }
      ],
      "answer": "0",
@@ -870,19 +870,19 @@
     },
     {
      "id": "fly-wings-q4",
-     "prompt": "Why does Rubi say two homes are better than one?",
+     "prompt": "What does Rubi mean by “two homes”?",
      "options": [
       {
        "id": "0",
-       "label": "Pip can fly to both of them now"
+       "label": "Pip can live with Artus and still come back to the dragons"
       },
       {
        "id": "1",
-       "label": "Her nest is too small"
+       "label": "Pip has two houses at Grandma’s"
       },
       {
        "id": "2",
-       "label": "Artus wants a new house"
+       "label": "Pip must choose one home"
       }
      ],
      "answer": "0",
