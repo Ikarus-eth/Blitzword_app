@@ -1,0 +1,326 @@
+{
+ "version": "pip-flies-questions-20261204-r1",
+ "campaign": "pip-flies",
+ "voice": "af_heart",
+ "output": "assets/adventures/pip-flies/voice-questions",
+ "say": {},
+ "slow": [],
+ "items": [
+  {
+   "id": "q:fly-song-q1",
+   "text": "Why can’t Artus and Pip go and help Oren?"
+  },
+  {
+   "id": "w:oren",
+   "text": "Oren"
+  },
+  {
+   "id": "w:told",
+   "text": "told"
+  },
+  {
+   "id": "m:told",
+   "text": "Told means said to someone."
+  },
+  {
+   "id": "q:fly-song-q2",
+   "text": "Why does Artus not hear the song?"
+  },
+  {
+   "id": "w:noisy",
+   "text": "noisy"
+  },
+  {
+   "id": "m:noisy",
+   "text": "Noisy means very loud."
+  },
+  {
+   "id": "q:fly-song-q3",
+   "text": "Why is Pip quiet for a long time when he holds the scale?"
+  },
+  {
+   "id": "w:hot",
+   "text": "hot"
+  },
+  {
+   "id": "m:hot",
+   "text": "Hot means very warm. The sun is hot."
+  },
+  {
+   "id": "w:hit",
+   "text": "hit"
+  },
+  {
+   "id": "m:hit",
+   "text": "To hit is to bump into something hard. Ouch!"
+  },
+  {
+   "id": "q:fly-song-q4",
+   "text": "Why does Pip say he has to fly too?"
+  },
+  {
+   "id": "w:follow",
+   "text": "follow"
+  },
+  {
+   "id": "m:follow",
+   "text": "To follow means to go after someone or something."
+  },
+  {
+   "id": "w:give",
+   "text": "give"
+  },
+  {
+   "id": "m:give",
+   "text": "To give is to let someone have something."
+  },
+  {
+   "id": "w:catch",
+   "text": "catch"
+  },
+  {
+   "id": "q:fly-road-q1",
+   "text": "Why does Pip carry Artus up the mountain?"
+  },
+  {
+   "id": "w:afraid",
+   "text": "afraid"
+  },
+  {
+   "id": "m:afraid",
+   "text": "Afraid means you feel scared."
+  },
+  {
+   "id": "q:fly-road-q2",
+   "text": "Why does Artus say, “One step at a time”?"
+  },
+  {
+   "id": "w:cracking",
+   "text": "cracking"
+  },
+  {
+   "id": "w:walking",
+   "text": "walking"
+  },
+  {
+   "id": "m:walking",
+   "text": "Walking means going on your feet."
+  },
+  {
+   "id": "w:wants",
+   "text": "wants"
+  },
+  {
+   "id": "m:wants",
+   "text": "Wants means want."
+  },
+  {
+   "id": "w:count",
+   "text": "count"
+  },
+  {
+   "id": "w:steps",
+   "text": "steps"
+  },
+  {
+   "id": "m:steps",
+   "text": "Steps are moves of your feet when you walk, or the parts of stairs."
+  },
+  {
+   "id": "q:fly-road-q3",
+   "text": "Why do they have to go up after the bridge?"
+  },
+  {
+   "id": "q:fly-queen-q1",
+   "text": "How did Pip’s egg end up under an old tree?"
+  },
+  {
+   "id": "w:end",
+   "text": "end"
+  },
+  {
+   "id": "m:end",
+   "text": "The end is the last part of something."
+  },
+  {
+   "id": "w:hid",
+   "text": "hid"
+  },
+  {
+   "id": "q:fly-queen-q2",
+   "text": "Where did Pip hear the old song before?"
+  },
+  {
+   "id": "w:grandma's",
+   "text": "grandma's"
+  },
+  {
+   "id": "m:grandma",
+   "text": "Your mum’s mum or your dad’s mum. Here she is Jet’s grandma."
+  },
+  {
+   "id": "q:fly-queen-q3",
+   "text": "Why is it hard for Pip to answer Rubi?"
+  },
+  {
+   "id": "w:answer",
+   "text": "answer"
+  },
+  {
+   "id": "m:answer",
+   "text": "An answer is what you say back when somebody asks you something."
+  },
+  {
+   "id": "w:need",
+   "text": "need"
+  },
+  {
+   "id": "m:need",
+   "text": "To need something is to have to have it."
+  },
+  {
+   "id": "w:angry",
+   "text": "angry"
+  },
+  {
+   "id": "m:angry",
+   "text": "Angry means very cross. You feel hot and you want to shout."
+  },
+  {
+   "id": "q:fly-queen-q4",
+   "text": "Why does Rubi say Pip must learn to fly?"
+  },
+  {
+   "id": "q:fly-test-q1",
+   "text": "How does Artus help Pip when Pip is afraid?"
+  },
+  {
+   "id": "w:reading",
+   "text": "reading"
+  },
+  {
+   "id": "q:fly-test-q2",
+   "text": "What does Rubi tell Artus to do?"
+  },
+  {
+   "id": "w:tell",
+   "text": "tell"
+  },
+  {
+   "id": "m:tell",
+   "text": "To tell is to say something to someone."
+  },
+  {
+   "id": "w:fights",
+   "text": "fights"
+  },
+  {
+   "id": "w:pushes",
+   "text": "pushes"
+  },
+  {
+   "id": "q:fly-test-q4",
+   "text": "What does Pip do differently the second time?"
+  },
+  {
+   "id": "w:differently",
+   "text": "differently"
+  },
+  {
+   "id": "w:waits",
+   "text": "waits"
+  },
+  {
+   "id": "m:waits",
+   "text": "To wait is to stay until something comes."
+  },
+  {
+   "id": "q:fly-wings-q1",
+   "text": "What can they see from the sky?"
+  },
+  {
+   "id": "w:places",
+   "text": "places"
+  },
+  {
+   "id": "m:places",
+   "text": "Places are where things are, or where you can go."
+  },
+  {
+   "id": "w:adventures",
+   "text": "adventures"
+  },
+  {
+   "id": "w:across",
+   "text": "across"
+  },
+  {
+   "id": "m:across",
+   "text": "Across means from one side to the other. Walk across the road."
+  },
+  {
+   "id": "q:fly-wings-q2",
+   "text": "What does the ring of fire mean?"
+  },
+  {
+   "id": "w:mean",
+   "text": "mean"
+  },
+  {
+   "id": "w:coming",
+   "text": "coming"
+  },
+  {
+   "id": "m:coming",
+   "text": "Coming means getting near, on the way here."
+  },
+  {
+   "id": "q:fly-wings-q3",
+   "text": "Why are the edges of Pip’s wings gold now?"
+  },
+  {
+   "id": "w:made",
+   "text": "made"
+  },
+  {
+   "id": "m:made",
+   "text": "Made means make, but in the past."
+  },
+  {
+   "id": "w:gave",
+   "text": "gave"
+  },
+  {
+   "id": "m:gave",
+   "text": "Gave means give, but in the past. She gave them a map."
+  },
+  {
+   "id": "q:fly-wings-q4",
+   "text": "What does Rubi mean by “two homes”?"
+  },
+  {
+   "id": "w:live",
+   "text": "live"
+  },
+  {
+   "id": "w:still",
+   "text": "still"
+  },
+  {
+   "id": "m:still",
+   "text": "Here, still means the path keeps going for a long way."
+  },
+  {
+   "id": "w:houses",
+   "text": "houses"
+  },
+  {
+   "id": "m:houses",
+   "text": "Houses are buildings where people live."
+  },
+  {
+   "id": "w:choose",
+   "text": "choose"
+  }
+ ]
+}

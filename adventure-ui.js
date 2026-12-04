@@ -259,7 +259,7 @@
       if(entry&&!STORY_FUNCTION_WORDS.has(key)){tools.append(button(isNew?'Hear what it means':'What does it mean?','secondaryButton',()=>{if(!ctx.active())return;Core.noteStoryTap(ctx.state(),word,'meaning',Date.now());ctx.save();meaning.hidden=false;meaning.textContent=ctx.dragonText(entry[0]);sayStory(entry[0],'m:'+key);}));
         if(isNew){meaning.hidden=false;meaning.textContent=ctx.dragonText(entry[0]);}}
       content.append(tools,meaning);
-      window.BlitzFeedback.show({kind:'success',title:isNew?'New word: '+spoken:spoken,message:isNew?'This is a new word in this story. Say it, then read what it means.':'Tap a button to hear it again or find out what it means.',content,actions:[{label:'Back to the story'}],onClose:()=>{stamp=performance.now();}});
+      window.BlitzFeedback.show({kind:'success',title:isNew?'New word: '+spoken:spoken,message:isNew?'This is a new word in this story. Say it, then read what it means.':'Tap a button to hear it again or find out what it means.',content,actions:[{label:A.story(s)?.stage==='quiz'?'Back to the question':'Back to the story'}],onClose:()=>{stamp=performance.now();}});
     }
     // Harder words a story deliberately stretches with (21 November 2026): a dotted underline invites a tap
     // instead of a guess. Words taught in this quest's fights stay unmarked so he reads them by himself.
@@ -322,7 +322,7 @@
         const choices=el('div','storyAnswers');choices.setAttribute('role','group');choices.setAttribute('aria-label',q.prompt);
         // Every word in an answer can be tapped to hear it (4 December 2026); the round button or the empty part of the row chooses it.
         r.orders[r.index].forEach(id=>{const o=q.options.find(x=>x.id===id),label=ctx.dragonText(o.label),picked=r.selection===id,pick=()=>{if(!b.isConnected||!ctx.active())return;act(()=>A.chooseStory(s,id,q.id));};
-          const row=el('div','storyAnswer'+(picked?' selected':'')),b=button(picked?'●':'○','storyChoose',pick);b.dataset.storyChoice=id;b.setAttribute('aria-pressed',String(picked));b.setAttribute('aria-label','Choose this answer: '+label);
+          const row=el('div','storyAnswer'+(picked?' selected':'')),b=button(picked?'✓':'','storyChoose',pick);b.dataset.storyChoice=id;b.setAttribute('aria-pressed',String(picked));b.setAttribute('aria-label','Choose this answer: '+label);
           const words=tappableText(label,'storyAnswerText');row.append(b,words);row.addEventListener('click',event=>{if(event.target===row||event.target===words)pick();});choices.append(row);});panel.append(choices);
         panel.append(el('p','storyTip','Tap a word to hear it. Tap the round button to choose your answer.'));
         const actions=el('div','storyNav'),submit=button('Check my answer','greenButton',()=>{if(!submit.isConnected||!ctx.active())return;let result;act(()=>{result=Core.checkStory(s,Date.now(),q.id);});if(ctx.active())storyFeedback(result,q);});submit.disabled=!r.selection||r.wrong;
