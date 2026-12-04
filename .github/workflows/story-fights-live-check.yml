@@ -1,0 +1,33 @@
+name: Verify live story quests without fights
+on:
+  push:
+    branches: [claude/story-fights-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 5b44d626039e4541cb92607c24074b0fbe61bbc9
+      - name: Compare live files with merge 5b44d62
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/adventure-ui.js?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe adventure-ui.js; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          files="index.html content.js missions.js adventure-core.js game-core.js adventure-ui.js app.js adventures.css styles.css storage.js \
+            assets/adventures/dark-wizard/campaign.js assets/adventures/pip-flies/campaign.js \
+            assets/adventures/dark-wizard/voice-questions/manifest.js assets/adventures/pip-flies/voice-questions/manifest.js"
+          for f in $(ls assets/adventures/dark-wizard/voice-questions/*.mp3 | head -5) $(ls assets/adventures/pip-flies/voice-questions/*.mp3 | head -5); do files="$files $f"; done
+          for f in $files; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="story-fights-20261204-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
