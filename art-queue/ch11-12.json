@@ -342,9 +342,16 @@
         "Rubi"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0c51adc27b44ff5e51280a53791c8a0ec85a004883b4b6374f68bf086abb1de8",
+      "generatedAt": "2026-12-05T16:40:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-storm-b",
