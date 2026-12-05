@@ -28,9 +28,16 @@
         "little Jet (small)"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "fc7323d5936d2c9fad85f884b441fc1de5fc5e55ea0a4f2e9ce781d08acdb2c5",
+      "generatedAt": "2026-12-05T16:13:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "vorn",
