@@ -251,9 +251,16 @@
         "Rubi"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "cd30d26364b9ac6b37a0c782fbfe40070fe715355c2f17090a798d12152cdaf7",
+      "generatedAt": "2026-12-05T16:31:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-sky-b",
