@@ -112,8 +112,9 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   ending: 'You read the whole story by yourself! Jet is ready to grow up.' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
-// chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures).
-const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10];
+// chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures;
+// chapters 11 and 12, written 5 December 2026, live the same day with their 28 Codex pictures from the art queue).
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12];
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
   if (!m) throw new Error('No meta for ' + q.id);

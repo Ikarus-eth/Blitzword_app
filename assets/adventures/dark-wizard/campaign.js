@@ -5761,6 +5761,3896 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "jg-small",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Too Small to Fly",
+  "place": "The River",
+  "families": [
+   "willow-kingfisher",
+   "lily-otter"
+  ],
+  "goal": "Help Jet fly.",
+  "item": "A wet little dragon",
+  "symbol": "water",
+  "intro": "Jet wants to fly like Pip. Read part 1 of chapter 11.",
+  "ending": "You read part 1! Jet will grow, little by little.",
+  "requires": [],
+  "area": "dark-ch22",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Too Small to Fly",
+   "pages": [
+    [
+     "It was summer. In summer the sun is hot, the days are long, and the nights are short.",
+     "Every morning Artus and Pip got up early, before the sun was high. Early in the morning the air was still cool, and that was the best time to fly."
+    ],
+    [
+     "That morning Pip opened his big gold wings, and Artus climbed up on his back.",
+     "“Wait for me!” shouted Jet. He ran across the grass as quickly as his little legs could go.",
+     "Jet was Pip’s little cousin. He was only as tall as the middle of Artus. His green wings were short. They were not half as big as Pip’s.",
+     "“One day you will catch up with us,” Artus often said. But that day was not today."
+    ],
+    [
+     "Pip flew up, and Jet jumped after him.",
+     "Jet made his short wings go up and down, very quickly. He went up a little, and a little more. He was flying! Then he looked down at the river.",
+     "“Pip!” he shouted. “Look at me! Look how high I am!”",
+     "But Jet was not high at all. He was very low, just over the water."
+    ],
+    [
+     "“Jet, go up!” shouted Artus. “You are too low!”",
+     "Jet made his wings go even more quickly, but they were too small to catch the wind. The wind went by them, and Jet went down, down, down.",
+     "SPLASH! He came down in the river, right on his face."
+    ],
+    [
+     "Artus laughed, but it was a kind laugh. Pip came down, caught Jet in his big claws and put him on the grass.",
+     "Jet was wet from his horns to his tail. Water came out of his ears.",
+     "“It’s not fair,” he said. “Pip can fly over the sea. I can’t even fly over a river. When will I grow?”"
+    ]
+   ],
+   "stretch": [
+    "caught",
+    "claws",
+    "cool",
+    "fair",
+    "horns",
+    "often",
+    "splash"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-small-a.webp",
+    "assets/adventures/dark-wizard/jg-small-a.webp",
+    "assets/adventures/dark-wizard/jg-small-a.webp",
+    "assets/adventures/dark-wizard/jg-small-a.webp",
+    "assets/adventures/dark-wizard/jg-small-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-small-m1",
+     "prompt": "Why was early morning the best time to fly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The air was still cool"
+      },
+      {
+       "id": "1",
+       "label": "The sun was very high"
+      },
+      {
+       "id": "2",
+       "label": "The nights were short"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "jg-small-m2",
+     "prompt": "Jet was “very low”. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was just over the water"
+      },
+      {
+       "id": "1",
+       "label": "He was over the clouds"
+      },
+      {
+       "id": "2",
+       "label": "He was very sad"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "low"
+    },
+    {
+     "id": "jg-small-m3",
+     "prompt": "Why did Jet fall into the river?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His wings were too small to catch the wind"
+      },
+      {
+       "id": "1",
+       "label": "Pip pushed him"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to swim"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Dragons in the Stars",
+   "targets": [
+    "summer",
+    "early",
+    "grow",
+    "short",
+    "catch",
+    "low",
+    "wake",
+    "year"
+   ],
+   "pages": [
+    [
+     "That night Jet couldn’t sleep. He went up to the roof of Grandma’s house. Grandma was there already, looking at the stars.",
+     "“Can’t sleep?” said Grandma. “Come and lie next to me.”",
+     "So Jet lay down next to her on the roof, and they looked at the sky together."
+    ],
+    [
+     "“Grandma,” said Jet, “Pip is so big. When did he grow so big?”",
+     "“Little by little,” said Grandma. “A year ago, he was not much bigger than you. A year is a long time. It is a summer, then an autumn, then a winter, then a spring.”",
+     "“A year is too long,” said Jet. “I want to be big now.”"
+    ],
+    [
+     "Grandma smiled. “Look up there,” she said. “Do you see those stars? They make a picture of a dragon with big wings.”",
+     "Jet looked. There were lots of stars, and some of them really did make pictures of dragons. Big old dragons, flying across the night."
+    ],
+    [
+     "“My grandma told me about them when I was little,” said Grandma. “They are the great dragons from long ago. Every one of them was small once. Every one of them fell into a river or two.”",
+     "“Really?” said Jet.",
+     "“Really,” said Grandma. “Nobody comes out of the egg big, Jet. You grow a little every day, and most of the time you don’t even see it.”"
+    ],
+    [
+     "Jet looked at the star dragons for a long time.",
+     "“Do they see us?” he asked.",
+     "“I think they do,” said Grandma. “And I think they like what they see.”",
+     "Jet put his head on Grandma’s soft side. His eyes began to close."
+    ],
+    [
+     "“Grandma,” he said in a very small voice, “will you wake me up early tomorrow? I want to try to fly again.”",
+     "“I will wake you up early,” said Grandma.",
+     "But Jet didn’t hear her. He was already sleeping. And above the roof, the old dragons in the stars looked down on him until the morning."
+    ]
+   ],
+   "stretch": [
+    "autumn",
+    "lay",
+    "spring",
+    "try",
+    "winter"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-small-b.webp",
+    "assets/adventures/dark-wizard/jg-small-b.webp",
+    "assets/adventures/dark-wizard/jg-small-b.webp",
+    "assets/adventures/dark-wizard/jg-small-b.webp",
+    "assets/adventures/dark-wizard/jg-small-b.webp",
+    "assets/adventures/dark-wizard/jg-small-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-small-q1",
+     "prompt": "How long is a year, as Grandma tells it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A summer, an autumn, a winter and a spring"
+      },
+      {
+       "id": "1",
+       "label": "One long summer"
+      },
+      {
+       "id": "2",
+       "label": "From morning to night"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "year"
+    },
+    {
+     "id": "jg-small-q2",
+     "prompt": "What did Grandma say about the dragons in the stars?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Every one of them was small once"
+      },
+      {
+       "id": "1",
+       "label": "They never fell into a river"
+      },
+      {
+       "id": "2",
+       "label": "They were all big from the egg"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "jg-small-q3",
+     "prompt": "What does Grandma mean by “You grow a little every day”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "You get bigger so slowly that you don’t see it"
+      },
+      {
+       "id": "1",
+       "label": "You get big in one night"
+      },
+      {
+       "id": "2",
+       "label": "Only old dragons grow"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "jg-small-q4",
+     "prompt": "Why did Jet want to wake up early?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He wanted to try to fly again"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to see the stars"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to eat breakfast"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-lake",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Corn on Gus’s Farm",
+  "place": "The Lake",
+  "families": [
+   "brook-turtle",
+   "dam-beaver"
+  ],
+  "goal": "Have a hot summer day.",
+  "item": "The best corn in the world",
+  "symbol": "leaf",
+  "intro": "It is a hot summer day. Read part 2.",
+  "ending": "You read part 2! Jet can swim.",
+  "requires": [
+   "jg-small"
+  ],
+  "area": "dark-ch23",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Hot Day at the Lake",
+   "pages": [
+    [
+     "The summer days were hot. Some days were so hot that even the birds stopped their songs.",
+     "“Let’s go to the lake,” said Artus one morning. “It’s too hot to do anything else.”",
+     "So they went to the lake: Artus, Pip, Jet, and Gus the giant."
+    ],
+    [
+     "Artus climbed up on a big rock by the water, and he jumped. SPLASH!",
+     "Pip jumped in after him and made a wave as big as a wall. Gus sat down in the lake like it was a bath. The water only came up to his middle.",
+     "“Come on, Jet!” shouted Artus. “Come swimming with us! It’s fun!”"
+    ],
+    [
+     "But Jet did not move from the grass. “Dragons don’t go swimming,” he said. “Dragons fly.”",
+     "“Pip goes swimming,” said Artus.",
+     "“Well, I don’t,” said Jet. He didn’t want to tell them why. He didn’t know how to swim. After the river, he was a little scared of the water."
+    ],
+    [
+     "Gus looked at Jet with his big kind eyes. Then he put his hand out on the water, like a little boat.",
+     "“Get on,” he said. “I won’t let you go.”",
+     "Jet looked at the hand. Then he climbed on, very slowly.",
+     "Gus put his hand down into the water, slowly, slowly, until Jet was in the water too."
+    ],
+    [
+     "“Now move your legs,” said Gus. “Like you are running.”",
+     "Jet did what Gus said. His legs went round and round, and so did his tail. And then Gus took his hand away, and Jet didn’t go down. He was swimming!",
+     "“I can do it!” he shouted. “Artus, look! I’m swimming!”",
+     "They were in the lake all day. It was the most fun day of the summer. Jet didn’t want to come out at all."
+    ]
+   ],
+   "stretch": [
+    "bath",
+    "running",
+    "splash"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-lake-a.webp",
+    "assets/adventures/dark-wizard/jg-lake-a.webp",
+    "assets/adventures/dark-wizard/jg-lake-a.webp",
+    "assets/adventures/dark-wizard/jg-lake-a.webp",
+    "assets/adventures/dark-wizard/jg-lake-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-lake-m1",
+     "prompt": "Why did Jet say “Dragons don’t go swimming”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He didn’t know how to swim and was scared"
+      },
+      {
+       "id": "1",
+       "label": "Dragons can’t go in water"
+      },
+      {
+       "id": "2",
+       "label": "Grandma told him not to"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-lake-m2",
+     "prompt": "How did Gus help Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He put Jet in the water on his hand"
+      },
+      {
+       "id": "1",
+       "label": "He threw Jet into the lake"
+      },
+      {
+       "id": "2",
+       "label": "He gave Jet a boat"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "jg-lake-m3",
+     "prompt": "“It was the most fun day of the summer.” What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was a very happy day"
+      },
+      {
+       "id": "1",
+       "label": "It was a very hot day"
+      },
+      {
+       "id": "2",
+       "label": "It was a sad day"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "fun"
+    }
+   ]
+  },
+  "story": {
+   "title": "Corn on Gus’s Farm",
+   "targets": [
+    "swimming",
+    "towel",
+    "fun",
+    "enjoy",
+    "cook",
+    "barn",
+    "cow",
+    "sheep"
+   ],
+   "pages": [
+    [
+     "In the evening they walked to Gus’s farm. Artus made himself dry with a big towel. A towel is soft, and you use it to make your body dry after a bath or a swim.",
+     "Jet didn’t need a towel. He just made his body very warm, and the water went away like smoke.",
+     "“That’s not fair,” laughed Artus."
+    ],
+    [
+     "Gus’s farm was giant, like Gus. The corn was over Artus’s head, and the barn was as big as a castle. A barn is a big farm house for animals and their food.",
+     "In the barn, there were cows and sheep. A cow gives us milk. A sheep has soft white hair, and we make warm things from it."
+    ],
+    [
+     "Gus had a cow called Daisy. She was so big that Artus could walk under her.",
+     "She looked at Jet, and Jet looked at her. Then Daisy said “MOO!” right in his face. Jet jumped back and hid behind Pip.",
+     "All the sheep laughed at him."
+    ],
+    [
+     "“Who is hungry?” asked Gus. He came out of the barn with a big basket of corn.",
+     "“I can cook it!” said Jet. “Let me cook it!”",
+     "Jet had never made food before. His fire was still very small. But Gus gave him a long stick with a piece of corn on it."
+    ],
+    [
+     "Jet made a little flame. He held the corn in it and turned it, slowly, slowly. The corn went yellow, then gold, then a little black on one side.",
+     "“It’s ready!” said Jet. He gave the first piece to Artus.",
+     "Artus ate a big piece. “Jet,” he said, “this is the best corn in the world. You cook better than Grandma!”",
+     "Jet’s face went very red."
+    ],
+    [
+     "So Jet made corn for everybody: for Artus, for Pip, for Gus, and even for Daisy the cow.",
+     "They sat on the grass by the barn and saw the sun go down. Nobody said much. They just ate their corn in the warm evening.",
+     "“I enjoy days like this,” said Gus. “Days when nothing bad comes.”",
+     "“I enjoy them too,” said Jet. He put his head on Artus’s legs. He was full, and he was very happy."
+    ]
+   ],
+   "stretch": [
+    "basket",
+    "bath",
+    "body",
+    "corn",
+    "fair",
+    "milk",
+    "moo"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-lake-b.webp",
+    "assets/adventures/dark-wizard/jg-lake-b.webp",
+    "assets/adventures/dark-wizard/jg-lake-b.webp",
+    "assets/adventures/dark-wizard/jg-lake-b.webp",
+    "assets/adventures/dark-wizard/jg-lake-b.webp",
+    "assets/adventures/dark-wizard/jg-lake-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-lake-q1",
+     "prompt": "What is a towel for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To make your body dry"
+      },
+      {
+       "id": "1",
+       "label": "To swim in the lake"
+      },
+      {
+       "id": "2",
+       "label": "To keep corn warm"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "towel"
+    },
+    {
+     "id": "jg-lake-q2",
+     "prompt": "Why didn’t Jet need a towel?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made his body warm, and the water went away"
+      },
+      {
+       "id": "1",
+       "label": "He did not go in the water"
+      },
+      {
+       "id": "2",
+       "label": "Gus made him dry"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "jg-lake-q3",
+     "prompt": "Why did Jet hide behind Pip?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Daisy the cow said MOO right in his face"
+      },
+      {
+       "id": "1",
+       "label": "The sheep wanted his corn"
+      },
+      {
+       "id": "2",
+       "label": "Gus was angry"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-lake-q4",
+     "prompt": "Why did Jet’s face go very red?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus said it was the best corn in the world"
+      },
+      {
+       "id": "1",
+       "label": "The fire was too hot"
+      },
+      {
+       "id": "2",
+       "label": "The corn went black"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-hat",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Oren’s Hat",
+  "place": "Oren’s Tower",
+  "families": [
+   "chestnut-squirrel",
+   "rowan-stag"
+  ],
+  "goal": "Learn to make fire.",
+  "item": "A hat with a hole",
+  "symbol": "book",
+  "intro": "Oren wants to help Jet with his fire. Read part 3.",
+  "ending": "You read part 3! A mistake is not the end.",
+  "requires": [
+   "jg-lake"
+  ],
+  "area": "dark-ch24",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Oren’s Hat",
+   "pages": [
+    [
+     "Then the summer was over, and autumn came. In autumn the days are not so long, and the leaves on the trees go red and gold.",
+     "There are four seasons in a year: spring, summer, autumn and winter. Jet thought autumn was the best season of all, because of the leaves."
+    ],
+    [
+     "One autumn day, Oren asked them to come to his tower.",
+     "“Jet,” said Oren, “Pip tells me that your fire is still very small. Would you like to learn how to make it bigger?”",
+     "“Yes!” said Jet. “Can I learn it today?”",
+     "“We will see,” said Oren. “It takes time to learn.”"
+    ],
+    [
+     "They sat on the floor of the tower, between the old books. Oren held up a candle.",
+     "“A dragon’s fire is not in his mouth,” said Oren. “It is deep inside him. Take in the air, slowly. Find the warm place inside you. Then let it out.”",
+     "Jet took in the air. He found a warm place deep inside him. It got hot, and then very hot."
+    ],
+    [
+     "But the old books were grey with dirt, and the dirt went up Jet’s nose.",
+     "His nose began to move. His eyes closed.",
+     "“Ah… ah… AH-CHOO!”",
+     "A big ball of fire came out of his nose. It flew across the room, right at Oren."
+    ],
+    [
+     "The top of Oren’s tall blue hat was on fire!",
+     "“Water! Throw water on it!” shouted Pip. Artus was first. He took a big cup of water and threw it at Oren. Pip put his wings over his eyes.",
+     "Oren stood there, wet, with a little smoke coming out of his hat.",
+     "Jet looked at the floor. “Sorry,” he whispered. “It was a mistake. I didn’t want to do it.”"
+    ]
+   ],
+   "stretch": [
+    "ah",
+    "choo",
+    "sorry",
+    "spring",
+    "threw",
+    "tower",
+    "winter"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-hat-a.webp",
+    "assets/adventures/dark-wizard/jg-hat-a.webp",
+    "assets/adventures/dark-wizard/jg-hat-a.webp",
+    "assets/adventures/dark-wizard/jg-hat-a.webp",
+    "assets/adventures/dark-wizard/jg-hat-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-hat-m1",
+     "prompt": "How many seasons are there in a year?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Four"
+      },
+      {
+       "id": "1",
+       "label": "Two"
+      },
+      {
+       "id": "2",
+       "label": "Twelve"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "season"
+    },
+    {
+     "id": "jg-hat-m2",
+     "prompt": "Where is a dragon’s fire, Oren says?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Deep inside him"
+      },
+      {
+       "id": "1",
+       "label": "In his mouth"
+      },
+      {
+       "id": "2",
+       "label": "In his tail"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-hat-m3",
+     "prompt": "Why did the fire come out of Jet’s nose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Dirt from the old books went up his nose"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to burn the hat"
+      },
+      {
+       "id": "2",
+       "label": "Oren asked him to do it"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Leaves in the Wind",
+   "targets": [
+    "autumn",
+    "learn",
+    "mistake",
+    "question",
+    "guess",
+    "throw",
+    "branch",
+    "season"
+   ],
+   "pages": [
+    [
+     "For a long moment, nobody said a word.",
+     "Then Oren began to laugh. He laughed so much that he had to sit down.",
+     "“That,” he said, “was the biggest fire I have seen from a dragon as young as you. Your fire is not small, Jet. You just made it come out of your nose!”"
+    ],
+    [
+     "“Are you angry?” asked Jet.",
+     "“Angry?” said Oren. “Why should I be angry? A mistake is how you learn. When I was young, I turned my teacher into a frog. Only for one afternoon.”",
+     "Jet laughed. “Is that true?”",
+     "“Guess,” said Oren, and his eyes were bright.",
+     "Jet tried to guess. He looked at Oren’s face, and he still didn’t know."
+    ],
+    [
+     "Jet asked a lot of questions that day. “Why is fire hot? Why is the sky blue? Where do the stars go in the day?”",
+     "Oren tried to answer every question. When he didn’t know, he said, “Good question. Let’s find out.” And they looked in his old books together."
+    ],
+    [
+     "When they came out of the tower, the wind was strong. The air was full of red and gold leaves.",
+     "“Catch me if you can!” shouted Jet. He ran into the wind, opened his short wings, and flew after the leaves.",
+     "He flew low, between the trees. He went under one branch, then over the next. A branch grows out of the side of a tree, and the leaves grow on it."
+    ],
+    [
+     "Artus climbed up on Pip, and they flew after him.",
+     "Artus held out his hand and caught a leaf. “Jet, catch!” he said, and he threw it into the wind. Jet caught it in his mouth.",
+     "“Again! Throw me another one!” said Jet. So Artus threw leaf after leaf, and Jet caught every one."
+    ],
+    [
+     "That evening Jet was very tired. He lay down by Grandma’s fire with a red leaf on his nose.",
+     "“Did you learn anything today?” asked Grandma.",
+     "Jet thought about it. “A mistake is not the end,” he said. “You can learn from it. And Oren looks very funny when he is wet.”"
+    ]
+   ],
+   "stretch": [
+    "afternoon",
+    "caught",
+    "frog",
+    "lay",
+    "threw",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-hat-b.webp",
+    "assets/adventures/dark-wizard/jg-hat-b.webp",
+    "assets/adventures/dark-wizard/jg-hat-b.webp",
+    "assets/adventures/dark-wizard/jg-hat-b.webp",
+    "assets/adventures/dark-wizard/jg-hat-b.webp",
+    "assets/adventures/dark-wizard/jg-hat-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-hat-q1",
+     "prompt": "Why did Oren laugh?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet’s fire was big, only in the wrong place"
+      },
+      {
+       "id": "1",
+       "label": "He liked his hat on fire"
+      },
+      {
+       "id": "2",
+       "label": "Artus fell over"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "jg-hat-q2",
+     "prompt": "What does Oren think about a mistake?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is how you learn"
+      },
+      {
+       "id": "1",
+       "label": "It is very bad"
+      },
+      {
+       "id": "2",
+       "label": "It makes him angry"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "jg-hat-q3",
+     "prompt": "Oren said “Guess.” What did he want Jet to do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Think of the answer by himself"
+      },
+      {
+       "id": "1",
+       "label": "Run away"
+      },
+      {
+       "id": "2",
+       "label": "Turn into a frog"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "guess"
+    },
+    {
+     "id": "jg-hat-q4",
+     "prompt": "What did Jet learn that day?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A mistake is not the end"
+      },
+      {
+       "id": "1",
+       "label": "Fire is not hot"
+      },
+      {
+       "id": "2",
+       "label": "Leaves are bad for dragons"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-snow",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Jet Flies Alone",
+  "place": "Grandma’s Hill",
+  "families": [
+   "snow-hare",
+   "snow-owl"
+  ],
+  "goal": "Help Grandma.",
+  "item": "A red drink for a cough",
+  "symbol": "lamp",
+  "intro": "Snow has fallen in the night. Read part 4.",
+  "ending": "You read part 4! Jet flew alone in the snow.",
+  "requires": [
+   "jg-hat"
+  ],
+  "area": "dark-ch25",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Snow Fight",
+   "pages": [
+    [
+     "After autumn came winter. In winter the weather gets cold, and in this land there was snow. The weather is what the sky does: sun, rain, wind or snow.",
+     "One morning Artus looked out of the window. Snow had fallen in the night. It still came down, and everything was white: the trees, the roof, the garden, the hill.",
+     "“Snow!” he shouted. “Pip, Jet, wake up! There’s snow!”"
+    ],
+    [
+     "They ran out into the cold. The snow was deep and soft. Jet had never seen snow before. He put his nose in it and jumped back.",
+     "“It’s so cold!” he said.",
+     "“It’s just snow,” said Artus. And then he threw a snowball at Pip, right on his nose."
+    ],
+    [
+     "“Oh, you want a fight?” said Pip. He took a big lot of snow with his tail and threw it at Artus. Artus fell into the snow and laughed.",
+     "Jet hid behind a tree. He made a small snowball, but every time he held it, it went soft and wet in his warm claws.",
+     "“Your claws are too warm,” said Artus. “Make them cool, like the snow.” So Jet put his claws in the snow, and they got cool, and then his snowballs were good."
+    ],
+    [
+     "Then the ground began to move. BOOM. BOOM. It was Gus, walking up the hill.",
+     "“I want to make a snowman,” he said. “A big one.”",
+     "Gus made three balls of snow, each one as big as a house, and put them on top of each other. It was the biggest snowman in the world."
+    ],
+    [
+     "Jet hid behind the giant snowman and threw snowballs at Artus and Pip. They couldn’t find him.",
+     "Grandma looked out from the door with a cup of hot chocolate.",
+     "“Come in soon,” she said. “The weather is getting cold.”",
+     "But then she began to cough. And she didn’t stop. It was a bad cough, and it went on and on."
+    ]
+   ],
+   "stretch": [
+    "boom",
+    "claws",
+    "cough",
+    "getting",
+    "snowball",
+    "snowballs",
+    "snowman",
+    "walking"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-snow-a.webp",
+    "assets/adventures/dark-wizard/jg-snow-a.webp",
+    "assets/adventures/dark-wizard/jg-snow-a.webp",
+    "assets/adventures/dark-wizard/jg-snow-a.webp",
+    "assets/adventures/dark-wizard/jg-snow-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-snow-m1",
+     "prompt": "What is the weather?",
+     "options": [
+      {
+       "id": "0",
+       "label": "What the sky does: sun, rain, wind or snow"
+      },
+      {
+       "id": "1",
+       "label": "A kind of snow"
+      },
+      {
+       "id": "2",
+       "label": "A dragon’s fire"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "weather"
+    },
+    {
+     "id": "jg-snow-m2",
+     "prompt": "Why did Jet’s snowballs go soft?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His claws were too warm"
+      },
+      {
+       "id": "1",
+       "label": "Pip took them"
+      },
+      {
+       "id": "2",
+       "label": "The snow was wet"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-snow-m3",
+     "prompt": "What was wrong with Grandma at the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She had a bad cough"
+      },
+      {
+       "id": "1",
+       "label": "She was angry"
+      },
+      {
+       "id": "2",
+       "label": "She fell in the snow"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Jet Flies Alone",
+   "targets": [
+    "winter",
+    "threw",
+    "weather",
+    "doctor",
+    "carrying",
+    "fallen",
+    "awake",
+    "cool"
+   ],
+   "pages": [
+    [
+     "That night Grandma was in bed. She was hot, then she was cold, and her cough was worse.",
+     "“We need a doctor,” said Artus. A doctor is someone who knows how to help you when you are ill.",
+     "“Oren knows a lot about that,” said Pip. “He has a red drink for a bad cough. I’ll fly to his tower and get it.”"
+    ],
+    [
+     "But when Pip went out, the weather was very, very bad. The snow came down so hard that you couldn’t see your own claws.",
+     "Pip went up and came down again. “The snow is too heavy on my big wings,” he said. “I can’t get through.”"
+    ],
+    [
+     "Jet looked out at the snow. Then he looked at Grandma in her bed, with her bad cough.",
+     "“My wings are small,” he said. “Not much snow can get on small wings. I can go.”",
+     "“No,” said Artus. “It’s too dark, and you are too small.”",
+     "But Jet was already out of the door."
+    ],
+    [
+     "It was a very, very hard night. The wind pushed him down, and the snow went in his eyes. His short wings began to hurt.",
+     "But he didn’t stop. He flew low, just over the trees, all the way to the tower. Oren was awake, reading by a candle. He was the only one awake in the whole land.",
+     "Oren gave Jet a small basket with the red drink in it. “Fly slowly,” he said."
+    ],
+    [
+     "Jet flew back carrying the basket in his mouth. Carrying a thing is to have it with you as you go. The basket was heavy, and the wind was strong, but Jet didn’t let it go.",
+     "When he came in at Grandma’s door, so much snow had fallen on him that he was white from his nose to his tail. Artus took the basket from his mouth and gave Grandma the red drink."
+    ],
+    [
+     "By the morning, Grandma’s cough was better. She sat up in bed and looked at Jet, who was sleeping by her feet.",
+     "“He flew all the way to the tower?” she said. “In that weather? Alone?”",
+     "“He did,” said Artus.",
+     "Grandma put her claw on Jet’s head, very slowly. Her eyes were wet. “Not so small after all,” she said."
+    ]
+   ],
+   "stretch": [
+    "basket",
+    "claw",
+    "claws",
+    "cough",
+    "reading",
+    "tower",
+    "whole"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-snow-b.webp",
+    "assets/adventures/dark-wizard/jg-snow-b.webp",
+    "assets/adventures/dark-wizard/jg-snow-b.webp",
+    "assets/adventures/dark-wizard/jg-snow-b.webp",
+    "assets/adventures/dark-wizard/jg-snow-b.webp",
+    "assets/adventures/dark-wizard/jg-snow-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-snow-q1",
+     "prompt": "Why couldn’t Pip fly to the tower?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The snow was too heavy on his big wings"
+      },
+      {
+       "id": "1",
+       "label": "He was too tired"
+      },
+      {
+       "id": "2",
+       "label": "Artus said no"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "jg-snow-q2",
+     "prompt": "Why did Jet think he could go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Not much snow can get on small wings"
+      },
+      {
+       "id": "1",
+       "label": "He was bigger than Pip"
+      },
+      {
+       "id": "2",
+       "label": "He knew a short way"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-snow-q3",
+     "prompt": "Jet came back carrying the basket. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had it with him all the way"
+      },
+      {
+       "id": "1",
+       "label": "He did not take it home"
+      },
+      {
+       "id": "2",
+       "label": "He ate it"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "carrying"
+    },
+    {
+     "id": "jg-snow-q4",
+     "prompt": "What did Grandma mean by “Not so small after all”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet did a big, brave thing"
+      },
+      {
+       "id": "1",
+       "label": "Jet grew very big that night"
+      },
+      {
+       "id": "2",
+       "label": "Jet ate too much"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-sky",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Eggs in the Nests",
+  "place": "Above the Clouds",
+  "families": [
+   "cloud-yak",
+   "gale-falcon"
+  ],
+  "goal": "Visit the sky dragons.",
+  "item": "One hundred eggs",
+  "symbol": "star",
+  "intro": "It is spring, and the sky dragons have their eggs. Read part 5.",
+  "ending": "You read part 5! What was in the grey cloud?",
+  "requires": [
+   "jg-snow"
+  ],
+  "area": "dark-ch26",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Race in the Clouds",
+   "pages": [
+    [
+     "Then winter was over. The snow went away, the first flowers came out, and it was spring.",
+     "In spring, the sky dragons have their eggs. So in spring Pip often flew up to see his mother Rubi, the queen of the sky dragons. Often is another word for many times.",
+     "This time, Artus and Jet came too."
+    ],
+    [
+     "Above the clouds, the sky was clear and blue. Not one cloud was over them, only under them, like a white sea.",
+     "Flint, the young blue dragon, was there. Flint was bigger than Jet but not as big as Pip.",
+     "“So you are Pip’s little cousin,” said Flint. “Can you fly fast?”"
+    ],
+    [
+     "“More quickly than you,” said Jet.",
+     "“Let’s see,” said Flint. “A race around the three tall clouds and back. The first one back has won.”",
+     "And they were off!"
+    ],
+    [
+     "Flint was fast. His wings were bigger, and he went around the first cloud before Jet was half way there.",
+     "But Jet was small and fast too. He didn’t go around the second cloud. He went right through it, and came out first, before Flint.",
+     "“Stop that!” shouted Flint. “That’s not fair!”"
+    ],
+    [
+     "They went around the last cloud, wing to wing. Pip and Artus shouted for Jet. Rubi looked down from her rock and smiled.",
+     "In the end, Flint was first, but only by the end of his nose.",
+     "“You won,” said Jet. He was very tired.",
+     "“Only just,” said Flint, and he smiled. “You fly well for a little one. Next time you can win.”"
+    ]
+   ],
+   "stretch": [
+    "fair",
+    "race"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-sky-a.webp",
+    "assets/adventures/dark-wizard/jg-sky-a.webp",
+    "assets/adventures/dark-wizard/jg-sky-a.webp",
+    "assets/adventures/dark-wizard/jg-sky-a.webp",
+    "assets/adventures/dark-wizard/jg-sky-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-sky-m1",
+     "prompt": "Why did Pip often fly up to see Rubi in spring?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In spring the sky dragons have their eggs"
+      },
+      {
+       "id": "1",
+       "label": "Rubi was ill"
+      },
+      {
+       "id": "2",
+       "label": "There was snow at home"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "often"
+    },
+    {
+     "id": "jg-sky-m2",
+     "prompt": "How was Jet first for a moment, before Flint?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He went right through the second cloud"
+      },
+      {
+       "id": "1",
+       "label": "He was much bigger"
+      },
+      {
+       "id": "2",
+       "label": "Pip carried him"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "jg-sky-m3",
+     "prompt": "What does Flint think of Jet at the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet flies well for a little one"
+      },
+      {
+       "id": "1",
+       "label": "Jet is too slow"
+      },
+      {
+       "id": "2",
+       "label": "Jet is not fair"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Eggs in the Nests",
+   "targets": [
+    "spring",
+    "often",
+    "baby",
+    "large",
+    "count",
+    "whole",
+    "clear",
+    "won"
+   ],
+   "pages": [
+    [
+     "In the evening Rubi took them to the nests. On the rocks were large round nests. Large is another word for big.",
+     "In every nest there were eggs: red ones, blue ones, green ones and gold ones.",
+     "“Let me count them,” said Jet. “One, two, three, four…” He stopped at twenty. “There are too many to count!”"
+    ],
+    [
+     "“There are one hundred eggs this spring,” said Rubi. “Soon each one will open, and a baby dragon will come out. A baby is very, very young. It is only just here in the world.”",
+     "Jet looked at the eggs. “Was I a baby too?” he asked.",
+     "“Every dragon was a baby once,” said Rubi. “Even me. Even the old, old dragons in the stars.”"
+    ],
+    [
+     "She looked at Pip, and her eyes were soft.",
+     "“Pip’s egg was here once,” she said. “In this nest. Then a storm came and took it away. That was the worst night of my whole life. For a whole year I looked for him.”",
+     "Pip put his head next to hers. Nobody said anything for a long time."
+    ],
+    [
+     "“That is why we keep the gate closed,” said Rubi. “The white gate with the two stone dragons. It only opens for two who trust each other. Bad things stay out, and our babies stay safe.”",
+     "Jet looked at the gate a long way off. It was very big, and very white, and it was closed."
+    ],
+    [
+     "Then Jet saw something else. A long way away, low in the sky, there was a dark grey cloud. Everywhere else, the sky was clear.",
+     "In the middle of the dark cloud, there were two small silver lights. They looked like eyes.",
+     "Jet looked again, and they were gone."
+    ],
+    [
+     "“Artus,” whispered Jet. “Did you see that? In the grey cloud?”",
+     "Artus looked. “I only see a cloud,” he said.",
+     "“I think it had eyes,” said Jet.",
+     "Artus looked for a long time. But the cloud was just a cloud now, and the sun was going down, and the whole sky was gold."
+    ]
+   ],
+   "stretch": [
+    "storm",
+    "trust"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-sky-b.webp",
+    "assets/adventures/dark-wizard/jg-sky-b.webp",
+    "assets/adventures/dark-wizard/jg-sky-b.webp",
+    "assets/adventures/dark-wizard/jg-sky-b.webp",
+    "assets/adventures/dark-wizard/jg-sky-b.webp",
+    "assets/adventures/dark-wizard/jg-sky-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-sky-q1",
+     "prompt": "Why did Jet stop at twenty when he wanted to count the eggs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There were too many eggs to count"
+      },
+      {
+       "id": "1",
+       "label": "He was tired"
+      },
+      {
+       "id": "2",
+       "label": "Rubi told him to stop"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "count"
+    },
+    {
+     "id": "jg-sky-q2",
+     "prompt": "What did Rubi mean by “the worst night of my whole life”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The night the storm took Pip’s egg"
+      },
+      {
+       "id": "1",
+       "label": "The night of the race"
+      },
+      {
+       "id": "2",
+       "label": "A night with no stars"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-sky-q3",
+     "prompt": "Who can open the white gate?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Two who trust each other"
+      },
+      {
+       "id": "1",
+       "label": "Only Rubi"
+      },
+      {
+       "id": "2",
+       "label": "Any baby dragon"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "jg-sky-q4",
+     "prompt": "What did Jet see in the dark cloud?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Two silver lights like eyes"
+      },
+      {
+       "id": "1",
+       "label": "A baby dragon"
+      },
+      {
+       "id": "2",
+       "label": "A star dragon"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-stranger",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "The Gate in the Night",
+  "place": "The White Gate",
+  "families": [
+   "mist-leopard",
+   "hollow-owl"
+  ],
+  "goal": "Meet the old grey dragon.",
+  "item": "A secret",
+  "symbol": "key",
+  "intro": "An old grey dragon wants to talk to Jet. Read part 6.",
+  "ending": "You read part 6! The gate is open.",
+  "requires": [
+   "jg-sky"
+  ],
+  "area": "dark-ch27",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Grey Dragon",
+   "pages": [
+    [
+     "They were with the sky dragons for some days. Jet was happy there, but not always.",
+     "The big dragons often said things like “Stay with the babies, Jet,” or “That is not for little ones.”",
+     "One evening Pip and Flint flew to the mountains a long way off. Jet wanted to go too. “No,” said Pip. “It is too long a way for you. Stay here with Artus.”"
+    ],
+    [
+     "Jet was angry. He went to the end of the clouds and sat on a rock, alone.",
+     "“I am not a baby,” he said to nobody.",
+     "“No,” said a voice. “You are not.”",
+     "Jet jumped. On the next rock sat an old grey dragon. Jet had not seen him come. He was thin, and he walked like a very old dragon. He had a hood made of cloud, and he had a kind face."
+    ],
+    [
+     "“Who are you?” said Jet.",
+     "“Just an old dragon who lost his way,” he said. He began to speak slowly, in a soft voice. To speak is to say words.",
+     "“I saw you in the race today. You flew through the cloud. That was very good thinking. The others don’t seem to see how good you are.”"
+    ],
+    [
+     "Jet sat up a little. Nobody had ever said that to him before.",
+     "“They think I am too small,” he said.",
+     "“Small is not the same as weak,” said the old dragon. “The best things often come in small eggs.”",
+     "Jet looked at him. He seemed so kind. There was no reason to be scared of him, was there? A reason is the why of something."
+    ],
+    [
+     "They sat there until the stars came out. The old dragon knew everything about the sky: every wind, every star, every cloud.",
+     "Then he stood up. “I must go,” he said. “I have no place to sleep. The gate will not open for me unless two dragons open it together. Unless is like if not.”",
+     "“Will you come back tomorrow?” asked Jet.",
+     "“If you want,” said the old dragon. “But this must be our secret. Can you keep a secret, Jet?”"
+    ]
+   ],
+   "stretch": [
+    "hood",
+    "race",
+    "thinking"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-stranger-a.webp",
+    "assets/adventures/dark-wizard/jg-stranger-a.webp",
+    "assets/adventures/dark-wizard/jg-stranger-a.webp",
+    "assets/adventures/dark-wizard/jg-stranger-a.webp",
+    "assets/adventures/dark-wizard/jg-stranger-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-stranger-m1",
+     "prompt": "Why was Jet angry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The big dragons said he was too small to come"
+      },
+      {
+       "id": "1",
+       "label": "Flint won the race"
+      },
+      {
+       "id": "2",
+       "label": "Artus took his corn"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "jg-stranger-m2",
+     "prompt": "Why did Jet like the old dragon?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He said Jet was good and not a baby"
+      },
+      {
+       "id": "1",
+       "label": "He gave Jet fruit"
+      },
+      {
+       "id": "2",
+       "label": "He had a big fire"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-stranger-m3",
+     "prompt": "The gate will not open unless two dragons open it. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It opens only if two dragons open it"
+      },
+      {
+       "id": "1",
+       "label": "It opens for one dragon"
+      },
+      {
+       "id": "2",
+       "label": "It never opens"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "unless"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Gate in the Night",
+   "targets": [
+    "speak",
+    "seem",
+    "reason",
+    "choose",
+    "join",
+    "unless",
+    "share",
+    "sign"
+   ],
+   "pages": [
+    [
+     "The next evening Jet went back to the rock, and the old dragon was there. And the next evening, and the next.",
+     "Jet told him everything: about the egg nests, about the race, about Pip and Artus. The old dragon heard every word.",
+     "Jet didn’t tell Artus. It was a secret, and you don’t share a secret. To share is to give some to others."
+    ],
+    [
+     "On the fourth evening, the old dragon looked cold and tired. He had a bad cough, like Grandma in the winter.",
+     "“The nights are cold out here,” he said. “I am too old to sleep on a rock. If only the gate would open. Just for one night.”",
+     "Jet thought about Grandma in her bed. He thought about the red drink in the basket."
+    ],
+    [
+     "“I can open the gate,” said Jet. “If Flint helps me. It opens for two.”",
+     "“You would do that for me?” said the old dragon. “But you must choose, Jet. If you choose to help me, you must not tell the big dragons. For some reason, they don’t like me.”",
+     "Jet didn’t like that. But the old dragon looked so cold."
+    ],
+    [
+     "That night, Jet woke Flint.",
+     "“There is an old dragon by the gate,” he whispered. “He is cold and ill. Will you join me? To join is to come and do it with me.”",
+     "Flint looked at Jet for a long time. “Do you trust him?” he asked.",
+     "“Yes,” said Jet. “Do you trust me?”",
+     "“Yes,” said Flint."
+    ],
+    [
+     "The two little dragons flew to the big white gate in the dark. They put their claws on the cold white stone, side by side, and pushed.",
+     "For a moment there was nothing. Then the stone dragons on the gate opened their gold eyes. That was the sign that the gate heard them. A sign shows you something without words."
+    ],
+    [
+     "Slowly, the great gate opened.",
+     "There stood the old grey dragon in his hood of cloud. He smiled at them. “Thank you,” he said. “Thank you so much.”",
+     "But as he came through the gate, Jet saw something new. On a thin chain, the old dragon had a small black stone. And for one moment, it gave out a dark light.",
+     "It did not seem like a good sign at all."
+    ]
+   ],
+   "stretch": [
+    "basket",
+    "chain",
+    "claws",
+    "cough",
+    "hood",
+    "race",
+    "trust"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-stranger-b.webp",
+    "assets/adventures/dark-wizard/jg-stranger-b.webp",
+    "assets/adventures/dark-wizard/jg-stranger-b.webp",
+    "assets/adventures/dark-wizard/jg-stranger-b.webp",
+    "assets/adventures/dark-wizard/jg-stranger-b.webp",
+    "assets/adventures/dark-wizard/jg-stranger-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-stranger-q1",
+     "prompt": "Why didn’t Jet tell Artus about the old dragon?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was a secret"
+      },
+      {
+       "id": "1",
+       "label": "Artus was not there"
+      },
+      {
+       "id": "2",
+       "label": "He didn’t like Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "jg-stranger-q2",
+     "prompt": "Why did Jet want to help the old dragon?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He looked cold and ill, like Grandma in winter"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to see the eggs"
+      },
+      {
+       "id": "2",
+       "label": "Flint asked him to"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "jg-stranger-q3",
+     "prompt": "What was the sign that the gate heard them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The stone dragons opened their gold eyes"
+      },
+      {
+       "id": "1",
+       "label": "The wind stopped"
+      },
+      {
+       "id": "2",
+       "label": "Rubi came down"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "sign"
+    },
+    {
+     "id": "jg-stranger-q4",
+     "prompt": "Why is the black stone a bad sign?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It gave out a dark light, like Grax’s ring"
+      },
+      {
+       "id": "1",
+       "label": "It was very small"
+      },
+      {
+       "id": "2",
+       "label": "It was on a chain"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "jg-storm",
+  "campaign": "little-jet",
+  "voiceSet": "dark-wizard",
+  "name": "Thank You, Little Jet",
+  "place": "The Storm",
+  "families": [
+   "storm-griffin",
+   "ink-raven"
+  ],
+  "goal": "Stop the storm.",
+  "item": "A piece of the black ring",
+  "symbol": "stone",
+  "intro": "The old grey dragon is not what he seems. Read the end of chapter 11.",
+  "ending": "You finished chapter 11! Vorn has the eggs, and Jet is gone.",
+  "requires": [
+   "jg-stranger"
+  ],
+  "finale": true,
+  "area": "dark-ch28",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Storm King",
+   "pages": [
+    [
+     "The old dragon walked into the land of the sky dragons. He did not walk like an old dragon any more. He stood up tall, then more tall, and more tall still.",
+     "His hood of cloud went away in the wind. Under it was a huge dragon, long and thin, as dark and grey as a storm. His eyes were cold and silver, the eyes from the grey cloud."
+    ],
+    [
+     "“Vorn,” said a voice. It was Rubi. She came down from her mountain, and the rest of the sky dragons came behind her, a great crowd of them. A crowd is a lot of people, or a lot of dragons, all in one place.",
+     "“So, sister,” said Vorn. “It has been a long time.”",
+     "Jet looked from one to the other. Sister?"
+    ],
+    [
+     "“You can’t come in here,” said Rubi. “You know that. You have known it for a hundred years. Everybody has known it.”",
+     "“I know,” said Vorn. “But the gate opened for me. Two little dragons opened it. They trust me.” He looked at Jet and smiled a thin smile. “Thank you, little Jet.”",
+     "The whole crowd turned and looked at Jet. Jet felt sick."
+    ],
+    [
+     "Then Vorn opened his mouth, and the sky went black.",
+     "Wind came from everywhere. Rain came down so hard that it hurt. And lightning came out of Vorn’s horns, again and again.",
+     "Rubi flew at him with fire, but Vorn was ready. The lightning made a net around her, a net of white light, and she was caught. A net is like a big bag full of holes. People catch fish in nets."
+    ],
+    [
+     "Rubi pulled at the net. She pulled with her claws and her teeth. But every time she put a claw on it, the lightning hurt her, and the net held.",
+     "“Let her go!” shouted Pip.",
+     "“Why?” said Vorn. “I wanted this for a hundred years. The queen caught in a net, and the sky for me.”"
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "hood",
+    "horns",
+    "sister",
+    "storm",
+    "teeth",
+    "trust"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-storm-a.webp",
+    "assets/adventures/dark-wizard/jg-storm-a.webp",
+    "assets/adventures/dark-wizard/jg-storm-a.webp",
+    "assets/adventures/dark-wizard/jg-storm-a.webp",
+    "assets/adventures/dark-wizard/jg-storm-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-storm-m1",
+     "prompt": "Who is Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Rubi’s brother, the old grey dragon"
+      },
+      {
+       "id": "1",
+       "label": "Flint’s father"
+      },
+      {
+       "id": "2",
+       "label": "A wizard from the tower"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "jg-storm-m2",
+     "prompt": "Why did the whole crowd look at Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Vorn said Jet opened the gate for him"
+      },
+      {
+       "id": "1",
+       "label": "Jet was crying"
+      },
+      {
+       "id": "2",
+       "label": "Jet was the smallest"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-storm-m3",
+     "prompt": "What did Vorn make out of lightning?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A net around Rubi"
+      },
+      {
+       "id": "1",
+       "label": "A new gate"
+      },
+      {
+       "id": "2",
+       "label": "A castle"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "net"
+    }
+   ]
+  },
+  "story": {
+   "title": "Thank You, Little Jet",
+   "targets": [
+    "caught",
+    "pulled",
+    "net",
+    "rest",
+    "known",
+    "wear",
+    "fact",
+    "crowd"
+   ],
+   "pages": [
+    [
+     "Pip flew at Vorn with Artus on his back. Pip’s fire was big and hot, and it hit Vorn.",
+     "But Vorn only laughed. He opened one wing, and the wind threw Pip back, over and over, into the clouds. Artus held on to Pip as hard as he could."
+    ],
+    [
+     "Then the storm came down on the nests.",
+     "Black clouds came over the rocks like big hands. They took the nests, one after the other, with all the eggs in them, and pulled them up into the sky.",
+     "“The eggs!” shouted Rubi from the net. “Not the eggs!”"
+    ],
+    [
+     "“I will take good care of them,” said Vorn. “When they open, the babies will see only me. They will think I am their king. And in a few years, I will have a whole sky full of storm dragons.”",
+     "Then he put a claw on the black stone on his chain. “I wear this for a friend,” he said. “An old wizard gave it to me. He wants me to say something to you, Artus. He says: soon.”"
+    ],
+    [
+     "Artus went cold. A piece of the black ring. It was a piece of Grax’s ring, and Vorn wears it.",
+     "“In fact,” said Vorn, “I must thank you too. It is a fact. Without your little friend, I could not come in. Nobody could. The gate only opens for two who trust each other. And you trusted me, didn’t you, Jet?”",
+     "Every dragon in the crowd looked at Jet."
+    ],
+    [
+     "Jet could not look at them. He could not look at Rubi in her net, or at Pip, or at Artus.",
+     "It was because of him. All of it. The eggs, the storm, the net. He opened the gate.",
+     "“Jet,” said Artus. “Jet, wait…”",
+     "But Jet opened his short green wings and flew. He flew away from the rocks, away from the nests, away from everybody, into the black storm."
+    ],
+    [
+     "“Jet!” shouted Artus. “JET! Come back!”",
+     "But the wind took his voice away.",
+     "Artus looked into the dark for a long time. The rain ran down his face, and he didn’t know what was rain and what was something else.",
+     "For the rest of that night, nobody could sleep. And a long way away, in the storm, a little red dragon flew on alone."
+    ]
+   ],
+   "stretch": [
+    "chain",
+    "claw",
+    "ring",
+    "storm",
+    "trust",
+    "trusted"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/jg-storm-b.webp",
+    "assets/adventures/dark-wizard/jg-storm-b.webp",
+    "assets/adventures/dark-wizard/jg-storm-b.webp",
+    "assets/adventures/dark-wizard/jg-storm-b.webp",
+    "assets/adventures/dark-wizard/jg-storm-b.webp",
+    "assets/adventures/dark-wizard/jg-storm-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "jg-storm-q1",
+     "prompt": "What does Vorn want with the eggs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The babies will think he is their king"
+      },
+      {
+       "id": "1",
+       "label": "He wants to eat them"
+      },
+      {
+       "id": "2",
+       "label": "He wants to give them back"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-storm-q2",
+     "prompt": "Who gave Vorn the black stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "An old wizard, Grax"
+      },
+      {
+       "id": "1",
+       "label": "Rubi"
+      },
+      {
+       "id": "2",
+       "label": "Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "jg-storm-q3",
+     "prompt": "“In fact” is what you say before something true. What true thing did Vorn say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He could not come in without Jet"
+      },
+      {
+       "id": "1",
+       "label": "He is a kind old dragon"
+      },
+      {
+       "id": "2",
+       "label": "He will give back the eggs"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "fact"
+    },
+    {
+     "id": "jg-storm-q4",
+     "prompt": "Why did Jet fly away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thought it was all because of him"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to fight Vorn"
+      },
+      {
+       "id": "2",
+       "label": "Artus told him to go"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-dark",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "Grandma Knows",
+  "place": "Grandma’s Kitchen",
+  "families": [
+   "hazel-hare",
+   "pine-marten"
+  ],
+  "goal": "Get out of the storm.",
+  "item": "A cup of hot milk",
+  "symbol": "lamp",
+  "intro": "The storm is everywhere. Read part 1 of chapter 12.",
+  "ending": "You read part 1! Grandma knows Vorn.",
+  "requires": [],
+  "area": "dark-ch29",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Out of the Storm",
+   "pages": [
+    [
+     "When the sky began to get light, the storm was still there. Rubi was still in the net of lightning, and the nests were gone.",
+     "Pip came back out of the clouds with Artus on his back. His wings were hurt, but he could still fly.",
+     "“Go!” shouted Rubi from the net. “Go home, Pip! Take Artus and Flint with you. Find Jet!”"
+    ],
+    [
+     "“We can’t leave you!” shouted Pip.",
+     "“You can’t help me now,” said Rubi. “Not like this. Go, and come back when you can. I will be here.”",
+     "Flint jumped up on Pip’s back next to Artus. Pip opened his hurt wings, and they jumped off the end of the clouds."
+    ],
+    [
+     "They flew through the storm all morning. The rain hit them like little stones. Lightning was all around them, and once it went so close that Artus could smell it.",
+     "Artus held on to Pip, and Flint held on to Artus.",
+     "Nobody said a word. They were all thinking about Jet. Was he out here somewhere, alone, in this storm?"
+    ],
+    [
+     "At last they came down out of the clouds, over Grandma’s house. But even here, there was rain. Grey clouds came in over the hills from the sea.",
+     "“The storm is coming here too,” said Pip.",
+     "Grandma ran out of the house. She looked at Pip’s hurt wings, at Flint, and at Artus. “Where is Jet?” she said."
+    ],
+    [
+     "Artus didn’t know how to begin. To begin is to start.",
+     "So Grandma took them inside, into the warm kitchen. A kitchen is the room where you make food.",
+     "She put some milk in a pan on the fire and made it hot. Then she put in some honey, and she turned it slowly with a big spoon.",
+     "“Now,” she said, and gave them each a cup of hot milk. “Begin at the beginning.”"
+    ]
+   ],
+   "stretch": [
+    "beginning",
+    "smell",
+    "somewhere",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-dark-a.webp",
+    "assets/adventures/dark-wizard/sk-dark-a.webp",
+    "assets/adventures/dark-wizard/sk-dark-a.webp",
+    "assets/adventures/dark-wizard/sk-dark-a.webp",
+    "assets/adventures/dark-wizard/sk-dark-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-dark-m1",
+     "prompt": "Why did Rubi tell Pip to go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They could not help her now"
+      },
+      {
+       "id": "1",
+       "label": "She was angry with Pip"
+      },
+      {
+       "id": "2",
+       "label": "She wanted to sleep"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-dark-m2",
+     "prompt": "What were they all thinking about as they flew?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet, alone in the storm"
+      },
+      {
+       "id": "1",
+       "label": "Hot milk"
+      },
+      {
+       "id": "2",
+       "label": "The race"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-dark-m3",
+     "prompt": "What did Grandma put in the hot milk?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Honey"
+      },
+      {
+       "id": "1",
+       "label": "Corn"
+      },
+      {
+       "id": "2",
+       "label": "Snow"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "milk"
+    }
+   ]
+  },
+  "story": {
+   "title": "Grandma Knows",
+   "targets": [
+    "kitchen",
+    "milk",
+    "spoon",
+    "begin",
+    "thinking",
+    "feeling",
+    "whether",
+    "week"
+   ],
+   "pages": [
+    [
+     "So Artus told her everything: the old grey dragon, the gate, the storm, the net around Rubi, the eggs in the black clouds.",
+     "And Jet, flying away into the dark.",
+     "When he got to the end, nobody said anything. The rain hit the kitchen window. Grandma turned her spoon in her milk, around and around."
+    ],
+    [
+     "“It’s because of me too,” said Artus at last. “I knew Jet was not happy. I knew the big dragons said he was too small. I should have asked him what he was feeling.”",
+     "“How are you feeling now?” said Grandma.",
+     "“Sad,” said Artus. “And scared. I don’t know whether Jet is safe. I don’t even know whether he is cold, or hungry, or hurt.”"
+    ],
+    [
+     "Grandma put her claw on his hand.",
+     "“We will find him,” she said. “And I am thinking that it is time I told you something. I know Vorn.”",
+     "Everybody looked at her.",
+     "“I knew him a long time ago,” said Grandma. “When he was young, and I was young too.”"
+    ],
+    [
+     "Outside, it began to rain more and more. The wind went around the house and through the trees.",
+     "“It was a week like this one,” said Grandma. “A week is seven days. There was rain every day of that week. Day after day after day.”",
+     "Pip looked at her. “What week?”",
+     "“The week your egg was lost, Pip,” said Grandma."
+    ],
+    [
+     "Nobody said anything. Pip didn’t move at all.",
+     "“Vorn and the storm,” he said slowly. “It was the same storm, wasn’t it? The storm that took my egg?”",
+     "“Yes,” said Grandma. “I am not sure whether you are ready to hear the whole story. But I think you must.”"
+    ],
+    [
+     "She put down her spoon.",
+     "“Drink your milk,” she said. “It is a long story, and a sad one. And it begins with two eggs in one nest.”",
+     "Outside, the storm came over the hills, and the rain came down on the roof of Grandma’s house. It did not stop for a week."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-dark-b.webp",
+    "assets/adventures/dark-wizard/sk-dark-b.webp",
+    "assets/adventures/dark-wizard/sk-dark-b.webp",
+    "assets/adventures/dark-wizard/sk-dark-b.webp",
+    "assets/adventures/dark-wizard/sk-dark-b.webp",
+    "assets/adventures/dark-wizard/sk-dark-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-dark-q1",
+     "prompt": "Why does Artus think it is because of him too?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He knew Jet was not happy and didn’t ask him"
+      },
+      {
+       "id": "1",
+       "label": "He opened the gate"
+      },
+      {
+       "id": "2",
+       "label": "He let Pip go"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-dark-q2",
+     "prompt": "Artus doesn’t know whether Jet is safe. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet can be safe or not, and Artus can’t tell which"
+      },
+      {
+       "id": "1",
+       "label": "Jet is safe"
+      },
+      {
+       "id": "2",
+       "label": "Jet is at home"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "whether"
+    },
+    {
+     "id": "sk-dark-q3",
+     "prompt": "How long is a week?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Seven days"
+      },
+      {
+       "id": "1",
+       "label": "One night"
+      },
+      {
+       "id": "2",
+       "label": "A year"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "week"
+    },
+    {
+     "id": "sk-dark-q4",
+     "prompt": "What did Grandma tell Pip about the storm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was the same storm that took his egg"
+      },
+      {
+       "id": "1",
+       "label": "It will stop soon"
+      },
+      {
+       "id": "2",
+       "label": "Rubi made it"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-past",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "The Night the Egg Fell",
+  "place": "Long Ago",
+  "families": [
+   "frost-lynx",
+   "aurora-elk"
+  ],
+  "goal": "Hear Grandma’s story.",
+  "item": "The truth about Pip’s egg",
+  "symbol": "book",
+  "intro": "Grandma tells a story from long ago. Read part 2.",
+  "ending": "You read part 2! Vorn’s storm took Pip’s egg.",
+  "requires": [
+   "sk-dark"
+  ],
+  "area": "dark-ch30",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Two Eggs in One Nest",
+   "pages": [
+    [
+     "“Long ago,” said Grandma, “the queen of the sky dragons had two eggs in her nest. A red one and a grey one.”",
+     "“The red egg was Rubi, and the grey egg was Vorn. They were sister and brother. Your mother has a brother, Pip. Vorn is her brother.”",
+     "Pip said nothing. His eyes were very big."
+    ],
+    [
+     "“They were the children of the queen,” said Grandma. “So Rubi was a princess, and Vorn was a prince. A prince is the boy of a king or a queen, and a princess is the girl.”",
+     "“When they were little, they were the best of friends. They flew together, and they did everything together. No dragon could fly as quickly as Vorn, and no dragon was as kind as Rubi.”"
+    ],
+    [
+     "“Then the old queen grew old and ill. One day she had to choose who would be the next queen or king. Who would lead the sky dragons after her.”",
+     "“To lead is to go first and show the others the way,” said Grandma. “Vorn wanted to lead. He wanted it more than anything.”"
+    ],
+    [
+     "“But when the queen asked the sky dragons, they all wanted Rubi. Rubi was kind. She was there for the little ones and the old ones. The dragons followed her because she was good to them. Where she went, they followed.”",
+     "“So the queen said that Rubi would be the next queen. And on that day, Vorn began to change.”",
+     "“To change is to be different from before,” said Flint in a small voice.",
+     "“Yes,” said Grandma. “And he did change, but into something bad.”"
+    ],
+    [
+     "“Vorn went away, a long way off, to the end of the sky. He built himself a castle out of storm clouds. He found out how to make the wind and the rain and the lightning do what he said.”",
+     "“Every year, his storms got bigger. And every year he got more cold inside.”",
+     "“A castle he built from storms,” said Pip slowly. “A castle as cold as he is.”",
+     "Artus looked at the black window. “That is where he is now,” he said. “In his castle of storms.”"
+    ]
+   ],
+   "stretch": [
+    "grew",
+    "storm",
+    "storms"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-past-a.webp",
+    "assets/adventures/dark-wizard/sk-past-a.webp",
+    "assets/adventures/dark-wizard/sk-past-a.webp",
+    "assets/adventures/dark-wizard/sk-past-a.webp",
+    "assets/adventures/dark-wizard/sk-past-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-past-m1",
+     "prompt": "Rubi is Vorn’s sister. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They came from the same mother and nest"
+      },
+      {
+       "id": "1",
+       "label": "They are friends from school"
+      },
+      {
+       "id": "2",
+       "label": "They are not dragons"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "sister"
+    },
+    {
+     "id": "sk-past-m2",
+     "prompt": "What does it mean to lead?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To go first and show the others the way"
+      },
+      {
+       "id": "1",
+       "label": "To fly very fast"
+      },
+      {
+       "id": "2",
+       "label": "To be the oldest"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "lead"
+    },
+    {
+     "id": "sk-past-m3",
+     "prompt": "Why did the dragons want Rubi, not Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She was kind and good to them"
+      },
+      {
+       "id": "1",
+       "label": "She was bigger"
+      },
+      {
+       "id": "2",
+       "label": "She could fly more quickly"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Night the Egg Fell",
+   "targets": [
+    "brother",
+    "sister",
+    "prince",
+    "princess",
+    "lead",
+    "followed",
+    "change",
+    "built"
+   ],
+   "pages": [
+    [
+     "“Then, one spring,” said Grandma, “Vorn came back. He came in the night, in the biggest storm of a hundred years.”",
+     "“He wanted to take the eggs. If he had the babies, he thought, they would follow him. They would think he was their king. And one day they would help him to take the sky from his sister.”"
+    ],
+    [
+     "“The storm came down on the nests,” said Grandma. “Just like last night. The wind took the nests up into the sky.”",
+     "“But Rubi didn’t let him take them. She flew into the storm and had a great fight with her brother, fire against lightning. Her fire went through his wing, and he went down into the clouds.”",
+     "“That is why his wing has a hole in it,” said Artus."
+    ],
+    [
+     "“Yes,” said Grandma. “Vorn ran away, and the dragons got their nests back. All but one egg.”",
+     "“When the wind took the nests, one egg fell out. A red egg. It fell down, down, through the clouds, into a forest a long way away.”",
+     "Pip looked at his claws."
+    ],
+    [
+     "“Under an old tree,” he said. “In the forest. And a boy found it.”",
+     "Artus put his hand on Pip’s side. “I found it,” he said. “Under the old tree. It was warm, and it was red, and it was the best thing I ever found.”",
+     "Pip put his big head next to Artus. They didn’t say anything for a long time."
+    ],
+    [
+     "“So Vorn is the reason I grew up with you,” said Pip at last. “In your house, and not with my mother.”",
+     "“Yes,” said Grandma. “And now he has the eggs again. All of them. This time Rubi can’t stop him.”",
+     "The rain hit the window. A long way off, there was lightning over the sea."
+    ],
+    [
+     "Flint stood up. “Then we must stop him,” he said. “The four of us.”",
+     "“Four?” said Artus.",
+     "“Pip, you, me,” said Flint. “And Jet. The gate only opened because Jet and I opened it together. If anyone can get in, it’s us.”",
+     "Artus looked at him. “Then first,” he said, “we must find Jet.”"
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "grew",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-past-b.webp",
+    "assets/adventures/dark-wizard/sk-past-b.webp",
+    "assets/adventures/dark-wizard/sk-past-b.webp",
+    "assets/adventures/dark-wizard/sk-past-b.webp",
+    "assets/adventures/dark-wizard/sk-past-b.webp",
+    "assets/adventures/dark-wizard/sk-past-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-past-q1",
+     "prompt": "Why did Vorn want the eggs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The babies would follow him and help him take the sky"
+      },
+      {
+       "id": "1",
+       "label": "He was hungry"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to give them to Rubi"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sk-past-q2",
+     "prompt": "Rubi had a fight with her brother. Who was he, and what did her fire do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Vorn; it went through his wing"
+      },
+      {
+       "id": "1",
+       "label": "Pip; it hit his egg"
+      },
+      {
+       "id": "2",
+       "label": "Flint; it made a hole in a cloud"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "brother"
+    },
+    {
+     "id": "sk-past-q3",
+     "prompt": "What happened to the red egg?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It fell into a forest, and Artus found it"
+      },
+      {
+       "id": "1",
+       "label": "Vorn kept it"
+      },
+      {
+       "id": "2",
+       "label": "It went back to the nest"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-past-q4",
+     "prompt": "Why does Flint say they need Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The gate opened only because Jet and Flint opened it together"
+      },
+      {
+       "id": "1",
+       "label": "Jet is the biggest"
+      },
+      {
+       "id": "2",
+       "label": "Jet knows where Vorn is"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-search",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "A Bird with News",
+  "place": "Gus’s Farm",
+  "families": [
+   "moss-bear",
+   "cattail-heron"
+  ],
+  "goal": "Look for Jet.",
+  "item": "News of Jet",
+  "symbol": "map",
+  "intro": "Where is Jet? Read part 3.",
+  "ending": "You read part 3! Jet is on a warm island.",
+  "requires": [
+   "sk-past"
+  ],
+  "area": "dark-ch31",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Looking for Jet",
+   "pages": [
+    [
+     "The next morning, Pip’s wings were better, and they went to look for Jet. Artus rode on Pip, and Flint flew next to them.",
+     "They flew over the forest, where Pip’s egg was found long ago. They flew over the mountains and the rivers. They shouted his name until they had no voice."
+    ],
+    [
+     "They looked for him in the wild forest. They looked in the hot sand, where there was nothing but sand everywhere you looked.",
+     "They looked over the sea. The sea was rough that day. Rough water is not still and quiet. It has big waves, and it moves up and down.",
+     "But there was no little red dragon anywhere."
+    ],
+    [
+     "On the way back, the rain began again. And when they came down over the hills, they saw that Vorn’s storm was over Gus’s farm.",
+     "The rain came down hard. The river was over its sides, and the water went into the fields and the barn.",
+     "Gus stood in the middle of it, and the water came up to his legs."
+    ],
+    [
+     "“My animals!” he shouted. “Help me! The water is still coming up!”",
+     "In the water there were ducks and hens, goats and lambs. A duck can swim, but a hen can’t. And a lamb is a baby sheep. It is very small, and it can’t swim at all."
+    ],
+    [
+     "Pip flew down low over the water. Artus put out his hands and took a little lamb. Flint took two hens in his claws.",
+     "Gus took the cows and goats in his big hands, three at a time, and took them up to the hill, where the water couldn’t go.",
+     "Only the ducks were happy. They swam around and around in the yard, and they didn’t want to leave."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "rode",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-search-a.webp",
+    "assets/adventures/dark-wizard/sk-search-a.webp",
+    "assets/adventures/dark-wizard/sk-search-a.webp",
+    "assets/adventures/dark-wizard/sk-search-a.webp",
+    "assets/adventures/dark-wizard/sk-search-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-search-m1",
+     "prompt": "Where did they look for Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the forest, the sand and over the sea"
+      },
+      {
+       "id": "1",
+       "label": "Only at Grandma’s house"
+      },
+      {
+       "id": "2",
+       "label": "In Vorn’s castle"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-search-m2",
+     "prompt": "Why was the rough sea hard to look at?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It had big waves and went up and down"
+      },
+      {
+       "id": "1",
+       "label": "It was too hot"
+      },
+      {
+       "id": "2",
+       "label": "It was full of snow"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "rough"
+    },
+    {
+     "id": "sk-search-m3",
+     "prompt": "Why were the ducks happy?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Ducks can swim"
+      },
+      {
+       "id": "1",
+       "label": "They had corn"
+      },
+      {
+       "id": "2",
+       "label": "Gus took them first"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "A Bird with News",
+   "targets": [
+    "duck",
+    "hen",
+    "goat",
+    "lamb",
+    "pony",
+    "rough",
+    "fence",
+    "yard"
+   ],
+   "pages": [
+    [
+     "By the evening, all the animals were on the hill. The yard of the farm was under water. A yard is the place around a house or a barn. The fence was down too. A fence is like a wall made of wood, to keep animals in.",
+     "Daisy the cow stood next to Gus. She was wet, and she looked very angry about it."
+    ],
+    [
+     "There was one more animal, a little brown pony. A pony is a small horse. She was still in the water, and she was scared.",
+     "Artus went into the water and took her by the head. “Come on,” he said in a soft voice. “Come with me. It’s all right.” And slowly, the pony followed him up the hill.",
+     "“Thank you, Artus,” said Gus. “I didn’t see her.”"
+    ],
+    [
+     "Gus looked at the black sky. “This storm is not like the others,” he said. “It gets bigger every day. Soon it will be everywhere.”",
+     "“It’s Vorn,” said Artus. “He is getting more strong every day.”",
+     "Then something white flew down out of the rain. It came down on Gus’s big hand."
+    ],
+    [
+     "It was the white cockatoo with the yellow crown, the bird that could talk. They met it under the sea, at the stone door.",
+     "“Bad weather!” said the cockatoo. “Bad, bad weather! Very rough! Very wet!”",
+     "“Do you know where Jet is?” asked Artus. “A little red dragon? We are looking for him everywhere.”"
+    ],
+    [
+     "The cockatoo put its head to one side.",
+     "“Little red dragon,” it said. “Warm island. Lots of sun. Lots of fruit. Sad little dragon. Says nothing. Eats a lot.”",
+     "Artus jumped up. “Where? Where is the island?”",
+     "“Follow the sun,” said the cockatoo. “Over the rough sea. Where the storm can’t go.”"
+    ],
+    [
+     "Pip looked at Artus. Artus looked at Flint.",
+     "“We go at first light,” said Artus.",
+     "That night they slept in Gus’s barn, with the cows and the goats and the hens, and the ducks, who came in from the yard at last.",
+     "Artus could not sleep. He looked at the rain and thought about a little red dragon on a warm island, alone."
+    ]
+   ],
+   "stretch": [
+    "cockatoo",
+    "fruit",
+    "getting",
+    "met",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-search-b.webp",
+    "assets/adventures/dark-wizard/sk-search-b.webp",
+    "assets/adventures/dark-wizard/sk-search-b.webp",
+    "assets/adventures/dark-wizard/sk-search-b.webp",
+    "assets/adventures/dark-wizard/sk-search-b.webp",
+    "assets/adventures/dark-wizard/sk-search-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-search-q1",
+     "prompt": "What is a fence for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To keep animals in"
+      },
+      {
+       "id": "1",
+       "label": "To swim in"
+      },
+      {
+       "id": "2",
+       "label": "To sleep in"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "fence"
+    },
+    {
+     "id": "sk-search-q2",
+     "prompt": "How did Artus help the scared pony?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He took her by the head and said kind things softly"
+      },
+      {
+       "id": "1",
+       "label": "He carried her on Pip"
+      },
+      {
+       "id": "2",
+       "label": "He shouted at her"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-search-q3",
+     "prompt": "How did the cockatoo know Jet was sad?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He said nothing and ate a lot"
+      },
+      {
+       "id": "1",
+       "label": "He was crying in the rain"
+      },
+      {
+       "id": "2",
+       "label": "He told the cockatoo"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "sk-search-q4",
+     "prompt": "Why did they want to go at first light?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To find Jet on the island as soon as they could"
+      },
+      {
+       "id": "1",
+       "label": "The storm would stop then"
+      },
+      {
+       "id": "2",
+       "label": "The cockatoo said so"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-island",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "Jet Says No",
+  "place": "The Warm Island",
+  "families": [
+   "shell-lobster",
+   "surf-dolphin"
+  ],
+  "goal": "Find Jet.",
+  "item": "A banana",
+  "symbol": "leaf",
+  "intro": "Follow the sun over the sea. Read part 4.",
+  "ending": "You read part 4! Jet does not want to come.",
+  "requires": [
+   "sk-search"
+  ],
+  "area": "dark-ch32",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Warm Island",
+   "pages": [
+    [
+     "They flew all day, after the sun. Behind them was the storm, black and big. But over the sea, the sky was blue.",
+     "In the evening, they saw it: a little green island in the blue sea, with white sand all around it.",
+     "There were trees full of fruit: yellow bananas, oranges, and big red and green fruit that Artus had never seen before."
+    ],
+    [
+     "They came down on the beach. A beach is where the sand meets the sea.",
+     "And there, in the warm sand, lay Jet.",
+     "He lay on his back with his feet in the air and a banana in his mouth. A little brown kiwi sat on his head. Next to him, a big old turtle was sleeping in the sun."
+    ],
+    [
+     "“Jet!” shouted Artus. He ran across the sand.",
+     "Jet looked up. For a moment his eyes were bright and happy. Then they weren’t. He turned his head away.",
+     "“Oh,” he said. “It’s you.”"
+    ],
+    [
+     "“We looked everywhere for you!” said Artus. “Are you all right? Are you hurt?”",
+     "“I’m all right,” said Jet. “I’m on holiday. A holiday is when you don’t have to do anything. You just lie in the sun and eat fruit. This is Kiwi, and that is Old Turtle.”",
+     "The kiwi looked at Artus. Artus looked at the kiwi. “Wait,” he said. “Is that the kiwi who took Pip’s cake?”"
+    ],
+    [
+     "“Yes,” said Jet. “He usually takes everything. He usually takes my bananas too. But he is a good friend. He doesn’t ask questions.”",
+     "The turtle opened one eye. “On this beach,” he said slowly, “we don’t talk about problems. A problem is something that is hard to make right. On this beach, there are no problems. Only fresh fruit and warm sand.”",
+     "Then he closed his eye again."
+    ]
+   ],
+   "stretch": [
+    "kiwi",
+    "storm",
+    "turtle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-island-a.webp",
+    "assets/adventures/dark-wizard/sk-island-a.webp",
+    "assets/adventures/dark-wizard/sk-island-a.webp",
+    "assets/adventures/dark-wizard/sk-island-a.webp",
+    "assets/adventures/dark-wizard/sk-island-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-island-m1",
+     "prompt": "What is a beach?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Where the sand meets the sea"
+      },
+      {
+       "id": "1",
+       "label": "A warm room"
+      },
+      {
+       "id": "2",
+       "label": "A big tree"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "beach"
+    },
+    {
+     "id": "sk-island-m2",
+     "prompt": "How did Jet feel when he first saw Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Happy for a moment, then he turned away"
+      },
+      {
+       "id": "1",
+       "label": "Very angry all the time"
+      },
+      {
+       "id": "2",
+       "label": "Scared of Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-island-m3",
+     "prompt": "What does the turtle say about problems?",
+     "options": [
+      {
+       "id": "0",
+       "label": "On this beach they don’t talk about them"
+      },
+      {
+       "id": "1",
+       "label": "They are good to have"
+      },
+      {
+       "id": "2",
+       "label": "Jet is the problem"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Jet Says No",
+   "targets": [
+    "beach",
+    "holiday",
+    "banana",
+    "lay",
+    "problem",
+    "usually",
+    "fruit",
+    "fresh"
+   ],
+   "pages": [
+    [
+     "Artus sat down in the sand next to Jet.",
+     "“Jet,” he said, “Vorn has the eggs. All of them. Rubi is still in the net. His storm is everywhere now. Gus’s farm is under water.”",
+     "Jet ate his banana. He didn’t look at Artus."
+    ],
+    [
+     "“We need you,” said Artus. “Flint says the gate only opened because the two of you opened it. If anyone can get into Vorn’s castle, it’s you.”",
+     "“No,” said Jet.",
+     "“Jet…”",
+     "“No!” Jet stood up. The kiwi fell off his head. “Don’t you see? I am the problem! I opened the gate! Everything I do goes bad!”"
+    ],
+    [
+     "“That’s not true,” said Pip.",
+     "“It is!” said Jet. “I wanted to be big. I wanted to show everyone I was not a baby. So I didn’t tell anyone, and I let Vorn in. Because of me, the babies are gone.”",
+     "He sat down again in the sand. “I’m too small,” he said in a very small voice. “I’m too small, and I only make things worse. You are better without me.”"
+    ],
+    [
+     "Artus didn’t know what to say. He looked at Pip. Pip looked at the sea.",
+     "The turtle opened his eye again. “You heard him,” he said. “He is on holiday. Have some fruit. It’s fresh. We took it from the trees this morning.”",
+     "Flint got up. “Come on,” he said. “We can’t make him come.”"
+    ],
+    [
+     "That night, Artus lay on the beach and looked at the stars. He couldn’t sleep.",
+     "Usually he was good at thinking of a plan. But tonight, he had no plan at all. Jet didn’t want to come. Pip was still tired. Flint was only a young dragon.",
+     "And Vorn was bigger than all of them."
+    ],
+    [
+     "“We’ll go without him,” said Artus at last. “Tomorrow we fly to Vorn’s castle. Just the three of us.”",
+     "“Without Jet,” said Pip. It was not a question.",
+     "Artus looked over at the trees, where the little red dragon lay with his back to them. “Without Jet,” he said.",
+     "In the trees, the little red dragon did not move. But his eyes were open, and he heard every word."
+    ]
+   ],
+   "stretch": [
+    "kiwi",
+    "plan",
+    "storm",
+    "turtle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-island-b.webp",
+    "assets/adventures/dark-wizard/sk-island-b.webp",
+    "assets/adventures/dark-wizard/sk-island-b.webp",
+    "assets/adventures/dark-wizard/sk-island-b.webp",
+    "assets/adventures/dark-wizard/sk-island-b.webp",
+    "assets/adventures/dark-wizard/sk-island-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-island-q1",
+     "prompt": "Why does Jet say he is the problem?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He opened the gate and let Vorn in"
+      },
+      {
+       "id": "1",
+       "label": "He ate all the fruit"
+      },
+      {
+       "id": "2",
+       "label": "He can’t swim"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-island-q2",
+     "prompt": "What did Jet want to show everyone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That he was not a baby"
+      },
+      {
+       "id": "1",
+       "label": "That he could swim"
+      },
+      {
+       "id": "2",
+       "label": "That he had a big fire"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-island-q3",
+     "prompt": "Artus is usually good at thinking of a plan. What was different that night?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had no plan at all"
+      },
+      {
+       "id": "1",
+       "label": "He had two plans"
+      },
+      {
+       "id": "2",
+       "label": "He was sleeping"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "usually"
+    },
+    {
+     "id": "sk-island-q4",
+     "prompt": "How do you know Jet was not asleep at the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His eyes were open and he heard every word"
+      },
+      {
+       "id": "1",
+       "label": "He shouted at them"
+      },
+      {
+       "id": "2",
+       "label": "He was running"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-cloud",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "Caught",
+  "place": "The Castle of Storms",
+  "families": [
+   "lantern-wisp",
+   "briar-bat"
+  ],
+  "goal": "Get into Vorn’s castle.",
+  "item": "A gold egg",
+  "symbol": "chest",
+  "intro": "Follow the lightning to Vorn’s castle. Read part 5.",
+  "ending": "You read part 5! Vorn has Pip.",
+  "requires": [
+   "sk-island"
+  ],
+  "area": "dark-ch33",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Castle of Storms",
+   "pages": [
+    [
+     "In the morning, Jet was not on the beach. Artus looked for him, but he didn’t find him.",
+     "So the three of them flew back over the sea, towards the storm. Towards is the way to something. They flew right at the black clouds."
+    ],
+    [
+     "“We need a plan,” said Pip. A plan is what you think of before you do something, so you know how to do it.",
+     "“Vorn’s castle is somewhere in the middle of the storm,” said Artus. “Somewhere is a place, but you don’t know which place. We don’t know where it is. But I have a clue.”",
+     "“A clue?” said Flint.",
+     "“A clue is a little thing that helps you find the answer,” said Artus. “Look at the lightning.”"
+    ],
+    [
+     "They looked. The lightning came out of the clouds everywhere. But most of it went one way, towards one big dark cloud, like rivers going into the sea.",
+     "“The lightning goes to its home,” said Artus. “Follow the lightning, and we find the castle.”",
+     "“And then?” said Flint.",
+     "“Then you stay outside,” said Artus. “Pip and I go in. During the night the storm is less strong. During the night is while it is night. Less is not so much.”"
+    ],
+    [
+     "They sat on a cloud until it was dark. Then they followed the lightning, through the rain, into the middle of the storm.",
+     "And there it was. A castle made of storm clouds, as big as a mountain. Its walls were grey and black, and lightning ran up and down them like water."
+    ],
+    [
+     "Flint was outside, on a dark cloud. Pip and Artus went in through a hole in the wall.",
+     "Inside, it was very quiet. There was no rain and less wind. Everything was grey: grey floors, grey walls, grey stairs going up and up.",
+     "Artus took a piece of cloud and put it over himself to cover his red scarf. Pip put grey cloud over his gold wings. Now they were grey too."
+    ]
+   ],
+   "stretch": [
+    "scarf",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-cloud-a.webp",
+    "assets/adventures/dark-wizard/sk-cloud-a.webp",
+    "assets/adventures/dark-wizard/sk-cloud-a.webp",
+    "assets/adventures/dark-wizard/sk-cloud-a.webp",
+    "assets/adventures/dark-wizard/sk-cloud-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-cloud-m1",
+     "prompt": "What is a clue?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little thing that helps you find the answer"
+      },
+      {
+       "id": "1",
+       "label": "A kind of cloud"
+      },
+      {
+       "id": "2",
+       "label": "A big storm"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "clue"
+    },
+    {
+     "id": "sk-cloud-m2",
+     "prompt": "What was Artus’s clue to find the castle?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The lightning goes to its home"
+      },
+      {
+       "id": "1",
+       "label": "The cockatoo told him"
+      },
+      {
+       "id": "2",
+       "label": "The castle was on a map"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-cloud-m3",
+     "prompt": "Why did they go in during the night?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The storm is less strong then"
+      },
+      {
+       "id": "1",
+       "label": "Vorn was away"
+      },
+      {
+       "id": "2",
+       "label": "They could see better"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "during"
+    }
+   ]
+  },
+  "story": {
+   "title": "Caught",
+   "targets": [
+    "plan",
+    "clue",
+    "somewhere",
+    "towards",
+    "during",
+    "cover",
+    "less",
+    "monster"
+   ],
+   "pages": [
+    [
+     "They went up the grey stairs, slowly, without a sound. At the top was a huge room.",
+     "And there were the nests, every one of them. A hundred eggs, red and blue and green and gold. Over them was a net of lightning, the same as the net around Rubi.",
+     "Artus wanted to shout. The eggs were safe. For now."
+    ],
+    [
+     "Vorn was there too. He lay at the other end of the room with his eyes closed. In his claw he held the black stone on its chain.",
+     "From the stone came a voice. A cold voice that Artus knew very well.",
+     "“When the babies come out, bring their fire to me,” said the voice. It was Grax. “All of it.”",
+     "“I will,” said Vorn. “And then the sky is all for me.”"
+    ],
+    [
+     "Pip looked at Artus. Artus didn’t say a word, and Pip didn’t say a word.",
+     "He went to the next nest, very slowly, under the cover of his cloud. The net of lightning had a small hole. Through the hole, Artus could just touch one egg. A gold one.",
+     "He put his hand in, and took it."
+    ],
+    [
+     "Then the cloud went off him, and his red scarf was there for everybody to see.",
+     "Vorn opened his eyes.",
+     "“Well, well,” he said. “A boy in my castle. And a dragon under a cover of cloud. Did you really think I would not see you?”"
+    ],
+    [
+     "Pip jumped between Artus and Vorn and made a great fire. But Vorn opened his mouth, and lightning came out. In a moment Pip was in a net of white light, just like his mother.",
+     "“Pip!” shouted Artus.",
+     "“Run!” shouted Pip. “Take the egg and run, Artus! Don’t stop!”"
+    ],
+    [
+     "Artus didn’t want to go. But he looked at the egg in his hands, and he ran.",
+     "He ran down the grey stairs, out through the hole in the wall, and into the storm.",
+     "Behind him came Vorn’s voice: “Run, little boy. Run to your little friends. I am not a monster, you know. A monster is something big and bad that you are scared of. I am a king. And soon, everybody will see it.”"
+    ]
+   ],
+   "stretch": [
+    "chain",
+    "claw",
+    "scarf",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-cloud-b.webp",
+    "assets/adventures/dark-wizard/sk-cloud-b.webp",
+    "assets/adventures/dark-wizard/sk-cloud-b.webp",
+    "assets/adventures/dark-wizard/sk-cloud-b.webp",
+    "assets/adventures/dark-wizard/sk-cloud-b.webp",
+    "assets/adventures/dark-wizard/sk-cloud-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-cloud-q1",
+     "prompt": "How did Artus try to hide?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He went under a cover of cloud"
+      },
+      {
+       "id": "1",
+       "label": "He went under a nest"
+      },
+      {
+       "id": "2",
+       "label": "He made himself small"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "cover"
+    },
+    {
+     "id": "sk-cloud-q2",
+     "prompt": "Whose voice came from the black stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Grax"
+      },
+      {
+       "id": "1",
+       "label": "Rubi"
+      },
+      {
+       "id": "2",
+       "label": "Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-cloud-q3",
+     "prompt": "Why did Vorn see Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The cloud went off him and his red scarf showed"
+      },
+      {
+       "id": "1",
+       "label": "Pip made a noise"
+      },
+      {
+       "id": "2",
+       "label": "The egg was crying"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sk-cloud-q4",
+     "prompt": "Vorn says he is not a monster. Why can you think he is one?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He hurts others to get what he wants"
+      },
+      {
+       "id": "1",
+       "label": "He is very big"
+      },
+      {
+       "id": "2",
+       "label": "He lives in the clouds"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-stars",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "The Dragons in the Stars",
+  "place": "The Warm Island",
+  "families": [
+   "wave-pelican",
+   "glacier-seal"
+  ],
+  "goal": "Take the egg to Jet.",
+  "item": "A voice in the stars",
+  "symbol": "star",
+  "intro": "Fly all night with the gold egg. Read part 6.",
+  "ending": "You read part 6! The egg is moving.",
+  "requires": [
+   "sk-cloud"
+  ],
+  "area": "dark-ch34",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Gold Egg",
+   "pages": [
+    [
+     "Flint was there, outside on the dark cloud. Artus jumped up on his back with the egg.",
+     "“Where is Pip?” said Flint.",
+     "“Vorn has him,” said Artus. “Go! Fly!”",
+     "Flint was not as big as Pip, and Artus was heavy for him. However, he didn’t stop. He flew all night, through the rain and the wind."
+    ],
+    [
+     "Artus rode on Flint’s back with the egg in his hands. He rode all night, over the black sea, back towards the warm island. His body was cold and wet, and his hands began to hurt.",
+     "But he didn’t let it go. Not for a moment."
+    ],
+    [
+     "When they came to the island, it was still night. The moon was on the water. Flint came down on the beach, and his whole body fell down in the sand. He was too tired to move.",
+     "Jet was on the beach. He was sitting by himself, looking at the sea, at the storm.",
+     "He looked up and saw Artus, wet and tired, with a gold egg in his hands. And no Pip."
+    ],
+    [
+     "“Where is Pip?” said Jet.",
+     "“Vorn has him,” said Artus. “He caught him in a net. Like Rubi.”",
+     "Jet didn’t say anything. Then Artus came over and gave Jet the gold egg.",
+     "“I couldn’t send it home,” said Artus. “To send is to make something go to another place. But no place is safe now. So I took it to you.”"
+    ],
+    [
+     "Jet looked down at the egg. It was warm. And very, very small. It was not even as big as his head.",
+     "“Why me?” he said.",
+     "“Because you know how it is to be little,” said Artus. “And because, although you made a mistake, you are still my friend. Although is like even if. You can make a mistake and still be good, Jet.”"
+    ]
+   ],
+   "stretch": [
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-stars-a.webp",
+    "assets/adventures/dark-wizard/sk-stars-a.webp",
+    "assets/adventures/dark-wizard/sk-stars-a.webp",
+    "assets/adventures/dark-wizard/sk-stars-a.webp",
+    "assets/adventures/dark-wizard/sk-stars-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-stars-m1",
+     "prompt": "Why was it hard for Flint to fly home?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus was heavy for him, and Flint was not as big as Pip"
+      },
+      {
+       "id": "1",
+       "label": "Flint was hurt"
+      },
+      {
+       "id": "2",
+       "label": "The egg was too hot"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sk-stars-m2",
+     "prompt": "How long did Artus ride on Flint?",
+     "options": [
+      {
+       "id": "0",
+       "label": "All night"
+      },
+      {
+       "id": "1",
+       "label": "Only a short time"
+      },
+      {
+       "id": "2",
+       "label": "Two days"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "rode"
+    },
+    {
+     "id": "sk-stars-m3",
+     "prompt": "Why did Artus give the egg to Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet knows how it is to be little"
+      },
+      {
+       "id": "1",
+       "label": "Jet asked for it"
+      },
+      {
+       "id": "2",
+       "label": "Jet was the biggest"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Dragons in the Stars",
+   "targets": [
+    "hero",
+    "rode",
+    "send",
+    "although",
+    "however",
+    "listening",
+    "body",
+    "finish"
+   ],
+   "pages": [
+    [
+     "Then Artus lay down in the sand next to Flint, and in a moment he was sleeping.",
+     "Jet sat by himself with the egg. He was listening to the sea. Listening is when you are quiet and use your ears.",
+     "He thought about Pip in the net. He thought about the gate. He thought about the old grey dragon, and how kind he seemed."
+    ],
+    [
+     "“I’m not a hero,” said Jet to the egg. “A hero is someone who is brave and helps others. I’m just a little dragon who let a monster in.”",
+     "The egg said nothing. But it was warm in his claws.",
+     "Jet took the egg and walked to the end of the island, to a big rock by the sea. He sat down on it and looked up."
+    ],
+    [
+     "And there they were. The old dragons in the stars, flying across the sky with their big wings. The same dragons he looked at with Grandma on the roof, a whole year ago.",
+     "Jet looked up at them for a long time. And then he heard a voice. It was soft, and very old, and it came from the stars."
+    ],
+    [
+     "“Jet,” said the voice. “Little Jet. Why are you here?”",
+     "Jet jumped. “I ran away,” he said. “I made a big mistake. I opened the gate for Vorn.”",
+     "“Yes,” said the voice. “And then?”",
+     "“And then I ran away,” said Jet. “Because I was scared. Because I am too small.”"
+    ],
+    [
+     "“You are small,” said the voice. “However, small is not the problem. Running away is the problem. We all made mistakes when we were young. The big ones too. But we did not let a mistake finish us.”",
+     "“To finish is to come to the end,” said the voice. “Your story is not finished, little Jet. It is only beginning.”"
+    ],
+    [
+     "Then the stars began to go around, and the great star dragon opened its wings over the whole sky.",
+     "“Go back,” said the voice. “Go back to your friends. Be the dragon you are.”",
+     "And then the voice was gone, and there were only stars, and the sound of the sea.",
+     "Jet looked down at the egg. And for the first time, the egg began to move."
+    ]
+   ],
+   "stretch": [
+    "beginning",
+    "claws",
+    "finished",
+    "running"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-stars-b.webp",
+    "assets/adventures/dark-wizard/sk-stars-b.webp",
+    "assets/adventures/dark-wizard/sk-stars-b.webp",
+    "assets/adventures/dark-wizard/sk-stars-b.webp",
+    "assets/adventures/dark-wizard/sk-stars-b.webp",
+    "assets/adventures/dark-wizard/sk-stars-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-stars-q1",
+     "prompt": "What is a hero, as Jet says it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Someone who is brave and helps others"
+      },
+      {
+       "id": "1",
+       "label": "Someone very big"
+      },
+      {
+       "id": "2",
+       "label": "Someone who runs away"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "hero"
+    },
+    {
+     "id": "sk-stars-q2",
+     "prompt": "Where had Jet seen the star dragons before?",
+     "options": [
+      {
+       "id": "0",
+       "label": "On Grandma’s roof a year ago"
+      },
+      {
+       "id": "1",
+       "label": "In Vorn’s castle"
+      },
+      {
+       "id": "2",
+       "label": "In Oren’s books"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-stars-q3",
+     "prompt": "What does the voice say is the real problem?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Running away, not that he is small"
+      },
+      {
+       "id": "1",
+       "label": "That he is small"
+      },
+      {
+       "id": "2",
+       "label": "Making fire"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "sk-stars-q4",
+     "prompt": "“Your story is not finished.” What does the voice mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There is more for Jet to do"
+      },
+      {
+       "id": "1",
+       "label": "Jet must go to sleep"
+      },
+      {
+       "id": "2",
+       "label": "The story is at its end"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "finish"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sk-hatch",
+  "campaign": "storm-king",
+  "voiceSet": "dark-wizard",
+  "name": "Jet Will Try",
+  "place": "The Warm Island",
+  "families": [
+   "night-kiwi",
+   "red-phoenix"
+  ],
+  "goal": "See the egg open.",
+  "item": "A baby dragon",
+  "symbol": "star",
+  "intro": "The sun is coming up. Read the end of chapter 12.",
+  "ending": "You finished chapter 12! Jet is ready to grow.",
+  "requires": [
+   "sk-stars"
+  ],
+  "finale": true,
+  "area": "dark-ch35",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Baby in the Morning",
+   "pages": [
+    [
+     "Jet sat on the rock all night with the egg in his claws. He kept it warm with his body. He didn’t sleep at all.",
+     "The egg was smooth and gold. Smooth is soft, with nothing rough on it, like a stone from a river.",
+     "Every now and then it gave a little jump. Tap. Tap, tap."
+    ],
+    [
+     "When the sun came up over the sea, the smooth gold egg opened a little. Then a little more. Then there was a hole.",
+     "Out of the hole came a tiny gold nose. Then a pair of tiny gold wings. A pair is two of something, like a pair of shoes or a pair of eyes.",
+     "And then the whole baby dragon was there, in Jet’s claws, wet and gold, with very big eyes."
+    ],
+    [
+     "The baby looked up at Jet with big eyes. Then it opened its mouth. There was not one tooth in it. A tooth is one of the hard white things in your mouth.",
+     "“Breakfast?” said the baby dragon.",
+     "Jet laughed. It was the first time he had laughed for a long time."
+    ],
+    [
+     "Artus woke up and came running across the sand. When he saw the baby, he stopped.",
+     "“It came out,” said Jet. “Just now. It says breakfast.”",
+     "Artus laughed too. “That was Pip’s first word too,” he said. “It’s a dragon thing.”",
+     "Jet gave the baby a little piece of banana. The baby ate it, and then it ate Jet’s claw too, but it didn’t hurt. Not one tooth."
+    ],
+    [
+     "The kiwi came and looked at the baby. The old turtle came very slowly and looked too.",
+     "“Well,” said the turtle. “A baby dragon on my beach. That is new.”",
+     "The baby looked at Jet and put its head against him. It did not look at Artus, or at the turtle, or at the kiwi. Only at Jet.",
+     "“It thinks you are its mother,” said Artus."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "kiwi",
+    "running",
+    "shoes",
+    "tap",
+    "turtle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-hatch-a.webp",
+    "assets/adventures/dark-wizard/sk-hatch-a.webp",
+    "assets/adventures/dark-wizard/sk-hatch-a.webp",
+    "assets/adventures/dark-wizard/sk-hatch-a.webp",
+    "assets/adventures/dark-wizard/sk-hatch-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-hatch-m1",
+     "prompt": "What is a pair?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Two of something"
+      },
+      {
+       "id": "1",
+       "label": "A tiny nose"
+      },
+      {
+       "id": "2",
+       "label": "A gold egg"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "pair"
+    },
+    {
+     "id": "sk-hatch-m2",
+     "prompt": "How do you know the baby had no tooth?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet looked in its mouth"
+      },
+      {
+       "id": "1",
+       "label": "It bit Jet very hard"
+      },
+      {
+       "id": "2",
+       "label": "Artus told him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sk-hatch-m3",
+     "prompt": "Why did Artus laugh when the baby said “Breakfast?”",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was Pip’s first word too"
+      },
+      {
+       "id": "1",
+       "label": "The baby was funny to look at"
+      },
+      {
+       "id": "2",
+       "label": "Jet fell over"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Jet Will Try",
+   "targets": [
+    "grew",
+    "meaning",
+    "cub",
+    "given",
+    "try",
+    "pair",
+    "tooth",
+    "smooth"
+   ],
+   "pages": [
+    [
+     "Jet looked down at the baby in his claws. It was so small. It needs me, he thought.",
+     "And a hundred more like it were in Vorn’s castle, under a net of lightning, with a king who only wanted their fire.",
+     "Jet looked at the storm a long way away, black over the sea. And something in him grew strong. It grew, and it grew."
+    ],
+    [
+     "“Artus,” he said. “What is the meaning of big?”",
+     "“The meaning?” said Artus.",
+     "“The meaning,” said Jet. “What it really is. Is big when your wings are big? Or is it something else?”",
+     "Artus thought about it. “I think big is when you don’t run away,” he said. “Even when you are scared.”"
+    ],
+    [
+     "Jet thought about the voice in the stars. “The voice said something,” he said. “It said every big dragon was small once. Like a cub.”",
+     "Flint opened his eyes. “A cub?” he said.",
+     "“A cub is a very young lion or bear,” said Artus. “Or a young dragon, I think. A cub is not big yet. But it grows.”"
+    ],
+    [
+     "Jet stood up. He gave the baby to Artus, very slowly.",
+     "“I’m going back,” he said. “To the gate. To Vorn’s castle. I want to try to make it right.”",
+     "“You will try?” said Artus. “Really?”",
+     "“I will try,” said Jet. “I can’t say I can do it. But I will try.”"
+    ],
+    [
+     "The old turtle looked at him for a long time.",
+     "“Well,” he said. “That is the most a dragon can do. You were given a lot of love, little one, and a lot of fire. Don’t keep them on a beach. They were given to you for a reason.”",
+     "Then he went back to sleep."
+    ],
+    [
+     "Jet stood at the end of the island and looked at the storm. The sun was on his red back. The wind was in his green wings.",
+     "He was still a little dragon. He had a lot to grow, and he was ready to begin.",
+     "And something told Artus that Jet would grow up a lot more quickly than anyone thought."
+    ]
+   ],
+   "stretch": [
+    "bear",
+    "claws",
+    "storm",
+    "turtle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sk-hatch-b.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sk-hatch-q1",
+     "prompt": "What does Artus think big really is?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Not to run away, even when you are scared"
+      },
+      {
+       "id": "1",
+       "label": "When your wings are big"
+      },
+      {
+       "id": "2",
+       "label": "When you are the oldest"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sk-hatch-q2",
+     "prompt": "What is a cub?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A very young lion or bear, not big yet"
+      },
+      {
+       "id": "1",
+       "label": "A kind of egg"
+      },
+      {
+       "id": "2",
+       "label": "An old dragon"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "cub"
+    },
+    {
+     "id": "sk-hatch-q3",
+     "prompt": "Why does Jet only say he will try?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He can’t say for sure that he can do it"
+      },
+      {
+       "id": "1",
+       "label": "He does not want to go"
+      },
+      {
+       "id": "2",
+       "label": "Artus told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sk-hatch-q4",
+     "prompt": "What did the turtle mean by “Don’t keep them on a beach”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Use your love and fire to help others"
+      },
+      {
+       "id": "1",
+       "label": "Leave the beach for a holiday"
+      },
+      {
+       "id": "2",
+       "label": "Keep the fruit for later"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -5836,6 +9726,48 @@
    "hr-guard",
    "hr-ring",
    "hr-home"
+  ]
+ },
+ {
+  "id": "little-jet",
+  "name": "Little Jet",
+  "shortName": "Little Jet",
+  "scene": "assets/adventures/dark-wizard/jg-sky-a.webp",
+  "coverAlt": "Little Jet and Flint race around tall white clouds above the sky.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Jet wants to be big like Pip. A year of happy days, and then a stranger at the gate.",
+  "ending": "You finished chapter 11! Vorn has the eggs, and Jet flew away into the storm.",
+  "prize": "Friend of Little Jet",
+  "missions": [
+   "jg-small",
+   "jg-lake",
+   "jg-hat",
+   "jg-snow",
+   "jg-sky",
+   "jg-stranger",
+   "jg-storm"
+  ]
+ },
+ {
+  "id": "storm-king",
+  "name": "The Storm King",
+  "shortName": "Storm King",
+  "scene": "assets/adventures/dark-wizard/sk-hatch-a.webp",
+  "coverAlt": "A tiny gold baby dragon looks up at little Jet at sunrise.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Vorn’s storm is everywhere, and Jet is gone. Can you find him?",
+  "ending": "You read the whole story by yourself! Jet is ready to grow up.",
+  "prize": "Finder of Jet",
+  "missions": [
+   "sk-dark",
+   "sk-past",
+   "sk-search",
+   "sk-island",
+   "sk-cloud",
+   "sk-stars",
+   "sk-hatch"
   ]
  }
 ];
