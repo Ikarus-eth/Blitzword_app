@@ -676,9 +676,16 @@
         "little Jet (small)"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "a2a3639d0221868b6711e4c713b66aaa53451fab0784d039e3cbb2bd1feaf668",
+      "generatedAt": "2026-12-05T17:08:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
