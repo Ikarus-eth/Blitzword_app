@@ -206,9 +206,16 @@
         "Gus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "43e25b3cdd04350a571e5b8a2f73c6a3a6e996ce9bb90842191abd0ebd50c4e6",
+      "generatedAt": "2026-12-05T16:29:11+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-snow-b",
