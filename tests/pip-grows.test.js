@@ -16,7 +16,7 @@ function readPart(s,id,{wrongFirst=false}={}){
 }
 test('content: four story-only parts of about 1,000 words, three questions each, every picture present',()=>{
  assert.deepEqual(Content.dragonStages.map(x=>[x.name,x.xp]),[['Small Pip',0],['Big Pip',15000],['Ride on Pip',45000],['Flying Pip',70000]]);
- assert.deepEqual(Content.growth,{holdXP:44000,stage:2,campaign:'pip-grows'});
+ assert.deepEqual(Content.growth,{holdXP:44000,stage:2,campaign:'pip-grows',tabAfter:'wizard-tower'});
  assert.equal(G.missions.length,4);const words=G.missions.reduce((n,m)=>n+m.story.words,0);assert.ok(words>=900&&words<=1100,words);
  const fs=require('fs');
  for(const m of G.missions){assert.equal(m.storyOnly,true);assert.equal(m.story.questions.length,3);assert.deepEqual(m.families,[]);

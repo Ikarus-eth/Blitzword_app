@@ -53,10 +53,11 @@ test('playing a finished quest again never locks the next quests (wind tower rep
  for(const id of ['star-post','crystal-pass','snow-garden','cloud-lift','wind-tower'])A.stats(s,id).completedAt=at;
  assert.equal(C.startMission(s,'wind-tower',NOW),true);const c=A.of(s).current;assert.equal(c.replay,true);
  assert.equal(A.blocking(s,'pine-store'),false);assert.equal(A.unlocked(s,'moon-steps'),false,'the replay does not count as the stores');
- // In a live fight the replay holds until the fight ends; any other phase can be left.
- assert.equal(C.startMissionBattle(s,NOW),true);assert.equal(A.blocking(s,'pine-store'),true);assert.equal(C.startMission(s,'pine-store',NOW),false);
- s.battle=null;c.phase='retry';c.retryFromStep=2;c.retryTargetStep=0;assert.equal(A.blocking(s,'pine-store'),false);
+ // 5 December 2026: a replay can be left in any phase, a live fight included (a First Spark replay sat in its fight and
+ // locked chapter 11 for Artus). The replay's fight is dropped; a new quest starts with no fight.
+ assert.equal(C.startMissionBattle(s,NOW),true);assert.ok(s.battle);assert.equal(A.blocking(s,'pine-store'),false);
  assert.equal(C.startMission(s,'pine-store',NOW),true);assert.equal(A.of(s).current.missionId,'pine-store');assert.equal(A.of(s).current.replay,false);
+ assert.equal(s.battle,null);assert.equal(A.of(s).current.phase,'intro');
  assert.equal(A.stats(s,'wind-tower').completedAt,at,'the gold star piece stays earned');
  A.stats(s,'pine-store').completedAt=at;A.of(s).current.phase='complete';assert.equal(A.unlocked(s,'moon-steps'),true);assert.equal(C.startMission(s,'moon-steps',NOW),true);
  // A first attempt (no treasure yet) still has to be finished or retried before another quest starts.

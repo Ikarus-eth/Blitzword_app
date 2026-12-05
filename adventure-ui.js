@@ -129,22 +129,41 @@
       panel.append(button(second?'Read story 2 of 2':c.read?.which===0?'Go on with the story':'Read the story','greenButton',()=>act(()=>A.skipToStory(s,Date.now()))),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
+    // Chapter tabs (5 December 2026): the Pip stories sit after the chapter they belong to and are numbered 6¾ and 9¾,
+    // not 13 and 14; the chapters keep their own numbers 1–12.
+    function tabOrder(){
+      const order=[];
+      for(const c of D.campaigns.filter(c=>!c.growth)){order.push(c);order.push(...D.campaigns.filter(g=>g.growth&&A.growthOf(g.id)?.tabAfter===c.id));}
+      return [...order,...D.campaigns.filter(c=>!order.includes(c))];
+    }
+    function tabNumber(campaign){
+      const chapters=D.campaigns.filter(c=>!c.growth);
+      if(!campaign.growth)return String(chapters.indexOf(campaign)+1);
+      const after=chapters.findIndex(c=>c.id===A.growthOf(campaign.id)?.tabAfter);
+      return after>=0?(after+1)+'¾':String(D.campaigns.indexOf(campaign)+1);
+    }
     function renderHub(){
       stopTiming();if(mapViewer){mapCamera=mapViewer.snapshot();mapViewer.destroy();mapViewer=null;}const s=ctx.state(),e=A.of(s),report=A.report(s);ctx.show('adventureHub');
       const screen=$('#adventureHub');screen.replaceChildren();
       const c=D.campaigns.find(c=>c.id===e.selectedCampaign)||D.campaigns[0];
       screen.style.backgroundImage='linear-gradient(180deg,#10282088,#10282044 40%,#102820bb),url("'+c.scene+'")';
       const top=el('div','adventureTop'),tabs=el('nav','campaignTabs');tabs.setAttribute('aria-label','Choose a campaign');
-      D.campaigns.forEach((campaign,i)=>{if(campaign.growth&&!A.growthOpen(s,campaign.id))return;const open=campaign.growth||A.stageReady(s,campaign.id)&&D.campaigns.slice(0,i).every(prior=>prior.growth||A.campaignComplete(s,prior.id));const b=button((i+1)+'. '+campaign.shortName,'campaignTab'+(c.id===campaign.id?' selected':''),()=>{e.selectedCampaign=campaign.id;if(ctx.save())renderHub();});b.disabled=!open;b.setAttribute('aria-pressed',String(c.id===campaign.id));if(!open)b.title=A.stageReady(s,campaign.id)?'Finish '+D.campaigns[i-1].shortName+' to open this campaign.':ctx.dragonText('Opens when Pip can fly.');if(campaign.growth)b.classList.add('growthTab');tabs.append(b);});
+      tabOrder().forEach(campaign=>{const i=D.campaigns.indexOf(campaign);if(campaign.growth&&!A.growthOpen(s,campaign.id))return;const open=campaign.growth||A.stageReady(s,campaign.id)&&D.campaigns.slice(0,i).every(prior=>prior.growth||A.campaignComplete(s,prior.id));const b=button(tabNumber(campaign)+'. '+campaign.shortName,'campaignTab'+(c.id===campaign.id?' selected':''),()=>{e.selectedCampaign=campaign.id;if(ctx.save())renderHub();});b.disabled=!open;b.setAttribute('aria-pressed',String(c.id===campaign.id));if(!open)b.title=A.stageReady(s,campaign.id)?'Finish '+D.campaigns[i-1].shortName+' to open this campaign.':ctx.dragonText('Opens when Pip can fly.');if(campaign.growth)b.classList.add('growthTab');tabs.append(b);});
       const book=button('Creature Book · '+report.seen+'/'+Content.creatures.length,'bookLauncher',()=>openBook());book.insertAdjacentHTML('afterbegin',icon('leaf'));
       // Turtle Race is always offered: a separate page with its own stats, never the learner save.
       const race=button('Turtle race','raceLauncher',ctx.turtleRace);race.id='hubTurtleRace';race.setAttribute('aria-label','Open Turtle race: three reading races against the turtle');race.insertAdjacentHTML('afterbegin','<img src="assets/turtle-race/turtle.webp" alt="" aria-hidden="true">');
       const launchers=el('div','hubLaunchers');launchers.append(race,book);top.append(tabs,launchers);screen.append(top);
       const done=c.missions.filter(id=>e.missions[id]?.completedAt).length;
-      screen.append(heading('Adventure '+(D.campaigns.indexOf(c)+1)+' · '+done+'/'+c.missions.length+' treasures',c.name,done===c.missions.length?c.ending:c.story&&!c.growth&&c.missions.some(id=>A.fightsSkipped(s,D.byId[id]))?fightless(c.intro):c.intro));
+      screen.append(heading('Adventure '+tabNumber(c)+' · '+done+'/'+c.missions.length+' treasures',c.name,done===c.missions.length?c.ending:c.story&&!c.growth&&c.missions.some(id=>A.fightsSkipped(s,D.byId[id]))?fightless(c.intro):c.intro));
       if(c.id==='star-trail')screen.append(button('Read a star message · about 1 minute','greenButton',()=>{if(ctx.save())location.href='assets/oral-reading/?sky='+encodeURIComponent(e.current?.missionId&&c.missions.includes(e.current.missionId)?e.current.missionId:c.missions.find(id=>!e.missions[id]?.completedAt)||c.missions[0]);}));
       if(A.growthDue(s))screen.append(growthBanner(s));
-      if(e.current&&e.current.phase!=='complete'){
+      // A quest played again never hides a new one (5 December 2026: after chapter 10 a replay of The First Spark was
+      // offered instead of chapter 11). The next new quest comes first; the replay stays one tap away.
+      const ahead=A.leavableReplay(s)?A.nextOpen(s):null;
+      if(ahead){
+        const go=button('Continue the story: '+ahead.name,'greenButton missionResume',()=>ctx.launch(ahead.id));go.id='missionResume';screen.append(go);
+        const again=button('Keep playing again: '+D.byId[e.current.missionId].name+' · '+A.progress(s).left+' steps left','textButton',()=>ctx.launch(e.current.missionId));again.id='replayResume';screen.append(again);
+      }else if(e.current&&e.current.phase!=='complete'){
         const current=D.byId[e.current.missionId],resume=button((e.current.replay?'Keep playing again: ':'Continue ')+current.name+' · '+A.progress(s).left+' steps left','greenButton missionResume',()=>ctx.launch(current.id));resume.id='missionResume';screen.append(resume);
       }else if(e.parked&&!A.growthDue(s)){
         const parked=D.byId[e.parked.missionId],resume=button('Continue '+parked.name,'greenButton missionResume',()=>ctx.launch(parked.id));resume.id='missionResume';screen.append(resume);
