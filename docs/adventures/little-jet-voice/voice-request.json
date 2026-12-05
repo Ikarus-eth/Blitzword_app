@@ -1,0 +1,2158 @@
+{
+ "version": "dark-wizard-ch1112-20261205-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1112",
+ "say": {},
+ "slow": [
+  "w:vorn",
+  "w:rubi",
+  "w:hen",
+  "w:cub",
+  "w:won",
+  "w:lay",
+  "w:net",
+  "w:yard",
+  "w:week",
+  "w:sign",
+  "w:pair"
+ ],
+ "items": [
+  {
+   "id": "w:summer",
+   "text": "summer"
+  },
+  {
+   "id": "m:summer",
+   "text": "Summer is the hot season, when the days are long."
+  },
+  {
+   "id": "w:early",
+   "text": "early"
+  },
+  {
+   "id": "m:early",
+   "text": "Early means before the usual time, or at the start of the day."
+  },
+  {
+   "id": "w:short",
+   "text": "short"
+  },
+  {
+   "id": "m:short",
+   "text": "Short means not long or not tall."
+  },
+  {
+   "id": "w:catch",
+   "text": "catch"
+  },
+  {
+   "id": "m:catch",
+   "text": "To catch is to take something that is flying or falling."
+  },
+  {
+   "id": "w:year",
+   "text": "year"
+  },
+  {
+   "id": "m:year",
+   "text": "A year is a long time: twelve months."
+  },
+  {
+   "id": "w:swimming",
+   "text": "swimming"
+  },
+  {
+   "id": "m:swimming",
+   "text": "Swimming is moving in water with your arms and legs."
+  },
+  {
+   "id": "w:towel",
+   "text": "towel"
+  },
+  {
+   "id": "m:towel",
+   "text": "A towel is a soft cloth that you make your body dry with."
+  },
+  {
+   "id": "w:fun",
+   "text": "fun"
+  },
+  {
+   "id": "m:fun",
+   "text": "Fun is something that makes you happy when you do it."
+  },
+  {
+   "id": "w:enjoy",
+   "text": "enjoy"
+  },
+  {
+   "id": "m:enjoy",
+   "text": "To enjoy something is to like doing it and be happy."
+  },
+  {
+   "id": "w:cook",
+   "text": "cook"
+  },
+  {
+   "id": "m:cook",
+   "text": "To cook is to make food hot so you can eat it."
+  },
+  {
+   "id": "w:barn",
+   "text": "barn"
+  },
+  {
+   "id": "m:barn",
+   "text": "A barn is a big farm house for animals and their food."
+  },
+  {
+   "id": "w:cow",
+   "text": "cow"
+  },
+  {
+   "id": "m:cow",
+   "text": "A cow is a big farm animal that gives us milk."
+  },
+  {
+   "id": "w:sheep",
+   "text": "sheep"
+  },
+  {
+   "id": "m:sheep",
+   "text": "A sheep is a farm animal with soft white hair. We make warm things from it."
+  },
+  {
+   "id": "w:autumn",
+   "text": "autumn"
+  },
+  {
+   "id": "m:autumn",
+   "text": "Autumn is the season after summer, when the leaves go red and gold and fall down."
+  },
+  {
+   "id": "w:learn",
+   "text": "learn"
+  },
+  {
+   "id": "m:learn",
+   "text": "To learn is to find out how to do something new."
+  },
+  {
+   "id": "w:mistake",
+   "text": "mistake"
+  },
+  {
+   "id": "m:mistake",
+   "text": "A mistake is something you did not mean to do, or did not do right."
+  },
+  {
+   "id": "w:question",
+   "text": "question"
+  },
+  {
+   "id": "m:question",
+   "text": "A question is what you ask when you want to know something."
+  },
+  {
+   "id": "w:guess",
+   "text": "guess"
+  },
+  {
+   "id": "m:guess",
+   "text": "To guess is to say what you think the answer is when you don’t know for sure."
+  },
+  {
+   "id": "w:throw",
+   "text": "throw"
+  },
+  {
+   "id": "m:throw",
+   "text": "To throw is to make something fly through the air from your hand."
+  },
+  {
+   "id": "w:branch",
+   "text": "branch"
+  },
+  {
+   "id": "m:branch",
+   "text": "A branch grows out of the side of a tree, and the leaves grow on it."
+  },
+  {
+   "id": "w:season",
+   "text": "season"
+  },
+  {
+   "id": "m:season",
+   "text": "A season is one of the four parts of the year: spring, summer, autumn and winter."
+  },
+  {
+   "id": "w:winter",
+   "text": "winter"
+  },
+  {
+   "id": "m:winter",
+   "text": "Winter is the cold season, when there can be snow."
+  },
+  {
+   "id": "w:weather",
+   "text": "weather"
+  },
+  {
+   "id": "m:weather",
+   "text": "The weather is what the sky does: sun, rain, wind or snow."
+  },
+  {
+   "id": "w:doctor",
+   "text": "doctor"
+  },
+  {
+   "id": "m:doctor",
+   "text": "A doctor is someone who knows how to help you when you are ill."
+  },
+  {
+   "id": "w:carrying",
+   "text": "carrying"
+  },
+  {
+   "id": "m:carrying",
+   "text": "Carrying a thing is having it with you as you go."
+  },
+  {
+   "id": "w:fallen",
+   "text": "fallen"
+  },
+  {
+   "id": "m:fallen",
+   "text": "Fallen means come down from above."
+  },
+  {
+   "id": "w:awake",
+   "text": "awake"
+  },
+  {
+   "id": "m:awake",
+   "text": "Awake means not sleeping."
+  },
+  {
+   "id": "w:cool",
+   "text": "cool"
+  },
+  {
+   "id": "m:cool",
+   "text": "Cool means a little cold."
+  },
+  {
+   "id": "w:spring",
+   "text": "spring"
+  },
+  {
+   "id": "m:spring",
+   "text": "Spring is the season after winter, when the flowers come out."
+  },
+  {
+   "id": "w:often",
+   "text": "often"
+  },
+  {
+   "id": "m:often",
+   "text": "Often is another word for many times."
+  },
+  {
+   "id": "w:baby",
+   "text": "baby"
+  },
+  {
+   "id": "m:baby",
+   "text": "A baby is a very, very young child or animal, only just born."
+  },
+  {
+   "id": "w:large",
+   "text": "large"
+  },
+  {
+   "id": "m:large",
+   "text": "Large is another word for big."
+  },
+  {
+   "id": "w:count",
+   "text": "count"
+  },
+  {
+   "id": "m:count",
+   "text": "To count is to say the numbers one, two, three, to find how many."
+  },
+  {
+   "id": "w:whole",
+   "text": "whole"
+  },
+  {
+   "id": "m:whole",
+   "text": "Whole means all of it. The whole cake."
+  },
+  {
+   "id": "w:clear",
+   "text": "clear"
+  },
+  {
+   "id": "m:clear",
+   "text": "Clear means easy to see through, with no clouds."
+  },
+  {
+   "id": "w:won",
+   "text": "won"
+  },
+  {
+   "id": "m:won",
+   "text": "Won means was the first or the best in a game or a race."
+  },
+  {
+   "id": "w:speak",
+   "text": "speak"
+  },
+  {
+   "id": "m:speak",
+   "text": "To speak is to say words."
+  },
+  {
+   "id": "w:seem",
+   "text": "seem"
+  },
+  {
+   "id": "m:seem",
+   "text": "To seem is to look like something, but maybe it is not."
+  },
+  {
+   "id": "w:reason",
+   "text": "reason"
+  },
+  {
+   "id": "m:reason",
+   "text": "A reason is the why of something."
+  },
+  {
+   "id": "m:choose",
+   "text": "To choose is to take one thing and not the other."
+  },
+  {
+   "id": "w:join",
+   "text": "join"
+  },
+  {
+   "id": "m:join",
+   "text": "To join is to come and do it with someone."
+  },
+  {
+   "id": "w:unless",
+   "text": "unless"
+  },
+  {
+   "id": "m:unless",
+   "text": "Unless is like if not."
+  },
+  {
+   "id": "w:share",
+   "text": "share"
+  },
+  {
+   "id": "m:share",
+   "text": "To share is to give some to others."
+  },
+  {
+   "id": "w:sign",
+   "text": "sign"
+  },
+  {
+   "id": "m:sign",
+   "text": "A sign shows you something without words."
+  },
+  {
+   "id": "w:caught",
+   "text": "caught"
+  },
+  {
+   "id": "m:caught",
+   "text": "Caught means took and held, so it could not get away."
+  },
+  {
+   "id": "w:pulled",
+   "text": "pulled"
+  },
+  {
+   "id": "m:pulled",
+   "text": "Pulled means took hold of something and made it come to you."
+  },
+  {
+   "id": "w:net",
+   "text": "net"
+  },
+  {
+   "id": "m:net",
+   "text": "A net is like a big bag full of holes. People catch fish in nets."
+  },
+  {
+   "id": "w:rest",
+   "text": "rest"
+  },
+  {
+   "id": "m:rest",
+   "text": "The rest is all the others, or all the time that is left."
+  },
+  {
+   "id": "w:known",
+   "text": "known"
+  },
+  {
+   "id": "m:known",
+   "text": "Known means you have been knowing it for some time."
+  },
+  {
+   "id": "w:wear",
+   "text": "wear"
+  },
+  {
+   "id": "m:wear",
+   "text": "To wear something is to have it on your body, like a coat or a chain."
+  },
+  {
+   "id": "w:fact",
+   "text": "fact"
+  },
+  {
+   "id": "m:fact",
+   "text": "A fact is something that is true."
+  },
+  {
+   "id": "w:crowd",
+   "text": "crowd"
+  },
+  {
+   "id": "m:crowd",
+   "text": "A crowd is a lot of people, or a lot of dragons, all in one place."
+  },
+  {
+   "id": "w:kitchen",
+   "text": "kitchen"
+  },
+  {
+   "id": "m:kitchen",
+   "text": "A kitchen is the room where you make food."
+  },
+  {
+   "id": "w:milk",
+   "text": "milk"
+  },
+  {
+   "id": "m:milk",
+   "text": "Milk is a white drink. Cows give us milk."
+  },
+  {
+   "id": "w:spoon",
+   "text": "spoon"
+  },
+  {
+   "id": "m:spoon",
+   "text": "A spoon is what you eat soup with."
+  },
+  {
+   "id": "w:begin",
+   "text": "begin"
+  },
+  {
+   "id": "m:begin",
+   "text": "To begin is to start."
+  },
+  {
+   "id": "w:thinking",
+   "text": "thinking"
+  },
+  {
+   "id": "m:thinking",
+   "text": "Thinking is using your head to make a plan or find an answer."
+  },
+  {
+   "id": "w:feeling",
+   "text": "feeling"
+  },
+  {
+   "id": "m:feeling",
+   "text": "Feeling is how you are inside: happy, sad, scared or angry."
+  },
+  {
+   "id": "w:whether",
+   "text": "whether"
+  },
+  {
+   "id": "m:whether",
+   "text": "Whether is like if, when there are two ways it can go."
+  },
+  {
+   "id": "w:week",
+   "text": "week"
+  },
+  {
+   "id": "m:week",
+   "text": "A week is seven days."
+  },
+  {
+   "id": "w:brother",
+   "text": "brother"
+  },
+  {
+   "id": "m:brother",
+   "text": "Your brother is a boy who has the same mother and father as you."
+  },
+  {
+   "id": "w:sister",
+   "text": "sister"
+  },
+  {
+   "id": "m:sister",
+   "text": "Your sister is a girl who has the same mother and father as you."
+  },
+  {
+   "id": "w:prince",
+   "text": "prince"
+  },
+  {
+   "id": "m:prince",
+   "text": "A prince is the boy of a king or a queen."
+  },
+  {
+   "id": "w:princess",
+   "text": "princess"
+  },
+  {
+   "id": "m:princess",
+   "text": "A princess is the girl of a king or a queen."
+  },
+  {
+   "id": "w:change",
+   "text": "change"
+  },
+  {
+   "id": "m:change",
+   "text": "To change is to be different from before."
+  },
+  {
+   "id": "w:built",
+   "text": "built"
+  },
+  {
+   "id": "m:built",
+   "text": "Built means made, like a house or a castle."
+  },
+  {
+   "id": "w:duck",
+   "text": "duck"
+  },
+  {
+   "id": "m:duck",
+   "text": "A duck is a bird that can swim. It says quack."
+  },
+  {
+   "id": "w:hen",
+   "text": "hen"
+  },
+  {
+   "id": "m:hen",
+   "text": "A hen is a farm bird that gives us eggs."
+  },
+  {
+   "id": "w:goat",
+   "text": "goat"
+  },
+  {
+   "id": "w:lamb",
+   "text": "lamb"
+  },
+  {
+   "id": "m:lamb",
+   "text": "A lamb is a baby sheep."
+  },
+  {
+   "id": "w:pony",
+   "text": "pony"
+  },
+  {
+   "id": "m:pony",
+   "text": "A pony is a small horse."
+  },
+  {
+   "id": "w:rough",
+   "text": "rough"
+  },
+  {
+   "id": "m:rough",
+   "text": "Rough means not smooth. Rough water has big waves."
+  },
+  {
+   "id": "w:fence",
+   "text": "fence"
+  },
+  {
+   "id": "m:fence",
+   "text": "A fence is like a wall made of wood, to keep animals in."
+  },
+  {
+   "id": "w:yard",
+   "text": "yard"
+  },
+  {
+   "id": "m:yard",
+   "text": "A yard is the place around a house or a barn."
+  },
+  {
+   "id": "w:beach",
+   "text": "beach"
+  },
+  {
+   "id": "m:beach",
+   "text": "A beach is where the sand meets the sea."
+  },
+  {
+   "id": "w:holiday",
+   "text": "holiday"
+  },
+  {
+   "id": "m:holiday",
+   "text": "A holiday is time when you don’t go to school or work, and you rest or play."
+  },
+  {
+   "id": "w:banana",
+   "text": "banana"
+  },
+  {
+   "id": "m:banana",
+   "text": "A banana is a long yellow fruit."
+  },
+  {
+   "id": "w:lay",
+   "text": "lay"
+  },
+  {
+   "id": "m:lay",
+   "text": "Lay means was lying down. He lay on the sand."
+  },
+  {
+   "id": "w:problem",
+   "text": "problem"
+  },
+  {
+   "id": "m:problem",
+   "text": "A problem is something that is hard to make right."
+  },
+  {
+   "id": "w:usually",
+   "text": "usually"
+  },
+  {
+   "id": "m:usually",
+   "text": "Usually means most of the time."
+  },
+  {
+   "id": "w:fruit",
+   "text": "fruit"
+  },
+  {
+   "id": "m:fruit",
+   "text": "Fruit is sweet food that grows on trees and plants, like apples and bananas."
+  },
+  {
+   "id": "w:fresh",
+   "text": "fresh"
+  },
+  {
+   "id": "m:fresh",
+   "text": "Fresh means new and good, just taken or just made."
+  },
+  {
+   "id": "w:clue",
+   "text": "clue"
+  },
+  {
+   "id": "m:clue",
+   "text": "A clue is a little thing that helps you find the answer."
+  },
+  {
+   "id": "w:somewhere",
+   "text": "somewhere"
+  },
+  {
+   "id": "m:somewhere",
+   "text": "Somewhere is a place, but you don’t know which place."
+  },
+  {
+   "id": "w:towards",
+   "text": "towards"
+  },
+  {
+   "id": "m:towards",
+   "text": "Towards is the way to something."
+  },
+  {
+   "id": "w:during",
+   "text": "during"
+  },
+  {
+   "id": "m:during",
+   "text": "During means while something is going on."
+  },
+  {
+   "id": "w:cover",
+   "text": "cover"
+  },
+  {
+   "id": "m:cover",
+   "text": "A cover is something you put over a thing to hide it or keep it warm."
+  },
+  {
+   "id": "w:less",
+   "text": "less"
+  },
+  {
+   "id": "m:less",
+   "text": "Less means not so much."
+  },
+  {
+   "id": "w:monster",
+   "text": "monster"
+  },
+  {
+   "id": "m:monster",
+   "text": "A monster is something big and bad that you are scared of."
+  },
+  {
+   "id": "w:hero",
+   "text": "hero"
+  },
+  {
+   "id": "m:hero",
+   "text": "A hero is someone who is brave and helps others."
+  },
+  {
+   "id": "w:rode",
+   "text": "rode"
+  },
+  {
+   "id": "m:rode",
+   "text": "Rode means sat on an animal or a dragon as it went along."
+  },
+  {
+   "id": "w:send",
+   "text": "send"
+  },
+  {
+   "id": "m:send",
+   "text": "To send is to make something go to another place."
+  },
+  {
+   "id": "w:although",
+   "text": "although"
+  },
+  {
+   "id": "m:although",
+   "text": "Although is like even if. Although it was cold, he went out."
+  },
+  {
+   "id": "w:however",
+   "text": "however"
+  },
+  {
+   "id": "m:however",
+   "text": "However is like but. It was cold. However, he went out."
+  },
+  {
+   "id": "w:listening",
+   "text": "listening"
+  },
+  {
+   "id": "m:listening",
+   "text": "Listening is when you are quiet and use your ears."
+  },
+  {
+   "id": "w:body",
+   "text": "body"
+  },
+  {
+   "id": "m:body",
+   "text": "Your body is all of you: head, arms, legs, tummy and back."
+  },
+  {
+   "id": "w:finish",
+   "text": "finish"
+  },
+  {
+   "id": "m:finish",
+   "text": "To finish is to come to the end."
+  },
+  {
+   "id": "w:grew",
+   "text": "grew"
+  },
+  {
+   "id": "m:grew",
+   "text": "Grew means grow, in the past. He grew big."
+  },
+  {
+   "id": "w:meaning",
+   "text": "meaning"
+  },
+  {
+   "id": "m:meaning",
+   "text": "The meaning of a word is what it says or is about."
+  },
+  {
+   "id": "w:cub",
+   "text": "cub"
+  },
+  {
+   "id": "m:cub",
+   "text": "A cub is a very young lion or bear. It is not big yet, but it grows."
+  },
+  {
+   "id": "w:given",
+   "text": "given"
+  },
+  {
+   "id": "m:given",
+   "text": "Given means handed to you, as a present."
+  },
+  {
+   "id": "w:pair",
+   "text": "pair"
+  },
+  {
+   "id": "m:pair",
+   "text": "A pair is two of something, like a pair of shoes."
+  },
+  {
+   "id": "w:tooth",
+   "text": "tooth"
+  },
+  {
+   "id": "m:tooth",
+   "text": "A tooth is one of the hard white things in your mouth."
+  },
+  {
+   "id": "w:smooth",
+   "text": "smooth"
+  },
+  {
+   "id": "m:smooth",
+   "text": "Smooth means soft, with nothing rough on it, like a stone from a river."
+  },
+  {
+   "id": "w:nights",
+   "text": "nights"
+  },
+  {
+   "id": "m:nights",
+   "text": "Nights means more than one night."
+  },
+  {
+   "id": "w:pip's",
+   "text": "pip's"
+  },
+  {
+   "id": "w:splash",
+   "text": "splash"
+  },
+  {
+   "id": "m:splash",
+   "text": "A splash is the sound and the water when something falls into water."
+  },
+  {
+   "id": "w:claws",
+   "text": "claws"
+  },
+  {
+   "id": "m:claws",
+   "text": "Claws are the sharp nails on a dragon’s or an animal’s feet."
+  },
+  {
+   "id": "w:fair",
+   "text": "fair"
+  },
+  {
+   "id": "m:fair",
+   "text": "Fair means the same for everyone, with no one getting more."
+  },
+  {
+   "id": "q:jg-small-m1",
+   "text": "Why was early morning the best time to fly?"
+  },
+  {
+   "id": "q:jg-small-m2",
+   "text": "Jet was “very low”. What does that tell you?"
+  },
+  {
+   "id": "w:clouds",
+   "text": "clouds"
+  },
+  {
+   "id": "m:clouds",
+   "text": "Clouds are white or grey, high up in the sky."
+  },
+  {
+   "id": "q:jg-small-m3",
+   "text": "Why did Jet fall into the river?"
+  },
+  {
+   "id": "w:those",
+   "text": "those"
+  },
+  {
+   "id": "m:those",
+   "text": "Those means the ones over there."
+  },
+  {
+   "id": "w:egg",
+   "text": "egg"
+  },
+  {
+   "id": "m:egg",
+   "text": "An egg is round and has a shell. Baby birds and baby dragons come out of eggs."
+  },
+  {
+   "id": "q:jg-small-q1",
+   "text": "How long is a year, as Grandma tells it?"
+  },
+  {
+   "id": "w:tells",
+   "text": "tells"
+  },
+  {
+   "id": "m:tells",
+   "text": "Tells means tell. She tells them a story."
+  },
+  {
+   "id": "q:jg-small-q2",
+   "text": "What did Grandma say about the dragons in the stars?"
+  },
+  {
+   "id": "q:jg-small-q3",
+   "text": "What does Grandma mean by “You grow a little every day”?"
+  },
+  {
+   "id": "q:jg-small-q4",
+   "text": "Why did Jet want to wake up early?"
+  },
+  {
+   "id": "w:songs",
+   "text": "songs"
+  },
+  {
+   "id": "m:songs",
+   "text": "Songs are music with words that you sing."
+  },
+  {
+   "id": "w:let's",
+   "text": "let's"
+  },
+  {
+   "id": "w:bath",
+   "text": "bath"
+  },
+  {
+   "id": "m:bath",
+   "text": "A bath is a big tub of water that you wash in."
+  },
+  {
+   "id": "w:running",
+   "text": "running"
+  },
+  {
+   "id": "m:running",
+   "text": "Running means going fast on your legs."
+  },
+  {
+   "id": "w:i'm",
+   "text": "i'm"
+  },
+  {
+   "id": "m:im",
+   "text": "I’m means I am."
+  },
+  {
+   "id": "q:jg-lake-m1",
+   "text": "Why did Jet say “Dragons don’t go swimming”?"
+  },
+  {
+   "id": "q:jg-lake-m2",
+   "text": "How did Gus help Jet?"
+  },
+  {
+   "id": "q:jg-lake-m3",
+   "text": "“It was the most fun day of the summer.” What does that tell you?"
+  },
+  {
+   "id": "w:farm",
+   "text": "farm"
+  },
+  {
+   "id": "m:farm",
+   "text": "A farm is a place where people grow food and keep animals."
+  },
+  {
+   "id": "w:that's",
+   "text": "that's"
+  },
+  {
+   "id": "w:corn",
+   "text": "corn"
+  },
+  {
+   "id": "m:corn",
+   "text": "Corn is a tall plant with yellow seeds that you can cook and eat."
+  },
+  {
+   "id": "w:cows",
+   "text": "cows"
+  },
+  {
+   "id": "m:cows",
+   "text": "Cows are big farm animals that give us milk."
+  },
+  {
+   "id": "w:daisy",
+   "text": "Daisy"
+  },
+  {
+   "id": "m:daisy",
+   "text": "Daisy is the name of Gus’s big cow."
+  },
+  {
+   "id": "w:moo",
+   "text": "moo"
+  },
+  {
+   "id": "m:moo",
+   "text": "Moo is the sound a cow makes."
+  },
+  {
+   "id": "w:hid",
+   "text": "hid"
+  },
+  {
+   "id": "m:hid",
+   "text": "Hid means went where nobody could see him."
+  },
+  {
+   "id": "w:basket",
+   "text": "basket"
+  },
+  {
+   "id": "m:basket",
+   "text": "A basket is a light box or bag that you carry things in."
+  },
+  {
+   "id": "q:jg-lake-q1",
+   "text": "What is a towel for?"
+  },
+  {
+   "id": "q:jg-lake-q2",
+   "text": "Why didn’t Jet need a towel?"
+  },
+  {
+   "id": "q:jg-lake-q3",
+   "text": "Why did Jet hide behind Pip?"
+  },
+  {
+   "id": "q:jg-lake-q4",
+   "text": "Why did Jet’s face go very red?"
+  },
+  {
+   "id": "w:seasons",
+   "text": "seasons"
+  },
+  {
+   "id": "m:seasons",
+   "text": "The seasons are the four parts of the year: spring, summer, autumn and winter."
+  },
+  {
+   "id": "w:dragon's",
+   "text": "dragon's"
+  },
+  {
+   "id": "w:ah",
+   "text": "ah"
+  },
+  {
+   "id": "m:ah",
+   "text": "Ah is a sound you make just before you sneeze."
+  },
+  {
+   "id": "w:ahchoo",
+   "text": "ahchoo"
+  },
+  {
+   "id": "w:cup",
+   "text": "cup"
+  },
+  {
+   "id": "m:cup",
+   "text": "A cup is a small thing you drink from."
+  },
+  {
+   "id": "w:sorry",
+   "text": "sorry"
+  },
+  {
+   "id": "m:sorry",
+   "text": "Sorry is what you say when you did something wrong and you feel bad about it."
+  },
+  {
+   "id": "q:jg-hat-m1",
+   "text": "How many seasons are there in a year?"
+  },
+  {
+   "id": "w:twelve",
+   "text": "twelve"
+  },
+  {
+   "id": "m:twelve",
+   "text": "Twelve is the number after eleven. 12."
+  },
+  {
+   "id": "q:jg-hat-m2",
+   "text": "Where is a dragon’s fire, Oren says?"
+  },
+  {
+   "id": "q:jg-hat-m3",
+   "text": "Why did the fire come out of Jet’s nose?"
+  },
+  {
+   "id": "w:burn",
+   "text": "burn"
+  },
+  {
+   "id": "w:seen",
+   "text": "seen"
+  },
+  {
+   "id": "m:seen",
+   "text": "Seen means see, in the past. I have seen the sea."
+  },
+  {
+   "id": "w:frog",
+   "text": "frog"
+  },
+  {
+   "id": "m:frog",
+   "text": "A frog is a small green animal that jumps and lives near water."
+  },
+  {
+   "id": "w:afternoon",
+   "text": "afternoon"
+  },
+  {
+   "id": "m:afternoon",
+   "text": "The afternoon is the part of the day after lunch and before the evening."
+  },
+  {
+   "id": "w:questions",
+   "text": "questions"
+  },
+  {
+   "id": "m:questions",
+   "text": "Questions are what you ask when you want to know something."
+  },
+  {
+   "id": "w:grows",
+   "text": "grows"
+  },
+  {
+   "id": "m:grows",
+   "text": "Grows means gets bigger."
+  },
+  {
+   "id": "q:jg-hat-q1",
+   "text": "Why did Oren laugh?"
+  },
+  {
+   "id": "q:jg-hat-q2",
+   "text": "What does Oren think about a mistake?"
+  },
+  {
+   "id": "q:jg-hat-q3",
+   "text": "Oren said “Guess.” What did he want Jet to do?"
+  },
+  {
+   "id": "q:jg-hat-q4",
+   "text": "What did Jet learn that day?"
+  },
+  {
+   "id": "w:snow",
+   "text": "snow"
+  },
+  {
+   "id": "m:snow",
+   "text": "Snow is soft and white and very cold. It comes down from the sky in winter."
+  },
+  {
+   "id": "w:there's",
+   "text": "there's"
+  },
+  {
+   "id": "w:snowball",
+   "text": "snowball"
+  },
+  {
+   "id": "m:snowball",
+   "text": "A snowball is a ball of snow that you throw."
+  },
+  {
+   "id": "w:snowballs",
+   "text": "snowballs"
+  },
+  {
+   "id": "m:snowballs",
+   "text": "Snowballs are balls of snow that you throw."
+  },
+  {
+   "id": "w:snowman",
+   "text": "snowman"
+  },
+  {
+   "id": "m:snowman",
+   "text": "A snowman is a man made of big balls of snow."
+  },
+  {
+   "id": "w:balls",
+   "text": "balls"
+  },
+  {
+   "id": "m:balls",
+   "text": "Balls are round things. You can make balls of snow."
+  },
+  {
+   "id": "w:getting",
+   "text": "getting"
+  },
+  {
+   "id": "m:getting",
+   "text": "Getting means becoming. The weather is getting cold."
+  },
+  {
+   "id": "w:cough",
+   "text": "cough"
+  },
+  {
+   "id": "m:cough",
+   "text": "A cough is a loud sound from your chest when you are ill."
+  },
+  {
+   "id": "q:jg-snow-m1",
+   "text": "What is the weather?"
+  },
+  {
+   "id": "q:jg-snow-m2",
+   "text": "Why did Jet’s snowballs go soft?"
+  },
+  {
+   "id": "q:jg-snow-m3",
+   "text": "What was wrong with Grandma at the end?"
+  },
+  {
+   "id": "m:worse",
+   "text": "Worse means more bad."
+  },
+  {
+   "id": "w:i'll",
+   "text": "i'll"
+  },
+  {
+   "id": "w:reading",
+   "text": "reading"
+  },
+  {
+   "id": "m:reading",
+   "text": "Reading is looking at words and knowing what they say."
+  },
+  {
+   "id": "w:claw",
+   "text": "claw"
+  },
+  {
+   "id": "m:claw",
+   "text": "A claw is a sharp nail on a dragon’s or an animal’s foot."
+  },
+  {
+   "id": "q:jg-snow-q1",
+   "text": "Why couldn’t Pip fly to the tower?"
+  },
+  {
+   "id": "q:jg-snow-q2",
+   "text": "Why did Jet think he could go?"
+  },
+  {
+   "id": "q:jg-snow-q3",
+   "text": "Jet came back carrying the basket. What does that tell you?"
+  },
+  {
+   "id": "q:jg-snow-q4",
+   "text": "What did Grandma mean by “Not so small after all”?"
+  },
+  {
+   "id": "w:eggs",
+   "text": "eggs"
+  },
+  {
+   "id": "m:eggs",
+   "text": "Eggs are round and have a shell. Baby birds and baby dragons come out of eggs."
+  },
+  {
+   "id": "w:mother",
+   "text": "mother"
+  },
+  {
+   "id": "m:mother",
+   "text": "Your mother is your mum."
+  },
+  {
+   "id": "w:rubi",
+   "text": "Rubi"
+  },
+  {
+   "id": "m:rubi",
+   "text": "Rubi is the queen of the sky dragons. She is Pip’s mother."
+  },
+  {
+   "id": "w:queen",
+   "text": "queen"
+  },
+  {
+   "id": "m:queen",
+   "text": "A queen is a woman who rules a land. She has a crown."
+  },
+  {
+   "id": "w:flint",
+   "text": "Flint"
+  },
+  {
+   "id": "m:flint",
+   "text": "Flint is a young blue dragon who lives above the clouds."
+  },
+  {
+   "id": "w:race",
+   "text": "race"
+  },
+  {
+   "id": "m:race",
+   "text": "A race is when you try to be first to get to the end."
+  },
+  {
+   "id": "m:off",
+   "text": "Off means away from."
+  },
+  {
+   "id": "q:jg-sky-m1",
+   "text": "Why did Pip often fly up to see Rubi in spring?"
+  },
+  {
+   "id": "q:jg-sky-m2",
+   "text": "How was Jet first for a moment, before Flint?"
+  },
+  {
+   "id": "w:carried",
+   "text": "carried"
+  },
+  {
+   "id": "q:jg-sky-m3",
+   "text": "What does Flint think of Jet at the end?"
+  },
+  {
+   "id": "w:flies",
+   "text": "flies"
+  },
+  {
+   "id": "m:flies",
+   "text": "Flies means fly. The owl flies up into the sky."
+  },
+  {
+   "id": "w:slow",
+   "text": "slow"
+  },
+  {
+   "id": "w:nests",
+   "text": "nests"
+  },
+  {
+   "id": "m:nests",
+   "text": "A nest is a home that birds or dragons make for their eggs."
+  },
+  {
+   "id": "w:nest",
+   "text": "nest"
+  },
+  {
+   "id": "m:nest",
+   "text": "A nest is a bird’s home. Birds make nests with sticks."
+  },
+  {
+   "id": "w:ones",
+   "text": "ones"
+  },
+  {
+   "id": "m:ones",
+   "text": "Ones means more than one of something. Red ones and blue ones."
+  },
+  {
+   "id": "w:twenty",
+   "text": "twenty"
+  },
+  {
+   "id": "m:twenty",
+   "text": "Twenty is the number after nineteen. It is two tens."
+  },
+  {
+   "id": "w:hers",
+   "text": "hers"
+  },
+  {
+   "id": "m:hers",
+   "text": "Hers means it is for her, it is her thing."
+  },
+  {
+   "id": "w:gate",
+   "text": "gate"
+  },
+  {
+   "id": "m:gate",
+   "text": "A gate is a big door in a wall."
+  },
+  {
+   "id": "w:opens",
+   "text": "opens"
+  },
+  {
+   "id": "m:opens",
+   "text": "Opens means open. She opens the window."
+  },
+  {
+   "id": "w:trust",
+   "text": "trust"
+  },
+  {
+   "id": "m:trust",
+   "text": "To trust someone is to know that they will help you and not let you down."
+  },
+  {
+   "id": "w:babies",
+   "text": "babies"
+  },
+  {
+   "id": "m:babies",
+   "text": "Babies are very, very young children or animals."
+  },
+  {
+   "id": "q:jg-sky-q1",
+   "text": "Why did Jet stop at twenty when he wanted to count the eggs?"
+  },
+  {
+   "id": "q:jg-sky-q2",
+   "text": "What did Rubi mean by “the worst night of my whole life”?"
+  },
+  {
+   "id": "q:jg-sky-q3",
+   "text": "Who can open the white gate?"
+  },
+  {
+   "id": "q:jg-sky-q4",
+   "text": "What did Jet see in the dark cloud?"
+  },
+  {
+   "id": "w:hood",
+   "text": "hood"
+  },
+  {
+   "id": "m:hood",
+   "text": "A hood is the part of a coat that goes over your head."
+  },
+  {
+   "id": "q:jg-stranger-m1",
+   "text": "Why was Jet angry?"
+  },
+  {
+   "id": "q:jg-stranger-m2",
+   "text": "Why did Jet like the old dragon?"
+  },
+  {
+   "id": "q:jg-stranger-m3",
+   "text": "The gate will not open unless two dragons open it. What does that tell you?"
+  },
+  {
+   "id": "w:shows",
+   "text": "shows"
+  },
+  {
+   "id": "m:shows",
+   "text": "Shows means show. May shows them a door."
+  },
+  {
+   "id": "q:jg-stranger-q1",
+   "text": "Why didn’t Jet tell Artus about the old dragon?"
+  },
+  {
+   "id": "q:jg-stranger-q2",
+   "text": "Why did Jet want to help the old dragon?"
+  },
+  {
+   "id": "q:jg-stranger-q3",
+   "text": "What was the sign that the gate heard them?"
+  },
+  {
+   "id": "q:jg-stranger-q4",
+   "text": "Why is the black stone a bad sign?"
+  },
+  {
+   "id": "w:vorn",
+   "text": "Vorn"
+  },
+  {
+   "id": "m:vorn",
+   "text": "Vorn is a big storm dragon. He is Rubi’s brother."
+  },
+  {
+   "id": "w:years",
+   "text": "years"
+  },
+  {
+   "id": "m:years",
+   "text": "A year is a long time: 365 days. A hundred years is a very long time."
+  },
+  {
+   "id": "w:sick",
+   "text": "sick"
+  },
+  {
+   "id": "m:sick",
+   "text": "Sick means not well. You feel bad."
+  },
+  {
+   "id": "w:vorn's",
+   "text": "Vorn's"
+  },
+  {
+   "id": "w:nets",
+   "text": "nets"
+  },
+  {
+   "id": "m:nets",
+   "text": "Nets are like big bags full of holes. People catch fish in nets."
+  },
+  {
+   "id": "w:teeth",
+   "text": "teeth"
+  },
+  {
+   "id": "m:teeth",
+   "text": "Teeth are the hard white things in your mouth."
+  },
+  {
+   "id": "q:jg-storm-m1",
+   "text": "Who is Vorn?"
+  },
+  {
+   "id": "w:rubi's",
+   "text": "Rubi's"
+  },
+  {
+   "id": "w:flint's",
+   "text": "Flint's"
+  },
+  {
+   "id": "w:father",
+   "text": "father"
+  },
+  {
+   "id": "q:jg-storm-m2",
+   "text": "Why did the whole crowd look at Jet?"
+  },
+  {
+   "id": "w:crying",
+   "text": "crying"
+  },
+  {
+   "id": "w:smallest",
+   "text": "smallest"
+  },
+  {
+   "id": "q:jg-storm-m3",
+   "text": "What did Vorn make out of lightning?"
+  },
+  {
+   "id": "w:king",
+   "text": "king"
+  },
+  {
+   "id": "m:king",
+   "text": "A king is a man who rules a land. He has a crown."
+  },
+  {
+   "id": "w:few",
+   "text": "few"
+  },
+  {
+   "id": "m:few",
+   "text": "A few means not many, maybe two or three."
+  },
+  {
+   "id": "w:wears",
+   "text": "wears"
+  },
+  {
+   "id": "m:wears",
+   "text": "Wears means has it on his body."
+  },
+  {
+   "id": "w:trusted",
+   "text": "trusted"
+  },
+  {
+   "id": "m:trusted",
+   "text": "Trusted means thought someone was good and would not trick you."
+  },
+  {
+   "id": "q:jg-storm-q1",
+   "text": "What does Vorn want with the eggs?"
+  },
+  {
+   "id": "q:jg-storm-q2",
+   "text": "Who gave Vorn the black stone?"
+  },
+  {
+   "id": "q:jg-storm-q3",
+   "text": "“In fact” is what you say before something true. What true thing did Vorn say?"
+  },
+  {
+   "id": "q:jg-storm-q4",
+   "text": "Why did Jet fly away?"
+  },
+  {
+   "id": "w:pan",
+   "text": "pan"
+  },
+  {
+   "id": "m:pan",
+   "text": "A pan is a pot for making hot food."
+  },
+  {
+   "id": "w:honey",
+   "text": "honey"
+  },
+  {
+   "id": "m:honey",
+   "text": "Honey is a sweet, gold food. Bees make it."
+  },
+  {
+   "id": "w:beginning",
+   "text": "beginning"
+  },
+  {
+   "id": "m:beginning",
+   "text": "The beginning is the start of something."
+  },
+  {
+   "id": "q:sk-dark-m1",
+   "text": "Why did Rubi tell Pip to go?"
+  },
+  {
+   "id": "q:sk-dark-m2",
+   "text": "What were they all thinking about as they flew?"
+  },
+  {
+   "id": "q:sk-dark-m3",
+   "text": "What did Grandma put in the hot milk?"
+  },
+  {
+   "id": "w:seven",
+   "text": "seven"
+  },
+  {
+   "id": "m:seven",
+   "text": "Seven is the number after six."
+  },
+  {
+   "id": "w:begins",
+   "text": "begins"
+  },
+  {
+   "id": "m:begins",
+   "text": "Begins means starts."
+  },
+  {
+   "id": "q:sk-dark-q1",
+   "text": "Why does Artus think it is because of him too?"
+  },
+  {
+   "id": "w:ask",
+   "text": "ask"
+  },
+  {
+   "id": "m:ask",
+   "text": "To ask is to say a question to someone."
+  },
+  {
+   "id": "q:sk-dark-q2",
+   "text": "Artus doesn’t know whether Jet is safe. What does that tell you?"
+  },
+  {
+   "id": "w:doesn't",
+   "text": "doesn't"
+  },
+  {
+   "id": "m:doesnt",
+   "text": "Doesn’t means does not."
+  },
+  {
+   "id": "m:which",
+   "text": "Which asks about one thing from a few things."
+  },
+  {
+   "id": "q:sk-dark-q3",
+   "text": "How long is a week?"
+  },
+  {
+   "id": "q:sk-dark-q4",
+   "text": "What did Grandma tell Pip about the storm?"
+  },
+  {
+   "id": "w:storms",
+   "text": "storms"
+  },
+  {
+   "id": "m:storms",
+   "text": "Storms are very bad weather with strong wind and rain."
+  },
+  {
+   "id": "q:sk-past-m1",
+   "text": "Rubi is Vorn’s sister. What does that tell you?"
+  },
+  {
+   "id": "q:sk-past-m2",
+   "text": "What does it mean to lead?"
+  },
+  {
+   "id": "w:oldest",
+   "text": "oldest"
+  },
+  {
+   "id": "q:sk-past-m3",
+   "text": "Why did the dragons want Rubi, not Vorn?"
+  },
+  {
+   "id": "q:sk-past-q1",
+   "text": "Why did Vorn want the eggs?"
+  },
+  {
+   "id": "q:sk-past-q2",
+   "text": "Rubi had a fight with her brother. Who was he, and what did her fire do?"
+  },
+  {
+   "id": "q:sk-past-q3",
+   "text": "What happened to the red egg?"
+  },
+  {
+   "id": "w:happened",
+   "text": "happened"
+  },
+  {
+   "id": "q:sk-past-q4",
+   "text": "Why does Flint say they need Jet?"
+  },
+  {
+   "id": "w:rivers",
+   "text": "rivers"
+  },
+  {
+   "id": "m:rivers",
+   "text": "Rivers are long lines of water that go to the sea."
+  },
+  {
+   "id": "w:moves",
+   "text": "moves"
+  },
+  {
+   "id": "m:moves",
+   "text": "Moves means move. The wind moves the trees."
+  },
+  {
+   "id": "w:sides",
+   "text": "sides"
+  },
+  {
+   "id": "m:sides",
+   "text": "Sides are the edges of something, like the sides of a river."
+  },
+  {
+   "id": "w:ducks",
+   "text": "ducks"
+  },
+  {
+   "id": "m:ducks",
+   "text": "Ducks are birds that can swim. They say quack."
+  },
+  {
+   "id": "w:hens",
+   "text": "hens"
+  },
+  {
+   "id": "m:hens",
+   "text": "Hens are farm birds that give us eggs."
+  },
+  {
+   "id": "w:goats",
+   "text": "goats"
+  },
+  {
+   "id": "m:goats",
+   "text": "Goats are farm animals with horns that can climb rocks."
+  },
+  {
+   "id": "w:lambs",
+   "text": "lambs"
+  },
+  {
+   "id": "m:lambs",
+   "text": "Lambs are baby sheep."
+  },
+  {
+   "id": "q:sk-search-m1",
+   "text": "Where did they look for Jet?"
+  },
+  {
+   "id": "q:sk-search-m2",
+   "text": "Why was the rough sea hard to look at?"
+  },
+  {
+   "id": "q:sk-search-m3",
+   "text": "Why were the ducks happy?"
+  },
+  {
+   "id": "w:wood",
+   "text": "wood"
+  },
+  {
+   "id": "m:wood",
+   "text": "Wood comes from trees. Sticks are wood."
+  },
+  {
+   "id": "w:met",
+   "text": "met"
+  },
+  {
+   "id": "m:met",
+   "text": "Met means saw someone and got to know them."
+  },
+  {
+   "id": "q:sk-search-q1",
+   "text": "What is a fence for?"
+  },
+  {
+   "id": "q:sk-search-q2",
+   "text": "How did Artus help the scared pony?"
+  },
+  {
+   "id": "w:softly",
+   "text": "softly"
+  },
+  {
+   "id": "q:sk-search-q3",
+   "text": "How did the cockatoo know Jet was sad?"
+  },
+  {
+   "id": "q:sk-search-q4",
+   "text": "Why did they want to go at first light?"
+  },
+  {
+   "id": "w:bananas",
+   "text": "bananas"
+  },
+  {
+   "id": "m:bananas",
+   "text": "Bananas are long yellow fruit."
+  },
+  {
+   "id": "w:oranges",
+   "text": "oranges"
+  },
+  {
+   "id": "m:oranges",
+   "text": "Oranges are round fruit with the same colour as their name."
+  },
+  {
+   "id": "w:meets",
+   "text": "meets"
+  },
+  {
+   "id": "m:meets",
+   "text": "Meets means comes together with."
+  },
+  {
+   "id": "w:turtle",
+   "text": "turtle"
+  },
+  {
+   "id": "m:turtle",
+   "text": "A turtle is an animal with a hard shell. It can swim."
+  },
+  {
+   "id": "w:weren't",
+   "text": "weren't"
+  },
+  {
+   "id": "m:werent",
+   "text": "Weren’t means were not."
+  },
+  {
+   "id": "m:eye",
+   "text": "Your eye is what you see with."
+  },
+  {
+   "id": "w:problems",
+   "text": "problems"
+  },
+  {
+   "id": "m:problems",
+   "text": "Problems are things that are hard to make right."
+  },
+  {
+   "id": "q:sk-island-m1",
+   "text": "What is a beach?"
+  },
+  {
+   "id": "q:sk-island-m2",
+   "text": "How did Jet feel when he first saw Artus?"
+  },
+  {
+   "id": "q:sk-island-m3",
+   "text": "What does the turtle say about problems?"
+  },
+  {
+   "id": "w:we'll",
+   "text": "we'll"
+  },
+  {
+   "id": "q:sk-island-q1",
+   "text": "Why does Jet say he is the problem?"
+  },
+  {
+   "id": "q:sk-island-q2",
+   "text": "What did Jet want to show everyone?"
+  },
+  {
+   "id": "q:sk-island-q3",
+   "text": "Artus is usually good at thinking of a plan. What was different that night?"
+  },
+  {
+   "id": "w:plans",
+   "text": "plans"
+  },
+  {
+   "id": "q:sk-island-q4",
+   "text": "How do you know Jet was not asleep at the end?"
+  },
+  {
+   "id": "w:floors",
+   "text": "floors"
+  },
+  {
+   "id": "m:floors",
+   "text": "Floors are what you walk on in a room."
+  },
+  {
+   "id": "w:scarf",
+   "text": "scarf"
+  },
+  {
+   "id": "m:scarf",
+   "text": "A scarf is a long piece of cloth you put around your neck to keep warm."
+  },
+  {
+   "id": "q:sk-cloud-m1",
+   "text": "What is a clue?"
+  },
+  {
+   "id": "q:sk-cloud-m2",
+   "text": "What was Artus’s clue to find the castle?"
+  },
+  {
+   "id": "q:sk-cloud-m3",
+   "text": "Why did they go in during the night?"
+  },
+  {
+   "id": "w:bring",
+   "text": "bring"
+  },
+  {
+   "id": "m:bring",
+   "text": "To bring is to take something with you to a place."
+  },
+  {
+   "id": "q:sk-cloud-q1",
+   "text": "How did Artus try to hide?"
+  },
+  {
+   "id": "q:sk-cloud-q2",
+   "text": "Whose voice came from the black stone?"
+  },
+  {
+   "id": "q:sk-cloud-q3",
+   "text": "Why did Vorn see Artus?"
+  },
+  {
+   "id": "w:showed",
+   "text": "showed"
+  },
+  {
+   "id": "w:noise",
+   "text": "noise"
+  },
+  {
+   "id": "q:sk-cloud-q4",
+   "text": "Vorn says he is not a monster. Why can you think he is one?"
+  },
+  {
+   "id": "w:hurts",
+   "text": "hurts"
+  },
+  {
+   "id": "w:sitting",
+   "text": "sitting"
+  },
+  {
+   "id": "m:sitting",
+   "text": "Sitting means sit. He is sitting by the fire."
+  },
+  {
+   "id": "q:sk-stars-m1",
+   "text": "Why was it hard for Flint to fly home?"
+  },
+  {
+   "id": "q:sk-stars-m2",
+   "text": "How long did Artus ride on Flint?"
+  },
+  {
+   "id": "w:ride",
+   "text": "ride"
+  },
+  {
+   "id": "m:ride",
+   "text": "To ride is to sit on an animal and go with it."
+  },
+  {
+   "id": "q:sk-stars-m3",
+   "text": "Why did Artus give the egg to Jet?"
+  },
+  {
+   "id": "w:mistakes",
+   "text": "mistakes"
+  },
+  {
+   "id": "m:mistakes",
+   "text": "Mistakes are things you did not do right."
+  },
+  {
+   "id": "w:finished",
+   "text": "finished"
+  },
+  {
+   "id": "m:finished",
+   "text": "Finished means at the end, all done."
+  },
+  {
+   "id": "q:sk-stars-q1",
+   "text": "What is a hero, as Jet says it?"
+  },
+  {
+   "id": "w:runs",
+   "text": "runs"
+  },
+  {
+   "id": "m:runs",
+   "text": "Runs means run. The boat runs into a rock: it hits the rock."
+  },
+  {
+   "id": "q:sk-stars-q2",
+   "text": "Where had Jet seen the star dragons before?"
+  },
+  {
+   "id": "q:sk-stars-q3",
+   "text": "What does the voice say is the real problem?"
+  },
+  {
+   "id": "q:sk-stars-q4",
+   "text": "“Your story is not finished.” What does the voice mean?"
+  },
+  {
+   "id": "w:tap",
+   "text": "tap"
+  },
+  {
+   "id": "m:tap",
+   "text": "Tap is the little sound when something hits the window."
+  },
+  {
+   "id": "w:shoes",
+   "text": "shoes"
+  },
+  {
+   "id": "m:shoes",
+   "text": "Shoes are what you put on your feet."
+  },
+  {
+   "id": "q:sk-hatch-m1",
+   "text": "What is a pair?"
+  },
+  {
+   "id": "q:sk-hatch-m2",
+   "text": "How do you know the baby had no tooth?"
+  },
+  {
+   "id": "w:bit",
+   "text": "bit"
+  },
+  {
+   "id": "m:bit",
+   "text": "A bit means a little."
+  },
+  {
+   "id": "q:sk-hatch-m3",
+   "text": "Why did Artus laugh when the baby said “Breakfast?”"
+  },
+  {
+   "id": "w:lion",
+   "text": "lion"
+  },
+  {
+   "id": "m:lion",
+   "text": "A lion is a big wild cat. The father lion has a lot of hair around his head."
+  },
+  {
+   "id": "w:bear",
+   "text": "bear"
+  },
+  {
+   "id": "m:bear",
+   "text": "A bear is a big wild animal with thick fur."
+  },
+  {
+   "id": "q:sk-hatch-q1",
+   "text": "What does Artus think big really is?"
+  },
+  {
+   "id": "q:sk-hatch-q2",
+   "text": "What is a cub?"
+  },
+  {
+   "id": "q:sk-hatch-q3",
+   "text": "Why does Jet only say he will try?"
+  },
+  {
+   "id": "q:sk-hatch-q4",
+   "text": "What did the turtle mean by “Don’t keep them on a beach”?"
+  }
+ ]
+}
