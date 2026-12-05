@@ -634,9 +634,16 @@
         "little Jet (small)"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ae8336a1c797702353a40c7a664511f54f85d7fc354da1dd47d096672423460c",
+      "generatedAt": "2026-12-05T17:05:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-hatch-a",
