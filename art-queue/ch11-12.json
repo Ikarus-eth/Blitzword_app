@@ -500,9 +500,16 @@
         "Gus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e19d31640d392ba622131e99a422cb57974234949ad620f73c675d054e4b0518",
+      "generatedAt": "2026-12-05T16:55:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-island-a",
