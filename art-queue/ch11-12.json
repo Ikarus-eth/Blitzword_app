@@ -567,9 +567,16 @@
         "Pip"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "86102a5a6d2b595b9b4d4c1d821ffa8ca60a15254cd444bed4ba763e270f9ae0",
+      "generatedAt": "2026-12-05T17:00:14+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-cloud-b",
