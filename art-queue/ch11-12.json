@@ -434,9 +434,16 @@
         "Rubi"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f97cf5f316c4f2490683ff6d0b66149cb18bc243be8e31f6817de49125c1392e",
+      "generatedAt": "2026-12-05T16:48:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-past-b",
