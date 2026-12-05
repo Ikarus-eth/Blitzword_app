@@ -1,0 +1,29 @@
+name: Verify live continue-to-chapter-11 fix
+on:
+  push:
+    branches: [claude/continue-ch11-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 85d8e4943aa3c23b4c57f5e583042ce092e577ae
+      - name: Compare live files with merge 85d8e49
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/index.html?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe index.html; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html adventure-core.js adventure-ui.js content.js game-core.js app.js assets/adventures/dark-wizard/campaign.js; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="continue-ch11-20261205-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
