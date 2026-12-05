@@ -137,9 +137,16 @@
         "Gus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "854f649c34d9eec90b3ed5f7e3d9584d02ded917d6e310e31693e55348314d66",
+      "generatedAt": "2026-12-05T16:24:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-hat-a",
