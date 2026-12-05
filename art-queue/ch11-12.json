@@ -48,9 +48,16 @@
         "Vorn"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2fe893191d8e829ca1ab014091059718dc7266b4fda24c8443b64e9cc89581db",
+      "generatedAt": "2026-12-05T16:17:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-small-a",
