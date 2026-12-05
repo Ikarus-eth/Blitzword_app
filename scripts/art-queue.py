@@ -31,9 +31,32 @@ GLOBAL_RULES = [
     'Exactly one single continuous painting that fills the whole frame.',
     'Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.',
     'No text, letters, numbers, captions, labels or signatures anywhere in the picture.',
-    'Landscape orientation, 3:2.',
     'Every recurring character looks exactly like their reference image (face, hair, colours, clothes, size).',
 ]
+
+
+def size_of(q, it):
+    o = dict(q['output'])
+    o.update(it.get('output', {}))
+    return o
+
+
+def rules_for(q, it):
+    o = size_of(q, it)
+    w, h = o['width'], o['height']
+    shape = 'Square.' if w == h else ('Landscape orientation, about %d:%d.' % ((3, 2) if abs(w / h - 1.5) < 0.02 else (w, h)) if w > h
+                                      else 'Portrait orientation.')
+    return GLOBAL_RULES + [shape]
+
+
+def outputs(q):
+    return {it['out']: it for it in q.get('items', [])}
+
+
+def ready(q, it):
+    """An item can be made once every reference that is another item's picture is done."""
+    outs = outputs(q)
+    return all(outs[r].get('status') == 'done' for r in it.get('references', []) if r in outs)
 
 
 def load(path):
@@ -85,6 +108,8 @@ def problems(q):
         if it.get('status', 'pending') not in STATUSES:
             out.append(f'{iid}: unknown status {it.get("status")!r}')
         for r in refs + it.get('references', []):
+            if r in outputs(q):
+                continue
             if not (ROOT / r).exists():
                 out.append(f'{iid}: reference file missing: {r}')
     return sorted(set(out))
@@ -96,7 +121,7 @@ def full_prompt(q, it):
         parts.append(q['style'].strip())
     if it.get('mustNotShow'):
         parts.append('Do not show: ' + '; '.join(it['mustNotShow']) + '.')
-    parts.append(' '.join(GLOBAL_RULES))
+    parts.append(' '.join(rules_for(q, it)))
     if it.get('notes') and it.get('status') == 'pending':
         parts.append('Correction from the last review: ' + it['notes'])
     return '\n\n'.join(parts)
@@ -148,12 +173,14 @@ def cmd_next(a):
     if a.id:
         it = item_of(q, a.id)
     else:
-        it = next((i for i in q['items'] if i.get('status', 'pending') == 'pending'), None)
+        waiting = [i for i in q['items'] if i.get('status', 'pending') == 'pending']
+        it = next((i for i in waiting if ready(q, i)), None)
         if not it:
-            print('Nothing pending in this queue.')
+            print('Nothing pending in this queue.' if not waiting else
+                  'Pending pictures wait for a reference picture that is not done yet: ' + ', '.join(i['id'] for i in waiting))
             return
     refs = list(q.get('globalReferences', [])) + it.get('references', [])
-    o = q['output']
+    o = size_of(q, it)
     print(f'ID: {it["id"]}   ({it.get("attempts", 0)} earlier attempts)')
     print(f'SAVE AS: {it["out"]}  ({o["width"]}x{o["height"]} after finish)')
     print('ATTACH THESE REFERENCE FILES AS INPUT IMAGES:')
@@ -161,7 +188,7 @@ def cmd_next(a):
         print('  ' + str(ROOT / r))
     print('\nPROMPT (one picture only):\n' + full_prompt(q, it))
     print('\nCHECK BEFORE ACCEPTING:')
-    for r in GLOBAL_RULES:
+    for r in rules_for(q, it):
         print('  [ ] ' + r)
     for s in it.get('mustShow', []):
         print('  [ ] shows: ' + s)
@@ -173,7 +200,7 @@ def cmd_finish(a):
     from PIL import Image
     p, q = load(a.queue)
     it = item_of(q, a.id)
-    o = q['output']
+    o = size_of(q, it)
     src = Path(a.image)
     im = Image.open(src).convert('RGB')
     w, h = im.size

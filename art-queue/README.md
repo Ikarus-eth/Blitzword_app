@@ -8,7 +8,7 @@ This replaces the `CHATGPT_BATCHES*.txt` paste-in-ChatGPT flow used for chapters
 
 1. **Claude** creates branch `art/<batch>` from current `main`, adds `art-queue/<batch>.json` (format below) and any new reference files the queue needs, runs `python3 scripts/art-queue.py check art-queue/<batch>.json`, and pushes. The branch is made from `main` so it does not touch voice requests or start any workflow.
 2. **Codex** (desktop app or CLI, in the local clone of this repository) is told: `Process the BlitzWord art queue.` It follows the Codex steps below. A Codex automation can repeat this every hour so that a run cut short by the usage limit continues later.
-3. **Claude** pulls `art/<batch>`, looks at every picture, sets any bad one back with `redo` (Codex makes it again on the next run), then merges `art/<batch>` into the chapter's task branch. The art branch is never merged into `main` by itself and never deployed on its own.
+3. **Claude** pulls `art/<batch>`, looks at every picture, sets any bad one back with `redo` (Codex makes it again on the next run), then merges `art/<batch>` through a pull request into the branch named in `for` (the chapter's task branch, or `main` when the chapter is already there but unreleased). The art branch is never merged into `main` by itself and never deployed on its own.
 
 ## Codex steps
 
@@ -60,8 +60,8 @@ Project automations need the Codex app open and the computer awake. One run usua
 ```
 
 - `for` is the chapter branch the pictures will be merged into (information for Claude).
-- `output` is the final size; `finish` crops the generated picture to that ratio from the centre and saves WebP.
-- `globalReferences` are attached to every picture; `references` only to that picture. Paths are repository files, so Codex attaches the actual image files rather than links.
+- `output` is the final size (an item may override it with its own `output`, for example a square portrait); `finish` crops the generated picture to that ratio from the centre and saves WebP.
+- `globalReferences` are attached to every picture; `references` only to that picture. A reference may be another item's `out` (for example a new character drawn first); `next` then holds the later picture back until that one is done. Paths are repository files, so Codex attaches the actual image files rather than links.
 - Each `prompt` describes one scene. Name who appears; the script adds the style, the "do not show" list and the single-picture/no-text rules.
 - `status` is `pending`, `done` or `needs-review`. `finish` also records `sha256`, `sourceSize`, `generatedAt` (Bali time) and `method`.
 - To ask for a picture again: `python3 scripts/art-queue.py redo art-queue/<batch>.json <id> --note "Pip must be flying, wings open"`; the note is added to the prompt.
