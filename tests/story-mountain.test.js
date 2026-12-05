@@ -117,6 +117,27 @@ test('story reading speed: first-read page times are saved uncapped, without que
   s=C.migrate(C.unpackSave(JSON.parse(JSON.stringify(C.packSave(s)))));
   assert.deepEqual(A.stats(s,'tm-jet-missing').storyReadings[0],e);
 });
+test('story word taps: with fights off each first read keeps tapped words, gold new words and answer taps',()=>{
+  let s=fresh();s.settings.storyFights=false;assert.equal(C.startMission(s,'tm-jet-missing',NOW),true);assert.equal(C.startMissionBattle(s,NOW),true);
+  const m=A.current(s),st=A.currentStory(s);assert.equal(A.story(s).which,0);
+  const text=st.pages.flat().join(' ').toLowerCase(),inText=m.targets.filter(w=>new RegExp('\\b'+w+'\\b').test(text));
+  assert.ok(inText.length>=2,'gold words in the mid story');const [a,b]=inText;
+  C.noteStoryTap(s,a[0].toUpperCase()+a.slice(1)+',','sound',NOW);C.noteStoryTap(s,a,'sound',NOW);C.noteStoryTap(s,'Jet’s','sound',NOW);C.noteStoryTap(s,a,'meaning',NOW);
+  for(let p=0;p<st.pages.length;p++)A.turnStoryPage(s,p);C.finishStoryReading(s,NOW+60000,()=>0.3);
+  C.noteStoryTap(s,'the','sound',NOW+61000);C.noteStoryTap(s,a,'sound',NOW+62000);
+  const e=A.stats(s,'tm-jet-missing').storyReadings[0];
+  assert.deepEqual(e.tapped,{[a]:2,jet:1});assert.deepEqual(e.meanings,{[a]:1});assert.equal(e.taps,3);assert.equal(e.answerTaps,undefined);
+  const wa=e.newWords.find(w=>w.word===a),wb=e.newWords.find(w=>w.word===b);
+  assert.equal(wa.kind,'new');assert.equal(wa.tapped,2);assert.equal(wa.meaning,1);assert.ok(wa.times>=1&&wa.page>=1);
+  assert.equal(wb.tapped,0);assert.equal(wb.meaning,0);
+  for(const w of e.newWords){assert.ok(text.includes(w.word));if(w.kind==='stretch')assert.ok(!m.targets.includes(w.word));}
+  answerAll(s,NOW+70000);assert.deepEqual(A.stats(s,'tm-jet-missing').storyReadings[0].answerTaps,{the:1,[a]:1});
+  s=C.migrate(C.unpackSave(JSON.parse(JSON.stringify(C.packSave(s)))));
+  assert.deepEqual(A.stats(s,'tm-jet-missing').storyReadings[0].newWords,e.newWords);
+  // With fights on, the quest's targets were taught in fights and are not gold, so only stretch words are listed.
+  const t=fresh();toMid(t,'tm-jet-missing');readAll(t,NOW+90000);
+  assert.ok(A.stats(t,'tm-jet-missing').storyReadings[0].newWords.every(w=>w.kind==='stretch'));
+});
 test('story reading speed: a page that lost a long gap is marked incomplete and only 20 readings are kept',()=>{
   const s=fresh();const {now}=toMid(s,'tm-jet-missing');
   C.recordRiddleTime(s,2000,now+2000);A.turnStoryPage(s,1);C.recordRiddleTime(s,30000,now+32000);

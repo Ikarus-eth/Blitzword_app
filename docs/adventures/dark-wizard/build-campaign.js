@@ -53,12 +53,43 @@ const meta = {
     intro: 'Max is waiting in his secret garden. Learn the new words, then read part 4.', ending: 'You read part 4! The ring is broken.' },
   'hr-home': { name: 'A Swan on the Lake', place: 'Grandma’s House', families: ['night-kiwi', 'lake-swan'], goal: 'Take Oren home.', item: 'A piece of cake', symbol: 'star', finale: true,
     intro: 'It is time to go home. Learn the last words, then read the end of the story.', ending: 'You read the whole story by yourself! But who has the last piece of the ring?' },
+  // Chapters 11 and 12 (5 December 2026): Little Jet and The Storm King. Creatures from earlier chapters that fit each place;
+  // with word fights off they are only met.
+  'jg-small': { name: 'Too Small to Fly', place: 'The River', families: ['willow-kingfisher', 'lily-otter'], goal: 'Help Jet fly.', item: 'A wet little dragon', symbol: 'water',
+    intro: 'Jet wants to fly like Pip. Read part 1 of chapter 11.', ending: 'You read part 1! Jet will grow, little by little.' },
+  'jg-lake': { name: 'Corn on Gus’s Farm', place: 'The Lake', families: ['brook-turtle', 'dam-beaver'], goal: 'Have a hot summer day.', item: 'The best corn in the world', symbol: 'leaf',
+    intro: 'It is a hot summer day. Read part 2.', ending: 'You read part 2! Jet can swim.' },
+  'jg-hat': { name: 'Oren’s Hat', place: 'Oren’s Tower', families: ['chestnut-squirrel', 'rowan-stag'], goal: 'Learn to make fire.', item: 'A hat with a hole', symbol: 'book',
+    intro: 'Oren wants to help Jet with his fire. Read part 3.', ending: 'You read part 3! A mistake is not the end.' },
+  'jg-snow': { name: 'Jet Flies Alone', place: 'Grandma’s Hill', families: ['snow-hare', 'snow-owl'], goal: 'Help Grandma.', item: 'A red drink for a cough', symbol: 'lamp',
+    intro: 'Snow has fallen in the night. Read part 4.', ending: 'You read part 4! Jet flew alone in the snow.' },
+  'jg-sky': { name: 'Eggs in the Nests', place: 'Above the Clouds', families: ['cloud-yak', 'gale-falcon'], goal: 'Visit the sky dragons.', item: 'One hundred eggs', symbol: 'star',
+    intro: 'It is spring, and the sky dragons have their eggs. Read part 5.', ending: 'You read part 5! What was in the grey cloud?' },
+  'jg-stranger': { name: 'The Gate in the Night', place: 'The White Gate', families: ['mist-leopard', 'hollow-owl'], goal: 'Meet the old grey dragon.', item: 'A secret', symbol: 'key',
+    intro: 'An old grey dragon wants to talk to Jet. Read part 6.', ending: 'You read part 6! The gate is open.' },
+  'jg-storm': { name: 'Thank You, Little Jet', place: 'The Storm', families: ['storm-griffin', 'ink-raven'], goal: 'Stop the storm.', item: 'A piece of the black ring', symbol: 'stone', chapterFinale: true,
+    intro: 'The old grey dragon is not what he seems. Read the end of chapter 11.', ending: 'You finished chapter 11! Vorn has the eggs, and Jet is gone.' },
+  'sk-dark': { name: 'Grandma Knows', place: 'Grandma’s Kitchen', families: ['hazel-hare', 'pine-marten'], goal: 'Get out of the storm.', item: 'A cup of hot milk', symbol: 'lamp',
+    intro: 'The storm is everywhere. Read part 1 of chapter 12.', ending: 'You read part 1! Grandma knows Vorn.' },
+  'sk-past': { name: 'The Night the Egg Fell', place: 'Long Ago', families: ['frost-lynx', 'aurora-elk'], goal: 'Hear Grandma’s story.', item: 'The truth about Pip’s egg', symbol: 'book',
+    intro: 'Grandma tells a story from long ago. Read part 2.', ending: 'You read part 2! Vorn’s storm took Pip’s egg.' },
+  'sk-search': { name: 'A Bird with News', place: 'Gus’s Farm', families: ['moss-bear', 'cattail-heron'], goal: 'Look for Jet.', item: 'News of Jet', symbol: 'map',
+    intro: 'Where is Jet? Read part 3.', ending: 'You read part 3! Jet is on a warm island.' },
+  'sk-island': { name: 'Jet Says No', place: 'The Warm Island', families: ['shell-lobster', 'surf-dolphin'], goal: 'Find Jet.', item: 'A banana', symbol: 'leaf',
+    intro: 'Follow the sun over the sea. Read part 4.', ending: 'You read part 4! Jet does not want to come.' },
+  'sk-cloud': { name: 'Caught', place: 'The Castle of Storms', families: ['lantern-wisp', 'briar-bat'], goal: 'Get into Vorn’s castle.', item: 'A gold egg', symbol: 'chest',
+    intro: 'Follow the lightning to Vorn’s castle. Read part 5.', ending: 'You read part 5! Vorn has Pip.' },
+  'sk-stars': { name: 'The Dragons in the Stars', place: 'The Warm Island', families: ['wave-pelican', 'glacier-seal'], goal: 'Take the egg to Jet.', item: 'A voice in the stars', symbol: 'star',
+    intro: 'Fly all night with the gold egg. Read part 6.', ending: 'You read part 6! The egg is moving.' },
+  'sk-hatch': { name: 'Jet Will Try', place: 'The Warm Island', families: ['night-kiwi', 'red-phoenix'], goal: 'See the egg open.', item: 'A baby dragon', symbol: 'star', chapterFinale: true,
+    intro: 'The sun is coming up. Read the end of chapter 12.', ending: 'You finished chapter 12! Jet is ready to grow.' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
-const questions = (id, which) => Qs[id][which].map(([prompt, page, ...opts], i) => ({
-  id: id + (which === 'mid' ? '-m' : '-q') + (i + 1), prompt,
-  options: opts.map((label, j) => ({ id: String(j), label })), answer: '0', page,
-}));
+const checks = require('./word-checks.js');
+const questions = (id, which) => Qs[id][which].map(([prompt, page, ...opts], i) => {
+  const qid = id + (which === 'mid' ? '-m' : '-q') + (i + 1);
+  return { id: qid, prompt, options: opts.map((label, j) => ({ id: String(j), label })), answer: '0', page, ...(checks[qid] ? { word: checks[qid] } : {}) };
+});
 const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shortName: 'Dark Wizard', prize: 'Rescuer of the Dark Wizard’s Island',
   intro: 'A dark wizard took Jet! Win two fights to learn new words, then read a long story by yourself. Do it twice in every quest.',
   ending: 'You finished chapter 7! But Rook led you into a trap. Read on in chapter 8.' },
@@ -71,7 +102,14 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   // Chapter 10 shows Pip flying (30 November 2026), so it opens only after Pip Learns to Fly (needsStage 3).
   10: { id: 'hidden-garden', name: 'Pip and the Secret Garden', shortName: 'Secret Garden', prize: 'Friend of the Boy in the Ring', needsStage: 3,
   intro: 'Max took Oren under the sea. Win two fights to learn new words, then read on. Can you save Oren?',
-  ending: 'You read the whole story by yourself! The ring is broken. But who has the last piece?' } };
+  ending: 'You read the whole story by yourself! The ring is broken. But who has the last piece?' },
+  // Chapters 11 and 12 (5 December 2026): Jet stays little here; his first growth story comes with his own XP.
+  11: { id: 'little-jet', name: 'Little Jet', shortName: 'Little Jet', prize: 'Friend of Little Jet', needsStage: 3,
+  intro: 'Jet wants to be big like Pip. A year of happy days, and then a stranger at the gate.',
+  ending: 'You finished chapter 11! Vorn has the eggs, and Jet flew away into the storm.' },
+  12: { id: 'storm-king', name: 'The Storm King', shortName: 'Storm King', prize: 'Finder of Jet', needsStage: 3,
+  intro: 'Vorn’s storm is everywhere, and Jet is gone. Can you find him?',
+  ending: 'You read the whole story by yourself! Jet is ready to grow up.' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
 // chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures).
@@ -84,7 +122,7 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
     id: q.id, campaign: c.id, voiceSet: 'dark-wizard', name: m.name, place: m.place, families: m.families, goal: m.goal, item: m.item, symbol: m.symbol,
     intro: m.intro, ending: m.ending, requires: i && story.quests[i - 1].chapter === q.chapter ? [story.quests[i - 1].id] : [],
     ...(m.finale ? { finale: true } : {}), ...(m.chapterFinale ? { finale: true } : {}),
-    area: 'dark-ch' + (i + 1), health: q.chapter === 7 ? [10, 12, 13, 15] : q.chapter === 8 ? [12, 13, 15, 16] : [13, 14, 16, 17],
+    area: 'dark-ch' + (i + 1), health: q.chapter === 7 ? [10, 12, 13, 15] : q.chapter === 8 ? [12, 13, 15, 16] : q.chapter <= 10 ? [13, 14, 16, 17] : [14, 15, 17, 18],
     mid: { title: q.mid.title, pages: q.mid.pages, stretch: q.mid.stretch, art: q.mid.pages.map(() => dir + q.id + '-a.webp'), questions: questions(q.id, 'mid') },
     story: { title: q.end.title, targets: q.targets, pages: q.end.pages, stretch: q.end.stretch, art: q.end.pages.map(() => dir + q.id + '-b.webp'), questions: questions(q.id, 'end') },
     riddles: [],
@@ -92,7 +130,8 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
 });
 // Covers reuse a quest picture (no extra ChatGPT pictures).
 const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnight; black smoke takes Jet.'], 8: ['wf-ring-b', 'Pip’s flame breaks Grax’s staff on a black rock in the storm.'],
-  9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'] };
+  9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'],
+  11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
   ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));

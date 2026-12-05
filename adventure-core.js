@@ -359,9 +359,29 @@
     const words=pages.reduce((n,p)=>n+p.words,0),ms=pages.reduce((n,p)=>n+p.ms,0);
     const entry={part:r.which===0?'mid':'end',title:st.title||null,startedAt:r.startedAt||null,at:date(now),words,ms,
       wpm:ms>0?Math.round(words/(ms/60000)):null,taps:Object.values(r.taps||{}).reduce((a,b)=>a+b,0),
-      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,replay:!!of(s).current?.replay,pages};
+      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,replay:!!of(s).current?.replay,pages,
+      ...storyWordUse(s,r,st)};
     const list=stats(s).storyReadings ||= [];list.push(entry);while(list.length>STORY_READINGS_KEPT)list.shift();
+    r.readTaps={...(r.taps||{})};
     return entry;
+  }
+  // Which words he tapped (5 December 2026): with fights off, new words meet him only in the story, so each first
+  // read keeps the words he tapped and opened, and for every gold new word and dotted stretch word in the text how
+  // often it appears, on which page first, and whether he tapped it or asked for its meaning. Taps on answer words
+  // are added when the questions are done (answerTaps). Taps are listening support, not a test of the word.
+  function storyKeyOf(w){return w.toLowerCase().replace(/[’']s$/,'').replace(/[^a-z]/g,'');}
+  function storyWordUse(s,r,st){
+    const m=current(s),taps=r.taps||{},meanings=r.meanings||{},seen={};
+    st.pages.forEach((page,i)=>page.join(' ').split(/\s+/).map(storyKeyOf).filter(Boolean).forEach(k=>{const e=seen[k] ||= {times:0,page:i+1};e.times++;}));
+    const use=(list,kind)=>[...new Set((list||[]).map(storyKeyOf))].filter(k=>seen[k]).map(k=>({word:k,kind,times:seen[k].times,page:seen[k].page,tapped:taps[k]||0,meaning:meanings[k]||0}));
+    const gold=fightsSkipped(s,m)?(m.targets||[]):[];
+    return {tapped:{...taps},meanings:{...meanings},newWords:[...use(gold,'new'),...use(st.stretch,'stretch').filter(w=>!gold.map(storyKeyOf).includes(w.word))]};
+  }
+  function noteAnswerTaps(s,r,st){
+    const list=stats(s).storyReadings||[],entry=[...list].reverse().find(e=>e.startedAt===(r.startedAt||null)&&e.part===(r.which===0?'mid':'end')&&e.title===(st.title||null));
+    if(!entry||entry.answerTaps)return;const before=r.readTaps||{},after={};
+    for(const [w,n] of Object.entries(r.taps||{}))if(n>(before[w]||0))after[w]=n-(before[w]||0);
+    entry.answerTaps=after;
   }
   function finishReading(s,now,random=Math.random){
     const r=story(s),st=currentStory(s);if(!r||r.stage!=='read'||r.reached<st.pages.length-1)return false;
@@ -395,6 +415,7 @@
     record.solves++;record.solvedAt=date(now);r.answers[r.index]={id:q.id,firstTry:!r.missedCurrent};
     r.index++;r.selection=null;r.wrong=false;r.missedCurrent=false;
     const firstSolve=record.solves===1,finished=r.index===st.questions.length;
+    if(finished)noteAnswerTaps(s,r,st);
     if(finished&&r.which===0){c.midRead=readSummary(r,st);c.step=2;c.phase='intro';s.activity='mission';}
     else if(finished){
       const end=readSummary(r,st),mid=c.midRead,both=mid?Object.fromEntries(Object.keys(end).map(k=>[k,end[k]+mid[k]])):end;

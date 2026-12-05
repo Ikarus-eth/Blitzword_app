@@ -1,0 +1,37 @@
+// Questions that check a new word in its sentence (chapters 11-12, 5 December 2026): question id -> word.
+// With word fights off these answers, the reading record's tapped words and the first-try result show whether
+// a gold word was understood. The build copies the word onto the question (question.word).
+module.exports = {
+ 'jg-small-m2': 'low',
+ 'jg-small-q1': 'year',
+ 'jg-lake-m3': 'fun',
+ 'jg-lake-q1': 'towel',
+ 'jg-hat-m1': 'season',
+ 'jg-hat-q3': 'guess',
+ 'jg-snow-m1': 'weather',
+ 'jg-snow-q3': 'carrying',
+ 'jg-sky-m1': 'often',
+ 'jg-sky-q1': 'count',
+ 'jg-stranger-m3': 'unless',
+ 'jg-stranger-q3': 'sign',
+ 'jg-storm-m3': 'net',
+ 'jg-storm-q3': 'fact',
+ 'sk-dark-m3': 'milk',
+ 'sk-dark-q2': 'whether',
+ 'sk-dark-q3': 'week',
+ 'sk-past-m1': 'sister',
+ 'sk-past-m2': 'lead',
+ 'sk-past-q2': 'brother',
+ 'sk-search-m2': 'rough',
+ 'sk-search-q1': 'fence',
+ 'sk-island-m1': 'beach',
+ 'sk-island-q3': 'usually',
+ 'sk-cloud-m1': 'clue',
+ 'sk-cloud-m3': 'during',
+ 'sk-cloud-q1': 'cover',
+ 'sk-stars-m2': 'rode',
+ 'sk-stars-q1': 'hero',
+ 'sk-stars-q4': 'finish',
+ 'sk-hatch-m1': 'pair',
+ 'sk-hatch-q2': 'cub'
+};
