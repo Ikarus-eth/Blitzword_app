@@ -522,9 +522,16 @@
         "sea turtle"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0741df7e2e343182db4b23c611660206abd8672f5c1b037e2b0a12f33095f8c1",
+      "generatedAt": "2026-12-05T16:56:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-island-b",
