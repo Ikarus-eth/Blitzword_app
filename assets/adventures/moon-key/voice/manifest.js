@@ -6,3767 +6,3767 @@
   "story:moon-key:w:brave": {
    "file": "assets/adventures/moon-key/voice/w-brave-55ec0ba4.mp3",
    "text": "brave",
-   "sha256": "3c68955d8a01b9342827420a042b93ef8e4029d60418c59a675bae80316ccf94"
+   "sha256": "b86e877b20daaf1f5db961e13b8f6e7c0e0eb11dae7193a00d01469c5fdd4b32"
   },
   "story:moon-key:w:animal": {
    "file": "assets/adventures/moon-key/voice/w-animal-949c50c2.mp3",
    "text": "animal",
-   "sha256": "69ad681a6aa93e86d87290ccf2318efad1b9e49eb6d88d0cedb33430a8670fef"
+   "sha256": "4f6024deddf5ae8fa6d04b4b8d5e8a6257cd4f77d4ee66e77279149dc6157fa3"
   },
   "story:moon-key:w:please": {
    "file": "assets/adventures/moon-key/voice/w-please-2baabcc5.mp3",
    "text": "please",
-   "sha256": "119113821cd52eab4d13691b4343255e66e9bc996636f48b152120caa4595b51"
+   "sha256": "f7a11a5cfbdcb0e7e9cc84a8ffd4b246ff703cc1d2db4bfbbd2057afe9eddd22"
   },
   "story:moon-key:w:need": {
    "file": "assets/adventures/moon-key/voice/w-need-2e329ede.mp3",
    "text": "need",
-   "sha256": "ebb0291af3c33e6618c47c9c312bd7628e9d625608283336018b629da825aa79"
+   "sha256": "9992223e40ed4c11b5bf936e171254dca3ff19cc15d645cdd3b56f00095885a0"
   },
   "story:moon-key:w:gold": {
    "file": "assets/adventures/moon-key/voice/w-gold-2f2ab79c.mp3",
    "text": "gold",
-   "sha256": "6675f2e8562ec6c9d6bdeaee84ce29bd820e09c8202a03966685919d95e5d496"
+   "sha256": "9dd79fac73324bdb3d3e1e71f43d4b6adc1f15283dc9a726b53d53c040ff5964"
   },
   "story:moon-key:w:island": {
    "file": "assets/adventures/moon-key/voice/w-island-4503a3c1.mp3",
    "text": "island",
-   "sha256": "d6f2fb1511740a1b44dd1917e8b53c4ce4222f66b06616bcdecb169b8ed71b4e"
+   "sha256": "330eee6946ced35edcb5271dfb1586cc0fae24baa9420d052446a8d3ba6f7a23"
   },
   "story:moon-key:w:cake": {
    "file": "assets/adventures/moon-key/voice/w-cake-419d3f83.mp3",
    "text": "cake",
-   "sha256": "3952cf0d3c3e3760c8af2d98238330a7f0f0ae2c70d6b6a14646793c01bf4748"
+   "sha256": "77feaed49e51aef0a2c304d1d8a56724d1da0bd1ff7ba7dbbcc56a6f9d63bb9c"
   },
   "story:moon-key:w:smile": {
    "file": "assets/adventures/moon-key/voice/w-smile-e0806ff8.mp3",
    "text": "smile",
-   "sha256": "ef16305ccc24e4478a34e06c7c61b2c0067106b4fff0e516f417f1283610959f"
+   "sha256": "580ad24355bee85476b3d4e491a603e16976c00e0c1ac57a591c1df77377bf82"
   },
   "story:moon-key:w:it": {
    "file": "assets/adventures/moon-key/voice/w-it-fe866f6b.mp3",
    "text": "it",
-   "sha256": "8e11f26b609dd3996a39ea08050fdaaba6f09c122a002a45ba18b5079ad350c4"
+   "sha256": "e7b878601f9b29ba3a8c949ebeb61bbcb7d9f01099abf96ce03d70c23b946230"
   },
   "story:moon-key:w:is": {
    "file": "assets/adventures/moon-key/voice/w-is-2ba4df79.mp3",
    "text": "is",
-   "sha256": "47505809e5dd816a69068c455221aa20e2acbe356aa4350763e1ec882225ae00"
+   "sha256": "d099399c3194dc0ce4b8d6a1710cdbecb33d6965cec302d636a7b990174d1650"
   },
   "story:moon-key:w:night": {
    "file": "assets/adventures/moon-key/voice/w-night-b99c1416.mp3",
    "text": "night",
-   "sha256": "9f7bd0df36af1259433d1e72ae69400f5ade24e1eb1faa57e25a8905db0e1e92"
+   "sha256": "8f4a8eeabf7686c6f516e5dfc20597146b3dd3fba6d5d2d9a4f1cf6a989cda7b"
   },
   "story:moon-key:m:night": {
    "file": "assets/adventures/moon-key/voice/m-night-5d671ede.mp3",
    "text": "Night is when it is dark and you sleep.",
-   "sha256": "0feb034d01e8417ac5ba577013b3c64ccfba066a8b3bdc62de2fa5c2bd3a2e14"
+   "sha256": "e4ceaf0b21b06b4c4fb4950f9e21feb7c01db24d11170b250a830929beaca864"
   },
   "story:moon-key:w:and": {
    "file": "assets/adventures/moon-key/voice/w-and-29924b8a.mp3",
    "text": "and",
-   "sha256": "5ef6992a838ba05cdcb931df7811eed5ec07bc27ed09feaf8e2a96b6de719940"
+   "sha256": "3ec02cbc5ab0006eec96c8d29fd2ed6afb7a864be07ab3e9dbfedf8d9faaf775"
   },
   "story:moon-key:w:artus": {
    "file": "assets/adventures/moon-key/voice/w-artus-9c6115ce.mp3",
    "text": "Artus",
-   "sha256": "6d30cf02ce48fe293c9a83571466d0a3afe317202384789826fee0345d7b364c"
+   "sha256": "efc2860a5344121079549aca4c83b646ff6d64da4eaa8f1fdd8f1258a21eeb49"
   },
   "story:moon-key:m:artus": {
    "file": "assets/adventures/moon-key/voice/m-artus-50217db1.mp3",
    "text": "Artus is the boy in the story.",
-   "sha256": "9977c68a8fb260eea14d799ee4b343fa19922e43638066d0b2d62986fc735924"
+   "sha256": "779b53f269ffb7d647fa28a997e974dcfcf68aacdf137ff0951c54a6f87da5e0"
   },
   "story:moon-key:w:can't": {
    "file": "assets/adventures/moon-key/voice/w-can-t-02afdb5a.mp3",
    "text": "can't",
-   "sha256": "1a19fcf092e75de343dc2a6cb41fac6ce6d411506dd0c7e8505ff02b177e24b4"
+   "sha256": "90596c23f1b2d8794ddc8033c5dc344f98205871d71d0eea543c8bd301b23a9d"
   },
   "story:moon-key:m:cant": {
    "file": "assets/adventures/moon-key/voice/m-cant-193aa7c2.mp3",
    "text": "Can’t means can not.",
-   "sha256": "a58060b66201189add13c9255fa08f372f4591f10e32de13ce77b4778ab5e35e"
+   "sha256": "517660295775d32747b3789169398e6532584e9804adffd17f4811cfb85f49d4"
   },
   "story:moon-key:w:sleep": {
    "file": "assets/adventures/moon-key/voice/w-sleep-f4e7c49c.mp3",
    "text": "sleep",
-   "sha256": "e50844051fe071fea4662d239c337720c0eb52692661f438d81399d3ab2be48a"
+   "sha256": "1011fb59ca057fbc32084b9b6f40965fd68a9173c27e83aa29080baea95ecc7e"
   },
   "story:moon-key:m:sleep": {
    "file": "assets/adventures/moon-key/voice/m-sleep-650935a7.mp3",
    "text": "To sleep is to close your eyes and rest at night.",
-   "sha256": "8fa066b7aa94f1e48ead38be5cda9113fe014f15ab0b219dd5fe2223b4fd971d"
+   "sha256": "6c6d07d3636597ae52ead6a0f06856bb357208d00e1175c6896f5555d9a2e441"
   },
   "story:moon-key:w:he": {
    "file": "assets/adventures/moon-key/voice/w-he-a7edd037.mp3",
    "text": "he",
-   "sha256": "9c135e736cd19c1bd8fbb03395f01942a473b8741c3a978b98bd42032f95d6bd"
+   "sha256": "966592be073168b2a386d42813ff0152ec5c54c3ffa5501487e81fb447158776"
   },
   "story:moon-key:w:looks": {
    "file": "assets/adventures/moon-key/voice/w-looks-aa36644e.mp3",
    "text": "looks",
-   "sha256": "1a220c242168487c98865bb2c42bf49f8cae35f59f323e146c97a285486f0d08"
+   "sha256": "6c5cc79a51e61a13b48576fb395aafff6a4803e8c7176b2f969320c2e98e6650"
   },
   "story:moon-key:m:looks": {
    "file": "assets/adventures/moon-key/voice/m-looks-7e1618db.mp3",
    "text": "Looks means look. He looks out of the window.",
-   "sha256": "7c98fe8067b47b590b8ca0456db88c94c2cb3a70868f9cf16cdf1412f6f8c46e"
+   "sha256": "0c3ccd5cddc0cdac784800fb60c02c8908a7782c0dd5b050f03930cb9faeee72"
   },
   "story:moon-key:w:out": {
    "file": "assets/adventures/moon-key/voice/w-out-a8c5e581.mp3",
    "text": "out",
-   "sha256": "d3c0a077e75e2bbb41c4dd821ad5b42ab7e51522e2ad8ee8d552d586386ef636"
+   "sha256": "e7cbbae3ac36fb52e467fb0c40a1c11f8a2d4d683b413f6a52b38bf442d3c9b0"
   },
   "story:moon-key:m:out": {
    "file": "assets/adventures/moon-key/voice/m-out-e43054f9.mp3",
    "text": "Out means not in. They went outside.",
-   "sha256": "157cec7a84a23d3ab891943de081fbbe48daeea7b9e4b8a6a18d3dec76ff61d4"
+   "sha256": "c5110ef0b169f2a6e643416770d196e2efabfa865426476fec8dda137d927391"
   },
   "story:moon-key:w:of": {
    "file": "assets/adventures/moon-key/voice/w-of-e4b849b7.mp3",
    "text": "of",
-   "sha256": "f5b10c3d3735427907304bd59ba7631d810028ccf54d5d4685b594be1f26dacf"
+   "sha256": "83672f0aacf7e531f32dccdadd31a3bd051215106171318211718235b49b3bd2"
   },
   "story:moon-key:w:his": {
    "file": "assets/adventures/moon-key/voice/w-his-9e993512.mp3",
    "text": "his",
-   "sha256": "44b11a0de798d7b0f39ebd350e87cc6ffabcd426f7fe890acaea6f5b57ed40ab"
+   "sha256": "1743f2cf755bc46974e3433fc951dbaa3a548bac0492c2a03a8a482126b6bd87"
   },
   "story:moon-key:w:window": {
    "file": "assets/adventures/moon-key/voice/w-window-7e95fdc4.mp3",
    "text": "window",
-   "sha256": "bdb0bc45872eced88813a261f596c096d0e20f8e3af1ac5048784772a869ca9a"
+   "sha256": "5b066701a3fa61e5621605a7a97b2f4da1e4f0bb4cb2f26ad519bd84562b5886"
   },
   "story:moon-key:m:window": {
    "file": "assets/adventures/moon-key/voice/m-window-f77bc4ad.mp3",
    "text": "A window is glass in a wall. You can look out of it.",
-   "sha256": "5540e24ae78ef3b76f3f8b5f6b0a85b04fa6053cfb9f81a602267f7a8b876ba4"
+   "sha256": "2f858cb5a9db48a00debabf1480a35ac1cbfe7a3e57645a521315091caffe8d9"
   },
   "story:moon-key:w:the": {
    "file": "assets/adventures/moon-key/voice/w-the-5c4e9057.mp3",
    "text": "the",
-   "sha256": "6d71d4d8043d50a1ee709e6901b1871cf2afd5fe4f7768422276e443b278b9be"
+   "sha256": "573af50e44ef93fd1540794d41305c217dea063947fda1f386afc7cd9e81b65f"
   },
   "story:moon-key:w:sky": {
    "file": "assets/adventures/moon-key/voice/w-sky-a25c2ca6.mp3",
    "text": "sky",
-   "sha256": "e032ba2711b06fb826ce48bc6ddc6940767c67ad0692964a83b624e2b688cc7d"
+   "sha256": "ee9243c761988dbece068b8a57b0f6569cb39842870428f96031d2dc8bbd4761"
   },
   "story:moon-key:m:sky": {
    "file": "assets/adventures/moon-key/voice/m-sky-82bc5f22.mp3",
    "text": "The sky is above you. The sun and stars are in the sky.",
-   "sha256": "f46348bfb9b093fcf6834b8ef874d72ebdc53c336fd221c1c47f9a17beaa59ea"
+   "sha256": "db00d6842aaa63d2dada987e65791168a4a4fa0a11535227071b0a7cf139cbad"
   },
   "story:moon-key:w:very": {
    "file": "assets/adventures/moon-key/voice/w-very-9f0c22ff.mp3",
    "text": "very",
-   "sha256": "aa116091d8b0a89742313cf9030002b0e8cab5dbe46f5d7fc639bafa102e1c66"
+   "sha256": "26ccf3d2ceee977816672d7f6eba163beb3e7f47c9f822906340e6597dcb2174"
   },
   "story:moon-key:m:very": {
    "file": "assets/adventures/moon-key/voice/m-very-d194b113.mp3",
    "text": "Very means a lot. Very big is bigger than big.",
-   "sha256": "49239abe9486dd27a73d2cee8c139183217244c8456964fc3354db683e752190"
+   "sha256": "397d2e07b93bd0fb788e803ee6c1cda072782a024da4b87b6d4cd146576b6501"
   },
   "story:moon-key:w:dark": {
    "file": "assets/adventures/moon-key/voice/w-dark-3381bee6.mp3",
    "text": "dark",
-   "sha256": "750a6cf072ba3771f2e92813f66121c4f795f8d39776bdd4d9f17d64f0243108"
+   "sha256": "e29442e48608a0d4ccf5af82bdc3a0ff93f371f71716a2648ddcaee2ae93e6a9"
   },
   "story:moon-key:m:dark": {
    "file": "assets/adventures/moon-key/voice/m-dark-95db8d8d.mp3",
    "text": "Dark means there is no light.",
-   "sha256": "aa98df72be444f88e4a19cbf0e8088fe4e3a4173f2ff0a283a6230cd394f37ae"
+   "sha256": "9edffa9c2b78947cf9a9c5bf5d48c3d617d11d0aa22d0532e0c136d14eb46c65"
   },
   "story:moon-key:w:there": {
    "file": "assets/adventures/moon-key/voice/w-there-6ed44dcc.mp3",
    "text": "there",
-   "sha256": "cf814510f68d0fe21d9eca1be74fac848519c097ba19a3e25fbabad65a72f52a"
+   "sha256": "db85333ed5a08cd41b4862fcc9d0ae8f0c476ee6bf67071ef7dbc1b5bcdca7a5"
   },
   "story:moon-key:w:are": {
    "file": "assets/adventures/moon-key/voice/w-are-de4dd9ca.mp3",
    "text": "are",
-   "sha256": "63ae77d2f3ed044b726e3d7ced7d508abb4d40726ea351ff11a3f7166f52066f"
+   "sha256": "974eb2f8c28cceb4f5c14003c2ed8f2bfd69aad43d482a3f5f2e605d37c2b65b"
   },
   "story:moon-key:w:no": {
    "file": "assets/adventures/moon-key/voice/w-no-d2b6b99e.mp3",
    "text": "no",
-   "sha256": "249af18009861093570724c209c5e2dbe9524739b1caa72831911a3659701eb7"
+   "sha256": "79b54032949f41f1e6dbe516f5999fdb0f9128ce4874ed1be359ebd0d9e6f198"
   },
   "story:moon-key:w:stars": {
    "file": "assets/adventures/moon-key/voice/w-stars-ee795b63.mp3",
    "text": "stars",
-   "sha256": "4c66846ad8be53d612a430c84c69e124908cf30cef39ecc1e40486022bb2c8a4"
+   "sha256": "e534416a66096f7f3b4832570ac3375bf33b07f427a972d509b05ce4a1b1c163"
   },
   "story:moon-key:m:stars": {
    "file": "assets/adventures/moon-key/voice/m-stars-5b8d683d.mp3",
    "text": "Stars are small bright lights in the night sky.",
-   "sha256": "d2d5619002f7bdf2750c818c80f9eff3770a7c05cc2e378c80a6873e06aeb3fe"
+   "sha256": "4781d5f85751f72ef8c7db84f94d37210fda41686980198ce44e7f6f3488f2ad"
   },
   "story:moon-key:w:moon": {
    "file": "assets/adventures/moon-key/voice/w-moon-06e9f59c.mp3",
    "text": "moon",
-   "sha256": "0d354528ba668e1f7ac61a84ec2039267aa3fe0115dad485dbe89b85fbbd59b4"
+   "sha256": "7c676dca6a6ff4fafe3f507c1822649cd6583ecd961bbba149bcca3f1600cbda"
   },
   "story:moon-key:m:moon": {
    "file": "assets/adventures/moon-key/voice/m-moon-5df54c3b.mp3",
    "text": "The moon is big and round, and it gives light in the night sky.",
-   "sha256": "7b38bbfff4354cfedaa7c27b963072792ab204de778c0c276bc016e4948d5f4c"
+   "sha256": "f04ad86a43c4de647bccf0d0fc1fe5932ec894be3d63e62dbdf6530a41de34c9"
   },
   "story:moon-key:w:where": {
    "file": "assets/adventures/moon-key/voice/w-where-6c846165.mp3",
    "text": "where",
-   "sha256": "255381aed265ff1bea5cdd89a14aeae4be53338584aa2ea21f3a7830dda3b4de"
+   "sha256": "6ce7869cd5c15ddc519a34a8993e145b4966e66987437525dd555476c70c43b5"
   },
   "story:moon-key:m:where": {
    "file": "assets/adventures/moon-key/voice/m-where-8e7c0d37.mp3",
    "text": "Where asks about a place. Where is the moon?",
-   "sha256": "90baf630b658384ba0c8b2afe285c2003447ffd275388a4e2e135040abfc8c86"
+   "sha256": "b46913308c02958f0d2d545c990cb42816971aa96425db184cf10044e3d8b719"
   },
   "story:moon-key:w:says": {
    "file": "assets/adventures/moon-key/voice/w-says-8889e11c.mp3",
    "text": "says",
-   "sha256": "3d27737c788967b418308c7ed424034319d2686b4d68ad79e0a3d80902605de3"
+   "sha256": "3e950d1511d35810e7ddbe63dcd559ad0c171d570e8aa40bdf0b8660db327e52"
   },
   "story:moon-key:m:says": {
    "file": "assets/adventures/moon-key/voice/m-says-7af0e303.mp3",
    "text": "Says means say. “Look!” says Artus.",
-   "sha256": "45e577073520ba20e89b3e35382359bf47793752234defaddadbb0b52a9d263c"
+   "sha256": "35a53e48e743ac0c439045836e94d54cfcd5c758e4c9811adc1d5296b22fb41b"
   },
   "story:moon-key:w:pip": {
    "file": "assets/adventures/moon-key/voice/w-pip-0c0d7650.mp3",
    "text": "Pip",
-   "sha256": "915b5de4b7852c939ba4f1e344c23b712331611283a354a481a565a08640495d"
+   "sha256": "50fb7fa4ebbfbc674299be96eb87a53dad4b0c5efe74b524d1ec5b14583000a6"
   },
   "story:moon-key:m:pip": {
    "file": "assets/adventures/moon-key/voice/m-pip-6a6ab82d.mp3",
    "text": "Pip is the little orange dragon. He is Artus’s friend.",
-   "sha256": "064bde40d4c517dac349fa08b1451a9f7ffd621dde25db58ba0eaa694136d3ca"
+   "sha256": "0dc903b8adb58752dc40ce5f27367fb651d325b18d3a07dab921df72b0fe8bf3"
   },
   "story:moon-key:w:by": {
    "file": "assets/adventures/moon-key/voice/w-by-4e57a06f.mp3",
    "text": "by",
-   "sha256": "48dc2580a9f27396473907e6b4efa400b917b483e1b48a074fbc758f8f3b8792"
+   "sha256": "20de49965f38b0e0e28677df0eadf696fefec4f34db622fa22fe4bb9a8edcd56"
   },
   "story:moon-key:w:fire": {
    "file": "assets/adventures/moon-key/voice/w-fire-b604fac1.mp3",
    "text": "fire",
-   "sha256": "2ebb53d2d6c77d0a8c9b450719a0a14f5dcc84aea4cc6d79906e2fba2551a00a"
+   "sha256": "1209da0fa6757fe11dbd491b1bece41daf676f5c591f92762106200f83f26461"
   },
   "story:moon-key:m:fire": {
    "file": "assets/adventures/moon-key/voice/m-fire-2461abf0.mp3",
    "text": "Hot, bright flames. A fire keeps you warm.",
-   "sha256": "ee416fb3bf49651a3cb566e0b846d7179b74fd8931c99bda7b11f4074b5c1608"
+   "sha256": "550132161e685eb003a1f837a8a77d21c1663d2c4845b5d428f376633b92ac01"
   },
   "story:moon-key:w:sleepy": {
    "file": "assets/adventures/moon-key/voice/w-sleepy-a49dee9b.mp3",
    "text": "sleepy",
-   "sha256": "2733eb277fd607db08c0b2d96d03c02f5d6f4c5b60adb12812fe9f97fe6e58c4"
+   "sha256": "070aa395d4b11dd3c8412c90d73521a1b4e190fc9e64bd9563a488517a5c5499"
   },
   "story:moon-key:m:sleepy": {
    "file": "assets/adventures/moon-key/voice/m-sleepy-7f454118.mp3",
    "text": "Sleepy means you want to go to sleep.",
-   "sha256": "53b5b625692df68b2a7d6e75ccdcf88ca1e4f780c729e7fcb626708f243ff988"
+   "sha256": "c4a2a013c019df94d7e07c03467d5b2c99c31264b880085fe98c41ee5c3c6b20"
   },
   "story:moon-key:w:soon": {
    "file": "assets/adventures/moon-key/voice/w-soon-524ffe2c.mp3",
    "text": "soon",
-   "sha256": "c681a32654a7424320972ec06b62ffc6ac00af3430f98604f524a13161936424"
+   "sha256": "59878e773ff2ca9359e6c4373a4dc0a615f0b0bfb137d39303995f77592ba591"
   },
   "story:moon-key:m:soon": {
    "file": "assets/adventures/moon-key/voice/m-soon-3d32ebcf.mp3",
    "text": "Soon means after a short time.",
-   "sha256": "30a86dde5bb58e255c9e51429c272c1c91ab715e4d1999b47cd4ab682148c0fe"
+   "sha256": "2c9df854febe7666de6eabc44f8f3bbd4b1375e9d171e713e5a94ed2e9a415bb"
   },
   "story:moon-key:w:going": {
    "file": "assets/adventures/moon-key/voice/w-going-ae13836f.mp3",
    "text": "going",
-   "sha256": "5a834f9515c0e6f886a7468a8f27f6a77348a7c45a24fe3e8ff8fdbd015974ee"
+   "sha256": "a9e64414fe6aac0e64b8bbd73ef18afa887da965eeb98157f0621db436bcdf44"
   },
   "story:moon-key:m:going": {
    "file": "assets/adventures/moon-key/voice/m-going-7405d1b4.mp3",
    "text": "Going means moving to a place.",
-   "sha256": "40ec26a8d1b6e76ede2c5ba84798e7b5c814ec8d68acc75ef688fcfe6cb156b1"
+   "sha256": "e3214f42ac4b46beb9bf4b9b21a7991124a02e6620b44e008ae583c90dbd33b1"
   },
   "story:moon-key:w:to": {
    "file": "assets/adventures/moon-key/voice/w-to-db2d067d.mp3",
    "text": "to",
-   "sha256": "255a6ea545e27285d51f49b0b55280cae5b16a4f9352faa89f2e4541de3e5940"
+   "sha256": "3ecebfa4c0a16b9a33c44a9b9cf6b9b3b6735a80e7f37c5b35ebe25138095783"
   },
   "story:moon-key:w:maybe": {
    "file": "assets/adventures/moon-key/voice/w-maybe-ebf65b12.mp3",
    "text": "maybe",
-   "sha256": "b9154ba97722bcc771d761af2a1bfb91883cb39c9ea4ab443a6cdfebec077b22"
+   "sha256": "dcb9edfdbb9ec10ef7fb82acdb106f66644563e35d41ecfdc02b06c9b43e6412"
   },
   "story:moon-key:m:maybe": {
    "file": "assets/adventures/moon-key/voice/m-maybe-bb72bf38.mp3",
    "text": "Maybe means it could happen.",
-   "sha256": "71eddedb3bf22b1f2faa3cfa2cb5e858dc8a1afde52237a86a97c43e25f8720c"
+   "sha256": "e25d12bbab1f8dbd2b4e40870c1d236faa6525671a14d40f249da1ff4dc98c45"
   },
   "story:moon-key:w:will": {
    "file": "assets/adventures/moon-key/voice/w-will-5dcc1c2c.mp3",
    "text": "will",
-   "sha256": "e19e4fac274aed96680380a9b3d28c08472f52145169cae10549966ccf4964f9"
+   "sha256": "ea3a25cf6f4fb8f3c3c296f7e6e2f0ce9e791fad63869c2ea6cac9d50d31bf56"
   },
   "story:moon-key:w:see": {
    "file": "assets/adventures/moon-key/voice/w-see-a625ef89.mp3",
    "text": "see",
-   "sha256": "e492e2e96b530089e3f0b8de34666b0e004f778c0b77dbc4dda0ab01ca39ae48"
+   "sha256": "5587cab8a5570f43d93ca5dc3ef63d6298a095fe28ff8bf170f6a44ccedb9639"
   },
   "story:moon-key:m:see": {
    "file": "assets/adventures/moon-key/voice/m-see-660482ff.mp3",
    "text": "To see is to use your eyes.",
-   "sha256": "1ceb03186f84907bc345bde56aa8b2d58dee931bf3a737b19fbda9ddbe98cc57"
+   "sha256": "5f9a883ab08463b3d3c7eb13d2d8499a6fa32972ccfa6efcf1da855cfd47aad0"
   },
   "story:moon-key:w:bread": {
    "file": "assets/adventures/moon-key/voice/w-bread-34a78eeb.mp3",
    "text": "bread",
-   "sha256": "d90f0223fa1906cc83e2bae0bf2612997407cd6a1db9346de6adbc3c9f67341a"
+   "sha256": "eeb5d1c9e280a8402e3b527575bd4f99b105b5a1b737d89d6905cd98e402e1a4"
   },
   "story:moon-key:m:bread": {
    "file": "assets/adventures/moon-key/voice/m-bread-a18a21fd.mp3",
    "text": "You make toast and sandwiches with bread.",
-   "sha256": "c901b3022bcd78a0201232e58bfe3a02411fa8cb8e65e7cdd741c4a5f377afcb"
+   "sha256": "335dd2df5cac38deb100dc34c3ccab4e785ad8a7793b5914afc2450bf025a0f1"
   },
   "story:moon-key:w:cheese": {
    "file": "assets/adventures/moon-key/voice/w-cheese-3fd05a00.mp3",
    "text": "cheese",
-   "sha256": "b8ce1f38f280046c783af8afdfe808e09a03a19ccdfa27213d69afbe3f1aea37"
+   "sha256": "86bd650eabcb0c91c94d2de3f6d33e2a96d129e80feea130b92ecc5f92604d2c"
   },
   "story:moon-key:m:cheese": {
    "file": "assets/adventures/moon-key/voice/m-cheese-fe1cf8ca.mp3",
    "text": "Cheese is a food made from milk.",
-   "sha256": "d8a2d913d3fc6c9c74bd58d34df9168d939ea5320f4c8ffee2f90e6057ee3833"
+   "sha256": "7196132245c5297525eaf9f46697f4a71d1f7d1f47a99b895217873ce86369ba"
   },
   "story:moon-key:w:in": {
    "file": "assets/adventures/moon-key/voice/w-in-f8257ab6.mp3",
    "text": "in",
-   "sha256": "d3a64d1414d3312883bcf9b023ff44f094382cec18f1db4e8e112722e163fa9f"
+   "sha256": "582dc480393f789e0220ed7bde4f65c857484fb9b0d6e813fbcb2e2edee256fd"
   },
   "story:moon-key:w:then": {
    "file": "assets/adventures/moon-key/voice/w-then-d7d73953.mp3",
    "text": "then",
-   "sha256": "5ec50e29ae63bad2670736b6c7375d7a078c68802d95117cfcc151256875f455"
+   "sha256": "5bf5065324d629b5ebd6de762f81ef7c74cae7740746b72d894ee13d44ff699e"
   },
   "story:moon-key:w:a": {
    "file": "assets/adventures/moon-key/voice/w-a-bf5216c3.mp3",
    "text": "a",
-   "sha256": "ec3582d688c7e08b7de8740d137492b420d51fe415552c47c908317ff2f16623"
+   "sha256": "73e63928ef02d0d8e1fac2009760d3e8bd632f237319f7f48dd0bdc6553087fa"
   },
   "story:moon-key:w:bird": {
    "file": "assets/adventures/moon-key/voice/w-bird-f190d0c4.mp3",
    "text": "bird",
-   "sha256": "98bb1e42df69f10974d84cde9fb5c96c8d4ce919ca64c15245a1b9cbe94b38e1"
+   "sha256": "c1085624dc07a2a90ca6bc8c45ef04a4ed846e595e8cd82ca0ba36cff65c1aa7"
   },
   "story:moon-key:m:bird": {
    "file": "assets/adventures/moon-key/voice/m-bird-7bbe1eab.mp3",
    "text": "A bird is an animal with wings and feathers. Most birds can fly.",
-   "sha256": "bf60d45ff8fb0a7656e1b6bf958719587c247355accd7e2bafc3a9ce43bb23b4"
+   "sha256": "a98013975b877bac74913caa15456d8f19b326dc6c4d3b3e03270d90adb30d6e"
   },
   "story:moon-key:w:comes": {
    "file": "assets/adventures/moon-key/voice/w-comes-18c33b97.mp3",
    "text": "comes",
-   "sha256": "d0450104515cc923d0ad6ff3e8dd50520ab1d1de397bbca346d45d3087592a89"
+   "sha256": "ac275b0c9b2656076b3a96c143493ad326a6c8a7769f691585b578fb4155f1c6"
   },
   "story:moon-key:m:comes": {
    "file": "assets/adventures/moon-key/voice/m-comes-b0f9c2d4.mp3",
    "text": "Comes means come. The owl comes in.",
-   "sha256": "f459c9af123d8d8a0ed6b329e5e6f9345bf37f1dd2fd66db73af9cdc25ba635b"
+   "sha256": "ff7ec873bbbe98fd4104c54dd962c622ef98d494eb9472420a4c42a6bf624686"
   },
   "story:moon-key:w:tap": {
    "file": "assets/adventures/moon-key/voice/w-tap-305e12bf.mp3",
    "text": "tap",
-   "sha256": "d8d345a3a68b4e8ca4b3496db36d0fae61756938df596661e98da99bedaea32a"
+   "sha256": "a11a82dd237a2dcf0852af17f7af1070d7de4efe000d2a050c445e3b021b7f47"
   },
   "story:moon-key:m:tap": {
    "file": "assets/adventures/moon-key/voice/m-tap-ba8b1114.mp3",
    "text": "Tap is the little sound when something hits the window.",
-   "sha256": "b852d7022805a4cf5b0f6ad2e969d39fe672c2b2fecb4d53e13c27b9cc2dc31f"
+   "sha256": "42cd922943caacc6b2f64283992e4f18a8f033e82eca71d0fdd142a6c80811ae"
   },
   "story:moon-key:w:big": {
    "file": "assets/adventures/moon-key/voice/w-big-09ad31d9.mp3",
    "text": "big",
-   "sha256": "d92d7fb9a010029a89caad357646dc432c5dd0f00dfd292cc9af6c4f53afddd5"
+   "sha256": "dd01ae689c88c4df374b6dedea73c1908d762c0443af6487eec52872a97acd53"
   },
   "story:moon-key:m:big": {
    "file": "assets/adventures/moon-key/voice/m-big-e7ffe248.mp3",
    "text": "Big means large. Not small.",
-   "sha256": "cef165a90a8f5c342471410e960c3498fc9d4cf7194843be2b441213c1c89d3a"
+   "sha256": "b18d2462926ae533a5c21cfb187708a650dec5c33d37f57f2716b4a522d61d4f"
   },
   "story:moon-key:w:white": {
    "file": "assets/adventures/moon-key/voice/w-white-d19a4996.mp3",
    "text": "white",
-   "sha256": "a43a3e671d5c9993edb60a59f8a59a2fbc5088523399ff9cec840e6f3335288b"
+   "sha256": "e87b812cf6b1b3874e80b00289537117079f416a63309a732fae99af6bc8f442"
   },
   "story:moon-key:m:white": {
    "file": "assets/adventures/moon-key/voice/m-white-7a6fb584.mp3",
    "text": "White is the colour of snow and clouds.",
-   "sha256": "5eefb3a65fad51417772d7d5a68f46f55cdabb9943cc4a5413fd5c8ebc87c6fd"
+   "sha256": "436508eb183ee564902a6e4cd118934b418b40fa15974e52038ab1e74b0532c2"
   },
   "story:moon-key:w:owl": {
    "file": "assets/adventures/moon-key/voice/w-owl-13f9985d.mp3",
    "text": "owl",
-   "sha256": "338f06cca350ea6d3e0643d28448627c92828e5bb0271536885f995b6b360b92"
+   "sha256": "c860b3a6f6668cefd0d8bcf6fc4b825b0a2adbe2d6b76758e1f271b8f6a2b903"
   },
   "story:moon-key:m:owl": {
    "file": "assets/adventures/moon-key/voice/m-owl-eeaf7cfc.mp3",
    "text": "An owl is a bird with big eyes. Owls fly at night.",
-   "sha256": "6201824a639aa7995d625f46651fb008923437e862b9887a98f65e78381cb4af"
+   "sha256": "f9fd4a5f8a2f32c53ca7a477c27e2a9aa06b4a529a577c3fce83b6e95cc9b9f4"
   },
   "story:moon-key:w:at": {
    "file": "assets/adventures/moon-key/voice/w-at-a01c6bb5.mp3",
    "text": "at",
-   "sha256": "528d62624bb62153b38cadc53e82e18c1b6a1de1ebc5d92286874b76bd65e4b8"
+   "sha256": "631fa250bb0751c641d88dd0d3594b228d88d9d96ca854fa50cbefcee1957c1a"
   },
   "story:moon-key:w:look": {
    "file": "assets/adventures/moon-key/voice/w-look-99e573e4.mp3",
    "text": "look",
-   "sha256": "535587855b428558a3ad9720549cfa470af8323fb9feaa58b457b984b20a865c"
+   "sha256": "991f42e4351dd813e4ffe9a6a34c6e8eb55716e67841cb000cfc469febcd5fef"
   },
   "story:moon-key:m:look": {
    "file": "assets/adventures/moon-key/voice/m-look-a28db636.mp3",
    "text": "To look is to use your eyes.",
-   "sha256": "35de3bcaef5d25220e752549537d900772a928c8ca7138708dbc27856eae281d"
+   "sha256": "15ea5ef11708e01151734cba7cf07dee3a54fbc2b0fa5a2588a44e0ec20f97e8"
   },
   "story:moon-key:w:up": {
    "file": "assets/adventures/moon-key/voice/w-up-a8d08643.mp3",
    "text": "up",
-   "sha256": "a9fcbf402783922f110ebd1723d92dab000a8829e94174db51812ef7d8698b45"
+   "sha256": "f35c87837422082dabbdd2b916c18e6beaead184d0f983ed5a5e718c07470a4d"
   },
   "story:moon-key:m:up": {
    "file": "assets/adventures/moon-key/voice/m-up-7be44a39.mp3",
    "text": "Up means to a higher place.",
-   "sha256": "5ebaac774eaf58218a94a733706c72c3c2e0658057c525d8487d39c39707a2b2"
+   "sha256": "dfac10afdbb05160575463f9cefd68a92b8e62ab00a8ff532a22fdd28ebd6e54"
   },
   "story:moon-key:w:morning": {
    "file": "assets/adventures/moon-key/voice/w-morning-317a128d.mp3",
    "text": "morning",
-   "sha256": "19424c8908b8835afaf45ca7ee11fb6c7931fd71cf9dd36ed672ae0ba6be9399"
+   "sha256": "5c15acaf74af162d0a9a4ba0908698b79477ea6145543408529e54efcce0ee85"
   },
   "story:moon-key:m:morning": {
    "file": "assets/adventures/moon-key/voice/m-morning-3740d17d.mp3",
    "text": "Morning is the start of the day.",
-   "sha256": "da8078ebbf755823b17e78738b294a6fc248428d5d3d71f59ab6aca0443ba8fb"
+   "sha256": "287a36b6989965b6a491d4017a586c9c6d846e0c67191411d4bd33cc6eb07895"
   },
   "story:moon-key:w:time": {
    "file": "assets/adventures/moon-key/voice/w-time-30f659e9.mp3",
    "text": "time",
-   "sha256": "48e1d5d345354afef39fd197013887d2233527e9c7acc61fbb22c824bb5c1e70"
+   "sha256": "e4b89977572e949dcb28ddc6f847ef507b7edd85088ff7d9eb2f9648f9e4fa8b"
   },
   "story:moon-key:m:time": {
    "file": "assets/adventures/moon-key/voice/m-time-9f6896b0.mp3",
    "text": "Time is how long something takes.",
-   "sha256": "49e384839efb683002f1741eb27fb9f0f40d8c23e6a9e33fe0ac96ed7b4eb1f9"
+   "sha256": "194373c6e67396314365221cade5b2629cebe3905b34271c5a600bf2eb0bf48e"
   },
   "story:moon-key:w:for": {
    "file": "assets/adventures/moon-key/voice/w-for-a1acc1b3.mp3",
    "text": "for",
-   "sha256": "407f875f0b42265e541af68954a93e399486e5697377f0a00059252bb605bea0"
+   "sha256": "46ed1a7ffe707594acd2b44085a375a1d0bd54720a82371e2aef4978d6f3e3e5"
   },
   "story:moon-key:w:breakfast": {
    "file": "assets/adventures/moon-key/voice/w-breakfast-8a79ed5c.mp3",
    "text": "breakfast",
-   "sha256": "becace8e15d7ba82b41892cb39b86ac275ec11cdcdf5cd29dc2a869e6c0c8fb5"
+   "sha256": "17dce1c36568e7a8a1399899e44689c5fd7ffcb996a46e8f108cd3e6e2a275b1"
   },
   "story:moon-key:m:breakfast": {
    "file": "assets/adventures/moon-key/voice/m-breakfast-1eeede6b.mp3",
    "text": "Breakfast is the food you eat in the morning.",
-   "sha256": "a9a9d9383a75b283c03c590b6a9c3b01989be0a754d431270e551f39d122f548"
+   "sha256": "942ccb77ac23bee8e8f29712d6fa2f43fa406547d0d3307263ef16d80bbfe865"
   },
   "story:moon-key:w:an": {
    "file": "assets/adventures/moon-key/voice/w-an-6748ba52.mp3",
    "text": "an",
-   "sha256": "c88a9a49c5be0fe2b336d0fb9a8ea384c689e58ec26c6cf8abd152eb922148be"
+   "sha256": "a5a4d5b58a1b08c868db3218233ccb39c605eefa952c319286197f189b1c6930"
   },
   "story:moon-key:w:opens": {
    "file": "assets/adventures/moon-key/voice/w-opens-6af55984.mp3",
    "text": "opens",
-   "sha256": "48ff1c5e7e06b562af23f56f8a37b15d317cfd48a4aea19d21d42be9ebbb4d59"
+   "sha256": "e41e94c380537d94364cdca80688bd0265b9df1dcbd44c0aa2c618a29c178685"
   },
   "story:moon-key:m:opens": {
    "file": "assets/adventures/moon-key/voice/m-opens-a338a980.mp3",
    "text": "Opens means open. She opens the window.",
-   "sha256": "5a5892449de0d2741c831b9b13a12b25751b9de445638ca756b3ad1ada2a4bf8"
+   "sha256": "1572bc576f4691c22eca12bf5da8a6f7713d1f5173b1cf9f51f268bf0ac51ab6"
   },
   "story:moon-key:w:sits": {
    "file": "assets/adventures/moon-key/voice/w-sits-97455749.mp3",
    "text": "sits",
-   "sha256": "64cfa2b51c53e3cfcb164d8939ec50bd5d9fc1c7430cc965d1977b12edd8cfb5"
+   "sha256": "998f370783e7b66f009f99faf5a6f0771a8e7ded9ca231012c7c1491c5e54e94"
   },
   "story:moon-key:m:sits": {
    "file": "assets/adventures/moon-key/voice/m-sits-8b71b1da.mp3",
    "text": "Sits means sit.",
-   "sha256": "8a3b95031354fd6709387de4679e37bb9d26ffe53eb8b75a9c64f8ad8132a80f"
+   "sha256": "727a8c93d1480733fd013e1a13d1536825ab6e99412c43c7cccf8079819bae4f"
   },
   "story:moon-key:w:thank": {
    "file": "assets/adventures/moon-key/voice/w-thank-79edf9f3.mp3",
    "text": "thank",
-   "sha256": "83504af076edbc713add4e1f523994b198c3e430ca5eb90f5f867c6513dc91c3"
+   "sha256": "b6e855fbfb6de20e37ec69add865dbf2196d3b4c429d3c7a88da5a2c88dea00a"
   },
   "story:moon-key:m:thank": {
    "file": "assets/adventures/moon-key/voice/m-thank-a99561cf.mp3",
    "text": "You say thank you when someone is kind to you.",
-   "sha256": "bd3fbf68b789beb56afb47c0288b830355c84e1b19f3fb8ba0bcda389278dbde"
+   "sha256": "158a8ca1268481f5a3256f7dfaa06dea9677bf19ac6cb67d8bde2ef152fa4d66"
   },
   "story:moon-key:w:you": {
    "file": "assets/adventures/moon-key/voice/w-you-c7fa8d81.mp3",
    "text": "you",
-   "sha256": "378785b656ab721c4a6e97c21b972d4729ab234a8faa775c175d4e34410c3e87"
+   "sha256": "3b696ebea0f863438377b27e95ad5831e81989eb40578d9a30a73d13f224af4c"
   },
   "story:moon-key:w:cold": {
    "file": "assets/adventures/moon-key/voice/w-cold-8dc8ad20.mp3",
    "text": "cold",
-   "sha256": "7eb06c86f6f1eb384e78c6eefb7e4fc7a116da8ce99ebefc3b41e02aad2a6f51"
+   "sha256": "f27971275cf8cecaf1ff1a4816f8efd455bd9eab2ed4507e6d696008dc249e54"
   },
   "story:moon-key:m:cold": {
    "file": "assets/adventures/moon-key/voice/m-cold-c1f50801.mp3",
    "text": "Not warm. Ice and snow are cold.",
-   "sha256": "43fb063e6f56f6be919aa6b1e9b201a845e2e384615a1a62822e8dff60267aee"
+   "sha256": "5e6f2647622030b9a2d6934065559fd6fe6e467f184e46172860ebb39f711e8b"
   },
   "story:moon-key:w:i": {
    "file": "assets/adventures/moon-key/voice/w-i-23a5b1e1.mp3",
    "text": "i",
-   "sha256": "9d6c68178e3c7df33045164ac4a818d23d6eb4ac7effd9f08a091a951ca04857"
+   "sha256": "887962be5d8fbde7969f32b54a8aa4405fa8ce43fe7ec779e46b62d698348da6"
   },
   "story:moon-key:w:trees": {
    "file": "assets/adventures/moon-key/voice/w-trees-b2ab3054.mp3",
    "text": "trees",
-   "sha256": "f519c4b064d56cf6c1e1ede6ec7e49e6a835bc6c3859b78313dd137686556940"
+   "sha256": "5b2397ad5452920ecf44893bec62cab07a4ef9a5c77beb5955398bd5dcddd079"
   },
   "story:moon-key:m:trees": {
    "file": "assets/adventures/moon-key/voice/m-trees-d3efd078.mp3",
    "text": "Trees are big plants with leaves.",
-   "sha256": "e97a9c35eeea1f43970638e787bc069254a9acacb1df36da66fac09df0cb989c"
+   "sha256": "c012bdb4929f6afcb4845fb4ac5f675641d495530eadbad33e800cde28928841"
   },
   "story:moon-key:w:find": {
    "file": "assets/adventures/moon-key/voice/w-find-e2b97f0d.mp3",
    "text": "find",
-   "sha256": "e0808423f4069b418c8c518c7bcfc00443114e67e7a8b14a5138f2601f66ac54"
+   "sha256": "ca87002df3cd8af921d0b9a2a1c1cd0f709878ba00dc84a8d81e945e57894fcd"
   },
   "story:moon-key:m:find": {
    "file": "assets/adventures/moon-key/voice/m-find-216ce3ca.mp3",
    "text": "To find is to look and then see the thing you want.",
-   "sha256": "192dbabf09a37bbe120c259fd8123489b13bf4006a8eb04913276c8f2508795c"
+   "sha256": "dd642ad0cb15ad96fc87e603c49622fb64f8e1d4657928949f94416fab56edf0"
   },
   "story:moon-key:w:my": {
    "file": "assets/adventures/moon-key/voice/w-my-9d1da23a.mp3",
    "text": "my",
-   "sha256": "7bcd20481ab5295cb8e4ea3140e19ee5e092712718ebc219ef0fe5b26dd3e803"
+   "sha256": "bcc187005c51aecb6cb7f0640076a66bb8c860590f4d001070425076aed85fcb"
   },
   "story:moon-key:w:way": {
    "file": "assets/adventures/moon-key/voice/w-way-23a27f56.mp3",
    "text": "way",
-   "sha256": "b6eaca1cdc549d46897d38a9eb1efc70eccf7a8ad73b03840a3ae4969ab45862"
+   "sha256": "03470bd0d0f7dec61d72a03fe60c3ce48c14c395e463c2bcf28b04d66e194276"
   },
   "story:moon-key:m:way": {
    "file": "assets/adventures/moon-key/voice/m-way-d914544b.mp3",
    "text": "The way is how you go to a place.",
-   "sha256": "a12ba4ba5ee63a8c1aff3ee0cdef2030eda128e1d13cdf27a68b050ebbc4a1cb"
+   "sha256": "914bdaef5408aa7f7e66f07df7db6d68dfc41115f5b3979d9a705e705dbcd41a"
   },
   "story:moon-key:w:who": {
    "file": "assets/adventures/moon-key/voice/w-who-55212ac2.mp3",
    "text": "who",
-   "sha256": "f80fd5783b192b286d95cca44595b0edd502031cb91d9f4e3d8ba5ffc87027f2"
+   "sha256": "b25299431702ce040838bf5dddfc36d8d57f66cf83c144b2fa59670ed9f3e6f6"
   },
   "story:moon-key:m:who": {
    "file": "assets/adventures/moon-key/voice/m-who-f03aa7de.mp3",
    "text": "Who asks about a person. Who are you?",
-   "sha256": "10bf6041b199253525dc19726930028326e6f2a129238f836f2278b7e14e7dbd"
+   "sha256": "fe1d2a2b723ae6070098df9abcb4a00cd8c91d69e2561005b99817340975007b"
   },
   "story:moon-key:w:asks": {
    "file": "assets/adventures/moon-key/voice/w-asks-1dc4dfba.mp3",
    "text": "asks",
-   "sha256": "ebfd086648d8040559d9290e486a5a07da8a114323cc17903e659d7f81076cb5"
+   "sha256": "0a99a89aceeac5b7b88fc62669714ec54ce7deba238262b61858ca658d720fb6"
   },
   "story:moon-key:m:asks": {
    "file": "assets/adventures/moon-key/voice/m-asks-a840f633.mp3",
    "text": "Asks means ask. He asks a question.",
-   "sha256": "7063a59eed085d18f0f3ac5d90c7cf6329d9bcd36acb5bb9009e2b8fce5d9c64"
+   "sha256": "f65d49ea058423f1c577c83bd5d42e94d1f2d02a5e2551e2f2fcc786de6d07fd"
   },
   "story:moon-key:w:come": {
    "file": "assets/adventures/moon-key/voice/w-come-509c8d5d.mp3",
    "text": "come",
-   "sha256": "52e787788af5721b2997cc2c9189d5e88dd99369727fb3020e7eceb2ad04750f"
+   "sha256": "d48e1c31818d471db48d360e9ffa634c66a629f3e68b4f1482ce96b3c2bbf0ce"
   },
   "story:moon-key:m:come": {
    "file": "assets/adventures/moon-key/voice/m-come-f03487c7.mp3",
    "text": "To come is to move to here.",
-   "sha256": "168101422a97f381bcd9fc108e4075243b4f84bc15a10ccfc58dae51a831fb46"
+   "sha256": "2018eed792913643f3bbfe102e6d42a3acbd30659549c41f3ece08647e4dc29a"
   },
   "story:moon-key:w:from": {
    "file": "assets/adventures/moon-key/voice/w-from-f956e9d3.mp3",
    "text": "from",
-   "sha256": "55fa40561365445c9ffe67dfd3872c3e56e6e571b2190257f93d41975111787b"
+   "sha256": "d8c626bb9124cb0a43d228cd428748edea3a3d8ba596b58f8f9fc62d5032da84"
   },
   "story:moon-key:w:queen": {
    "file": "assets/adventures/moon-key/voice/w-queen-24f4cb27.mp3",
    "text": "queen",
-   "sha256": "a2e0b8b754deaa70d46dd1be7e00e21e3ffda9afb73607e042c498cbc25fc58c"
+   "sha256": "f085809f2c7b50b8048cdd3cf09d11c602f4468c820d4b99fcb99e826c2e570e"
   },
   "story:moon-key:m:queen": {
    "file": "assets/adventures/moon-key/voice/m-queen-c1422f27.mp3",
    "text": "A queen is a woman who rules a land. She has a crown.",
-   "sha256": "eb66ebc61fde8b45b12ae5e9303cb49524532e0d693f208e1f60c6df505be896"
+   "sha256": "aa35214d45943f280de92368b7950f0eecb068633fdab67930c64b4d9718a85b"
   },
   "story:moon-key:w:she": {
    "file": "assets/adventures/moon-key/voice/w-she-d5b17493.mp3",
    "text": "she",
-   "sha256": "efe54534bcf686b2a4f4cf29eecf800d9f3f876b0b8eaa9d40648d85a1b92f75"
+   "sha256": "1dbe6b0e30de12583c1d6c63928dfb52c9fa7859419fb24a35e5d84a369f2a8e"
   },
   "story:moon-key:w:wants": {
    "file": "assets/adventures/moon-key/voice/w-wants-a2e99d4d.mp3",
    "text": "wants",
-   "sha256": "b9527cd9b61bb46b8dafea23c57c48416cd169e42ab18050ca04d7f28911636a"
+   "sha256": "e3e2c25e1b1268ed2522007cd7e7bc37135aed0b004b9fcd316fb7077b552adb"
   },
   "story:moon-key:m:wants": {
    "file": "assets/adventures/moon-key/voice/m-wants-4f8f78f4.mp3",
    "text": "Wants means want.",
-   "sha256": "720dca316f4d9ac9248e61727e86cc496bffda8716ba213fa51a0f8595e52eb3"
+   "sha256": "e93338ee94402fe474bfec9c158da5e4a28584feb0511ec3455ad8ae6f5d725f"
   },
   "story:moon-key:w:why": {
    "file": "assets/adventures/moon-key/voice/w-why-538140b0.mp3",
    "text": "why",
-   "sha256": "57bf064c8130381afcb5dc33c3cbb9390c9d50ac73706e5159a804b0084c69aa"
+   "sha256": "bcb4132b9a5974a76a9851b6f9c84066995152fb0aea3bd5d0dd662677ae1e97"
   },
   "story:moon-key:m:why": {
    "file": "assets/adventures/moon-key/voice/m-why-e5d95cc0.mp3",
    "text": "Why asks for a reason. Why are you sad?",
-   "sha256": "5701946db0e2a868bb40e86839112b42646024abab3dff269b8dd12ff8ae9651"
+   "sha256": "0eb35577e0bb9ffd141686654193ba5d857fbf0d981baa1c4ebc87e2a72d9f97"
   },
   "story:moon-key:w:does": {
    "file": "assets/adventures/moon-key/voice/w-does-c9d5bb6d.mp3",
    "text": "does",
-   "sha256": "a0e5bf179057a5be40345fa341e1fa94a493a63ce3ef66f22a19e75986c69bd0"
+   "sha256": "ef63b64ab0ec8fb77d1d4fd62cd9017d3a540fb35a2f83a9cf97018eaeddf55e"
   },
   "story:moon-key:m:does": {
    "file": "assets/adventures/moon-key/voice/m-does-0f5bdd59.mp3",
    "text": "Does is a form of do. What does it do?",
-   "sha256": "3783c1929c9bf76b8dd4825a13c3f423709d09e2368a32f4d245bf8eed4ee76c"
+   "sha256": "27ea96aae77b715d9f6356595175ca35aac652a392866b675c9be050b3bedf11"
   },
   "story:moon-key:w:want": {
    "file": "assets/adventures/moon-key/voice/w-want-468c88e4.mp3",
    "text": "want",
-   "sha256": "ad00ee56eb351d8fe39ef227ae44869ccbd19691e9426b7ce3649c829f4c1e0b"
+   "sha256": "4c112930e5ecc60d10281ab1461ccdb744981bb48e98ffe2ec35fb509f5f80b7"
   },
   "story:moon-key:m:want": {
    "file": "assets/adventures/moon-key/voice/m-want-fbf5100e.mp3",
    "text": "To want something means you would like to have it.",
-   "sha256": "292bb6916f19f7f50c61284ee150807952a57fa48738a941148fc604f609282d"
+   "sha256": "58f2f6e189a07fde858784c7b69742a0ad5a3c17b71e4fe99c2db559f2ff01a4"
   },
   "story:moon-key:w:us": {
    "file": "assets/adventures/moon-key/voice/w-us-5bdf711c.mp3",
    "text": "us",
-   "sha256": "05ecaf0b079fd7b88aa2b0043589f5ab5c4cd36e4666b6e030beaca5ee4a753d"
+   "sha256": "6935f3a6275c931aa3ada10c1af10789315b659b34151bcd945f5e67c3b7d705"
   },
   "story:moon-key:m:us": {
    "file": "assets/adventures/moon-key/voice/m-us-6225b966.mp3",
    "text": "Us means me and you, or me and my friends.",
-   "sha256": "51bae07f961080f96de03d4e985bb6b0e31100e1bed5ad869eba8ddeffc45495"
+   "sha256": "71f68df15c9386a6687908fbb41b30cca553f7b680432115c3a3e9431a25504d"
   },
   "story:moon-key:w:because": {
    "file": "assets/adventures/moon-key/voice/w-because-a14a6924.mp3",
    "text": "because",
-   "sha256": "d6c1a2dcf664fdde68e67a99847014290687634e8581e3f5363466e6e9c26948"
+   "sha256": "e885771e8df4baf6707e4db98f58b24af811266dfc9eb305abc36ac74e2f279f"
   },
   "story:moon-key:m:because": {
    "file": "assets/adventures/moon-key/voice/m-because-ab318998.mp3",
    "text": "Because tells you why. I am happy because it is sunny.",
-   "sha256": "1b70696cbdaa1a3dd8512af22c38ac4d8057063a9bef15d84fc5319355650f0a"
+   "sha256": "fc085e260fc5e5981c7b99c2bfc27e96f7c5812b7ff516c328fac1737c143fda"
   },
   "story:moon-key:w:kind": {
    "file": "assets/adventures/moon-key/voice/w-kind-63bf6c11.mp3",
    "text": "kind",
-   "sha256": "09da0c0701602810b5b86335e325f84d99d67422af42045e86521069fb8005c9"
+   "sha256": "a5441920f4441c0dcf42fb38b748bad71195dd8faa368f04bed4e06191acd48e"
   },
   "story:moon-key:m:kind": {
    "file": "assets/adventures/moon-key/voice/m-kind-a0c4af21.mp3",
    "text": "Kind means good to others. You help them.",
-   "sha256": "a42c33be53b87bcdaa4ff3f1eed5f6ea07271d8ad8ada5e068fd3435f0c073fd"
+   "sha256": "84d69a3ac868450a7f04227d23fbc8f3685d5550e9b246495c7775c6ae003067"
   },
   "story:moon-key:m:brave": {
    "file": "assets/adventures/moon-key/voice/m-brave-5991a2e4.mp3",
    "text": "Brave means you do the right thing, even when you are afraid.",
-   "sha256": "8c1ad96296b67af2b3dd5aa317dea09a5e36d2cb179200994bb5054425017306"
+   "sha256": "7ee6d2f29856ce2a9998bdd78238779e9500f23d239d7a33efb2afcb093c74e6"
   },
   "story:moon-key:w:found": {
    "file": "assets/adventures/moon-key/voice/w-found-beea82ee.mp3",
    "text": "found",
-   "sha256": "5360702fffb5f091a86ab4f77228f5a3f0cfdd26a8c3723273d34f6f7884196c"
+   "sha256": "121389b4891f1b9cac0cdd1a2d50d8b18aed7e07957cbdfa44d8397c315aac58"
   },
   "story:moon-key:m:found": {
    "file": "assets/adventures/moon-key/voice/m-found-20cb5f50.mp3",
    "text": "Found means find, but in the past.",
-   "sha256": "b9f0de5ba10b548950cfa12665b6e80fca580e0724eb78c6fc1fe50c1bceca9c"
+   "sha256": "b99edfeff664199216ce9cc217dd5cb3f628d81f9643fc7e643afaefad0ecf8d"
   },
   "story:moon-key:w:jet": {
    "file": "assets/adventures/moon-key/voice/w-jet-d84422ab.mp3",
    "text": "Jet",
-   "sha256": "839308db3c62b60e6654c17a28e8b6facba719480f53536fa7365ebae27d5ee3"
+   "sha256": "aba19977f9a9471c2314bcbfec3022b03ab841bda101785c36bf6a17b297d6e7"
   },
   "story:moon-key:m:jet": {
    "file": "assets/adventures/moon-key/voice/m-jet-0bef90a1.mp3",
    "text": "Jet is Pip’s cousin. He is a little red dragon.",
-   "sha256": "8a7269df1d27892d6ad4e6e05c12d9086b93e07d1c6dae3512f80d164a34b35c"
+   "sha256": "d9ce0601320a11935706fc9af29074ef30c57835dbd7729b63fa113d4e35393d"
   },
   "story:moon-key:w:on": {
    "file": "assets/adventures/moon-key/voice/w-on-ee7c5710.mp3",
    "text": "on",
-   "sha256": "1f7a90b3bddc021792dcfd0931817694b86d9e80e9c1bb792fbf75a82ada64c0"
+   "sha256": "29e76e66b130415a7f2ca6c3347a265eace115b18ac728a77b03e4ddf5914440"
   },
   "story:moon-key:w:thunder": {
    "file": "assets/adventures/moon-key/voice/w-thunder-4e6444b8.mp3",
    "text": "thunder",
-   "sha256": "22512d5ee868af010bf84cd0b4214ef085c7519d1b5e23880bc09c1acbb63f2d"
+   "sha256": "7b5673213cf106fa9899fc767bd2eef7ba286ee7e1dbdbb824019d6016eee6ed"
   },
   "story:moon-key:m:thunder": {
    "file": "assets/adventures/moon-key/voice/m-thunder-db240f61.mp3",
    "text": "The big BOOM you hear in a storm.",
-   "sha256": "8494fc0f463a37c95ae52d9fb137b18f0b8a9606534e171bce24e0e14274c4b2"
+   "sha256": "979056592ef6480400bd088b53b920f6aa6c7c028246a455813048b2bf123535"
   },
   "story:moon-key:w:mountain": {
    "file": "assets/adventures/moon-key/voice/w-mountain-a59751a6.mp3",
    "text": "mountain",
-   "sha256": "b1f9495be6990ca48c7fddf4f41a5f2d0bed3ff750bfc375212f7592d0b70823"
+   "sha256": "c4faba458c548465af3af21b236e9773c39aea5261ccc6dfa63c724cda7c0118"
   },
   "story:moon-key:m:mountain": {
    "file": "assets/adventures/moon-key/voice/m-mountain-9ed8cdcb.mp3",
    "text": "A very, very big hill. It is high and has rocks.",
-   "sha256": "91e137ee5c5446ab826c673866516cf99b98cf89196fec5ae78d9dfb7ec963dc"
+   "sha256": "9eb85e49a5a78e6ce7cf70c2af41ff00b72b73d0a0dc0d58e80e41e5df4c659e"
   },
   "story:moon-key:w:all": {
    "file": "assets/adventures/moon-key/voice/w-all-03f6b790.mp3",
    "text": "all",
-   "sha256": "fd54e605dd0ff6cf119b0b3b182a74109fc370e5b17467183ee251075e6e53eb"
+   "sha256": "e66eb32ef8ddc6f0897cf9c478d68eb228bff004209fb263ab7e6070edf6cb63"
   },
   "story:moon-key:w:animals": {
    "file": "assets/adventures/moon-key/voice/w-animals-838e0839.mp3",
    "text": "animals",
-   "sha256": "1395c4ae83797e53320be912d9ef2f2eb8be0dee8a264d2390b6dd63bc3e1b9f"
+   "sha256": "abd65b08735d5dabbc6a4ad28b6f0593f3f1af49a55029ca6c8128aba59e5790"
   },
   "story:moon-key:m:animals": {
    "file": "assets/adventures/moon-key/voice/m-animals-7554c3b9.mp3",
    "text": "Animals are living things like owls, foxes, fish and dragons.",
-   "sha256": "614d6c7140624d08d8220eb80c07f627e50d00b2058299f922a62557de05bfc4"
+   "sha256": "11456d259525d8031672cad10800f2f11fe9001cc447346ff39750894b08e776"
   },
   "story:moon-key:w:know": {
    "file": "assets/adventures/moon-key/voice/w-know-d63e3b65.mp3",
    "text": "know",
-   "sha256": "21d40dfb52a814f3043656bcc05b45ab23552312d356a4c6c0f1754918070898"
+   "sha256": "7cd609394697e4e33343633c5f3688222147b276edc4b8dca30d300e0a3d4e65"
   },
   "story:moon-key:m:know": {
    "file": "assets/adventures/moon-key/voice/m-know-7ba138a5.mp3",
    "text": "To know is to have it in your head. I know the way.",
-   "sha256": "2a1741b52d87a024e8b27ac13da313e9ecb239b44589f18c48e1c2499c473003"
+   "sha256": "ea90c00ddce3dc688cad40a692286e521534a3dff560f2072f85659126447ff9"
   },
   "story:moon-key:w:about": {
    "file": "assets/adventures/moon-key/voice/w-about-00dce199.mp3",
    "text": "about",
-   "sha256": "79eae0ffb2d4a65addf409e58c7f2a0af87df8756c0671102ae4e8f788db4d48"
+   "sha256": "752c5c08fb7522b19251d08d8bfee0d1330185fc41b0d97f8d69a4072b1b35d4"
   },
   "story:moon-key:m:about": {
    "file": "assets/adventures/moon-key/voice/m-about-137e3c3f.mp3",
    "text": "About tells you what something is on. A story about owls.",
-   "sha256": "468f7a78010d82dc27534ddf10516a2cc7044b516a890ec7537bc37691175dd2"
+   "sha256": "9c8222713ff1de76982a4ac5916199cb7fc65ffac79fc25f664195a04a693472"
   },
   "story:moon-key:w:happy": {
    "file": "assets/adventures/moon-key/voice/w-happy-c87b55d4.mp3",
    "text": "happy",
-   "sha256": "e8e61bc76d3e49ec8e44c3594367a5c091c0c81379f13b9bf0ac2fbfa279f225"
+   "sha256": "31759c893ae49f9412a52c863d38718037b83b84fd547f7bf986dffe2a3de6bc"
   },
   "story:moon-key:m:happy": {
    "file": "assets/adventures/moon-key/voice/m-happy-6003d9b5.mp3",
    "text": "Happy means you feel good and glad.",
-   "sha256": "081724c524f3f7be3a32070f76a2a1340ca4275e2a6a4cb575686d56672c852b"
+   "sha256": "4f711558d2c8f7428995e4cca3ee5b1be3a494fa407f06a721912c7893b5ebe1"
   },
   "story:moon-key:m:please": {
    "file": "assets/adventures/moon-key/voice/m-please-f8f0e9bc.mp3",
    "text": "You say please when you ask for something nicely.",
-   "sha256": "97d6f13d364e040cfb8afb6b99fc7fe5bb9f149b3e8f533667eea8af1cd89912"
+   "sha256": "7bfc1724f67131705dfef3c93087c6751be017fe193bf6f171d8a090d6f8ecb1"
   },
   "story:moon-key:w:we": {
    "file": "assets/adventures/moon-key/voice/w-we-2a8cc986.mp3",
    "text": "we",
-   "sha256": "0001bd4773e9f9bb6ec22c4671a5b7455b85368713f20442fdff698f10a6b9be"
+   "sha256": "352e37e95235392e8dcfd7cf62225879b819de2e4cd59a810870aebfcaa49357"
   },
   "story:moon-key:m:need": {
    "file": "assets/adventures/moon-key/voice/m-need-0502a053.mp3",
    "text": "To need something is to have to have it.",
-   "sha256": "c0c1d9bfdfa27d148e1f8313ded83ccdb9066dc3c48cadf991602f2403f8fcb6"
+   "sha256": "f788c53e32faa2059b27bf2a1ce3db4a42214aa507436df6eff7a9ec0b73425c"
   },
   "story:moon-key:w:your": {
    "file": "assets/adventures/moon-key/voice/w-your-b1eb639b.mp3",
    "text": "your",
-   "sha256": "55171f7ea4c3bdfaeb43f8376c9d6ed4bf3aec27d2f00f672a08a06df25a371e"
+   "sha256": "690e71e6714867d243b36b4e51099842642a338572d50280b769de320ba05bf1"
   },
   "story:moon-key:w:help": {
    "file": "assets/adventures/moon-key/voice/w-help-a539cb90.mp3",
    "text": "help",
-   "sha256": "9cbd2049b84b3f28179286a91b1a7617d7c14de95cd2b38e5a6e430a98aa1ea5"
+   "sha256": "a30a10ea047c5bf3ed5f7eb518509875fa16e4094e03f1d506a866d0e40778eb"
   },
   "story:moon-key:m:help": {
    "file": "assets/adventures/moon-key/voice/m-help-93e5f7ca.mp3",
    "text": "Help! means: please come and help me!",
-   "sha256": "e95f027cd79445df6de215794e7fae4e5a8a0abe1fb745eeeceb38e96ad4fb07"
+   "sha256": "63d10d4993a123588fde4d5e2cbc7e35e642f806e6e0d74e3986d7240b6339cb"
   },
   "story:moon-key:w:only": {
    "file": "assets/adventures/moon-key/voice/w-only-8e26f061.mp3",
    "text": "only",
-   "sha256": "1dce466e3f000226549e0488b2044ed10aed4a2e26e5d4a1b83309c065fbc257"
+   "sha256": "13929fbc3fc7b8eaae9c50d4562ab48b8edb66f3fb7c6ba694dc5a92cc003c54"
   },
   "story:moon-key:m:only": {
    "file": "assets/adventures/moon-key/voice/m-only-1dba78ba.mp3",
    "text": "Only means just this one, no more.",
-   "sha256": "831a0cac941dcc4c0e9f628f6185c3e2c9a87073b98472b5c4c7e1421a220d26"
+   "sha256": "5b3c4dd0472689656411ed6e4247318a3c5d5de6f36542d174142ed6cc4d2147"
   },
   "story:moon-key:w:can": {
    "file": "assets/adventures/moon-key/voice/w-can-0a6da680.mp3",
    "text": "can",
-   "sha256": "64d44158d1edbdf4084061a1f21005bbd0997312055c0f36216ae9286d647999"
+   "sha256": "19aa3392dc8af11519879f1e5f15592680f4d1142cf2f404238dcbec649d3d82"
   },
   "story:moon-key:w:bring": {
    "file": "assets/adventures/moon-key/voice/w-bring-dfaa1d18.mp3",
    "text": "bring",
-   "sha256": "d10d7ee9d66a742a4e4c52ea3784c66445326c82a7ebd4b41e7b697e80013274"
+   "sha256": "e09ce71ed53c72cd9ee0f292ca8ba0a5c2ae92bc4b7659e87db2427b71881cec"
   },
   "story:moon-key:m:bring": {
    "file": "assets/adventures/moon-key/voice/m-bring-bc1a818d.mp3",
    "text": "To bring is to take something with you to a place.",
-   "sha256": "568107314788224060a55ea6c497c841ae9ecce820af305b440591bc1469a2b7"
+   "sha256": "0f8ab719731bd6c4843109fefd690383bc94c1dd852cdbea10d31fca3ee10e74"
   },
   "story:moon-key:w:back": {
    "file": "assets/adventures/moon-key/voice/w-back-c3044e21.mp3",
    "text": "back",
-   "sha256": "c2fa50e2e864bfc3d7e5bdb03bd085ea22a36ea65c1ff3ac4b28477126de8f24"
+   "sha256": "729e959cb24759f224cfd495d5794278655d7a314ddc0d46520054cea35f9ed9"
   },
   "story:moon-key:m:back": {
    "file": "assets/adventures/moon-key/voice/m-back-4157604c.mp3",
    "text": "On his back means behind him, on his body.",
-   "sha256": "12d0796cfc7047e160ffcf44e3ea2f5c32bdf107b8bcc03e5f297d6f5d837d24"
+   "sha256": "9dd271b02beced303f1118f0802f7345fd7a65a6aee5621ad8f1e2928db2f66b"
   },
   "story:moon-key:q:mk-owl-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-owl-m1-f29160a1.mp3",
    "text": "What is not in the sky?",
-   "sha256": "3ea0d49419bdb7c536fdfd6fc6b132abefaf33914f68395cb28f3a74afe35285"
+   "sha256": "046fe93281b218dace93d6061c95dbedbac01ad0ab4abe4f5355a7beb4cee30f"
   },
   "story:moon-key:q:mk-owl-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-owl-m2-d1c0d608.mp3",
    "text": "Who wants to see Artus and Pip?",
-   "sha256": "8832ce05717b87d67fd8a0ed3e4f260647b78da10f27c48c0abf46ebca9c78ed"
+   "sha256": "3eddd2ba8d1763cae3b696bb46f8cace88d775c1f5d3ea5e10a7cdabe6858103"
   },
   "story:moon-key:w:tells": {
    "file": "assets/adventures/moon-key/voice/w-tells-65d561d4.mp3",
    "text": "tells",
-   "sha256": "02af08103abc47cd74f004b8495875d00b1b806abf6aa9f32bfba75052ea7480"
+   "sha256": "8bc0dc198d10936c8ee6ae2873ef225a7dd5e903b260e1bb36b2e0fcaaae867f"
   },
   "story:moon-key:m:tells": {
    "file": "assets/adventures/moon-key/voice/m-tells-52a5ff08.mp3",
    "text": "Tells means tell. She tells them a story.",
-   "sha256": "101c7c1e21d5c072681489c5539d5059cdf806fcd0fe50d0814f8fd18ba456ca"
+   "sha256": "5dd62d28ee892e23db509198173ff5fb944aae4caad02d7599b06f58dd4ceab9"
   },
   "story:moon-key:w:them": {
    "file": "assets/adventures/moon-key/voice/w-them-8b60dac2.mp3",
    "text": "them",
-   "sha256": "5289ebf884dccfbc46703047b6ac342031abf1fa9467a000bc95170ac43ab325"
+   "sha256": "1061775291706a8f47e07e8faab0eaf2d450d6776c21508a40a0a2db581b05b6"
   },
   "story:moon-key:w:has": {
    "file": "assets/adventures/moon-key/voice/w-has-675ba53b.mp3",
    "text": "has",
-   "sha256": "eb127589f912e38fd93bcfd45b26b98288475f946c780535e300b006fa564f34"
+   "sha256": "8e4183285ba5f853bab35acdd17c5f8466e60c452374b8641f81255ae481a87f"
   },
   "story:moon-key:m:has": {
    "file": "assets/adventures/moon-key/voice/m-has-d1c620cd.mp3",
    "text": "Has means have. She has a castle.",
-   "sha256": "12b676d5b2e9f260e1897dc984ea904d4e7e21bbacb1506e1fedfe417621cf27"
+   "sha256": "18eb9576ffdb72d0c66483ed00e318424eb55ac2047598ee61aa6a9fb0e40fd1"
   },
   "story:moon-key:w:castle": {
    "file": "assets/adventures/moon-key/voice/w-castle-e6fe7f37.mp3",
    "text": "castle",
-   "sha256": "4d3f64fec6cc7a4b85f05d3849096f4eb72cf65a2b6377bfa8070591a21a0d76"
+   "sha256": "276d125d758ae7b0a4eb90193269217510a97b646833141942fb73ff04569387"
   },
   "story:moon-key:m:castle": {
    "file": "assets/adventures/moon-key/voice/m-castle-fdbc8066.mp3",
    "text": "A castle is a big, strong house of stone. Kings and queens have castles.",
-   "sha256": "de1599a8ae1aed7eaf47f4a9f21bd577f301a3455585994478526ac606ced1ce"
+   "sha256": "7b8a01aeb5e8c4e4b118cc4391a5eb4cc8f251670c0fbb6504d2d76e0b9afa29"
   },
   "story:moon-key:w:high": {
    "file": "assets/adventures/moon-key/voice/w-high-cf3ac8bd.mp3",
    "text": "high",
-   "sha256": "08a21f20fa5280b501a1c3456753d1120b5fa69375647b7d88465422c9226522"
+   "sha256": "91b6d45bf3961091472497b816ef4423dbff4d87a5f7b7baa2d76098901791ca"
   },
   "story:moon-key:m:high": {
    "file": "assets/adventures/moon-key/voice/m-high-3c52284a.mp3",
    "text": "High means a long way up.",
-   "sha256": "33b052316f28eb450b54a9548e8627f4dd2023eaffbee9b114bb796767b8d39a"
+   "sha256": "77493ae595caa9427f5b569dc15f0c768ca6a4755bfcac490bae8215d5897ad9"
   },
   "story:moon-key:w:rock": {
    "file": "assets/adventures/moon-key/voice/w-rock-2327dc0e.mp3",
    "text": "rock",
-   "sha256": "7bea0802f66b71e7687931f5864f9d9de9da917b71dbff72288cedfd77a8d8e2"
+   "sha256": "a07e788c2d942f01e04b1be0fa38d05c183433e77660c0733eb31fb378c91fca"
   },
   "story:moon-key:m:rock": {
    "file": "assets/adventures/moon-key/voice/m-rock-afd743cd.mp3",
    "text": "A rock is a big, hard stone.",
-   "sha256": "d964c30a15948640054ac71c41ba1f8875171fd024202f8ddafee8621c826db9"
+   "sha256": "548fe48508a61742b60bc0a58a44247df12b0990837ed6c46a1fa5c5df9eb311"
   },
   "story:moon-key:w:every": {
    "file": "assets/adventures/moon-key/voice/w-every-e8e5b25c.mp3",
    "text": "every",
-   "sha256": "6d6968fc35f9883204c6cb3500c84c945f89e2f3e9fffafe1d800cc676cb62b9"
+   "sha256": "be92f70f18131d876f4eb65bdcc7e7b7c02117b9f18c20cec435cdaabe01251d"
   },
   "story:moon-key:m:every": {
    "file": "assets/adventures/moon-key/voice/m-every-7e818749.mp3",
    "text": "Every means all of them, one by one.",
-   "sha256": "4fd131076614b4aa23673850d1f550099fe7f485d54f1c147e60b1cdbe6bb070"
+   "sha256": "69d9f4bb76a61367805cb7392c34c7d82cb66f51483a2d52c929846678d02ee9"
   },
   "story:moon-key:w:takes": {
    "file": "assets/adventures/moon-key/voice/w-takes-2940c551.mp3",
    "text": "takes",
-   "sha256": "144bfc1b2d86270a1bea11e8ffabab777daa83bc7d92646007d60c50cdd9af25"
+   "sha256": "a93a27972d841ef7f027c599589d3fb18b7a830cc399647439f1f3486d19ec8a"
   },
   "story:moon-key:m:takes": {
    "file": "assets/adventures/moon-key/voice/m-takes-9d5ad1a3.mp3",
    "text": "Takes means take.",
-   "sha256": "de93f224cef49256566b16a038109834ab21a52b4af254f6d108d2289e2b6ebc"
+   "sha256": "ec92f9b70f2f780a1e58d9f550973ea6be65cb8a986a9d65074a0e4c5a89ab6f"
   },
   "story:moon-key:m:gold": {
    "file": "assets/adventures/moon-key/voice/m-gold-56036078.mp3",
    "text": "Gold is a yellow, very bright metal. Crowns and coins can be gold.",
-   "sha256": "ec6899b0d363b3c56991e9fa2f899d77bf53fe7e6e0cd861b49079023ab2271b"
+   "sha256": "001338c10497e6ceedaa90e7ee73e790792e2d66e8004257bc76012a3c7df7ef"
   },
   "story:moon-key:w:key": {
    "file": "assets/adventures/moon-key/voice/w-key-02462407.mp3",
    "text": "key",
-   "sha256": "affeb4ae65d403ccaa03a1ef7d6959aa21a0a042bf885b6a747608dac6595fdd"
+   "sha256": "78cb54a99dfd2179d6ed1c8e6b2d5c7e1181049a156fb6e7fb01d6f25cd58262"
   },
   "story:moon-key:m:key": {
    "file": "assets/adventures/moon-key/voice/m-key-91db63b8.mp3",
    "text": "A key opens a door or a lock.",
-   "sha256": "73049e997b51d960e8e0c3cdcb3184c98ac1b7d6aed0542b9972930fe7743cc8"
+   "sha256": "9ec6564ef0e927c32a35c2d057b8135d2be993e17eb06cdbda066e0dcbbc0808"
   },
   "story:moon-key:w:gives": {
    "file": "assets/adventures/moon-key/voice/w-gives-1633076c.mp3",
    "text": "gives",
-   "sha256": "7a5e723ee3e75b0f558c6db161823801d192827c2e5f8ecf69b68d22ed657013"
+   "sha256": "03c73af2f9712b058ed7e3ed0882f7016bd9ee8d40fd02c06a13cb9548e2bba2"
   },
   "story:moon-key:m:gives": {
    "file": "assets/adventures/moon-key/voice/m-gives-cba3fabf.mp3",
    "text": "Gives means give. She gives him a bell.",
-   "sha256": "4030929e4c7ae0773696f0d4938964d84e04e30eb1a4f4e3d5cd331b9f4c84d7"
+   "sha256": "423732ea5862695cd3dbc012de9b9edaf2ff24f4cb5053a99219bae21d1a189c"
   },
   "story:moon-key:w:light": {
    "file": "assets/adventures/moon-key/voice/w-light-1097aed8.mp3",
    "text": "light",
-   "sha256": "e73349fccb16b6900dac37a4bd0ce522e5af9cc6824bc578376dac6067e4858b"
+   "sha256": "007973f3662cb14fa076b71cf86d90642628f0d7c205213cb8542dad0298ceba"
   },
   "story:moon-key:m:light": {
    "file": "assets/adventures/moon-key/voice/m-light-03bdf305.mp3",
    "text": "Light helps you see. The sun gives light.",
-   "sha256": "34b26f402033764064fce5fce91098773cd7142beb9498357b0d9747fe44b324"
+   "sha256": "ac60c4a8a061d859227e45348573d92052876f86cb539491df86319c51c05c7e"
   },
   "story:moon-key:w:did": {
    "file": "assets/adventures/moon-key/voice/w-did-a57cb234.mp3",
    "text": "did",
-   "sha256": "d8f44a17be3215aa6eed2b9853566723f3091867750e8106e5544b983a3f90f3"
+   "sha256": "506566ed4b58fcb2542682e15035b47f28fcf247cfd435596948fe27d402c73f"
   },
   "story:moon-key:w:not": {
    "file": "assets/adventures/moon-key/voice/w-not-e1ce6e1e.mp3",
    "text": "not",
-   "sha256": "33ec5dd27b8486c2951c95705c33dc7b1712653464dd8ee208e4704f5f56fb97"
+   "sha256": "e5961ac1e574d72f46ac9a4fe44a7af7fd01ce6deff29fcb14f9776c5b7309ab"
   },
   "story:moon-key:w:that": {
    "file": "assets/adventures/moon-key/voice/w-that-aaefeef8.mp3",
    "text": "that",
-   "sha256": "3b37d754d5c5207d4e7e86940e26c8141ebdd0f74f6388f65d152ff5be2fd809"
+   "sha256": "a440a8eaa4d212daef9c3552213694da5316eecf3fa771292f441f28e07ec612"
   },
   "story:moon-key:w:magic": {
    "file": "assets/adventures/moon-key/voice/w-magic-a12c8a0c.mp3",
    "text": "magic",
-   "sha256": "4f342a4d6c65ca3c33f3c7e46e8afeacc44db94f2e9e89afd7b561e10ef5429e"
+   "sha256": "f06711adbc39f4b47ad6c46f7040b5e4b327d450a6e841346c445a810f8ddc56"
   },
   "story:moon-key:m:magic": {
    "file": "assets/adventures/moon-key/voice/m-magic-dc31e274.mp3",
    "text": "Magic can make strange and wonderful things happen.",
-   "sha256": "20bfeeca02358138f1ecfa3cd2a2b6b010d69ce7dafeca984b5dec03c0e065b4"
+   "sha256": "71a54ef707adae62ce6b12a82e1224a20a4a104a025b067d6e7f8f33710e4643"
   },
   "story:moon-key:w:but": {
    "file": "assets/adventures/moon-key/voice/w-but-5cf35968.mp3",
    "text": "but",
-   "sha256": "26fd02df323e394c2ec2ca77b7793c31e8c2f188e57276f8fa52b111a8cb94f3"
+   "sha256": "91c2aa5eda23b1e17eec03d9c1003998b44404b45542145e73f676f4bd8c3f7a"
   },
   "story:moon-key:w:black": {
    "file": "assets/adventures/moon-key/voice/w-black-c31de34e.mp3",
    "text": "black",
-   "sha256": "a245c6773c4852ffe193b3038f00bd5c8e2e794b9fa2f7022285220f7fb33e79"
+   "sha256": "2024639ab322d6ca5d0945a234cdd893f1919f484ab7ca1c9f6848642ff3fb7c"
   },
   "story:moon-key:m:black": {
    "file": "assets/adventures/moon-key/voice/m-black-6a1ae473.mp3",
    "text": "Black is the colour of the night sky.",
-   "sha256": "a365ea80ad8fdccc11f3e3657995b8080f2f70da47ac87f5f1196bdd5d593aa4"
+   "sha256": "89a2ff6ab7160278c6f308ab0d6398c5c2654fa7da302d4058b3d0896bc42a1e"
   },
   "story:moon-key:w:came": {
    "file": "assets/adventures/moon-key/voice/w-came-5288b9a5.mp3",
    "text": "came",
-   "sha256": "62e6a317789085d38aab02216c4cd8091c35994176d9ea56f9ba15dad47a1f44"
+   "sha256": "0f1b262166989c0bdebd633b939e24468ddd032c78209eacc9c5e075bf13e9e7"
   },
   "story:moon-key:m:came": {
    "file": "assets/adventures/moon-key/voice/m-came-1c5b348c.mp3",
    "text": "Came means come, but in the past.",
-   "sha256": "c497cbf20433ab1153150382a1d7a34afb56c1f9d00eea0d0e440758b2c887d0"
+   "sha256": "1817901ab048515601db2ae6e1f760cf4aa2d7f19ab9158d5ceb636d151e8c7c"
   },
   "story:moon-key:w:got": {
    "file": "assets/adventures/moon-key/voice/w-got-c2f069c1.mp3",
    "text": "got",
-   "sha256": "3678a7fe538bd12425dec45e6f43c4d331805aedfcd8a7b213abfb34373845e2"
+   "sha256": "037a054916ab93b5fc8201bfb2bd801f60c9686086bed54c478afdc6e6f5689c"
   },
   "story:moon-key:m:got": {
    "file": "assets/adventures/moon-key/voice/m-got-b4a4ae33.mp3",
    "text": "Got Jet down means they helped him come down.",
-   "sha256": "279ff11c43deafe0c80d776f0271d258a5399a8f7607e0db45e01184ab6da4cc"
+   "sha256": "eca736b97563e4947b2972b2eeeff4f3fc3aae995be5e6dcb3daa038e0eeb264"
   },
   "story:moon-key:w:went": {
    "file": "assets/adventures/moon-key/voice/w-went-c50267a0.mp3",
    "text": "went",
-   "sha256": "b99fa9cc09a53f496af57258d28ebde69bf11ad55d544c5b441f802a11a668d4"
+   "sha256": "b6990dbf4080a10689dc1bc91bc97e9f98d42d9bbaf63d1d56937abd0ca59b7c"
   },
   "story:moon-key:m:went": {
    "file": "assets/adventures/moon-key/voice/m-went-9bde667a.mp3",
    "text": "Went means go, but in the past.",
-   "sha256": "4f92ba897126a09ec73b35e52d9b5b6c33e18d6964b4988359eff2f5d1a033b8"
+   "sha256": "a6e610e3e7eabe4f0d28a0e05aab92e88dd570603605928a9179294d81c2df66"
   },
   "story:moon-key:w:away": {
    "file": "assets/adventures/moon-key/voice/w-away-fec0abd5.mp3",
    "text": "away",
-   "sha256": "28b2551ca190d4bfcc08297918eb8ee17661c2cc81dbcdedf136eba11e9e2d7c"
+   "sha256": "a1a339efc71bba84491ba42837f24b2b4f68d8e3230a76f65f4fcb3ef38e2079"
   },
   "story:moon-key:m:away": {
    "file": "assets/adventures/moon-key/voice/m-away-90ab0b67.mp3",
    "text": "Away means to another place, not here. Go away!",
-   "sha256": "b5d70d0b05c4e86aaf6b9b6879c2b0783683703634f8ce415b2d2d2b0de411f1"
+   "sha256": "30c0799e0350d95f226a3ea6b6cdb626f9d74e0bb1f4eba21b3d601282f13eee"
   },
   "story:moon-key:w:over": {
    "file": "assets/adventures/moon-key/voice/w-over-d0f35d13.mp3",
    "text": "over",
-   "sha256": "d4c7d8113b29cffda8ec9dd956fb625cc10eedf468ffa089be889ebead11a015"
+   "sha256": "b560d8e33d9fd6c640a306c33b63a8d0b691542f3c9302445167509d9c549859"
   },
   "story:moon-key:m:over": {
    "file": "assets/adventures/moon-key/voice/m-over-c32a90e5.mp3",
    "text": "Over means across, from one side to the other.",
-   "sha256": "d55413952edde1f4c361569990ad9579121df992ef55bc6c773e399e74259fbd"
+   "sha256": "763665105834d40725d4f2f6bddd7cdbd603e070196403017759da4ab0436f43"
   },
   "story:moon-key:w:forest": {
    "file": "assets/adventures/moon-key/voice/w-forest-b9535d92.mp3",
    "text": "forest",
-   "sha256": "c25576b7433c90690b6a6d4cc8010cdd5f762e1d7f3fb1506d2d51bc7c5c9339"
+   "sha256": "a0caf3ba4bc0443b5e8c37fe4219b013f37bfc91e192263789a010ac31a05931"
   },
   "story:moon-key:m:forest": {
    "file": "assets/adventures/moon-key/voice/m-forest-f8c7a34c.mp3",
    "text": "A forest is a place with lots and lots of trees.",
-   "sha256": "146d93b75241bef0b07e1d637384f7aa1f5a96b2c87831b4de7212e4b2bdc550"
+   "sha256": "9983334f2784a7191135bc42d5953c7e4d778776ff16c92774dced6577b2bb08"
   },
   "story:moon-key:w:three": {
    "file": "assets/adventures/moon-key/voice/w-three-629f5613.mp3",
    "text": "three",
-   "sha256": "c2ce90a7bee29e7051525fd522201ecafcfb0722179bdad883e6bae47b4f5dc8"
+   "sha256": "60ccefed82e16c1d928dd8fa9008762b36030eba1a993f6d111d25a55b93320f"
   },
   "story:moon-key:m:three": {
    "file": "assets/adventures/moon-key/voice/m-three-5dda2f7d.mp3",
    "text": "Three is the number after two. One, two, three.",
-   "sha256": "8f46ce425647a40d9bb11dd93e15aba1f8ce08552874bcd83c60001b1cc0065d"
+   "sha256": "c958e4eeebba32704423039012ad2c550c05bb3a1f57856b4bab81b706f6da60"
   },
   "story:moon-key:w:nights": {
    "file": "assets/adventures/moon-key/voice/w-nights-6dcf4690.mp3",
    "text": "nights",
-   "sha256": "2fa8a8a3e814443c467f6aece2ded09e1c9b60facdb03bbe82121b721d3f458b"
+   "sha256": "03f214b9e17a88f3b9728d1b5ac5b6cc1085672bd24988bece1966add3fda5eb"
   },
   "story:moon-key:m:nights": {
    "file": "assets/adventures/moon-key/voice/m-nights-e3238f1c.mp3",
    "text": "Nights means more than one night.",
-   "sha256": "14f107f620fe7e5e737485bce02dc4175898c4c8a8cb76da589d694ee3dd14c6"
+   "sha256": "fe951a3bd7047dfdecb159253a5924cd31bacf5b9100f8ca4de446dad55dd2b3"
   },
   "story:moon-key:w:now": {
    "file": "assets/adventures/moon-key/voice/w-now-d0365683.mp3",
    "text": "now",
-   "sha256": "8115ff60d20a2ce9ddae6c4d7c0d345be2236bae5e6fe8ab0f4ba7aa84d4f5b8"
+   "sha256": "f80e5483228edc388006985dd12c34ec8fd715ebbabf38c64fc8d6a5a419c895"
   },
   "story:moon-key:w:been": {
    "file": "assets/adventures/moon-key/voice/w-been-f0e8458d.mp3",
    "text": "been",
-   "sha256": "3e2c929de178f5b4d90c73ab84443bd456f434af9d676c81b9ce3fee93e0a5a5"
+   "sha256": "87acfa4151670aa378779c3e76addf309e8fadef004da58d66cf2fa219dae653"
   },
   "story:moon-key:m:been": {
    "file": "assets/adventures/moon-key/voice/m-been-0de6ea79.mp3",
    "text": "Been is a form of be. There has been no moon for three nights.",
-   "sha256": "b30143eb4af355428738923c27f5d3d7eabd80954790152866d6a943f69a8b96"
+   "sha256": "8b836378a57bee840adf71f9b68fe7dfa0cfe420a3ebba9114e6ab0be4b9003d"
   },
   "story:moon-key:w:owls": {
    "file": "assets/adventures/moon-key/voice/w-owls-60fb5962.mp3",
    "text": "owls",
-   "sha256": "84b2b5bcba276ead6d077c4113e6fc79134fd113f5a05c07ca97787047842167"
+   "sha256": "67cb03c35b67f297701ead5b77fa68ce6390ce487bdcd0f885830857d4a46012"
   },
   "story:moon-key:m:owls": {
    "file": "assets/adventures/moon-key/voice/m-owls-3fd5d8f1.mp3",
    "text": "Owls are birds with big eyes. They fly at night.",
-   "sha256": "aea51fd48dbc56aaf51c0104a22741cf1217f45f4d7e32e727d408f0b452f5f1"
+   "sha256": "1b09d43c050e1f8af469c7825821f9790754e4368b0be43c1faf36fcdd473288"
   },
   "story:moon-key:w:their": {
    "file": "assets/adventures/moon-key/voice/w-their-ab30d24e.mp3",
    "text": "their",
-   "sha256": "7d5c16e5b4d544f5018cc27b524e99ff556d8193babdf8942d0e059634622e41"
+   "sha256": "744aaab8e359328854658a422000dc14d0d2228ef752162eb3695ef6a86c4855"
   },
   "story:moon-key:m:their": {
    "file": "assets/adventures/moon-key/voice/m-their-91fb8910.mp3",
    "text": "Their means it is for them. The owls can’t see their food.",
-   "sha256": "f1fb93aacd6e49295cfe2d819f201792b344ae81b3a15e33475dc91308e1f027"
+   "sha256": "e219e9c6418a58fa6bab8dc66d3d35887058e22dc6dcf919454b2e5cd00e2415"
   },
   "story:moon-key:w:food": {
    "file": "assets/adventures/moon-key/voice/w-food-bc32ab7c.mp3",
    "text": "food",
-   "sha256": "5ea272a68483187c824a69c18797b8d8659d3879560bf2b2fecc7c92454ac044"
+   "sha256": "c8b6f76e0554e727bbe64ca241f8ec68bc9a46acb25dc972286e006df2464f6b"
   },
   "story:moon-key:m:food": {
    "file": "assets/adventures/moon-key/voice/m-food-8ee9fcfb.mp3",
    "text": "Food is what you eat, like bread and cheese.",
-   "sha256": "83166554146bd9a4a1ba4efc1cc7009f6e5ce98e742cf3f1cd3d7cfff694dec9"
+   "sha256": "2fe44d1480dcfa82dee38098bed45897dd07deb4e1e6da08290e988a996d81b7"
   },
   "story:moon-key:w:little": {
    "file": "assets/adventures/moon-key/voice/w-little-7a93de8c.mp3",
    "text": "little",
-   "sha256": "915a151c9eaa4890216313a22978f9f7c6aaab7c00935659ed9c3cad6a7d8755"
+   "sha256": "6a9c96b41e23a083a009339c51523845875d998eb1533c94483797a62817bc9c"
   },
   "story:moon-key:m:little": {
    "file": "assets/adventures/moon-key/voice/m-little-2382edba.mp3",
    "text": "Little means small.",
-   "sha256": "d1677fcf86864adbc9e12edbc7f0ccf3ef4b162a76b6f1a045f5fb981b2491b2"
+   "sha256": "c9d6f49f1c89d74fc0ea00e899d73f4599b7255ede328c15b579337cfa55028a"
   },
   "story:moon-key:w:afraid": {
    "file": "assets/adventures/moon-key/voice/w-afraid-38852e2b.mp3",
    "text": "afraid",
-   "sha256": "de645d868baacaa4ee9b4976be07448a5ae0385e341bc9c7a15d65ea73459c32"
+   "sha256": "aaaec4c1edfaff66ee324aacd33d677fb49040540d325f213378ad9005995e28"
   },
   "story:moon-key:m:afraid": {
    "file": "assets/adventures/moon-key/voice/m-afraid-18d4e76a.mp3",
    "text": "Afraid means you feel scared.",
-   "sha256": "f17d72ca6b4242461ff53f15fcc7a2a8db386d24ca4a71d8d634bb312ee7664d"
+   "sha256": "bcb7417f20e471cf100313f73497982ea638fd4f61e52b10a711d255f05fa894"
   },
   "story:moon-key:w:house": {
    "file": "assets/adventures/moon-key/voice/w-house-52e37e87.mp3",
    "text": "house",
-   "sha256": "7a91322bc5257c40ea39af51e9cb5fa1be5f0ad71c69f75b4b56f32ad822033d"
+   "sha256": "deebcf2ba18dde28c1aec53469d8bf02b07dfa1bd0f0d2b8966b4adf62289200"
   },
   "story:moon-key:m:house": {
    "file": "assets/adventures/moon-key/voice/m-house-469c57cb.mp3",
    "text": "A house is a home. People live in a house.",
-   "sha256": "6eef6b5d7883a023a22907d2e6442cde2b474490bbf32cbf8c6afbfd759bc601"
+   "sha256": "2686ca5b6130dde323093f0d059326ee44c08d1b4435b82a9a30fe902a7302be"
   },
   "story:moon-key:w:windows": {
    "file": "assets/adventures/moon-key/voice/w-windows-c1a19494.mp3",
    "text": "windows",
-   "sha256": "32505f9f1c62b4ae5ea8d7580ae7516eaba3637e48ee7ef5292a2db221f3c103"
+   "sha256": "07297b9221a8e49ef3601c0d7e6667f2292beb12811ae9aff2d966d361de8f20"
   },
   "story:moon-key:m:windows": {
    "file": "assets/adventures/moon-key/voice/m-windows-edeacaf9.mp3",
    "text": "Windows are the glass in a wall that you can see out of.",
-   "sha256": "5c6e34e068b3aa22c673a64550b3a0488587d3b894e8cfcbb9c37eadcc9d182f"
+   "sha256": "8e2b30d064a03fb09eacffa180a10265bcd53bebe11fbcc0031c10ba5b694482"
   },
   "story:moon-key:w:go": {
    "file": "assets/adventures/moon-key/voice/w-go-56fc21ef.mp3",
    "text": "go",
-   "sha256": "02c7c73d2865e95d80cc3f5eff44f05415a1cf01ee5d425d4d928784677822d7"
+   "sha256": "12d1e4765ada15fbdac1186ee6e6b06e0d1dfe63efc44402857af43a832de934"
   },
   "story:moon-key:w:think": {
    "file": "assets/adventures/moon-key/voice/w-think-c4607d45.mp3",
    "text": "think",
-   "sha256": "8e216b6603f6691e7ee08c2a561c96c91214bd2c2b835aa32f41ed2884a10485"
+   "sha256": "9bf6e63159dbc3f1b088253541eb3cfef0e715a6feb899bf888ce41ecb6ed138"
   },
   "story:moon-key:m:think": {
    "file": "assets/adventures/moon-key/voice/m-think-cb7b7106.mp3",
    "text": "To think is to use your mind.",
-   "sha256": "30f6a86a460fc728f475d0c993e7e11e6f85c82e659dffe615b2fe6452087bc5"
+   "sha256": "01bdf9318602d4d5e1a5f699a32fc9216056d6a892db141a0a8dc096794d4f00"
   },
   "story:moon-key:w:home": {
    "file": "assets/adventures/moon-key/voice/w-home-a2c798b1.mp3",
    "text": "home",
-   "sha256": "697dff541b87ea44ef54969da0015fd44547f7b006d4d46d4ed165a3bf2ac652"
+   "sha256": "310d876c11066c8ea0e3c809bbabee88a63119d94b38c8da2bfbbf8a5ca28053"
   },
   "story:moon-key:m:home": {
    "file": "assets/adventures/moon-key/voice/m-home-621c159f.mp3",
    "text": "Home is the place where you live.",
-   "sha256": "9502acc9bf229a8feaa61b500d270818ef3d5bb4d608c0a7033c70ad8023f27c"
+   "sha256": "53722188df60f073fd6157c0934d26426eba69be37260a798659022b1197c3a7"
   },
   "story:moon-key:m:island": {
    "file": "assets/adventures/moon-key/voice/m-island-8d448dd5.mp3",
    "text": "An island is land with water all round it.",
-   "sha256": "8486c01a9f646eeff41dd7aad9883d8390ee02d95559f5cbd58e5c362b0c5fa7"
+   "sha256": "d714f819a67f7eb828606d0b2177db2842e435754db720827b74a81b8947eee6"
   },
   "story:moon-key:w:ocean": {
    "file": "assets/adventures/moon-key/voice/w-ocean-2391a358.mp3",
    "text": "ocean",
-   "sha256": "f468cbe9b4cc95e2e5cf2ab8426b5056f6a2261d2d042e60d068da43f1d21ce8"
+   "sha256": "88f6ae0172517e2f697fd16afbaaf2be94960b3f14f73db6e521585f044374f2"
   },
   "story:moon-key:m:ocean": {
    "file": "assets/adventures/moon-key/voice/m-ocean-99859c97.mp3",
    "text": "The ocean is very big water. It goes a long, long way.",
-   "sha256": "81dd0610e02b8e89dc9f0b6364a8e436a06d3e9e0590ca02ab8e75028de3fc23"
+   "sha256": "d1a15cb5530e4c281ce58fc903a3a0937d4e518e7b28ebd0a87c7871bc9ec60c"
   },
   "story:moon-key:w:down": {
    "file": "assets/adventures/moon-key/voice/w-down-36bdc376.mp3",
    "text": "down",
-   "sha256": "89949d6c590cb828b6e9dcd29e92d59f5db0af48d6c8499d45ea2232cedf1300"
+   "sha256": "812e0581b2f6345753204828693485db7ab52d6f3881e0c3c74955e048877fe7"
   },
   "story:moon-key:m:down": {
    "file": "assets/adventures/moon-key/voice/m-down-08ff6a52.mp3",
    "text": "Down means to a lower place.",
-   "sha256": "b6306e2588377e140a8276e4469aa97d0deb0815184bf1a12932ccaceb68f021"
+   "sha256": "8ccc86fb2ac843acfd32d56b996d2fa613774391998b84f9a5cde081f38b3ebb"
   },
   "story:moon-key:w:river": {
    "file": "assets/adventures/moon-key/voice/w-river-dbcec890.mp3",
    "text": "river",
-   "sha256": "a6972b5b78b21f5fb18b8df46e0ccec28616e82ce7a7a4aa3ecd292a8aad9610"
+   "sha256": "33fcd0e92ad39c52d2f928929e00fa7710a94f3b0d846bd14dbeb48439b5cd9a"
   },
   "story:moon-key:m:river": {
    "file": "assets/adventures/moon-key/voice/m-river-a2c589e5.mp3",
    "text": "A river is a long, long line of water that goes to the ocean.",
-   "sha256": "bd90ae78a84f0e5d27f80c598dfc94a981cbf01ee814ecd84ba2d4040fe09ba7"
+   "sha256": "4a1a86235eb952e1a56f756944717c96a91f366075553156a80eb24fd2d82b80"
   },
   "story:moon-key:w:ship": {
    "file": "assets/adventures/moon-key/voice/w-ship-81119e12.mp3",
    "text": "ship",
-   "sha256": "2332e1984fb0503a2d89c54cd8a4ba4c31130b313cabfc23fa4b9f98f799fc9e"
+   "sha256": "901c466907e4e32a6c7610275c3adc8d447340e0799ea33bf300a62e7ab16b22"
   },
   "story:moon-key:m:ship": {
    "file": "assets/adventures/moon-key/voice/m-ship-ada0ea64.mp3",
    "text": "A ship is a very big boat.",
-   "sha256": "125c5fb662630fb093e0e457d3342675468459da2e6ad04fa1a9c6fbed226a91"
+   "sha256": "89c8080acc439f30efeb2e70f8dd2dc23b76eee0ba3f002a79feb727b101a59b"
   },
   "story:moon-key:w:small": {
    "file": "assets/adventures/moon-key/voice/w-small-b28ae677.mp3",
    "text": "small",
-   "sha256": "f2836c7a6aff6b81d7117a3669bd32170edd2602a33da0bd8ab6a04a21d5013d"
+   "sha256": "51a5cae384bf4f7f23b5cab70256657949ce689e936eab3ce4172e42ad1de819"
   },
   "story:moon-key:m:small": {
    "file": "assets/adventures/moon-key/voice/m-small-aea7b6c3.mp3",
    "text": "Small means little. Not big.",
-   "sha256": "198e495755241d1b9792b51ab4b60cbdc6a5ddc6d1e7e049956c242f92603881"
+   "sha256": "66126431db78affd97cb3c4122fe5de4c99b90b9093025a26a16d96d35747f56"
   },
   "story:moon-key:w:bell": {
    "file": "assets/adventures/moon-key/voice/w-bell-fd4e0af2.mp3",
    "text": "bell",
-   "sha256": "cb867f3986144a54d7b91e8893c0fa7deb8b57740a14f96ea69c2958c1a14bd0"
+   "sha256": "257cdbb23edeb073ab40eeb7836c10a39f912dec73f4ffd14ae97689791115ab"
   },
   "story:moon-key:m:bell": {
    "file": "assets/adventures/moon-key/voice/m-bell-f0a7bb7a.mp3",
    "text": "A bell makes a ding, ding sound when you ring it.",
-   "sha256": "0939c1a7e56ec05053158ba26e73ba6ebc3851ae8c9183844afa09432fc06031"
+   "sha256": "3b290ee67d1b9dec994bf92973f70a728bee22ced777094c14cf1b407019a10d"
   },
   "story:moon-key:w:if": {
    "file": "assets/adventures/moon-key/voice/w-if-ecd6c0d4.mp3",
    "text": "if",
-   "sha256": "bf749728586827c5688f522ccaf8da78deb77618853f7eb79bcc61eb92ea6f89"
+   "sha256": "20e868a6ec729667686e268ee0f0d0b3b164503af56d5ef3c823ab0982702352"
   },
   "story:moon-key:m:if": {
    "file": "assets/adventures/moon-key/voice/m-if-6dce9ed7.mp3",
    "text": "If tells you what will happen when something else happens.",
-   "sha256": "21ddb8135d2152f61205f06efc1de25daf53d5311c57e6ab5cff7f9fb8de099d"
+   "sha256": "00c8a41f29c529d9a7e75d99909ebc3a9a54c35f228de27c82ccd875dab9e5c3"
   },
   "story:moon-key:w:ring": {
    "file": "assets/adventures/moon-key/voice/w-ring-d130d5e2.mp3",
    "text": "ring",
-   "sha256": "194dda9eb7443b68a659450b61d337acac5ca3e24abfbf7970a83057edf80c13"
+   "sha256": "0d249b1fb26f4880f5062a2b79fe6a62761218abaff25a72b073c0596062c3ae"
   },
   "story:moon-key:m:ring": {
    "file": "assets/adventures/moon-key/voice/m-ring-ae559ce4.mp3",
    "text": "To ring a bell is to make it go ding, ding.",
-   "sha256": "7462da555014e079e0364894b9b665e583e29e7c6efe2cc2a399994a99114447"
+   "sha256": "8b2543faf79b8d253591f507cd1d037551198ee90753dfa47e1d94bd99c4d68d"
   },
   "story:moon-key:w:this": {
    "file": "assets/adventures/moon-key/voice/w-this-d1a3f7ea.mp3",
    "text": "this",
-   "sha256": "44af2e24c100bd1c69eaae7d8737f6c3a14586ffc34132b80dde3c527780c7db"
+   "sha256": "1fa0bc9c07c4c1572ceaa9dee3c64785b13e0fba355108f8058750d7cc6456e6"
   },
   "story:moon-key:w:flies": {
    "file": "assets/adventures/moon-key/voice/w-flies-8aae824f.mp3",
    "text": "flies",
-   "sha256": "cd53a4af795854f585ac26ab5647a4f35ee48b1e87cdc83f367ab0b0990b5d46"
+   "sha256": "db5dbd24ce45ac56f04aa4373934804b2cd33ba93053b99a6dcd60fb0cf82b8a"
   },
   "story:moon-key:m:flies": {
    "file": "assets/adventures/moon-key/voice/m-flies-dc790664.mp3",
    "text": "Flies means fly. The owl flies up into the sky.",
-   "sha256": "aeb0296ba0e204ec2bf23070fc0cbe44efc27eb39ee0150902fff90b3778981d"
+   "sha256": "263a4147ae5dac47a1e51c0399e3e988ced8b7808c0db01d7326e88812c27939"
   },
   "story:moon-key:w:into": {
    "file": "assets/adventures/moon-key/voice/w-into-c49363b5.mp3",
    "text": "into",
-   "sha256": "5c372572276c26892cfe79c2eef30ce3db1740ff68a2369f20aa119f279948d2"
+   "sha256": "d8ba5050698621ca9610fa4cd36f21a823ce6904546d4eb890ef678ef6e4ee3f"
   },
   "story:moon-key:m:into": {
    "file": "assets/adventures/moon-key/voice/m-into-ce13fa8b.mp3",
    "text": "Into means going inside.",
-   "sha256": "494516c731c8c96d32aa5af621f9121c9814e1580adc84716d8e26cc9d34edc6"
+   "sha256": "b5958614343d479d1c22492230903294371fad3bc00a7578d66d63cf1c43ba72"
   },
   "story:moon-key:w:door": {
    "file": "assets/adventures/moon-key/voice/w-door-d2e1b0e4.mp3",
    "text": "door",
-   "sha256": "b272fc2518e18ca38d04da82e8a8ca2d1bec57ef4852d81dc422a477685f0b24"
+   "sha256": "21320876603dcd743ede85cc8ad6e1f64d44cfe2ab61d9789bb0676cce02a853"
   },
   "story:moon-key:m:door": {
    "file": "assets/adventures/moon-key/voice/m-door-06c1d3c5.mp3",
    "text": "You open a door to go into a house or out of it.",
-   "sha256": "88e2eec0db2c0896eee9a0a65078eda5ed5316b1a47acfe3abf3f032acf2f164"
+   "sha256": "bccf1a9feb28b56a8e78f55649fc5e15ea29a9f412007d3d6aff6d5090977252"
   },
   "story:moon-key:w:with": {
    "file": "assets/adventures/moon-key/voice/w-with-dd4c9259.mp3",
    "text": "with",
-   "sha256": "c2e6a7a04bbefbe6f06a98399dbe6f0e1b2b88945a1eb61ec3b6e1729f258e94"
+   "sha256": "8ca9c5b28234b1ed849cb786d917595d22b95815435eb6a274401c5c063392ef"
   },
   "story:moon-key:w:bag": {
    "file": "assets/adventures/moon-key/voice/w-bag-146cfc24.mp3",
    "text": "bag",
-   "sha256": "b30f9099bc463224336af6f1c8e4ba70e003f886a98b862169c456bbf1e72e1a"
+   "sha256": "9bfb713397b3b33d19b7284771e60a7f7b52e1d9d35776dd75cfdb76228518ab"
   },
   "story:moon-key:m:bag": {
    "file": "assets/adventures/moon-key/voice/m-bag-848c9ebe.mp3",
    "text": "You carry things in a bag.",
-   "sha256": "9e306bdf20d07205bdd6dfbc2c0f434191c98c05281c285a8fbc32a7c53adbe9"
+   "sha256": "835f6d388b238382d359b46080e9b9da5db2ed94b61995cbbdeae43a447847f4"
   },
   "story:moon-key:w:grandma": {
    "file": "assets/adventures/moon-key/voice/w-grandma-7ebedbb9.mp3",
    "text": "Grandma",
-   "sha256": "756705a5b1c8e1e877af8bef745b82f3189aa229bc4249c1a6a26b127ed0c4ad"
+   "sha256": "71a44faf93fb00efa81577921df001b33e563f3aaeaa21ecd705483a3b863331"
   },
   "story:moon-key:m:grandma": {
    "file": "assets/adventures/moon-key/voice/m-grandma-f95a3adb.mp3",
    "text": "Your mum’s mum or your dad’s mum. Here she is Jet’s grandma.",
-   "sha256": "e0a0077e34a368cf7056775ba7b10f57f543b2eb6b30b6e1a6b8cf13d810cfcc"
+   "sha256": "fdbdc4aa96d6f5ab210e7c5b7d4501157b127dfe7888e0ebb2e5a611544ea9d0"
   },
   "story:moon-key:w:knows": {
    "file": "assets/adventures/moon-key/voice/w-knows-5a57173c.mp3",
    "text": "knows",
-   "sha256": "99802aafbe04a550b2ffacf15cb9b26594ad84e47fce033f3aef046768a4714f"
+   "sha256": "414bdf92e49a0fc875fd618f7234582874001e33db469def5c04bad42ee58f6e"
   },
   "story:moon-key:m:knows": {
    "file": "assets/adventures/moon-key/voice/m-knows-439d8b8e.mp3",
    "text": "Knows means know. Grandma knows about the moon.",
-   "sha256": "d4921940bb3d69219eacbc07a583acff850720bebd1b0c074082a2118cec2fdc"
+   "sha256": "879f52a91e6361bf1a7bdf351e23fd09f468a6e068d27476cc59fde7d683aa4c"
   },
   "story:moon-key:w:made": {
    "file": "assets/adventures/moon-key/voice/w-made-ddfd22ff.mp3",
    "text": "made",
-   "sha256": "f77103fc862e164dab37f44295a51ec4aae41c346e4ecd2f418f03eb08a7beec"
+   "sha256": "969e8175f2a0e60e854b51fcb15dc2659c14d09ce8faf57a426feb74556308e4"
   },
   "story:moon-key:m:made": {
    "file": "assets/adventures/moon-key/voice/m-made-a5db6710.mp3",
    "text": "Made means make, but in the past.",
-   "sha256": "71b4bb6ef1c5c474e5b208096f0a72f6f96b7fca3bddeaa4740324c55c9e5ab8"
+   "sha256": "213a4f5899befcdb26149de1536542f5077fa7bbcd1fe8474f54d135d48316c6"
   },
   "story:moon-key:m:cake": {
    "file": "assets/adventures/moon-key/voice/m-cake-87cafc29.mp3",
    "text": "Cake is a sweet food. You can have cake on your birthday.",
-   "sha256": "c8697fb6cb897f79981c64ae5e5628b05fbcfc702de918085f0d11723e32e59e"
+   "sha256": "b3d577f2338e85852a8d248511f514b1cceeca04b58d0d76873e44eb6e927b43"
   },
   "story:moon-key:w:love": {
    "file": "assets/adventures/moon-key/voice/w-love-5193f6b4.mp3",
    "text": "love",
-   "sha256": "ac7116582b2cd4542cf85b9e0185080e18313436c2e2460866e97e3ca8c47a84"
+   "sha256": "6075ca1fe77f53fbeb029c178720c992424684d54af29714b8850b3307e6ffca"
   },
   "story:moon-key:m:love": {
    "file": "assets/adventures/moon-key/voice/m-love-500e9506.mp3",
    "text": "To love is to like something very, very much.",
-   "sha256": "755d7b461a0ae911082cefa941d2a4ad8423dfe3de42c65fb6bae7783d0e0a92"
+   "sha256": "a58e915472a6e478ab1eb204cb58185c45d5446c39c4e71979d94acd83de7f07"
   },
   "story:moon-key:w:own": {
    "file": "assets/adventures/moon-key/voice/w-own-31b07540.mp3",
    "text": "own",
-   "sha256": "4f31389fdabf1ddb81106ea8409ca1e552c5cac37ceb18d4d66f56b60af01fc9"
+   "sha256": "038df14270a9d296c2e3497bf02a313b51b98fe7052fa66df81818d3ecde61b8"
   },
   "story:moon-key:m:own": {
    "file": "assets/adventures/moon-key/voice/m-own-4f5d3e11.mp3",
    "text": "On my own means alone, with no one to help.",
-   "sha256": "4a3666f125d948391dacc37dc504fd63b5f9f3a71acf1bb5428d02a5978f3ad4"
+   "sha256": "bc564a9a340d1ee66d64e2ba633e1189e7c0ee6290f88371c3c6312388c51cd9"
   },
   "story:moon-key:w:again": {
    "file": "assets/adventures/moon-key/voice/w-again-1a00b789.mp3",
    "text": "again",
-   "sha256": "cce23a8a3433a81c05be92c1e72f018a5f0bd7cbbb807b42d828a4107f6f033a"
+   "sha256": "05336d102f5d8184046294790e80225ccb1a96fee3ee166577f27767d7eb14ad"
   },
   "story:moon-key:m:again": {
    "file": "assets/adventures/moon-key/voice/m-again-afec96da.mp3",
    "text": "Again means one more time.",
-   "sha256": "2d07e4e7a64393bd796d4e917ce9cc33b011f51e658682426975a7c9d21cf499"
+   "sha256": "8365251bab2ea3b4ab53a45c72b4a316e13c5c04b4bbbc91537c50043043e566"
   },
   "story:moon-key:w:better": {
    "file": "assets/adventures/moon-key/voice/w-better-facce912.mp3",
    "text": "better",
-   "sha256": "70d7acc76a999d5a0ff95b4c0c86f0d0ad4462ef9557950bfcdf4f6fbbd20f3e"
+   "sha256": "bfefda45c8230f811d2aabcb8c7c0501e37e624c27bbbf35cb368d83c9cf716d"
   },
   "story:moon-key:m:better": {
    "file": "assets/adventures/moon-key/voice/m-better-19b7ee80.mp3",
    "text": "Better means more good.",
-   "sha256": "b8219011e2bc72913a1a969f903817374a81971beb15ed16cf9ec37edd3f8ab5"
+   "sha256": "ebca723ebfc055f2679bf4b50f7a15f28fd331aec62a75efe7e3672704960ac1"
   },
   "story:moon-key:w:together": {
    "file": "assets/adventures/moon-key/voice/w-together-4a0dbb81.mp3",
    "text": "together",
-   "sha256": "6693cb6d23c662f33d0b84fed68e8ca913280fdddbb3d4756dc5d31fb3c4b597"
+   "sha256": "da23dbf461c0ccf03e1b3d867fd7cae995aae4f9e983ce70cddbd29ed892ac5f"
   },
   "story:moon-key:m:together": {
    "file": "assets/adventures/moon-key/voice/m-together-c5d8736a.mp3",
    "text": "Together means with each other.",
-   "sha256": "e32067099d316f9a38683f05fce2f1d2ce73785e573f1d09205935db3710718c"
+   "sha256": "939bcb6039beca2326b1f83006ff37b530ba58be00b1fcebef95390916a24cf1"
   },
   "story:moon-key:w:smiles": {
    "file": "assets/adventures/moon-key/voice/w-smiles-6541beec.mp3",
    "text": "smiles",
-   "sha256": "376ebc919b43b4851565963b4b5e83478c4e4f3948bf32ce6d9b845f97d25a11"
+   "sha256": "08764ddf2207542e2a0ebae10b43a3d8fa6aded960addf4ffcf0cccbf5b18c6f"
   },
   "story:moon-key:m:smiles": {
    "file": "assets/adventures/moon-key/voice/m-smiles-3cba97eb.mp3",
    "text": "Smiles means smile. He makes a happy face.",
-   "sha256": "42fbd9f7e8392ce6f17619f5baf95e01454485be1737ad2c16308a14b674bbdb"
+   "sha256": "8af5afbcb1e7edef458360271321565b5f5aff7e4150d9d0bab41d2145c29d0e"
   },
   "story:moon-key:w:yes": {
    "file": "assets/adventures/moon-key/voice/w-yes-d8864118.mp3",
    "text": "yes",
-   "sha256": "abca1a5e34c8a9801c0509cce70540f96ca71bcffcdd3cd345d49ad176c68c5c"
+   "sha256": "4b8105e97b11d66a8e6afc40141b33be542adadbbfde566543f69c762a610e57"
   },
   "story:moon-key:m:yes": {
    "file": "assets/adventures/moon-key/voice/m-yes-eeb2f37e.mp3",
    "text": "Yes means you agree.",
-   "sha256": "8c9d1ea7c8315f293107e6a5918414e797bda722d35b285262ec8a54a053277b"
+   "sha256": "76a9d2f3374fbdab2da597ab67ba737bcd95257593b144e4cb086cb3860be897"
   },
   "story:moon-key:w:friends": {
    "file": "assets/adventures/moon-key/voice/w-friends-7e404a90.mp3",
    "text": "friends",
-   "sha256": "d0e15e73002a94f2e042ee7f32c5a4fb90837c6beee37359deab5be92a5cf29f"
+   "sha256": "7da545ca46907e7302378d35b878cebc261abba0cdddda60057678acba461c4c"
   },
   "story:moon-key:m:friends": {
    "file": "assets/adventures/moon-key/voice/m-friends-661e5075.mp3",
    "text": "Friends are people you like, and who like you.",
-   "sha256": "f3bcd493a04f21c8dfa99542a0c1aebd7304bd7359658d3a239a19a068fc6a43"
+   "sha256": "2182a4ed5c692c4ec5a0b42a70c0687ea9bd1bb5508bffa0c01fee85cfcd632c"
   },
   "story:moon-key:w:than": {
    "file": "assets/adventures/moon-key/voice/w-than-e737897f.mp3",
    "text": "than",
-   "sha256": "40f71080d72af9ebcc9f94511e1e8382fc9860845b08e281ac51eaac9b5d7e65"
+   "sha256": "037893aab37d907ae7d64e23b189ffea0b584b74b5fb00d06216c31879eb8f78"
   },
   "story:moon-key:w:two": {
    "file": "assets/adventures/moon-key/voice/w-two-932de2ea.mp3",
    "text": "two",
-   "sha256": "0a4bc93fd98a46fedea60812ff36c51f55d13f7d76d6caf88dba51ca2a7d43c2"
+   "sha256": "a595384a13ae347718d13bd7aa7d6a35f727915320064bd92b71481f325ed2f8"
   },
   "story:moon-key:m:two": {
    "file": "assets/adventures/moon-key/voice/m-two-f85ec081.mp3",
    "text": "Two is the number after one.",
-   "sha256": "1970c4c124cf9b7a2af085d3e361b05685e5f1c53526280fe0f597cea9324b0e"
+   "sha256": "890a8f010b224a18dff5275f109b325ffc5d21de4938ee80b0c586fd63dff8f9"
   },
   "story:moon-key:w:puts": {
    "file": "assets/adventures/moon-key/voice/w-puts-9405f4d1.mp3",
    "text": "puts",
-   "sha256": "9b128f31bec3410405af8d80ff8320d9711f11dcb41eb46e56005541ca10952e"
+   "sha256": "8397a82dfa9bbc29f3baa7278745aead889f52f2e5572c54cc8ac9ca737d11ca"
   },
   "story:moon-key:m:puts": {
    "file": "assets/adventures/moon-key/voice/m-puts-a4bc4497.mp3",
    "text": "Puts means put. He puts the map in his bag.",
-   "sha256": "256b88f62ee39744ef7dca47313192bb8f7a75d95c721c5459bfe2dfc2c55415"
+   "sha256": "0e3d3e879d878466913ee0a3fb3d01b0eec4a2c3ff114460b2d6f24c8eeb3a1b"
   },
   "story:moon-key:w:map": {
    "file": "assets/adventures/moon-key/voice/w-map-589d8ece.mp3",
    "text": "map",
-   "sha256": "292ba25d04dff6444a82d4102c5c7b831a5cfde8f0ea212b4dfe0842e6fb9bc0"
+   "sha256": "8244317c59c2136c962add57c1665234d6b5a718bb5d994789c32c57656bbcd5"
   },
   "story:moon-key:m:map": {
    "file": "assets/adventures/moon-key/voice/m-map-744a0864.mp3",
    "text": "A map is a picture that shows you the way to go.",
-   "sha256": "b3b5c86f7884eb51e6e0b722087ac0a303714d4bed387aa1f91df9d48fd95eda"
+   "sha256": "b404eab05f717784edb0b25e615a65ca185f4a969618b482f1f6d95c86c6a3dd"
   },
   "story:moon-key:w:more": {
    "file": "assets/adventures/moon-key/voice/w-more-89783aab.mp3",
    "text": "more",
-   "sha256": "6d9c5c5d8b3ebfed257e51e9794d25e8d91896b37acdc85228962234d0824602"
+   "sha256": "65e2d842111a86af59cd837b8f3bce80adba2969b2c95dced1056c4f6e6d9213"
   },
   "story:moon-key:m:more": {
    "file": "assets/adventures/moon-key/voice/m-more-9d8fca80.mp3",
    "text": "More means extra. A bigger amount.",
-   "sha256": "082bdc00f2e0c0a846cd21f2dcfd8c1dde5900eca949f6abc44c8e86247df09e"
+   "sha256": "c113751a44c2166d5faba84bef974f6b3f2e3e730fb723a6c2a98eac8fb7aaac"
   },
   "story:moon-key:w:one": {
    "file": "assets/adventures/moon-key/voice/w-one-c92496c2.mp3",
    "text": "one",
-   "sha256": "b5d079179f79f55887ded731cc8aebdd054a0115f6a913529f16f970143fa019"
+   "sha256": "b39c8c4b2f322415577286bacbe0cb507d6ad347d34dccd2d3f4a4e56228f126"
   },
   "story:moon-key:w:piece": {
    "file": "assets/adventures/moon-key/voice/w-piece-c6032914.mp3",
    "text": "piece",
-   "sha256": "df6e8940277699865256834925b8c0c56d87b333eccaf1e5c62e98e7c16e8d67"
+   "sha256": "51b771c4e4053bd6bfb3508c7a12624a8583ac3968bbef178cd2df252e00e329"
   },
   "story:moon-key:m:piece": {
    "file": "assets/adventures/moon-key/voice/m-piece-03d2fbe8.mp3",
    "text": "A piece is a small part of something.",
-   "sha256": "f41b700b62f2c4a40fa26d0199691af7973383d2db308e610c66f5ba1b4d76e0"
+   "sha256": "8fdfad1f206ed02ebb2c4501f5888d08295e336d87042bfa0166d255eca6c752"
   },
   "story:moon-key:w:enough": {
    "file": "assets/adventures/moon-key/voice/w-enough-33544360.mp3",
    "text": "enough",
-   "sha256": "ac6ebd580c503ad19c09d80a704b53414d730721b7ca401617022e8d422d5d98"
+   "sha256": "e1b1d7e5857ac4a996bc380226f0df843ab09243c99c69c8d72719216090f937"
   },
   "story:moon-key:m:enough": {
    "file": "assets/adventures/moon-key/voice/m-enough-1e75d8d1.mp3",
    "text": "Enough means as much as you need.",
-   "sha256": "fa54616731d3c21dfc7cd6eb4729411165ad1d72db749b504a0ea6debde75a23"
+   "sha256": "6b1fe6142176e2655d38ef73422f59e40d9f45e7e6ccdf39874c4fe380fea44b"
   },
   "story:moon-key:w:almost": {
    "file": "assets/adventures/moon-key/voice/w-almost-87329426.mp3",
    "text": "almost",
-   "sha256": "e8a49ce476ed7fc713dd4c82d85977f33c9e1bcf976bb3d01e4fac6474a53d29"
+   "sha256": "a4a85e14cc108c2517d839282648021a989e830532f64d30ec04c4b9d461a6c6"
   },
   "story:moon-key:m:almost": {
    "file": "assets/adventures/moon-key/voice/m-almost-49ac6e67.mp3",
    "text": "Almost means very close, but not yet.",
-   "sha256": "6c467dc2eea7db3994dd5a6975d8a3f99bf94f211e7ab53a7f2c60378be53754"
+   "sha256": "83390079f8f510823240bb633f74a910af667e7c33e57029a538c8639e1b0597"
   },
   "story:moon-key:w:path": {
    "file": "assets/adventures/moon-key/voice/w-path-675aa9da.mp3",
    "text": "path",
-   "sha256": "31a3cee849b4fba7fd648ba156fe07fa4facbaa7780ebdf3aacfe180ee3fb41b"
+   "sha256": "f5a49bc367a560240b04935357fa196624c7953bcdf6758ba21bc0a64a578f65"
   },
   "story:moon-key:m:path": {
    "file": "assets/adventures/moon-key/voice/m-path-52d95f17.mp3",
    "text": "A path is a small way to walk on.",
-   "sha256": "65e849dcb49e9b0b336d6f5d4c299897a8e4cc5d9d749260959ae32cae13ee55"
+   "sha256": "69ce805791bce7b5ee7fa7d47958f273bfdf68f15440f8f1f0aba92b078028a6"
   },
   "story:moon-key:q:mk-owl-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-owl-q1-5b144458.mp3",
    "text": "What does the Owl Queen do with the gold key?",
-   "sha256": "7c7bc754c29f966f6823bad1084b83115d01386d71b6a94ec2b00fe194cb7190"
+   "sha256": "bd9e506ee4eb2ea4055388b32933ffb1543dc95a9519e52d8b6d0f769d79baa4"
   },
   "story:moon-key:q:mk-owl-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-owl-q2-62a8d8a6.mp3",
    "text": "What did the black bird do?",
-   "sha256": "6ddac5118aa156cdaafd8c1edd5f65372a1af00b71c610e4a039f285a23badfc"
+   "sha256": "caed9dff6de64d12209ac0866416463bbf9f68c9cf0d1167337be5ead6481a04"
   },
   "story:moon-key:q:mk-owl-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-owl-q3-aaaeaf35.mp3",
    "text": "What must Artus do if he needs the owls?",
-   "sha256": "491459fb6be2d58c912880a81dff8f3c70142ae7fc4e20f7a697c93aff839e90"
+   "sha256": "6885d67788b0c3411e630804ceef8d0bef79c64e139aa50b09b0466a58606d8b"
   },
   "story:moon-key:w:wood": {
    "file": "assets/adventures/moon-key/voice/w-wood-47d39ad6.mp3",
    "text": "wood",
-   "sha256": "edfa93bdb595cc1454e8e1f6b5808165d329f1348060d0851698b2e1b416ca99"
+   "sha256": "adebf70abddb2eebb59edcf8e75a8af825ead6bb782c6239f5107a4fb67549c9"
   },
   "story:moon-key:w:boat": {
    "file": "assets/adventures/moon-key/voice/w-boat-1ee0dc31.mp3",
    "text": "boat",
-   "sha256": "9ada5e606782192ee25744de65bc9a577d4000551d1c1e81ee0d9f7dce9a7b7e"
+   "sha256": "c6f9d28f283828cc61bab7b08bfd71c2ef2863f952c35ea700c7e590f142ae5b"
   },
   "story:moon-key:w:stick": {
    "file": "assets/adventures/moon-key/voice/w-stick-bed7edbf.mp3",
    "text": "stick",
-   "sha256": "b4bace878c560a82f45b33b78093cea1c38089a6a49af2e403f5b87ef6fab750"
+   "sha256": "6956614b91fbe9cdf6009d31ee7bdc300401ad27806c63761c78a79981744379"
   },
   "story:moon-key:w:wait": {
    "file": "assets/adventures/moon-key/voice/w-wait-8e97159b.mp3",
    "text": "wait",
-   "sha256": "a86be5bf7f6c715aab783339df5fe3b1c47ae5dfdaac14e723c97e3b00367203"
+   "sha256": "8c2bd4dd08966a4e95a4c285ab10da0506a8a58538e3738ffc8f90359f090500"
   },
   "story:moon-key:w:strong": {
    "file": "assets/adventures/moon-key/voice/w-strong-9589cfa1.mp3",
    "text": "strong",
-   "sha256": "b830c974e34fd6c2b38a1255860181e77790ab0d5b78006bdc42bcc5b05be0d9"
+   "sha256": "897cacfe5f127861a86cff231e4b92d4671541b9fbc9f5242f1e6b6104c2ef59"
   },
   "story:moon-key:w:lot": {
    "file": "assets/adventures/moon-key/voice/w-lot-b16c34bb.mp3",
    "text": "lot",
-   "sha256": "4e957be70d71f5837202ca7ee21ba4d8b69916296c1d963db198b3096cbabe2f"
+   "sha256": "056c2118a751fcf57eb3e883316bc32d4698f74ce4b7343d36f9cd8d45a650ed"
   },
   "story:moon-key:w:angry": {
    "file": "assets/adventures/moon-key/voice/w-angry-787a1a0b.mp3",
    "text": "angry",
-   "sha256": "94206cd09418155a1cb7abc7ef5ca541b9722c80a9aee5f61c6300218962c33e"
+   "sha256": "5add3ea8acb6edb962e2332346944f15430f958c8aa952bd445e7509b27bb915"
   },
   "story:moon-key:w:shell": {
    "file": "assets/adventures/moon-key/voice/w-shell-5f57d692.mp3",
    "text": "shell",
-   "sha256": "c44146c2f9cd62f4f69c2cc6072904939096d673499182ab1cb66783ec426257"
+   "sha256": "546cf9e3e72afff414fd71ad4143510a02951d666dece5ea542166ceee9edbb5"
   },
   "story:moon-key:w:walk": {
    "file": "assets/adventures/moon-key/voice/w-walk-f89fb27e.mp3",
    "text": "walk",
-   "sha256": "b4e9ac37b0b722952d72de544f1fdc343d0e3e3dea3ae2ab2110481bcc82252f"
+   "sha256": "7c1b9007ab5066d101db90ada2a1dc687dd70385f76c56bbe2ed1eee097c8ee7"
   },
   "story:moon-key:m:walk": {
    "file": "assets/adventures/moon-key/voice/m-walk-594332f6.mp3",
    "text": "To walk is to go on your feet, not fast.",
-   "sha256": "90b70b4c6297d79410e6372d6594fb0bc7401472614a35c0a8d36487be98f9dd"
+   "sha256": "a66a8029dbfee749cb6d001ae6d8c55ac99d55ee1afdb6348aa738678efabe6f"
   },
   "story:moon-key:w:sun": {
    "file": "assets/adventures/moon-key/voice/w-sun-25317f6b.mp3",
    "text": "sun",
-   "sha256": "a6fc795879e4fa90b16f8854bcb88750a6d9997bff16f66cc4c54f838c61e5c7"
+   "sha256": "5d66cbd98c8a39c2bb3ebc417e9b23233f81b352ef7e9f77a7b615d6decbb502"
   },
   "story:moon-key:m:sun": {
    "file": "assets/adventures/moon-key/voice/m-sun-b6e05e1d.mp3",
    "text": "The sun is the big bright light in the sky in the day.",
-   "sha256": "3b4ef8adfabdcbab5f8a75805ac2e4f2df3cfe6ff4729ddda19bb7665d3e063e"
+   "sha256": "bc099aa40a301dc62573cb10419c44c6f339fcdce42a4a605784e5d1e13e4dd2"
   },
   "story:moon-key:w:hot": {
    "file": "assets/adventures/moon-key/voice/w-hot-ed625c3b.mp3",
    "text": "hot",
-   "sha256": "127e3445d0b8ac0f8972d702031d365338c2d0ef54bc87b33f1a5636f1a82e6f"
+   "sha256": "fff87bff89c65c50a95e156ec4fd5c8e33cefd7f71c32f91450c9bf007b57e55"
   },
   "story:moon-key:m:hot": {
    "file": "assets/adventures/moon-key/voice/m-hot-44cd890e.mp3",
    "text": "Hot means very warm. The sun is hot.",
-   "sha256": "8b8498badbd542533cf17d25cac5bb9c6813de2cdd0070d7be19e850d034c3fc"
+   "sha256": "1e981885d29ec22d4911a0353124057f8e4f407c45fac25503d20d57e805f7bd"
   },
   "story:moon-key:w:fast": {
    "file": "assets/adventures/moon-key/voice/w-fast-02cbad17.mp3",
    "text": "fast",
-   "sha256": "5323296e4bbfe01afeb6fcd957749f05a234d305a558d4e7f5b4e8e740755537"
+   "sha256": "b0ba55a65e500a9e627d6ecba63c4089e3ddab838cf4ad9c60a54f04287e1b32"
   },
   "story:moon-key:m:fast": {
    "file": "assets/adventures/moon-key/voice/m-fast-e129c2d5.mp3",
    "text": "Fast means quick. Not slow.",
-   "sha256": "db987bf41e55e83919022f5327fe1b7a53a264af61d5fb933de232e5723ae524"
+   "sha256": "825a7bad8ce4a0a8511408c434c32040e66207c587b1b4ced18bebb28f3f0404"
   },
   "story:moon-key:w:blue": {
    "file": "assets/adventures/moon-key/voice/w-blue-ec560680.mp3",
    "text": "blue",
-   "sha256": "a0e382f5c50348af4ff5a9d51cfdc157454e9a4922c447ff15578bc51214231f"
+   "sha256": "57380ffaaf80486e829b806349eb523f56782e0d6b78673eebc792b59cc1e09a"
   },
   "story:moon-key:m:blue": {
    "file": "assets/adventures/moon-key/voice/m-blue-2510d6b7.mp3",
    "text": "Blue is the colour of the sky on a sunny day.",
-   "sha256": "c18d71002a213f22ca7f12d02d31a660339e2b4ebc3f5ac261a9c443394bbdf3"
+   "sha256": "a02bc3126c80bb9bdc625cdbe9d761519bc123b379481ea6e53cfedfda7f8128"
   },
   "story:moon-key:w:birds": {
    "file": "assets/adventures/moon-key/voice/w-birds-8772eaef.mp3",
    "text": "birds",
-   "sha256": "2e2233ce875abd2f3902730e843970ea56ad0ee42de8072479d47b6058e1bdf1"
+   "sha256": "66ee4416fa58e1d188978d8267de9cd87cd8f9b4b84c8c1e6f8d46959ddbd057"
   },
   "story:moon-key:m:birds": {
    "file": "assets/adventures/moon-key/voice/m-birds-9519bc5f.mp3",
    "text": "Birds are animals with wings and feathers.",
-   "sha256": "48ad2e1de31d4751dbdfcca26366ba095b05a2a484c3112b72c164845c0c2089"
+   "sha256": "51d76e6e4ec1b9ce8defa506cc04f686e7bd25202127605ae1c61473d7ecd83f"
   },
   "story:moon-key:w:fly": {
    "file": "assets/adventures/moon-key/voice/w-fly-99e7c243.mp3",
    "text": "fly",
-   "sha256": "33001dd19b92c674870cb1da33d3661e958d3d6b1ca848c0bfdb1ce947488592"
+   "sha256": "057df6294f15b1faf832a0073c38ac411b8b5c98b11764241d504f3919424d3d"
   },
   "story:moon-key:m:fly": {
    "file": "assets/adventures/moon-key/voice/m-fly-12f9cfbb.mp3",
    "text": "To fly is to move in the air, like a bird.",
-   "sha256": "c8bbb068c7791ab3a6ac3b07d0c61ebb2b50991b8a064cc56b085c32bf037f6a"
+   "sha256": "39d005813a28df4c34aa4790eb48bc92a8d99f879e0473552b0dee9a6b13a5ce"
   },
   "story:moon-key:w:water": {
    "file": "assets/adventures/moon-key/voice/w-water-484888a3.mp3",
    "text": "water",
-   "sha256": "267f7e5b101f2c6c804687d14e09f1d1c2ec96dca1ac63db38d3fe7c972faaf4"
+   "sha256": "d369f0ccdcd1c11a391ea9ac19ad9847257840efc889463b2f814705d005d40f"
   },
   "story:moon-key:m:water": {
    "file": "assets/adventures/moon-key/voice/m-water-5a76aa0c.mp3",
    "text": "You drink water. Rain is water.",
-   "sha256": "a58daf5608176812142798558002f2686f8f8375d03cfbf7831c9470a12ee477"
+   "sha256": "ee0511e9045ceb164805bf1b423178e143b9637c77e7e5f42ff71ac42df504ee"
   },
   "story:moon-key:w:long": {
    "file": "assets/adventures/moon-key/voice/w-long-81c5a628.mp3",
    "text": "long",
-   "sha256": "4aaedcd8cb926fcd5eab8582e8a95702b0086942056bb99d1070336d99c6c4d9"
+   "sha256": "46ce86a9699e67c3f0e83cdcc9269ecfc3981478ed4c6aed5cb5826dd417d47b"
   },
   "story:moon-key:m:long": {
    "file": "assets/adventures/moon-key/voice/m-long-9f9197bc.mp3",
    "text": "Long means it takes a lot of time, or it goes far.",
-   "sha256": "7ac46d6dd7b903da3c53fcdb2bf2c3f9b21b12dea549f0f026a776c6682339f2"
+   "sha256": "e5d4950e5a472f310288c5e8f233d8c3f63f05e34578f982d0680a9ac98d38af"
   },
   "story:moon-key:w:days": {
    "file": "assets/adventures/moon-key/voice/w-days-4eb8d188.mp3",
    "text": "days",
-   "sha256": "b59165b3e1eb31f048984a43e52d87b0f64b4a3eca0a114d4a1897c04152b6e7"
+   "sha256": "f2bce920b115bd188039890b91410b420188d1c3c02146fb112c8fd690859598"
   },
   "story:moon-key:m:days": {
    "file": "assets/adventures/moon-key/voice/m-days-a731a19c.mp3",
    "text": "Days means more than one day.",
-   "sha256": "1749179af7a015aceb41874da5c9d424ac638b177166c2c12d07e943f96c9ba3"
+   "sha256": "5bd27a63f540c282bccf298aa1fb10c329e73123eb20d19acb538a27707abdf8"
   },
   "story:moon-key:w:am": {
    "file": "assets/adventures/moon-key/voice/w-am-9c7f8e6a.mp3",
    "text": "am",
-   "sha256": "03a2427820fee5c77e98bfa9bd5cab4e58f2151545b22fc60f06e192b8f0fd02"
+   "sha256": "132c2a79469fb17c3019e3856a62aa1340375d75645a7d235575e9ecd61ca4b6"
   },
   "story:moon-key:w:tired": {
    "file": "assets/adventures/moon-key/voice/w-tired-7d9a7f9f.mp3",
    "text": "tired",
-   "sha256": "73f3e75b72806785bcd1dee8708996202554d7bea58feb6f315a3de91d968795"
+   "sha256": "6ffa836b1af9dcc9067cd034934e453e64f423e5d276ef297faf2e934da20954"
   },
   "story:moon-key:m:tired": {
    "file": "assets/adventures/moon-key/voice/m-tired-21f86f5f.mp3",
    "text": "Tired means you want to rest or sleep.",
-   "sha256": "c90775096d70899146932d1391a139de724634a10baab43edaf9700281e77455"
+   "sha256": "48cc371ed6c98302abb6091261da5d678b44c0eeb387e43e90a28482e155d4bf"
   },
   "story:moon-key:w:already": {
    "file": "assets/adventures/moon-key/voice/w-already-b7154be1.mp3",
    "text": "already",
-   "sha256": "be4a27b290aecd09900e3384f1359baf01dab72915050575a88a2d9edce7d59a"
+   "sha256": "21b2a40e944dc1944116e683c201588f9ef9134a6146988afb62bf64ec92ed4f"
   },
   "story:moon-key:m:already": {
    "file": "assets/adventures/moon-key/voice/m-already-98b4f294.mp3",
    "text": "Already means before now. I am tired already.",
-   "sha256": "1ff2b86d562294914cb9100e913ddf97430ab32bf62c243e7debaccfb0f5f577"
+   "sha256": "1e9545db9938d381f5f3e1a36c2469a811a3be2fc003ed5cc1313c0a0781f3b8"
   },
   "story:moon-key:w:have": {
    "file": "assets/adventures/moon-key/voice/w-have-f883974f.mp3",
    "text": "have",
-   "sha256": "c6831a679140165fa833a03dd7bc3f7283be23840c09a8cb86f10b521a56a10f"
+   "sha256": "d1e21dd45fd739a91b49bdfe5f1fba8bf0f9462bce99e27401629d44830a0817"
   },
   "story:moon-key:w:lunch": {
    "file": "assets/adventures/moon-key/voice/w-lunch-59860b98.mp3",
    "text": "lunch",
-   "sha256": "8a95379788f055c91eec2999ac123eecb3da35635d1a7e2b27f547ba326547fb"
+   "sha256": "9c7e49871c3078a71de9f3e0575f71b1eaa04edee2d993c08b44dff8e60d0b94"
   },
   "story:moon-key:m:lunch": {
    "file": "assets/adventures/moon-key/voice/m-lunch-b9c8ca1f.mp3",
    "text": "Lunch is the food you eat in the middle of the day.",
-   "sha256": "a9f97aa96640f6fb507ca31d81e3507fa503e26fb07c3ad0bad1340e26e20f3c"
+   "sha256": "ed34cc1d6774032695e76d0ebb3c4f2b8f5c6db36b20cd34684131536fb91ec8"
   },
   "story:moon-key:w:they": {
    "file": "assets/adventures/moon-key/voice/w-they-df8fc921.mp3",
    "text": "they",
-   "sha256": "ada2fd3dba3998e2d8b1c7d6a3e409356584139763278c09fd22c8c652443f7d"
+   "sha256": "9a87da88506128e2bab0158086b74dbbba2a4502f61cc9562f64e13d52088537"
   },
   "story:moon-key:w:waterfall": {
    "file": "assets/adventures/moon-key/voice/w-waterfall-75cbafeb.mp3",
    "text": "waterfall",
-   "sha256": "70d03e293aadb7763bb64ce6daaea1d4cabee2891ca10232333b2d55339dad82"
+   "sha256": "7c2aab4ce2feed7e31039d91fc565b744ee1526d2af17c9dd60207cd3301dbc1"
   },
   "story:moon-key:m:waterfall": {
    "file": "assets/adventures/moon-key/voice/m-waterfall-c1efa4a2.mp3",
    "text": "A waterfall is where a river comes down over big rocks.",
-   "sha256": "b66d28f167076a625d65faff07bd8a02713828a4c7350f144719a8dbdf7ded4a"
+   "sha256": "ab36ff8bef9edfd4a1b94b86b09cdcf08d108a399d12eb16dd6b9fae124cd254"
   },
   "story:moon-key:w:rocks": {
    "file": "assets/adventures/moon-key/voice/w-rocks-7eacac58.mp3",
    "text": "rocks",
-   "sha256": "3cc128ff27e901fe4b977001a326c090cf4a32a5cfcd56df3ec251b44c646700"
+   "sha256": "d00612b27d9f0345548a195f10d8c0f90f028a998ecc3ebd270c00c4c45ac1a0"
   },
   "story:moon-key:m:rocks": {
    "file": "assets/adventures/moon-key/voice/m-rocks-3e9fe359.mp3",
    "text": "Rocks are big, hard stones.",
-   "sha256": "91579352d04027ab41daa442ce312564482eca764f427f803145dfc7455d27af"
+   "sha256": "d66a526cba5ea6715723c894bcdb5aef25bab0588cb7c1662da2b76c471c1bd6"
   },
   "story:moon-key:w:safe": {
    "file": "assets/adventures/moon-key/voice/w-safe-346916b7.mp3",
    "text": "safe",
-   "sha256": "066d55358812298531828066f883fe8252bee2c14abc31761f2d468bc3887676"
+   "sha256": "2b51b2df2db3ca30865fe4f98f9cba233af72da7faf7170bfbc49329beb6084e"
   },
   "story:moon-key:m:safe": {
    "file": "assets/adventures/moon-key/voice/m-safe-39bdd8bc.mp3",
    "text": "Safe means nothing bad can happen to you.",
-   "sha256": "63011ff020847169bcfb84b12d37103c7a25d97271736fd97f9e713e82eb147b"
+   "sha256": "9132f8af0b1403a20493bca1d5e05836d75145af0111949c35cefc20f11a294d"
   },
   "story:moon-key:w:sit": {
    "file": "assets/adventures/moon-key/voice/w-sit-a88b7da6.mp3",
    "text": "sit",
-   "sha256": "853011d4f5dec6dc0ee5e91832cd3ff0b7c55586af62e6083a414e810ea635ff"
+   "sha256": "5e2fafac6d767430c430344bf592dea7cdb3d7f75cdc8b4b7ab0344ad5d30e2d"
   },
   "story:moon-key:m:sit": {
    "file": "assets/adventures/moon-key/voice/m-sit-917f4cd4.mp3",
    "text": "To sit is to be on a chair or on the ground.",
-   "sha256": "2de113c1ac299febac68dd43be2866eeacbcff8dfbe25c4fdaa53e3aa5520ef1"
+   "sha256": "68a24a8ee0c07bb05dc24cceef427e46fa9357c55cca9919feeeb41229a74438"
   },
   "story:moon-key:w:too": {
    "file": "assets/adventures/moon-key/voice/w-too-8c40a9f3.mp3",
    "text": "too",
-   "sha256": "ac327311bb5f1caba72fc3f7237269e77a3a5ab3182f51a827dd0f76f214d830"
+   "sha256": "2e811c632d7202c8b262f69e77ac100197391e98bc19b0617ec2d71709360d38"
   },
   "story:moon-key:w:beaver": {
    "file": "assets/adventures/moon-key/voice/w-beaver-977f2b46.mp3",
    "text": "beaver",
-   "sha256": "53b999f42ae79216ee0cf0f9f90c1a17a9950d3f559a4789dc5c502f57a1e8cf"
+   "sha256": "664f775546144cf8744c1df6f24c700aff20e2421bd553c01edc01e821dde7fd"
   },
   "story:moon-key:m:beaver": {
    "file": "assets/adventures/moon-key/voice/m-beaver-bbe2efa2.mp3",
    "text": "A beaver is a river animal with big teeth. It makes a home of wood in the water.",
-   "sha256": "ce308d1f6d824dea3382737cbb41a37d87953fb5736198d163c44b200f61e4a7"
+   "sha256": "3471e980c000f634db0c6c2ea2754a26a9e00321b2932542c115d98bf5aac658"
   },
   "story:moon-key:m:stick": {
    "file": "assets/adventures/moon-key/voice/m-stick-9b2f97ab.mp3",
    "text": "A stick is a long, thin piece of wood from a tree.",
-   "sha256": "a03db8d52d626770a25f28763707d11f4b2e4cb5a90ea26adea0dbf0703bf774"
+   "sha256": "f5770af98127869cb105adbc92c43f78b82dc58ed23d574542ed31d211653968"
   },
   "story:moon-key:m:wood": {
    "file": "assets/adventures/moon-key/voice/m-wood-5970ac86.mp3",
    "text": "Wood comes from trees. Sticks are wood.",
-   "sha256": "8920c36234512c8df462ebed2916b9bde4ecbe19d8d5d84629ca10cf127f0f66"
+   "sha256": "e8e32b7270595ccfaccf7bbc7520a2cc56c1400dbe746b7b6f0de478af452321"
   },
   "story:moon-key:m:lot": {
    "file": "assets/adventures/moon-key/voice/m-lot-24ba85a8.mp3",
    "text": "A lot means very much, or very many.",
-   "sha256": "51f705789e67bb535be5eec72408f23e81a5f605bbc6866fa5241ce4a8c57927"
+   "sha256": "c2315b97d2a5cdc1eed1acd38ca6a21c92974d64c839e229eca6b0c5b245eec6"
   },
   "story:moon-key:w:other": {
    "file": "assets/adventures/moon-key/voice/w-other-6ba8e2bb.mp3",
    "text": "other",
-   "sha256": "b9fe07f869d3e189c955d9e4786a9bb797ba461c4cb0ab457db43f8b124d39ed"
+   "sha256": "0e17fd334fd46253ea3d97115f0bfcf7cee93e7f2efb2b55a94fb3085f4d7f90"
   },
   "story:moon-key:m:other": {
    "file": "assets/adventures/moon-key/voice/m-other-1b0ffaf5.mp3",
    "text": "Other means a different one, not this one.",
-   "sha256": "fc8a63087c909dc798ddcf68b21de0e034ddc1f5eec8004263f0f4d1c80eeeb2"
+   "sha256": "462b53c8d6eb6880d001a7af664b809746fd02b97f8cc454693db6627f5aa569"
   },
   "story:moon-key:w:sticks": {
    "file": "assets/adventures/moon-key/voice/w-sticks-2ecb4fd7.mp3",
    "text": "sticks",
-   "sha256": "aebee1f29cf7aedc8c2c3a71e3377fccc887e93db179ab0d56056f71144fd55f"
+   "sha256": "bb0abad004fe63bad92b95087ec07d7aeb93e5f15ac0d5138b65200b7a85915d"
   },
   "story:moon-key:m:sticks": {
    "file": "assets/adventures/moon-key/voice/m-sticks-757e625c.mp3",
    "text": "Sticks are long, thin pieces of wood.",
-   "sha256": "d70c6985737a3f84fe179dd2b4c269c7b56aca1bc0c48efe339df2d08f001aa7"
+   "sha256": "16fc99d359230d2665274d6b766a295b844a74a2436bb18612fd328f91f9b75d"
   },
   "story:moon-key:w:what": {
    "file": "assets/adventures/moon-key/voice/w-what-76551faf.mp3",
    "text": "what",
-   "sha256": "1e8ad633bf1373bfd41f4097abcc3fc1c0a66ce20e2fc0090836f141b93c04aa"
+   "sha256": "ce36f56d70c2eea4a49ed974ceb3802dd9fe4687e5c0b80fd6b48da300586217"
   },
   "story:moon-key:m:what": {
    "file": "assets/adventures/moon-key/voice/m-what-aaa7d347.mp3",
    "text": "What is a question word. What is that?",
-   "sha256": "d26f2f2313273de0131bdd2f77d4e2bfcd950ad3062053f998f0e558be5fec55"
+   "sha256": "c2873c1bf98f573b513704e6bbd2cfa925ac7d032e447e2ea89f97f00cafb0cd"
   },
   "story:moon-key:w:dam": {
    "file": "assets/adventures/moon-key/voice/w-dam-3320b27a.mp3",
    "text": "dam",
-   "sha256": "dfac0da06b3bc111994aac026a5b1da14ad9d905d18ed23a4ab5ac9aa2b15f3f"
+   "sha256": "bffa5ace2bf31836a7a23ed07f00263b9d81ba4c89d171e1f6ddbcc4093b08df"
   },
   "story:moon-key:m:dam": {
    "file": "assets/adventures/moon-key/voice/m-dam-09bfb4b6.mp3",
    "text": "A dam is a wall of wood or stone in a river. It stops the water.",
-   "sha256": "f5f48701b7e6cfa35c81e6ef4a8a2b468da8a7e6745bb2618d726c45571af1f8"
+   "sha256": "5694e2aca2ad424c67066c2ef1b4b11489a7856faabc33d94ff21c036d7f95f6"
   },
   "story:moon-key:w:work": {
    "file": "assets/adventures/moon-key/voice/w-work-05094a41.mp3",
    "text": "work",
-   "sha256": "3397374c9268f0ce0154b9d6d7127205aeefda5eddff5f6606b064c79c650d73"
+   "sha256": "d3eefe124f12e23b1d02427bd68d919fc2d67c0bb579118878b8fcb1779ef51e"
   },
   "story:moon-key:m:work": {
    "file": "assets/adventures/moon-key/voice/m-work-7248c584.mp3",
    "text": "Work is a job that you do.",
-   "sha256": "77931639e9a6bc685796f4572591ca28ad3fd9acbf59ba7686832b19d7cf2f33"
+   "sha256": "38850b5c1896bb197047965d341b2905106ab0f4852214968b9613bc39386d11"
   },
   "story:moon-key:w:do": {
    "file": "assets/adventures/moon-key/voice/w-do-9220540e.mp3",
    "text": "do",
-   "sha256": "3325631352d0550bbd94f75fe1554d912daba1d4e96158ded453872f9cc04e80"
+   "sha256": "4f2619185f52a1f426a9ba446fcdf8045771ca810cdc8c96388c662fc3c2a138"
   },
   "story:moon-key:m:angry": {
    "file": "assets/adventures/moon-key/voice/m-angry-167598dd.mp3",
    "text": "Angry means very cross. You feel hot and you want to shout.",
-   "sha256": "8e8c5ca2e704a2ff3bae6201aabae49dd4640915ba3333618bc3cc64159b6323"
+   "sha256": "15e65771946dd72cab8ceafb55e608c4e6a8cf826e8d2d0cd83c40a848f62b53"
   },
   "story:moon-key:w:just": {
    "file": "assets/adventures/moon-key/voice/w-just-92a61cb2.mp3",
    "text": "just",
-   "sha256": "e67706f2ca1282d71b1339e1120dfd00bb5da3f2c21dd454b7f382f1a2a2d3b9"
+   "sha256": "91545afbb74d08442b55344e0dd805f3616718d70792fe4f47d1d4a57ad13b50"
   },
   "story:moon-key:m:just": {
    "file": "assets/adventures/moon-key/voice/m-just-630fa54b.mp3",
    "text": "Just means only.",
-   "sha256": "521f48ff905ec5a47737dca44047875416f57fa06efbc64f9886f8709c1897e3"
+   "sha256": "3de18bc83b7b1e22dd9e5f222dcf702c81c6b6afcf8fefbdba7910ecd56c40a8"
   },
   "story:moon-key:w:goes": {
    "file": "assets/adventures/moon-key/voice/w-goes-7c33b217.mp3",
    "text": "goes",
-   "sha256": "8a1e54e5c0f309fe5a59ac77267a255024ec4769376241e44d18c6f30fb8f880"
+   "sha256": "812b505f7a9e1ec68dfa90b46b569e817595fbbff3bd1d7cc404c0a866e5c9ba"
   },
   "story:moon-key:m:goes": {
    "file": "assets/adventures/moon-key/voice/m-goes-58b74ec8.mp3",
    "text": "Goes means go. The boat goes down the river.",
-   "sha256": "5b9d7d4e57f2c9f78a344516d5bccf1bde1dd522f93ac309957d1e97ac068446"
+   "sha256": "9932ac29b6200b559b1770c83fbcb677c24e9da0be6d1084331e609abc036933"
   },
   "story:moon-key:w:good": {
    "file": "assets/adventures/moon-key/voice/w-good-ff4ea793.mp3",
    "text": "good",
-   "sha256": "305e7baf98a9486922cf2ec73131586ee55530e296de44086156313d2d279fd1"
+   "sha256": "95a9924aa7043d658d8f8c9c1c2788290ecdd34675101b5956f8cb40d2e8a16e"
   },
   "story:moon-key:m:good": {
    "file": "assets/adventures/moon-key/voice/m-good-a2d56a37.mp3",
    "text": "Good means nice, or right.",
-   "sha256": "a7e58a5d1c489556889fdf62e689220e44ce89d1ec53f5bb43318b4a55a1f4e3"
+   "sha256": "8f26e1f1915350cdbe6a6c26919e4dd31122185ac595eb01e6396c485ac6240b"
   },
   "story:moon-key:m:strong": {
    "file": "assets/adventures/moon-key/voice/m-strong-234d1602.mp3",
    "text": "Strong means you can carry big, heavy things.",
-   "sha256": "7973d8e565a7a6f74d7e86912857ed01a78471de8c44d4a0c62566372edf69c1"
+   "sha256": "2b7512884aa2b1ea03253355e1ab698f1c43fa5b6b2bcb50032147e22912ad55"
   },
   "story:moon-key:w:right": {
    "file": "assets/adventures/moon-key/voice/w-right-2a6917fe.mp3",
    "text": "right",
-   "sha256": "38318ff9b8ad0102d06895419d44cbe4e2ffd0b0934daf66008b5bcebbb3d1b0"
+   "sha256": "8702dd8acdfec55de8221d124000c8cc44c9ff0394b788601a34d4e59a21bfec"
   },
   "story:moon-key:m:right": {
    "file": "assets/adventures/moon-key/voice/m-right-6656297b.mp3",
    "text": "All right means yes, OK.",
-   "sha256": "74a379087ff92475fa43be9e5f06f360df5b1a350ff825f5544c5d9a47dc9195"
+   "sha256": "021e32c4e67054b96875fc72fb9a412dafdb53d0304f9c7970fa1227ca0238aa"
   },
   "story:moon-key:w:me": {
    "file": "assets/adventures/moon-key/voice/w-me-d00d4de9.mp3",
    "text": "me",
-   "sha256": "f5652bb84e420ec2580ccf754eb60d7bbaa553d3464580d973c6cc2aec1f49d6"
+   "sha256": "068aadee7a7dbe9f3dbfcbe7a78faba38c225901f4d1918815b36dfb45adcc63"
   },
   "story:moon-key:q:mk-river-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-river-m1-db024197.mp3",
    "text": "Why can’t Artus go down the waterfall?",
-   "sha256": "0d9d826de3b22a32916a41d96ef2ed4922de062893e0a61c2ea107c1cc4448f7"
+   "sha256": "5928bc4e8b18d12110ecae1c824f264367490a1fe17074d91c725edcc9315a6a"
   },
   "story:moon-key:q:mk-river-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-river-m2-20e080c9.mp3",
    "text": "Why does Artus think the beaver is not angry?",
-   "sha256": "e83a31a391d627727dbfc50228c500dfa2949f8f75826810ec0ecf461f0afc89"
+   "sha256": "9a9a8f4085a4f2cd02d8550a910c761d6add4c0424fb3d91079ebe33e6a1d236"
   },
   "story:moon-key:w:brings": {
    "file": "assets/adventures/moon-key/voice/w-brings-6e43fe25.mp3",
    "text": "brings",
-   "sha256": "6805a485d26722a63fa3525e3b801896ff9c31517125645a95368606d5a93562"
+   "sha256": "0c5ff2edbb6f9f8dc652c2e7d95d97327940fdc2a313d1dd4c467ac37213e02d"
   },
   "story:moon-key:m:brings": {
    "file": "assets/adventures/moon-key/voice/m-brings-37aa96a3.mp3",
    "text": "Brings means bring. He brings rocks.",
-   "sha256": "bbbb7144ddce55cd76f5167e83c46cec0ee538992447645d09c7d0a9a38d1574"
+   "sha256": "f1c1cd333695105e4bc47db911d4c9c709acefa54804d266fa96a2dcc8c88ab2"
   },
   "story:moon-key:m:wait": {
    "file": "assets/adventures/moon-key/voice/m-wait-cb1b84ed.mp3",
    "text": "To wait is to stay here until something happens.",
-   "sha256": "2f1f10cca571d5efd9b827a50b48c5c9caf14c8093431a43e8fbd51a3ae76d32"
+   "sha256": "41160e84ab8ef690bf23475844714a3631905ccb563ea116159c59f9a72ba3bb"
   },
   "story:moon-key:w:here": {
    "file": "assets/adventures/moon-key/voice/w-here-93739d90.mp3",
    "text": "here",
-   "sha256": "9c5152a45d38e67abb84b2d017936a7822ae2abd822bf51991b64b2324225fc4"
+   "sha256": "e9ee6c50332eddce4ef09a877285067658263c5d467a5e2e2ed72c50e6592d1a"
   },
   "story:moon-key:m:here": {
    "file": "assets/adventures/moon-key/voice/m-here-01bcc093.mp3",
    "text": "Here means in this place.",
-   "sha256": "edcb86c5b5d1ae98a6e717266447039dd32623bc15cf68cfc09b5c445a1c49dc"
+   "sha256": "14802e293d283c04e862f132ad073634c6a7dbe63e7ed314378faacd1c5ba67f"
   },
   "story:moon-key:w:gets": {
    "file": "assets/adventures/moon-key/voice/w-gets-051b2d2b.mp3",
    "text": "gets",
-   "sha256": "9b7fb5fd32beb43e880bce965a0256e0f748e8eb0a077c0044d4978fe24f255c"
+   "sha256": "071ffc72deb004cd7841e59d13cf2c7ddf19a36c8b38b67dbca95e6ad62c4198"
   },
   "story:moon-key:m:gets": {
    "file": "assets/adventures/moon-key/voice/m-gets-f44a7563.mp3",
    "text": "Gets means get. He gets the rope.",
-   "sha256": "0eec516bd7f62725554b27336b6a07ccf71a414540680d392e951e8f65b81789"
+   "sha256": "98587a05a048a936aea92360584604e94c916b001db7ef897f05646bbc19a835"
   },
   "story:moon-key:w:makes": {
    "file": "assets/adventures/moon-key/voice/w-makes-06576639.mp3",
    "text": "makes",
-   "sha256": "df4d11f2f963e7e10e7f19bd3204d6b62191a9dcd24eec5c03014307bc486813"
+   "sha256": "51bfb5629155660043380864dbfeda723bc14426342ce7f5c3801d6b904fbb3a"
   },
   "story:moon-key:m:makes": {
    "file": "assets/adventures/moon-key/voice/m-makes-6f237e8d.mp3",
    "text": "Makes means make. The beaver makes a boat.",
-   "sha256": "06c20e6cc4bc1a455cf2966650ca455719b105ad2eeccebc871824b0cf15a2e1"
+   "sha256": "c30c092350cd8710da81933bad42643a0631081cc27d29f2b584a83674959c8d"
   },
   "story:moon-key:m:boat": {
    "file": "assets/adventures/moon-key/voice/m-boat-d2124c34.mp3",
    "text": "A boat takes you over water. A boat is smaller than a ship.",
-   "sha256": "03c2c0163d15e99892e99ce478a1df212d6cd400d57c29483c0a7bc52577820e"
+   "sha256": "77e9bf2d14e1201393e09a4fae7f47f9d2427ca93167e9355e72530f2d3b5061"
   },
   "story:moon-key:w:round": {
    "file": "assets/adventures/moon-key/voice/w-round-6b7beaa6.mp3",
    "text": "round",
-   "sha256": "2f9a2483339f037b9cf64fcd655d26d1ff52e426107a8646d11f4599eb6338d3"
+   "sha256": "efcf2d3d852d56ff49f530c8320cc21afbf518797286e3c74fcfa6bc2a014148"
   },
   "story:moon-key:m:round": {
    "file": "assets/adventures/moon-key/voice/m-round-a10ff72c.mp3",
    "text": "Round is the shape of a ball or a coin. Round and round means in a circle.",
-   "sha256": "76b0f1a3d971d791d65c38b52e2baa8c2183a451b9644551f134e15e0909c45f"
+   "sha256": "2f5710d83ebe7a780c05baa1da16c5f325270d6b207d3f85dcb84bd632333eed"
   },
   "story:moon-key:w:take": {
    "file": "assets/adventures/moon-key/voice/w-take-98fa637e.mp3",
    "text": "take",
-   "sha256": "11fd00f176aa7164244eb395db58cdc732d022e8151055b4f22434c0954dab93"
+   "sha256": "50679b30c449d9042e1596d7dd06866097f5a301f12be34326f1d617fb944969"
   },
   "story:moon-key:m:take": {
    "file": "assets/adventures/moon-key/voice/m-take-19284ebd.mp3",
    "text": "To take is to get something and hold it, or go with it.",
-   "sha256": "52a463da585910f66a87d8595716a3408df7d3df7b9bb82987ccb61d49d03720"
+   "sha256": "803dbf6ecd9f799ad7580b6083fc3726ed8f5c0a37039c4a81575a21538aa421"
   },
   "story:moon-key:w:carry": {
    "file": "assets/adventures/moon-key/voice/w-carry-89085b76.mp3",
    "text": "carry",
-   "sha256": "1c2b71bb159e3aa30f3c7f462253c3183a88775f776167d666e3ee2d0686c04f"
+   "sha256": "ddada3f9beb4774f6972aa9d7a6eb4ab4f2c531d6ca0d38620837337408a9f09"
   },
   "story:moon-key:m:carry": {
    "file": "assets/adventures/moon-key/voice/m-carry-7f6b7801.mp3",
    "text": "To carry is to hold something and take it with you.",
-   "sha256": "3794b9b825b01bb16103ce75f9cb49065d9943dd4b318a391fd5771d0353a03f"
+   "sha256": "857ce61e4e09b3f0fe5c6de1a0abebf327de1d5d1950df42bc3740f874113dd3"
   },
   "story:moon-key:w:get": {
    "file": "assets/adventures/moon-key/voice/w-get-d7d1d88b.mp3",
    "text": "get",
-   "sha256": "c3e7f3360f4762a42e5dbf3d43c5e37733da0ad795c07586fdc8b422eec4ef2f"
+   "sha256": "548192ca816477f91c28390f564708c7c386579559f9c8eb0a424bf03deb1556"
   },
   "story:moon-key:m:get": {
    "file": "assets/adventures/moon-key/voice/m-get-01d2b1d4.mp3",
    "text": "To get means to go and take something.",
-   "sha256": "f85fa96b361587757d81572259d4bae8a69765ccac99931d7912bc2934c46942"
+   "sha256": "4de9dc55276c0cdd15f95172cfee7590b4adf6a5a496104dfdc840546440b02f"
   },
   "story:moon-key:w:be": {
    "file": "assets/adventures/moon-key/voice/w-be-7506b746.mp3",
    "text": "be",
-   "sha256": "3580807629032a26589e41b5948e399fcdc859dd46423be2a899ccf4f3f375cf"
+   "sha256": "b406f6ebb812bf6084b11987c7c3f30a86ecd9399ef133dc0166ba2674dd6c95"
   },
   "story:moon-key:w:warm": {
    "file": "assets/adventures/moon-key/voice/w-warm-44bee4b8.mp3",
    "text": "warm",
-   "sha256": "ebc79fa0fe55f5e67705084a04de33b141eef5f2a9c3c3f69d8a2b24565a5cb2"
+   "sha256": "5a5ec04663028cfdfd032bb5a8c79d59a0aa7d3f68ef454e71dbe067311364fd"
   },
   "story:moon-key:m:warm": {
    "file": "assets/adventures/moon-key/voice/m-warm-b6e75b8a.mp3",
    "text": "Warm means a little hot. Nice, not cold.",
-   "sha256": "9129d646f25555adec41e0ccef02260312bf4ac283f9a72a3a5dee00a9e3f7ce"
+   "sha256": "568ee7078882e6722add2ee7f5f5c411a375283d86c1d12b3c54797d7e4ba190"
   },
   "story:moon-key:w:green": {
    "file": "assets/adventures/moon-key/voice/w-green-496976ce.mp3",
    "text": "green",
-   "sha256": "69a6afc017840c9afbe37ec8b007c02bd5e5e0509b9cf4beead3c6a659a85fa4"
+   "sha256": "be2f110f605003aaa1e4471821a5f7f3beb8f1fca430723ec24f70cc1837ece4"
   },
   "story:moon-key:m:green": {
    "file": "assets/adventures/moon-key/voice/m-green-d64a845c.mp3",
    "text": "Green is the colour of grass and leaves.",
-   "sha256": "21d052a637b892cf8cc3c9daa85d111cf64c82440f7cf3554f224be8632b2bc9"
+   "sha256": "62507c5331bf1e9f88f7bd7257c9543592daae4375d72f0303928f9633a0e260"
   },
   "story:moon-key:w:turtle": {
    "file": "assets/adventures/moon-key/voice/w-turtle-00b94093.mp3",
    "text": "turtle",
-   "sha256": "3882aab3de4aa8809d669d49f817265d9124613c48ad2c0738269c4a15b26c1b"
+   "sha256": "c50394f6844ac9d3c327c79303106de9155147c15425040e66e664e1c7a92870"
   },
   "story:moon-key:m:turtle": {
    "file": "assets/adventures/moon-key/voice/m-turtle-5f0aa658.mp3",
    "text": "A turtle is an animal with a hard shell. It can swim.",
-   "sha256": "fdaf6aedabd7b11598ff5b7fbd9a07a60f0a7dee3a6bd7bfc430fd3803d50601"
+   "sha256": "50487f86f2fc29d2bf70eedba6447cf46b36e73e1405f3e224260ddee0a0eeb2"
   },
   "story:moon-key:w:old": {
    "file": "assets/adventures/moon-key/voice/w-old-1cb13fbf.mp3",
    "text": "old",
-   "sha256": "52472a5b1772d4bc6e324d378a1e199cfdbe635327dae3d44bfad44242a434fc"
+   "sha256": "5e4f090ac7b077aad0cf3c847e3a9065d37d69974db2d41c8df92953c51c3bc5"
   },
   "story:moon-key:m:old": {
    "file": "assets/adventures/moon-key/voice/m-old-29705ea7.mp3",
    "text": "Old means not new. It is from long ago.",
-   "sha256": "de9ac2a56ea888bb36484b04446215923d6843a25a18290b6016cad38fe63ea0"
+   "sha256": "d0458558ae2eb4788ff93e99d7d26e0baf6c09d64b5c967b8b8990763c4bb4d2"
   },
   "story:moon-key:m:shell": {
    "file": "assets/adventures/moon-key/voice/m-shell-d28656b3.mp3",
    "text": "A shell is the hard house on the back of a turtle or a snail.",
-   "sha256": "15afbbb32e7f6560926b83995b89784ae464a595a101fb01bdc3268f66a9e1cb"
+   "sha256": "10214df91b94b2f6db67655911eb7c282bc9f4f40e5492250d16c18316359d04"
   },
   "story:moon-key:w:when": {
    "file": "assets/adventures/moon-key/voice/w-when-ea4fd3be.mp3",
    "text": "when",
-   "sha256": "566e1121bf93e52feefbb6ea63ab1408d492c7652b641f698d9cc541f381b1f1"
+   "sha256": "10539566ff4810e253c988071fd4aa248a563b9c3e0b5437e67a90d79b3b9e2b"
   },
   "story:moon-key:w:town": {
    "file": "assets/adventures/moon-key/voice/w-town-e13c93e4.mp3",
    "text": "town",
-   "sha256": "fac9f4e1a4748e568e53e1ac76ae4b667d7fb5a28d27ccc37f16cb9a7299234d"
+   "sha256": "5a7c52bfb58593f632dfd61c1dd667e76cfd3dd4c959e49832f71d7b641b37b8"
   },
   "story:moon-key:m:town": {
    "file": "assets/adventures/moon-key/voice/m-town-de833d6f.mp3",
    "text": "A town is a place with lots of houses and people.",
-   "sha256": "c8540cb6ad5cfe6ddc31dbfb05a849b54caa065aad1fc96cd8200a37612231da"
+   "sha256": "9b238998450bfbfee9caa4595d6e73a639d89b29da40ef00e1a71fce24269072"
   },
   "story:moon-key:w:eats": {
    "file": "assets/adventures/moon-key/voice/w-eats-dae6efd8.mp3",
    "text": "eats",
-   "sha256": "86c67a6ff24c05f47fd6d7c7a01fb62ae92960d67bd88b4d987f00191c96e317"
+   "sha256": "1086206347ac6245b2107a10a91c68f19e7bc6dccb3bb61b25c3908604e018c2"
   },
   "story:moon-key:m:eats": {
    "file": "assets/adventures/moon-key/voice/m-eats-ee0bc59e.mp3",
    "text": "Eats means eat. He eats the cake.",
-   "sha256": "dc7aac9e8519c050e086bd169d34557c1980bffd21b15fe18ff3e1b3fcc28aec"
+   "sha256": "ec6fe98d8cb5b464f05ad9f16071fc9dfe2395e5b5c3d99335f9a9b2f0e92426"
   },
   "story:moon-key:w:grandma's": {
    "file": "assets/adventures/moon-key/voice/w-grandma-s-6d5bf892.mp3",
    "text": "Grandma's",
-   "sha256": "1575762622a1129a86299f4df0496769e35264a1b0e4ba1bd97346c4628cb2cd"
+   "sha256": "a14a2bc78d3103d9914534b904f9ba42c4cfd27ddf73666804fab6cd4f570575"
   },
   "story:moon-key:w:was": {
    "file": "assets/adventures/moon-key/voice/w-was-23b51300.mp3",
    "text": "was",
-   "sha256": "4be824e3d74cbea57f334b6bd1465ae8f30550075c5a39b0dea44af2780066a9"
+   "sha256": "54c37c1b49c3e40949a3ed05e762c2fb5cdff68db9e38b384e5ccc869049f855"
   },
   "story:moon-key:w:hungry": {
    "file": "assets/adventures/moon-key/voice/w-hungry-18b68b72.mp3",
    "text": "hungry",
-   "sha256": "fc183c75423e9bf5d24fbc72497497af88152b27d0e203ca1fdcba7394cad11f"
+   "sha256": "c175645be6f45c91c9a1d044485c237a1411e477497dd2f5f7f1fa30e41f8931"
   },
   "story:moon-key:m:hungry": {
    "file": "assets/adventures/moon-key/voice/m-hungry-7f711b82.mp3",
    "text": "Hungry means you want to eat.",
-   "sha256": "7c3e2898e07bc59399e629b9d1998a917fd6d69df3f6335e8bac7299e493b0fd"
+   "sha256": "25917dab9f08ae911b1c5bd4ec13694aacd8d9daf73e2104e7dbe075eb66233b"
   },
   "story:moon-key:w:looked": {
    "file": "assets/adventures/moon-key/voice/w-looked-d13c9b54.mp3",
    "text": "looked",
-   "sha256": "6063da426d0810069ead188dcd6b600e49f34d8f40a0a13df0fbc08d9af75617"
+   "sha256": "4a8cfdc280efc375ef15bfd39e4d325229dc5c7517190c32572617ad1b995f8a"
   },
   "story:moon-key:m:looked": {
    "file": "assets/adventures/moon-key/voice/m-looked-f9da9904.mp3",
    "text": "Looked means look, but in the past. Here: her face showed how she felt.",
-   "sha256": "96ffeb8b8ad7e79000aface1e09f332639d6909f9c2b49a3fd2fb7a6ace8fd03"
+   "sha256": "0a044a11fdef13ec23f7487115de8b1794941924d85e6ebf45b6ffe6e66c234f"
   },
   "story:moon-key:w:lonely": {
    "file": "assets/adventures/moon-key/voice/w-lonely-b32b8ca0.mp3",
    "text": "lonely",
-   "sha256": "91bfe7a4ce46b3ece6d19bbce256f4bc467786e6bb1c91e6f22c6611f5ac0bec"
+   "sha256": "9a276029e7d74b4366b4d33b7907dcb8f4647d45c86477b0a3d3c63e89336db5"
   },
   "story:moon-key:m:lonely": {
    "file": "assets/adventures/moon-key/voice/m-lonely-298622db.mp3",
    "text": "Lonely means sad because you are on your own.",
-   "sha256": "89ab3c143a3d07428f40b43466905885ef0d5db4030ea2e3ebe10fae8f7e66f6"
+   "sha256": "1203b82f2fb13dde1f45f6a3ae462db20d41ff5a1825ef429c0f22802901af51"
   },
   "story:moon-key:q:mk-river-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-river-q1-52cd6a18.mp3",
    "text": "What does the beaver make for them?",
-   "sha256": "25f96d7f28658fffa1f7ef6d8714245f5f911f8067402f8948449c73352362f7"
+   "sha256": "7d4820e3e6956af6420fbcc13f2df0c0681c576de183c37ed4d76d574ce5e671"
   },
   "story:moon-key:q:mk-river-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-river-q2-accc8c8e.mp3",
    "text": "How do they get the boat down by the waterfall?",
-   "sha256": "54dbf6adb083c13bc415411cdaf7b9c49bcc71eb187648162e83495c746e787c"
+   "sha256": "630aa31bc92a6bba88ac32e2ca850d8f14a33e65e37c791bc14f8b7312c641f3"
   },
   "story:moon-key:q:mk-river-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-river-q3-82d63195.mp3",
    "text": "What does Pip say about the cake?",
-   "sha256": "152e4e11f856d5a9df4c1321188ca2532539b2406e3f0662ec56bc72051c084d"
+   "sha256": "4020650a727064ff548c6ed22cd2883f469417ea8f99a2569788e42d08c4d8ea"
   },
   "story:moon-key:w:hole": {
    "file": "assets/adventures/moon-key/voice/w-hole-78e9a7c5.mp3",
    "text": "hole",
-   "sha256": "ce6680e6748c338e776febd292b49516c6f6c44b71bf4dcd9014bc70a921b82b"
+   "sha256": "0fcd699bd2c0fb76320fe19eb9241853ff25afc17b7227689376d1f01b9c947d"
   },
   "story:moon-key:w:quiet": {
    "file": "assets/adventures/moon-key/voice/w-quiet-ef77041f.mp3",
    "text": "quiet",
-   "sha256": "9f73ce079f3c6a36a345b17a427b518539aea065db3444f554d96c0432abaa76"
+   "sha256": "6b83c287667cbd7804a2a620b3434b13580dfeb8ce6a650ade9cbfa76ffa77bb"
   },
   "story:moon-key:w:voice": {
    "file": "assets/adventures/moon-key/voice/w-voice-3a18d86b.mp3",
    "text": "voice",
-   "sha256": "8ad691176612115e9a6cbddbfc4d79c26a49b7685f6f2536df6c8d7c7efcb3c9"
+   "sha256": "d6a03188d8e2c1970d111e496f8cb109b5fcfb4ad22e4aed646f39fa14373949"
   },
   "story:moon-key:w:tail": {
    "file": "assets/adventures/moon-key/voice/w-tail-269c6d64.mp3",
    "text": "tail",
-   "sha256": "11502c27867b7982aa8b4057d2c29b0f52e74fdcd36ff9e32f7cc00433a8e220"
+   "sha256": "96341c37f4f176d795808a34d55dceff8f83d89333361a07607868f8142710a9"
   },
   "story:moon-key:w:land": {
    "file": "assets/adventures/moon-key/voice/w-land-6d8c1327.mp3",
    "text": "land",
-   "sha256": "3210482e341877e79dfe59fcda3dfcd16a4425b86fe24723cd7f952fc204da59"
+   "sha256": "b54bc4f70facf0daaa006987349961c56a70de10e3948b32c55ff01e790d5b28"
   },
   "story:moon-key:w:nest": {
    "file": "assets/adventures/moon-key/voice/w-nest-d4f04364.mp3",
    "text": "nest",
-   "sha256": "c68c3a697c0a8232665f3705ea678d1299618a1f26070658cdf2f5a6ee1efdfa"
+   "sha256": "6aa577913fc0e6384152ff86c348999955a16ef7e2c16043ff863fa1a31f1a58"
   },
   "story:moon-key:w:mud": {
    "file": "assets/adventures/moon-key/voice/w-mud-f2814f4b.mp3",
    "text": "mud",
-   "sha256": "23a89acc7e616c54ed3573b970523b8411fdb77b14574da22e532da0cde35f01"
+   "sha256": "22646077f9300984948ba28847a71683f0f1ca139dc4333eb2e17a77b9999724"
   },
   "story:moon-key:w:bright": {
    "file": "assets/adventures/moon-key/voice/w-bright-1bcd9c20.mp3",
    "text": "bright",
-   "sha256": "44c8287b404d294df278d1a37833e814ed26930b98c9b7ea6124ec1d49639156"
+   "sha256": "7f8eb57362e0e35a049167c2766ac06cc2c9c6ef7d24503806f75c7b25558cf3"
   },
   "story:moon-key:w:fog": {
    "file": "assets/adventures/moon-key/voice/w-fog-6ea91783.mp3",
    "text": "fog",
-   "sha256": "a7e8bad6a43eb718ed1b30c2a9287f41dbe1a03cd99f62074b104cef03e48858"
+   "sha256": "449fa1afffb3dcdbb38130b3624dba769dbf106fd167971a6aee9d2fb8e3e9d4"
   },
   "story:moon-key:m:fog": {
    "file": "assets/adventures/moon-key/voice/m-fog-bb5db39c.mp3",
    "text": "Fog is a cloud near the ground. In fog, you can’t see far.",
-   "sha256": "9656b3d3731b1161cca24685d4c966ece1449e78fcf733999dabc4031682cc64"
+   "sha256": "fb3dcac517e44e500ee2442f834fb2028ac843809cb5b6b8abc595f6cec2a062"
   },
   "story:moon-key:w:don't": {
    "file": "assets/adventures/moon-key/voice/w-don-t-4ce06baf.mp3",
    "text": "don't",
-   "sha256": "795bd2990d4be470492a26d680af535179851706d807d336118070403c32ba53"
+   "sha256": "603138f305d80cae75a9b64cddb886457db7adc7bf4bf98bcf1b1be90a343956"
   },
   "story:moon-key:m:dont": {
    "file": "assets/adventures/moon-key/voice/m-dont-b6944be8.mp3",
    "text": "Don’t means do not.",
-   "sha256": "a6147654918dc23164a54d67978f89453f97076bf3a30dfee08a54a7093a551d"
+   "sha256": "1393bc86f93a375f8596cc0b756b8788295e3c78e914bc4d751d2453438f9f84"
   },
   "story:moon-key:w:like": {
    "file": "assets/adventures/moon-key/voice/w-like-5cbbd6e3.mp3",
    "text": "like",
-   "sha256": "1f03c036322010759d1c9c303378adb7baa0d5cc8373b5c69dd5129a6cb9e5c6"
+   "sha256": "4f462b998b26911e2c3416944adde79b9a15609e687d8e1a1227618b0cbea5e4"
   },
   "story:moon-key:m:like": {
    "file": "assets/adventures/moon-key/voice/m-like-151eb0a6.mp3",
    "text": "To like something means you think it is nice.",
-   "sha256": "1fabe4d8ac2755c714871176515b15f41378104738a8403a95c31a258c4999d5"
+   "sha256": "2f9c0219639387cde779c1ecee60d6df8c23451d87b228b0ba37299127198733"
   },
   "story:moon-key:w:cloud": {
    "file": "assets/adventures/moon-key/voice/w-cloud-d4b8ae36.mp3",
    "text": "cloud",
-   "sha256": "4f318f70f6e42a5b5423be33b441d2edc45a7a6c5e364a9f3ebd4f3e5af4eef2"
+   "sha256": "f650dbed50dcf5911bb00e5edaf80bf84fc9cf2c184e36a1b41584b9e8725331"
   },
   "story:moon-key:m:cloud": {
    "file": "assets/adventures/moon-key/voice/m-cloud-2aae229c.mp3",
    "text": "A cloud is white or grey and floats in the sky. Inside a cloud you can not see far.",
-   "sha256": "783048b098273d29b344516b2e93d4628c3797eb0d1ee4ac3d99815755db04a3"
+   "sha256": "9e64dfce66dcea416235028bff37c1a8a4049400ef0bbb2ee9e5ea80b98168d5"
   },
   "story:moon-key:m:quiet": {
    "file": "assets/adventures/moon-key/voice/m-quiet-07a15a93.mp3",
    "text": "Quiet means with very little sound.",
-   "sha256": "25095f92081d96d843fe81530fce5d3ea3dc4f11750c43bb04f9dffcee9def9a"
+   "sha256": "79bed604dacf928e98cdabdcefdc563e0c6b5d71e3c9aaabb1e8defab5a85a6f"
   },
   "story:moon-key:w:runs": {
    "file": "assets/adventures/moon-key/voice/w-runs-b52d1771.mp3",
    "text": "runs",
-   "sha256": "d5aa70c1e86c8f0bf9a73a4cf55e1b0b49014d47e1e32ec87bd52e2730be2815"
+   "sha256": "b82b3e30feef5caebb5cffa2ba7e38d68baa91c8c611673b8e069955ecd4dcf2"
   },
   "story:moon-key:m:runs": {
    "file": "assets/adventures/moon-key/voice/m-runs-ff730e85.mp3",
    "text": "Runs means run. The boat runs into a rock: it hits the rock.",
-   "sha256": "97e46ce0b66f52fbea80a10211e194b0e62a3a63c70572a24827f84aacc9f3f4"
+   "sha256": "77c7c2d56f4cd6b687147c6779e199d9b13056dbaba4d5fd5df71455275a031b"
   },
   "story:moon-key:w:full": {
    "file": "assets/adventures/moon-key/voice/w-full-44355d0e.mp3",
    "text": "full",
-   "sha256": "cfff1c2115860f2c3669d6a317ba5b2452bafef296a517352064bea334a78d44"
+   "sha256": "67a4f8989bec239ffa5f3933b48512ee3054459fa690516221c530c77d9fdb9a"
   },
   "story:moon-key:m:full": {
    "file": "assets/adventures/moon-key/voice/m-full-ac43bcc1.mp3",
    "text": "Full means there is no more room.",
-   "sha256": "c32c5c733d32b0da59b914d925c793c95a5c2aebd629545bab5cb60c0b01884c"
+   "sha256": "11ff59640898d8fb72d0be176f2aeedd50e4ed11025da74e0c322089d1e9c25e"
   },
   "story:moon-key:w:rope": {
    "file": "assets/adventures/moon-key/voice/w-rope-9e4f5c3d.mp3",
    "text": "rope",
-   "sha256": "a58afc02714e9c9470a03e3d14d7a41fb966e25b03e3ce15357ee5c801419194"
+   "sha256": "76d8931eb43394679544b963267e64d1efd8ba3df6f7e917a19cf6bc99d670de"
   },
   "story:moon-key:m:rope": {
    "file": "assets/adventures/moon-key/voice/m-rope-17b7e52e.mp3",
    "text": "A rope is a long, strong string. You can hold on to it.",
-   "sha256": "9a68d5827b3a36ec4f09dca47cd77ecf6258480c73d4769ddfaada648718148c"
+   "sha256": "4a9e8a05d726c306e945f99dc4caf9e9cbfb5eb22b73f0a9738fa68b6ea87db1"
   },
   "story:moon-key:w:tree": {
    "file": "assets/adventures/moon-key/voice/w-tree-fef342dc.mp3",
    "text": "tree",
-   "sha256": "9ad161f81846d4cf203a7abe7c1cebdf4f969c5fc2e01dbe751a49af54e2839a"
+   "sha256": "92261917b8750c57360f4ec9b939fe6d1a63e58e0300a2947a0a08cd16751654"
   },
   "story:moon-key:m:tree": {
    "file": "assets/adventures/moon-key/voice/m-tree-b46eee57.mp3",
    "text": "A tree is a big plant with a trunk and leaves.",
-   "sha256": "83c50158363829d990082163a852004b16020b5d0e126df8fcbc3a6dea9e2c63"
+   "sha256": "c0bfea2d3c33234dbfa45e83172417a8c7f277f057c216f680ac1db8416a695f"
   },
   "story:moon-key:w:pulls": {
    "file": "assets/adventures/moon-key/voice/w-pulls-aea57fa2.mp3",
    "text": "pulls",
-   "sha256": "5e4e9d2b56b2b594f6a3203441be646390d0fd84f063e985d110cafbb1cdb172"
+   "sha256": "7d443ac97e3133929921c3014d556894d872ce95c644398434a12496dbbfa7b5"
   },
   "story:moon-key:m:pulls": {
    "file": "assets/adventures/moon-key/voice/m-pulls-17231968.mp3",
    "text": "Pulls means pull. He pulls the rope to him.",
-   "sha256": "3b5933347cfd538ed80f7a28d50df0629362a5e86a46cdf96d01c687388c5f5f"
+   "sha256": "df9af6436b70eb8c38a7ae0779f5540d4397542d88b98b0a7e279702f44dcaf2"
   },
   "story:moon-key:m:land": {
    "file": "assets/adventures/moon-key/voice/m-land-b3fb0d28.mp3",
    "text": "Land is the ground, not the water.",
-   "sha256": "c0325c84869adcc80399bf1048a4456e5cd1ec772e6888c43c04db0d7ac2c07a"
+   "sha256": "ef6a3c064b395682a93a2dd6a8c6084a163ce6df1acbe08f413d8d8a517de7b2"
   },
   "story:moon-key:m:hole": {
    "file": "assets/adventures/moon-key/voice/m-hole-7e5670a1.mp3",
    "text": "A hole is an open place in something, where water can come in.",
-   "sha256": "bdbff48c3043e933d25a52edf0c2d581f5d6358379dd39b987c3ba72a6734215"
+   "sha256": "bce9141ea106001a95e27164c2b789fc313ae7c12b1dce8c8ca347df9351cc86"
   },
   "story:moon-key:w:oh": {
    "file": "assets/adventures/moon-key/voice/w-oh-7c7f345d.mp3",
    "text": "oh",
-   "sha256": "2c427cb15d129daa651c03751a4f0d8f753dab2afd644666e50e23bbde5226d3"
+   "sha256": "4fd80de6d238a7a8158d162b3d2ce8c158716154a574b45752c28e418d944b4e"
   },
   "story:moon-key:m:oh": {
    "file": "assets/adventures/moon-key/voice/m-oh-12a13fc3.mp3",
    "text": "Oh is what you say when you are surprised.",
-   "sha256": "528d4d4beaac1590796e410cf7d15306dfa803c1a580b0a64c28dd081527de57"
+   "sha256": "b209c8828daf53f61dcbfa987ab5a3d293ec826da3e53eb549606949d078720b"
   },
   "story:moon-key:m:voice": {
    "file": "assets/adventures/moon-key/voice/m-voice-edf892a5.mp3",
    "text": "Your voice is the sound you make when you talk.",
-   "sha256": "4f69cb54d0e2c8ec8f06aa23ce20eae89b46eaa7d04cbacf136c3d1d7c240235"
+   "sha256": "938a7789522ba6026db0018ccbb9aef7cc7689ad1b26a4e9835924bab8b91506"
   },
   "story:moon-key:w:red": {
    "file": "assets/adventures/moon-key/voice/w-red-f209d08b.mp3",
    "text": "red",
-   "sha256": "25a372a311281b68590b5899044c9660c29b84104c1fa0b675feda3a6864be8c"
+   "sha256": "de49e8dbf87c82e18ba149dbfd0a88726d63eb6a72e67ba6fd27535060791189"
   },
   "story:moon-key:m:red": {
    "file": "assets/adventures/moon-key/voice/m-red-ff74f1a7.mp3",
    "text": "Red is the colour of fire and of some apples.",
-   "sha256": "4abb5ef03d83670d13b8d72a3d8291960310c5552bfb54bffacc378b7220837b"
+   "sha256": "1147a0be02c422b100025a1594f344b7c5912384e32d3d2105815c4bece18b09"
   },
   "story:moon-key:w:fox": {
    "file": "assets/adventures/moon-key/voice/w-fox-ceadb565.mp3",
    "text": "fox",
-   "sha256": "fa6d39efe5ee8fffed5b01a6752a96f2c7c60785dca3b69b5803e1ef36e5033f"
+   "sha256": "bcf916bc4de297b54a062c9dfb07c0a43e5e479a05bed10719a42820f4e0d4b9"
   },
   "story:moon-key:m:fox": {
    "file": "assets/adventures/moon-key/voice/m-fox-5f4c09d7.mp3",
    "text": "A fox is a red animal with a long tail. It lives in the forest.",
-   "sha256": "0f007a04764fee0ce3c0b188613ae8ec9df0fdacfecfbde782f30df835b3b74e"
+   "sha256": "fa20916803b11abf40e93d50f1396b8b5d53306f56b71590751b8100d9877002"
   },
   "story:moon-key:m:tail": {
    "file": "assets/adventures/moon-key/voice/m-tail-aca03e43.mp3",
    "text": "A tail is at the back end of an animal.",
-   "sha256": "5e9820bab2cfb9ed09d45618ff2188ceeb5ecae21184b0eeda9170a484d0a923"
+   "sha256": "0ff24b4475eddd859ac139783d42a0f26296a6b218cb941d82b571b697b311b5"
   },
   "story:moon-key:w:some": {
    "file": "assets/adventures/moon-key/voice/w-some-8880b99d.mp3",
    "text": "some",
-   "sha256": "3a39e990e0afe7f759c6ec7df918f0198f27eebddf0f0128cec7bbe1eaf2a374"
+   "sha256": "63df09b1f0b72854f68f883444dc94ef3854eddf608ccd53c7dde62fede75901"
   },
   "story:moon-key:m:some": {
    "file": "assets/adventures/moon-key/voice/m-some-123185e7.mp3",
    "text": "Some means a few, or a little.",
-   "sha256": "8312441131896cdbd229745b79d81f8760f07ee6649b5c2636eea8cad6552527"
+   "sha256": "8b5ee5ab497560bf8b29af4fd1dba95d197bed51d25373f0fc3f8aa7481a4fec"
   },
   "story:moon-key:m:mud": {
    "file": "assets/adventures/moon-key/voice/m-mud-91bf2288.mp3",
    "text": "Mud is wet, soft ground. It is brown and very messy.",
-   "sha256": "b0ca7b4713da749c6ef8aa00617c49ea334399c0fddbddae0d38f607930e98e6"
+   "sha256": "80af6a7f7c11269bc4a8479967ace3e451146dc6c9b6c98b23c55f0ba2b3bfbc"
   },
   "story:moon-key:q:mk-fog-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-fog-m1-025d950f.mp3",
    "text": "What does Pip do with the rope?",
-   "sha256": "7205248666223eb9515645a6b665605cffbfda29aa0c3bf8128d4f261cf05c04"
+   "sha256": "9594b867ef800a8e5b74c211e3e8cff51a0c122882b3eb3faedf6ff77cf265cd"
   },
   "story:moon-key:q:mk-fog-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-fog-m2-b3a10da0.mp3",
    "text": "What does the fox put on the hole?",
-   "sha256": "b6acb8191e0ddfe9222fe757a3718fd1e18e6401d5a111a78a59c78656b28e31"
+   "sha256": "1e807e60ddc1d823c039954a656863673715c6240bd7264f82a22fc116f75939"
   },
   "story:moon-key:w:best": {
    "file": "assets/adventures/moon-key/voice/w-best-61784295.mp3",
    "text": "best",
-   "sha256": "cb50451536701ac23eee0f2151210a72cd757f6cd7506c9bc0512cc7af7f261e"
+   "sha256": "ec178d926748b8ce3e725723d8fd06f3a56e938cc27925525e3d3f18bf7eb4d0"
   },
   "story:moon-key:m:best": {
    "file": "assets/adventures/moon-key/voice/m-best-ea46531d.mp3",
    "text": "Best means better than all the others.",
-   "sha256": "d228270caaaa2f241e685057fa641e58f88332fb30d6fcd2ed9bf692ecf01817"
+   "sha256": "6848a9b3e0e5d1d0d371735d5c2f2b3c4dfa809a0330d9782022b9c31ecde64c"
   },
   "story:moon-key:w:must": {
    "file": "assets/adventures/moon-key/voice/w-must-0f46aba5.mp3",
    "text": "must",
-   "sha256": "028ff3b38331bc27b90ff7201d61cb11318518a1276b6d572efeb8b868b77c36"
+   "sha256": "4a56420f12e8094b353bfcf3215645a3b6a53f5b8941f5ddf1d00427d577d5b9"
   },
   "story:moon-key:m:must": {
    "file": "assets/adventures/moon-key/voice/m-must-b9743f1e.mp3",
    "text": "Must means you have to.",
-   "sha256": "edeffc482131d9acf8fa987a5a369991aac118a5377d6fc54a37d4cadd1f152f"
+   "sha256": "d098aa97bdbfb0a9a08507e7dee405b490a391a51ecca7d469823dff313200c3"
   },
   "story:moon-key:w:had": {
    "file": "assets/adventures/moon-key/voice/w-had-1f444828.mp3",
    "text": "had",
-   "sha256": "adbde1e33f72f7ec608acd2daf3e3b3a10cf0293e6d7ca9748bd2bb5e25e5e25"
+   "sha256": "dce40a7a1f7b3cc62e55ce1aacee57365e84b561894ee5e4eac5e1dd95b79b25"
   },
   "story:moon-key:m:had": {
    "file": "assets/adventures/moon-key/voice/m-had-023974ea.mp3",
    "text": "Had means have, but in the past.",
-   "sha256": "9e7167a6679924d92ae55708561443514204b155c06df763a7b9b1a76f1dcd5a"
+   "sha256": "735b73f54bb75bb1bd0142d372b056078ed7a64ecb98cc6aa4a5938ec961b206"
   },
   "story:moon-key:m:bright": {
    "file": "assets/adventures/moon-key/voice/m-bright-9ad13701.mp3",
    "text": "Bright means full of light. The sun is bright.",
-   "sha256": "fb25e2cb9b3da2085a435431bbd3ff92b4cab57c94b5354e821dc129f7cacec0"
+   "sha256": "b54e0b75fe79f60a0787977e9c0107aabb50ea7b96fe99ee463a793befe53c2a"
   },
   "story:moon-key:w:loves": {
    "file": "assets/adventures/moon-key/voice/w-loves-aa2e5f16.mp3",
    "text": "loves",
-   "sha256": "c119fbf38d01f6afd846902c6d638d2049a8f4ea419d1a6dd01b016ca0bbc4e3"
+   "sha256": "67700da1d7e96fe2468dec62a52c404948079f86af46d56c0f36728e69b283a5"
   },
   "story:moon-key:m:loves": {
    "file": "assets/adventures/moon-key/voice/m-loves-991799ce.mp3",
    "text": "Loves means love. The bird loves gold.",
-   "sha256": "26d215ee111d88bc302151191c985330585b177452918683ad26098150a4a1c1"
+   "sha256": "484fd3a306d19130350f4d5bcdf029987f43e44b55b2235d19eed2bd9ae905bf"
   },
   "story:moon-key:w:coins": {
    "file": "assets/adventures/moon-key/voice/w-coins-dbdb424d.mp3",
    "text": "coins",
-   "sha256": "ca0d1a57ec427c8fac7e054e2085a9833b59b45e20a1d72fc04f58fde0eb37c1"
+   "sha256": "0eca29e65ad7adae19005bb07d99518f8189c3f09675ad1450ab2e4c1dece1e4"
   },
   "story:moon-key:m:coins": {
    "file": "assets/adventures/moon-key/voice/m-coins-c22caa8e.mp3",
    "text": "Coins are round pieces of money.",
-   "sha256": "8b4c3baa99d71ed8ddd990941fd498ccf306bc8b823d14af6ea6b1e79672d927"
+   "sha256": "10a96cf616c43e56ca1c066e5683f65d37b32abeec4f74f095bc0f3c776677b1"
   },
   "story:moon-key:w:keys": {
    "file": "assets/adventures/moon-key/voice/w-keys-c5e37b83.mp3",
    "text": "keys",
-   "sha256": "b07fb3848c99a95ada3fa4bb32eed502a40b34d2d6458ca298cc0e303eee3109"
+   "sha256": "c68148f3217351190aecfb9aa8ec60421f679b79aca90cf5a17e669db65b7d47"
   },
   "story:moon-key:m:keys": {
    "file": "assets/adventures/moon-key/voice/m-keys-d8658a53.mp3",
    "text": "Keys open doors and locks.",
-   "sha256": "a21a74ecad9df9cb855471d4582185bfb61174a911c5fccc89cfc0b1fe151751"
+   "sha256": "e095092887cea92f61652d8909cee6d7d635f6ac14dd1519de93c45b02796140"
   },
   "story:moon-key:w:bells": {
    "file": "assets/adventures/moon-key/voice/w-bells-242929f8.mp3",
    "text": "bells",
-   "sha256": "0f163dc9e71492d6be4fbe83a551f045b481f73454b6e87ac5096fe92cfe0a7e"
+   "sha256": "189f8e30914ca30a302cdb6d8747391359e16aa68fce1eb54f4f3cb8df6a759e"
   },
   "story:moon-key:m:bells": {
    "file": "assets/adventures/moon-key/voice/m-bells-8dfa1afd.mp3",
    "text": "Bells are things that go ding, ding.",
-   "sha256": "f37b2dd36ca707a15619b0c6b4263ca8df6261e55fe104b325206c84e176a15c"
+   "sha256": "aa50a2231171f9ef4bcfd6a645ee553e4a21e1f239c7490c22e9e795cd18412c"
   },
   "story:moon-key:w:its": {
    "file": "assets/adventures/moon-key/voice/w-its-acec4460.mp3",
    "text": "its",
-   "sha256": "59a4bddae4172483237a3cc8c55959fd8e12a9eee4ff3bf08ac6592464597012"
+   "sha256": "0e5623b929432bb8e7d5258ecd968c6efe392e80a408551d2a0378334e1d2351"
   },
   "story:moon-key:m:its": {
    "file": "assets/adventures/moon-key/voice/m-its-ebed3e02.mp3",
    "text": "Its means it has it. The fox has a red tail: its tail is red.",
-   "sha256": "0619ac0453c31233566af20a9240e766b1fc5c41a79b4f1c405366ab4550cb11"
+   "sha256": "2b0dd9c23f4c24196e3b7612ac72c1aa8d50a42538b2b961b1dd09b32b1c6226"
   },
   "story:moon-key:m:nest": {
    "file": "assets/adventures/moon-key/voice/m-nest-abfd3cf3.mp3",
    "text": "A nest is a bird’s home. Birds make nests with sticks.",
-   "sha256": "50475a5dcddf8cf6855838c5a6e926682a68d38b6eb30b4c5594877adef66bbc"
+   "sha256": "ed30dc91e9db49157cdaf47d614ab4c9841ea24cca4b2fa56c30538a4ccee848"
   },
   "story:moon-key:w:ghost": {
    "file": "assets/adventures/moon-key/voice/w-ghost-cfe5d85d.mp3",
    "text": "ghost",
-   "sha256": "505dabe9e8fb9d86c12bd91c5680dcfda440edf6d82f76b251ed32064d2c831c"
+   "sha256": "3650f4d2668a08a28b9a2734000b3ba0ab49993a803ed0221c3707e8205115a0"
   },
   "story:moon-key:m:ghost": {
    "file": "assets/adventures/moon-key/voice/m-ghost-32d494b0.mp3",
    "text": "A ghost is in old stories. It is white, and you can see through it.",
-   "sha256": "a0030b8266bd728d4c2c15b2783e261fd3f15ffcb10c12633d27b5a965630cbc"
+   "sha256": "86385286be672748bc42c7615f0ad08dc6495ca4183471d3d9572f1e17ac7822"
   },
   "story:moon-key:w:ghosts": {
    "file": "assets/adventures/moon-key/voice/w-ghosts-9f8039d3.mp3",
    "text": "ghosts",
-   "sha256": "29b477b24807fc1fad0155702be272f9991507cc8f15fad23a9604e3629703bb"
+   "sha256": "74e03c1f8f019a237b677cbcd9a2df66b768425d95c5cc35fc0795d3e8965bcf"
   },
   "story:moon-key:m:ghosts": {
    "file": "assets/adventures/moon-key/voice/m-ghosts-4c40f04a.mp3",
    "text": "Ghosts are in old stories. They are white, and you can see through them.",
-   "sha256": "9a6a08aa72bff53487765bee9c585150fd8d0cf1e76141ff2c8dc21e9a2b6f6a"
+   "sha256": "6037252798f3e4e8b2860c2be9f415452c9bff796dc3f9c2709a0278db618d85"
   },
   "story:moon-key:w:likes": {
    "file": "assets/adventures/moon-key/voice/w-likes-1e0c1560.mp3",
    "text": "likes",
-   "sha256": "80692dace2f11843e5849b874d490eebf53707512a9ff772b4874246c0581169"
+   "sha256": "985eaa32dbc493ae3449ac4f4891010354c323ba66776b0075527085c487955c"
   },
   "story:moon-key:m:likes": {
    "file": "assets/adventures/moon-key/voice/m-likes-864d880d.mp3",
    "text": "Likes means like. She likes cake.",
-   "sha256": "704f09debac5aafc804ff9bd09d911099f9d1198fb9196eb0d379ebf0f8b1df3"
+   "sha256": "a259fa99bd266aa06e24b8acefc7ea6668cab9045cae9256eb351f0a07af7564"
   },
   "story:moon-key:m:smile": {
    "file": "assets/adventures/moon-key/voice/m-smile-7e3ef463.mp3",
    "text": "A smile is the happy face you make when you are glad.",
-   "sha256": "ce7c7d7b753ee012ac62188cc2746468f27b4e859f76716343c46ef36d3a0d1b"
+   "sha256": "3bb427099218184838ec64cb1bddc88d62b736bd323f1352d7c54fc1f7a037f3"
   },
   "story:moon-key:w:man": {
    "file": "assets/adventures/moon-key/voice/w-man-43b661dd.mp3",
    "text": "man",
-   "sha256": "92b182dffc5729888e25581a13368fe77cd1b92299e9af196e1211d95abe8947"
+   "sha256": "023ab69e0e79567f9eb29943dc53d6aa5c013fc3be5aeaa336176df55efc0eef"
   },
   "story:moon-key:m:man": {
    "file": "assets/adventures/moon-key/voice/m-man-72d2a46a.mp3",
    "text": "A man is a grown-up boy.",
-   "sha256": "2f3bb909865eb3e78e6ca4595f8da74cf68efe570064b4d7941f1dae1bff641a"
+   "sha256": "18817d15e34c1353e0c575c03287dac5ed648ecfd12c4eddeabaaf8cc1896fca"
   },
   "story:moon-key:w:called": {
    "file": "assets/adventures/moon-key/voice/w-called-921f0f65.mp3",
    "text": "called",
-   "sha256": "d307c4dc529473f5503f14bf78cbabb3fa3082c3a645dfa3caa160080ac2032b"
+   "sha256": "744634537f91dcb6ecee50a3935f5b06b3745dc471534f6aa13dadd0359846b0"
   },
   "story:moon-key:m:called": {
    "file": "assets/adventures/moon-key/voice/m-called-4ecc1f32.mp3",
    "text": "Called means call, but in the past. He shouted a name.",
-   "sha256": "3c3f31bdf88863bfafbcfa803238d51d0d35d3e6ecb8c9abd1c47f1de10720e6"
+   "sha256": "e0f1219461b4d54dd5fe194dbae208f77e6cb510adf0a28b085b5ffcb201e228"
   },
   "story:moon-key:w:sam": {
    "file": "assets/adventures/moon-key/voice/w-sam-a5a1fd7b.mp3",
    "text": "Sam",
-   "sha256": "3a88b3e159d91266abf1218a3336c2da2e4d62ebd5ba8a1d6a849486b3b6340c"
+   "sha256": "5d72ff35b4d526a92211bc54585fae98e02a0888b811e7621fea27b0b36a6c19"
   },
   "story:moon-key:m:sam": {
    "file": "assets/adventures/moon-key/voice/m-sam-ddd3834a.mp3",
    "text": "Sam is the old man with the ship. He is kind.",
-   "sha256": "27b8db1e19ad948f5ae4ff0ed45ee90e37b171be2af47181a05686421904fd4f"
+   "sha256": "9081b62f4579a1ca0144e8d5519a2580de9eb8d5cf1eba1d9a1b77a45b7482f1"
   },
   "story:moon-key:w:tell": {
    "file": "assets/adventures/moon-key/voice/w-tell-4ed103d1.mp3",
    "text": "tell",
-   "sha256": "99ff772cb8b9cdc61128483457fcfd04f9e3166020b3cb78859410433ef85788"
+   "sha256": "67c3d5ba383c90483f63e805d5f54e5798980f8a69edcc81ea703c5722a15373"
   },
   "story:moon-key:m:tell": {
    "file": "assets/adventures/moon-key/voice/m-tell-cd34add0.mp3",
    "text": "To tell is to say something to someone.",
-   "sha256": "19909243eeda2293e5f7367f704616982bf33ff0ea363127f1d7f65cd46535f3"
+   "sha256": "db98ee471b18ca78e6fff6fdd6024894096d3d484914e48031c4879ed1c31c51"
   },
   "story:moon-key:w:him": {
    "file": "assets/adventures/moon-key/voice/w-him-e3800b87.mp3",
    "text": "him",
-   "sha256": "1e166217b645f4cdce0434742ec7ddf3e91f377e88f8d2751c004cb1ffebc72f"
+   "sha256": "6c22843f667867b19fe34f426103ff530f4ae23679c0876b227be603a8ce2c4a"
   },
   "story:moon-key:w:after": {
    "file": "assets/adventures/moon-key/voice/w-after-acb27e29.mp3",
    "text": "after",
-   "sha256": "fea17a2ba907b5ad814370f00e02622827e59214960ca9222af6aaac8df9d9df"
+   "sha256": "cadca28c12353c12f599336d2ff8463e41abe94a58efeb9283fe400ed5dc7a99"
   },
   "story:moon-key:m:after": {
    "file": "assets/adventures/moon-key/voice/m-after-16306d23.mp3",
    "text": "After means later. First this, and after that, the next thing.",
-   "sha256": "1b4819d8c45d3a1562fb1c33028686aae8555096e1d380ec5ff00c1dcc511e2e"
+   "sha256": "899632e7939e7960b74768739e4d7e3d7d49d61ec43f5475c57fd107121a91dc"
   },
   "story:moon-key:q:mk-fog-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-fog-q1-083159c7.mp3",
    "text": "What did the black bird have with it?",
-   "sha256": "9fc819db39e9755aebb3e04f6f2e0cfe1b7b1dca16d3c59f2fbbeef6279a4bef"
+   "sha256": "e8a469b73bb0871772ebd884d995ff98fbe0fd83da96decf17ddbfb845254743"
   },
   "story:moon-key:q:mk-fog-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-fog-q2-a64f7573.mp3",
    "text": "Where is the black bird’s nest?",
-   "sha256": "96a42ba49829cad1187c988ddb183a9f947079f16fab96b811188f13182cff9f"
+   "sha256": "c9745fa48d611c645675d322f2cfcfbe6830a9f054327435e86990f6028c9011"
   },
   "story:moon-key:q:mk-fog-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-fog-q3-2fecdd61.mp3",
    "text": "Who must they find in the town?",
-   "sha256": "089a98bfe0ba10f237a442685e0b4b3ec79f1d11aacdc7fab18de661e0f08b6a"
+   "sha256": "c706f73e82cc785a1099f55f0457fa86b50cb6e53a17768aa72b960895aa17af"
   },
   "story:moon-key:w:end": {
    "file": "assets/adventures/moon-key/voice/w-end-47f6406b.mp3",
    "text": "end",
-   "sha256": "2c382491035e9399e75756d5776ca206f39413d467a30cc296d9947c89fdd9d0"
+   "sha256": "1f1adc87b1289827b8d13c00b2e0fe61eb0c97ccf888f7717a2babf068032a33"
   },
   "story:moon-key:w:hair": {
    "file": "assets/adventures/moon-key/voice/w-hair-50f1763d.mp3",
    "text": "hair",
-   "sha256": "84a9aa67980d291b1bc87b51bc98c82e25c7117510cb3083017b63bb9e072286"
+   "sha256": "15b6b5fc0fd076d56d6ed63de28cf6b1b9c905aa873e34b9f3052d032ab61590"
   },
   "story:moon-key:w:sad": {
    "file": "assets/adventures/moon-key/voice/w-sad-824d6df3.mp3",
    "text": "sad",
-   "sha256": "c6a7ef245134354f4a30e0e07bce39815d6146a960631a66e43f27aa14115f76"
+   "sha256": "3cf12438b2d526b4339d37b27307b9d817d3ef46a7481a3a71a3ba1bf3ebfdf3"
   },
   "story:moon-key:w:stand": {
    "file": "assets/adventures/moon-key/voice/w-stand-ad7adb7c.mp3",
    "text": "stand",
-   "sha256": "b973e0b9a2fde2fad809b74262a08b82b6e341ba36e0c4dd1b7d459bcb81c146"
+   "sha256": "45987278bf2cd09205fe6fcd930aec0427bc4d1522e7598784f1f6c87040995e"
   },
   "story:moon-key:w:move": {
    "file": "assets/adventures/moon-key/voice/w-move-b82617fe.mp3",
    "text": "move",
-   "sha256": "e5ad0b22d0fcab4443ffb32d38e0902d2eaef4a8b4a4c93337d552fa91db3cb9"
+   "sha256": "5f3ae99f4aa0206ce8c32662088504237a7a3382491d4811c51a15659fd3a7b1"
   },
   "story:moon-key:w:grey": {
    "file": "assets/adventures/moon-key/voice/w-grey-8355de5c.mp3",
    "text": "grey",
-   "sha256": "875785869bb257a3ca73463b61e18a0d3e0be1a440e373255cecd0d75fd5ce23"
+   "sha256": "e841b85ec7d4d8d669a88644466c7c3c5511caae9975c99bb914bf5f97cb095f"
   },
   "story:moon-key:w:girl": {
    "file": "assets/adventures/moon-key/voice/w-girl-adefab79.mp3",
    "text": "girl",
-   "sha256": "1c069d40c5cf3bc3f187155b5011c1c29b6586e55cffa44b130b14205ca57d68"
+   "sha256": "d3c6b2eecd1c82d0d753dd7b267178a4960c9ef3beae0c9b646120a455318e55"
   },
   "story:moon-key:w:people": {
    "file": "assets/adventures/moon-key/voice/w-people-36c85161.mp3",
    "text": "people",
-   "sha256": "494999344f1114a0b77c517f03c5aca2a23c03fa517075a4489e375b972136e4"
+   "sha256": "6a220596c88a3022cce620800651e9fe51fdbc589eb849fe8fcf58d0f95ad007"
   },
   "story:moon-key:w:many": {
    "file": "assets/adventures/moon-key/voice/w-many-78e42b2c.mp3",
    "text": "many",
-   "sha256": "4761484105b9be101d6d95b8f4043878efbe07e16b7b2ee75bc5078277a817d6"
+   "sha256": "3e00ef81f1c5dc5e779687516673c9c451105992f90a8c70ad746d786473933d"
   },
   "story:moon-key:m:many": {
    "file": "assets/adventures/moon-key/voice/m-many-11e74044.mp3",
    "text": "Many means a lot of.",
-   "sha256": "1966729b0a9ee5eca3fed3e696cf56c527bfdf51aa2a025a899384778d465ce6"
+   "sha256": "32fd01983e8cefb553f7b20590ce4a9a581336b8d7b817e2d35890580e3a561e"
   },
   "story:moon-key:w:houses": {
    "file": "assets/adventures/moon-key/voice/w-houses-2f006778.mp3",
    "text": "houses",
-   "sha256": "066cfdcb3f667483c5c64e86fd2b9374a4d8b7900c64b56c90869edc02625b53"
+   "sha256": "f9071b883e3759d3b9a3366adbfb90a30aed7ead033c4727da48fbda6c12b9be"
   },
   "story:moon-key:m:houses": {
    "file": "assets/adventures/moon-key/voice/m-houses-a79b1f61.mp3",
    "text": "Houses are buildings where people live.",
-   "sha256": "9759a60f2d08e2a54a44d87c6669555eb447444ba8f20b19166f68f8a8eb5ab0"
+   "sha256": "8add68e56d1408722c6022305775da814cedff7f49ef83459345f5aa755771a0"
   },
   "story:moon-key:w:boats": {
    "file": "assets/adventures/moon-key/voice/w-boats-7460ffb2.mp3",
    "text": "boats",
-   "sha256": "c602d83e1bc94538c793dea825f4c40be8a3681b2929c77a33eadf7fffac2204"
+   "sha256": "63f08560694ff6a7ac5983d4fcc5a1620ca84163cfe53fed4274aa33cb2feb61"
   },
   "story:moon-key:m:boats": {
    "file": "assets/adventures/moon-key/voice/m-boats-d36cc740.mp3",
    "text": "Boats take you over water.",
-   "sha256": "e425fb231f854b39ca8d2c35914cb6b6d5ee82a9d3690840b27b91df2b9e8817"
+   "sha256": "3e797f7859d6e055265532680650d00fecb1b70aef9807ea0d6036815a567637"
   },
   "story:moon-key:m:end": {
    "file": "assets/adventures/moon-key/voice/m-end-b29b2e3b.mp3",
    "text": "The end is the last part of something.",
-   "sha256": "cb6c6ef77b4881911e1b09dcafc84e2fd2a7c4abe23fbf06e7736075015fc543"
+   "sha256": "c4de2481ea23c435b7c0fe1e1459ce03193abe29412202eaa3c5a420d2b702db"
   },
   "story:moon-key:m:hair": {
    "file": "assets/adventures/moon-key/voice/m-hair-6bf0e533.mp3",
    "text": "Hair grows on your head.",
-   "sha256": "1eb31e246ce1d2354e4c9fffbe55232690d1ccf3c17faba17c69598e65fa49b4"
+   "sha256": "8c7379d1f36cc22db5dbc450d65e34c462f84ff9a4445e0c9442810044b06dbc"
   },
   "story:moon-key:m:sad": {
    "file": "assets/adventures/moon-key/voice/m-sad-20dee44a.mp3",
    "text": "Sad means not happy. You feel like you want to cry.",
-   "sha256": "d5ac98e5aadb0046920da5c01a0dc74bef7a9f319a34d7ca1769d3b84b64dd05"
+   "sha256": "42a8acbfe862ca86e86ce2f765ba1fe62eb717d2aebe49c2e365f2d3ddca1e5e"
   },
   "story:moon-key:w:waves": {
    "file": "assets/adventures/moon-key/voice/w-waves-f4787adf.mp3",
    "text": "waves",
-   "sha256": "db0c612c5c881f4ab4294ea6062a9af6dcf5b17e970ff50f05fa900cee7705e6"
+   "sha256": "46ac460781adce8cb75645c0c5ec4045b570dcfeadf96ec627a7bf82d0ee5677"
   },
   "story:moon-key:m:waves": {
    "file": "assets/adventures/moon-key/voice/m-waves-ee893286.mp3",
    "text": "Waves are water that goes up and down on the ocean.",
-   "sha256": "c87d91ad7ad9489a8c14ff6e2fb8f96bc332dd895fb26632b87a2fe49d5899b2"
+   "sha256": "b763f372359c4f5ac5481890e028f3ac695ab2fa6a5c84722861fef5bb59aea7"
   },
   "story:moon-key:w:so": {
    "file": "assets/adventures/moon-key/voice/w-so-ab6d954a.mp3",
    "text": "so",
-   "sha256": "da60e24befaf8e5bcd93051adb9b400fa28441da131eb9c0c3949f0da34dc3b0"
+   "sha256": "36aacf64581650cce4018c1abba6fe03fae53bbf8d5676ea27e815d83cbd6617"
   },
   "story:moon-key:w:stands": {
    "file": "assets/adventures/moon-key/voice/w-stands-c7cbc10b.mp3",
    "text": "stands",
-   "sha256": "c0c971ed8dc7a82218650565f2cb566a5693092ee05dce19dc588eb1aa4b96e5"
+   "sha256": "c4e2a0e9e4bf2bc1ae84df37585be0b17fac06913824d54b271522e1e71562dd"
   },
   "story:moon-key:m:stands": {
    "file": "assets/adventures/moon-key/voice/m-stands-10a7e116.mp3",
    "text": "Stands means stand. He gets up on his feet.",
-   "sha256": "da2829f11943b94e30c8fc11c8159ca56dab2a0d68e6c6a86734cb8b801d3af9"
+   "sha256": "2bf31e82517162eacfcf1ff61d5c0159eb59063a95b6c1f1615916bc3d62cd5e"
   },
   "story:moon-key:w:first": {
    "file": "assets/adventures/moon-key/voice/w-first-688f53ec.mp3",
    "text": "first",
-   "sha256": "3e7ab30d79469a753873740e43ef6e47f2a1b9e3200efef60d835a848d73b368"
+   "sha256": "e31fe11d1d913b18b45c223913d9616831a94548423f87d891c75f9b4b6a4f6f"
   },
   "story:moon-key:m:first": {
    "file": "assets/adventures/moon-key/voice/m-first-ab7f845e.mp3",
    "text": "First means before all the others. Number one.",
-   "sha256": "b5039c1a22944414c4991ca7fa6a980206512cd46185d184aac4519327791a90"
+   "sha256": "a4ddc45289d8ecd73e73f97d744a9765ba525ee947f5ba6b8b9c2f17805ba974"
   },
   "story:moon-key:w:fish": {
    "file": "assets/adventures/moon-key/voice/w-fish-d10bedbd.mp3",
    "text": "fish",
-   "sha256": "eb27ef26e3f5488b0ab04229dff2a3a71df4a233cfb26356aafebb647fe9d88f"
+   "sha256": "ac09565482f5184b9283fafdd01f5aafec235f11d58282da2b1460e63e1c6ea3"
   },
   "story:moon-key:m:fish": {
    "file": "assets/adventures/moon-key/voice/m-fish-49c8f16a.mp3",
    "text": "A fish lives in water and swims.",
-   "sha256": "f7b2edb1508d136ef62274553949619da37f56eb4b675fd49dc8e4dd6cc1db7e"
+   "sha256": "25d43e191796abb926af4252bf9c6eb35b704a420669ff11f54006af1048e79d"
   },
   "story:moon-key:q:mk-town-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-town-m1-efac476e.mp3",
    "text": "Why does no one go to the island?",
-   "sha256": "d461278bf9533743dd193169d8e1d9b1467f0ad7a262729323f078a3863178d6"
+   "sha256": "5c417fb580d1f42e1a521fbf6a97e142f046dcb622896367473c8edaa13fadd5"
   },
   "story:moon-key:q:mk-town-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-town-m2-a429c7e3.mp3",
    "text": "Who is Pip’s big cake for?",
-   "sha256": "99dab2771924a4b6dcefa48e2aa53bd22e47363a4f22ef70f108f3ae57eb3e10"
+   "sha256": "48b6948a40ae7b148eac9a80b7d520af9cc70cd187648ed289df211d7da35e8f"
   },
   "story:moon-key:w:put": {
    "file": "assets/adventures/moon-key/voice/w-put-d5c7bee9.mp3",
    "text": "put",
-   "sha256": "e00bba2e7660e71eacc793ba778636584d2ea484887b4f079d48743a6965dbac"
+   "sha256": "9ef001b84cdb4673c402933b316ed5ae17d8c5feffd6b2f81c96ebbc43e10211"
   },
   "story:moon-key:m:put": {
    "file": "assets/adventures/moon-key/voice/m-put-df8255a6.mp3",
    "text": "To put is to move something to a place.",
-   "sha256": "d377de0f800b0f9e2fecda2df4dcb349f8525f5de42129e6231bba4fc63621aa"
+   "sha256": "b01399749c1ef5946c60928556cf63cf30ca913339a24aa0304773ef2b35070c"
   },
   "story:moon-key:w:starts": {
    "file": "assets/adventures/moon-key/voice/w-starts-2a4dae5f.mp3",
    "text": "starts",
-   "sha256": "52b9d5e837707ac18bb55cf8cbc395612d0c71560ec30f0c2b51ee5e23cb6486"
+   "sha256": "28faf1cbc54b158c7294724d16e6ad642ce421d0657496cb579d7cd3f45410c8"
   },
   "story:moon-key:m:starts": {
    "file": "assets/adventures/moon-key/voice/m-starts-1c1aac50.mp3",
    "text": "Starts means start. It begins.",
-   "sha256": "5086816d349fb7dc6d4c7fa13d63878122b88891e2de1a2741b096edd30430d0"
+   "sha256": "120723280fdcb42b5a2d3fac065108e42a89ee7a61cd7c66a081cfdbcaad4972"
   },
   "story:moon-key:m:move": {
    "file": "assets/adventures/moon-key/voice/m-move-6e9c9470.mp3",
    "text": "To move is to go from one place to another.",
-   "sha256": "a9672361345b270ff1e962d53f0157efa1e8734dcc388451b0db14024c6ecfe4"
+   "sha256": "d70736f3143e28d1fb2ffa9310178c0b9383e6f044a87091002ffef56a5024fa"
   },
   "story:moon-key:w:wind": {
    "file": "assets/adventures/moon-key/voice/w-wind-35493ff1.mp3",
    "text": "wind",
-   "sha256": "e04a6dcc2f26af8512bbf3ff83788992fd3e56342f9c2a361b0426799d966888"
+   "sha256": "950996376090071013b8b162ebcaacc781c1bf229f5d82f64cd75539cf28522e"
   },
   "story:moon-key:m:wind": {
    "file": "assets/adventures/moon-key/voice/m-wind-71e704eb.mp3",
    "text": "Wind is air that moves. You can feel it blow.",
-   "sha256": "788eee36ecfe44c1e99c0fd42cd6efaa224912413ee0868c8395c072a12dbb4a"
+   "sha256": "c5a50e3c7aab5510f2ac2810c6f73e12312127e02603fe7acffb7d3e24a9ad9d"
   },
   "story:moon-key:w:helps": {
    "file": "assets/adventures/moon-key/voice/w-helps-85c11612.mp3",
    "text": "helps",
-   "sha256": "519296f09818ae55e707c48e8cd63bc10a2d328392acbcfc5067287b41aa53c7"
+   "sha256": "07fe4400b282e3ff5775a980863e1653d7165c239e805db006eba7167137a22f"
   },
   "story:moon-key:m:helps": {
    "file": "assets/adventures/moon-key/voice/m-helps-410caf1b.mp3",
    "text": "Helps means help. Artus helps Bell.",
-   "sha256": "27526a6ac97a7db9844813f59fe344a4aa8e05830f98a5fc2a7938b533f03a36"
+   "sha256": "2fdbdb5cc627a1d1c291c33130fc7782e91bc82f5862637981e24febc9a66e8a"
   },
   "story:moon-key:w:ropes": {
    "file": "assets/adventures/moon-key/voice/w-ropes-518e6c86.mp3",
    "text": "ropes",
-   "sha256": "50fb545f706ccd92fc05baace672ad1d3f16d13db96b19834b35bcc55824121a"
+   "sha256": "0ac04e47db9c34bd32321a251d9d7e570662f5d9248dbed26fca5a5d38a19eee"
   },
   "story:moon-key:m:ropes": {
    "file": "assets/adventures/moon-key/voice/m-ropes-9d84b388.mp3",
    "text": "Ropes are long, strong strings. You can pull with them.",
-   "sha256": "aa979ff69c7095b0325a6845cd5b9670e9e2f489ee3d0b71f96117813e1e486a"
+   "sha256": "b719700e5844768eeb8fe4dca83ecf43b4f4bf15fecee6d7812faf53742a5bb3"
   },
   "story:moon-key:w:well": {
    "file": "assets/adventures/moon-key/voice/w-well-f2828a2f.mp3",
    "text": "well",
-   "sha256": "50cde1d705554c459823a7d5f5b58a002be79fe213015dab0ae9bbd74ae08d3f"
+   "sha256": "ed7fdc169e0cad33d696242e0e3ab76cc532f0b9553f043c739df34dfb406c24"
   },
   "story:moon-key:m:well": {
    "file": "assets/adventures/moon-key/voice/m-well-e5381ed2.mp3",
    "text": "Well means in a good way. You work well.",
-   "sha256": "90633f7217c30bac48ecd2eca9318489d988cc2fb4e06b373c2800cfafb340c8"
+   "sha256": "0a948206b4187f806c71e1eb8484eb91f6c686de05355a4e40ef71ef4d0e10ee"
   },
   "story:moon-key:w:day": {
    "file": "assets/adventures/moon-key/voice/w-day-7027c803.mp3",
    "text": "day",
-   "sha256": "f9801ab21b49b526147079cdf8f4314f58dd4204532b78f09fff200cbf1d717b"
+   "sha256": "b15ec188f8322315f61cccbff80ec3ee01bcf12054546d980cbc5521e1d1eaa0"
   },
   "story:moon-key:m:day": {
    "file": "assets/adventures/moon-key/voice/m-day-04f5f8a6.mp3",
    "text": "The time when the sun is up.",
-   "sha256": "1ef75711eaaa6f8d621623d791653390f8d9ec06a37a878843eb8654ab2a88f7"
+   "sha256": "ce2db915b0f3c1fcacbc44a074594dbb8059f1dc47d04ef8cfc44394f309b35b"
   },
   "story:moon-key:w:would": {
    "file": "assets/adventures/moon-key/voice/w-would-0a8c8bb3.mp3",
    "text": "would",
-   "sha256": "aa5d6316cafa28233468f9042fd91806d5b2b931e06d2b17b27a74c31a4f9a57"
+   "sha256": "21f9d649853d0aff3ce4eaccf1f8b74ad11aac6e5d15969d70685a841c5ef2a7"
   },
   "story:moon-key:m:would": {
    "file": "assets/adventures/moon-key/voice/m-would-1b064cc7.mp3",
    "text": "I would like means I want, said in a kind way.",
-   "sha256": "c788050cc9de5e8f8a0d8eb03c810fe0a470667d21073d428d55021034b2fd04"
+   "sha256": "cdaa8e3540eacf977da62081c47f2514cd3b1e0f8f46b25cbca64675903b9fe9"
   },
   "story:moon-key:m:grey": {
    "file": "assets/adventures/moon-key/voice/m-grey-f02a7789.mp3",
    "text": "Grey is the colour of rain clouds.",
-   "sha256": "02ac0c14263323367a97e72927cac2118d0e944f65426e1d4f5c0b963449161b"
+   "sha256": "21040d8700070e3e40bd2430ce04c85b9244258a23eea46c459de214218324ed"
   },
   "story:moon-key:w:shark": {
    "file": "assets/adventures/moon-key/voice/w-shark-0916a31d.mp3",
    "text": "shark",
-   "sha256": "82f479b004e86896ec20a54e3d5ac5adb6b712e2568de65a78bc2aab46652c1f"
+   "sha256": "d4d31bc99402654fecbc4016dc7e1700379a5f5136c4d76eab8a562a2ed22d52"
   },
   "story:moon-key:m:shark": {
    "file": "assets/adventures/moon-key/voice/m-shark-792a9e2d.mp3",
    "text": "A shark is a big fish with lots of teeth.",
-   "sha256": "6c4a89bb44f8b82dfa5fc357beb58fef0dd530d85113c9453482a532bcd254ee"
+   "sha256": "ecf6de09d6e49944f276205809600ab545455b56b18421532306c72c6589aff2"
   },
   "story:moon-key:w:eat": {
    "file": "assets/adventures/moon-key/voice/w-eat-7234c02e.mp3",
    "text": "eat",
-   "sha256": "512a1bc9d399cd5a3042804e02ab222cced6a8c01b05b7ba7461a5864cfd8e44"
+   "sha256": "0be5f8f9999aa05ec0b3884eba3cf1c2c25eb0117881c21cbb8fe38f50233229"
   },
   "story:moon-key:m:eat": {
    "file": "assets/adventures/moon-key/voice/m-eat-f4669d68.mp3",
    "text": "To eat is to put food in your mouth.",
-   "sha256": "b1d2f2cb04b79ce3b1ac5e1fdad5211850365bee0a39548eadf678276a8406a2"
+   "sha256": "33f9e08acb537af509a51a5deadff0f742daad86c2ebb81128b6bcb2f7e25cf1"
   },
   "story:moon-key:w:friend": {
    "file": "assets/adventures/moon-key/voice/w-friend-42d2d446.mp3",
    "text": "friend",
-   "sha256": "8c9214ca47a2d0ff50a8eb506d7b3f4fcfce2ab845ad6dbce7cd82d414c3ebff"
+   "sha256": "2fb5b4ab5be529b948733fce630cc0b6a4f4db58c339537658cdab9612372838"
   },
   "story:moon-key:m:friend": {
    "file": "assets/adventures/moon-key/voice/m-friend-56e0fea7.mp3",
    "text": "A friend is someone you like, and who likes you.",
-   "sha256": "f4b8fef62cbd74554668d4150d257c24f11a88796839b7d4086b0b01c6aca12d"
+   "sha256": "86ea31fc2e9877c881b13cb2d553f055b02d1090137120b96fbb114efd685dfc"
   },
   "story:moon-key:w:keeps": {
    "file": "assets/adventures/moon-key/voice/w-keeps-7dce5c57.mp3",
    "text": "keeps",
-   "sha256": "663f9f1fc893a07d1a41a1b281fff5f72f8ea0b2101be6ea4fd5a9794617ba4d"
+   "sha256": "d0b3627a12e2277650d1be3a5827c3d7ab6a93e613301c5a692c69776e79903c"
   },
   "story:moon-key:m:keeps": {
    "file": "assets/adventures/moon-key/voice/m-keeps-b07a1d03.mp3",
    "text": "Keeps means keep. She keeps the ship safe.",
-   "sha256": "a80a58d200ddef13c16a940d92865921cd33d8884d12a0442c903fab1b7a2335"
+   "sha256": "34e8730c5b2b054b0942feda1653bee0f7a0ee5f0bc05f0dfebe44b7ca75d494"
   },
   "story:moon-key:w:king": {
    "file": "assets/adventures/moon-key/voice/w-king-fc77cb56.mp3",
    "text": "king",
-   "sha256": "9876afd7cd532e96b2678aebf8a74eac92c33d7412b823631a1f7a65d25d50ef"
+   "sha256": "a7715b43c70b2b27d987d71ca4b15ac8ca0af3072359bca68d744bba7db41017"
   },
   "story:moon-key:m:king": {
    "file": "assets/adventures/moon-key/voice/m-king-8795a84b.mp3",
    "text": "A king is a man who rules a land. He has a crown.",
-   "sha256": "0a480def4bfa48da0835ba2d009aab20601755c753ba80a09594796fece2d853"
+   "sha256": "a2652302e6c9609caea71bc5d23c6ca780cffa72e2ef2fef8ebae91f9eef428a"
   },
   "story:moon-key:m:girl": {
    "file": "assets/adventures/moon-key/voice/m-girl-2fa69792.mp3",
    "text": "A girl is a child who will be a woman one day.",
-   "sha256": "19e8e7a97a6305585eb871db5746d19756160e78be0d8014a2128331da873a29"
+   "sha256": "447b161d3cacad64aa48a3dab5c211d38d3705b16ffd85eb170d3df3e6a2aa69"
   },
   "story:moon-key:m:people": {
    "file": "assets/adventures/moon-key/voice/m-people-4798a86f.mp3",
    "text": "People means men, women and children.",
-   "sha256": "cc9ee605a4bb8ef113229dc357a667142cb1b29518d19030f3718fb307b84992"
+   "sha256": "ffb2d702bdef0adcd4a38e1ebc212f5d4de029a7189ca09df853c5d3764e6a6b"
   },
   "story:moon-key:w:say": {
    "file": "assets/adventures/moon-key/voice/w-say-63374cfe.mp3",
    "text": "say",
-   "sha256": "452bbab43e3f5d4c7e15778719ab594681d8f7cdb41ca053c94e2180e1dba06c"
+   "sha256": "4b400284113d5ad6fce998a5a636f8d03e64d1146a9e9f158e2915fa4617d9dc"
   },
   "story:moon-key:m:say": {
    "file": "assets/adventures/moon-key/voice/m-say-66251ebd.mp3",
    "text": "To say is to tell something with words.",
-   "sha256": "10d243adcb12d84453d8ce121c8bf271efdcf686ec7428fc332e43a0946a0dd7"
+   "sha256": "56afde935bf29e5309051cf84cf40f1082cbaf81ca177201dcbff77e5cfc4c72"
   },
   "story:moon-key:w:make": {
    "file": "assets/adventures/moon-key/voice/w-make-4422686b.mp3",
    "text": "make",
-   "sha256": "5e88454e99bd7a3e168cd787eaabfce3efa12587b45028cfd62ffbeb9d1492a1"
+   "sha256": "05f6daeeb086690f5b39c2642c1341d40ad4d6803986f174e32887cd7d69a11d"
   },
   "story:moon-key:m:make": {
    "file": "assets/adventures/moon-key/voice/m-make-f0dd960b.mp3",
    "text": "To make is to put things together, so there is a new thing.",
-   "sha256": "f48d4fb11450e48eba149b94fcd67f83fea83e67ee698a590c0f0a3955bbafc4"
+   "sha256": "b02e72ad32c3df4b9e6253426039126ea70723e59eadb296ab1f847f5e0764f6"
   },
   "story:moon-key:w:fires": {
    "file": "assets/adventures/moon-key/voice/w-fires-589bce72.mp3",
    "text": "fires",
-   "sha256": "fddfe906232e468e2f211a1666061a4116de2d9655965dd01717bdf469e0177f"
+   "sha256": "8bb2dfb6727d5cecc6c5f4c6432bf1f8274f4e44168d33ca746eb191ffa11cdb"
   },
   "story:moon-key:m:fires": {
    "file": "assets/adventures/moon-key/voice/m-fires-aafe520b.mp3",
    "text": "Fires are hot, bright flames.",
-   "sha256": "ed0ef02b08e4b4a9fda07c82c3ec8ca8fb8caf4944202c55b4cfde98ab891549"
+   "sha256": "8f238bef831d8989fd9f7084fcfad42fde196e4dc32c77caec364f4e60e609fc"
   },
   "story:moon-key:w:dragons": {
    "file": "assets/adventures/moon-key/voice/w-dragons-1b00302c.mp3",
    "text": "dragons",
-   "sha256": "ad543178bffb3384c10356ea56e6c58e9703155c9410c756a321aa9d4fd5a15e"
+   "sha256": "8c448ff9cf99d7e44b6f0ce0bf0d54bfe49203c2ead5512d45f68f6c4540c753"
   },
   "story:moon-key:m:dragons": {
    "file": "assets/adventures/moon-key/voice/m-dragons-7b121b37.mp3",
    "text": "Dragons are big animals with wings. Some dragons can make fire.",
-   "sha256": "d19435651e7ee5f92404698c46dc81c007486171b8809812545044649bfeca60"
+   "sha256": "f94cd57b4367fcf9f63fa7f85a394a19b7d7332f7161cd71c91d4a0480fbeb94"
   },
   "story:moon-key:q:mk-town-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-town-q1-517ed8a1.mp3",
    "text": "What does Artus do on the ship?",
-   "sha256": "c0f6f30c5aa022b6bbde35bd19c1c5a9e640dd95d2fdea4e5fc40fa6afbf1e82"
+   "sha256": "48ef1bcc221277ce9b56e96d04402d2264f06fe763f2667b481f0195e6be3940"
   },
   "story:moon-key:q:mk-town-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-town-q2-03a4c335.mp3",
    "text": "Why is the shark a good friend?",
-   "sha256": "4fc776ce2061778392f3aa2b49735a7cc8079e3a8e7bda1e788bb8d07345a12e"
+   "sha256": "73a7cfce5c161332ee18b6727926b78595fe1a803685ae75a487bea44ce62e3b"
   },
   "story:moon-key:q:mk-town-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-town-q3-d6bec680.mp3",
    "text": "How do Pip and Jet help Sam at night?",
-   "sha256": "f5c4b6e47345b3b5e1590003f47dfd44a65646535abe222e0c331ca6db7ea6d1"
+   "sha256": "53eb12209cceae2ec917b1998f2849b57fc2b343174a9dc1cc3765eca2c4757c"
   },
   "story:moon-key:w:scared": {
    "file": "assets/adventures/moon-key/voice/w-scared-c2555e28.mp3",
    "text": "scared",
-   "sha256": "0b12a1a5e54831a03c335ed1161f15a8be581e7427eceb2e126b8ee7f5fb0a07"
+   "sha256": "88bd05da66e56645be5a9e9826b2d2c5af279ce3e7c50aeec3e06165911e5a5f"
   },
   "story:moon-key:w:shout": {
    "file": "assets/adventures/moon-key/voice/w-shout-39c8c8a3.mp3",
    "text": "shout",
-   "sha256": "02d03927d4a18c027a43d29d206284dfdc1c6f5d570971be7e2f5e649fb4209e"
+   "sha256": "c1157fe8228c95c31dfcc119d7498820501cac5dc0f957e1b07c236ece33f782"
   },
   "story:moon-key:w:break": {
    "file": "assets/adventures/moon-key/voice/w-break-3c7dc421.mp3",
    "text": "break",
-   "sha256": "be89357257405561ac9e8cf929112b3ce48f44403c762a15eb0a2750bab41a6a"
+   "sha256": "ddbd48e3a1acd5adb9775732db83614b0590a214150112ceecc25a625d6dcc39"
   },
   "story:moon-key:w:fall": {
    "file": "assets/adventures/moon-key/voice/w-fall-c3069f24.mp3",
    "text": "fall",
-   "sha256": "abe309c3480fc943698de46e79efb5c8d81d26351b91afc3ce532c2abd7bcf8a"
+   "sha256": "bea2a49105eb1790fa461dfde638bee2e508ffa4d9d8ed11d0b883205db9c66d"
   },
   "story:moon-key:w:swim": {
    "file": "assets/adventures/moon-key/voice/w-swim-62b09606.mp3",
    "text": "swim",
-   "sha256": "ffa7b9922f40c64d038a0700d62d80b7b915a1dcb51fa883bb6ddf12552ea7b2"
+   "sha256": "bf2147f65885cdcff4f95db22c75931352e1ee796aafe2c08c964d037f96c6b2"
   },
   "story:moon-key:w:everywhere": {
    "file": "assets/adventures/moon-key/voice/w-everywhere-7a7e074b.mp3",
    "text": "everywhere",
-   "sha256": "2f098e1d3a2ba44e0fd7d9507424b0a02b0b0104bf55a9482c7c3a0e3cb55b2c"
+   "sha256": "f9cbebf5132a64b6b4250bf3deba12611c435a02536ab9c86479b3f206777ccd"
   },
   "story:moon-key:w:tall": {
    "file": "assets/adventures/moon-key/voice/w-tall-ef3d21e4.mp3",
    "text": "tall",
-   "sha256": "f0651764ef5e337a7f26aaacddda6ead67503305fda2b3c57efbf97eeb690f90"
+   "sha256": "9359b188c0377582d924677987ad28b89b1232fee0ec2a9a46c9b26785ed072e"
   },
   "story:moon-key:w:top": {
    "file": "assets/adventures/moon-key/voice/w-top-de1156ca.mp3",
    "text": "top",
-   "sha256": "8bba5e44b0a5b509cc378ea3c3e99543b001bd8611fba566dfb9600bb62a0645"
+   "sha256": "667eb43dd6264dc6e0991ee9dc48dcec306a4cfd6ed1363bf6b4dde12f36cfa9"
   },
   "story:moon-key:w:hold": {
    "file": "assets/adventures/moon-key/voice/w-hold-43a627d4.mp3",
    "text": "hold",
-   "sha256": "29ec517b47cc79ea64b0bde983d819dad84cb1469458339d80598c987dc54564"
+   "sha256": "ec29feec4a16c40026ed53a0507121d12778de26d650193a6846aedd9b3c5ebb"
   },
   "story:moon-key:m:hold": {
    "file": "assets/adventures/moon-key/voice/m-hold-2e365a8a.mp3",
    "text": "To hold is to have something in your hands.",
-   "sha256": "3ae2650fc44a14c278cc3485b4ef8a4f3302c7312f8211e83da94c4022b6b068"
+   "sha256": "e42c1ca062646206b9829bf50b67e794ad9befc61ac8acd81c708fa47c1c1920"
   },
   "story:moon-key:w:lightning": {
    "file": "assets/adventures/moon-key/voice/w-lightning-e38f1c4f.mp3",
    "text": "lightning",
-   "sha256": "c527518a2442ead08d8ecad70e4c8391083076c83c36e9eb61f44cae1895f851"
+   "sha256": "040543d7cd3db59addc26eac0ff041afa8ae7a07cefb326a2ca03bafd482d063"
   },
   "story:moon-key:m:lightning": {
    "file": "assets/adventures/moon-key/voice/m-lightning-00880ae8.mp3",
    "text": "A bright flash of light in the sky in a storm.",
-   "sha256": "42086eb2c780d14eef75b3fe0711841f6288c210f8878466d2007c3539ea12b8"
+   "sha256": "6c0ab953ca88ce313895ab015c4196c324851d7590ed0b1a0425a1eb02895d84"
   },
   "story:moon-key:w:rain": {
    "file": "assets/adventures/moon-key/voice/w-rain-7e1be2e4.mp3",
    "text": "rain",
-   "sha256": "f1dea0a55b7bd3c6939578758b9819f63d54f52e90718808354f4902351fb85a"
+   "sha256": "816a1708e84670938b7a20b1f3e93b6b5cf8bfbd44bde118605e1d1e63121639"
   },
   "story:moon-key:m:rain": {
    "file": "assets/adventures/moon-key/voice/m-rain-c14457c5.mp3",
    "text": "Rain is water that falls from clouds.",
-   "sha256": "9106d1d464e89dcc469ffe3dd028ba88d36e0357c563abc6847777417d3b271f"
+   "sha256": "c8e6a99026c1c04b287860434160d78419458b6917b624df508d8ed09bbd1882"
   },
   "story:moon-key:w:bigger": {
    "file": "assets/adventures/moon-key/voice/w-bigger-e6621d74.mp3",
    "text": "bigger",
-   "sha256": "09447c4a8b0e5b12793d6a1fbcc14d8afaac46093e6370d7ea8d81a4bcb03738"
+   "sha256": "70a35d5c592edd44b6ac01448b22147d23632f68b984c8760d0ce15f1bd4ea5b"
   },
   "story:moon-key:m:bigger": {
    "file": "assets/adventures/moon-key/voice/m-bigger-d4ced724.mp3",
    "text": "Bigger means more big.",
-   "sha256": "2aae369e25361efd8ba6de5a87ce9350341b4ef14470cb920da03b20b41bd53f"
+   "sha256": "c1843d2e53df8f9a41d377037685e786332c9f9aac7cb64162e2e217f448a619"
   },
   "story:moon-key:m:scared": {
    "file": "assets/adventures/moon-key/voice/m-scared-200974c3.mp3",
    "text": "Scared means afraid.",
-   "sha256": "6394309849592ef015c53905b325bfe035a863a634079d5aa20939cdc6c59707"
+   "sha256": "c53138eaaad8998cf2d0dacc849bb0ecb3ed2cba2e895583ff77616562180b38"
   },
   "story:moon-key:w:shouts": {
    "file": "assets/adventures/moon-key/voice/w-shouts-dec2f809.mp3",
    "text": "shouts",
-   "sha256": "d7e6089944812b57554fd712efd6743c7383653f80acb47af8df24eba94dcf72"
+   "sha256": "6f55ca01235cb99d35ddbeef0d7674c276fcb02affdde31d07850e096a5b630a"
   },
   "story:moon-key:m:shouts": {
    "file": "assets/adventures/moon-key/voice/m-shouts-53204403.mp3",
    "text": "Shouts means shout. He says it very, very loud.",
-   "sha256": "26cd0713f29fd7cede5b3d82982010dad912328b00a27d2607531846ea3995f0"
+   "sha256": "baf4f23e74444f809f5c1ac8467b06a2c088ffe20b97ead9dbfbec9ce2960f2e"
   },
   "story:moon-key:w:wing": {
    "file": "assets/adventures/moon-key/voice/w-wing-4a959552.mp3",
    "text": "wing",
-   "sha256": "98cd889039285c08c86ba16f0b8d1ae93d215d8759c07beca2a81813ff670d86"
+   "sha256": "eb868dc108f42925479d29ac605ba6fd7988647bd6cf06400ce82b8461dc7b8b"
   },
   "story:moon-key:m:wing": {
    "file": "assets/adventures/moon-key/voice/m-wing-57d9a135.mp3",
    "text": "A wing helps a bird or a dragon fly.",
-   "sha256": "7b44e55b36411b81a19397d26710938d02c062024760dd684151eaa8889845ba"
+   "sha256": "d6ee6e3973edeff84ca42a60cb702ffd7dc88287756c39b34a48500ed413dc0f"
   },
   "story:moon-key:w:wave": {
    "file": "assets/adventures/moon-key/voice/w-wave-6edb59a1.mp3",
    "text": "wave",
-   "sha256": "9fd6e37a3a5f1f2fcb8d732ba90dab863e6766dfc9f8d1039d7227f8ac48e6f0"
+   "sha256": "3107915681fc3af24db09dabe23bdd663a1dcf4f3ee9f409d279a62882b01bc5"
   },
   "story:moon-key:m:wave": {
    "file": "assets/adventures/moon-key/voice/m-wave-19f4a8b7.mp3",
    "text": "A wave is water that goes up and down on the ocean.",
-   "sha256": "7352a3607177d7816af01839abe37247e83a5924107876a199dabb199df4ed42"
+   "sha256": "7773248ccd1d32fa7e8b967edced05614ab8c696b8862d1f4d9f23428e4446ce"
   },
   "story:moon-key:m:everywhere": {
    "file": "assets/adventures/moon-key/voice/m-everywhere-815e5f29.mp3",
    "text": "Everywhere means in all places.",
-   "sha256": "83f726d1499df862fc43aadcda92ed07a33685d074a3ff46b459095cb9b31b62"
+   "sha256": "98f219b0b7c1bca40a226ce7c52b65ea2e3ba07735076513011a05012d8f869f"
   },
   "story:moon-key:w:breaks": {
    "file": "assets/adventures/moon-key/voice/w-breaks-13c16e3e.mp3",
    "text": "breaks",
-   "sha256": "15dd708c5ab996700f8f98898f6251ccbebc1cea274d631d7d99ec9fd728ffac"
+   "sha256": "0bb4544c9e8fa3b8e780c926aa879840bd8b940ea2339068846e5d3faab4ab86"
   },
   "story:moon-key:m:breaks": {
    "file": "assets/adventures/moon-key/voice/m-breaks-01b496b8.mp3",
    "text": "Breaks means break. The rope breaks: now it is in two pieces.",
-   "sha256": "1f0e38e0caaaa89bf0044dc44ecd3aa0ad337cf725140a09caaf559279fb1668"
+   "sha256": "43cef023e12f612aa38535b2313e70435919d728fbbac7158965dae1dff0a3c2"
   },
   "story:moon-key:w:falls": {
    "file": "assets/adventures/moon-key/voice/w-falls-5ec6787f.mp3",
    "text": "falls",
-   "sha256": "217cc7445c0393c37420c6a8e529d1dee7596a40d4a0a88e09a34c1f088cf4dc"
+   "sha256": "400223fc1497fb42a52480a50cd513ddba98937f1e13c71cadada1500f41005c"
   },
   "story:moon-key:m:falls": {
    "file": "assets/adventures/moon-key/voice/m-falls-7bab3c1e.mp3",
    "text": "Falls means fall. It goes down fast.",
-   "sha256": "70331a7d8b5e4e505e25fe760fc3af422dc807df3cf82a8c713762da118de635"
+   "sha256": "af2ac7cffec6fc18eef221bd61a10f7dc442aebed828ff72345faaee4bef6d93"
   },
   "story:moon-key:w:holds": {
    "file": "assets/adventures/moon-key/voice/w-holds-3d3de014.mp3",
    "text": "holds",
-   "sha256": "2b65b16dc61aa2d974ceb1c7af20088468fae979b26d450da2a445b4ddb4f583"
+   "sha256": "15e1d33ab29159a43b041ccbb3cd21a65ec98d69544c2cf33009f10088db8439"
   },
   "story:moon-key:m:holds": {
    "file": "assets/adventures/moon-key/voice/m-holds-c67f82ea.mp3",
    "text": "Holds means hold. He holds the rope and does not let go.",
-   "sha256": "c8845ec15f620cee24e32a07a84707cc020943b531b4ea6d2bed5c50c24605f1"
+   "sha256": "9a588b9f1e67b6b32a6e0b37b30fe9fb1a209ff2f3b8c01e594d7d4fc9ddac2f"
   },
   "story:moon-key:w:stop": {
    "file": "assets/adventures/moon-key/voice/w-stop-4325e827.mp3",
    "text": "stop",
-   "sha256": "66c24006d36359c2ca4e56f2c57cff89104783e12a0b492bb1d22194162b5cff"
+   "sha256": "b5119c3a8e8cd622a00a3fae11d0b9f574960b36182ff5a13fbecf4e6b529c8d"
   },
   "story:moon-key:m:stop": {
    "file": "assets/adventures/moon-key/voice/m-stop-4ef1dfe2.mp3",
    "text": "To stop is to not go on.",
-   "sha256": "542843870f765acfb8bb5fcc19e59fb130042788f08b9da468fccb77ae98b0f7"
+   "sha256": "3ab13a284756d1b7b0a89d4faedbd7d53fdeee25ab9f1a4c6570444b1d7a49a1"
   },
   "story:moon-key:w:wings": {
    "file": "assets/adventures/moon-key/voice/w-wings-a09a7de5.mp3",
    "text": "wings",
-   "sha256": "089f17b44cdc6206cc98e5645d49bb57281d2863f29b9e42701e9604d3a08776"
+   "sha256": "ba4f2b304bb74595201473e08c552291bdce613b2fa7e3cad8f8f9a14e1b7552"
   },
   "story:moon-key:m:wings": {
    "file": "assets/adventures/moon-key/voice/m-wings-76959908.mp3",
    "text": "Wings help a bird or a dragon fly.",
-   "sha256": "831c676adb8de368dd134f5285e67daf3ffe31eb401d3f67c5e1f7be03a65e20"
+   "sha256": "24586b27daa20dd1c56c64d2506873ebd0a82eca5881347e62a7ce4e8525240f"
   },
   "story:moon-key:w:wet": {
    "file": "assets/adventures/moon-key/voice/w-wet-ef53a0e9.mp3",
    "text": "wet",
-   "sha256": "f0146c2f984816241060ab850a61299e0f4e31e8ee391fb79ccb0ffc81632b6f"
+   "sha256": "7a626175910283b6d8db2dbd314a1c15b475d705dc497c647f603f8208ed60d5"
   },
   "story:moon-key:m:wet": {
    "file": "assets/adventures/moon-key/voice/m-wet-c8bbb78e.mp3",
    "text": "Wet means it has water on it. Not dry.",
-   "sha256": "4884e20e1ada62d94642bbe7e7c5f965a7424f79634bb218ecc0babf121a6a7a"
+   "sha256": "a8068a71d44e00f1eda29cc3cbff891adea58657a94771b19b53ac90f8173bef"
   },
   "story:moon-key:q:mk-storm-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-storm-m1-8b0ef8d5.mp3",
    "text": "What does Artus do with the rope?",
-   "sha256": "967bb4825619d0e906ff76bd6c6c694376e44f7172633b1a8b73afa427dea765"
+   "sha256": "12c87a72dd9d99ece92275e5a4e6035ce3e2e158cffdf3cc3c774c3ad622f110"
   },
   "story:moon-key:q:mk-storm-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-storm-m2-4005bb3b.mp3",
    "text": "Why can’t Jet fly out of the water?",
-   "sha256": "027c5393439c0f4d78b434dd6dc2da7134c7d6745ebdcb8134a9cb87fd5ee66e"
+   "sha256": "008b04b2e27e0c362e368dc76bafffc890b2c4a5071084aded63bac0acca9783"
   },
   "story:moon-key:w:under": {
    "file": "assets/adventures/moon-key/voice/w-under-58e92260.mp3",
    "text": "under",
-   "sha256": "307ab3a6e81608d015120246cc21a51ec072f5e0120dfc48e4f506ef511533d2"
+   "sha256": "f4c1d616dae062bb2f0f7464e1bec944e9dbbfd990c2a855b9045290fcbd4343"
   },
   "story:moon-key:m:under": {
    "file": "assets/adventures/moon-key/voice/m-under-b4f11f03.mp3",
    "text": "Under means below.",
-   "sha256": "aec658e7bae1b191076f61251964597dd6630fc7352d0f4481b400209c4ab98a"
+   "sha256": "bfb6edbdc42a4ddea27aae0ebdf7efa49d80c001f0e01258f1c90b893753f3de"
   },
   "story:moon-key:w:her": {
    "file": "assets/adventures/moon-key/voice/w-her-323963b5.mp3",
    "text": "her",
-   "sha256": "e3d42495e15a68f07ba41e6ee40b695c0bc3c1198e2a030596d9c2770ff9f8ee"
+   "sha256": "9052da0cfbe878d358220fb5001ada2a9bdb7f58f43dc5e64dc7bdf43f5593ea"
   },
   "story:moon-key:w:swims": {
    "file": "assets/adventures/moon-key/voice/w-swims-d14455d4.mp3",
    "text": "swims",
-   "sha256": "70ffe092f6861fed422dd57b9c4f7894f78f6d7741dd540cd8d263722aae2e21"
+   "sha256": "d33cc20247b70e00d1c66c72172a0d3456a7ca635512d433cf7450471cec4c45"
   },
   "story:moon-key:m:swims": {
    "file": "assets/adventures/moon-key/voice/m-swims-170aad7a.mp3",
    "text": "Swims means swim. She goes through the water.",
-   "sha256": "1aac48845d1a9cfdfb1af476490ed8c6d5974c2c06d3d7bf2ef8d43eb704eff3"
+   "sha256": "f2acf2264e36c03d9d3a35923d4df1b38ab7361bba2f32d8e7a53a1d0e98c0a4"
   },
   "story:moon-key:w:give": {
    "file": "assets/adventures/moon-key/voice/w-give-8e68fb2f.mp3",
    "text": "give",
-   "sha256": "7a1acd11ef46f609a6cb78bfe5ca8feb25074671d923605cc8663dc037833111"
+   "sha256": "b477d538ca2544b68bef9783920181cd9d8136985d326956a6a51ef652b98c6c"
   },
   "story:moon-key:m:give": {
    "file": "assets/adventures/moon-key/voice/m-give-eb4ee066.mp3",
    "text": "To give is to let someone have something.",
-   "sha256": "66cc0095582830ad3260290faf7dedea45260f7a6baa16d2d78e6dea85352ac6"
+   "sha256": "7f29732ca5aaea550af58c74cb0e6e684a4b2e755e678b4845e147385979af9c"
   },
   "story:moon-key:w:stops": {
    "file": "assets/adventures/moon-key/voice/w-stops-0218a123.mp3",
    "text": "stops",
-   "sha256": "c62b561c075dd85a1bd48a698cc641eaf71bfb06f02eb7ca6214818be05be84e"
+   "sha256": "88f6518bee9f8fe5da685ef1db7c429c9d22e9ff0d3c182595356f5a8c2398c4"
   },
   "story:moon-key:m:stops": {
    "file": "assets/adventures/moon-key/voice/m-stops-759a2b64.mp3",
    "text": "Stops means stop. It does not go on.",
-   "sha256": "cb8085a94007ad4cd00b2caf59c16ca9847cc4a48d015b21e3f96b8cc86fad2e"
+   "sha256": "d005c7127ed4d6e4e0f7fd23f550f6d37c1d69d4dce41e6a9ccddbb013a8fb3f"
   },
   "story:moon-key:w:rainbow": {
    "file": "assets/adventures/moon-key/voice/w-rainbow-45fd4364.mp3",
    "text": "rainbow",
-   "sha256": "72f8a2292e3618463a79566ad841dafe0a4f4d6d2c3c1ce8f450574502fe22c0"
+   "sha256": "2f5a1ed76cc052990ef571fcda8374c33a3601ee9017724b9a0bea8383d3135f"
   },
   "story:moon-key:m:rainbow": {
    "file": "assets/adventures/moon-key/voice/m-rainbow-4815ccab.mp3",
    "text": "A rainbow is an arc of colours in the sky after rain.",
-   "sha256": "673ef55327e19bc39f45bc5b99b593231338b5f59bcae5e327fae3881ceeeb23"
+   "sha256": "48796a451b8d3ae0e9c801c7dfa47ee0eb0734d6999bd4cb8876c6f26b0c94e2"
   },
   "story:moon-key:w:keep": {
    "file": "assets/adventures/moon-key/voice/w-keep-85830dfd.mp3",
    "text": "keep",
-   "sha256": "151cf53181f9c1d8ab8c3354110c9e4bf661c59730a95584c95e75fe5b4b6ec3"
+   "sha256": "233bf04784600bd64e43832acc672af8c61d5eaea0fdf1cf55eb11cd9ff9c795"
   },
   "story:moon-key:m:keep": {
    "file": "assets/adventures/moon-key/voice/m-keep-d530983a.mp3",
    "text": "To keep is to have something and not give it away.",
-   "sha256": "b6604ca1d3b01fe960af5adf53b693f43d49ae484e28329e3bbf3b6ea72b58a6"
+   "sha256": "b1e0001503877c7896605f91574dda4ea4aebdb5f2c159aa534acab4403dbe2b"
   },
   "story:moon-key:w:cousin": {
    "file": "assets/adventures/moon-key/voice/w-cousin-3b61893a.mp3",
    "text": "cousin",
-   "sha256": "5c97732b2d37e139119f18efa6b7ff9a0998eea1af50a9af192fc063546fcd64"
+   "sha256": "846b05a38707236f5bffd24cb06826b8b70664b252c7869a0c9835ee0ae2ccbe"
   },
   "story:moon-key:m:cousin": {
    "file": "assets/adventures/moon-key/voice/m-cousin-8a238dd9.mp3",
    "text": "Your cousin is the child of your aunt or uncle.",
-   "sha256": "82dfa2066ab59ec40d71d9e108749f6c0f3adda8709db0ec0c5e27b9a3256dad"
+   "sha256": "d35e4981fbe8ce925593582263e7545b0629c7019f96e58235b2c40e354f8a3c"
   },
   "story:moon-key:m:tall": {
    "file": "assets/adventures/moon-key/voice/m-tall-cb1920f8.mp3",
    "text": "Tall means very high, like a big tree.",
-   "sha256": "e70981978fcb8030f1eb377bae063d837ddc607c359e8d69251f692b11af15ef"
+   "sha256": "d70baff66b8527cf8153f54bbaa60ff98d1b7a397938d5ffeedb844e1fa10e00"
   },
   "story:moon-key:m:top": {
    "file": "assets/adventures/moon-key/voice/m-top-e83f232d.mp3",
    "text": "The top is the highest part.",
-   "sha256": "027e7df6ed8f203cc7daa30604a418eba0dbf71a4890256efe1711d18a1af089"
+   "sha256": "0f8e6282e93c93b137c7c9d153c9df02d4e53d2073eac483d44be4cfdd94caaf"
   },
   "story:moon-key:q:mk-storm-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-storm-q1-6f07fdef.mp3",
    "text": "Who gets Jet out of the waves?",
-   "sha256": "d3a4b285c530d2d4d4d18f8858eda7cf827c16cd6c5b783a40e477c6d4768f5e"
+   "sha256": "43d87b340ddbdf9c10af27d0c1e6a9c5986ce07380b12dc59ad7be9f48853367"
   },
   "story:moon-key:q:mk-storm-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-storm-q2-d7537dd8.mp3",
    "text": "How does Pip help Jet get warm?",
-   "sha256": "3e1c635c45deb5b381344d1f296574f87272027ddb14e65ae0e6da0597a2742d"
+   "sha256": "2248c16494d68723e87ddd209acdab2f5561051f5d7770f7428591ddaadb0664"
   },
   "story:moon-key:q:mk-storm-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-storm-q3-5c70f7b4.mp3",
    "text": "What is at the top of the island?",
-   "sha256": "1aaf852d6688b302e4b18b6cfd1b9d2c5a1cbae24972c23645dd5d66d30c9319"
+   "sha256": "82cb58814f9730ea16fe42bd51331c3ee6ad0990d4c938d2f0f3e56e945ea62d"
   },
   "story:moon-key:w:careful": {
    "file": "assets/adventures/moon-key/voice/w-careful-a198a422.mp3",
    "text": "careful",
-   "sha256": "d042651eb1683929dc415710392f5ba6c3e9a47ef22b5a52b8e64bf3b81f79d4"
+   "sha256": "c497e622537567e592ba997e005c65b2bc47133dfeb4e903b773b35171624ed6"
   },
   "story:moon-key:w:wall": {
    "file": "assets/adventures/moon-key/voice/w-wall-4c19cd2a.mp3",
    "text": "wall",
-   "sha256": "066b9364ec369210443d49d06b43384059ad316174daca5d1dd136ff4b82a9eb"
+   "sha256": "0409ae699f5b29e01355caf2c025e8a4e3e3f9180e765c0866d0444e361cb82b"
   },
   "story:moon-key:w:hear": {
    "file": "assets/adventures/moon-key/voice/w-hear-0e7d720d.mp3",
    "text": "hear",
-   "sha256": "7430885289f1496c976eb0499bde84e61665cd0142c0eac6284d8e1fa9646e86"
+   "sha256": "c14504fedbc0ca91c9b22c6895372339e677efa46db21191d344ab18eaacdb8f"
   },
   "story:moon-key:w:room": {
    "file": "assets/adventures/moon-key/voice/w-room-c9e8fd44.mp3",
    "text": "room",
-   "sha256": "0d85384b413633f441cab9af3ae31d2adf0e43f891eecfaaa1c7249d6536fbc3"
+   "sha256": "ecd442958d0a3df8ef87d00bf82a63ed95006c909f8c70264a846b5aedccd03f"
   },
   "story:moon-key:w:cry": {
    "file": "assets/adventures/moon-key/voice/w-cry-f1b231bc.mp3",
    "text": "cry",
-   "sha256": "8763ba2241cb0b6b1a455d9398d0097901bf5c62de6ea7db56473f2261813510"
+   "sha256": "62a3dcb6a238dff83e3e494088b86de0a2aef49eba04914efdc836663a1ef054"
   },
   "story:moon-key:w:name": {
    "file": "assets/adventures/moon-key/voice/w-name-8dbe6c95.mp3",
    "text": "name",
-   "sha256": "6d3bb98c285ed8dba0c5423f734f65aaa0159b19ce33bf557d042171af46b3b7"
+   "sha256": "51332dd57be4be0165c40de14759d0460e29a3bdd1bd9f7218b4b76b6fb759f5"
   },
   "story:moon-key:w:idea": {
    "file": "assets/adventures/moon-key/voice/w-idea-6214460f.mp3",
    "text": "idea",
-   "sha256": "3787f2a8e067c8493ab615d7b7eb70bded3873c22974ca5cbf7537d6e3164dbc"
+   "sha256": "fc6ddffb8893233ffaed0b1fba789b20fe837da37bbaf330fc741f81c6a9359d"
   },
   "story:moon-key:w:funny": {
    "file": "assets/adventures/moon-key/voice/w-funny-0e5fbeb2.mp3",
    "text": "funny",
-   "sha256": "f79e18772ca7793f64b8e0f334b90b5e3361b985eef7a3f720c376dfd9471d91"
+   "sha256": "3d2e43e9a8a09e1dc9c912b09790b8fd0792c17bf1d300fedc7f434cd8ac78fd"
   },
   "story:moon-key:m:careful": {
    "file": "assets/adventures/moon-key/voice/m-careful-6ff0720f.mp3",
    "text": "Careful means you go slowly and look, so nothing bad happens.",
-   "sha256": "6d5fae0ea292de7b372cef6241243b411a61f53f172d06fa1a2cdb9314df0776"
+   "sha256": "f407d62641c1e4df0c87a0c9693c49e5525ae477f8cfce8676747f210f6f435f"
   },
   "story:moon-key:w:sees": {
    "file": "assets/adventures/moon-key/voice/w-sees-9c57bfd4.mp3",
    "text": "sees",
-   "sha256": "b775ec5c5fb0effa65b8ddda0cb77c5e2cd6819abb297f3ee432afd5b6abfca4"
+   "sha256": "04da4754d9a803c5462422e796c1b99f2d67d385629964093e1def477d13fd49"
   },
   "story:moon-key:m:sees": {
    "file": "assets/adventures/moon-key/voice/m-sees-ca37540d.mp3",
    "text": "Sees means see. Jet sees a hole.",
-   "sha256": "011ada60f7534bd208f80951f8bc013aa677984162c9749c3bf34582f67ee678"
+   "sha256": "b4d27079e359d8b6b03811b22fb816570546e6475610c8a526fba90917c7d981"
   },
   "story:moon-key:w:sword": {
    "file": "assets/adventures/moon-key/voice/w-sword-c582fa78.mp3",
    "text": "sword",
-   "sha256": "cc9f25dc78c748852a083381af0749900ed1e80a4204050b2021026451e96b6e"
+   "sha256": "f5ed3463b7a8b2cdcc0abc0f2f7b1a63269d8482571d9dc631d841e734fbdc11"
   },
   "story:moon-key:m:sword": {
    "file": "assets/adventures/moon-key/voice/m-sword-bf4ec87a.mp3",
    "text": "A sword is a long, sharp knife for fighting. Knights have swords.",
-   "sha256": "5821416d679065f5d87806fa1fbbd5f170f3abb14e52a496282e26bff0dcb5c5"
+   "sha256": "8168c5500b429f4e8b962b02f6b7bab1f8e2b6f93bb8fb98d8bff3f637c91ca5"
   },
   "story:moon-key:w:gate": {
    "file": "assets/adventures/moon-key/voice/w-gate-4bc898e6.mp3",
    "text": "gate",
-   "sha256": "3f98ace296ee7bf14f8ca13b42f8811375cc278fadd8aa7e13c94d0623d15ece"
+   "sha256": "57973ba142d9fb72cc41536f0248065acd9d02ac277921ff5cdb0e944d101077"
   },
   "story:moon-key:m:gate": {
    "file": "assets/adventures/moon-key/voice/m-gate-ea4fb207.mp3",
    "text": "A gate is a big door in a wall.",
-   "sha256": "9ed763807e05ca24bff12e249f98a506d3da0f180a66dbef2dea52389be08c17"
+   "sha256": "d26193b8aa237bbee0b6e6347a5a7621ae2d66e9d0ac5a545ccf3c85ed64ffca"
   },
   "story:moon-key:w:open": {
    "file": "assets/adventures/moon-key/voice/w-open-ef75febb.mp3",
    "text": "open",
-   "sha256": "a4e4b5ba78b0ebaa144076e991d6d23431ffc5d4c40acf11530e90a50c039384"
+   "sha256": "ce65a206f557b1454be5b457ce31f11d2d8242a9ca6130dccd7054b2874bdddf"
   },
   "story:moon-key:m:open": {
    "file": "assets/adventures/moon-key/voice/m-open-45e7c4e2.mp3",
    "text": "To open is to make a way in. Open the door!",
-   "sha256": "746f889cb5c84857eab205e162ebcf08c43f0451c620a5d7e4423db5108cdbbb"
+   "sha256": "23856db9b86a69a54bfeaeab6d6854ae1a3c1118400339a2d344429e720cce23"
   },
   "story:moon-key:m:funny": {
    "file": "assets/adventures/moon-key/voice/m-funny-1af982b8.mp3",
    "text": "Funny means it makes you laugh.",
-   "sha256": "885051832686d0e716d2a0df5a1cc228de6add561d16b259746d8004ea043ba8"
+   "sha256": "a052c3912bcdc565cc14112dc3f24c128bd55a5ede9d49e98cedecd8631dce74"
   },
   "story:moon-key:m:wall": {
    "file": "assets/adventures/moon-key/voice/m-wall-b9156d92.mp3",
    "text": "A wall is the side of a room, a house or a castle.",
-   "sha256": "7901abe2437f51e30a9401b32b710fba45000a7e723addbd7bf1de9f79c62652"
+   "sha256": "8b03571f2472c3abf0202569a28bd82042990a86ecdd70f15ff2a26435d1fb13"
   },
   "story:moon-key:m:hear": {
    "file": "assets/adventures/moon-key/voice/m-hear-4bda0378.mp3",
    "text": "To hear is to use your ears.",
-   "sha256": "ea8e8527e2b60f0824904379c91f4d6cd7f2c9fea55fc127bb40f19c4f9e9537"
+   "sha256": "888e2928e32278a183323c10b61f8fbf701e9a9fed0f332c5dba09845181c744"
   },
   "story:moon-key:w:sat": {
    "file": "assets/adventures/moon-key/voice/w-sat-67a8e2ca.mp3",
    "text": "sat",
-   "sha256": "ceeb05c9b6443c0b5e34debad1abcb5afb4aaaae55ae0d356aa90b146bf5f554"
+   "sha256": "63f869d1071595e5ebed4bf2e50d2ea40e0514c85f01a6d8012d7e8fe9430ebe"
   },
   "story:moon-key:m:sat": {
    "file": "assets/adventures/moon-key/voice/m-sat-0bf2e39b.mp3",
    "text": "Sat means sit, but in the past. They sat down.",
-   "sha256": "57b8e663623228ab5ec692c68016980b4050389a79cddb607e9a375f105838cf"
+   "sha256": "402892db3b07785c74f78d97ec58a5d8f2bc51e2a3475bd0e73e72368685e38b"
   },
   "story:moon-key:q:mk-castle-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-castle-m1-a05de9d3.mp3",
    "text": "Why can’t they go into the castle?",
-   "sha256": "9bc4f19fc87b871d51d15fabb073173349dace2003bef3fa688270d0510e6694"
+   "sha256": "282d8cbb36bc18bc9efc3b292ae4e4f3ad92ce1f8537780d8ab8e56adc54f863"
   },
   "story:moon-key:q:mk-castle-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-castle-m2-1f4dfcf5.mp3",
    "text": "How does Jet open the gate?",
-   "sha256": "93c9ca2db257989b81dfc91635526beccb50985f85f499db7d2e009dd60a006e"
+   "sha256": "221d2ed3204f29e295c3a833a347ccb1e25b14b7c9ba833d01a031dd7dce9d64"
   },
   "story:moon-key:w:rooms": {
    "file": "assets/adventures/moon-key/voice/w-rooms-f4c81d89.mp3",
    "text": "rooms",
-   "sha256": "509a180e94d70263456a274f7647db7326a99eb0cf194a57e5e870df43f7fae4"
+   "sha256": "22641bfdfec5e5954c23856d68074f58fe1e01a6e24eb4dea480a55cd5a3fe86"
   },
   "story:moon-key:m:rooms": {
    "file": "assets/adventures/moon-key/voice/m-rooms-f9de04ad.mp3",
    "text": "Rooms are parts of a house, with walls and doors.",
-   "sha256": "ec8dcc529e9d4fbf3a80e7402599d87c3da9f37af7e1f8cdcce03326c5afb0d6"
+   "sha256": "153e3bd30b3b0904f96b1b892f0a2449ec24088078548803631ac8bdcf1d06ed"
   },
   "story:moon-key:w:doors": {
    "file": "assets/adventures/moon-key/voice/w-doors-6034efb4.mp3",
    "text": "doors",
-   "sha256": "b90eaba7c6ad645f4709e1d8896cec7ce917837de74a03aa545915b2ac7583a5"
+   "sha256": "85a8c617368d2b0b7f5d55fbc0a408ba99e562e5caf27adb04023498b80b57eb"
   },
   "story:moon-key:m:doors": {
    "file": "assets/adventures/moon-key/voice/m-doors-a18430a7.mp3",
    "text": "Doors are what you open to go into a room or a house.",
-   "sha256": "ae6a09d37389e4874de27a36ab9539c5ad8ad417a48e2a53d13b8da7fd95eb10"
+   "sha256": "2ea9d584960f0203de772d2d6c791bba332eda81da74cc8516d5955fe8176b53"
   },
   "story:moon-key:m:room": {
    "file": "assets/adventures/moon-key/voice/m-room-f9455336.mp3",
    "text": "A room is one part of a house, with walls and a door.",
-   "sha256": "171e1414bff6c59ed50c716f525cc6cc2297a05d2e7fde75757c39952bb0bde8"
+   "sha256": "8b4fe51976ee7674ecf4108ac4096683b187cbb19be69f2bcfad61fd53075f10"
   },
   "story:moon-key:w:cries": {
    "file": "assets/adventures/moon-key/voice/w-cries-100c0221.mp3",
    "text": "cries",
-   "sha256": "50ea62d756e79d4e169f5a5ccb01f8a94e8ca11488d87ec5aeee121ff9fb871b"
+   "sha256": "7cc73400f6a45d9311089dfeed5d0a8050b3e32a3965e3a154b7347d36547477"
   },
   "story:moon-key:m:cries": {
    "file": "assets/adventures/moon-key/voice/m-cries-c30a37ed.mp3",
    "text": "Cries means cry. Tears come out of her eyes.",
-   "sha256": "07b8db3c85e4695c4ebfb4d31c7ea77d242426929e89afc6e193ff0f2f749ae2"
+   "sha256": "a2cb79cf03a6dab8ab32a64f5dd3a014dcbfc17114170c9d60fb2f6dc68e8769"
   },
   "story:moon-key:w:through": {
    "file": "assets/adventures/moon-key/voice/w-through-882860f2.mp3",
    "text": "through",
-   "sha256": "cca1882e322dc67ad2b9147653348e470cfb1e220f81918de270818f75d01286"
+   "sha256": "c1eb28a25999f0adeaf0830cd431bb1c9b37e15906a2ce5de62edc25d2244c07"
   },
   "story:moon-key:m:through": {
    "file": "assets/adventures/moon-key/voice/m-through-bc04e0a6.mp3",
    "text": "Through means in one side and out the other side.",
-   "sha256": "a353db8656d3994cd9e688a3ba2e6f62d3d67cd05a38092234df58dcc2450d90"
+   "sha256": "4c547efe883fdb80ca09e5d79faa39a3c65fbbdd37c62276e1b9b6c44dfcd13f"
   },
   "story:moon-key:w:hides": {
    "file": "assets/adventures/moon-key/voice/w-hides-befddf7e.mp3",
    "text": "hides",
-   "sha256": "f5c7c7daf455fdddb90a232cd807f1bc18cfc56d19422a2b6330c784e3a21c87"
+   "sha256": "2bc0ed67884cf9cd321bcf99f15f9df2e876a6c70c485b850f49b9e5c718a6e4"
   },
   "story:moon-key:m:hides": {
    "file": "assets/adventures/moon-key/voice/m-hides-a2fca984.mp3",
    "text": "Hides means hide. He goes where no one can see him.",
-   "sha256": "679d1da70d513351fc388e55e1e8816eda72d7bf34120a6515cae44ea1a7b134"
+   "sha256": "996aa71a7fd5c4135053328f328de46a1acb76b0bf9737ae99b6a859c5ea03fd"
   },
   "story:moon-key:w:pip's": {
    "file": "assets/adventures/moon-key/voice/w-pip-s-b3143685.mp3",
    "text": "Pip's",
-   "sha256": "24cc136d45379dacc12edb164c24212c8fed06df9c157ae922a62462a249a109"
+   "sha256": "d6317cae1391a42d647ddcf71f1d1ca5c1f4c1b68ccca0e8d64254087cb8798d"
   },
   "story:moon-key:w:mum": {
    "file": "assets/adventures/moon-key/voice/w-mum-13b2ae0e.mp3",
    "text": "mum",
-   "sha256": "43bca0919561e85db8b7c8db1d8e3e8b7af7cef987ec7b6c1dde72b0887ae37c"
+   "sha256": "ba4a9fa3f8e958fc537b0b8f85c1bb91f7922a9b05efce78cc225fca2d38c193"
   },
   "story:moon-key:m:mum": {
    "file": "assets/adventures/moon-key/voice/m-mum-0f14194d.mp3",
    "text": "Mum means mother.",
-   "sha256": "bed400a5e75536b4f347448736faafb5f23c0c6ebe936eeca69f8590179b2a4b"
+   "sha256": "c6885905618c7f62603168fe67c90970bbbdc404469b77afcf0828bb89eb85dc"
   },
   "story:moon-key:w:dad": {
    "file": "assets/adventures/moon-key/voice/w-dad-128a61a9.mp3",
    "text": "dad",
-   "sha256": "004f8dc9f7b87d9ab4571327d67e5679590cef28fad0abd2a524264d5c18a939"
+   "sha256": "83c1b2bb40c73d7157a84e886029ab484a0ef6b9498450c33efe8f7b06f80626"
   },
   "story:moon-key:m:dad": {
    "file": "assets/adventures/moon-key/voice/m-dad-47994597.mp3",
    "text": "Dad means father.",
-   "sha256": "0e9a5f95b61fe262e22cf599ec5a0edf7ddcda78a281cb318317ec3879868fca"
+   "sha256": "ae62856cef993a2c9262fb079dd42fd2cb4a1488792bd56049d82d715048af85"
   },
   "story:moon-key:w:plays": {
    "file": "assets/adventures/moon-key/voice/w-plays-c366e3a8.mp3",
    "text": "plays",
-   "sha256": "4f1473150f182e4abd77d95a263b193d236a4423d6dd9ee9425b29b296e163d6"
+   "sha256": "b819a4205c87195226d98942e289c9232c98f49cc137194af87b390afeb8a08b"
   },
   "story:moon-key:m:plays": {
    "file": "assets/adventures/moon-key/voice/m-plays-4455ad8e.mp3",
    "text": "Plays means play. No one plays with her.",
-   "sha256": "a4ab2e7010d5c8877a97061ad49d7ca3a63fbe9da63257bbec147cfc65c71707"
+   "sha256": "3f9ea48779ba7e36900b55a66ad1c9bde8fe3e8d0768dafcf901cd8fd4bf6846"
   },
   "story:moon-key:m:idea": {
    "file": "assets/adventures/moon-key/voice/m-idea-654082c6.mp3",
    "text": "An idea is a new thought. A good plan in your head.",
-   "sha256": "ca788b1edf8d1d761e563b892674d03f979a9b1ce283dd1f28d4bb8512b68247"
+   "sha256": "c96945c7367b2985a7e0d121987256136169377050969e06ea5aeeb42fa99f4c"
   },
   "story:moon-key:m:cry": {
    "file": "assets/adventures/moon-key/voice/m-cry-aeb4ba50.mp3",
    "text": "To cry is to have tears coming out of your eyes when you are sad.",
-   "sha256": "22560c30b2be58b2c67c5200eb3cb20175d65c06674e2034e32680831057c074"
+   "sha256": "95a7584a5bf07a9eccfb54aed821092b2ffdd6d0eadb426986106560114a6fad"
   },
   "story:moon-key:m:name": {
    "file": "assets/adventures/moon-key/voice/m-name-4a601c45.mp3",
    "text": "Your name is what people call you.",
-   "sha256": "a36e93e1e889cb66be55b5a52521f9c8193ffc768cd25d2c689baf79ce767beb"
+   "sha256": "eff3f1498885822f151633078cbc4a7a6a4fa7da543e5db7183e0cb086417f81"
   },
   "story:moon-key:w:may": {
    "file": "assets/adventures/moon-key/voice/w-may-38df662b.mp3",
    "text": "May",
-   "sha256": "d41ea97d489841c191872685745d0c96e8ffbe98763d6d1856057975834f8ef9"
+   "sha256": "6bfdb316a933ef1739420e00ad07cc10d9c79554e8c5202ce69ca132811fc65d"
   },
   "story:moon-key:m:may": {
    "file": "assets/adventures/moon-key/voice/m-may-165821e0.mp3",
    "text": "May is the name of the little ghost girl in the castle.",
-   "sha256": "c64110b9ef46047e8b2eb66ebe2b2b075f84cfcb953e65e30ca93432523a7020"
+   "sha256": "1dbef82646d6314992b626af1607a1683ae663ce4749672ceb93763b0a38b5d8"
   },
   "story:moon-key:w:looking": {
    "file": "assets/adventures/moon-key/voice/w-looking-21a5b5ff.mp3",
    "text": "looking",
-   "sha256": "d93e4272affd453a30989dcff2bb8dcbb1e3d371a7266e73abcc125a8dd3197b"
+   "sha256": "10ef8d31f7b8d5a11200df8d765bb2004b2273eafaee3ad01ddb87165f5b65a1"
   },
   "story:moon-key:m:looking": {
    "file": "assets/adventures/moon-key/voice/m-looking-6cb866fc.mp3",
    "text": "Looking means using your eyes to find something.",
-   "sha256": "d9540456f22fa1746effce4a6614ac80509c237d2658cace8dcef9ac681a83e3"
+   "sha256": "ef978c0988a619ad8b4a28f710398a4ae12712dcc579a921b5e8a3ded0b283d6"
   },
   "story:moon-key:q:mk-castle-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-castle-q1-8db1ef8d.mp3",
    "text": "Why is the little ghost sad?",
-   "sha256": "caec7794b9c963b1356bfe966c64dcc53443c32a5435943c6d733bc833589c81"
+   "sha256": "4f64af8597c72b7f5193760bbf86047da37805b545205f3c9e348d33426650e1"
   },
   "story:moon-key:q:mk-castle-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-castle-q2-3a39c701.mp3",
    "text": "What does Pip give the ghost?",
-   "sha256": "81e86d6b1fd1251f01f03b5af66189b72b1782bf4e04f8805a524cc6ab2d77a1"
+   "sha256": "86729573dd7d87aed18b2161fdd141fae2913e7e9b3f5ff0cae9560f897a6637"
   },
   "story:moon-key:q:mk-castle-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-castle-q3-41d5ef09.mp3",
    "text": "Where does the black bird have its nest?",
-   "sha256": "1105148f8f7dfbabff2f10d7addff87005a596cfe21d75d730e939095721c1c8"
+   "sha256": "18791a26ad7108225433b56ffb25edb5d28fdeed05fd2e25f4f1f3e66a264cbb"
   },
   "story:moon-key:w:secret": {
    "file": "assets/adventures/moon-key/voice/w-secret-3d77366a.mp3",
    "text": "secret",
-   "sha256": "be1b84e97ce01bf54edeb1d76520cccbe66408215f9e2aeb7382e4913fc9aefc"
+   "sha256": "2cd16c9931b7df3fb89daa740d2829a07bf823e78a31312397f738909709ff73"
   },
   "story:moon-key:w:climb": {
    "file": "assets/adventures/moon-key/voice/w-climb-9738a230.mp3",
    "text": "climb",
-   "sha256": "51426c700aa2ddad8a84fa7a0e7f6e288129fbc42e824d87f119bd6bc5a3c009"
+   "sha256": "cb7f4fa29dc10c5568a913ee4d3e94bf7724fb06c12c47b502c6e541d2a0fb2a"
   },
   "story:moon-key:w:chick": {
    "file": "assets/adventures/moon-key/voice/w-chick-3bf28070.mp3",
    "text": "chick",
-   "sha256": "e94e8dafb4e788f2dddb696160146ab7943408935aabd9105033c4acc71acd86"
+   "sha256": "c0337e1ae9fe83347b334480048264a0d2ca604b9b97f18d5d2d08078d3fc2dd"
   },
   "story:moon-key:w:slowly": {
    "file": "assets/adventures/moon-key/voice/w-slowly-48ffc4af.mp3",
    "text": "slowly",
-   "sha256": "9c35838108a6d7a94dbedc1ac770c5249c460bdf89a630ad9a3726c2fb91f883"
+   "sha256": "e8615ff17aea37d4b8556c7c2e5c8f957ec93aa16f9be6c7c3facf2b1f256f59"
   },
   "story:moon-key:w:middle": {
    "file": "assets/adventures/moon-key/voice/w-middle-8cb0575a.mp3",
    "text": "middle",
-   "sha256": "3344b4d30b6fd1c837e96f87a81149f073e697d47babfb99d2308834c69e3a74"
+   "sha256": "03c94bcdb559d976601c2267975131a3c7cf8a49dec0827301a78e3c2c207b98"
   },
   "story:moon-key:w:hurt": {
    "file": "assets/adventures/moon-key/voice/w-hurt-7214df4c.mp3",
    "text": "hurt",
-   "sha256": "124ca94e46e4de02962ff70f545205cb38c74b65957c626db7d11377e9afeb20"
+   "sha256": "325f9da33aeb6a67d32fb013157bbaa4cda526156a2f08eb1e3857b474e31b8c"
   },
   "story:moon-key:w:bad": {
    "file": "assets/adventures/moon-key/voice/w-bad-773a2398.mp3",
    "text": "bad",
-   "sha256": "4b5c22cbed942a9f0e3fbb7955acedfed8f306b6d8c8f8ad2e2b543d08608cff"
+   "sha256": "8e07d50c6a7751d2f866dc9b6d9c1b30ff3d042053ee34adf57e27b54068a5cd"
   },
   "story:moon-key:w:took": {
    "file": "assets/adventures/moon-key/voice/w-took-e320dd9c.mp3",
    "text": "took",
-   "sha256": "41c3ef0cd619ebbd9a84e1607d91ba174f49ef13358d848d2e0794262c5a137e"
+   "sha256": "c7128339b3a0ea8917f97da793805fbfe37a8c9db5d9d0aa82eba3d889623afd"
   },
   "story:moon-key:w:show": {
    "file": "assets/adventures/moon-key/voice/w-show-3cba8f91.mp3",
    "text": "show",
-   "sha256": "c8416db1111c45f1aba7055640cb29ea44d6254c2b79a55469a8363e3708ffa3"
+   "sha256": "d70ef2196cc7226fb7ffbf7bc4488c4d877930557ccb4f78e51d48289d830353"
   },
   "story:moon-key:m:show": {
    "file": "assets/adventures/moon-key/voice/m-show-ac5065e4.mp3",
    "text": "To show is to let someone see something.",
-   "sha256": "b18a8763f47db9a4288432a1eb94f47981c357c88fe8c3ef603f6cefc3387c29"
+   "sha256": "01fa855b86057a469912dfca0a5a33e0283a18e9978a3764cc6173a1b7ad98aa"
   },
   "story:moon-key:w:shows": {
    "file": "assets/adventures/moon-key/voice/w-shows-7510031d.mp3",
    "text": "shows",
-   "sha256": "d8426b8511c2cdc1e269cf14598150402c0c593550e79917e7c808ad654e4b4f"
+   "sha256": "43e9af6c473a407cd72e6e2d1e63fc6ef5708d988ef3137446d1fc34c30a4fe7"
   },
   "story:moon-key:m:shows": {
    "file": "assets/adventures/moon-key/voice/m-shows-15728401.mp3",
    "text": "Shows means show. May shows them a door.",
-   "sha256": "875467d500575ba19184d126bda603b87858c357c89d7e7e15cfa14849c4d619"
+   "sha256": "c323b33ea1d9d365ce116c38a9a9512bc826531c79e7203875d1f2f2ff5d294c"
   },
   "story:moon-key:m:secret": {
    "file": "assets/adventures/moon-key/voice/m-secret-95c0df53.mp3",
    "text": "A secret is something only you know.",
-   "sha256": "c2fa54eaa021d313a86d98de82ebc0e63661cc5830c9190c1b352c914716c4ff"
+   "sha256": "3319cd9b22b15113df844682514f3a3dd7e9a1ac8f1351c51e239735df923fd1"
   },
   "story:moon-key:m:climb": {
    "file": "assets/adventures/moon-key/voice/m-climb-f3ccb378.mp3",
    "text": "To climb is to go up, with your hands and feet.",
-   "sha256": "2604e2af9d6efb4f9d45d12dfd02d639ae97dbdc7dfb624930e01da6dc059bc3"
+   "sha256": "263f5dac30bbd2550cfa4e87fa4624551840b3624319a026c9df6eb0b3862e36"
   },
   "story:moon-key:w:walls": {
    "file": "assets/adventures/moon-key/voice/w-walls-16748088.mp3",
    "text": "walls",
-   "sha256": "75ef460aa3b9ce8de931a410386ba4d468e3fc9a81a13d8ba6d44e6646ff4429"
+   "sha256": "2db72e645895d62a70e7f7e151685c80e3d17fd4812c82a66147d9ee658e7863"
   },
   "story:moon-key:m:walls": {
    "file": "assets/adventures/moon-key/voice/m-walls-bf7cd672.mp3",
    "text": "Walls are the sides of a room or a castle.",
-   "sha256": "d4edeaec4dd1bbb11383781d06ed8a9db66fa03e2cddfff80ac4639c6e67fb92"
+   "sha256": "14dbd5923dd6bd17e8f1b6f73319125c80851e09aa4e6b5e49dd528abb86d8ce"
   },
   "story:moon-key:w:any": {
    "file": "assets/adventures/moon-key/voice/w-any-a9be3e51.mp3",
    "text": "any",
-   "sha256": "5609c4f83f2ec62c5205907c94324db5768e10a5351a9bcad0db9e19964d06e7"
+   "sha256": "f46c5bf95ca0c17abaee4176331da9e63030126605e5c491b5804bb70a257940"
   },
   "story:moon-key:m:any": {
    "file": "assets/adventures/moon-key/voice/m-any-f2acce5c.mp3",
    "text": "Any star means every star.",
-   "sha256": "448eb1d49edf06227bafc5f7034aef890e1c7042486feda4c28e768a4e81c3bf"
+   "sha256": "119e72b0188d1be5ea37d8a2c6bb51e04c1c95316246c3376b3ab42387db934b"
   },
   "story:moon-key:m:bad": {
    "file": "assets/adventures/moon-key/voice/m-bad-1a58ecb5.mp3",
    "text": "Bad means not good.",
-   "sha256": "55538d8b2c415ab3f9cca2eb6a2a78422ea06c94795524bab83335f59653eebc"
+   "sha256": "ecf36c75f009f23aea00e09fe8698b05454023a519c1a71f00544a0da9cb63f9"
   },
   "story:moon-key:w:chicks": {
    "file": "assets/adventures/moon-key/voice/w-chicks-cd327807.mp3",
    "text": "chicks",
-   "sha256": "dd5943103455319a151cc4d3b69c64d6c14d910ca57c9b43c5033a98a392a3eb"
+   "sha256": "f0878f2aa61668d5b4aa07324557f7aea6836769698278f1f819676cdd425f96"
   },
   "story:moon-key:m:chicks": {
    "file": "assets/adventures/moon-key/voice/m-chicks-e1571133.mp3",
    "text": "Chicks are baby birds.",
-   "sha256": "242aea6e6cdd4117708e52a4eb08e105d981ce6e2f6bdc7c282f427d95a468ee"
+   "sha256": "60696f13e02846218feb5a806839e447aabd002a78458fc8a75e309baadfedb4"
   },
   "story:moon-key:w:peep": {
    "file": "assets/adventures/moon-key/voice/w-peep-75a8b20c.mp3",
    "text": "peep",
-   "sha256": "9e60e3cb652f73e57a988a18d9e54fa4c994cbf2d0b19b78d7aebd64ca5a508d"
+   "sha256": "25dbf136075d73139adeed3d5bb4225d0db294df3a5c673176a91bd48cf039ac"
   },
   "story:moon-key:m:peep": {
    "file": "assets/adventures/moon-key/voice/m-peep-8539fb9c.mp3",
    "text": "Peep is the little sound a baby bird makes.",
-   "sha256": "e318a92e6ad7adfcb734bdbffe058e0bd3f5ac346c76d0c7c52769487ccd9e88"
+   "sha256": "e9d591dbba0e1e2e91c4e5e820c3497c373a10e4370b88bdaf6ae29903f7376e"
   },
   "story:moon-key:m:slowly": {
    "file": "assets/adventures/moon-key/voice/m-slowly-2c70f513.mp3",
    "text": "Slowly means not fast.",
-   "sha256": "54004b57976e3edd0f792f100f6006f1b9e16409d8343fc5c1793e28247dae80"
+   "sha256": "f0db3949744f0a024be34146607f02e1150738efbf18eec0ce8b869ee3db4b5e"
   },
   "story:moon-key:q:mk-nest-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-nest-m1-a9897fa0.mp3",
    "text": "How does May show them the way up?",
-   "sha256": "363560f2798085d196f04bb8fb9f40c0988fe3a5c1dfcb5edd1c077731b639ab"
+   "sha256": "ee4716c8328da45071f8a717dd364e21ad8be8187243d3f2155fc04b0576fe29"
   },
   "story:moon-key:q:mk-nest-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-nest-m2-720b5610.mp3",
    "text": "Why are the chicks afraid?",
-   "sha256": "9df55932308802be4426d6c99868fafb5cea1c2f96be82869b5203eec81470d1"
+   "sha256": "ea343cc2db02f6fce78f080dda0a4f44f096619d211cf2a5ffe2856ec74c630d"
   },
   "story:moon-key:m:middle": {
    "file": "assets/adventures/moon-key/voice/m-middle-6d37265f.mp3",
    "text": "The middle is the part in the centre, not at the side.",
-   "sha256": "d401f23806c1e7b3397d0a7b3232107128960c0308aa0280faa1b85a64a8ca0a"
+   "sha256": "266485ba895ee317ccc80ee813981e1b1124c81b322c5ff5990c9c5d08af0aaa"
   },
   "story:moon-key:w:run": {
    "file": "assets/adventures/moon-key/voice/w-run-9fa2494c.mp3",
    "text": "run",
-   "sha256": "e541484241a440213ce369fc26021f87334b4662679658a09df898a4b985ba31"
+   "sha256": "627d49712e658f39bc760834e12b00a5bf99aaf1bda50cbc795a9d54fd16d1a2"
   },
   "story:moon-key:m:run": {
    "file": "assets/adventures/moon-key/voice/m-run-cd198856.mp3",
    "text": "To run is to go very fast on your feet.",
-   "sha256": "0194f18c605a02e65c7abb35e26f483224632a3ec851680f403485dc8348deee"
+   "sha256": "8a44be10dae79eaad2276db506b79f108b78dc2beac1016c9bd4c05c08afab99"
   },
   "story:moon-key:m:hurt": {
    "file": "assets/adventures/moon-key/voice/m-hurt-d8bac7f8.mp3",
    "text": "To hurt is to do something bad to someone that gives them pain.",
-   "sha256": "45ad210e0065892d7805b0e7a2ef608b0d95b21a3597a8a5c2e2e128ef137d3f"
+   "sha256": "0180d5098e26a9d87a1760f49cd9042fcf94e7d7e837e65b18115aa932b368b5"
   },
   "story:moon-key:m:took": {
    "file": "assets/adventures/moon-key/voice/m-took-59f74f47.mp3",
    "text": "Took means take, but in the past.",
-   "sha256": "148477af7ff1bde4d3e927404565ff9d6fcd8d6a79d80bfac02031960cdb4ccd"
+   "sha256": "b900cd6594c8092b2e7ac2784bc7b087bd38b9887a486a90cbb804631a109b0d"
   },
   "story:moon-key:q:mk-nest-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-nest-q1-08357b82.mp3",
    "text": "Where is the Moon Key?",
-   "sha256": "ad13d75f6d60187aaebf8705afb75528d32e5bd43496c24bdf074f7baa07b86a"
+   "sha256": "c6c537c82f47640506468c9014c615c3abe49152a16123275393ca6ad376a66e"
   },
   "story:moon-key:q:mk-nest-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-nest-q2-1b141b3f.mp3",
    "text": "Why did the black bird take the key?",
-   "sha256": "89602b2e61b2f064613cbaf339ea9bc3def1149c12fb7d2c049ebd4caeeeda42"
+   "sha256": "586f18d5d32037f5e10c0ac08a722342625ae3c6a0ab34e3985ca317d82b87d2"
   },
   "story:moon-key:q:mk-nest-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-nest-q3-19757339.mp3",
    "text": "What does the black bird need for her chicks?",
-   "sha256": "e548a41208b56d7b14d08a70a618e6d38c40f2efd06e9070559783991e606159"
+   "sha256": "de12cd2ef5e209616fd9579e1da87f808cad655258c62a17eb4c933d6daad6ef"
   },
   "story:moon-key:w:crown": {
    "file": "assets/adventures/moon-key/voice/w-crown-1b61fb63.mp3",
    "text": "crown",
-   "sha256": "d14433e5cc7dfa82d8d084f2c2c76e846c0cb4aee61b72b1bffdb3c0ef23c295"
+   "sha256": "c655e0726b25c803a217a06aa82321372c69c1c6d80b12d718b92a6985defda1"
   },
   "story:moon-key:w:sleeping": {
    "file": "assets/adventures/moon-key/voice/w-sleeping-4fea24dd.mp3",
    "text": "sleeping",
-   "sha256": "37070d4be49b850305a5e02a84426108124e02e6b85917c2d0fd1d57e89d5ec9"
+   "sha256": "613369a85a414ecfad2814a726099adf6588c60e353ddc5f7aaa42a004152f72"
   },
   "story:moon-key:w:everyone": {
    "file": "assets/adventures/moon-key/voice/w-everyone-45b43f2d.mp3",
    "text": "everyone",
-   "sha256": "9edc08cf4752eeb313ecaa996dd30bff930d74abe6a9610459fcca3369ee874a"
+   "sha256": "27d496125095251c0b26e56c19199842b082a9405f0e4469706d9013eea98f61"
   },
   "story:moon-key:w:song": {
    "file": "assets/adventures/moon-key/voice/w-song-3dc630a4.mp3",
    "text": "song",
-   "sha256": "edf7d8fe3e3132dd8623e0381239583664f0d3ba64f7dd9e29572fc43a368d52"
+   "sha256": "b090ee2b92e14c1fa784124d1d020a8466db2c64aaa017349354f5d1093d6bde"
   },
   "story:moon-key:w:world": {
    "file": "assets/adventures/moon-key/voice/w-world-5af1fe9e.mp3",
    "text": "world",
-   "sha256": "544b0ca9ee3af865237d8053c24055080fc37915665a920f807c08d927c081ca"
+   "sha256": "bd45be0c7ac181c945b5fb08dac516b279da82df65914ee48433feac22a4c454"
   },
   "story:moon-key:w:last": {
    "file": "assets/adventures/moon-key/voice/w-last-5dba9d21.mp3",
    "text": "last",
-   "sha256": "f09d2c7d1c752ef8bf710d7e463d3cee05e7d4da6132624bb15cc63f5ed732b7"
+   "sha256": "a0de28080fa3e888735fb4c66efb553e018f25cce705b80c6cc36cf377c2dc9e"
   },
   "story:moon-key:w:lovely": {
    "file": "assets/adventures/moon-key/voice/w-lovely-23d7e31a.mp3",
    "text": "lovely",
-   "sha256": "b5b99cbc3ede5f6a490aca11bbb23509b0458a1470a95db4a0e1c63d3f91a0c1"
+   "sha256": "ea92674533d0cb4209732c1d25283dc6e2398adee7ef611d69a4c98003cd42d1"
   },
   "story:moon-key:w:sing": {
    "file": "assets/adventures/moon-key/voice/w-sing-b05de25b.mp3",
    "text": "sing",
-   "sha256": "3ec413301e70234bf752af33e7d6319d5fd988621ae9b4d96299497906a1ef42"
+   "sha256": "5c9473823095ba7958aad6f6048971de9b483b9ad891c3e8b51c55cd36e17578"
   },
   "story:moon-key:w:coin": {
    "file": "assets/adventures/moon-key/voice/w-coin-ef168ccc.mp3",
    "text": "coin",
-   "sha256": "a47b2e4b8966e11ad2fa5e55c8b81bf76b1420bcbda45e509743ca7fed5d7c5c"
+   "sha256": "787b2e3097e63a19b921787efd10a953930ee48c1c570af9da11b867ef0ac4e4"
   },
   "story:moon-key:m:coin": {
    "file": "assets/adventures/moon-key/voice/m-coin-53da2bc8.mp3",
    "text": "A coin is a round piece of money.",
-   "sha256": "a4008069525d53baadbb55b5e83f26c637a71bb0b3d30195ef9bef13f249403c"
+   "sha256": "ea523c33c5d2dbf57ece03c80f5e4a16388bcd925d79799ca6bc3bfa17e17f33"
   },
   "story:moon-key:w:pretty": {
    "file": "assets/adventures/moon-key/voice/w-pretty-da927e04.mp3",
    "text": "pretty",
-   "sha256": "52b42ebb340516cfefd9a4abf30b7cd8f209cee13e439108e1302e7bea1f2870"
+   "sha256": "375bcd4c930e1ccbeb8c8a06713011762daa4422b4d17b5dd051e3b3b8552621"
   },
   "story:moon-key:m:pretty": {
    "file": "assets/adventures/moon-key/voice/m-pretty-63d87f02.mp3",
    "text": "Pretty means nice to look at.",
-   "sha256": "87005aa8f5227fa909b3afab8f0b265717341c51db0134107b1a1d6b00d9d627"
+   "sha256": "3303d99193a615af52a02d7dec3cea77b9a9cdfe498f2b165f0cf37f32316672"
   },
   "story:moon-key:w:star": {
    "file": "assets/adventures/moon-key/voice/w-star-ae901bc9.mp3",
    "text": "star",
-   "sha256": "e45949fe572ccbd2e220d76f8f932953a0b8e53773d968e46899e16bcb245b60"
+   "sha256": "0fa1945c33afa675e544762708202801ed144c23aca2756806f076656e8ff3bc"
   },
   "story:moon-key:m:star": {
    "file": "assets/adventures/moon-key/voice/m-star-90dfae90.mp3",
    "text": "A small bright light in the night sky.",
-   "sha256": "87131ef5b5187ecbf94a9c9476bb4aac31ccf1593c56b508ac3a5129dd7ab02e"
+   "sha256": "a9ff1b5514787dd43ca0badb9025516f17542404781864db24de012f73b7de23"
   },
   "story:moon-key:m:world": {
    "file": "assets/adventures/moon-key/voice/m-world-de748bbb.mp3",
    "text": "The world is all the land and all the oceans, everywhere.",
-   "sha256": "17a0cfcf5292363c5409f83242b5ef2b75b628284f12ee26b3f9dc5db918c637"
+   "sha256": "d3d09d2b5afd14b9ee984f349bf270fdfa137fc317cd65a38d7344b1ca476511"
   },
   "story:moon-key:w:needs": {
    "file": "assets/adventures/moon-key/voice/w-needs-d9aec502.mp3",
    "text": "needs",
-   "sha256": "3e725156dffffb55ada698f7afa9d301bc94cb08a81c93807c21177dd5d760cf"
+   "sha256": "8f7ebed44b3722a15e492ed01b1996f9972515740cda7952a35d11bd4f61cd42"
   },
   "story:moon-key:m:needs": {
    "file": "assets/adventures/moon-key/voice/m-needs-5901a0aa.mp3",
    "text": "Needs means need.",
-   "sha256": "d4e0203ec90310e1f0ae15e447fd140ecb20636d56399ffa7ee3c28fb167974f"
+   "sha256": "4124cffb9c54c19725035951a2c7d442e33364ada9f0457b11a05ae316d56607"
   },
   "story:moon-key:m:sleeping": {
    "file": "assets/adventures/moon-key/voice/m-sleeping-93d64923.mp3",
    "text": "Sleeping means having a sleep, with your eyes shut.",
-   "sha256": "e1828ff2bfc8031ac43c91479a10e2e0a4be069ac8e4b13d44d3d93050d91b40"
+   "sha256": "649ff08c5c22c11867df59ca51d30326aac44acc54d92838ef7ca021a189e417"
   },
   "story:moon-key:m:sing": {
    "file": "assets/adventures/moon-key/voice/m-sing-de16a6d0.mp3",
    "text": "To sing is to make music with your voice.",
-   "sha256": "cb895dae426f596afec3a3132fb8fa8aa6cf121206e50ae4447c5933ae1b51dd"
+   "sha256": "ed968a2a85eb599d63f9186b5c1b497092ce388f3d9f476bce5937d83257a0b4"
   },
   "story:moon-key:m:lovely": {
    "file": "assets/adventures/moon-key/voice/m-lovely-eb610bf7.mp3",
    "text": "Lovely means very nice and pretty.",
-   "sha256": "ae0dfe52e7aa8983759b0c42898345503d0700f1c622c75ccf77d12bf17223d9"
+   "sha256": "e8e8096b7d42cd62476fdf027d591428c870a968b8dd97b3ffe6d25f49c5aaab"
   },
   "story:moon-key:m:song": {
    "file": "assets/adventures/moon-key/voice/m-song-c27040db.mp3",
    "text": "A song is music with words that you sing.",
-   "sha256": "16687f035c0de3baf97669d237c382366a2d463537bfb59a88267b30db5423b6"
+   "sha256": "b2e9e31268b563ca3a5a14b896ddf6fc304bf5d605aa9ab33dece3d6bf6b7bd0"
   },
   "story:moon-key:q:mk-moon-m1": {
    "file": "assets/adventures/moon-key/voice/q-mk-moon-m1-a9fc51c6.mp3",
    "text": "What does Pip give the black bird?",
-   "sha256": "49116c7277f8b7ed70f5e7fe47387056390cf288c55134706206d3f5269c4713"
+   "sha256": "3443da0c6818075ba2b987b7728d04110946b666e32667c6b7bb138188ae022c"
   },
   "story:moon-key:q:mk-moon-m2": {
    "file": "assets/adventures/moon-key/voice/q-mk-moon-m2-eea91b44.mp3",
    "text": "Why is May not lonely now?",
-   "sha256": "9841673b4b33bc12ea251bd84313773c35e528b8f1c9a8131539d32685d70b48"
+   "sha256": "cb60fad8b638b444aca9bc75952a2ffd5be2ad2b681dd43824979eb780e206bb"
   },
   "story:moon-key:m:crown": {
    "file": "assets/adventures/moon-key/voice/m-crown-1bce936a.mp3",
    "text": "A crown is a gold ring that a king or a queen has on the head.",
-   "sha256": "505055c4c4cd13d82210d0836ee9df20b30b0130c217e30d99ae2d4d438a39ba"
+   "sha256": "e194ba99de832e5ccc73bc71b62124d2a90e16d6dba9c572df73089070783475"
   },
   "story:moon-key:m:everyone": {
    "file": "assets/adventures/moon-key/voice/m-everyone-6cba0412.mp3",
    "text": "Everyone means all the people.",
-   "sha256": "db4486769bb239e003fe2d30f9c48d349014a6a6038d2b1eae6a519559f1344d"
+   "sha256": "fa3a6dbb8e8c8cbf54ec31ccaf3c01409391d435e67da0715b510f22fdd944b6"
   },
   "story:moon-key:w:dinner": {
    "file": "assets/adventures/moon-key/voice/w-dinner-d6e5b758.mp3",
    "text": "dinner",
-   "sha256": "fb8ce8fcee0fdf7325a53c22b4524dbfd653d4062849460a518aaa75ace76295"
+   "sha256": "a8203054460a14ae09b98ac9cec720bea30f13c67d50e2d3520f3e1d889f1658"
   },
   "story:moon-key:m:dinner": {
    "file": "assets/adventures/moon-key/voice/m-dinner-66897cbc.mp3",
    "text": "Dinner is the food you eat in the evening.",
-   "sha256": "5a2482ee67602b1738c393bb95bce120e9d0a31b891c0095cb3cbc9331771c23"
+   "sha256": "93aeaaab6326cb6574e416abc8ca6b797c5b548b488a80a91e3a3b052b6f0ea1"
   },
   "story:moon-key:m:last": {
    "file": "assets/adventures/moon-key/voice/m-last-a4b9204e.mp3",
    "text": "Last means after all the others. The end.",
-   "sha256": "0b36d17b1b3a89c5fd348e782f032c8b14636f94e5de6feafd6ed9016b04fa02"
+   "sha256": "308f0f9d907d6bd4b988da071fcdea12a558afdf4586300c4abb0d408aa67df0"
   },
   "story:moon-key:q:mk-moon-q1": {
    "file": "assets/adventures/moon-key/voice/q-mk-moon-q1-74064084.mp3",
    "text": "Who comes when Artus rings the bell?",
-   "sha256": "dc3cad74c556bb6b03e2b8d933fafb5ac887d4193e869d2d2caf0631dac75d39"
+   "sha256": "ee0493f083f40c418584cd28bec2a623f296729a2789f94e05f5c8d306b8f3b0"
   },
   "story:moon-key:q:mk-moon-q2": {
    "file": "assets/adventures/moon-key/voice/q-mk-moon-q2-5b144458.mp3",
    "text": "What does the Owl Queen do with the gold key?",
-   "sha256": "fd2e9b6784c3b76d9af32b3b41612d3258161faeb89d1b9208ba2a63197d6ea6"
+   "sha256": "06b66150f1266b4b98bf1968e931c502a5b066432505c228317c0877a997d9bf"
   },
   "story:moon-key:q:mk-moon-q3": {
    "file": "assets/adventures/moon-key/voice/q-mk-moon-q3-5c8a7a29.mp3",
    "text": "What does Pip have at the end?",
-   "sha256": "54e5ced9bc60adbd8cc34d67fb7acc64d22263a99e292a0965d1ba18cc4dc615"
+   "sha256": "6c4641da96f7884a0eeb1e9dff6cce1a5c32acede8a6ae17de7931f5622ebc89"
   }
  }
 };
