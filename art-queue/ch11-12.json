@@ -114,9 +114,16 @@
         "Gus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c7c5da16919d551d4f2422eaede3d28f2ee9527921e984729283688127662a52",
+      "generatedAt": "2026-12-05T16:23:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-lake-b",
