@@ -24,6 +24,13 @@ Record voice on GitHub Actions, never in the session: the recording runs there, 
 - Any push that changes a request file starts its workflow again, including a merge of main into a task branch. Check the branch's Actions runs after such a push and cancel a run that is not wanted. The workflow commits to the branch, so pull before pushing again.
 - Report the run id, how many clips were recorded and anything the listening check flagged.
 
+## Chapter pictures run through the art queue
+
+Chapter and story pictures are made by Codex with built-in image generation on the parent's ChatGPT plan, not pasted into ChatGPT and not bought on fal.ai unless the user asks. The full procedure is in `art-queue/README.md`.
+
+- Claude: create `art/<batch>` from current main, write `art-queue/<batch>.json` (one entry per picture, repository reference files, `mustShow`/`mustNotShow`), run `python3 scripts/art-queue.py check`, push. Do not write CHATGPT_BATCHES paste files. When Codex has finished, view every picture, `redo` the bad ones with a note, then merge `art/<batch>` into the chapter branch.
+- Codex: when asked to process the BlitzWord art queue, follow the Codex steps in `art-queue/README.md`: one picture per generation with the listed reference files attached, check it, at most three attempts, `finish` or `flag`, commit and push to `art/<batch>` after every picture. No API key, no merging, no deployment.
+
 ## Reading Artus's automatically shared progress
 
 The existing paired iPad uploads redacted progress to the protected service. The service encrypts a readable report and writes it to the **progress-data** branch of the same repository, file **latest.enc.json**. This branch is data only; never merge it into main. Reopening/resuming the updated app and foreground sync request an update, including when the saved answers have not changed. No new pairing is needed for the already-connected iPad.
