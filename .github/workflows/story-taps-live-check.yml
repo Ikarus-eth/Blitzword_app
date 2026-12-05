@@ -1,0 +1,29 @@
+name: Verify live story word taps
+on:
+  push:
+    branches: [claude/story-taps-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 835e132a82049b8d5fa30280fc7dfc63ea65acd2
+      - name: Compare live files with merge 835e132
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/adventure-core.js?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe adventure-core.js; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html adventure-core.js game-core.js adventure-ui.js app.js content.js missions.js assets/adventures/dark-wizard/campaign.js; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="story-taps-20261205-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
