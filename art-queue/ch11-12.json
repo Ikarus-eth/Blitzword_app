@@ -546,9 +546,16 @@
         "sea turtle"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "3b89a022d44b58ac1a0e668a8a7cec13fe68ec54e3bbf8e17f6d1cb0e69efec3",
+      "generatedAt": "2026-12-05T16:58:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-cloud-a",
