@@ -411,9 +411,16 @@
         "Flint"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c7eadafca0e983cb23210d037d219645f25ba7c04898edc4415d79ab5a1b0818",
+      "generatedAt": "2026-12-05T16:45:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-past-a",
