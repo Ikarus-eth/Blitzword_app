@@ -456,9 +456,16 @@
         "Vorn"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8360b6a9014952054c2d9324c9c56371aa0078a2587e919e503d153e3b84bd0c",
+      "generatedAt": "2026-12-05T16:50:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sk-search-a",
