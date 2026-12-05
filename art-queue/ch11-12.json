@@ -317,9 +317,16 @@
         "an old bent grey dragon in a cloud hood with a small black stone at his neck (Vorn in disguise; do not show him as the huge Vorn)"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9f89ac01b61a036f6236a4d848491fcbf5f90a63578f9cf09e11f00eb728cf2d",
+      "generatedAt": "2026-12-05T16:38:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-storm-a",
