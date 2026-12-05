@@ -1243,7 +1243,7 @@ function turnPage(ui,label){ui.elapse(30000);ui.click(missionButton(ui,label));}
  s.expedition.selectedCampaign='star-trail';Core.startMission(s,'wind-tower',now);
  let ui=boot(s,{adventures:true});
  const hub=ui.get('adventureHub'),pine=hub.querySelector('[data-mission="pine-store"]');
- assert.match(ui.get('missionResume').textContent,/Keep playing again: The Falcon’s Wind Tower/);assert.equal(pine.disabled,false);
+ assert.match(ui.get('missionResume').textContent,/Continue the story: The Marmot’s Missing Stores/);assert.match(ui.get('replayResume').textContent,/Keep playing again: The Falcon’s Wind Tower/);assert.equal(pine.disabled,false);
  assert.match(hub.querySelector('[data-mission="wind-tower"]').textContent,/Treasure found · playing again/);assert.equal(hub.querySelector('[data-mission="moon-steps"]').disabled,true);
  ui.click(pine);assert.equal(ui.state().expedition.current.missionId,'pine-store');assert.match(ui.get('mission').textContent,/Marmot/);assert.equal(ui.state().expedition.missions['wind-tower'].completedAt,at);
  console.log('PASS a replay of a finished quest leaves the next open quest playable');
@@ -1664,13 +1664,34 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  console.log('PASS Moon Key: campaign 5 after Thunder Mountain, long four-page stories, recorded word, meaning and question clips with speech fallback');
 }
 {
+ // 5 December 2026: after chapter 10 a replay of The First Spark was offered as "Keep playing again" while chapter 11
+ // waited. A quest played again never hides a new one: the next new quest is the main button, the replay a text button.
+ // The Pip stories sit after their chapters as 6¾ and 9¾.
+ const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
+ for(const m of A.Data.missions)if(!['little-jet','storm-king'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(now-86400000).toISOString();
+ Object.assign(s.dragon,{xp:75077,stage:3,evolutionSeen:3,named:true,namingPromptSeen:true});
+ assert.equal(Core.startMission(s,'first-spark',now),true);assert.equal(A.of(s).current.replay,true);assert.equal(A.of(s).selectedCampaign,'lost-lights');
+ assert.equal(Core.startMissionBattle(s,now),true);assert.equal(A.of(s).current.phase,'battle','his saved replay sat in its word fight');
+ let ui=boot(s,{adventures:true,heldNarration:true});
+ assert.match(ui.get('missionResume').textContent,/Continue the story: Too Small to Fly/);assert.match(ui.get('replayResume').textContent,/Keep playing again: The First Spark/);
+ const labels=[...ui.get('adventureHub').querySelectorAll('.campaignTab')].map(t=>t.textContent.split('.')[0]);
+ assert.deepEqual(labels,['1','2','3','4','5','6','6¾','7','8','9','9¾','10','11','12']);
+ ui.click(ui.get('adventureHub').querySelectorAll('.campaignTab')[12]);assert.equal(ui.get('adventureHub').querySelector('[data-mission="jg-small"]').disabled,false);
+ ui.click(ui.get('missionResume'));assert.equal(ui.state().expedition.current.missionId,'jg-small');assert.equal(ui.state().battle,null);assert.equal(ui.state().expedition.selectedCampaign,'little-jet');
+ assert.equal(ui.state().expedition.current.replay,false);
+ // The replay can still be played: start it again and choose the text button.
+ const t=ui.state();assert.equal(Core.startMission(t,'first-spark',now),false,'a new quest in progress is not dropped for a replay');
+}
+console.log('PASS a replay never hides the next new chapter; Pip stories are tabs 6¾ and 9¾');
+
+{
  // Pip Grows Up (12 November 2026): at 44,000 XP the camp shows Pip glowing, the open quest waits behind Pip's
  // story, the story reads and asks without fights, and the last right answer starts the riding evolution.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
  for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
  let ui=boot(s,{adventures:true,heldNarration:true});
- const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,13);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(!tabs[12].disabled);
+ const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,13);assert.match(tabs[6].textContent,/^6¾\. /);assert.ok(!tabs[6].disabled);for(const i of [7,8,9,10,11,12])assert.ok(tabs[i].disabled);assert.match(tabs[12].textContent,/^12\. /);
  assert.ok(ui.get('growthStart'));assert.ok(ui.get('adventureHub').querySelector('[data-mission="mk-castle"]').disabled);
  ui.click(ui.get('missionResume'));assert.match(ui.get('mission').textContent,/This quest will wait for you/);
  ui.click(ui.get('growthStartQuest'));assert.equal(ui.state().expedition.parked.missionId,'mk-storm');assert.match(ui.get('mission').textContent,/No fights in this story/);

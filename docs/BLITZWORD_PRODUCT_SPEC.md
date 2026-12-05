@@ -1,3 +1,9 @@
+## A replay never hides the next chapter; Pip story tabs — requested 5 December 2026
+
+- A replay of a finished quest can be left in any phase, a word fight included (replaces the 1 November rule that a replay holds during a live fight); its fight is dropped and its treasure stays earned.
+- When the quest in progress is a replay of a finished quest and a new quest is open, the hub's main button continues the story with the next new quest; "Keep playing again" stays available as a text button.
+- The Pip stories appear among the chapter tabs where they happened: Pip Grows Up after chapter 6 as "6¾", Pip Learns to Fly after chapter 9 as "9¾". Chapters keep their numbers 1–12.
+
 ## Story word taps; chapters 11–12; Jet grows by XP — requested 5 December 2026
 
 The parent wants to see, now that word fights are off, whether Artus understands the new words he meets in the stories, skips them, or taps them to learn them; to fit the next chapters to his current level; and (changed the same day) for Jet to earn his own XP and grow like Pip did.

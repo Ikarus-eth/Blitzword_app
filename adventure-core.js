@@ -82,9 +82,16 @@
   }
   // Playing a finished quest again must never hold the trail hostage: outside a live fight,
   // the replay can be left for any open quest. Its treasure stays earned (1 November 2026).
+  // 5 December 2026: a replay left inside its word fight blocked chapter 11 for Artus (a First Spark replay sat in
+  // its fight phase), so a replay can now be left in any phase. Its fight is dropped; its treasure stays earned.
   function leavableReplay(s){
     const c=of(s).current;
-    return !!(c&&c.replay&&c.phase!=='complete'&&c.phase!=='battle'&&of(s).missions[c.missionId]?.completedAt);
+    return !!(c&&c.replay&&c.phase!=='complete'&&of(s).missions[c.missionId]?.completedAt);
+  }
+  // The next unfinished quest along the trail (growth stories are gates, not trail quests), or null.
+  function nextOpen(s){
+    for(const c of Data.campaigns){if(c.growth)continue;for(const id of c.missions)if(!of(s).missions[id]?.completedAt&&unlocked(s,id))return Data.byId[id];}
+    return null;
   }
   // A quest waiting for Pip's story is parked; it is resumed before any other quest starts.
   function parkable(s){const c=of(s).current;return !!(c&&['intro','story','retry'].includes(c.phase)&&!isGrowth(c.missionId));}
@@ -461,5 +468,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });

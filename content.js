@@ -3195,14 +3195,15 @@
   ];
   // Pip Grows Up: at 44,000 XP quests pause and Pip's XP is held until this story chapter is read.
   // Its last right answer takes Pip to 45,000 XP and he grows into the form Artus rides.
-  const growth={holdXP:44000,stage:2,campaign:'pip-grows'};
+  // tabAfter (5 December 2026): the chapter tab each Pip story sits after, shown as 6¾ and 9¾.
+  const growth={holdXP:44000,stage:2,campaign:'pip-grows',tabAfter:'wizard-tower'};
   // Every story gate in order. A gate whose campaign is not loaded is ignored, so Pip then grows by XP alone.
   // Pip Learns to Fly (30 November 2026, changed the same day by the parent): no XP hold. It opens only when
   // chapter 9 (ring-memory) is finished, whatever Pip's XP; Pip's XP keeps growing meanwhile, and he flies only
   // after the story. If he has less than 70,000 XP then, the last right answer tops him up to 70,000.
   const growths=[{...growth,verb:'grow',back:'Ride on Pip: back to '},
     // Chapter 10 shows Pip flying, so it opens only after this story (needsStage 3).
-    {holdXP:null,stage:3,campaign:'pip-flies',verb:'fly',back:'Fly with Pip: back to ',after:'ring-memory',
+    {holdXP:null,stage:3,campaign:'pip-flies',verb:'fly',back:'Fly with Pip: back to ',after:'ring-memory',tabAfter:'ring-memory',
       reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'}];
   // Flying Pip in fights (30 November 2026). From stage 3 the rider hovers in every fight. A quest fight against
   // one of these flying creatures is a sky battle: a sky picture instead of the place, and both sides hover.
