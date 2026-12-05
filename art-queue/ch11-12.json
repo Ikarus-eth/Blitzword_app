@@ -91,9 +91,16 @@
         "Grandma"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f2d992ff15027e502708ba790ce969c61b1bd2d37fbea807011f68dad9065ef1",
+      "generatedAt": "2026-12-05T16:20:50+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jg-lake-a",
