@@ -493,9 +493,16 @@
       "mustNotShow": [
         "dragon"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "dea39b99a7c16ae5ee708adfcbe03e6cddd7b3ba9b5b60ba3b7bf1780067ea04",
+      "generatedAt": "2026-12-06T19:37:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-train-b",
