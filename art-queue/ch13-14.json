@@ -442,9 +442,16 @@
         "Grandma"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "5e2820946f98f30509ae865232b73618747a9bf26703251a7888d742729326d8",
+      "generatedAt": "2026-12-06T19:35:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-clue-b",
