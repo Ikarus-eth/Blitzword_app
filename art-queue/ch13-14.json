@@ -215,9 +215,16 @@
         "Sunny"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "853f9032e392f7def1de01aefc456ec9c887f73de33d2d494cfda3640cef8c0a",
+      "generatedAt": "2026-12-06T19:22:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-gate-a",
