@@ -518,9 +518,16 @@
       "mustNotShow": [
         "dragon"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8c16ca45cfdab7935dc2477f487c38fb258f85c4f250d22ac6db3cb91e5564d2",
+      "generatedAt": "2026-12-06T19:40:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-street-a",
