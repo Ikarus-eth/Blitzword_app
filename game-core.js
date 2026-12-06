@@ -391,6 +391,7 @@
   // Story quests: reading a chapter to its last page earns 100 XP the first time; each question
   // answered (after any look-back) earns 50 XP once.
   function growthStory(s){return Adventure.isGrowth(Adventure.of(s).current?.missionId);}
+  const STORY_FIRST_TRY_XP=50,STORY_RETRY_XP=10,STORY_CAREFUL_XP=50;
   function finishStoryReading(s,now=Date.now(),random=Math.random){
     const result=Adventure.finishReading(s,now,random);
     if(result?.first){awardDaily(s,now);const grow=growthStory(s);result.xpEarned=awardXP(s,100,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false});Adventure.story(s).readXP=result.xpEarned;syncProgress(s,now);}
@@ -398,7 +399,13 @@
   }
   function checkStory(s,now=Date.now(),expected){
     const grow=growthStory(s),result=Adventure.checkStory(s,now,expected);
-    if(result?.correct&&result.firstSolve){awardDaily(s,now);const final=grow&&Adventure.growthRead(s);result.xpEarned=awardXP(s,50,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final)result.grows=true;Adventure.stats(s).storyQuestions[result.id].xpEarned=result.xpEarned;syncProgress(s,now);}
+    // Reading safeguards (6 December 2026): 50 XP when right the first time, 10 after a look-back; a story part with every
+    // question right the first time earns a 50 XP careful-reader bonus. Growth stories keep 50 XP for every answer.
+    if(result?.correct&&result.firstSolve){awardDaily(s,now);const final=grow&&Adventure.growthRead(s);
+      result.xpEarned=awardXP(s,grow||result.firstTry?STORY_FIRST_TRY_XP:STORY_RETRY_XP,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final)result.grows=true;
+      Adventure.stats(s).storyQuestions[result.id].xpEarned=result.xpEarned;
+      if(!grow&&result.careful&&!Adventure.of(s).current?.replay){result.bonusXp=awardXP(s,STORY_CAREFUL_XP,'riddles',now,{boost:true,trackBattle:false});}
+      syncProgress(s,now);}
     return result;
   }
   // A tap on a story word is listening support: curriculum words are noted like other support, so their

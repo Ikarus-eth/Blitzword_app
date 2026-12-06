@@ -306,7 +306,7 @@
     function storyFeedback(result,q){
       if(!result)return;const s=ctx.state(),done=result.storyDone==='end',mid=result.storyDone==='mid';
       if(result.correct&&result.grows)window.BlitzFeedback.show({kind:'success',title:ctx.dragonText('Pip is growing!'),message:'You read the whole story!'+(result.xpEarned?' +'+result.xpEarned+' XP':'')+ctx.dragonText(' Pip has 45,000 XP now.'),actions:[{label:'Watch Pip grow'}],onClose:()=>{if(!ctx.evolve())renderMission();}});
-      else if(result.correct)window.BlitzFeedback.show({kind:'success',title:done?'You finished the story part!':mid?'You finished the story!':'That’s right!',message:(done||mid?'You read it and you understood it.':'Great reading.')+(result.xpEarned?' +'+result.xpEarned+' XP':''),actions:[{label:done?'See my treasure':mid?(A.fightsSkipped(s)?'Next story':'Next fight'):'Next question'}],onClose:()=>renderMission()});
+      else if(result.correct)window.BlitzFeedback.show({kind:'success',title:done?'You finished the story part!':mid?'You finished the story!':'That’s right!',message:(done||mid?'You read it and you understood it.':'Great reading.')+(result.xpEarned?' +'+result.xpEarned+' XP':'')+(result.xpEarned&&!result.firstTry&&!result.grows?'. Right the first time gives more XP.':'')+(result.bonusXp?' Careful reader: every question right the first time! +'+result.bonusXp+' XP':''),actions:[{label:done?'See my treasure':mid?(A.fightsSkipped(s)?'Next story':'Next fight'):'Next question'}],onClose:()=>renderMission()});
       else window.BlitzFeedback.show({kind:'retry',title:'Not quite',message:'The answer is on page '+result.page+'. Let’s look again.',actions:[{label:'Look at page '+result.page,run:()=>{if(!ctx.active()||!A.lookBack(s)||!ctx.save())return false;return true;}}],onClose:()=>renderMission()});
     }
     function renderStory(screen,s,c,m){
@@ -325,12 +325,16 @@
         const nav=el('div','storyNav');let forward=null;
         if(r.page>0)nav.append(button('← Page '+r.page,'secondaryButton',()=>act(()=>A.turnStoryPage(s,r.page-1))));
         if(r.stage==='lookback')nav.append(button('Back to the question','greenButton',()=>act(()=>A.backToQuestion(s))));
-        if(r.page<st.pages.length-1)nav.append(forward=button('Next page →','greenButton',()=>{if(!forward.disabled)act(()=>A.turnStoryPage(s,r.page+1));}));
-        else if(r.stage==='read')nav.append(forward=button('I read it! Answer '+count+' questions','greenButton',()=>{if(forward.disabled)return;let result;act(()=>{result=Core.finishStoryReading(s,Date.now());});if(result?.xpEarned&&ctx.active())window.BlitzFeedback.show({kind:'success',title:'You read “'+st.title+'”!',message:'+'+result.xpEarned+' XP for reading. Now answer '+words+' questions.',actions:[{label:'Let’s go'}]});}));
+        // Reading safeguards (6 December 2026): Next pressed within 2 s of unlocking on three new pages in a row slows the rest of the story.
+        const pageKey=m.id+':'+(st.id||r.which)+':'+r.page,newest=r.stage==='read'&&r.page>=r.reached;
+        const rushCheck=(warn=true)=>{if(!newest||!pageOpened.has(pageKey))return;const since=performance.now()-pageOpened.get(pageKey)-A.storyPageWait(st,r.page,r);
+          if(A.noteStoryTurn(s,since)==='slow'&&warn)window.BlitzFeedback.show({kind:'retry',title:ctx.dragonText('Slow down, reader!'),message:ctx.dragonText('Jet wants to hear every word. Read each page slowly and tap the gold words. The next pages wait a little longer.'),actions:[{label:'I will read slowly'}]});};
+        if(r.page<st.pages.length-1)nav.append(forward=button('Next page →','greenButton',()=>{if(!forward.disabled)act(()=>{rushCheck();A.turnStoryPage(s,r.page+1);});}));
+        else if(r.stage==='read')nav.append(forward=button('I read it! Answer '+count+' questions','greenButton',()=>{if(forward.disabled)return;let result;act(()=>{rushCheck(false);result=Core.finishStoryReading(s,Date.now());});if(result?.xpEarned&&ctx.active())window.BlitzFeedback.show({kind:'success',title:'You read “'+st.title+'”!',message:'+'+result.xpEarned+' XP for reading. Now answer '+words+' questions.',actions:[{label:'Let’s go'}]});}));
         // The newest page must stay open for a minimum time before moving on; pages read before stay free.
         if(forward&&r.stage==='read'&&r.page>=r.reached){
-          const key=m.id+':'+(st.id||r.which)+':'+r.page,now=performance.now();if(!pageOpened.has(key))pageOpened.set(key,now);
-          const wait=A.storyPageWait(st,r.page),left=wait-(now-pageOpened.get(key));
+          const key=pageKey,now=performance.now();if(!pageOpened.has(key))pageOpened.set(key,now);
+          const wait=A.storyPageWait(st,r.page,r),left=wait-(now-pageOpened.get(key));
           if(left>0){forward.disabled=true;forward.classList.add('storyWait');forward.style.setProperty('--story-wait',wait+'ms');forward.style.setProperty('--story-waited',(left-wait)+'ms');
             setTimeout(()=>{if(!forward.isConnected)return;forward.disabled=false;forward.classList.remove('storyWait');},left);}
         }
@@ -338,6 +342,7 @@
       }else{
         const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,'What happened?'));
         panel.append(tappableText(q.prompt,'storyQuestion'));
+        if(!A.isGrowth(m.id)&&!c.replay)panel.append(el('p','storyTip',r.wrong?'Look at the page again, then try again.':'Right the first time gives the most XP. All right the first time: a bonus!'));
         const choices=el('div','storyAnswers');choices.setAttribute('role','group');choices.setAttribute('aria-label',q.prompt);
         // Every word in an answer can be tapped to hear it (4 December 2026); the round button or the empty part of the row chooses it.
         r.orders[r.index].forEach(id=>{const o=q.options.find(x=>x.id===id),label=ctx.dragonText(o.label),picked=r.selection===id,pick=()=>{if(!b.isConnected||!ctx.active())return;act(()=>A.chooseStory(s,id,q.id));};
@@ -345,7 +350,9 @@
           const words=tappableText(label,'storyAnswerText');row.append(b,words);row.addEventListener('click',event=>{if(event.target===row||event.target===words)pick();});choices.append(row);});panel.append(choices);
         panel.append(el('p','storyTip','Tap a word to hear it. Tap the round button to choose your answer.'));
         const actions=el('div','storyNav'),submit=button('Check my answer','greenButton',()=>{if(!submit.isConnected||!ctx.active())return;let result;act(()=>{result=Core.checkStory(s,Date.now(),q.id);});if(ctx.active())storyFeedback(result,q);});submit.disabled=!r.selection||r.wrong;
-        actions.append(submit,button('Listen to the question','textButton',()=>{if(ctx.active())sayStory(q.prompt,'q:'+q.id);}));panel.append(actions);
+        // After a miss the answers stay locked until he has looked at the page again (6 December 2026).
+        if(r.wrong)actions.append(button('Look at page '+q.page,'greenButton',()=>act(()=>A.lookBack(s))));else actions.append(submit);
+        actions.append(button('Listen to the question','textButton',()=>{if(ctx.active())sayStory(q.prompt,'q:'+q.id);}));panel.append(actions);
       }
       panel.append(button('Back to camp','textButton storyCamp',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);stamp=performance.now();
