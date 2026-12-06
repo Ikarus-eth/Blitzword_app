@@ -545,9 +545,16 @@
         "dragon",
         "letters"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "163cb3b1277655aa93a07c9ff5a620008ff66b71ccf4a27bb35cfe4a91a1eac7",
+      "generatedAt": "2026-12-06T19:41:26+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-street-b",
