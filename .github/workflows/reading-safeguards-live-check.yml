@@ -1,0 +1,29 @@
+name: Verify live reading safeguards
+on:
+  push:
+    branches: [claude/reading-safeguards-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 06ec9c1489d752569a44ea0156b80f9839048617
+      - name: Compare live files with merge 06ec9c1
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/index.html?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe index.html; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html adventure-core.js adventure-ui.js content.js game-core.js app.js adventures.css assets/adventures/dark-wizard/campaign.js; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="reading-safeguards-20261206-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
