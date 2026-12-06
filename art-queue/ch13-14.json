@@ -82,9 +82,16 @@
         "Gus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "353ccb5e07e03e2ab6bcc16fb5d2b87db3a8b61969c9aadf548e7fe413c73726",
+      "generatedAt": "2026-12-06T19:15:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-home-b",
