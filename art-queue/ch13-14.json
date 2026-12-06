@@ -704,9 +704,16 @@
         "Vorn as a man"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4d18e0a07c36929967f7bf326050356e50b6d7b76e0cd6b5ae6c120153253233",
+      "generatedAt": "2026-12-06T19:54:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-den-b",
