@@ -315,9 +315,16 @@
         "Artus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6c917c5801171b0824b26e898775a732ea7296daf4a542e36eb10a1ffee8da53",
+      "generatedAt": "2026-12-06T19:27:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-knights-a",
