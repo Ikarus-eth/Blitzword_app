@@ -239,9 +239,16 @@
         "Big Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ef1f8574bde478522a6199f5849c7ffe90ce65c37f2e2bf49380d36e94448d64",
+      "generatedAt": "2026-12-06T19:23:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-gate-b",
