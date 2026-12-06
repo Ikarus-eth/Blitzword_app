@@ -366,9 +366,16 @@
         "stone knight"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9097c42e7a453b9bbb1f3c8c8558818e11932b0a9f180a59aed192cad34a6654",
+      "generatedAt": "2026-12-06T19:29:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-hatch-a",
