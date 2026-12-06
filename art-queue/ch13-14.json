@@ -391,9 +391,16 @@
         "Pip"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8c4362516c314a8fc5544fc18ae48ee5c958178e8029d42004fe65f28189b2db",
+      "generatedAt": "2026-12-06T19:31:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-hatch-b",
