@@ -676,9 +676,16 @@
         "mouse"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1ab68138d01cd3444638124dc9e5eceebed8a5e358641cbdc37e37e7ce0f57a4",
+      "generatedAt": "2026-12-06T19:53:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-den-a",
