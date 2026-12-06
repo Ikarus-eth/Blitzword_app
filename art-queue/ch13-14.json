@@ -134,9 +134,16 @@
         "Sunny"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "77685a21d921de95bd3f2c8d05c17e6b12949f386b0ddb8cac2153a7919c5cc6",
+      "generatedAt": "2026-12-06T19:18:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-book-b",
