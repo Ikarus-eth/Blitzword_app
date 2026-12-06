@@ -109,9 +109,16 @@
         "Flint"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "80d2ef1f54f725cfc2215daaff8c6108c9e4a89e0e31f923e52f72853cd8d743",
+      "generatedAt": "2026-12-06T19:17:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-book-a",
