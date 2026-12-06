@@ -573,9 +573,16 @@
       "mustNotShow": [
         "letters"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "26eb54dcec3cf144777f6095f679406a0edb6ece0e211c664a750f2106c9f7cd",
+      "generatedAt": "2026-12-06T19:44:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-shop-a",
