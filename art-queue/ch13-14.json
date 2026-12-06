@@ -628,9 +628,16 @@
         "big black dog"
       ],
       "mustNotShow": [],
-      "status": "needs-review",
-      "attempts": 3,
-      "notes": "Attempt 1 put the burnt hand on the wrong side; attempt 2 moved the scene outdoors; attempt 3 added many extra living characters and dragons."
+      "status": "done",
+      "attempts": 4,
+      "notes": "Passed on retry: indoor shop, bare burnt left hand, removed glove on counter, Artus, Oren and the black dog.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2223d1570fa5d3aa68fba29d8a0b1441dd1ef5fac86dab623dc57b86ead9f1e2",
+      "generatedAt": "2026-12-06T20:14:54+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-zoo-a",
