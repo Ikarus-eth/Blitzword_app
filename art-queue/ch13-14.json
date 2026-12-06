@@ -758,9 +758,16 @@
         "breaking stone"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "81aed58a66efa0d3dba6412a17187e28f0acbb99a3be9f95fc67348c0b47f577",
+      "generatedAt": "2026-12-06T19:58:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-end-b",
