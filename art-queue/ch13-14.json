@@ -161,9 +161,16 @@
       "mustNotShow": [
         "readable words"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "eee7078f41ed68c21273f2648e2af2c422139f62d4ceb6c5c8f21fdbcddc7131",
+      "generatedAt": "2026-12-06T19:19:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-web-a",
