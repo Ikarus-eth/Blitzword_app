@@ -1152,8 +1152,9 @@ console.log('PASS all 79 variants animate counterattacks as the male mage while 
 }
 // Mission flows use the new default hub; the earlier tests explicitly cover Word trails.
 function missionButton(ui,label){return [...ui.get('mission').querySelectorAll('button')].find(b=>b.textContent===label);}
-// A new story page holds its forward button for up to 30 seconds; tests that are not about the wait read for that long.
-function turnPage(ui,label){ui.elapse(30000);ui.click(missionButton(ui,label));}
+// A new story page holds its forward button for up to 30 seconds; tests that are not about the wait read a little longer,
+// so the rush safeguard (Next within 2 s of unlocking on three pages in a row) does not slow their stories.
+function turnPage(ui,label){ui.elapse(33000);ui.click(missionButton(ui,label));}
 {
  const s=Core.migrate(Core.fresh());s.profile.name='Reader';s.assessment.done=true;
  let ui=boot(s,{adventures:true});assert.ok(ui.get('adventureHub').classList.contains('active'));
@@ -1707,4 +1708,23 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
  assert.equal(ui.state().dragon.xp,45000);assert.equal(ui.state().dragon.stage,2);
  ui.click(ui.document.querySelector('.questDialogButton'));assert.ok(ui.get('evolution').classList.contains('active'));assert.equal(ui.state().dragon.evolution.stage,2);
  console.log('PASS Pip Grows Up: 44,000 XP banner, waiting quest parked, story without fights, last answer grows Pip to 45,000 XP and opens the riding evolution');
+}
+{
+ // Reading safeguards (6 December 2026): Next pressed right as it unlocks on three new pages in a row shows a slow-down
+ // message and makes the next pages wait 1.5 times as long; after a miss the answers stay locked until he looks back.
+ const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
+ let ui=boot(s,{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));ui.click(ui.get('growthStartQuest'));ui.click(missionButton(ui,'Read the story'));
+ const st=A.currentStory(ui.state());assert.ok(st.pages.length>=4);
+ for(let p=0;p<3;p++){ui.elapse(A.storyPageWait(st,p)+300);ui.click(missionButton(ui,'Next page →'));if(p<2)assert.notEqual(ui.get('questDialogTitle')?.textContent,'Slow down, reader!');}
+ assert.equal(ui.get('questDialogTitle').textContent,'Slow down, reader!');ui.click(ui.document.querySelector('.questDialogButton'));
+ assert.equal(A.story(ui.state()).slow,true);const last=st.pages.length-1;
+ if(last===3){ui.elapse(A.storyPageWait(st,3)+300);assert.ok(missionButton(ui,'I read it! Answer 3 questions').disabled,'slow page still waiting');
+   ui.elapse(A.storyPageWait(st,3,{slow:true}));ui.click(missionButton(ui,'I read it! Answer 3 questions'));ui.click(ui.document.querySelector('.questDialogButton'));}
+ const q=A.storyQuestion(ui.state()),wrong=q.options.find(o=>o.id!==q.answer).id;
+ ui.click(ui.get('mission').querySelector('[data-story-choice="'+wrong+'"]'));ui.click(missionButton(ui,'Check my answer'));assert.equal(ui.get('questDialogTitle').textContent,'Not quite');
+ ui.document.querySelector('.questDialog')?.remove?.();ui.click(ui.get('mission').querySelector('[data-story-choice="'+q.answer+'"]'));assert.equal(A.story(ui.state()).selection,wrong,'answers locked after a miss');
+ assert.ok(missionButton(ui,'Look at page '+q.page));
+ console.log('PASS reading safeguards: three rushed pages show Slow down and lengthen the wait; after a miss the answers stay locked until a look-back');
 }

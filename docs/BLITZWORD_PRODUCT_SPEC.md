@@ -1388,3 +1388,9 @@ The parent asked for the next two chapters as one story arc: a dark wizard takes
 - The parent declined more review turns in battles (21 November 2026); new words keep their share. Story reading is the main check of older words.
 - Story pictures for this arc come from ChatGPT, kept few: one picture per story part. The eleven creatures Artus chose on 20 November are cut out of his chosen pictures without redrawing.
 
+## Story reading safeguards (6 December 2026)
+Parent's decision after Artus rushed through stories (pages left the moment Next unlocked, few gold-word taps, first-try answers down from 71% to 34%):
+- A story question earns 50 XP when right the first time and 10 XP after a miss and look-back (more during an XP boost). Every question of a story part right the first time adds a 50 XP careful-reader bonus. Growth stories keep 50 XP per answer. The question screen says that right the first time gives the most XP.
+- After a wrong answer the answers stay locked until he has looked at the page again ("Look at page N", then "Back to the question"); closing the dialog no longer allows a guess.
+- When Next is pressed within 2 s of unlocking on three new pages in a row, a "Slow down, reader!" message appears and the rest of that story waits 1.5 times as long per page (at most 45 s). A slow turn resets the streak. Each reading record keeps `fastTurns` and `slowed`.
+

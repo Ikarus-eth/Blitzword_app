@@ -77,8 +77,9 @@ test('reading needs every page; questions keep their order through reloads; a mi
   const q=A.storyQuestion(s);assert.equal(A.chooseStory(s,'2',q.id),true);const miss=C.checkStory(s,now,q.id);
   assert.deepEqual(miss,{correct:false,page:q.page});assert.equal(A.of(s).current.hearts,hearts);
   assert.equal(C.checkStory(s,now,q.id),false,'cannot retry without looking back');
+  assert.equal(A.chooseStory(s,'0',q.id),false,'answers stay locked until he looks back');
   assert.equal(A.lookBack(s),true);assert.equal(A.story(s).page,q.page-1);assert.equal(A.turnStoryPage(s,0),true);assert.equal(A.backToQuestion(s),true);
-  A.chooseStory(s,'0',q.id);const right=C.checkStory(s,now,q.id);assert.equal(right.correct,true);assert.ok(right.xpEarned>=50);
+  A.chooseStory(s,'0',q.id);const right=C.checkStory(s,now,q.id);assert.equal(right.correct,true);assert.equal(right.firstTry,false);assert.ok(right.xpEarned>=10&&right.xpEarned<50,String(right.xpEarned));
   for(const next of m.story.questions.slice(1)){A.chooseStory(s,'0',next.id);assert.equal(C.checkStory(s,now,next.id).correct,true);}
   assert.equal(A.of(s).current.phase,'complete');assert.ok(A.stats(s,'tm-jet-missing').completedAt);
   assert.deepEqual(A.stats(s,'tm-jet-missing').storyLast,{words:m.mid.words+m.story.words,taps:0,meanings:0,firstTry:4,questions:5,stories:2,at:new Date(now).toISOString()});

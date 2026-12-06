@@ -346,7 +346,17 @@
   function storyTimeId(s){const r=story(s),m=current(s);if(!r||!m)return null;return 'story:'+m.id+':'+(r.which===0?'mid:':'')+(r.stage==='quiz'?'q'+r.index:'p'+r.page);}
   // A new page's Next button waits half a second per word (10–30 s) so a double tap cannot skip a page unread.
   const STORY_PAGE_MIN_MS_PER_WORD=500,STORY_PAGE_MIN_MS=10000,STORY_PAGE_MAX_WAIT_MS=30000;
-  function storyPageWait(st,page){return Math.min(STORY_PAGE_MAX_WAIT_MS,Math.max(STORY_PAGE_MIN_MS,storyPageWords(st,page)*STORY_PAGE_MIN_MS_PER_WORD));}
+  // Reading safeguards (6 December 2026): after three newest pages in a row left within 2 s of the Next button unlocking,
+  // the rest of that story reads slower: every later page waits 1.5 times as long (at most 45 s).
+  const STORY_RUSH_MS=2000,STORY_RUSH_PAGES=3,STORY_SLOW_FACTOR=1.5,STORY_SLOW_MAX_WAIT_MS=45000;
+  function storyPageWait(st,page,r){const base=Math.min(STORY_PAGE_MAX_WAIT_MS,Math.max(STORY_PAGE_MIN_MS,storyPageWords(st,page)*STORY_PAGE_MIN_MS_PER_WORD));
+    return r?.slow?Math.min(STORY_SLOW_MAX_WAIT_MS,Math.round(base*STORY_SLOW_FACTOR)):base;}
+  function noteStoryTurn(s,sinceUnlockMs){
+    const r=story(s);if(!r||r.stage!=='read'||!Number.isFinite(sinceUnlockMs))return false;
+    const fast=sinceUnlockMs<STORY_RUSH_MS;r.rush=fast?(r.rush||0)+1:0;r.fastTurns=(r.fastTurns||0)+(fast?1:0);
+    if(r.rush>=STORY_RUSH_PAGES&&!r.slow){r.slow=true;return 'slow';}
+    return fast?'fast':'ok';
+  }
   function storyTimeCap(s){const r=story(s);return r?.stage==='quiz'?STORY_QUESTION_CAP_MS:Math.max(20000,storyPageWords(currentStory(s),r.page)*STORY_PAGE_MS_PER_WORD);}
   function turnStoryPage(s,page){
     const r=story(s),st=currentStory(s);if(!r||!Number.isInteger(page)||page<0||page>=st.pages.length)return false;
@@ -366,7 +376,7 @@
     const words=pages.reduce((n,p)=>n+p.words,0),ms=pages.reduce((n,p)=>n+p.ms,0);
     const entry={part:r.which===0?'mid':'end',title:st.title||null,startedAt:r.startedAt||null,at:date(now),words,ms,
       wpm:ms>0?Math.round(words/(ms/60000)):null,taps:Object.values(r.taps||{}).reduce((a,b)=>a+b,0),
-      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,replay:!!of(s).current?.replay,pages,
+      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,fastTurns:r.fastTurns||0,slowed:!!r.slow,replay:!!of(s).current?.replay,pages,
       ...storyWordUse(s,r,st)};
     const list=stats(s).storyReadings ||= [];list.push(entry);while(list.length>STORY_READINGS_KEPT)list.shift();
     r.readTaps={...(r.taps||{})};
@@ -410,8 +420,9 @@
   function lookBack(s){const r=story(s),q=storyQuestion(s);if(!r||r.stage!=='quiz'||!q)return false;r.stage='lookback';r.page=q.page-1;return true;}
   function backToQuestion(s){const r=story(s);if(!r||r.stage!=='lookback')return false;r.stage='quiz';r.wrong=false;r.selection=null;return true;}
   function chooseStory(s,id,expected){
-    const r=story(s),q=storyQuestion(s);if(!r||r.stage!=='quiz'||!q||q.id!==expected||!q.options.some(o=>o.id===id))return false;
-    r.selection=id;r.wrong=false;return true;
+    // After a wrong answer he must look at the page again before choosing (6 December 2026).
+    const r=story(s),q=storyQuestion(s);if(!r||r.stage!=='quiz'||r.wrong||!q||q.id!==expected||!q.options.some(o=>o.id===id))return false;
+    r.selection=id;return true;
   }
   function readSummary(r,st){return {words:st.words,taps:Object.values(r.taps).reduce((a,b)=>a+b,0),meanings:Object.keys(r.meanings).length,firstTry:r.answers.filter(a=>a.firstTry).length,questions:st.questions.length};}
   function checkStory(s,now,expected){
@@ -419,7 +430,7 @@
     const correct=r.selection===q.answer,records=stats(s).storyQuestions ||= {},record=records[q.id] ||= {attempts:0,solves:0};
     record.attempts++;record.first ||= {selection:r.selection,correct,at:date(now),taps:Object.values(r.taps).reduce((a,b)=>a+b,0)};
     if(!correct){r.wrong=true;r.missedCurrent=true;r.misses=(r.misses||0)+1;return {correct:false,page:q.page};}
-    record.solves++;record.solvedAt=date(now);r.answers[r.index]={id:q.id,firstTry:!r.missedCurrent};
+    record.solves++;record.solvedAt=date(now);const firstTry=!r.missedCurrent;r.answers[r.index]={id:q.id,firstTry};
     r.index++;r.selection=null;r.wrong=false;r.missedCurrent=false;
     const firstSolve=record.solves===1,finished=r.index===st.questions.length;
     if(finished)noteAnswerTaps(s,r,st);
@@ -428,7 +439,8 @@
       const end=readSummary(r,st),mid=c.midRead,both=mid?Object.fromEntries(Object.keys(end).map(k=>[k,end[k]+mid[k]])):end;
       stats(s).storyLast={...both,stories:mid?2:1,at:date(now)};complete(s,now);
     }
-    return {correct:true,firstSolve,id:q.id,done:finished,storyDone:finished?(r.which===0?'mid':'end'):null};
+    const careful=finished&&st.questions.every((_,i)=>r.answers[i]?.firstTry);
+    return {correct:true,firstSolve,firstTry,careful,id:q.id,done:finished,storyDone:finished?(r.which===0?'mid':'end'):null};
   }
   function noteStoryTap(s,word,kind='sound'){
     const r=story(s);if(!r||typeof word!=='string')return false;
@@ -468,5 +480,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });
