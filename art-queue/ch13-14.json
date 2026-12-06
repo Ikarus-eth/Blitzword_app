@@ -188,9 +188,16 @@
         "snail"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7c8ac00f533f250fcb6e4e87504ac9fe1cfebe64cac0f49e77eadd5b20501d82",
+      "generatedAt": "2026-12-06T19:20:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-web-b",
