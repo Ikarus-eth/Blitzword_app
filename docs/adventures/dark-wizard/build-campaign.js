@@ -83,6 +83,36 @@ const meta = {
     intro: 'Fly all night with the gold egg. Read part 6.', ending: 'You read part 6! The egg is moving.' },
   'sk-hatch': { name: 'Jet Will Try', place: 'The Warm Island', families: ['night-kiwi', 'red-phoenix'], goal: 'See the egg open.', item: 'A baby dragon', symbol: 'star', chapterFinale: true,
     intro: 'The sun is coming up. Read the end of chapter 12.', ending: 'You finished chapter 12! Jet is ready to grow.' },
+  // Chapters 13 and 14 (6 December 2026): Jet and the Ninety-Nine Eggs, and The Toy Maker. Creatures from earlier chapters
+  // that fit each place; with word fights off they are only met.
+  'ne-home': { name: 'Sunny Eats Everything', place: 'Grandma’s Kitchen', families: ['hazel-hare', 'amber-newt'], goal: 'Take Sunny home.', item: 'A bowl of hot sugar', symbol: 'lamp',
+    intro: 'Jet is home, and he is bigger now. Read part 1 of chapter 13.', ending: 'You read part 1! A baby’s first fire is strong magic.' },
+  'ne-book': { name: 'The Old Book', place: 'Oren’s Tower', families: ['ink-raven', 'moon-moth'], goal: 'Read the Book of the Sky.', item: 'A poem with no ending', symbol: 'book',
+    intro: 'Oren has a very old book. Read part 2.', ending: 'You read part 2! Somebody cut out the last page.' },
+  'ne-web': { name: 'The Spider’s Secret', place: 'Grandma’s Garden', families: ['gem-spider', 'honey-wasp'], goal: 'Find out how a net holds.', item: 'One true line', symbol: 'leaf',
+    intro: 'The rain stops for an afternoon. Read part 3.', ending: 'You read part 3! One line holds all the rest.' },
+  'ne-gate': { name: 'The Storm Wolves', place: 'The White Gate', families: ['fern-wolf', 'storm-griffin'], goal: 'Get Rubi out of the net.', item: 'A broken net', symbol: 'key',
+    intro: 'Rubi is still in the net by the gate. Read part 4.', ending: 'You read part 4! The queen is free.' },
+  'ne-count': { name: 'Ninety-Nine', place: 'The Sky Mountain', families: ['gale-falcon', 'cloud-yak'], goal: 'Count the sky dragons.', item: 'A plan for the eggs', symbol: 'star',
+    intro: 'The sky dragons come out of the caves. Read part 5.', ending: 'You read part 5! Eighty dragons wait by the castle.' },
+  'ne-knights': { name: 'The Stone Knights', place: 'The Castle of Storms', families: ['snail-knight', 'stone-ram'], goal: 'Get Pip out of the net.', item: 'A gold sun in four quarters', symbol: 'chest',
+    intro: 'Stone knights stand on every stair. Read part 6.', ending: 'You read part 6! Pip is free, and the eggs are moving.' },
+  'ne-hatch': { name: 'Where Is Vorn?', place: 'The Egg Room', families: ['red-phoenix', 'lantern-wisp'], goal: 'Free the babies.', item: 'A ticket to the city', symbol: 'stone', chapterFinale: true,
+    intro: 'The eggs are opening. Read the end of chapter 13.', ending: 'You finished chapter 13! The babies are free, but Vorn took Sunny.' },
+  'tm-clue': { name: 'Clues in the Kitchen', place: 'Grandma’s Kitchen', families: ['pine-marten', 'cloak-raccoon'], goal: 'Find out where Vorn went.', item: 'A little gold scale', symbol: 'map',
+    intro: 'Who took Sunny? Look for clues. Read part 1 of chapter 14.', ending: 'You read part 1! Jet is a dog now.' },
+  'tm-train': { name: 'A Dog on the Train', place: 'The Train', families: ['velvet-shrew', 'echo-lizard'], goal: 'Take the train to the city.', item: 'A piece of cold cloud', symbol: 'lamp',
+    intro: 'The train to the city is here. Read part 2.', ending: 'You read part 2! Vorn goes to a toy shop.' },
+  'tm-street': { name: 'Dragons in the Window', place: 'The City', families: ['copper-scorpion', 'slate-pangolin'], goal: 'Find the toy shop.', item: 'A gold toy dragon', symbol: 'map',
+    intro: 'The city is big and full of people. Read part 3.', ending: 'You read part 3! The toy maker smiled at Artus.' },
+  'tm-shop': { name: 'The Toy Maker Knows', place: 'The Toy Shop', families: ['chest-mimic', 'petal-chameleon'], goal: 'Talk to the toy maker.', item: 'A red balloon of storm', symbol: 'chest',
+    intro: 'A little bell is on the door. Read part 4.', ending: 'You read part 4! The toy maker is Max.' },
+  'tm-zoo': { name: 'The Elephant’s Secret', place: 'The City Zoo', families: ['stripe-zebra', 'sun-tiger'], goal: 'Find Sunny in the zoo.', item: 'A piece of banana', symbol: 'leaf',
+    intro: 'It is midnight, and something gold is in the zoo. Read part 5.', ending: 'You read part 5! Vorn took Jet and Sunny.' },
+  'tm-den': { name: 'The Last Page', place: 'Under the Toy Shop', families: ['briar-bat', 'quartz-mole'], goal: 'Find the den.', item: 'The last page of the book', symbol: 'book',
+    intro: 'Stairs go down under the shop. Read part 6.', ending: 'You read part 6! Fire that is given grows.' },
+  'tm-end': { name: 'Sunny’s Birthday', place: 'Grandma’s Garden', families: ['lake-swan', 'night-kiwi'], goal: 'Break the last piece of the ring.', item: 'A little wooden dragon', symbol: 'star', finale: true,
+    intro: 'Sunny looks at Jet. Read the end of the story.', ending: 'You read the whole story by yourself! The ring is gone. But where is Vorn?' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
 const checks = require('./word-checks.js');
@@ -109,7 +139,14 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   ending: 'You finished chapter 11! Vorn has the eggs, and Jet flew away into the storm.' },
   12: { id: 'storm-king', name: 'The Storm King', shortName: 'Storm King', prize: 'Finder of Jet', needsStage: 3,
   intro: 'Vorn’s storm is everywhere, and Jet is gone. Can you find him?',
-  ending: 'You read the whole story by yourself! Jet is ready to grow up.' } };
+  ending: 'You read the whole story by yourself! Jet is ready to grow up.' },
+  // Chapters 13 and 14 (6 December 2026): Jet is Big Jet here, so they wait for his first growth story as well as their pictures.
+  13: { id: 'ninety-nine', name: 'Jet and the Ninety-Nine Eggs', shortName: 'Ninety-Nine Eggs', prize: 'Finder of the True Line', needsStage: 3,
+  intro: 'Vorn has Pip, Rubi and ninety nine eggs. An old book, a spider and a little fire may be enough.',
+  ending: 'You finished chapter 13! The babies are free, but Vorn took Sunny.' },
+  14: { id: 'toy-maker', name: 'The Toy Maker', shortName: 'Toy Maker', prize: 'Detective of the City', needsStage: 3,
+  intro: 'Who took Sunny? Look for clues, take the train to the city and find the toy maker.',
+  ending: 'You read the whole story by yourself! The last piece of the ring is gone. But where is Vorn?' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
 // chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures;
@@ -132,7 +169,8 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
 // Covers reuse a quest picture (no extra ChatGPT pictures).
 const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnight; black smoke takes Jet.'], 8: ['wf-ring-b', 'Pip’s flame breaks Grax’s staff on a black rock in the storm.'],
   9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'],
-  11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'] };
+  11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'],
+  13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
   ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));

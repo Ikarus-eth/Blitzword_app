@@ -1,0 +1,1989 @@
+{
+ "version": "dark-wizard-ch1314-20261206-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1314",
+ "say": {},
+ "slow": [
+  "w:sunny",
+  "w:ant",
+  "w:bee",
+  "w:den",
+  "w:pet",
+  "w:bus",
+  "w:fur",
+  "w:set",
+  "w:pay",
+  "w:salt",
+  "w:pear",
+  "w:toy",
+  "w:shoe",
+  "w:woof",
+  "w:web",
+  "w:sell",
+  "w:skip",
+  "w:trip"
+ ],
+ "items": [
+  {
+   "id": "w:apple",
+   "text": "apple"
+  },
+  {
+   "id": "m:apple",
+   "text": "An apple is a round fruit. It can be red or green."
+  },
+  {
+   "id": "w:pear",
+   "text": "pear"
+  },
+  {
+   "id": "m:pear",
+   "text": "A pear is a green or yellow fruit, thin at the top and round at the end."
+  },
+  {
+   "id": "w:lemon",
+   "text": "lemon"
+  },
+  {
+   "id": "m:lemon",
+   "text": "A lemon is a yellow fruit. It is not sweet."
+  },
+  {
+   "id": "w:biscuit",
+   "text": "biscuit"
+  },
+  {
+   "id": "m:biscuit",
+   "text": "A biscuit is a small, hard, sweet cake."
+  },
+  {
+   "id": "w:juice",
+   "text": "juice"
+  },
+  {
+   "id": "m:juice",
+   "text": "Juice is a drink that you make from fruit."
+  },
+  {
+   "id": "w:salt",
+   "text": "salt"
+  },
+  {
+   "id": "m:salt",
+   "text": "Salt is white, but it is not sweet. You put a little on your food."
+  },
+  {
+   "id": "w:sugar",
+   "text": "sugar"
+  },
+  {
+   "id": "m:sugar",
+   "text": "Sugar is white and very sweet. It makes cakes sweet."
+  },
+  {
+   "id": "w:meat",
+   "text": "meat"
+  },
+  {
+   "id": "m:meat",
+   "text": "Meat is food that comes from an animal."
+  },
+  {
+   "id": "w:chapter",
+   "text": "chapter"
+  },
+  {
+   "id": "m:chapter",
+   "text": "A chapter is like a small story inside a big book."
+  },
+  {
+   "id": "w:title",
+   "text": "title"
+  },
+  {
+   "id": "m:title",
+   "text": "The title is the name of a book."
+  },
+  {
+   "id": "w:sentence",
+   "text": "sentence"
+  },
+  {
+   "id": "m:sentence",
+   "text": "A sentence is a group of words that says one thing."
+  },
+  {
+   "id": "w:poem",
+   "text": "poem"
+  },
+  {
+   "id": "m:poem",
+   "text": "A poem is like a song with no music. Some words sound the same at the end."
+  },
+  {
+   "id": "w:wrote",
+   "text": "wrote"
+  },
+  {
+   "id": "m:wrote",
+   "text": "Wrote means put words on paper, before now."
+  },
+  {
+   "id": "w:ending",
+   "text": "ending"
+  },
+  {
+   "id": "m:ending",
+   "text": "The ending is the last part of a story."
+  },
+  {
+   "id": "w:spider",
+   "text": "spider"
+  },
+  {
+   "id": "m:spider",
+   "text": "A spider is a small animal with eight legs. It makes a web."
+  },
+  {
+   "id": "w:ant",
+   "text": "ant"
+  },
+  {
+   "id": "m:ant",
+   "text": "An ant is a very small animal with six legs. Ants are very strong."
+  },
+  {
+   "id": "w:bee",
+   "text": "bee"
+  },
+  {
+   "id": "m:bee",
+   "text": "A bee is a small yellow and black animal with wings. Bees make honey."
+  },
+  {
+   "id": "w:butterfly",
+   "text": "butterfly"
+  },
+  {
+   "id": "m:butterfly",
+   "text": "A butterfly is a small animal with big, lovely wings."
+  },
+  {
+   "id": "w:snail",
+   "text": "snail"
+  },
+  {
+   "id": "m:snail",
+   "text": "A snail is a small, slow animal. It carries its house on its back."
+  },
+  {
+   "id": "w:worm",
+   "text": "worm"
+  },
+  {
+   "id": "m:worm",
+   "text": "A worm is long and thin with no legs. It lives in the ground."
+  },
+  {
+   "id": "w:pick",
+   "text": "pick"
+  },
+  {
+   "id": "m:pick",
+   "text": "To pick is to choose one."
+  },
+  {
+   "id": "w:false",
+   "text": "false"
+  },
+  {
+   "id": "m:false",
+   "text": "False means not true."
+  },
+  {
+   "id": "w:wolf",
+   "text": "wolf"
+  },
+  {
+   "id": "m:wolf",
+   "text": "A wolf is a wild animal with long teeth, a little like a big fox."
+  },
+  {
+   "id": "w:fur",
+   "text": "fur"
+  },
+  {
+   "id": "m:fur",
+   "text": "Fur is the soft hair of an animal."
+  },
+  {
+   "id": "w:set",
+   "text": "set"
+  },
+  {
+   "id": "m:set",
+   "text": "To set off is to begin a journey."
+  },
+  {
+   "id": "w:square",
+   "text": "square"
+  },
+  {
+   "id": "m:square",
+   "text": "A square has four sides that are all the same."
+  },
+  {
+   "id": "w:double",
+   "text": "double"
+  },
+  {
+   "id": "m:double",
+   "text": "Double is two times as many."
+  },
+  {
+   "id": "w:sixty",
+   "text": "sixty"
+  },
+  {
+   "id": "m:sixty",
+   "text": "Sixty is six tens: 60."
+  },
+  {
+   "id": "w:seventy",
+   "text": "seventy"
+  },
+  {
+   "id": "m:seventy",
+   "text": "Seventy is seven tens: 70."
+  },
+  {
+   "id": "w:eighty",
+   "text": "eighty"
+  },
+  {
+   "id": "m:eighty",
+   "text": "Eighty is eight tens: 80."
+  },
+  {
+   "id": "w:ninety",
+   "text": "ninety"
+  },
+  {
+   "id": "m:ninety",
+   "text": "Ninety is nine tens: 90."
+  },
+  {
+   "id": "w:number",
+   "text": "number"
+  },
+  {
+   "id": "m:number",
+   "text": "A number tells you how many: one, two, ten, a hundred."
+  },
+  {
+   "id": "w:total",
+   "text": "total"
+  },
+  {
+   "id": "m:total",
+   "text": "The total is all of them, put together."
+  },
+  {
+   "id": "w:plus",
+   "text": "plus"
+  },
+  {
+   "id": "m:plus",
+   "text": "Plus is when you put more with it. Ten plus one is eleven."
+  },
+  {
+   "id": "w:minus",
+   "text": "minus"
+  },
+  {
+   "id": "m:minus",
+   "text": "Minus is when you take some away. Ten minus one is nine."
+  },
+  {
+   "id": "w:knight",
+   "text": "knight"
+  },
+  {
+   "id": "m:knight",
+   "text": "A knight is a man who fights for a king, with a big sword."
+  },
+  {
+   "id": "w:quarter",
+   "text": "quarter"
+  },
+  {
+   "id": "m:quarter",
+   "text": "A quarter is one of four pieces that are all as big as each other."
+  },
+  {
+   "id": "w:equal",
+   "text": "equal"
+  },
+  {
+   "id": "m:equal",
+   "text": "Equal means the same, as big as each other."
+  },
+  {
+   "id": "w:build",
+   "text": "build"
+  },
+  {
+   "id": "m:build",
+   "text": "To build is to make something big, like a house or a wall."
+  },
+  {
+   "id": "w:shared",
+   "text": "shared"
+  },
+  {
+   "id": "m:shared",
+   "text": "Shared means gave some of what you had to others."
+  },
+  {
+   "id": "w:kick",
+   "text": "kick"
+  },
+  {
+   "id": "m:kick",
+   "text": "To kick is to hit with your foot."
+  },
+  {
+   "id": "w:live",
+   "text": "live"
+  },
+  {
+   "id": "m:live",
+   "text": "To live in a place is to have your home there."
+  },
+  {
+   "id": "w:fifth",
+   "text": "fifth"
+  },
+  {
+   "id": "m:fifth",
+   "text": "Fifth means number five in a row: first, second, third, fourth, fifth."
+  },
+  {
+   "id": "w:sixth",
+   "text": "sixth"
+  },
+  {
+   "id": "m:sixth",
+   "text": "Sixth is number six in a line."
+  },
+  {
+   "id": "w:seventh",
+   "text": "seventh"
+  },
+  {
+   "id": "m:seventh",
+   "text": "Seventh is number seven in a line."
+  },
+  {
+   "id": "w:eighth",
+   "text": "eighth"
+  },
+  {
+   "id": "m:eighth",
+   "text": "Eighth is number eight in a line: after the seventh, before the ninth."
+  },
+  {
+   "id": "w:ninth",
+   "text": "ninth"
+  },
+  {
+   "id": "m:ninth",
+   "text": "Ninth is number nine in a line: after the eighth, before the tenth."
+  },
+  {
+   "id": "w:trip",
+   "text": "trip"
+  },
+  {
+   "id": "m:trip",
+   "text": "A trip is a short journey to a place and back."
+  },
+  {
+   "id": "w:skip",
+   "text": "skip"
+  },
+  {
+   "id": "m:skip",
+   "text": "To skip is to jump on one foot and then the other."
+  },
+  {
+   "id": "w:ticket",
+   "text": "ticket"
+  },
+  {
+   "id": "m:ticket",
+   "text": "A ticket is a piece of paper you need to go on a train or a bus."
+  },
+  {
+   "id": "w:train",
+   "text": "train"
+  },
+  {
+   "id": "m:train",
+   "text": "A train is a lot of long cars that go on lines on the ground."
+  },
+  {
+   "id": "w:station",
+   "text": "station"
+  },
+  {
+   "id": "m:station",
+   "text": "A station is the place where you get on and off a train."
+  },
+  {
+   "id": "w:city",
+   "text": "city"
+  },
+  {
+   "id": "m:city",
+   "text": "A city is a very big town with lots of houses and people."
+  },
+  {
+   "id": "w:yesterday",
+   "text": "yesterday"
+  },
+  {
+   "id": "m:yesterday",
+   "text": "Yesterday is the day before today."
+  },
+  {
+   "id": "w:shoe",
+   "text": "shoe"
+  },
+  {
+   "id": "m:shoe",
+   "text": "A shoe is what you wear on your foot when you go out."
+  },
+  {
+   "id": "w:foot",
+   "text": "foot"
+  },
+  {
+   "id": "m:foot",
+   "text": "A foot is at the end of your leg. You stand on your feet."
+  },
+  {
+   "id": "w:dog",
+   "text": "dog"
+  },
+  {
+   "id": "m:dog",
+   "text": "A dog is an animal that lives with people. It says woof."
+  },
+  {
+   "id": "w:puppy",
+   "text": "puppy"
+  },
+  {
+   "id": "m:puppy",
+   "text": "A puppy is a very young dog."
+  },
+  {
+   "id": "w:kitten",
+   "text": "kitten"
+  },
+  {
+   "id": "m:kitten",
+   "text": "A kitten is a very young cat."
+  },
+  {
+   "id": "w:pet",
+   "text": "pet"
+  },
+  {
+   "id": "m:pet",
+   "text": "A pet is an animal that lives in your house with you."
+  },
+  {
+   "id": "w:engine",
+   "text": "engine"
+  },
+  {
+   "id": "m:engine",
+   "text": "An engine is the thing that makes a train or a car go."
+  },
+  {
+   "id": "w:driver",
+   "text": "driver"
+  },
+  {
+   "id": "m:driver",
+   "text": "A driver makes a car, a bus or a train go."
+  },
+  {
+   "id": "w:drove",
+   "text": "drove"
+  },
+  {
+   "id": "m:drove",
+   "text": "Drove means made a car, a bus or a train go, before now."
+  },
+  {
+   "id": "w:street",
+   "text": "street"
+  },
+  {
+   "id": "m:street",
+   "text": "A street is a road in a town, with houses or shops on each side."
+  },
+  {
+   "id": "w:bus",
+   "text": "bus"
+  },
+  {
+   "id": "m:bus",
+   "text": "A bus is like a long car that carries a lot of people."
+  },
+  {
+   "id": "w:bicycle",
+   "text": "bicycle"
+  },
+  {
+   "id": "m:bicycle",
+   "text": "A bicycle has two wheels. You make it go with your feet."
+  },
+  {
+   "id": "w:shop",
+   "text": "shop"
+  },
+  {
+   "id": "m:shop",
+   "text": "A shop is a place where you can buy things."
+  },
+  {
+   "id": "w:truck",
+   "text": "truck"
+  },
+  {
+   "id": "m:truck",
+   "text": "A truck is a big car that carries heavy things."
+  },
+  {
+   "id": "w:country",
+   "text": "country"
+  },
+  {
+   "id": "m:country",
+   "text": "The country is the land with fields and farms, a long way from the city."
+  },
+  {
+   "id": "w:woman",
+   "text": "woman"
+  },
+  {
+   "id": "m:woman",
+   "text": "A woman is a grown up girl."
+  },
+  {
+   "id": "w:women",
+   "text": "women"
+  },
+  {
+   "id": "m:women",
+   "text": "Women is the word for more than one woman."
+  },
+  {
+   "id": "w:toy",
+   "text": "toy"
+  },
+  {
+   "id": "m:toy",
+   "text": "A toy is a thing that children play with."
+  },
+  {
+   "id": "w:doll",
+   "text": "doll"
+  },
+  {
+   "id": "m:doll",
+   "text": "A doll is a toy that looks like a little person."
+  },
+  {
+   "id": "w:teddy",
+   "text": "teddy"
+  },
+  {
+   "id": "m:teddy",
+   "text": "A teddy is a soft toy bear."
+  },
+  {
+   "id": "w:puzzle",
+   "text": "puzzle"
+  },
+  {
+   "id": "m:puzzle",
+   "text": "A puzzle is a picture in lots of pieces that you put together."
+  },
+  {
+   "id": "w:balloon",
+   "text": "balloon"
+  },
+  {
+   "id": "m:balloon",
+   "text": "A balloon is a thin round bag full of air."
+  },
+  {
+   "id": "w:price",
+   "text": "price"
+  },
+  {
+   "id": "m:price",
+   "text": "The price is how much money you have to pay for something."
+  },
+  {
+   "id": "w:pay",
+   "text": "pay"
+  },
+  {
+   "id": "m:pay",
+   "text": "To pay is to give the money for something."
+  },
+  {
+   "id": "w:buy",
+   "text": "buy"
+  },
+  {
+   "id": "m:buy",
+   "text": "To buy is to give money and take a thing for it."
+  },
+  {
+   "id": "w:zoo",
+   "text": "zoo"
+  },
+  {
+   "id": "m:zoo",
+   "text": "A zoo is a place where people keep animals so that you can go and see them."
+  },
+  {
+   "id": "w:elephant",
+   "text": "elephant"
+  },
+  {
+   "id": "m:elephant",
+   "text": "An elephant is a very big grey animal with big ears and a long nose."
+  },
+  {
+   "id": "w:monkey",
+   "text": "monkey"
+  },
+  {
+   "id": "m:monkey",
+   "text": "A monkey is an animal with a long tail. It can climb trees very quickly."
+  },
+  {
+   "id": "w:mouse",
+   "text": "mouse"
+  },
+  {
+   "id": "m:mouse",
+   "text": "A mouse is a very small animal with a long tail."
+  },
+  {
+   "id": "w:deer",
+   "text": "deer"
+  },
+  {
+   "id": "m:deer",
+   "text": "A deer is a fast animal with long legs. The boy deer have horns."
+  },
+  {
+   "id": "w:rabbit",
+   "text": "rabbit"
+  },
+  {
+   "id": "m:rabbit",
+   "text": "A rabbit is a small animal with long ears and a short tail."
+  },
+  {
+   "id": "w:den",
+   "text": "den"
+  },
+  {
+   "id": "m:den",
+   "text": "A den is a secret room, like the home of a wild animal."
+  },
+  {
+   "id": "w:messy",
+   "text": "messy"
+  },
+  {
+   "id": "m:messy",
+   "text": "Messy is when things are all over the place."
+  },
+  {
+   "id": "w:drawing",
+   "text": "drawing"
+  },
+  {
+   "id": "m:drawing",
+   "text": "A drawing is a picture that somebody makes with a pencil."
+  },
+  {
+   "id": "w:drew",
+   "text": "drew"
+  },
+  {
+   "id": "m:drew",
+   "text": "Drew means made a picture, before now."
+  },
+  {
+   "id": "w:draw",
+   "text": "draw"
+  },
+  {
+   "id": "m:draw",
+   "text": "To draw is to make a picture with a pencil. To draw out is to pull out slowly."
+  },
+  {
+   "id": "w:writing",
+   "text": "writing"
+  },
+  {
+   "id": "m:writing",
+   "text": "Writing is words that somebody put on paper."
+  },
+  {
+   "id": "w:sell",
+   "text": "sell"
+  },
+  {
+   "id": "m:sell",
+   "text": "To sell is to give a thing for money."
+  },
+  {
+   "id": "w:witch",
+   "text": "witch"
+  },
+  {
+   "id": "m:witch",
+   "text": "A witch is a woman who does magic in a story."
+  },
+  {
+   "id": "w:birthday",
+   "text": "birthday"
+  },
+  {
+   "id": "m:birthday",
+   "text": "Your birthday is the day you came into the world."
+  },
+  {
+   "id": "m:present",
+   "text": "A present is a thing you give to someone on their birthday."
+  },
+  {
+   "id": "w:music",
+   "text": "music"
+  },
+  {
+   "id": "m:music",
+   "text": "Music is the sound of songs."
+  },
+  {
+   "id": "w:picnic",
+   "text": "picnic"
+  },
+  {
+   "id": "m:picnic",
+   "text": "A picnic is when you eat outside, on the ground."
+  },
+  {
+   "id": "w:played",
+   "text": "played"
+  },
+  {
+   "id": "m:played",
+   "text": "Played means had fun with a game or a toy, before now."
+  },
+  {
+   "id": "w:month",
+   "text": "month"
+  },
+  {
+   "id": "m:month",
+   "text": "A month is about four weeks."
+  },
+  {
+   "id": "w:adventure",
+   "text": "adventure"
+  },
+  {
+   "id": "m:adventure",
+   "text": "An adventure is a journey full of new and big things."
+  },
+  {
+   "id": "w:sunny",
+   "text": "Sunny"
+  },
+  {
+   "id": "m:sunny",
+   "text": "Sunny means the sun is out."
+  },
+  {
+   "id": "w:sweet",
+   "text": "sweet"
+  },
+  {
+   "id": "m:sweet",
+   "text": "Sweet means it tastes like cake or honey."
+  },
+  {
+   "id": "w:sunny's",
+   "text": "Sunny's"
+  },
+  {
+   "id": "w:choo",
+   "text": "choo"
+  },
+  {
+   "id": "m:choo",
+   "text": "Choo is the sound at the end of a sneeze: ah-choo!"
+  },
+  {
+   "id": "q:ne-home-m1",
+   "text": "What is a pear?"
+  },
+  {
+   "id": "q:ne-home-m2",
+   "text": "Why did gold fire come out of Sunny’s nose?"
+  },
+  {
+   "id": "q:ne-home-m3",
+   "text": "What does Grandma mean by “Ask Jet”?"
+  },
+  {
+   "id": "w:baby's",
+   "text": "baby's"
+  },
+  {
+   "id": "w:nine",
+   "text": "nine"
+  },
+  {
+   "id": "m:nine",
+   "text": "Nine is the number after eight: 9."
+  },
+  {
+   "id": "w:pip's",
+   "text": "Pip's"
+  },
+  {
+   "id": "q:ne-home-q1",
+   "text": "Why did the kitchen smell like cake?"
+  },
+  {
+   "id": "q:ne-home-q2",
+   "text": "Why does Grax want the eggs, as Oren tells it?"
+  },
+  {
+   "id": "q:ne-home-q3",
+   "text": "Why is it good that Sunny saw Jet first?"
+  },
+  {
+   "id": "q:ne-home-q4",
+   "text": "What will they do tomorrow?"
+  },
+  {
+   "id": "w:letters",
+   "text": "letters"
+  },
+  {
+   "id": "m:letters",
+   "text": "Letters make words: a, b, c. A letter is also a note you send."
+  },
+  {
+   "id": "w:chapters",
+   "text": "chapters"
+  },
+  {
+   "id": "m:chapters",
+   "text": "Chapters are the parts of a book, like small stories inside it."
+  },
+  {
+   "id": "q:ne-book-m1",
+   "text": "What is the title of the old book?"
+  },
+  {
+   "id": "q:ne-book-m2",
+   "text": "Who wrote the book?"
+  },
+  {
+   "id": "q:ne-book-m3",
+   "text": "Why did Artus stop at one sentence?"
+  },
+  {
+   "id": "w:lines",
+   "text": "lines"
+  },
+  {
+   "id": "m:lines",
+   "text": "Lines are long and thin, like the lines in a spider’s web."
+  },
+  {
+   "id": "w:holds",
+   "text": "holds"
+  },
+  {
+   "id": "m:holds",
+   "text": "Holds means hold. He holds the rope and does not let go."
+  },
+  {
+   "id": "w:line",
+   "text": "line"
+  },
+  {
+   "id": "m:line",
+   "text": "A line is long and thin, like the lines in a spider’s web."
+  },
+  {
+   "id": "w:cut",
+   "text": "cut"
+  },
+  {
+   "id": "m:cut",
+   "text": "To cut is to make into pieces with something sharp."
+  },
+  {
+   "id": "q:ne-book-q1",
+   "text": "What does the book say about a net of lightning?"
+  },
+  {
+   "id": "q:ne-book-q2",
+   "text": "In the poem, what holds all the other lines?"
+  },
+  {
+   "id": "q:ne-book-q3",
+   "text": "Why could Artus not read the ending of the chapter?"
+  },
+  {
+   "id": "q:ne-book-q4",
+   "text": "Why does Artus think the poem is about Jet?"
+  },
+  {
+   "id": "w:carries",
+   "text": "carries"
+  },
+  {
+   "id": "m:carries",
+   "text": "To carry is to hold something and take it with you."
+  },
+  {
+   "id": "w:six",
+   "text": "six"
+  },
+  {
+   "id": "m:six",
+   "text": "Six is 6."
+  },
+  {
+   "id": "w:ants",
+   "text": "ants"
+  },
+  {
+   "id": "m:ants",
+   "text": "Ants are very small animals with six legs. They are very strong."
+  },
+  {
+   "id": "m:flower",
+   "text": "A flower is the pretty part of a plant, red or yellow or blue."
+  },
+  {
+   "id": "w:bees",
+   "text": "bees"
+  },
+  {
+   "id": "m:bees",
+   "text": "Bees are small yellow and black animals with wings. They make honey."
+  },
+  {
+   "id": "w:branches",
+   "text": "branches"
+  },
+  {
+   "id": "m:branches",
+   "text": "Branches are the arms of a tree."
+  },
+  {
+   "id": "w:spider's",
+   "text": "spider's"
+  },
+  {
+   "id": "w:web",
+   "text": "web"
+  },
+  {
+   "id": "m:web",
+   "text": "A web is the net that a spider makes to catch things."
+  },
+  {
+   "id": "q:ne-web-m1",
+   "text": "What did the snail do when Sunny looked at it?"
+  },
+  {
+   "id": "q:ne-web-m2",
+   "text": "What did the ant show Jet?"
+  },
+  {
+   "id": "q:ne-web-m3",
+   "text": "Why did Jet shout “It is a net!”?"
+  },
+  {
+   "id": "w:spiders",
+   "text": "spiders"
+  },
+  {
+   "id": "m:spiders",
+   "text": "Spiders are small animals with eight legs. They make webs."
+  },
+  {
+   "id": "w:falls",
+   "text": "falls"
+  },
+  {
+   "id": "m:falls",
+   "text": "Falls means fall. It goes down fast."
+  },
+  {
+   "id": "w:changes",
+   "text": "changes"
+  },
+  {
+   "id": "m:changes",
+   "text": "Changes means is different from before."
+  },
+  {
+   "id": "w:stays",
+   "text": "stays"
+  },
+  {
+   "id": "m:stays",
+   "text": "Stays means does not go away."
+  },
+  {
+   "id": "w:pulls",
+   "text": "pulls"
+  },
+  {
+   "id": "m:pulls",
+   "text": "Pulls means pull. He pulls the rope to him."
+  },
+  {
+   "id": "q:ne-web-q1",
+   "text": "What will the web do if the true line goes?"
+  },
+  {
+   "id": "q:ne-web-q2",
+   "text": "What is a false line?"
+  },
+  {
+   "id": "q:ne-web-q3",
+   "text": "How do you find the true line?"
+  },
+  {
+   "id": "q:ne-web-q4",
+   "text": "Why must Jet pick the right line quickly?"
+  },
+  {
+   "id": "w:touches",
+   "text": "touches"
+  },
+  {
+   "id": "w:caves",
+   "text": "caves"
+  },
+  {
+   "id": "m:caves",
+   "text": "Caves are big holes in a mountain or under the ground."
+  },
+  {
+   "id": "w:fox",
+   "text": "fox"
+  },
+  {
+   "id": "m:fox",
+   "text": "A fox is a red animal with a long tail. It lives in the forest."
+  },
+  {
+   "id": "w:wolves",
+   "text": "wolves"
+  },
+  {
+   "id": "m:wolves",
+   "text": "Wolves is the word for more than one wolf."
+  },
+  {
+   "id": "w:vorn's",
+   "text": "vorn's"
+  },
+  {
+   "id": "q:ne-gate-m1",
+   "text": "What is it to set off?"
+  },
+  {
+   "id": "q:ne-gate-m2",
+   "text": "What were the holes in the net like?"
+  },
+  {
+   "id": "q:ne-gate-m3",
+   "text": "What was the fur of the storm wolves?"
+  },
+  {
+   "id": "w:tails",
+   "text": "tails"
+  },
+  {
+   "id": "m:tails",
+   "text": "Tails is the word for more than one tail."
+  },
+  {
+   "id": "q:ne-gate-q1",
+   "text": "Why did Flint fly right over the storm wolves?"
+  },
+  {
+   "id": "q:ne-gate-q2",
+   "text": "What will Rubi think about when she thinks of Jet?"
+  },
+  {
+   "id": "q:ne-gate-q3",
+   "text": "When the wolves came back, there were double. How many were there?"
+  },
+  {
+   "id": "q:ne-gate-q4",
+   "text": "What does Rubi mean by “I don’t think you are so little any more”?"
+  },
+  {
+   "id": "w:thirty",
+   "text": "thirty"
+  },
+  {
+   "id": "m:thirty",
+   "text": "Thirty is three tens: 30."
+  },
+  {
+   "id": "w:forty",
+   "text": "forty"
+  },
+  {
+   "id": "m:forty",
+   "text": "Forty is four tens: 40."
+  },
+  {
+   "id": "w:fifty",
+   "text": "fifty"
+  },
+  {
+   "id": "m:fifty",
+   "text": "Fifty is five tens: 50."
+  },
+  {
+   "id": "w:tens",
+   "text": "tens"
+  },
+  {
+   "id": "m:tens",
+   "text": "Tens is the word for more than one ten."
+  },
+  {
+   "id": "q:ne-count-m1",
+   "text": "What is seventy plus ten?"
+  },
+  {
+   "id": "q:ne-count-m2",
+   "text": "Why was the old green dragon angry?"
+  },
+  {
+   "id": "q:ne-count-m3",
+   "text": "Why didn’t Jet fly away this time?"
+  },
+  {
+   "id": "w:nineteen",
+   "text": "nineteen"
+  },
+  {
+   "id": "m:nineteen",
+   "text": "Nineteen is ten and nine: 19."
+  },
+  {
+   "id": "q:ne-count-q1",
+   "text": "Why is it one hundred minus one?"
+  },
+  {
+   "id": "q:ne-count-q2",
+   "text": "How can eighty dragons carry ninety nine eggs?"
+  },
+  {
+   "id": "q:ne-count-q3",
+   "text": "Why must somebody small go in first?"
+  },
+  {
+   "id": "q:ne-count-q4",
+   "text": "Why did Artus think the castle was “too quiet”?"
+  },
+  {
+   "id": "m:stair",
+   "text": "A stair is one of the steps that go up or down."
+  },
+  {
+   "id": "w:fights",
+   "text": "fights"
+  },
+  {
+   "id": "m:fights",
+   "text": "Fights is when somebody hits and pushes to win."
+  },
+  {
+   "id": "w:sword",
+   "text": "sword"
+  },
+  {
+   "id": "m:sword",
+   "text": "A sword is a long, sharp knife for fighting. Knights have swords."
+  },
+  {
+   "id": "w:knights",
+   "text": "knights"
+  },
+  {
+   "id": "m:knights",
+   "text": "Knights are men who fight for a king, with big swords."
+  },
+  {
+   "id": "w:faces",
+   "text": "faces"
+  },
+  {
+   "id": "m:faces",
+   "text": "Faces is the word for more than one face."
+  },
+  {
+   "id": "w:swords",
+   "text": "swords"
+  },
+  {
+   "id": "m:swords",
+   "text": "Swords are long, sharp, metal things that knights fight with."
+  },
+  {
+   "id": "w:quarters",
+   "text": "quarters"
+  },
+  {
+   "id": "m:quarters",
+   "text": "Quarters is the word for more than one quarter."
+  },
+  {
+   "id": "q:ne-knights-m1",
+   "text": "What were the knights on the stairs like?"
+  },
+  {
+   "id": "w:men",
+   "text": "men"
+  },
+  {
+   "id": "m:men",
+   "text": "Men are grown-up boys. One man, two men."
+  },
+  {
+   "id": "q:ne-knights-m2",
+   "text": "What is a quarter?"
+  },
+  {
+   "id": "q:ne-knights-m3",
+   "text": "The holes in the two nets were equal. What does that tell you?"
+  },
+  {
+   "id": "w:brothers",
+   "text": "brothers"
+  },
+  {
+   "id": "m:brothers",
+   "text": "Brothers are boys who have the same mother or father."
+  },
+  {
+   "id": "w:cousins",
+   "text": "cousins"
+  },
+  {
+   "id": "m:cousins",
+   "text": "Cousins are the children of your aunt or uncle."
+  },
+  {
+   "id": "q:ne-knights-q1",
+   "text": "Why was the second net not so easy?"
+  },
+  {
+   "id": "q:ne-knights-q2",
+   "text": "What does Jet mean by “Little by little”?"
+  },
+  {
+   "id": "q:ne-knights-q3",
+   "text": "What did the knights do when the time was finished?"
+  },
+  {
+   "id": "q:ne-knights-q4",
+   "text": "Why does Pip say they are brothers now?"
+  },
+  {
+   "id": "w:jet's",
+   "text": "jet's"
+  },
+  {
+   "id": "w:mothers",
+   "text": "mothers"
+  },
+  {
+   "id": "m:mothers",
+   "text": "Mothers are mums."
+  },
+  {
+   "id": "q:ne-hatch-m1",
+   "text": "What came out of the sixth egg?"
+  },
+  {
+   "id": "q:ne-hatch-m2",
+   "text": "Why did Vorn want to be the first face the babies saw?"
+  },
+  {
+   "id": "q:ne-hatch-m3",
+   "text": "What is it to skip?"
+  },
+  {
+   "id": "w:toys",
+   "text": "toys"
+  },
+  {
+   "id": "m:toys",
+   "text": "Toys are things that children play with."
+  },
+  {
+   "id": "q:ne-hatch-q1",
+   "text": "What is a trip?"
+  },
+  {
+   "id": "q:ne-hatch-q2",
+   "text": "Why was Jet not happy, even after they got the babies out?"
+  },
+  {
+   "id": "q:ne-hatch-q3",
+   "text": "Why did Vorn leave his castle that night?"
+  },
+  {
+   "id": "q:ne-hatch-q4",
+   "text": "What clue did Vorn lose?"
+  },
+  {
+   "id": "w:clues",
+   "text": "clues"
+  },
+  {
+   "id": "m:clues",
+   "text": "Clues are little things that help you find the answer."
+  },
+  {
+   "id": "w:man's",
+   "text": "man's"
+  },
+  {
+   "id": "w:stand",
+   "text": "stand"
+  },
+  {
+   "id": "m:stand",
+   "text": "To stand is to be up on your feet."
+  },
+  {
+   "id": "w:monday",
+   "text": "monday"
+  },
+  {
+   "id": "m:monday",
+   "text": "Monday is the day after Sunday."
+  },
+  {
+   "id": "w:sunday",
+   "text": "sunday"
+  },
+  {
+   "id": "m:sunday",
+   "text": "Sunday is the day before Monday."
+  },
+  {
+   "id": "w:cars",
+   "text": "cars"
+  },
+  {
+   "id": "m:cars",
+   "text": "Cars take people on roads. They have four wheels."
+  },
+  {
+   "id": "w:town",
+   "text": "town"
+  },
+  {
+   "id": "m:town",
+   "text": "A town is a place with lots of houses and people."
+  },
+  {
+   "id": "w:doors",
+   "text": "doors"
+  },
+  {
+   "id": "m:doors",
+   "text": "Doors are what you open to go into a room or a house."
+  },
+  {
+   "id": "q:tm-clue-m1",
+   "text": "Why did Artus want clues first?"
+  },
+  {
+   "id": "q:tm-clue-m2",
+   "text": "How did Artus know that Vorn came in as a man?"
+  },
+  {
+   "id": "q:tm-clue-m3",
+   "text": "How did Grandma know it was Monday?"
+  },
+  {
+   "id": "w:aren't",
+   "text": "aren't"
+  },
+  {
+   "id": "m:arent",
+   "text": "Aren’t is a short way to say are not."
+  },
+  {
+   "id": "w:bags",
+   "text": "bags"
+  },
+  {
+   "id": "m:bags",
+   "text": "Bags are things you carry other things in."
+  },
+  {
+   "id": "w:scale",
+   "text": "scale"
+  },
+  {
+   "id": "m:scale",
+   "text": "A scale is a small, hard piece on the skin of a dragon, a fish or a snake."
+  },
+  {
+   "id": "w:tickets",
+   "text": "tickets"
+  },
+  {
+   "id": "m:tickets",
+   "text": "Tickets are pieces of paper you need to go on a train or a bus."
+  },
+  {
+   "id": "w:woof",
+   "text": "woof"
+  },
+  {
+   "id": "m:woof",
+   "text": "Woof is the sound a dog makes."
+  },
+  {
+   "id": "w:dogs",
+   "text": "dogs"
+  },
+  {
+   "id": "m:dogs",
+   "text": "Dogs are animals that live with people. They say woof."
+  },
+  {
+   "id": "w:wizards",
+   "text": "wizards"
+  },
+  {
+   "id": "m:wizards",
+   "text": "Wizards are men who can do magic."
+  },
+  {
+   "id": "q:tm-clue-q1",
+   "text": "Why can’t they fly to the city?"
+  },
+  {
+   "id": "q:tm-clue-q2",
+   "text": "What did they find at the station?"
+  },
+  {
+   "id": "q:tm-clue-q3",
+   "text": "How many tickets did Oren want, and why?"
+  },
+  {
+   "id": "q:tm-clue-q4",
+   "text": "Why did Artus laugh so much?"
+  },
+  {
+   "id": "w:car",
+   "text": "car"
+  },
+  {
+   "id": "m:car",
+   "text": "A car takes people on roads. It has four wheels."
+  },
+  {
+   "id": "w:biscuits",
+   "text": "biscuits"
+  },
+  {
+   "id": "m:biscuits",
+   "text": "Biscuits are small, hard, sweet cakes."
+  },
+  {
+   "id": "w:farms",
+   "text": "farms"
+  },
+  {
+   "id": "m:farms",
+   "text": "Farms are places where people grow food and keep animals."
+  },
+  {
+   "id": "q:tm-train-m1",
+   "text": "What does an engine do?"
+  },
+  {
+   "id": "q:tm-train-m2",
+   "text": "Why did Artus say Jet was his pet?"
+  },
+  {
+   "id": "q:tm-train-m3",
+   "text": "Why did Jet jump under Oren’s coat?"
+  },
+  {
+   "id": "w:bought",
+   "text": "bought"
+  },
+  {
+   "id": "m:bought",
+   "text": "Bought means gave money for something, before now."
+  },
+  {
+   "id": "w:roofs",
+   "text": "roofs"
+  },
+  {
+   "id": "m:roofs",
+   "text": "Roofs are the tops of houses."
+  },
+  {
+   "id": "q:tm-train-q1",
+   "text": "How did Jet know that Vorn was on the train?"
+  },
+  {
+   "id": "q:tm-train-q2",
+   "text": "Where does the man in the grey coat go every Monday?"
+  },
+  {
+   "id": "q:tm-train-q3",
+   "text": "Why did Oren’s face go grey?"
+  },
+  {
+   "id": "w:maker",
+   "text": "maker"
+  },
+  {
+   "id": "m:maker",
+   "text": "A maker is somebody who makes things. A toy maker makes toys."
+  },
+  {
+   "id": "q:tm-train-q4",
+   "text": "What did the driver do at the end?"
+  },
+  {
+   "id": "w:road",
+   "text": "road"
+  },
+  {
+   "id": "m:road",
+   "text": "A road is a long way for people and horses to go on."
+  },
+  {
+   "id": "w:shops",
+   "text": "shops"
+  },
+  {
+   "id": "m:shops",
+   "text": "Shops are places where you can buy things."
+  },
+  {
+   "id": "w:wheels",
+   "text": "wheels"
+  },
+  {
+   "id": "m:wheels",
+   "text": "Wheels are round things that go around, under a car or a bike."
+  },
+  {
+   "id": "w:bike",
+   "text": "bike"
+  },
+  {
+   "id": "m:bike",
+   "text": "A bike is a short word for a bicycle."
+  },
+  {
+   "id": "q:tm-street-m1",
+   "text": "How is the city different from the country, as Oren tells it?"
+  },
+  {
+   "id": "q:tm-street-m2",
+   "text": "What is a truck?"
+  },
+  {
+   "id": "q:tm-street-m3",
+   "text": "Why did the woman go to the other side of the street?"
+  },
+  {
+   "id": "w:detective",
+   "text": "detective"
+  },
+  {
+   "id": "m:detective",
+   "text": "A detective is somebody who finds out who did something bad, with clues."
+  },
+  {
+   "id": "w:finds",
+   "text": "finds"
+  },
+  {
+   "id": "m:finds",
+   "text": "Finds means find. He finds the page."
+  },
+  {
+   "id": "w:glove",
+   "text": "glove"
+  },
+  {
+   "id": "m:glove",
+   "text": "A glove is a coat for your hand, with a place for every finger."
+  },
+  {
+   "id": "q:tm-street-q1",
+   "text": "Why didn’t Artus go into the shop at once?"
+  },
+  {
+   "id": "q:tm-street-q2",
+   "text": "Why did the dragons in the window make Artus think?"
+  },
+  {
+   "id": "q:tm-street-q3",
+   "text": "What did the two women say about the toy maker?"
+  },
+  {
+   "id": "q:tm-street-q4",
+   "text": "What did the toy maker do in the window of his shop?"
+  },
+  {
+   "id": "w:bell",
+   "text": "bell"
+  },
+  {
+   "id": "m:bell",
+   "text": "A bell makes a ding, ding sound when you ring it."
+  },
+  {
+   "id": "w:boats",
+   "text": "boats"
+  },
+  {
+   "id": "m:boats",
+   "text": "Boats take you over water."
+  },
+  {
+   "id": "w:trains",
+   "text": "trains"
+  },
+  {
+   "id": "m:trains",
+   "text": "Trains are lots of long cars that go on lines on the ground."
+  },
+  {
+   "id": "w:boxes",
+   "text": "boxes"
+  },
+  {
+   "id": "m:boxes",
+   "text": "Boxes is the word for more than one box."
+  },
+  {
+   "id": "w:dress",
+   "text": "dress"
+  },
+  {
+   "id": "m:dress",
+   "text": "A dress is clothes for a girl or a woman, from the top to the legs."
+  },
+  {
+   "id": "w:balloons",
+   "text": "balloons"
+  },
+  {
+   "id": "m:balloons",
+   "text": "Balloons are thin round bags full of air."
+  },
+  {
+   "id": "w:dreams",
+   "text": "dreams"
+  },
+  {
+   "id": "m:dreams",
+   "text": "Dreams are the stories you see when you are sleeping."
+  },
+  {
+   "id": "q:tm-shop-m1",
+   "text": "What was not right with the puzzle?"
+  },
+  {
+   "id": "q:tm-shop-m2",
+   "text": "How did Artus know the toy maker’s voice?"
+  },
+  {
+   "id": "w:maker's",
+   "text": "maker's"
+  },
+  {
+   "id": "q:tm-shop-m3",
+   "text": "What is the price of a thing?"
+  },
+  {
+   "id": "w:calls",
+   "text": "calls"
+  },
+  {
+   "id": "m:calls",
+   "text": "Calls means says somebody’s name."
+  },
+  {
+   "id": "w:dog's",
+   "text": "dog's"
+  },
+  {
+   "id": "w:talks",
+   "text": "talks"
+  },
+  {
+   "id": "m:talks",
+   "text": "Talks means says words."
+  },
+  {
+   "id": "w:talking",
+   "text": "talking"
+  },
+  {
+   "id": "m:talking",
+   "text": "Talking means saying words."
+  },
+  {
+   "id": "w:watch",
+   "text": "watch"
+  },
+  {
+   "id": "m:watch",
+   "text": "To watch is to look at something for a long time."
+  },
+  {
+   "id": "q:tm-shop-q1",
+   "text": "How do you know the toy maker knew who Jet was?"
+  },
+  {
+   "id": "q:tm-shop-q2",
+   "text": "What did Oren call the toy maker?"
+  },
+  {
+   "id": "q:tm-shop-q3",
+   "text": "What was in the red balloon?"
+  },
+  {
+   "id": "q:tm-shop-q4",
+   "text": "What will they do tonight?"
+  },
+  {
+   "id": "w:rabbit's",
+   "text": "rabbit's"
+  },
+  {
+   "id": "q:tm-zoo-m1",
+   "text": "What happened at midnight?"
+  },
+  {
+   "id": "q:tm-zoo-m2",
+   "text": "Where did the little gold light go?"
+  },
+  {
+   "id": "q:tm-zoo-m3",
+   "text": "How did the rabbit help them?"
+  },
+  {
+   "id": "w:elephant's",
+   "text": "elephant's"
+  },
+  {
+   "id": "w:elephants",
+   "text": "elephants"
+  },
+  {
+   "id": "m:elephants",
+   "text": "Elephants are very big grey animals with big ears and long noses."
+  },
+  {
+   "id": "q:tm-zoo-q1",
+   "text": "How long were the elephant’s two white teeth?"
+  },
+  {
+   "id": "q:tm-zoo-q2",
+   "text": "How did the monkey help?"
+  },
+  {
+   "id": "q:tm-zoo-q3",
+   "text": "Who told them why the elephant hid Sunny?"
+  },
+  {
+   "id": "q:tm-zoo-q4",
+   "text": "How did Jet keep Sunny safe in the net?"
+  },
+  {
+   "id": "w:hides",
+   "text": "hides"
+  },
+  {
+   "id": "m:hides",
+   "text": "Hides means hide. He goes where no one can see him."
+  },
+  {
+   "id": "w:cups",
+   "text": "cups"
+  },
+  {
+   "id": "m:cups",
+   "text": "Cups are things you drink from."
+  },
+  {
+   "id": "w:papers",
+   "text": "papers"
+  },
+  {
+   "id": "m:papers",
+   "text": "Papers is the word for more than one piece of paper."
+  },
+  {
+   "id": "w:pencil",
+   "text": "pencil"
+  },
+  {
+   "id": "m:pencil",
+   "text": "A pencil is a long thin thing you write and draw with."
+  },
+  {
+   "id": "w:rings",
+   "text": "rings"
+  },
+  {
+   "id": "m:rings",
+   "text": "Rings is the word for more than one ring."
+  },
+  {
+   "id": "q:tm-den-m1",
+   "text": "What is a den?"
+  },
+  {
+   "id": "q:tm-den-m2",
+   "text": "What was in every drawing on the walls?"
+  },
+  {
+   "id": "q:tm-den-m3",
+   "text": "Why does the toy maker say he is not a witch?"
+  },
+  {
+   "id": "w:witches",
+   "text": "witches"
+  },
+  {
+   "id": "w:pull",
+   "text": "pull"
+  },
+  {
+   "id": "m:pull",
+   "text": "To pull is to take something towards you."
+  },
+  {
+   "id": "q:tm-den-q1",
+   "text": "How did Artus know the old page was from the Book of the Sky?"
+  },
+  {
+   "id": "q:tm-den-q2",
+   "text": "What would the toy maker sell for a new ring?"
+  },
+  {
+   "id": "q:tm-den-q3",
+   "text": "What does the child’s drawing show about Max?"
+  },
+  {
+   "id": "w:child's",
+   "text": "child's"
+  },
+  {
+   "id": "q:tm-den-q4",
+   "text": "What does the last sentence on the page say?"
+  },
+  {
+   "id": "w:kings",
+   "text": "kings"
+  },
+  {
+   "id": "w:weeks",
+   "text": "weeks"
+  },
+  {
+   "id": "m:weeks",
+   "text": "Weeks is the word for more than one week."
+  },
+  {
+   "id": "w:yours",
+   "text": "yours"
+  },
+  {
+   "id": "m:yours",
+   "text": "Yours means it is for you, or it is from you."
+  },
+  {
+   "id": "q:tm-end-m1",
+   "text": "How did Jet get Sunny’s fire?"
+  },
+  {
+   "id": "q:tm-end-m2",
+   "text": "Why did Vorn go away?"
+  },
+  {
+   "id": "q:tm-end-m3",
+   "text": "When does Jet think Sunny’s fire will come back?"
+  },
+  {
+   "id": "q:tm-end-q1",
+   "text": "How old was Sunny on her birthday?"
+  },
+  {
+   "id": "q:tm-end-q2",
+   "text": "What was there no food of at the picnic?"
+  },
+  {
+   "id": "q:tm-end-q3",
+   "text": "What was Artus’s present for Sunny?"
+  },
+  {
+   "id": "q:tm-end-q4",
+   "text": "Who made the present, do you think?"
+  }
+ ]
+}
