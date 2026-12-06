@@ -1728,3 +1728,18 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
  assert.ok(missionButton(ui,'Look at page '+q.page));
  console.log('PASS reading safeguards: three rushed pages show Slow down and lengthen the wait; after a miss the answers stay locked until a look-back');
 }
+{
+ // Read again (6 December 2026): the hub asks for the skimmed quests first and keeps the next new quest closed.
+ const A=Core.Adventure,D=A.Data,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;s.settings.storyFights=false;
+ Object.assign(s.dragon,{xp:82573,stage:3,evolutionSeen:3,named:true,namingPromptSeen:true});
+ for(const m of D.missions){if(m.campaign==='storm-king'&&m.id!=='sk-dark')continue;A.stats(s,m.id).completedAt=Core.Adventure.Data&&['jg-snow','jg-sky','jg-stranger','jg-storm','sk-dark'].includes(m.id)?'2026-12-06T08:00:00.000Z':new Date(now-3600e3).toISOString();}
+ s.expedition.selectedCampaign='storm-king';
+ let ui=boot(s,{adventures:true,heldNarration:true});const hub=ui.get('adventureHub');
+ assert.match(hub.querySelector('.readAgainBanner').textContent,/Read these again, slowly/);
+ assert.equal(hub.querySelectorAll('.readAgainList li').length,5);assert.match(ui.get('readAgainStart').textContent,new RegExp('Read again: '+D.byId['jg-snow'].name));
+ const next=D.campaigns.find(c=>c.id==='storm-king').missions[1],card=hub.querySelector('[data-mission="'+next+'"]');
+ assert.ok(card.disabled);assert.match(card.textContent,/After reading again/);
+ ui.click(ui.get('readAgainStart'));assert.equal(ui.state().expedition.current.missionId,'jg-snow');assert.equal(ui.state().expedition.current.readAgain,'skimmed-20261206');
+ assert.match(ui.get('mission').textContent,/Read it again, slowly, every word/);
+ console.log('PASS read again: hub banner lists the five skimmed quests, the next new quest waits, the read-again quest says why');
+}

@@ -401,10 +401,11 @@
     const grow=growthStory(s),result=Adventure.checkStory(s,now,expected);
     // Reading safeguards (6 December 2026): 50 XP when right the first time, 10 after a look-back; a story part with every
     // question right the first time earns a 50 XP careful-reader bonus. Growth stories keep 50 XP for every answer.
-    if(result?.correct&&result.firstSolve){awardDaily(s,now);const final=grow&&Adventure.growthRead(s);
+    // A quest read again (6 December 2026) earns its answer XP once more, by the same first-try rule.
+    if(result?.correct&&(result.firstSolve||result.payAgain)){awardDaily(s,now);const final=grow&&Adventure.growthRead(s);
       result.xpEarned=awardXP(s,grow||result.firstTry?STORY_FIRST_TRY_XP:STORY_RETRY_XP,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final)result.grows=true;
       Adventure.stats(s).storyQuestions[result.id].xpEarned=result.xpEarned;
-      if(!grow&&result.careful&&!Adventure.of(s).current?.replay){result.bonusXp=awardXP(s,STORY_CAREFUL_XP,'riddles',now,{boost:true,trackBattle:false});}
+      if(!grow&&result.careful){result.bonusXp=awardXP(s,STORY_CAREFUL_XP,'riddles',now,{boost:true,trackBattle:false});}
       syncProgress(s,now);}
     return result;
   }

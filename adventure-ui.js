@@ -86,6 +86,16 @@
       }
       box.setAttribute('role','img');box.setAttribute('aria-label',Content.enemyAt(g.family).name+(g.kind==='shield'?' guards you with a shield':' companion'));
     }
+    // ---- Read again (6 December 2026): skimmed quests are read again before new quests open ----
+    function readAgainBanner(s){
+      const box=el('section','growthBanner parchment readAgainBanner'),art=el('span','sceneSprite growthBannerPip');ctx.paintPip(art);art.setAttribute('aria-hidden','true');
+      const left=A.readAgainPending(s).quests,next=left[0],stuck=A.blocking(s,next),copy=el('div','growthBannerCopy');
+      copy.append(el('strong','','Read these again, slowly'),el('p','','You read '+(left.length===1?'this story':'these stories')+' too fast. Read '+(left.length===1?'it':'them')+' again and answer carefully. Then the next new quest opens. Every answer right the first time gives XP again.'));
+      const list=el('ul','readAgainList');for(const id of left)list.append(el('li','',D.byId[id].name));copy.append(list);
+      const go=button('Read again: '+D.byId[next].name,'greenButton',()=>{A.of(s).selectedCampaign=D.byId[next].campaign;ctx.launch(next);});go.id='readAgainStart';go.disabled=stuck;copy.append(go);
+      if(stuck)copy.append(el('small','growthBannerNote','Finish this fight first.'));
+      box.append(art,copy);return box;
+    }
     // ---- Pip Grows Up (12 November 2026): quests pause at 44,000 XP until Pip's story is read ----
     function startGrowth(){const s=ctx.state(),next=A.growthNext(s);if(!next)return;A.of(s).selectedCampaign=D.byId[next].campaign;ctx.launch(next);}
     // The words for the gate Pip waits at: grow (Pip Grows Up) or fly (Pip Learns to Fly, 30 November 2026).
@@ -125,7 +135,7 @@
       const panel=el('div','missionReading parchment');
       panel.append(heading(campaign.name+' · Part '+part+' of '+campaign.missions.length,second?st.title:m.name,ctx.dragonText(second?'Read the next story. Then your treasure is ready.':fightless(m.intro)||'Read the story by yourself.')));
       panel.append(storyWordPreview(m,'New words in this quest. They glow gold in the story:',true));
-      panel.append(el('p','storyTip','No fights. Read the story, then answer the questions. Tap any word to hear it.'));
+      panel.append(el('p','storyTip',c.readAgain?'Read it again, slowly, every word. Tap the gold words. Every answer right the first time gives XP again.':'No fights. Read the story, then answer the questions. Tap any word to hear it.'));
       panel.append(button(second?'Read story 2 of 2':c.read?.which===0?'Go on with the story':'Read the story','greenButton',()=>act(()=>A.skipToStory(s,Date.now()))),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
@@ -156,7 +166,7 @@
       const done=c.missions.filter(id=>e.missions[id]?.completedAt).length;
       screen.append(heading('Adventure '+tabNumber(c)+' · '+done+'/'+c.missions.length+' treasures',c.name,done===c.missions.length?c.ending:c.story&&!c.growth&&c.missions.some(id=>A.fightsSkipped(s,D.byId[id]))?fightless(c.intro):c.intro));
       if(c.id==='star-trail')screen.append(button('Read a star message · about 1 minute','greenButton',()=>{if(ctx.save())location.href='assets/oral-reading/?sky='+encodeURIComponent(e.current?.missionId&&c.missions.includes(e.current.missionId)?e.current.missionId:c.missions.find(id=>!e.missions[id]?.completedAt)||c.missions[0]);}));
-      if(A.growthDue(s))screen.append(growthBanner(s));
+      if(A.growthDue(s))screen.append(growthBanner(s));else if(A.readAgainDue(s))screen.append(readAgainBanner(s));
       // A quest played again never hides a new one (5 December 2026: after chapter 10 a replay of The First Spark was
       // offered instead of chapter 11). The next new quest comes first; the replay stays one tap away.
       const ahead=A.leavableReplay(s)?A.nextOpen(s):null;
@@ -177,7 +187,7 @@
         const medal=el('span','missionNumber',complete?'✓':String(i+1));art.append(medal);
         const creatures=el('span','missionCreatures');for(const family of m.families){const face=el('span','missionCreature sceneSprite');ctx.paintEnemy(face,family,8);if(!e.book[family]?.seen)face.classList.add('undiscovered');creatures.append(face);}art.append(creatures);
         const copy=el('div','missionCardCopy');copy.append(el('h2','',m.name),el('p','',m.goal));
-        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?ctx.dragonText('After Pip’s story'):!open&&!A.stageReady(s,m.campaign)?ctx.dragonText('When Pip can fly'):!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
+        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?ctx.dragonText('After Pip’s story'):!open&&!A.stageReady(s,m.campaign)?ctx.dragonText('When Pip can fly'):!open&&A.readAgainDue(s)?'After reading again':!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
       });screen.append(grid);
       const camp=el('footer','adventureCamp'),pip=button('','campPip',ctx.growth);pip.setAttribute('aria-label','See Pip’s growth');const pipArt=el('span','sceneSprite');ctx.paintPip(pipArt);pip.append(pipArt,el('span','',ctx.dragonText('Pip')+' · '+Math.floor(s.dragon.xp||0)+' XP'));camp.append(pip);
       if(A.companion(s)){const friend=button('','campFriend',()=>openBook(e.favourite));const art=el('span','sceneSprite');ctx.paintEnemy(art,e.favourite,8);friend.append(art,el('span','','Your team · '+Content.enemyAt(e.favourite).name));camp.append(friend);}

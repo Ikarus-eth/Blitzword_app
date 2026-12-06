@@ -3230,5 +3230,9 @@
   const evolution={intro:"Look! Your dragon is glowing. Let's see what happens.",
     frames:[0,1,3,4].map(art=>'assets/evolution/pip-stage-'+art+'.webp'),
     lines:[null,['I am big.','I can help.'],['Hop on my back.','We can go far.'],['My wings are big.','I can help you.']]};
-  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, flight, artFacing, chapterWordGoal:30};
+  // Read again (6 December 2026, parent's decision): quests Artus skimmed on 6 December (pages left as soon as Next
+  // unlocked, 0–4 of 7 questions right first time). They must be read again before any new quest opens.
+  // Only finishes inside the window count, so another learner, or a later first play, is never held back.
+  const readAgain=[{id:'skimmed-20261206',quests:['jg-snow','jg-sky','jg-stranger','jg-storm','sk-dark'],from:'2026-12-06T07:36:00Z',to:'2026-12-06T08:30:00Z'}];
+  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, readAgain, flight, artFacing, chapterWordGoal:30};
 });
