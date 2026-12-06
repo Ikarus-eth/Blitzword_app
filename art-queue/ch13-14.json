@@ -341,9 +341,16 @@
         "round door with gold sun"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "82562848b824ff07eac9437f3b93c95048cd68feb3f75e16c465ed484d71aeda",
+      "generatedAt": "2026-12-06T19:28:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-knights-b",
