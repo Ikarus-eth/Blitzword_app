@@ -628,9 +628,9 @@
         "big black dog"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "needs-review",
+      "attempts": 3,
+      "notes": "Attempt 1 put the burnt hand on the wrong side; attempt 2 moved the scene outdoors; attempt 3 added many extra living characters and dragons."
     },
     {
       "id": "tm-zoo-a",
