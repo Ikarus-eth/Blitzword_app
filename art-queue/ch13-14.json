@@ -56,9 +56,16 @@
         "black glove"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "324c31288c4cc4f70c8cb58a8c508d8ec53ae162c455dcba7743cd153e1aeae4",
+      "generatedAt": "2026-12-06T19:14:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ne-home-a",
