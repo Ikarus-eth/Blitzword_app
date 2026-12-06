@@ -647,9 +647,16 @@
         "deer"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d986fba358fca1a32c4cb17d2906b02840f49556396cf31330b7c7deecfb4975",
+      "generatedAt": "2026-12-06T19:51:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-zoo-b",
