@@ -787,9 +787,16 @@
         "baby dragons"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fc0f30428ebf1ead21f9773dfb426fc692b93728cb6eb19fe8873a9ca4ce0f11",
+      "generatedAt": "2026-12-06T20:01:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
