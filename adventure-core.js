@@ -61,24 +61,10 @@
   // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.
   function stageReady(s,campaign){const need=Data.campaigns.find(c=>c.id===campaign)?.needsStage;return !need||!gateAt(need)||(s.dragon?.stage||0)>=need;}
   function growthNext(s){const g=gate(s);return g&&Data.campaigns.find(c=>c.id===g.campaign)?.missions.find(id=>!of(s).missions[id]?.completedAt)||null;}
-  // Read again (6 December 2026): the parent can list finished quests that were skimmed. While one of them is waiting
-  // (finished before, not yet read again), no new quest after it on the trail opens; finished quests stay playable. Each is read again once.
-  const READ_AGAIN=(Content.readAgain||[]).map(r=>({id:r.id,quests:r.quests.filter(id=>Data.byId[id]),from:Date.parse(r.from||0),to:r.to?Date.parse(r.to):Infinity})).filter(r=>r.quests.length);
-  function skimmedIn(r,at){const t=Date.parse(at||'');return Number.isFinite(t)&&t>=r.from&&t<=r.to;}
-  function readAgainPending(s){
-    const e=of(s),done=e.readAgain||{};
-    for(const r of READ_AGAIN){const left=r.quests.filter(id=>skimmedIn(r,e.missions[id]?.completedAt)&&!done[r.id]?.[id]);if(left.length)return {set:r.id,quests:left};}
-    return null;
-  }
-  function readAgainDue(s){return !!readAgainPending(s);}
-  // Position along the trail: only new quests after a quest waiting to be read again stay closed.
-  function trailIndex(id){return Data.campaigns.flatMap(c=>c.missions).indexOf(id);}
-  function readAgainNext(s){return readAgainPending(s)?.quests[0]||null;}
   function unlocked(s,id){
     const m=Data.byId[id];if(!m)return false;
     if(isGrowth(id))return growthOpen(s,m.campaign)&&m.requires.every(id=>of(s).missions[id]?.completedAt);
     if(growthDue(s))return false;
-    if(readAgainDue(s)&&!of(s).missions[id]?.completedAt&&trailIndex(id)>Math.min(...readAgainPending(s).quests.map(trailIndex)))return false;
     const index=Data.campaigns.findIndex(c=>c.id===m.campaign);
     return index>=0&&stageReady(s,m.campaign)&&Data.campaigns.slice(0,index).every(c=>c.growth||campaignComplete(s,c.id))&&m.requires.every(id=>of(s).missions[id]?.completedAt);
   }
@@ -124,8 +110,7 @@
     if(e.current?.missionId===id&&e.current.phase!=='complete')return true;
     if(e.parked?.missionId===id){e.current=e.parked;e.parked=null;s.activity='mission';return true;}
     if(isGrowth(id)&&e.current&&e.current.phase!=='complete'&&!isGrowth(e.current.missionId)&&!leavableReplay(s)){if(e.current.phase==='retry')retry(s);e.parked=copy(e.current);s.battle=null;}
-    const again=readAgainPending(s),readAgain=again?.quests.includes(id)?again.set:undefined;
-    e.current={missionId:id,step:0,phase:'intro',puzzle:null,startedAt:date(now),replay:!!stats(s,id).completedAt,ninthRequired:!!Maps?.[id]||!!m.story,hearts:QUEST_HEARTS,maxHearts:QUEST_HEARTS,companionHelpUsed:false,...(readAgain?{readAgain}:{})};
+    e.current={missionId:id,step:0,phase:'intro',puzzle:null,startedAt:date(now),replay:!!stats(s,id).completedAt,ninthRequired:!!Maps?.[id]||!!m.story,hearts:QUEST_HEARTS,maxHearts:QUEST_HEARTS,companionHelpUsed:false};
     stats(s,id).plays++;s.battle=null;s.result=null;s.teaching=null;s.math.round=null;s.story.scene=null;s.story.mapPending=false;s.activity='mission';return true;
   }
   function reveal(s,family,now){
@@ -319,7 +304,6 @@
     return true;
   }
   function complete(s,now){const c=of(s).current;stats(s).completedAt ||=date(now);
-    if(c.readAgain){const sets=of(s).readAgain ||= {};(sets[c.readAgain] ||= {})[c.missionId]=date(now);}
     // Without fights the quest's creatures are still met in its story, so the Creature Book keeps filling.
     if(fightsSkipped(s))for(const family of current(s).families||[])reveal(s,family,now);
    c.phase='complete';c.completedAt=date(now);s.activity='mission';}
@@ -392,7 +376,7 @@
     const words=pages.reduce((n,p)=>n+p.words,0),ms=pages.reduce((n,p)=>n+p.ms,0);
     const entry={part:r.which===0?'mid':'end',title:st.title||null,startedAt:r.startedAt||null,at:date(now),words,ms,
       wpm:ms>0?Math.round(words/(ms/60000)):null,taps:Object.values(r.taps||{}).reduce((a,b)=>a+b,0),
-      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,fastTurns:r.fastTurns||0,slowed:!!r.slow,replay:!!of(s).current?.replay,readAgain:of(s).current?.readAgain||null,pages,
+      complete:pages.every(p=>p.ms>=p.waitMs*0.9),floor:pages.filter(p=>p.ms<p.waitMs*1.15).length,fastTurns:r.fastTurns||0,slowed:!!r.slow,replay:!!of(s).current?.replay,pages,
       ...storyWordUse(s,r,st)};
     const list=stats(s).storyReadings ||= [];list.push(entry);while(list.length>STORY_READINGS_KEPT)list.shift();
     r.readTaps={...(r.taps||{})};
@@ -445,8 +429,6 @@
     const r=story(s),q=storyQuestion(s),st=currentStory(s),c=of(s).current;if(!r||r.stage!=='quiz'||!q||q.id!==expected||r.wrong||!q.options.some(o=>o.id===r.selection))return false;
     const correct=r.selection===q.answer,records=stats(s).storyQuestions ||= {},record=records[q.id] ||= {attempts:0,solves:0};
     record.attempts++;record.first ||= {selection:r.selection,correct,at:date(now),taps:Object.values(r.taps).reduce((a,b)=>a+b,0)};
-    // Read again: the first answer of that reading is kept apart, and its answer earns XP once more.
-    const again=c?.readAgain?((record.again ||= {})[c.readAgain] ||= {selection:r.selection,correct,at:date(now)}):null;
     if(!correct){r.wrong=true;r.missedCurrent=true;r.misses=(r.misses||0)+1;return {correct:false,page:q.page};}
     record.solves++;record.solvedAt=date(now);const firstTry=!r.missedCurrent;r.answers[r.index]={id:q.id,firstTry};
     r.index++;r.selection=null;r.wrong=false;r.missedCurrent=false;
@@ -458,8 +440,7 @@
       stats(s).storyLast={...both,stories:mid?2:1,at:date(now)};complete(s,now);
     }
     const careful=finished&&st.questions.every((_,i)=>r.answers[i]?.firstTry);
-    const payAgain=!!again&&!again.paid;if(again)again.paid=true;
-    return {correct:true,firstSolve,firstTry,careful,payAgain,readAgain:c.readAgain||null,id:q.id,done:finished,storyDone:finished?(r.which===0?'mid':'end'):null};
+    return {correct:true,firstSolve,firstTry,careful,id:q.id,done:finished,storyDone:finished?(r.which===0?'mid':'end'):null};
   }
   function noteStoryTap(s,word,kind='sound'){
     const r=story(s);if(!r||typeof word!=='string')return false;
@@ -499,5 +480,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,readAgainPending,readAgainDue,readAgainNext,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });
