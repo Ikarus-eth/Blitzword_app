@@ -417,9 +417,16 @@
         "Sunny",
         "Vorn"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "862e047b4e25a8498b8e9b5b9bc7dfcc078fb5044668a5ddc9780c8c0c47cc5c",
+      "generatedAt": "2026-12-06T19:33:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tm-clue-a",
