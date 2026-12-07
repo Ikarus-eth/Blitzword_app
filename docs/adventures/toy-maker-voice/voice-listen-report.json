@@ -1,8 +1,8 @@
 {
  "model": "whisper small.en",
  "checked": 208,
- "matched_in_group": 175,
- "matched_either": 179,
+ "matched_in_group": 191,
+ "matched_either": 194,
  "retake": [
   {
    "id": "story:dark-wizard:w:bee",
@@ -22,62 +22,6 @@
    "id": "story:dark-wizard:w:set",
    "word": "set",
    "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:seventy",
-   "word": "seventy",
-   "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:eighty",
-   "word": "eighty",
-   "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:ninety",
-   "word": "ninety",
-   "heard_in_group": "90 number total plus minus night",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:fifth",
-   "word": "fifth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:sixth",
-   "word": "sixth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:seventh",
-   "word": "seventh",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:eighth",
-   "word": "eighth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:ninth",
-   "word": "ninth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
@@ -110,22 +54,8 @@
    "match_alone": false
   },
   {
-   "id": "story:dark-wizard:w:sunny's",
-   "word": "Sunny's",
-   "heard_in_group": "played, month, adventure, a sunny, a sweet, a sunnies.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
    "id": "story:dark-wizard:w:choo",
    "word": "choo",
-   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:baby's",
-   "word": "baby's",
    "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
    "match_in_group": false,
    "match_alone": false
@@ -159,34 +89,6 @@
    "match_alone": false
   },
   {
-   "id": "story:dark-wizard:w:thirty",
-   "word": "thirty",
-   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:forty",
-   "word": "forty",
-   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:fifty",
-   "word": "fifty",
-   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:nineteen",
-   "word": "nineteen",
-   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
    "id": "story:dark-wizard:w:fights",
    "word": "fights",
    "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
@@ -197,13 +99,6 @@
    "id": "story:dark-wizard:w:bought",
    "word": "bought",
    "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:glove",
-   "word": "glove",
-   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": false,
    "match_alone": false
   }
@@ -402,28 +297,28 @@
    "id": "story:dark-wizard:w:sixty",
    "word": "sixty",
    "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:seventy",
    "word": "seventy",
    "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:eighty",
    "word": "eighty",
    "heard_in_group": "is at square double 60 70 80",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ninety",
    "word": "ninety",
    "heard_in_group": "90 number total plus minus night",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -507,35 +402,35 @@
    "id": "story:dark-wizard:w:fifth",
    "word": "fifth",
    "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:sixth",
    "word": "sixth",
    "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:seventh",
    "word": "seventh",
    "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:eighth",
    "word": "eighth",
    "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ninth",
    "word": "ninth",
    "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -920,7 +815,7 @@
    "id": "story:dark-wizard:w:sunny's",
    "word": "Sunny's",
    "heard_in_group": "played, month, adventure, a sunny, a sweet, a sunnies.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -934,7 +829,7 @@
    "id": "story:dark-wizard:w:baby's",
    "word": "baby's",
    "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1151,21 +1046,21 @@
    "id": "story:dark-wizard:w:thirty",
    "word": "thirty",
    "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:forty",
    "word": "forty",
    "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fifty",
    "word": "fifty",
    "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1179,7 +1074,7 @@
    "id": "story:dark-wizard:w:nineteen",
    "word": "nineteen",
    "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1466,7 +1361,7 @@
    "id": "story:dark-wizard:w:glove",
    "word": "glove",
    "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {

@@ -1,5 +1,5 @@
 (function(root){const voice={
- "version": "dark-wizard-ch1314-20261207-r2",
+ "version": "dark-wizard-ch1314-20261207-r2-retake",
  "voice": "Kokoro-82M af_heart (local, free)",
  "campaign": "dark-wizard",
  "clips": {
@@ -164,9 +164,13 @@
    "sha256": "3f2cf16970da0bb6c42676312de56caaae2b74ae36d3a5d3be63a24d664a1102"
   },
   "story:dark-wizard:w:bee": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-bee-1d9847a2.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-bee-3dd16ffa.mp3",
    "text": "bee",
-   "sha256": "961accb7548c5266f4800913304d38da4f98b7e945c70466ce5b00ca9d3230bc"
+   "sha256": "7b385cebd8cc36e871714e74dff2abe3f3d820b08ecbcf56f5755801253a64a6",
+   "retake": {
+    "say": "bee.",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:bee": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-bee-9a5f1945.mp3",
@@ -544,9 +548,13 @@
    "sha256": "48e9b2b91e0c0dfb23b8100a1adf3b137f1bfc40544704e8c71615dd1261d759"
   },
   "story:dark-wizard:w:shoe": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-shoe-fa0ffe7c.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-shoe-e1ff6a7f.mp3",
    "text": "shoe",
-   "sha256": "91f6dac59669537f5fd49307ffc0290fa7aa16dc0dd022c26a272794d86229a5"
+   "sha256": "9c4b424c4ecdac64872ceb7d9ada5145438fa9a0a5c2317c19bdf870c2d82b37",
+   "retake": {
+    "say": "shoe.",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:shoe": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-shoe-15f8606f.mp3",
@@ -914,9 +922,13 @@
    "sha256": "8cab2ad6900e96e49e63420b9d25c52b4150855741f7c16bb2791fdf073fa0f5"
   },
   "story:dark-wizard:w:sell": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-sell-17f94b2f.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-sell-2d5a48e4.mp3",
    "text": "sell",
-   "sha256": "680b191233629df53f6e554c26dfab1231761101c9e600c5a81bf0ebd6dfaa13"
+   "sha256": "3b1b4bed09e7da8598b6adc8c6079065b13e99993f0728f05a2e16a2e843b6a2",
+   "retake": {
+    "say": "sell!",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:sell": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-sell-a5e0fc0f.mp3",
@@ -1544,9 +1556,13 @@
    "sha256": "9b70fcca16f3f3a61d926c239c7d4aaa2d8bd6df27d4aca2dd62eac6ac5faa1a"
   },
   "story:dark-wizard:w:fights": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-fights-b21c5a99.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-fights-ce46124b.mp3",
    "text": "fights",
-   "sha256": "895981cffa9c9a7a61f652b3abcfae983e70bab18a07abae0c5f4049eab1891e"
+   "sha256": "1cccaad6d927f821f998c51d66b45445daf3167d5e552ac1f52e47595bafd179",
+   "retake": {
+    "say": "fights.",
+    "speed": 0.8
+   }
   },
   "story:dark-wizard:m:fights": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-fights-7fc6dbbd.mp3",
