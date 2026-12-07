@@ -454,7 +454,174 @@
   "winter":["Winter is the cold season, when there can be snow.","win|ter","er"],
   "won":["Won means was the first or the best in a game or a race.","","o"],
   "worse":["Worse means more bad.","","or"],
-  "yard":["A yard is the place around a house or a barn.","","ar"]};
+  "yard":["A yard is the place around a house or a barn.","","ar"],
+  "sunny":["Sunny means the sun is out. Sunny is also the name of the little gold baby dragon.","sun|ny","nn"],
+  "maker":["A maker is somebody who makes things. A toy maker makes toys.","mak|er","a_e"],
+  "detective":["A detective is somebody who finds out who did something bad, with clues.","de|tec|tive","ive"],
+  "glove":["A glove is a coat for your hand, with a place for every finger.","","o_e"],
+  "scale":["A scale is one of the small, hard pieces on a fish or a dragon.","","a_e"],
+  "woof":["Woof is the sound a dog makes.","","oo"],
+  "line":["A line is long and thin, like the lines in a spider’s web.","","i_e"],
+  "lines":["Lines are long and thin, like the lines in a spider’s web.","","i_e"],
+  "web":["A web is the net that a spider makes to catch things."],
+  "wolf":["A wolf is a wild animal with long teeth, a little like a big fox.","","o"],
+  "wolves":["Wolves is the word for more than one wolf.","wol|ves","ve"],
+  "adventure":["An adventure is a journey full of new and big things.","ad|ven|ture","ure"],
+  "ant":["An ant is a very small animal with six legs. Ants are very strong."],
+  "ants":["Ants are very small animals with six legs. They are very strong."],
+  "arent":["Aren’t is a short way to say are not.","aren|t","ar"],
+  "bags":["Bags are things you carry other things in."],
+  "balloon":["A balloon is a thin round bag full of air.","bal|loon","oo"],
+  "balloons":["Balloons are thin round bags full of air.","bal|loons","oo"],
+  "bee":["A bee is a small yellow and black animal with wings. Bees make honey.","","ee"],
+  "bees":["Bees are small yellow and black animals with wings. They make honey.","","ee"],
+  "bicycle":["A bicycle has two wheels. You make it go with your feet.","bi|cy|cle","cy"],
+  "bike":["A bike is a short word for a bicycle.","","i_e"],
+  "birthday":["Your birthday is the day you came into the world.","birth|day","ir"],
+  "biscuit":["A biscuit is a small, hard, sweet cake.","bis|cuit","ui"],
+  "biscuits":["Biscuits are small, hard, sweet cakes.","bis|cuits","ui"],
+  "bought":["Bought means gave money for something, before now.","","ough"],
+  "boxes":["Boxes is the word for more than one box.","box|es"],
+  "branches":["Branches are the arms of a tree.","branch|es","ch"],
+  "brothers":["Brothers are boys who have the same mother or father.","broth|ers","th"],
+  "build":["To build is to make something big, like a house or a wall.","","ui"],
+  "bus":["A bus is like a long car that carries a lot of people."],
+  "butterfly":["A butterfly is a small animal with big, lovely wings.","but|ter|fly","tt"],
+  "buy":["To buy is to give money and take a thing for it.","","uy"],
+  "calls":["Calls means says somebody’s name.","","all"],
+  "car":["A car takes people on roads. It has four wheels.","","ar"],
+  "cars":["Cars take people on roads. They have four wheels.","","ar"],
+  "caves":["Caves are big holes in a mountain or under the ground.","","a_e"],
+  "changes":["Changes means is different from before.","chang|es","ch"],
+  "chapter":["A chapter is like a small story inside a big book.","chap|ter","ch"],
+  "chapters":["Chapters are the parts of a book, like small stories inside it.","chap|ters","ch"],
+  "city":["A city is a very big town with lots of houses and people.","cit|y","c"],
+  "clues":["Clues are little things that help you find the answer.","","ue"],
+  "country":["The country is the land with fields and farms, a long way from the city.","coun|try","ou"],
+  "cousins":["Cousins are the children of your aunt or uncle.","cous|ins","ou"],
+  "cups":["Cups are things you drink from."],
+  "cut":["To cut is to make into pieces with something sharp."],
+  "deer":["A deer is a fast animal with long legs. The boy deer have horns.","","ee"],
+  "den":["A den is a secret room, like the home of a wild animal."],
+  "dog":["A dog is an animal that lives with people. It says woof."],
+  "dogs":["Dogs are animals that live with people. They say woof."],
+  "doll":["A doll is a toy that looks like a little person.","","ll"],
+  "double":["Double is two times as many.","dou|ble","ou"],
+  "draw":["To draw is to make a picture with a pencil. To draw out is to pull out slowly.","","aw"],
+  "drawing":["A drawing is a picture that somebody makes with a pencil.","draw|ing","aw"],
+  "dreams":["Dreams are the stories you see when you are sleeping.","","ea"],
+  "dress":["A dress is clothes for a girl or a woman, from the top to the legs.","","ss"],
+  "drew":["Drew means made a picture, before now.","","ew"],
+  "driver":["A driver makes a car, a bus or a train go.","driv|er","i_e"],
+  "drove":["Drove means made a car, a bus or a train go, before now.","","o_e"],
+  "eighth":["Eighth is number eight in a line: after the seventh, before the ninth.","","eigh"],
+  "eighty":["Eighty is eight tens: 80.","eigh|ty","eigh"],
+  "elephant":["An elephant is a very big grey animal with big ears and a long nose.","el|e|phant","ph"],
+  "elephants":["Elephants are very big grey animals with big ears and long noses.","el|e|phants","ph"],
+  "ending":["The ending is the last part of a story.","end|ing","ing"],
+  "engine":["An engine is the thing that makes a train or a car go.","en|gine","g"],
+  "equal":["Equal means the same, as big as each other.","e|qual","qu"],
+  "faces":["Faces is the word for more than one face.","fac|es","ce"],
+  "false":["False means not true.","","al"],
+  "fifty":["Fifty is five tens: 50.","fif|ty"],
+  "fights":["Fights is when somebody hits and pushes to win.","","igh"],
+  "flower":["A flower is the pretty part of a plant, red or yellow or blue.","flow|er","ow"],
+  "forty":["Forty is four tens: 40.","for|ty","or"],
+  "fur":["Fur is the soft hair of an animal.","","ur"],
+  "juice":["Juice is a drink that you make from fruit.","","ui"],
+  "kick":["To kick is to hit with your foot.","","ck"],
+  "kitten":["A kitten is a very young cat.","kit|ten","tt"],
+  "knight":["A knight is a man who fights for a king, with a big sword.","","kn igh"],
+  "knights":["Knights are men who fight for a king, with big swords.","","kn igh"],
+  "lemon":["A lemon is a yellow fruit. It is not sweet.","lem|on"],
+  "live":["To live in a place is to have your home there.","","i"],
+  "meat":["Meat is food that comes from an animal.","","ea"],
+  "messy":["Messy is when things are all over the place.","mes|sy","ss"],
+  "minus":["Minus is when you take some away. Ten minus one is nine.","mi|nus"],
+  "monday":["Monday is the day after Sunday.","mon|day","ay"],
+  "monkey":["A monkey is an animal with a long tail. It can climb trees very quickly.","mon|key","ey"],
+  "month":["A month is about four weeks.","","th"],
+  "mouse":["A mouse is a very small animal with a long tail.","","ou"],
+  "music":["Music is the sound of songs.","mu|sic"],
+  "nine":["Nine is the number after eight: 9.","","i_e"],
+  "nineteen":["Nineteen is ten and nine: 19.","nine|teen","ee"],
+  "ninety":["Ninety is nine tens: 90.","nine|ty","i_e"],
+  "ninth":["Ninth is number nine in a line: after the eighth, before the tenth.","","th"],
+  "number":["A number tells you how many: one, two, ten, a hundred.","num|ber","er"],
+  "papers":["Papers is the word for more than one piece of paper.","pa|pers","er"],
+  "pay":["To pay is to give the money for something.","","ay"],
+  "pear":["A pear is a green or yellow fruit, thin at the top and round at the end.","","ear"],
+  "pencil":["A pencil is a long thin thing you write and draw with.","pen|cil","c"],
+  "pet":["A pet is an animal that lives in your house with you."],
+  "pick":["To pick is to choose one.","","ck"],
+  "picnic":["A picnic is when you eat outside, on the ground.","pic|nic"],
+  "played":["Played means had fun with a game or a toy, before now.","","ay"],
+  "plus":["Plus is when you put more with it. Ten plus one is eleven."],
+  "poem":["A poem is like a song with no music. Some words sound the same at the end.","po|em","oe"],
+  "present":["A present is a thing you give to someone on their birthday.","pres|ent","s"],
+  "price":["The price is how much money you have to pay for something.","","ce"],
+  "pull":["To pull is to take something towards you.","","u"],
+  "puppy":["A puppy is a very young dog.","pup|py","pp"],
+  "puzzle":["A puzzle is a picture in lots of pieces that you put together.","puz|zle","zz"],
+  "quarter":["A quarter is one of four pieces that are all as big as each other.","quar|ter","qu"],
+  "quarters":["Quarters is the word for more than one quarter.","quar|ters","qu"],
+  "rabbit":["A rabbit is a small animal with long ears and a short tail.","rab|bit","bb"],
+  "rings":["Rings is the word for more than one ring.","","ng"],
+  "roofs":["Roofs are the tops of houses.","","oo"],
+  "salt":["Salt is white, but it is not sweet. You put a little on your food.","","al"],
+  "sell":["To sell is to give a thing for money.","","ll"],
+  "sentence":["A sentence is a group of words that says one thing.","sen|tence","ce"],
+  "set":["To set off is to begin a journey."],
+  "seventh":["Seventh is number seven in a line.","sev|enth","th"],
+  "seventy":["Seventy is seven tens: 70.","sev|en|ty"],
+  "shared":["Shared means gave some of what you had to others.","","are"],
+  "shoe":["A shoe is what you wear on your foot when you go out.","","oe"],
+  "shop":["A shop is a place where you can buy things.","","sh"],
+  "shops":["Shops are places where you can buy things.","","sh"],
+  "sixth":["Sixth is number six in a line.","","th"],
+  "sixty":["Sixty is six tens: 60.","six|ty"],
+  "skip":["To skip is to jump on one foot and then the other."],
+  "snail":["A snail is a small, slow animal. It carries its house on its back.","","ai"],
+  "spider":["A spider is a small animal with eight legs. It makes a web.","spi|der","i"],
+  "spiders":["Spiders are small animals with eight legs. They make webs.","spi|ders","i"],
+  "square":["A square has four sides that are all the same.","","qu are"],
+  "stair":["A stair is one of the steps that go up or down.","","air"],
+  "stand":["To stand is to be up on your feet."],
+  "station":["A station is the place where you get on and off a train.","sta|tion","tion"],
+  "stays":["Stays means does not go away.","","ay"],
+  "street":["A street is a road in a town, with houses or shops on each side.","","ee"],
+  "sugar":["Sugar is white and very sweet. It makes cakes sweet.","sug|ar","s"],
+  "sunday":["Sunday is the day before Monday.","sun|day","ay"],
+  "swords":["Swords are long, sharp, metal things that knights fight with.","","w"],
+  "tails":["Tails is the word for more than one tail.","","ai"],
+  "talking":["Talking means saying words.","talk|ing","al"],
+  "talks":["Talks means says words.","","al"],
+  "teddy":["A teddy is a soft toy bear.","ted|dy","dd"],
+  "tens":["Tens is the word for more than one ten."],
+  "thirty":["Thirty is three tens: 30.","thir|ty","ir"],
+  "ticket":["A ticket is a piece of paper you need to go on a train or a bus.","tick|et","ck"],
+  "tickets":["Tickets are pieces of paper you need to go on a train or a bus.","tick|ets","ck"],
+  "title":["The title is the name of a book.","ti|tle","le"],
+  "total":["The total is all of them, put together.","to|tal"],
+  "toy":["A toy is a thing that children play with.","","oy"],
+  "toys":["Toys are things that children play with.","","oy"],
+  "train":["A train is a lot of long cars that go on lines on the ground.","","ai"],
+  "trains":["Trains are lots of long cars that go on lines on the ground.","","ai"],
+  "trip":["A trip is a short journey to a place and back."],
+  "truck":["A truck is a big car that carries heavy things.","","ck"],
+  "watch":["To watch is to look at something for a long time.","","tch"],
+  "weeks":["Weeks is the word for more than one week.","","ee"],
+  "wheels":["Wheels are round things that go around, under a car or a bike.","","wh ee"],
+  "witch":["A witch is a woman who does magic in a story.","","tch"],
+  "wizards":["Wizards are men who can do magic.","wiz|ards","z"],
+  "woman":["A woman is a grown up girl.","wom|an","o"],
+  "women":["Women is the word for more than one woman.","wom|en","o"],
+  "worm":["A worm is long and thin with no legs. It lives in the ground.","","or"],
+  "writing":["Writing is words that somebody put on paper.","writ|ing","wr"],
+  "wrote":["Wrote means put words on paper, before now.","","wr o_e"],
+  "yesterday":["Yesterday is the day before today.","yes|ter|day","ay"],
+  "yours":["Yours means it is for you, or it is from you.","","our"],
+  "zoo":["A zoo is a place where people keep animals so that you can go and see them.","","oo"]};
   const missions=[
  {
   "id": "dw-storm",
@@ -9651,6 +9818,3895 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "ne-home",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "Sunny Eats Everything",
+  "place": "Grandma’s Kitchen",
+  "families": [
+   "hazel-hare",
+   "amber-newt"
+  ],
+  "goal": "Take Sunny home.",
+  "item": "A bowl of hot sugar",
+  "symbol": "lamp",
+  "intro": "Jet is home, and he is bigger now. Read part 1 of chapter 13.",
+  "ending": "You read part 1! A baby’s first fire is strong magic.",
+  "requires": [],
+  "area": "dark-ch36",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Sunny Eats Everything",
+   "pages": [
+    [
+     "Jet flew first, all the way home over the sea. He did not look back at the storm.",
+     "He was not the little dragon from the beach any more. After that night on the island, he grew and grew. Now his head was over Artus’s head, and his green wings were long and strong. He was still not as big as Pip, and Artus could not sit on his back yet. But Jet could carry the baby.",
+     "The little gold dragon was sleeping in his claws. On the way, Jet gave her a name: Sunny, because she was as gold as the sun."
+    ],
+    [
+     "Grandma ran out of the house. “Jet!” she shouted, and she put her wings around him. “Oh, Jet. You came back. And look at you! You are so big!”",
+     "Then she saw what was in his claws. “And who is this?”",
+     "“This is Sunny,” said Jet. “She came out of her egg this morning. She is hungry. She is always hungry.”"
+    ],
+    [
+     "In the kitchen, Grandma gave Sunny an apple. An apple is a round fruit, red or green. Sunny ate the whole apple in one go.",
+     "Then Grandma gave her a pear. A pear is a green or yellow fruit, thin at the top and round at the end. Sunny ate the pear too.",
+     "Then she saw a lemon on the table. A lemon is a yellow fruit, but it is not sweet at all. Before Grandma could stop her, she ate the lemon."
+    ],
+    [
+     "Sunny’s eyes went big and round. Her whole face went small. “Ah… ah… CHOO!” A little gold fire came out of her nose, and everybody laughed.",
+     "So Grandma gave her a biscuit. A biscuit is a small, hard, sweet cake. Sunny was very happy with the biscuit, much more than with the lemon. Then she had a cup of apple juice. Juice is a drink that you make from fruit."
+    ],
+    [
+     "Next, Sunny found the salt. Salt is white, but it is not sweet. You put a little salt on your food. She ate a lot of salt and made a face.",
+     "Then she found the sugar. Sugar is white too, but it is very sweet. Sugar is what makes a cake sweet. The sugar made her very, very happy.",
+     "Then Gus came in with some meat for the dragons, and Sunny ate the meat too. “Where does it all go?” said Gus. “She is only as big as my hand!”",
+     "Grandma laughed. “Babies grow,” she said. “Ask Jet.”"
+    ]
+   ],
+   "stretch": [
+    "ah",
+    "choo",
+    "claws",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-home-a.webp",
+    "assets/adventures/dark-wizard/ne-home-a.webp",
+    "assets/adventures/dark-wizard/ne-home-a.webp",
+    "assets/adventures/dark-wizard/ne-home-a.webp",
+    "assets/adventures/dark-wizard/ne-home-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-home-m1",
+     "prompt": "What is a pear?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A green or yellow fruit, thin at the top"
+      },
+      {
+       "id": "1",
+       "label": "A small, hard, sweet cake"
+      },
+      {
+       "id": "2",
+       "label": "A drink that you make from fruit"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "pear"
+    },
+    {
+     "id": "ne-home-m2",
+     "prompt": "Why did gold fire come out of Sunny’s nose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She ate a lemon, and it was not sweet"
+      },
+      {
+       "id": "1",
+       "label": "She was angry with Grandma"
+      },
+      {
+       "id": "2",
+       "label": "Gus gave her some meat"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "ne-home-m3",
+     "prompt": "What does Grandma mean by “Ask Jet”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet was little once, and now he is big"
+      },
+      {
+       "id": "1",
+       "label": "Jet knows where the food goes"
+      },
+      {
+       "id": "2",
+       "label": "Jet ate all the sugar"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Gold Fire in the Kitchen",
+   "targets": [
+    "apple",
+    "pear",
+    "lemon",
+    "biscuit",
+    "juice",
+    "salt",
+    "sugar",
+    "meat"
+   ],
+   "pages": [
+    [
+     "That evening everybody sat in the warm kitchen: Grandma and Gus, Oren and Flint, Artus and Jet. Sunny was sleeping in a bowl of apples.",
+     "Artus told them about the castle of storms. He told them about the eggs under the net of lightning, and about Pip.",
+     "“Vorn has Pip,” he said. “And Rubi is still in a net by the white gate.” Nobody said anything for a long time."
+    ],
+    [
+     "Then Sunny woke up. She looked at Jet and opened her mouth. “More,” she said.",
+     "Jet gave her a biscuit. But this time, when she opened her mouth, fire came out. Not a little gold fire from her nose. A real fire, gold and bright!",
+     "It went right across the kitchen and into the bowl of sugar. The sugar went brown and hot, and the whole kitchen began to smell like cake."
+    ],
+    [
+     "Oren stood up. He looked at the brown sugar, and then at Sunny. “Gold fire,” he said slowly. “A baby’s first fire. Now I know why.”",
+     "“Why what?” said Artus.",
+     "“Why Grax wants the eggs,” said Oren. “No magic in the world is as strong as the first fire of a baby dragon. It is new. Nothing bad has ever been near it. With the first fire of ninety nine babies, Grax could make his black ring again.”"
+    ],
+    [
+     "“Then we must get the eggs back before they open,” said Artus. “And Pip. And Rubi.”",
+     "“How?” said Gus. “Vorn has nets of lightning. Pip’s fire didn’t break them. Rubi’s fire didn’t break them.”",
+     "Nobody had an answer. So Grandma put out bread and meat, with salt, apples, a pear and a cup of lemon juice for everybody. “Eat,” she said. “Nobody thinks well when they are hungry.”"
+    ],
+    [
+     "But Jet did not eat. He sat by the window with Sunny. Artus came and sat next to him.",
+     "“Vorn said the babies would see only him,” said Jet. “He said they would think he is their king. But Sunny saw me first.”",
+     "“Yes,” said Artus. “She saw you first. And she will never forget it.”"
+    ],
+    [
+     "Oren put down his cup. “There is a very old book in my tower,” he said. “The first book ever made about the sky dragons. Maybe it can help us.”",
+     "“Then tomorrow we go to the tower,” said Artus.",
+     "Outside, the rain came down, and the kitchen still had the smell of hot sugar. And in Jet’s claws, Sunny ate one more biscuit in her sleep."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "ninety",
+    "ring",
+    "smell",
+    "storms",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-home-b.webp",
+    "assets/adventures/dark-wizard/ne-home-b.webp",
+    "assets/adventures/dark-wizard/ne-home-b.webp",
+    "assets/adventures/dark-wizard/ne-home-b.webp",
+    "assets/adventures/dark-wizard/ne-home-b.webp",
+    "assets/adventures/dark-wizard/ne-home-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-home-q1",
+     "prompt": "Why did the kitchen smell like cake?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Sunny’s fire made the sugar hot"
+      },
+      {
+       "id": "1",
+       "label": "Grandma made a cake"
+      },
+      {
+       "id": "2",
+       "label": "Gus came in with a cake"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "sugar"
+    },
+    {
+     "id": "ne-home-q2",
+     "prompt": "Why does Grax want the eggs, as Oren tells it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A baby’s first fire is very strong magic"
+      },
+      {
+       "id": "1",
+       "label": "He wants baby dragons to play with"
+      },
+      {
+       "id": "2",
+       "label": "He is very hungry"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "ne-home-q3",
+     "prompt": "Why is it good that Sunny saw Jet first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Vorn wanted the babies to see only him"
+      },
+      {
+       "id": "1",
+       "label": "Sunny can only see green things"
+      },
+      {
+       "id": "2",
+       "label": "Jet wants to be a king"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "ne-home-q4",
+     "prompt": "What will they do tomorrow?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Go to Oren’s tower to look at an old book"
+      },
+      {
+       "id": "1",
+       "label": "Fly to Vorn’s castle"
+      },
+      {
+       "id": "2",
+       "label": "Make a cake for Sunny"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-book",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "The Old Book",
+  "place": "Oren’s Tower",
+  "families": [
+   "ink-raven",
+   "moon-moth"
+  ],
+  "goal": "Read the Book of the Sky.",
+  "item": "A poem with no ending",
+  "symbol": "book",
+  "intro": "Oren has a very old book. Read part 2.",
+  "ending": "You read part 2! Somebody cut out the last page.",
+  "requires": [
+   "ne-home"
+  ],
+  "area": "dark-ch37",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Book",
+   "pages": [
+    [
+     "In the morning they flew to Oren’s tower through the rain. Jet had Sunny in his claws, and Artus rode on Flint.",
+     "Oren’s tower was full of books. There were books on the floor and books on the stairs and books on the bed. Oren went up and down, looking for one book.",
+     "“Here it is,” he said at last. He put a very big, very old book on the table."
+    ],
+    [
+     "On the book there were big gold letters. Artus began reading them, one word at a time. Reading is when you look at words and know what they say.",
+     "“The Book of the Sky,” he read.",
+     "“That is the title,” said Oren. “The title is the name of a book. Well done, Artus. You read it with no help.”"
+    ],
+    [
+     "“Who wrote it?” asked Jet.",
+     "“The old queen of the sky dragons,” said Oren. “Rubi and Vorn’s mother. She wrote it a long time ago, before they came out of their eggs.” Wrote is what you say when somebody put words on paper before now.",
+     "He opened the book. Inside, the letters were small and brown, and the pages were thin and old."
+    ],
+    [
+     "The book had twelve chapters. A chapter is like a small story inside a big book. Every chapter had a title.",
+     "There was a chapter about the white gate. There was a chapter about the nests and the eggs. And there was a chapter about storms.",
+     "“Read the chapter about the storms,” said Jet."
+    ],
+    [
+     "So Artus began reading again. He read slowly. Some of the words were very long. But Oren was there to help him, and Jet looked at every sentence with him.",
+     "A sentence is a group of words that says one thing, like “The sky is blue.”",
+     "The beginning of the chapter was about rain and wind. Then there was a sentence that made Artus stop. “Lightning can make a net,” he read. “Here! It is about the nets!”"
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "storms",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-book-a.webp",
+    "assets/adventures/dark-wizard/ne-book-a.webp",
+    "assets/adventures/dark-wizard/ne-book-a.webp",
+    "assets/adventures/dark-wizard/ne-book-a.webp",
+    "assets/adventures/dark-wizard/ne-book-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-book-m1",
+     "prompt": "What is the title of the old book?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The Book of the Sky"
+      },
+      {
+       "id": "1",
+       "label": "The Book of Storms"
+      },
+      {
+       "id": "2",
+       "label": "The Sky Dragons"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "title"
+    },
+    {
+     "id": "ne-book-m2",
+     "prompt": "Who wrote the book?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The old queen of the sky dragons"
+      },
+      {
+       "id": "1",
+       "label": "Oren, when he was young"
+      },
+      {
+       "id": "2",
+       "label": "Rubi, last spring"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "wrote"
+    },
+    {
+     "id": "ne-book-m3",
+     "prompt": "Why did Artus stop at one sentence?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was about nets of lightning"
+      },
+      {
+       "id": "1",
+       "label": "The words were too long"
+      },
+      {
+       "id": "2",
+       "label": "Oren told him to stop"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "A Poem With No Ending",
+   "targets": [
+    "reading",
+    "chapter",
+    "title",
+    "sentence",
+    "poem",
+    "wrote",
+    "beginning",
+    "ending"
+   ],
+   "pages": [
+    [
+     "“Read on,” said Oren. Artus read the next sentence, and the next.",
+     "“No net in the sky is as strong as a net of lightning. Fire can’t break it. Claws can’t break it. A dragon who is caught in it can’t get out alone.”",
+     "Jet looked at the floor. “Then it is no good,” he said."
+    ],
+    [
+     "“Wait,” said Artus. “There is more. Look, at the end of the chapter. The lines are short. It is a poem.”",
+     "A poem is like a song with no music. The words go together like a song, and some of them sound the same at the end.",
+     "Artus read the poem to them, very slowly."
+    ],
+    [
+     "“A net of light is strong and high,",
+     "Its lines go out across the sky.",
+     "But one is true, and holds the rest.",
+     "And new fire, little fire, is best.”"
+    ],
+    [
+     "“New fire,” said Oren. “Little fire. What is that?”",
+     "“And which line is the true one?” said Flint. “There are hundreds of lines in a net.”",
+     "Artus turned the page to read the ending of the chapter. But there was no next page. Somebody had cut it out of the book, a long time ago. The chapter had a beginning, but it had no ending."
+    ],
+    [
+     "Oren went white. “Only one person ever read this book after me,” he said. “A boy from my old school. He was the best at reading. He read every book I had.”",
+     "“Max,” said Artus.",
+     "“Max,” said Oren. “The boy who became Grax. He took the ending. He knew, even then, that he would want it one day.”"
+    ],
+    [
+     "They all looked at the poem for a long time. Outside, the rain went on and on.",
+     "Then Jet put his claw on the last sentence. “New fire,” he said. “Little fire. Oren, my fire is new. I only began to make it this year. And it is little.”",
+     "Artus looked at him. Then at the poem. Then at him again. “Jet,” he said, “I think the poem is about you.”"
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "line",
+    "lines",
+    "music"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-book-b.webp",
+    "assets/adventures/dark-wizard/ne-book-b.webp",
+    "assets/adventures/dark-wizard/ne-book-b.webp",
+    "assets/adventures/dark-wizard/ne-book-b.webp",
+    "assets/adventures/dark-wizard/ne-book-b.webp",
+    "assets/adventures/dark-wizard/ne-book-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-book-q1",
+     "prompt": "What does the book say about a net of lightning?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Fire and claws can’t break it"
+      },
+      {
+       "id": "1",
+       "label": "It is easy to break"
+      },
+      {
+       "id": "2",
+       "label": "Only a queen can make it"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "ne-book-q2",
+     "prompt": "In the poem, what holds all the other lines?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One true line"
+      },
+      {
+       "id": "1",
+       "label": "The biggest line"
+      },
+      {
+       "id": "2",
+       "label": "The last line"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "poem"
+    },
+    {
+     "id": "ne-book-q3",
+     "prompt": "Why could Artus not read the ending of the chapter?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Somebody cut the last page out of the book"
+      },
+      {
+       "id": "1",
+       "label": "The words were too small"
+      },
+      {
+       "id": "2",
+       "label": "It was too dark in the tower"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "ending"
+    },
+    {
+     "id": "ne-book-q4",
+     "prompt": "Why does Artus think the poem is about Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet’s fire is new and little"
+      },
+      {
+       "id": "1",
+       "label": "Jet is a king"
+      },
+      {
+       "id": "2",
+       "label": "Jet wrote the poem"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-web",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "The Spider’s Secret",
+  "place": "Grandma’s Garden",
+  "families": [
+   "gem-spider",
+   "honey-wasp"
+  ],
+  "goal": "Find out how a net holds.",
+  "item": "One true line",
+  "symbol": "leaf",
+  "intro": "The rain stops for an afternoon. Read part 3.",
+  "ending": "You read part 3! One line holds all the rest.",
+  "requires": [
+   "ne-book"
+  ],
+  "area": "dark-ch38",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Small Things in the Garden",
+   "pages": [
+    [
+     "They went back to Grandma’s house. That afternoon, for the first time in a week, the rain stopped. The sun came out over the garden.",
+     "Artus sat on the grass with the old book. He read the poem again and again. “But one is true, and holds the rest.” Which line? How do you find it?"
+    ],
+    [
+     "Sunny ran around the garden. She had never been in a garden before, and everything was new.",
+     "First she found a worm. A worm is long and thin, with no legs, and it lives in the ground. The worm went back into the ground very quickly.",
+     "Then she found a snail. A snail is small, it can only go slowly, and it carries its house on its back. When Sunny looked at it, the snail went into its house and did not come out."
+    ],
+    [
+     "Then she found an ant. An ant is a very small animal with six legs. This ant was carrying a piece of bread that was bigger than its head.",
+     "“How can it carry that?” said Jet. “It is so small.”",
+     "“Ants are very strong,” said Artus. “Small is not the same as weak. You know that.”"
+    ],
+    [
+     "A bee went by, from flower to flower. A bee is a small yellow and black animal with wings. Bees make honey.",
+     "Then a butterfly came down on Sunny’s nose. A butterfly is a small animal with big, lovely wings. Its wings were blue and orange.",
+     "Sunny looked at the butterfly. The butterfly looked at Sunny. Then Sunny opened her mouth, and the butterfly went up into the air, very quickly."
+    ],
+    [
+     "Sunny ran after it, across the garden, to the old tree. And there she stopped.",
+     "Between two branches there was a spider’s web. A spider is a small animal with eight legs. It makes a net of very thin lines, called a web, to catch things.",
+     "The web was still wet with rain, and the sun made it bright.",
+     "“Artus!” shouted Jet. “Come and look at this! It is a net!”"
+    ]
+   ],
+   "stretch": [
+    "afternoon",
+    "line",
+    "lines",
+    "lives",
+    "web"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-web-a.webp",
+    "assets/adventures/dark-wizard/ne-web-a.webp",
+    "assets/adventures/dark-wizard/ne-web-a.webp",
+    "assets/adventures/dark-wizard/ne-web-a.webp",
+    "assets/adventures/dark-wizard/ne-web-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-web-m1",
+     "prompt": "What did the snail do when Sunny looked at it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It went into its house"
+      },
+      {
+       "id": "1",
+       "label": "It ran away very quickly"
+      },
+      {
+       "id": "2",
+       "label": "It jumped on her nose"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "snail"
+    },
+    {
+     "id": "ne-web-m2",
+     "prompt": "What did the ant show Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Small is not the same as weak"
+      },
+      {
+       "id": "1",
+       "label": "Ants can fly"
+      },
+      {
+       "id": "2",
+       "label": "Bread is the best food"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "ant"
+    },
+    {
+     "id": "ne-web-m3",
+     "prompt": "Why did Jet shout “It is a net!”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The spider’s web looked like a net of lightning"
+      },
+      {
+       "id": "1",
+       "label": "He was caught in it"
+      },
+      {
+       "id": "2",
+       "label": "Sunny was in it"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Spider’s Secret",
+   "targets": [
+    "spider",
+    "ant",
+    "bee",
+    "butterfly",
+    "snail",
+    "worm",
+    "pick",
+    "false"
+   ],
+   "pages": [
+    [
+     "In the middle of the web sat a big brown spider. She looked at them with all her eyes.",
+     "“A boy, a dragon and a baby,” she said. “In my garden. What do you want?”",
+     "Artus didn’t know that spiders could talk. But a lot of things can talk, if you are kind and you take time to listen."
+    ],
+    [
+     "“We want to know about nets,” said Artus. “How do you make a net so strong?”",
+     "The spider was very happy to be asked. “Look,” she said. “My web has lots of lines. But they are not all the same. Most lines only hold a little. One line holds all the rest. If that line goes, the whole web falls.”",
+     "“Just like the poem!” said Jet."
+    ],
+    [
+     "“Which one is it?” said Artus. “How do you pick the right line?”",
+     "The spider laughed. “That is the question,” she said. “Most of them are false. False is not true. If you cut a false line, nothing changes. The web stays up.”",
+     "“So how do you pick the true one?”"
+    ],
+    [
+     "“You touch the lines, one by one, very slowly,” said the spider. “When you touch a false line, only that line will move. But when you touch the true line, the whole web will move with it. Every other line pulls on it.”",
+     "She put one of her legs on a line. Only that line began to move. She put her legs on another line, at the top. And the whole web began to move, from end to end.",
+     "“That one,” she said."
+    ],
+    [
+     "Jet looked at the web for a long time. “A net of lightning is just a very big web,” he said slowly. “If I touch the lines, I can find the true one.”",
+     "“But it will hurt,” said Artus. “The lightning hurt Rubi every time she put a claw on it.”",
+     "“Then I must pick the right line quickly,” said Jet. “And then my new fire. My little fire.”"
+    ],
+    [
+     "The spider looked at Jet with all her eyes. “Little fire for one thin line,” she said. “Yes. A big fire goes everywhere. A little fire can go just where you want it.”",
+     "Artus closed the book. “We go tomorrow,” he said. “Rubi first. Then Pip. Then the eggs.”",
+     "That night, Jet didn’t sleep much. He sat in the garden and made his fire small, and then very, very small, until it was as thin as a line in a spider’s web."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "line",
+    "lines",
+    "web"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-web-b.webp",
+    "assets/adventures/dark-wizard/ne-web-b.webp",
+    "assets/adventures/dark-wizard/ne-web-b.webp",
+    "assets/adventures/dark-wizard/ne-web-b.webp",
+    "assets/adventures/dark-wizard/ne-web-b.webp",
+    "assets/adventures/dark-wizard/ne-web-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-web-q1",
+     "prompt": "What will the web do if the true line goes?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The whole web will fall"
+      },
+      {
+       "id": "1",
+       "label": "Nothing will change"
+      },
+      {
+       "id": "2",
+       "label": "The web will get bigger"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "ne-web-q2",
+     "prompt": "What is a false line?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A line that is not the true one"
+      },
+      {
+       "id": "1",
+       "label": "A line that hurts"
+      },
+      {
+       "id": "2",
+       "label": "A line at the very top"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "false"
+    },
+    {
+     "id": "ne-web-q3",
+     "prompt": "How do you find the true line?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The whole web moves when you touch it"
+      },
+      {
+       "id": "1",
+       "label": "It is the biggest line"
+      },
+      {
+       "id": "2",
+       "label": "It is the only red line"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "ne-web-q4",
+     "prompt": "Why must Jet pick the right line quickly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The lightning hurts every time he touches it"
+      },
+      {
+       "id": "1",
+       "label": "The spider wants to sleep"
+      },
+      {
+       "id": "2",
+       "label": "It will rain soon"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "pick"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-gate",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "The Storm Wolves",
+  "place": "The White Gate",
+  "families": [
+   "fern-wolf",
+   "storm-griffin"
+  ],
+  "goal": "Get Rubi out of the net.",
+  "item": "A broken net",
+  "symbol": "key",
+  "intro": "Rubi is still in the net by the gate. Read part 4.",
+  "ending": "You read part 4! The queen is free.",
+  "requires": [
+   "ne-web"
+  ],
+  "area": "dark-ch39",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Storm Wolves",
+   "pages": [
+    [
+     "Early the next morning, they set off. To set off is to begin a journey. Sunny had to stay with Grandma and Gus. She was not happy about it.",
+     "Artus rode on Flint’s back, and Jet flew next to them. They went up through the rain and the black clouds, and up, and up.",
+     "Above the clouds it was very quiet. There was no sun, and no sky dragons anywhere. Only a long, cold wind."
+    ],
+    [
+     "“Where are the dragons?” whispered Flint.",
+     "“Inside the mountains, I think,” said Artus. “In the caves. Vorn’s storm is everywhere.”",
+     "Then they saw the white gate. And next to it, on a big rock, was Rubi in her net of lightning."
+    ],
+    [
+     "She was so tired. She lay with her head on the rock, and her red wings did not move. The net was all around her, white and bright.",
+     "The holes in the net were square. A square has four sides that are all the same, like a window.",
+     "But Rubi was not alone. Around the rock, there was a wolf. Then another wolf, and another."
+    ],
+    [
+     "A wolf is a wild animal with long teeth. A wolf looks a little like a fox, but bigger.",
+     "But these were storm wolves. Every wolf was made of storm. Their fur was grey cloud. Fur is the soft hair of an animal. Their eyes were cold and silver, like Vorn’s. When they walked, little lightning came off their fur.",
+     "There were six of them, walking around and around the rock."
+    ],
+    [
+     "“Storm wolves,” said Flint. “Vorn made them to keep the queen in.”",
+     "“Then we need a plan,” said Artus. He looked at the wolves walking around the rock. “Flint, can you fly fast and low?”",
+     "“Very fast,” said Flint. “But Jet nearly won our race, you know.”",
+     "Artus smiled. “Then here is the plan.”"
+    ]
+   ],
+   "stretch": [
+    "race",
+    "storm",
+    "teeth",
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-gate-a.webp",
+    "assets/adventures/dark-wizard/ne-gate-a.webp",
+    "assets/adventures/dark-wizard/ne-gate-a.webp",
+    "assets/adventures/dark-wizard/ne-gate-a.webp",
+    "assets/adventures/dark-wizard/ne-gate-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-gate-m1",
+     "prompt": "What is it to set off?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To begin a journey"
+      },
+      {
+       "id": "1",
+       "label": "To go to sleep"
+      },
+      {
+       "id": "2",
+       "label": "To stop and sit down"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "set"
+    },
+    {
+     "id": "ne-gate-m2",
+     "prompt": "What were the holes in the net like?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Square, like a window"
+      },
+      {
+       "id": "1",
+       "label": "Round, like an egg"
+      },
+      {
+       "id": "2",
+       "label": "Long, like a tail"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "square"
+    },
+    {
+     "id": "ne-gate-m3",
+     "prompt": "What was the fur of the storm wolves?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Grey cloud, with little lightning on it"
+      },
+      {
+       "id": "1",
+       "label": "Soft and red"
+      },
+      {
+       "id": "2",
+       "label": "Grey stone"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "fur"
+    }
+   ]
+  },
+  "story": {
+   "title": "The True Line",
+   "targets": [
+    "wolf",
+    "fur",
+    "set",
+    "square",
+    "double",
+    "running",
+    "walking",
+    "met"
+   ],
+   "pages": [
+    [
+     "Flint flew down, right over the storm wolves, as fast as he could. “Here, little wolves!” he shouted. “Come and catch me!”",
+     "Every wolf went after him, all six of them, running over the clouds. Running is going fast on your legs. Walking is going slowly. Their grey fur went up in the wind.",
+     "Then Jet and Artus went down to the rock."
+    ],
+    [
+     "Rubi opened one eye. “Jet,” she said. Her voice was very small. “You came back.”",
+     "“I am sorry,” said Jet. “I am so sorry. I opened the gate.”",
+     "“I know,” said Rubi. “And now you are here. That is what I will think about when I think of you. We met at the nests, little one, and now we have met again.”"
+    ],
+    [
+     "Jet looked at the net. It was huge, a hundred lines, with square holes. He put one claw on the first line. The lightning hurt, and he pulled his claw back. Only that line began to move. A false one.",
+     "He put his claw on another. It hurt again. False. And another. False.",
+     "His claw was hot and it hurt, but he didn’t stop. He went around and around the net, line by line."
+    ],
+    [
+     "Then, behind them, they heard the storm wolves. They were coming back, running, and now there were not six of them. There were twelve. Double. Double is two times as many.",
+     "“Jet!” shouted Flint from the sky. “They are coming! Quickly!”",
+     "Jet put his claw on a line at the very top of the net. And the whole net began to move, from end to end, like the spider’s web in the sun."
+    ],
+    [
+     "Jet made his fire small. As small as he could, as thin as a line in a web. He put it on the true line.",
+     "For a moment, nothing was different. Then the line went red, and then it broke. And the whole net fell down like rain, in a hundred little pieces of light.",
+     "Rubi stood up. She opened her great red wings, and she was a queen again."
+    ],
+    [
+     "The storm wolves stopped. The queen of the sky dragons looked at them, and they put their tails down.",
+     "“Wolf,” said Rubi, “we have met before, I think. Tell my brother I am out of his net. Tell him I am coming.”",
+     "Then she made a fire so big and so hot that every wolf went back into cloud and went away in the wind. Rubi put her head down next to Jet. “Thank you, little one,” she said. “But I don’t think you are so little any more.”"
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "line",
+    "lines",
+    "sorry",
+    "storm",
+    "web",
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-gate-b.webp",
+    "assets/adventures/dark-wizard/ne-gate-b.webp",
+    "assets/adventures/dark-wizard/ne-gate-b.webp",
+    "assets/adventures/dark-wizard/ne-gate-b.webp",
+    "assets/adventures/dark-wizard/ne-gate-b.webp",
+    "assets/adventures/dark-wizard/ne-gate-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-gate-q1",
+     "prompt": "Why did Flint fly right over the storm wolves?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So they would go after him and not Jet"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to fight them"
+      },
+      {
+       "id": "2",
+       "label": "He did not see them"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "ne-gate-q2",
+     "prompt": "What will Rubi think about when she thinks of Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That he came back"
+      },
+      {
+       "id": "1",
+       "label": "That he opened the gate"
+      },
+      {
+       "id": "2",
+       "label": "That he is very little"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "ne-gate-q3",
+     "prompt": "When the wolves came back, there were double. How many were there?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Twelve"
+      },
+      {
+       "id": "1",
+       "label": "Six"
+      },
+      {
+       "id": "2",
+       "label": "Eight"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "double"
+    },
+    {
+     "id": "ne-gate-q4",
+     "prompt": "What does Rubi mean by “I don’t think you are so little any more”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet did something big and brave"
+      },
+      {
+       "id": "1",
+       "label": "Jet is as tall as she is"
+      },
+      {
+       "id": "2",
+       "label": "Jet ate a lot of food"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-count",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "Ninety-Nine",
+  "place": "The Sky Mountain",
+  "families": [
+   "gale-falcon",
+   "cloud-yak"
+  ],
+  "goal": "Count the sky dragons.",
+  "item": "A plan for the eggs",
+  "symbol": "star",
+  "intro": "The sky dragons come out of the caves. Read part 5.",
+  "ending": "You read part 5! Eighty dragons wait by the castle.",
+  "requires": [
+   "ne-gate"
+  ],
+  "area": "dark-ch40",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Dragons Come Out",
+   "pages": [
+    [
+     "Rubi flew up to the top of her mountain and made a great call. It went over the whole sky.",
+     "One by one, the sky dragons came out of the caves. Red ones, blue ones, green ones, old ones and young ones. They flew to the mountain and came down around their queen."
+    ],
+    [
+     "Jet began to count them. “Ten, twenty, thirty, forty, fifty, sixty…” There were sixty dragons on the mountain, and more were coming.",
+     "“Sixty plus ten is seventy,” said Flint. “Plus is when you put more with it.” And then more came. “Seventy plus ten is eighty!”",
+     "In the end, there were eighty sky dragons on the mountain. Eighty is eight tens."
+    ],
+    [
+     "But not all of them looked happy to see Jet. A big old green dragon stood up. “That is the little one who opened the gate,” he said. “Because of him, Vorn has our eggs. Why is he here?”",
+     "Some of the other dragons began to talk, all at the same time. Jet wanted to fly away. But he didn’t. Not this time."
+    ],
+    [
+     "“He is right,” said Jet. His voice was not big, but they all heard it. “I opened the gate. I trusted somebody I didn’t know, and I didn’t tell anyone. It was my mistake.”",
+     "The dragons were very quiet now.",
+     "“I can’t take it back,” said Jet. “But I can help get the eggs back. That is why I am here.”"
+    ],
+    [
+     "Rubi stood up next to him. “And it was Jet who got me out of the net,” she said. “Not me. Not all of you. Jet.”",
+     "The old green dragon looked at Jet for a long time. Then he put his head down, just a little. “Then I am sorry I said those things about you,” he said. “What do we do, my queen?”"
+    ]
+   ],
+   "stretch": [
+    "sorry",
+    "trusted"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-count-a.webp",
+    "assets/adventures/dark-wizard/ne-count-a.webp",
+    "assets/adventures/dark-wizard/ne-count-a.webp",
+    "assets/adventures/dark-wizard/ne-count-a.webp",
+    "assets/adventures/dark-wizard/ne-count-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-count-m1",
+     "prompt": "What is seventy plus ten?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Eighty"
+      },
+      {
+       "id": "1",
+       "label": "Sixty"
+      },
+      {
+       "id": "2",
+       "label": "Ninety"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "plus"
+    },
+    {
+     "id": "ne-count-m2",
+     "prompt": "Why was the old green dragon angry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet opened the gate, and Vorn took the eggs"
+      },
+      {
+       "id": "1",
+       "label": "Jet was too small to help"
+      },
+      {
+       "id": "2",
+       "label": "Jet sat on his rock"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "ne-count-m3",
+     "prompt": "Why didn’t Jet fly away this time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He wanted to help, not run away"
+      },
+      {
+       "id": "1",
+       "label": "He was too tired"
+      },
+      {
+       "id": "2",
+       "label": "Rubi held him"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Ninety-Nine",
+   "targets": [
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety",
+    "number",
+    "total",
+    "plus",
+    "minus"
+   ],
+   "pages": [
+    [
+     "“First, how many eggs did Vorn take?” said Rubi.",
+     "“There were one hundred eggs in the nests,” said Jet. “That is the number I heard in spring.” A number tells you how many: one, two, ten, a hundred.",
+     "“And Artus took one gold egg,” said Flint. “And that egg is Sunny.”"
+    ],
+    [
+     "“So it is one hundred minus one,” said Artus. “Minus is when you take one away. One hundred minus one is ninety nine.”",
+     "“Ninety nine eggs,” said Rubi. Ninety is nine tens. “Ninety nine babies, under a net in the castle of storms.”",
+     "Nobody said anything. Ninety nine was a very big number."
+    ],
+    [
+     "“Can each dragon carry one egg?” asked Artus. “There are eighty of us.”",
+     "“Eighty is not enough,” said Flint. “We need ninety nine. We are short nineteen dragons.”",
+     "Rubi thought about it. “No,” she said. “Big dragons can carry two eggs, one in each claw. That is the total we need. The total is all of them, put together.”"
+    ],
+    [
+     "“Then we have a plan,” said Rubi. “When the net is down, my dragons go in and take the eggs. One or two in every claw.”",
+     "“But the net is in the middle of the castle,” said Flint. “And Pip is in there too. In a net of his own.”",
+     "“Then somebody small must go in first,” said Jet. “Small, and quiet, and with a little fire.” Everybody looked at him."
+    ],
+    [
+     "That night, the storm was less strong, the same as before. Eighty sky dragons sat on the dark clouds around Vorn’s castle, without a sound.",
+     "Rubi was the first in the line. She looked at Jet, and Flint, and Artus. “The total of all of my children is on the other side of that wall,” she said. “Pip, and ninety nine more.”",
+     "“We will get them,” said Artus."
+    ],
+    [
+     "Then Jet, Flint and Artus went in, through the same hole in the wall. The castle was grey and cold, and it was very quiet.",
+     "Too quiet, thought Artus. Where was Vorn?",
+     "But there was no time to think about that. Somewhere above them, ninety nine babies were still in their eggs."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "line",
+    "storm",
+    "storms"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-count-b.webp",
+    "assets/adventures/dark-wizard/ne-count-b.webp",
+    "assets/adventures/dark-wizard/ne-count-b.webp",
+    "assets/adventures/dark-wizard/ne-count-b.webp",
+    "assets/adventures/dark-wizard/ne-count-b.webp",
+    "assets/adventures/dark-wizard/ne-count-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-count-q1",
+     "prompt": "Why is it one hundred minus one?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus took one egg, and that egg is Sunny"
+      },
+      {
+       "id": "1",
+       "label": "One egg was broken"
+      },
+      {
+       "id": "2",
+       "label": "One dragon was lost"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "minus"
+    },
+    {
+     "id": "ne-count-q2",
+     "prompt": "How can eighty dragons carry ninety nine eggs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Big dragons can carry two, one in each claw"
+      },
+      {
+       "id": "1",
+       "label": "They go there two times"
+      },
+      {
+       "id": "2",
+       "label": "The eggs can fly"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "eighty"
+    },
+    {
+     "id": "ne-count-q3",
+     "prompt": "Why must somebody small go in first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Small and quiet, with a little fire to break the net"
+      },
+      {
+       "id": "1",
+       "label": "Small dragons are never scared"
+      },
+      {
+       "id": "2",
+       "label": "Rubi is too old"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "ne-count-q4",
+     "prompt": "Why did Artus think the castle was “too quiet”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Vorn was not there"
+      },
+      {
+       "id": "1",
+       "label": "The eggs were gone"
+      },
+      {
+       "id": "2",
+       "label": "Flint was sleeping"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-knights",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "The Stone Knights",
+  "place": "The Castle of Storms",
+  "families": [
+   "snail-knight",
+   "stone-ram"
+  ],
+  "goal": "Get Pip out of the net.",
+  "item": "A gold sun in four quarters",
+  "symbol": "chest",
+  "intro": "Stone knights stand on every stair. Read part 6.",
+  "ending": "You read part 6! Pip is free, and the eggs are moving.",
+  "requires": [
+   "ne-count"
+  ],
+  "area": "dark-ch41",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Stone Knights",
+   "pages": [
+    [
+     "They went up the grey stairs, slowly. On every stair there was a knight. A knight is a man who fights for a king, with a big sword and a hard hat on his head.",
+     "But these knights were made of grey stone, and they had no faces. They stood very still, with their swords in their hands.",
+     "“Are they sleeping?” whispered Flint.",
+     "“I hope so,” whispered Artus."
+    ],
+    [
+     "“Vorn likes to build things,” said Jet. “He built the castle. He built the wolves. Now he has built knights.” To build is to make something big, like a house or a wall.",
+     "They went by the first knight. Then the second. Then the third. The knights did not move."
+    ],
+    [
+     "At the top of the stairs there was a big round door. On the door there was a gold sun, cut into four pieces.",
+     "“Each piece is a quarter,” said Artus. “A quarter is one of four pieces that are all as big as each other.” Three of the quarters were black. One was gold.",
+     "“It is a kind of magic sun,” said Flint. “When the last quarter is black, the time is finished.” Finished is the same as at an end."
+    ],
+    [
+     "“And what will the knights do then?” said Jet.",
+     "Artus looked at the gold sun. The black was going slowly into the last quarter. “I don’t want to find out,” he said. “Quickly. We only have one quarter of the time.”",
+     "They opened the door."
+    ],
+    [
+     "There, in the middle of the room, was Pip. He was not in one net. He was in two nets, one in the other. The holes in the two nets were all as big as each other. They were equal. Equal is the same.",
+     "Pip opened his eyes and saw them. “Artus,” he said. “Jet? Is that Jet?”",
+     "“It is me,” said Jet. “Don’t move. I am going to get you out.”"
+    ]
+   ],
+   "stretch": [
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-knights-a.webp",
+    "assets/adventures/dark-wizard/ne-knights-a.webp",
+    "assets/adventures/dark-wizard/ne-knights-a.webp",
+    "assets/adventures/dark-wizard/ne-knights-a.webp",
+    "assets/adventures/dark-wizard/ne-knights-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-knights-m1",
+     "prompt": "What were the knights on the stairs like?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Grey stone, with no faces"
+      },
+      {
+       "id": "1",
+       "label": "Real men with swords"
+      },
+      {
+       "id": "2",
+       "label": "Wolves made of cloud"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "knight"
+    },
+    {
+     "id": "ne-knights-m2",
+     "prompt": "What is a quarter?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One of four pieces that are all as big as each other"
+      },
+      {
+       "id": "1",
+       "label": "Half of something"
+      },
+      {
+       "id": "2",
+       "label": "A kind of door"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "quarter"
+    },
+    {
+     "id": "ne-knights-m3",
+     "prompt": "The holes in the two nets were equal. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They were all as big as each other"
+      },
+      {
+       "id": "1",
+       "label": "They were very big"
+      },
+      {
+       "id": "2",
+       "label": "They were all red"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "equal"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Clock Goes Black",
+   "targets": [
+    "knight",
+    "quarter",
+    "equal",
+    "build",
+    "finished",
+    "shared",
+    "kick",
+    "live"
+   ],
+   "pages": [
+    [
+     "Jet put his claw on the first line of the first net. It hurt. False. The next one. False.",
+     "Pip looked at him. “Jet,” he said. “Your claws. They are hurt.”",
+     "“I know,” said Jet. “It is all right.” He went on, line by line. And at last the whole net began to move. He made his fire small and thin, and the first net fell."
+    ],
+    [
+     "The second net was not so easy. The lines were all equal. Every one of them looked the same, and every one of them hurt.",
+     "Artus looked at the gold sun on the door. The black was half way across the last quarter. “Jet,” he said in a small voice. “We have very little time.”",
+     "Jet didn’t say anything. He just went on. Line, and line, and line."
+    ],
+    [
+     "Then, at the very end, the whole net began to move. Jet made his fire as small as a spider’s line. The second net fell.",
+     "Pip stood up and opened his gold wings. Then he put them around Jet, and around Artus too, and held them.",
+     "“You are big,” he said to Jet. “When did you get so big?”",
+     "“Little by little,” said Jet, and they both laughed."
+    ],
+    [
+     "Then they heard it. A sound like stone on stone, from the stairs.",
+     "The sun on the door was all black. The time was finished. And on the stairs, the stone knights were walking up.",
+     "The first knight came through the door with its sword up. Pip turned and gave it a big kick with his back legs. To kick is to hit with your foot. The knight fell down the stairs, and it took three more knights with it."
+    ],
+    [
+     "“There are more!” shouted Flint. “Lots more!”",
+     "“Then we go up, not down,” said Pip. “The eggs are at the top. Vorn wants them to live up there, in a room with a big window. I saw it from the net. To live in a place is to have your home there.”",
+     "So they ran up, by the room, up the last grey stairs, with the stone knights behind them."
+    ],
+    [
+     "On the way, Jet looked at Pip. “I am sorry,” he said. “About the gate. About all of it.”",
+     "Pip didn’t stop running. “You came back, and you shared your fire with me,” he said. “You shared what you had. That is what brothers do. Not cousins. Brothers.”",
+     "Jet didn’t know what to say. So he flew next to Pip, wing to wing. And above them, behind the last door, they heard a sound. Tap. Tap, tap. The eggs began to open."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "foot",
+    "line",
+    "lines",
+    "sorry",
+    "tap"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-knights-b.webp",
+    "assets/adventures/dark-wizard/ne-knights-b.webp",
+    "assets/adventures/dark-wizard/ne-knights-b.webp",
+    "assets/adventures/dark-wizard/ne-knights-b.webp",
+    "assets/adventures/dark-wizard/ne-knights-b.webp",
+    "assets/adventures/dark-wizard/ne-knights-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-knights-q1",
+     "prompt": "Why was the second net not so easy?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The lines all looked the same, and every one hurt"
+      },
+      {
+       "id": "1",
+       "label": "It was made of stone"
+      },
+      {
+       "id": "2",
+       "label": "Pip would not keep still"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "ne-knights-q2",
+     "prompt": "What does Jet mean by “Little by little”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He grew slowly, a bit every day"
+      },
+      {
+       "id": "1",
+       "label": "He is still very little"
+      },
+      {
+       "id": "2",
+       "label": "He came up the stairs slowly"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "ne-knights-q3",
+     "prompt": "What did the knights do when the time was finished?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They began to walk up the stairs"
+      },
+      {
+       "id": "1",
+       "label": "They went to sleep"
+      },
+      {
+       "id": "2",
+       "label": "They opened the window"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "finished"
+    },
+    {
+     "id": "ne-knights-q4",
+     "prompt": "Why does Pip say they are brothers now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet came back and shared his fire with him"
+      },
+      {
+       "id": "1",
+       "label": "They have the same mother"
+      },
+      {
+       "id": "2",
+       "label": "They are as big as each other"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "shared"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "ne-hatch",
+  "campaign": "ninety-nine",
+  "voiceSet": "dark-wizard",
+  "name": "Where Is Vorn?",
+  "place": "The Egg Room",
+  "families": [
+   "red-phoenix",
+   "lantern-wisp"
+  ],
+  "goal": "Free the babies.",
+  "item": "A ticket to the city",
+  "symbol": "stone",
+  "intro": "The eggs are opening. Read the end of chapter 13.",
+  "ending": "You finished chapter 13! The babies are free, but Vorn took Sunny.",
+  "requires": [
+   "ne-knights"
+  ],
+  "finale": true,
+  "area": "dark-ch42",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Ninety-Nine Babies",
+   "pages": [
+    [
+     "They ran into the top room. The nests were there, every one of them, under the big net of lightning. And the eggs began to move.",
+     "Tap, tap. Tap. One egg opened. Then another. Then a third, a fourth, a fifth. A little red nose came out of the fifth egg. Then the sixth egg opened, and a blue tail came out of the sixth.",
+     "“They are coming out!” shouted Flint. “All of them!”"
+    ],
+    [
+     "Jet went to the net. No time to go slowly now. He put his claw on one line, then the next, then the next. False, false, false. His claws hurt so much. But he didn’t stop.",
+     "The seventh egg opened, and the eighth. The seventh baby was red, the eighth baby was blue. Then a little green baby came out of the ninth egg. The ninth baby looked around with big eyes.",
+     "Then the whole net began to move. Jet made his fire small, and thin, and the net fell."
+    ],
+    [
+     "And the babies looked up. Ninety nine little dragons, red and blue and green and gold, wet and new, with very big eyes.",
+     "Vorn wanted them to see him first. He wanted to be the first face they saw, so they would follow him.",
+     "But Vorn was not there. The first face they saw was Jet’s."
+    ],
+    [
+     "“Don’t be scared,” said Jet in a soft voice. Your mothers are out there for you.”",
+     "The babies came to him, all of them at once. They began to skip and jump all over him. To skip is to jump on one foot and then the other. They got on his back and his tail and his head. One of them sat on his nose. Another one tried to ride on his tail, like Artus on Pip.",
+     "Artus laughed. “I think you have ninety nine more babies like Sunny,” he said."
+    ],
+    [
+     "Pip opened the big window. Outside, in the night, the sky dragons were ready. “Now!” shouted Pip. “Rubi, now!”",
+     "And eighty sky dragons came out of the clouds. They flew in through the window, one by one, and each of them took one baby, or two, and flew away with them into the night.",
+     "Behind them, the stone knights came through the door. But they were too late. The nests were empty."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "foot",
+    "line",
+    "tap"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-hatch-a.webp",
+    "assets/adventures/dark-wizard/ne-hatch-a.webp",
+    "assets/adventures/dark-wizard/ne-hatch-a.webp",
+    "assets/adventures/dark-wizard/ne-hatch-a.webp",
+    "assets/adventures/dark-wizard/ne-hatch-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-hatch-m1",
+     "prompt": "What came out of the sixth egg?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A blue tail"
+      },
+      {
+       "id": "1",
+       "label": "A red nose"
+      },
+      {
+       "id": "2",
+       "label": "A gold baby"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "sixth"
+    },
+    {
+     "id": "ne-hatch-m2",
+     "prompt": "Why did Vorn want to be the first face the babies saw?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So they would follow him"
+      },
+      {
+       "id": "1",
+       "label": "So they would not be scared"
+      },
+      {
+       "id": "2",
+       "label": "So he could see them grow"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "ne-hatch-m3",
+     "prompt": "What is it to skip?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To jump on one foot and then the other"
+      },
+      {
+       "id": "1",
+       "label": "To fly up very high"
+      },
+      {
+       "id": "2",
+       "label": "To go to sleep"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "skip"
+    }
+   ]
+  },
+  "story": {
+   "title": "Where Is Vorn?",
+   "targets": [
+    "fifth",
+    "sixth",
+    "seventh",
+    "eighth",
+    "ninth",
+    "trip",
+    "ride",
+    "skip"
+   ],
+   "pages": [
+    [
+     "They flew home all night. The babies were safe with their mothers on the mountain, and Rubi was a queen again.",
+     "Artus rode on Pip, Pip flew next to Jet, and Flint flew behind them. Flint was so happy that he began to skip from cloud to cloud.",
+     "“We did it,” said Artus. “Ninety nine babies. And Pip. And Rubi.”"
+    ],
+    [
+     "“One day I will ride on you, Jet,” said Artus. To ride is to sit on an animal and go with it. Jet smiled. But then he stopped. “Where was Vorn?” he said. “He was not in the castle. Not once. Why would he leave his castle on the night we came?”",
+     "Nobody had an answer. And for the rest of the trip, nobody said very much. A trip is a short journey to a place and back."
+    ],
+    [
+     "When the sun came up, they came down over Grandma’s house. And at once Artus knew that something was not right.",
+     "The kitchen window was broken. The door was open. And the garden was full of cold grey cloud, like on the night Vorn came to the gate."
+    ],
+    [
+     "They ran inside. Grandma was on the kitchen floor, sleeping. Gus was sleeping next to her, with his big head on the table. They were not hurt. But they did not wake up, not even when Artus shouted.",
+     "“A sleeping spell,” said Pip. “Storm magic.”",
+     "Jet looked around the kitchen. Then he ran through every room. “Sunny!” he shouted. “SUNNY!” But there was no little gold dragon anywhere."
+    ],
+    [
+     "On the table there was a piece of paper. Artus read it to them, one sentence at a time. It said:",
+     "“Thank you for the trip to my castle. While you were there, I came here. Ninety nine babies are nothing. I only need one: the first baby to make her fire. Her fire is the most strong of all. My good friend will take care of her. He makes toys. Vorn.”"
+    ],
+    [
+     "Jet held the paper. His claws would not keep still.",
+     "Then Grandma opened her eyes. “A man,” she said slowly. “A tall old man in a long grey coat. With silver eyes. He took her. And on the way out, he lost something.”",
+     "She opened her claw. In it was a small paper ticket. And on the ticket were the words: “The Train to the City.”"
+    ]
+   ],
+   "stretch": [
+    "city",
+    "claw",
+    "claws",
+    "storm",
+    "ticket",
+    "toys",
+    "train"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/ne-hatch-b.webp",
+    "assets/adventures/dark-wizard/ne-hatch-b.webp",
+    "assets/adventures/dark-wizard/ne-hatch-b.webp",
+    "assets/adventures/dark-wizard/ne-hatch-b.webp",
+    "assets/adventures/dark-wizard/ne-hatch-b.webp",
+    "assets/adventures/dark-wizard/ne-hatch-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "ne-hatch-q1",
+     "prompt": "What is a trip?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A short journey to a place and back"
+      },
+      {
+       "id": "1",
+       "label": "A long sleep"
+      },
+      {
+       "id": "2",
+       "label": "A kind of egg"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "trip"
+    },
+    {
+     "id": "ne-hatch-q2",
+     "prompt": "Why was Jet not happy, even after they got the babies out?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Vorn was not in his castle, and Jet did not know why"
+      },
+      {
+       "id": "1",
+       "label": "He was too tired to fly"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to ride on Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "ne-hatch-q3",
+     "prompt": "Why did Vorn leave his castle that night?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To take Sunny while they were away"
+      },
+      {
+       "id": "1",
+       "label": "He was scared of Rubi"
+      },
+      {
+       "id": "2",
+       "label": "To find more eggs"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "ne-hatch-q4",
+     "prompt": "What clue did Vorn lose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A ticket for the train to the city"
+      },
+      {
+       "id": "1",
+       "label": "His grey coat"
+      },
+      {
+       "id": "2",
+       "label": "The black stone"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-clue",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "Clues in the Kitchen",
+  "place": "Grandma’s Kitchen",
+  "families": [
+   "pine-marten",
+   "cloak-raccoon"
+  ],
+  "goal": "Find out where Vorn went.",
+  "item": "A little gold scale",
+  "symbol": "map",
+  "intro": "Who took Sunny? Look for clues. Read part 1 of chapter 14.",
+  "ending": "You read part 1! Jet is a dog now.",
+  "requires": [],
+  "area": "dark-ch43",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Clues in the Kitchen",
+   "pages": [
+    [
+     "Jet wanted to fly after Vorn at once. “Where did he go?” he shouted. “Which way? Tell me!”",
+     "“Wait,” said Artus. “If we fly off and it is not the right way, we lose Sunny for ever. First we need clues. A clue is a little thing that helps you find the answer.”",
+     "Jet stopped. He didn’t like it. But he knew Artus was right."
+    ],
+    [
+     "So Artus looked at everything in the kitchen, very slowly. Pip went to help Grandma and Gus to sit up. Flint made them hot milk.",
+     "First, Artus looked at the floor. There was mud on it, from the garden. And in the mud, you could see where a shoe went. A shoe is what you wear on your foot when you go out.",
+     "“A man’s shoe,” said Artus. “Look, here is the shoe again, and again, to the door. “Vorn didn’t come in as a dragon. He came in as a man.”"
+    ],
+    [
+     "“How do you know?” asked Jet.",
+     "“Look,” said Artus. “A dragon has claws. This was a foot in a shoe. Your foot is at the end of your legs. You stand on it.”",
+     "Jet looked down at his own foot, with its four green claws. Then at the mud. “You are right,” he said. “A dragon doesn’t wear a shoe.”"
+    ],
+    [
+     "Next, Artus looked at the paper ticket from Grandma’s claw. A ticket is a piece of paper that you need to go on a train or a bus.",
+     "On the ticket it said: “The Train to the City. Monday. Morning.”",
+     "“What day is it?” said Artus.",
+     "“It is Monday,” said Grandma. “Yesterday was Sunday. Today is Monday.”"
+    ],
+    [
+     "“Then Vorn is on the morning train,” said Artus. “Or he was. A train is a lot of long cars that go on lines on the ground, one after the other.”",
+     "“And a city,” said Gus, “is a very big town, with a lot of houses and a lot of people. I went to the city once, when I was young. I didn’t like it. The doors were too small.”",
+     "Everybody laughed, just a little. It was the first time they laughed all day."
+    ]
+   ],
+   "stretch": [
+    "bus",
+    "claw",
+    "claws",
+    "doesnt",
+    "lines",
+    "monday",
+    "sunday"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-clue-a.webp",
+    "assets/adventures/dark-wizard/tm-clue-a.webp",
+    "assets/adventures/dark-wizard/tm-clue-a.webp",
+    "assets/adventures/dark-wizard/tm-clue-a.webp",
+    "assets/adventures/dark-wizard/tm-clue-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-clue-m1",
+     "prompt": "Why did Artus want clues first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "If they go the wrong way, they can lose Sunny"
+      },
+      {
+       "id": "1",
+       "label": "He was too tired to fly"
+      },
+      {
+       "id": "2",
+       "label": "Jet was hurt"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "tm-clue-m2",
+     "prompt": "How did Artus know that Vorn came in as a man?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A dragon has claws, but this was a shoe"
+      },
+      {
+       "id": "1",
+       "label": "Grandma told him"
+      },
+      {
+       "id": "2",
+       "label": "He saw him in the window"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "shoe"
+    },
+    {
+     "id": "tm-clue-m3",
+     "prompt": "How did Grandma know it was Monday?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Yesterday was Sunday"
+      },
+      {
+       "id": "1",
+       "label": "It said so on the ticket"
+      },
+      {
+       "id": "2",
+       "label": "There was a train that day"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "yesterday"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Station in the Rain",
+   "targets": [
+    "ticket",
+    "train",
+    "station",
+    "city",
+    "yesterday",
+    "shoe",
+    "foot",
+    "afternoon"
+   ],
+   "pages": [
+    [
+     "“The train goes from the station by the river,” said Oren. A station is the place where you get on and off a train. “We can be there this afternoon.” The afternoon is the time after the middle of the day, before the evening.",
+     "“Then let’s fly to the city,” said Jet. “Now!”",
+     "“No,” said Oren. “Think, Jet. What do the people in a city do when a big green dragon comes down in the street?”"
+    ],
+    [
+     "Jet thought about it. “They run?” he said.",
+     "“They run, and they shout,” said Oren. “And then Vorn knows that we are coming. No. We must go the way he went. On the train. And nobody can know who we are.”",
+     "“But I am a dragon,” said Jet.",
+     "“Not on Monday,” said Oren, and he smiled. “Not on Monday, you aren’t.”"
+    ],
+    [
+     "Pip had to stay with Grandma and Gus, and Flint flew to tell Rubi. Artus, Oren and Jet went to the station in the rain.",
+     "It was the afternoon now. At the station there were a lot of people with bags. Yesterday the station was empty. But today was Monday, and on Monday everybody goes to the city."
+    ],
+    [
+     "Then Artus saw something on the ground by the door. It was a little gold scale, like a very small, bright stone. A scale is one of the small, hard pieces on a fish or a dragon.",
+     "“It’s from Sunny,” said Jet. He took it in his claw. “She was here. Vorn took her through this station.”",
+     "“Then we are on the right way,” said Artus."
+    ],
+    [
+     "Oren went to the man at the window. “Three tickets for the city, please,” he said. “Two for us, and one for my dog.”",
+     "“Your dog?” said Jet. “What dog?”",
+     "Oren put his hand on Jet’s head and said a long, old word. There was a little green light. And where Jet was, there was now a very big black dog with green eyes."
+    ],
+    [
+     "Jet looked down at his four big black feet. He looked at his tail. He opened his mouth to say something, and what came out was: “Woof.”",
+     "Artus laughed so much that he had to sit down on the floor of the station.",
+     "“It will not last for ever,” said Oren. “Only until tonight. Come, the train is here. And it does not wait for dogs, or for wizards.”"
+    ]
+   ],
+   "stretch": [
+    "arent",
+    "claw",
+    "dog",
+    "dogs",
+    "monday",
+    "scale",
+    "street",
+    "woof"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-clue-b.webp",
+    "assets/adventures/dark-wizard/tm-clue-b.webp",
+    "assets/adventures/dark-wizard/tm-clue-b.webp",
+    "assets/adventures/dark-wizard/tm-clue-b.webp",
+    "assets/adventures/dark-wizard/tm-clue-b.webp",
+    "assets/adventures/dark-wizard/tm-clue-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-clue-q1",
+     "prompt": "Why can’t they fly to the city?",
+     "options": [
+      {
+       "id": "0",
+       "label": "People would see a dragon, and Vorn would know they are coming"
+      },
+      {
+       "id": "1",
+       "label": "The city is too cold"
+      },
+      {
+       "id": "2",
+       "label": "Jet is too small"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "city"
+    },
+    {
+     "id": "tm-clue-q2",
+     "prompt": "What did they find at the station?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little gold scale from Sunny"
+      },
+      {
+       "id": "1",
+       "label": "Vorn’s grey coat"
+      },
+      {
+       "id": "2",
+       "label": "A black stone"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "station"
+    },
+    {
+     "id": "tm-clue-q3",
+     "prompt": "How many tickets did Oren want, and why?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Three, and one was for his dog"
+      },
+      {
+       "id": "1",
+       "label": "Two, for him and Artus"
+      },
+      {
+       "id": "2",
+       "label": "One, for Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "ticket"
+    },
+    {
+     "id": "tm-clue-q4",
+     "prompt": "Why did Artus laugh so much?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet was a big black dog and said “Woof”"
+      },
+      {
+       "id": "1",
+       "label": "Oren fell over"
+      },
+      {
+       "id": "2",
+       "label": "The train was late"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-train",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "A Dog on the Train",
+  "place": "The Train",
+  "families": [
+   "velvet-shrew",
+   "echo-lizard"
+  ],
+  "goal": "Take the train to the city.",
+  "item": "A piece of cold cloud",
+  "symbol": "lamp",
+  "intro": "The train to the city is here. Read part 2.",
+  "ending": "You read part 2! Vorn goes to a toy shop.",
+  "requires": [
+   "tm-clue"
+  ],
+  "area": "dark-ch44",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Dog on the Train",
+   "pages": [
+    [
+     "The train was long and blue, and at the head of it there was a big black engine. An engine is the thing that makes a train or a car go. It made white smoke and a great sound.",
+     "The driver looked out of the window and put up his hand to them. A driver is the person who makes a train, a car or a bus go where it must go."
+    ],
+    [
+     "They got in and sat down. Jet sat on the floor between their feet, because dogs don’t sit up with people. He didn’t look very happy about it.",
+     "A little girl next to them looked at him. “What a big dog!” she said. “Is he your pet?” A pet is an animal that lives in your house with you, like a cat or a dog.",
+     "“Yes,” said Artus. “He is my pet. His name is Jet.”"
+    ],
+    [
+     "“Can I give him a biscuit?” said the girl.",
+     "Jet looked at Artus. Artus looked at Jet. “Yes,” said Artus. “He likes biscuits.”",
+     "The girl gave Jet a biscuit, and Jet ate it. Then she put her hand on his head. “Good dog,” she said. “Good puppy.” A puppy is a very young dog.",
+     "“He is not a puppy,” said Artus. “He is bigger than he looks.”"
+    ],
+    [
+     "The girl had a kitten in a basket. A kitten is a very young cat. It was small and white, and it looked at Jet with big blue eyes.",
+     "Jet looked at the kitten. The kitten looked at Jet. Then the kitten made a small, angry sound, and Jet jumped back under Oren’s coat.",
+     "Oren laughed. “The great dragon,” he said in a soft voice, “and the little kitten.”"
+    ],
+    [
+     "The train drove on through the rain. Outside the glass of the window, the fields and farms went by, and the rivers, and the hills.",
+     "Glass is hard, and you can see through it. Artus put his face on the cold glass and looked out. Somewhere at the end of these lines was the city. And somewhere in the city was Sunny."
+    ]
+   ],
+   "stretch": [
+    "basket",
+    "bus",
+    "lines"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-train-a.webp",
+    "assets/adventures/dark-wizard/tm-train-a.webp",
+    "assets/adventures/dark-wizard/tm-train-a.webp",
+    "assets/adventures/dark-wizard/tm-train-a.webp",
+    "assets/adventures/dark-wizard/tm-train-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-train-m1",
+     "prompt": "What does an engine do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It makes a train or a car go"
+      },
+      {
+       "id": "1",
+       "label": "It makes the train stop"
+      },
+      {
+       "id": "2",
+       "label": "It opens the doors"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "engine"
+    },
+    {
+     "id": "tm-train-m2",
+     "prompt": "Why did Artus say Jet was his pet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody on the train can know who they are"
+      },
+      {
+       "id": "1",
+       "label": "Jet will be a dog for ever"
+      },
+      {
+       "id": "2",
+       "label": "The girl wanted a pet"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "pet"
+    },
+    {
+     "id": "tm-train-m3",
+     "prompt": "Why did Jet jump under Oren’s coat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The kitten made an angry sound at him"
+      },
+      {
+       "id": "1",
+       "label": "He was cold"
+      },
+      {
+       "id": "2",
+       "label": "The train stopped"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "kitten"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Man in the Grey Coat",
+   "targets": [
+    "dog",
+    "puppy",
+    "kitten",
+    "pet",
+    "engine",
+    "driver",
+    "drove",
+    "glass"
+   ],
+   "pages": [
+    [
+     "After a long time, the train stopped at a small station in the hills. A man in a red hat got on. He sat down across from them.",
+     "Jet put his nose up. He took in the smell of the air. Then he put his nose down on the floor and did the same. And then he made a low, angry sound.",
+     "“What is it?” whispered Artus."
+    ],
+    [
+     "Jet went down the train, from door to door, with his nose on the floor. Artus went after him.",
+     "At the very end of the train, Jet stopped. On the floor, there was a small piece of grey cloud. It was cold, like a little piece of winter.",
+     "“Vorn,” said Artus. “He sat here.”"
+    ],
+    [
+     "Artus went to the old man next to the door. “Did you see a tall man in a long grey coat?” he asked. “With silver eyes?”",
+     "“Oh, yes,” said the old man. “On the first train this morning. I see him every Monday. He goes to the toy shop on Long Street, by the zoo.”",
+     "“A toy shop?” said Artus."
+    ],
+    [
+     "“Yes, yes,” said the old man. “A new shop. The man there makes the best toys in the city. Lovely little dragons. My son bought one for his girl.”",
+     "He looked down at Jet. “Your dog is very big,” he said. “I had a dog like that once. A good dog. But he never had green eyes.”",
+     "Jet looked away."
+    ],
+    [
+     "Artus went back to Oren. “The toy shop on Long Street,” he said. “Vorn’s letter said: My good friend will take care of her. He makes toys.”",
+     "Oren did not say anything. He looked out of the glass for a long time. His face was grey.",
+     "“Oren?” said Artus. “Do you know who it is?”",
+     "“I think I do,” said Oren. “When Max was a boy, at my school, he made little toys. Little dragons, made of wood. He made them for the other children. But they only laughed at them.”"
+    ],
+    [
+     "The train went over a long bridge. Below them was a big river, and then a lot of roofs, more roofs than Artus had ever seen. Then the driver made a long sound, and the train began to go slowly.",
+     "“The city,” said Oren. The driver drove the train into a huge station with a glass roof. The doors opened, and a hundred people got out at once.",
+     "Jet put his nose up. “This way,” said Artus. “Jet knows the way.”"
+    ]
+   ],
+   "stretch": [
+    "bought",
+    "monday",
+    "shop",
+    "smell",
+    "son",
+    "street",
+    "toy",
+    "toys",
+    "zoo"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-train-b.webp",
+    "assets/adventures/dark-wizard/tm-train-b.webp",
+    "assets/adventures/dark-wizard/tm-train-b.webp",
+    "assets/adventures/dark-wizard/tm-train-b.webp",
+    "assets/adventures/dark-wizard/tm-train-b.webp",
+    "assets/adventures/dark-wizard/tm-train-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-train-q1",
+     "prompt": "How did Jet know that Vorn was on the train?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He found a little piece of cold grey cloud"
+      },
+      {
+       "id": "1",
+       "label": "He saw Vorn"
+      },
+      {
+       "id": "2",
+       "label": "The girl told him"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "tm-train-q2",
+     "prompt": "Where does the man in the grey coat go every Monday?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To the toy shop on Long Street"
+      },
+      {
+       "id": "1",
+       "label": "To the zoo"
+      },
+      {
+       "id": "2",
+       "label": "To the station by the river"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "tm-train-q3",
+     "prompt": "Why did Oren’s face go grey?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thinks he knows who the toy maker is"
+      },
+      {
+       "id": "1",
+       "label": "He was ill"
+      },
+      {
+       "id": "2",
+       "label": "The train was too fast"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "tm-train-q4",
+     "prompt": "What did the driver do at the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He drove the train into a big station with a glass roof"
+      },
+      {
+       "id": "1",
+       "label": "He got out and ran away"
+      },
+      {
+       "id": "2",
+       "label": "He stopped the train on the bridge"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "drove"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-street",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "Dragons in the Window",
+  "place": "The City",
+  "families": [
+   "copper-scorpion",
+   "slate-pangolin"
+  ],
+  "goal": "Find the toy shop.",
+  "item": "A gold toy dragon",
+  "symbol": "map",
+  "intro": "The city is big and full of people. Read part 3.",
+  "ending": "You read part 3! The toy maker smiled at Artus.",
+  "requires": [
+   "tm-train"
+  ],
+  "area": "dark-ch45",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Big City",
+   "pages": [
+    [
+     "Artus had never seen so many people. There were men and women everywhere, and children too, all going somewhere very quickly. Women is the word for more than one woman.",
+     "Everyone had a bag or a box, and nobody looked at the others.",
+     "“In the country it is not like this,” said Oren. The country is the land a long way from the city, with fields and farms. “In the country, people say good morning.”"
+    ],
+    [
+     "They went out of the station, into the street. A street is a road in a town or a city, with houses or shops on each side.",
+     "The street was full of things that made a lot of sound. A big red bus went by, full of people. A bus is like a long car that carries a lot of people.",
+     "Then a truck went by, so close that the water from the road went all over them. A truck is a big car that carries heavy things."
+    ],
+    [
+     "A boy went by on a bicycle. A bicycle has two wheels, and you make it go with your feet. Another word for a bicycle is a bike.",
+     "The boy on the bike looked at Jet. “Look at that big dog!” he shouted. And then he nearly went into a bus.",
+     "Jet put his ears down. He didn’t like the city at all."
+    ],
+    [
+     "They went down the street, and down the next street, and the next. Jet went first, with his nose on the ground. A woman with a lot of bags looked at him and went to the other side of the street.",
+     "“I think she is afraid of me,” said Jet in a very small voice, so only Artus could hear.",
+     "“You are a very big dog,” said Artus. “And you have green eyes.”"
+    ],
+    [
+     "At last they came to a long street with a lot of shops. At the end of it there was a big green gate, and over the gate there was a sign: “City Zoo.”",
+     "“Long Street,” said Oren. “By the zoo. This is the place.”",
+     "And there, next to the zoo, was a small old shop with a red door. In the window there were toys. And every one of the toys was a dragon."
+    ]
+   ],
+   "stretch": [
+    "bike",
+    "toys",
+    "zoo"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-street-a.webp",
+    "assets/adventures/dark-wizard/tm-street-a.webp",
+    "assets/adventures/dark-wizard/tm-street-a.webp",
+    "assets/adventures/dark-wizard/tm-street-a.webp",
+    "assets/adventures/dark-wizard/tm-street-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-street-m1",
+     "prompt": "How is the city different from the country, as Oren tells it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the country, people say good morning"
+      },
+      {
+       "id": "1",
+       "label": "The country has more people"
+      },
+      {
+       "id": "2",
+       "label": "The city has more fields"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "country"
+    },
+    {
+     "id": "tm-street-m2",
+     "prompt": "What is a truck?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A big car that carries heavy things"
+      },
+      {
+       "id": "1",
+       "label": "A long car that carries a lot of people"
+      },
+      {
+       "id": "2",
+       "label": "A bike with two wheels"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "truck"
+    },
+    {
+     "id": "tm-street-m3",
+     "prompt": "Why did the woman go to the other side of the street?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She was afraid of the big dog"
+      },
+      {
+       "id": "1",
+       "label": "Her bus was there"
+      },
+      {
+       "id": "2",
+       "label": "She knew Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "woman"
+    }
+   ]
+  },
+  "story": {
+   "title": "Dragons in the Window",
+   "targets": [
+    "street",
+    "bus",
+    "bicycle",
+    "shop",
+    "truck",
+    "country",
+    "woman",
+    "women"
+   ],
+   "pages": [
+    [
+     "They stood across the street from the shop, next to a bus stop, and looked at it. Artus didn’t want to go in yet. A detective is somebody who finds out who did something bad. And a good detective looks first.",
+     "In the window there were red dragons and blue dragons and green dragons, made of wood. They were very good. Every one of them looked like a real sky dragon."
+    ],
+    [
+     "There was a big red dragon with a gold crown on her head, like a queen. Next to her was a long grey dragon with silver eyes.",
+     "“Rubi,” whispered Artus. “And Vorn. How does a man in the city know what they look like?”",
+     "In the middle of the window, in a glass box, there was a little gold dragon. It was not as big as Artus’s hand.",
+     "Jet made a low sound. “Sunny,” he said. “It looks just like Sunny.”"
+    ],
+    [
+     "Then the red door opened, and two women came out of the shop with a girl. The girl had a little toy dragon in her hands. She was very happy.",
+     "“What a lovely old man,” said one of the women. “He makes everything himself, you know.”",
+     "“And he gives away a lot of them,” said the other woman. “He says he doesn’t make toys for money. He makes them so that children smile.”"
+    ],
+    [
+     "A big truck stopped by the shop. Two men got out and took a long box in through the red door. On the box it said: “For the toy maker. Glass. Be careful!”",
+     "“Why does a toy maker need so much glass?” said Artus.",
+     "Oren didn’t answer. He was looking at the window, at the little gold dragon in the glass box."
+    ],
+    [
+     "Then a bus came and stopped next to them. When the bus went away, the toy maker was in his window.",
+     "He was an old man, thin and white, in a brown coat. He had a kind face and a big smile. On one hand, he had a black glove. A glove is a coat for your hand.",
+     "He put the little gold dragon on a table. Then he looked out of the window, across the street, right at Artus. And he smiled."
+    ],
+    [
+     "Artus felt very cold. “Oren,” he said. “Does he know us?”",
+     "“I don’t know,” said Oren. “But there is only one way to find out.”",
+     "Jet stood up. His black dog fur was up all over his back. “Then we go in,” he said. “All of us.”"
+    ]
+   ],
+   "stretch": [
+    "detective",
+    "doesnt",
+    "glove",
+    "maker",
+    "toy",
+    "toys"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-street-b.webp",
+    "assets/adventures/dark-wizard/tm-street-b.webp",
+    "assets/adventures/dark-wizard/tm-street-b.webp",
+    "assets/adventures/dark-wizard/tm-street-b.webp",
+    "assets/adventures/dark-wizard/tm-street-b.webp",
+    "assets/adventures/dark-wizard/tm-street-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-street-q1",
+     "prompt": "Why didn’t Artus go into the shop at once?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A good detective looks first"
+      },
+      {
+       "id": "1",
+       "label": "The shop was closed"
+      },
+      {
+       "id": "2",
+       "label": "Oren said no"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "tm-street-q2",
+     "prompt": "Why did the dragons in the window make Artus think?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A man in the city can’t know what Rubi and Vorn look like"
+      },
+      {
+       "id": "1",
+       "label": "They were very good toys"
+      },
+      {
+       "id": "2",
+       "label": "They were red and blue"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "tm-street-q3",
+     "prompt": "What did the two women say about the toy maker?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He makes toys so that children smile"
+      },
+      {
+       "id": "1",
+       "label": "He is very old and ill"
+      },
+      {
+       "id": "2",
+       "label": "He is not kind"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "women"
+    },
+    {
+     "id": "tm-street-q4",
+     "prompt": "What did the toy maker do in the window of his shop?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He looked right at Artus and smiled"
+      },
+      {
+       "id": "1",
+       "label": "He closed the shop"
+      },
+      {
+       "id": "2",
+       "label": "He put a sign in the window"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "shop"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-shop",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "The Toy Maker Knows",
+  "place": "The Toy Shop",
+  "families": [
+   "chest-mimic",
+   "petal-chameleon"
+  ],
+  "goal": "Talk to the toy maker.",
+  "item": "A red balloon of storm",
+  "symbol": "chest",
+  "intro": "A little bell is on the door. Read part 4.",
+  "ending": "You read part 4! The toy maker is Max.",
+  "requires": [
+   "tm-street"
+  ],
+  "area": "dark-ch46",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "In the Toy Shop",
+   "pages": [
+    [
+     "A little bell made a sound when they opened the door. Inside, the shop was warm and had the smell of wood.",
+     "There were toys everywhere. A toy is a thing that children play with. There were boats and trains, and boxes with hundreds of small pieces in them. There was a doll in a blue dress. A doll is a toy that looks like a little person."
+    ],
+    [
+     "There was a teddy on a box. A teddy is a soft toy bear. One of its ears was up and one was down, and it looked a little sad.",
+     "On the table there was a puzzle of a castle in the clouds. A puzzle is a picture in lots of pieces that you put together. One piece was not in it. Just one, in the middle.",
+     "Balloons were up high, at the top of the shop, red and yellow and blue. A balloon is a thin round bag full of air. Children hold them on a long line."
+    ],
+    [
+     "“Good afternoon,” said the toy maker. He came out from behind a long table. “What can I do for you?”",
+     "His voice was soft and kind. But Artus knew that voice. He knew it from the black stone on Vorn’s chain. He knew it from his worst dreams.",
+     "Jet knew it too. His fur went up again. He did not make a sound."
+    ],
+    [
+     "“My friend wants to buy a toy,” said Oren. To buy is to give money and take a thing for it. “For his little sister.”",
+     "Artus didn’t have a sister. But he said: “Yes. The little gold dragon in the window. What is the price?” The price is how much money you have to pay for something.",
+     "“Ah,” said the toy maker. “That one is not for you to buy. Look at the other dragons, my boy.”"
+    ],
+    [
+     "“Can I pay you a lot for it?” said Artus. To pay is to give the money. “I really want it.”",
+     "“No price is enough,” said the toy maker. He smiled at Artus with his kind face. But his eyes did not smile. “Not for that one. Not for any money in the world.”",
+     "Then he took off his glove and put it on the table. And Artus saw that under the glove, the man’s hand was black. Black, like an old fire."
+    ]
+   ],
+   "stretch": [
+    "ah",
+    "bear",
+    "chain",
+    "dress",
+    "glove",
+    "line",
+    "maker",
+    "smell"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-shop-a.webp",
+    "assets/adventures/dark-wizard/tm-shop-a.webp",
+    "assets/adventures/dark-wizard/tm-shop-a.webp",
+    "assets/adventures/dark-wizard/tm-shop-a.webp",
+    "assets/adventures/dark-wizard/tm-shop-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-shop-m1",
+     "prompt": "What was not right with the puzzle?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One piece in the middle was not in it"
+      },
+      {
+       "id": "1",
+       "label": "It was too big for the table"
+      },
+      {
+       "id": "2",
+       "label": "It was a puzzle of a dog"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "puzzle"
+    },
+    {
+     "id": "tm-shop-m2",
+     "prompt": "How did Artus know the toy maker’s voice?",
+     "options": [
+      {
+       "id": "0",
+       "label": "From the black stone on Vorn’s chain"
+      },
+      {
+       "id": "1",
+       "label": "From the train"
+      },
+      {
+       "id": "2",
+       "label": "From Oren’s tower"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "tm-shop-m3",
+     "prompt": "What is the price of a thing?",
+     "options": [
+      {
+       "id": "0",
+       "label": "How much money you have to pay for it"
+      },
+      {
+       "id": "1",
+       "label": "The name of the thing"
+      },
+      {
+       "id": "2",
+       "label": "Where you can buy it"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "price"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Toy Maker Knows",
+   "targets": [
+    "toy",
+    "doll",
+    "teddy",
+    "puzzle",
+    "balloon",
+    "price",
+    "pay",
+    "buy"
+   ],
+   "pages": [
+    [
+     "“What a lovely dog,” said the toy maker. He looked down at Jet. “So big. And such green eyes.”",
+     "He went down, very slowly, like an old man. “Do you want a biscuit, dog?” he said. Then, in a voice so soft that only Jet and Artus could hear: “Or do you want your baby back?”",
+     "Jet did not move. Artus did not move."
+    ],
+    [
+     "The toy maker stood up. “You are a long way from Grandma’s house, Artus,” he said. “And the wizard, too. Good afternoon to you, Oren. You are old now.”",
+     "Oren held his staff. “So are you, Max.”",
+     "For one moment, something went over the toy maker’s face. Then it was gone. “Nobody calls me that now,” he said."
+    ],
+    [
+     "“Where is she?” said Artus. “Where is Sunny?”",
+     "“Safe,” said the toy maker. “Safe, and warm, and with lots to eat. I am not a monster, Artus. I only need a little of her fire. A little gold fire, to make one new ring. Then she can go home.”",
+     "“That is not true,” said Jet. It was the first time he said a word in the shop. His voice was a dog’s voice, but the words were his."
+    ],
+    [
+     "The toy maker laughed. “A dog that talks,” he said. “I have so many toys, dog. A talking dog would look very good in my window.”",
+     "He took a red balloon from the table. There was something in it: grey cloud, going around and around. “Do you know what this is?” he said. “It is a little piece of Vorn’s storm. If I let it go, here, now, your train will not go home for a week.”"
+    ],
+    [
+     "“So go,” said the toy maker. “Go home, and I will send her back to you when I am finished. Or stay, and play, and lose.”",
+     "He put the balloon next to the teddy. Then he went into the back of the shop and closed the door.",
+     "In the shop, nobody said anything for a long time. Only the balloons began to move, very slowly, up high."
+    ],
+    [
+     "“What do we do?” said Jet. He looked very small, for a very big dog.",
+     "Artus looked at the puzzle on the table. The castle in the clouds, with one piece not in it. He thought about it. Then he took the last piece from under the table and put it in the middle of the puzzle.",
+     "“We do what a detective does,” he said. “We watch. We wait. And tonight, when the shop is closed, we come back.”"
+    ]
+   ],
+   "stretch": [
+    "detective",
+    "maker",
+    "ring",
+    "staff",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-shop-b.webp",
+    "assets/adventures/dark-wizard/tm-shop-b.webp",
+    "assets/adventures/dark-wizard/tm-shop-b.webp",
+    "assets/adventures/dark-wizard/tm-shop-b.webp",
+    "assets/adventures/dark-wizard/tm-shop-b.webp",
+    "assets/adventures/dark-wizard/tm-shop-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-shop-q1",
+     "prompt": "How do you know the toy maker knew who Jet was?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He asked the dog if he wanted his baby back"
+      },
+      {
+       "id": "1",
+       "label": "He said Jet’s name"
+      },
+      {
+       "id": "2",
+       "label": "He gave Jet a biscuit"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "tm-shop-q2",
+     "prompt": "What did Oren call the toy maker?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max"
+      },
+      {
+       "id": "1",
+       "label": "Grax"
+      },
+      {
+       "id": "2",
+       "label": "Vorn"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "tm-shop-q3",
+     "prompt": "What was in the red balloon?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little piece of Vorn’s storm"
+      },
+      {
+       "id": "1",
+       "label": "Only air"
+      },
+      {
+       "id": "2",
+       "label": "Gold fire"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "balloon"
+    },
+    {
+     "id": "tm-shop-q4",
+     "prompt": "What will they do tonight?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Come back when the shop is closed"
+      },
+      {
+       "id": "1",
+       "label": "Go home on the train"
+      },
+      {
+       "id": "2",
+       "label": "Buy a toy for Sunny"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-zoo",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "The Elephant’s Secret",
+  "place": "The City Zoo",
+  "families": [
+   "stripe-zebra",
+   "sun-tiger"
+  ],
+  "goal": "Find Sunny in the zoo.",
+  "item": "A piece of banana",
+  "symbol": "leaf",
+  "intro": "It is midnight, and something gold is in the zoo. Read part 5.",
+  "ending": "You read part 5! Vorn took Jet and Sunny.",
+  "requires": [
+   "tm-shop"
+  ],
+  "area": "dark-ch47",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Sunny Gets Out",
+   "pages": [
+    [
+     "That night, the street was dark and quiet. Artus, Oren and Jet stood in the rain across from the toy shop.",
+     "At midnight, the green light came back around Jet, and he was a dragon again. “At last,” he said, and he opened his wings. “I never want to be a dog again. Never.”"
+    ],
+    [
+     "Then they heard a sound in the shop. Glass. Something broke. A shout. The toy maker’s window went bright, then dark.",
+     "And then, out of a little hole in the roof, came something small and gold. It went across the dark street, like a little star. Over the green gate. Into the zoo.",
+     "“SUNNY!” said Jet."
+    ],
+    [
+     "The red door opened, and a tall man in a long grey coat ran out into the street. Vorn. He looked up at the zoo with his silver eyes. Then he ran to the green gate.",
+     "“She got out,” said Artus. “She broke her glass box! She went into the zoo!”",
+     "A zoo is a place where people keep animals from all over the world, so that you can go and see them."
+    ],
+    [
+     "Jet was over the gate before Artus could say anything. Artus and Oren went after him.",
+     "Inside, the zoo was very dark. They went by big houses with animals inside. A deer looked up at them with big brown eyes. A deer is a fast animal with long legs, and the boy deer have horns.",
+     "Then a frog jumped out of the grass. A frog is small and green, and it can jump a long way. It looked at them, said nothing, and jumped back into the water."
+    ],
+    [
+     "In the next house there was a big brown rabbit. A rabbit is a small animal with long ears and a short, soft tail. It looked up at Artus and its nose began to move.",
+     "“Did you see a little gold dragon?” whispered Artus.",
+     "The rabbit’s nose went again. Then it put its ears up, and turned its head to one side. Every animal in the zoo was awake, and they were all looking the same way."
+    ]
+   ],
+   "stretch": [
+    "horns",
+    "maker"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-zoo-a.webp",
+    "assets/adventures/dark-wizard/tm-zoo-a.webp",
+    "assets/adventures/dark-wizard/tm-zoo-a.webp",
+    "assets/adventures/dark-wizard/tm-zoo-a.webp",
+    "assets/adventures/dark-wizard/tm-zoo-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-zoo-m1",
+     "prompt": "What happened at midnight?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet was a dragon again"
+      },
+      {
+       "id": "1",
+       "label": "The shop closed"
+      },
+      {
+       "id": "2",
+       "label": "It began to rain"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "tm-zoo-m2",
+     "prompt": "Where did the little gold light go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Over the green gate, into the zoo"
+      },
+      {
+       "id": "1",
+       "label": "Into the toy shop"
+      },
+      {
+       "id": "2",
+       "label": "Up to the stars"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "zoo"
+    },
+    {
+     "id": "tm-zoo-m3",
+     "prompt": "How did the rabbit help them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It turned its head to show them the way"
+      },
+      {
+       "id": "1",
+       "label": "It took them to Sunny"
+      },
+      {
+       "id": "2",
+       "label": "It told Vorn where they were"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "rabbit"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Elephant’s Secret",
+   "targets": [
+    "zoo",
+    "elephant",
+    "monkey",
+    "mouse",
+    "deer",
+    "frog",
+    "rabbit",
+    "teeth"
+   ],
+   "pages": [
+    [
+     "They went that way, by the trees. And there, in a big field, was an elephant. An elephant is the biggest animal on land. It is grey, with very big ears and a very long nose.",
+     "This elephant was old. It had two long white teeth that came out of its mouth and went up. They were as long as Artus."
+    ],
+    [
+     "High in the tree next to the elephant, there was a monkey. A monkey is an animal with long legs and a long tail. It can climb up a tree very quickly.",
+     "The monkey looked down at them. Then it laughed and looked at the elephant’s big ears.",
+     "Artus looked. Behind one of the elephant’s ears there was a little gold light."
+    ],
+    [
+     "“Sunny?” said Jet, in a very soft voice.",
+     "A little gold head came out from behind one of the big grey ears. Sunny had a piece of banana in her mouth. She looked very happy.",
+     "“Jet!” she said, with her mouth full. Then she jumped right off the elephant into Jet’s claws.",
+     "Jet held her so close that she gave a little cough."
+    ],
+    [
+     "A little grey mouse ran down the elephant’s back and sat on its head. A mouse is a very small animal with a long tail. “The elephant saw her come over the wall,” said the mouse. “She was so scared. So the elephant hid her. Elephants never forget a baby that needs help.”",
+     "The old elephant’s big ears went up and down, and it made a long, soft sound.",
+     "“Thank you,” said Artus. “Thank you all.”"
+    ],
+    [
+     "Then the monkey began to shout. The mouse ran back down. And all the animals in the zoo began to shout and call, all at once.",
+     "A cold wind came across the field. The trees began to move. And out of the dark came a long grey dragon, as big as a house, with silver eyes and lightning in his teeth.",
+     "Vorn was not a man now."
+    ],
+    [
+     "“Thank you, little Jet,” said Vorn. “Again. You found her for me.”",
+     "Lightning came out of his horns, and a net of white light came down over Jet and Sunny. Jet held Sunny close and made his body into a wall around her. The lightning hurt him, but he didn’t let go.",
+     "Then a great grey cloud came down over all of them. When it went away, the field was empty. Jet, Sunny and Vorn were gone. Only the elephant was there, and a little mouse, and the rain."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "cough",
+    "horns"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-zoo-b.webp",
+    "assets/adventures/dark-wizard/tm-zoo-b.webp",
+    "assets/adventures/dark-wizard/tm-zoo-b.webp",
+    "assets/adventures/dark-wizard/tm-zoo-b.webp",
+    "assets/adventures/dark-wizard/tm-zoo-b.webp",
+    "assets/adventures/dark-wizard/tm-zoo-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-zoo-q1",
+     "prompt": "How long were the elephant’s two white teeth?",
+     "options": [
+      {
+       "id": "0",
+       "label": "As long as Artus"
+      },
+      {
+       "id": "1",
+       "label": "As small as a mouse"
+      },
+      {
+       "id": "2",
+       "label": "As long as a train"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "elephant"
+    },
+    {
+     "id": "tm-zoo-q2",
+     "prompt": "How did the monkey help?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It looked at the elephant’s ears, where Sunny was"
+      },
+      {
+       "id": "1",
+       "label": "It took Sunny up the tree"
+      },
+      {
+       "id": "2",
+       "label": "It ate her banana"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "monkey"
+    },
+    {
+     "id": "tm-zoo-q3",
+     "prompt": "Who told them why the elephant hid Sunny?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little grey mouse"
+      },
+      {
+       "id": "1",
+       "label": "The monkey"
+      },
+      {
+       "id": "2",
+       "label": "Sunny"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "mouse"
+    },
+    {
+     "id": "tm-zoo-q4",
+     "prompt": "How did Jet keep Sunny safe in the net?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made his body into a wall around her"
+      },
+      {
+       "id": "1",
+       "label": "He flew away with her"
+      },
+      {
+       "id": "2",
+       "label": "He gave her to Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-den",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "The Last Page",
+  "place": "Under the Toy Shop",
+  "families": [
+   "briar-bat",
+   "quartz-mole"
+  ],
+  "goal": "Find the den.",
+  "item": "The last page of the book",
+  "symbol": "book",
+  "intro": "Stairs go down under the shop. Read part 6.",
+  "ending": "You read part 6! Fire that is given grows.",
+  "requires": [
+   "tm-zoo"
+  ],
+  "area": "dark-ch48",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Under the Toy Shop",
+   "pages": [
+    [
+     "“The shop,” said Artus. “He took them to the shop!”",
+     "They ran out of the zoo and back across the street. The red door was open. The shop was dark, and the toys looked at them from every table.",
+     "In the back of the shop there were stairs, going down under the ground."
+    ],
+    [
+     "At the end of the stairs was a den. A den is a secret room where somebody hides, like the home of a wild animal under the ground.",
+     "The den was very messy. Messy is when things are all over the place. There were toys and books and pieces of wood all over the floor. There were boxes of glass, and old cups, and papers everywhere."
+    ],
+    [
+     "On every wall there was a drawing. A drawing is a picture that somebody makes with a pencil. Every drawing was of the black ring.",
+     "Big rings, small rings, rings with fire in them. Somebody drew the ring again and again, a hundred times. Drew is what you say when somebody made a drawing before now.",
+     "“He can’t stop thinking about it,” said Oren in a small voice. “Even now. Max.”"
+    ],
+    [
+     "In the middle of the den there was a big table, and on the table there was a large glass box. Inside the box was Sunny. She hit the glass again and again with her little claws.",
+     "Next to the box, Jet lay in his net of lightning. His eyes were closed.",
+     "And next to Jet stood Vorn, as a tall man in a grey coat. And the toy maker."
+    ],
+    [
+     "“So, you are here,” said the toy maker. “I am sorry my den is so messy. Some people say I am a bad old witch.” He laughed. “But a witch is a woman who does magic, and I am a wizard. Or I was.”",
+     "He held up his black hand. On it was the black stone from Vorn’s chain. Little by little, it began to give out a dark light."
+    ]
+   ],
+   "stretch": [
+    "chain",
+    "claws",
+    "maker",
+    "ring",
+    "rings",
+    "sorry"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-den-a.webp",
+    "assets/adventures/dark-wizard/tm-den-a.webp",
+    "assets/adventures/dark-wizard/tm-den-a.webp",
+    "assets/adventures/dark-wizard/tm-den-a.webp",
+    "assets/adventures/dark-wizard/tm-den-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-den-m1",
+     "prompt": "What is a den?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A secret room, like the home of a wild animal"
+      },
+      {
+       "id": "1",
+       "label": "A big shop"
+      },
+      {
+       "id": "2",
+       "label": "A kind of glass box"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "den"
+    },
+    {
+     "id": "tm-den-m2",
+     "prompt": "What was in every drawing on the walls?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The black ring"
+      },
+      {
+       "id": "1",
+       "label": "A dragon"
+      },
+      {
+       "id": "2",
+       "label": "A toy shop"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "drawing"
+    },
+    {
+     "id": "tm-den-m3",
+     "prompt": "Why does the toy maker say he is not a witch?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A witch is a woman, and he is a wizard"
+      },
+      {
+       "id": "1",
+       "label": "He can’t do magic"
+      },
+      {
+       "id": "2",
+       "label": "Witches are very kind"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "witch"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Last Page",
+   "targets": [
+    "den",
+    "messy",
+    "drawing",
+    "drew",
+    "draw",
+    "writing",
+    "sell",
+    "witch"
+   ],
+   "pages": [
+    [
+     "“Now,” said the toy maker. “Let me show you something, Oren.” He took a very old piece of paper from the table. The writing on it was small and brown. Writing is words that somebody put on paper.",
+     "Artus knew that writing at once. It was the same as in the Book of the Sky.",
+     "“The last page,” he whispered. “The ending of the chapter. You took it.”"
+    ],
+    [
+     "“I took it when I was ten,” said the toy maker. “I read it, and I never forgot it. Do you want to know what it says? It says how to take the fire from a baby dragon. How to draw it out.” To draw something out is to pull it out, slowly.",
+     "He put his black hand on the glass box. The stone began to give out its dark light. And Sunny began to cry."
+    ],
+    [
+     "“STOP!” shouted Artus. He ran at the table. But Vorn put out one hand, and a cold wind threw Artus back into the boxes.",
+     "Oren held up his staff. A white light came out of it, but Vorn’s wind took it away like smoke.",
+     "“I would sell everything I have for this,” said the toy maker. To sell is to give a thing for money. “My shop. My toys. All of it. One new ring, that is all I want.”"
+    ],
+    [
+     "Artus was on the floor, in the papers. And there, right next to his face, was a drawing that was not like the others.",
+     "It was not a ring. It was a little dragon made of wood, in a drawing by a child. Under it, in the writing of a child, it said: “For my friend. From Max.” But there was no name of a friend. There had never been a friend."
+    ],
+    [
+     "Artus took the old page from the floor. It was there next to the drawing. He began to read, very quickly. He read the first sentence, and the next. Then he read the last sentence, and his eyes went big.",
+     "He looked up at the toy maker. “You didn’t read it right,” he said. “Max, you didn’t read it right. You read the beginning. But you never thought about the ending.”",
+     "The toy maker stopped. “What?”"
+    ],
+    [
+     "Artus held up the page and read the last sentence to all of them, in his biggest voice.",
+     "“Fire that is taken goes out. Fire that is given grows.”",
+     "For a moment, the den was very, very quiet. Even Vorn did not move. And in the glass box, Sunny was quiet. She looked at Jet in his net, with her big gold eyes."
+    ]
+   ],
+   "stretch": [
+    "maker",
+    "ring",
+    "staff"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-den-b.webp",
+    "assets/adventures/dark-wizard/tm-den-b.webp",
+    "assets/adventures/dark-wizard/tm-den-b.webp",
+    "assets/adventures/dark-wizard/tm-den-b.webp",
+    "assets/adventures/dark-wizard/tm-den-b.webp",
+    "assets/adventures/dark-wizard/tm-den-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-den-q1",
+     "prompt": "How did Artus know the old page was from the Book of the Sky?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The writing was the same"
+      },
+      {
+       "id": "1",
+       "label": "It said so at the top"
+      },
+      {
+       "id": "2",
+       "label": "Oren told him"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "writing"
+    },
+    {
+     "id": "tm-den-q2",
+     "prompt": "What would the toy maker sell for a new ring?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Everything he has, his shop and all his toys"
+      },
+      {
+       "id": "1",
+       "label": "Only one toy"
+      },
+      {
+       "id": "2",
+       "label": "Nothing at all"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "sell"
+    },
+    {
+     "id": "tm-den-q3",
+     "prompt": "What does the child’s drawing show about Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He never had a friend"
+      },
+      {
+       "id": "1",
+       "label": "He wanted a ring"
+      },
+      {
+       "id": "2",
+       "label": "He was very happy"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "drawing"
+    },
+    {
+     "id": "tm-den-q4",
+     "prompt": "What does the last sentence on the page say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Fire that is taken goes out. Fire that is given grows."
+      },
+      {
+       "id": "1",
+       "label": "Fire that is taken grows."
+      },
+      {
+       "id": "2",
+       "label": "Fire is only for kings."
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "tm-end",
+  "campaign": "toy-maker",
+  "voiceSet": "dark-wizard",
+  "name": "Sunny’s Birthday",
+  "place": "Grandma’s Garden",
+  "families": [
+   "lake-swan",
+   "night-kiwi"
+  ],
+  "goal": "Break the last piece of the ring.",
+  "item": "A little wooden dragon",
+  "symbol": "star",
+  "intro": "Sunny looks at Jet. Read the end of the story.",
+  "ending": "You read the whole story by yourself! The ring is gone. But where is Vorn?",
+  "requires": [
+   "tm-den"
+  ],
+  "finale": true,
+  "area": "dark-ch49",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Fire That Is Given",
+   "pages": [
+    [
+     "Sunny put her little face on the glass, as close to Jet as she could. And then she opened her mouth and gave him her fire.",
+     "Not a little gold fire from her nose. All of it. Her first fire, her baby fire, given. It went right through the glass, like it was not there, and into Jet."
+    ],
+    [
+     "Jet opened his eyes. There was gold in them now. He stood up in his net of lightning, and the net was nothing. It went away like rain.",
+     "Then Jet opened his mouth, and the fire that came out was green and gold together. It was not a big fire. It was little, and thin, and new. It went right at the black stone on the toy maker’s hand."
+    ],
+    [
+     "The stone went red, then white. Then it broke into a thousand pieces, with a sound like glass. And all the dark light in the room went out.",
+     "The toy maker fell down. When he stood up, he was only an old man. A tired, thin old man with a black hand, in a messy room full of toys.",
+     "The last piece of the ring was gone. For ever."
+    ],
+    [
+     "Vorn looked at the broken stone on the floor. Then he looked at the toy maker. “You said the fire was for me,” he said slowly. “You said the babies would follow me. You said the sky would be for me.”",
+     "“I said a lot of things,” said the old man. He did not look up. “I always do.”",
+     "Vorn looked at Jet for a long time. He did not say a word. Then he turned into storm, and went up through the stairs, up through the shop, and out into the night sky."
+    ],
+    [
+     "Outside, the rain stopped. For the first time in many days, the clouds went away. And over the city, the stars came out.",
+     "Jet opened the glass box, and Sunny jumped into his claws. Her voice was very small. “No more fire,” she said.",
+     "“It will come back,” said Jet. “Maybe in a month. A month is about four weeks. Fire that is given grows. And I will keep yours safe for you until it does.”"
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "maker",
+    "ring",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-end-a.webp",
+    "assets/adventures/dark-wizard/tm-end-a.webp",
+    "assets/adventures/dark-wizard/tm-end-a.webp",
+    "assets/adventures/dark-wizard/tm-end-a.webp",
+    "assets/adventures/dark-wizard/tm-end-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-end-m1",
+     "prompt": "How did Jet get Sunny’s fire?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Sunny gave it to him"
+      },
+      {
+       "id": "1",
+       "label": "He took it from her"
+      },
+      {
+       "id": "2",
+       "label": "The black stone gave it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "tm-end-m2",
+     "prompt": "Why did Vorn go away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The toy maker said the fire was for Vorn, and it was not true"
+      },
+      {
+       "id": "1",
+       "label": "Jet hit him with fire"
+      },
+      {
+       "id": "2",
+       "label": "He was scared of Sunny"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "tm-end-m3",
+     "prompt": "When does Jet think Sunny’s fire will come back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Maybe in a month"
+      },
+      {
+       "id": "1",
+       "label": "Never"
+      },
+      {
+       "id": "2",
+       "label": "Tomorrow morning"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "month"
+    }
+   ]
+  },
+  "story": {
+   "title": "Sunny’s Birthday",
+   "targets": [
+    "birthday",
+    "present",
+    "music",
+    "picnic",
+    "played",
+    "playing",
+    "month",
+    "adventure"
+   ],
+   "pages": [
+    [
+     "They flew home by night, without a train. Jet had Sunny in his claws, and Artus sat on his back for the first time. Only for a short way. Jet was still not big enough to carry him a long way. But it was a beginning.",
+     "Oren took the old toy maker home to his tower. “He is not Grax any more,” said Oren. “I don’t know who he is now. Maybe it is not too late for Max.”"
+    ],
+    [
+     "A week later, it was Sunny’s birthday. Your birthday is the day you came out of your egg, or the day you came into the world. Sunny was only one week old, but Grandma said a week was enough for a party.",
+     "“When you are one month old, we can have another one,” said Grandma.",
+     "“Every month a birthday!” said Sunny. Her fire was back, a little, and she made the birthday cake very hot."
+    ],
+    [
+     "Everybody came to the party. Rubi came with the ninety nine babies, and they played all over Grandma’s garden. Flint and Pip played catch with a red ball.",
+     "Gus made a big picnic on the grass. A picnic is when you eat outside, on the ground. There was bread and meat and apples and lemon juice, and lots of biscuits, and no salt at all."
+    ],
+    [
+     "The spider came, and the bees. The old turtle came from his island, very slowly, and he was only a week late. The ants took bread away all day.",
+     "There was music, too. Music is the sound of songs, or of people playing on things that make a song. Oren was playing music with his staff, a little magic song, and the babies began to jump to it.",
+     "Artus gave Sunny a present. A present is a thing you give to someone on their birthday. It was a little dragon, made of wood. Gold."
+    ],
+    [
+     "“Where did it come from?” asked Jet.",
+     "“Oren brought it,” said Artus. “Somebody in his tower made it. Somebody old, who made toys long ago for children who laughed at him.”",
+     "Jet looked at the little dragon for a long time. “That is a good present,” he said."
+    ],
+    [
+     "That night, after the party, Artus and Jet lay on Grandma’s roof and looked at the stars. The old dragons were there, flying across the sky.",
+     "“What a big adventure,” said Artus. An adventure is a journey full of new and big things that you never did before.",
+     "“The biggest,” said Jet. Then he looked at the sky, to the end of it, where it was dark. “Where do you think Vorn is now?”",
+     "“I don’t know,” said Artus. “But I think we will see him again.” And in the stars, a long grey cloud went by, very slowly, and was gone."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "maker",
+    "staff",
+    "tower",
+    "turtle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/tm-end-b.webp",
+    "assets/adventures/dark-wizard/tm-end-b.webp",
+    "assets/adventures/dark-wizard/tm-end-b.webp",
+    "assets/adventures/dark-wizard/tm-end-b.webp",
+    "assets/adventures/dark-wizard/tm-end-b.webp",
+    "assets/adventures/dark-wizard/tm-end-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "tm-end-q1",
+     "prompt": "How old was Sunny on her birthday?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One week old"
+      },
+      {
+       "id": "1",
+       "label": "One month old"
+      },
+      {
+       "id": "2",
+       "label": "One year old"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "birthday"
+    },
+    {
+     "id": "tm-end-q2",
+     "prompt": "What was there no food of at the picnic?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Salt"
+      },
+      {
+       "id": "1",
+       "label": "Biscuits"
+      },
+      {
+       "id": "2",
+       "label": "Apples"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "picnic"
+    },
+    {
+     "id": "tm-end-q3",
+     "prompt": "What was Artus’s present for Sunny?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little gold dragon made of wood"
+      },
+      {
+       "id": "1",
+       "label": "A teddy"
+      },
+      {
+       "id": "2",
+       "label": "A red ball"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "present"
+    },
+    {
+     "id": "tm-end-q4",
+     "prompt": "Who made the present, do you think?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The old toy maker, Max"
+      },
+      {
+       "id": "1",
+       "label": "Oren"
+      },
+      {
+       "id": "2",
+       "label": "Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -9768,6 +13824,48 @@
    "sk-cloud",
    "sk-stars",
    "sk-hatch"
+  ]
+ },
+ {
+  "id": "ninety-nine",
+  "name": "Jet and the Ninety-Nine Eggs",
+  "shortName": "Ninety-Nine Eggs",
+  "scene": "assets/adventures/dark-wizard/ne-hatch-a.webp",
+  "coverAlt": "Ninety nine baby dragons look up at Jet in the castle of storms.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Vorn has Pip, Rubi and ninety nine eggs. An old book, a spider and a little fire may be enough.",
+  "ending": "You finished chapter 13! The babies are free, but Vorn took Sunny.",
+  "prize": "Finder of the True Line",
+  "missions": [
+   "ne-home",
+   "ne-book",
+   "ne-web",
+   "ne-gate",
+   "ne-count",
+   "ne-knights",
+   "ne-hatch"
+  ]
+ },
+ {
+  "id": "toy-maker",
+  "name": "The Toy Maker",
+  "shortName": "Toy Maker",
+  "scene": "assets/adventures/dark-wizard/tm-shop-a.webp",
+  "coverAlt": "Artus and a big black dog look at the toy maker in his shop full of toy dragons.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Who took Sunny? Look for clues, take the train to the city and find the toy maker.",
+  "ending": "You read the whole story by yourself! The last piece of the ring is gone. But where is Vorn?",
+  "prize": "Detective of the City",
+  "missions": [
+   "tm-clue",
+   "tm-train",
+   "tm-street",
+   "tm-shop",
+   "tm-zoo",
+   "tm-den",
+   "tm-end"
   ]
  }
 ];
