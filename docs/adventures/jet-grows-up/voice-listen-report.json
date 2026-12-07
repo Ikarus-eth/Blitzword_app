@@ -1,0 +1,3146 @@
+{
+ "model": "whisper small.en",
+ "checked": 417,
+ "matched_in_group": 375,
+ "matched_either": 386,
+ "retake": [
+  {
+   "id": "story:jet-grows:w:sunny's",
+   "word": "Sunny's",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:rubi",
+   "word": "Rubi",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:pip",
+   "word": "Pip",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:a",
+   "word": "a",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:be",
+   "word": "be",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:i",
+   "word": "i",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:artus",
+   "word": "Artus",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:all",
+   "word": "all",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:than",
+   "word": "than",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:sat",
+   "word": "sat",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:green",
+   "word": "green",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:for",
+   "word": "for",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:too",
+   "word": "too",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:she",
+   "word": "she",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:an",
+   "word": "an",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:under",
+   "word": "under",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:each",
+   "word": "each",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:put",
+   "word": "put",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:whose",
+   "word": "whose",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:other",
+   "word": "other",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:wants",
+   "word": "wants",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:her",
+   "word": "her",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:called",
+   "word": "called",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:gus's",
+   "word": "Gus's",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:meh",
+   "word": "meh",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:know",
+   "word": "know",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:are",
+   "word": "are",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:send",
+   "word": "send",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:air",
+   "word": "air",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:mean",
+   "word": "mean",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:took",
+   "word": "took",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:the",
+   "word": "the",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:morning",
+   "word": "morning",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:after",
+   "word": "after",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sunny's",
+   "word": "Sunny's",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:party",
+   "word": "party",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:garden",
+   "word": "garden",
+   "heard_in_group": "The morning after sunnies, party, garden",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:was",
+   "word": "was",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:very",
+   "word": "very",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:quiet",
+   "word": "quiet",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rubi",
+   "word": "Rubi",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:and",
+   "word": "and",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ninety",
+   "word": "ninety",
+   "heard_in_group": "was very quiet, erube, and ninety.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:nine",
+   "word": "nine",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:babies",
+   "word": "babies",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:had",
+   "word": "had",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:gone",
+   "word": "gone",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:pip",
+   "word": "Pip",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:with",
+   "word": "with",
+   "heard_in_group": "Nine babies had gone pimp with",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:them",
+   "word": "them",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:to",
+   "word": "to",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:learn",
+   "word": "learn",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:fly",
+   "word": "fly",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:over",
+   "word": "over",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sea",
+   "word": "sea",
+   "heard_in_group": "them to learn fly over a sea",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:best",
+   "word": "best",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:teacher",
+   "word": "teacher",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:in",
+   "word": "in",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sky",
+   "word": "sky",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:we",
+   "word": "we",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:will",
+   "word": "will",
+   "heard_in_group": "Best teacher in sky we will",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:come",
+   "word": "come",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:back",
+   "word": "back",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:a",
+   "word": "a",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:week",
+   "word": "week",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:said",
+   "word": "said",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:be",
+   "word": "be",
+   "heard_in_group": "Come, back, they, weak, said, bleh.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:good",
+   "word": "good",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:little",
+   "word": "little",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:brother",
+   "word": "brother",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:i",
+   "word": "i",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:am",
+   "word": "am",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:not",
+   "word": "not",
+   "heard_in_group": "Good. Little. Brother. Sigh. A.M. Not.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:jet",
+   "word": "Jet",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:but",
+   "word": "but",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:already",
+   "word": "already",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:high",
+   "word": "high",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:clouds",
+   "word": "clouds",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:looked",
+   "word": "looked",
+   "heard_in_group": "Jet, but already high clouds looked",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:at",
+   "word": "at",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:artus",
+   "word": "Artus",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:do",
+   "word": "do",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:you",
+   "word": "you",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:want",
+   "word": "want",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:go",
+   "word": "go",
+   "heard_in_group": "At Artis. Do. You. Want. Go.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:river",
+   "word": "river",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:he",
+   "word": "he",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:asked",
+   "word": "asked",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:can",
+   "word": "can",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:carry",
+   "word": "carry",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:all",
+   "word": "all",
+   "heard_in_group": "River, he asked, can, carry, I'll",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:way",
+   "word": "way",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:big",
+   "word": "big",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:now",
+   "word": "now",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:look",
+   "word": "look",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:me",
+   "word": "me",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:it",
+   "word": "it",
+   "heard_in_group": "Way. Big. Now. Look. Me. It.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:true",
+   "word": "true",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:taller",
+   "word": "taller",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:than",
+   "word": "than",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:his",
+   "word": "his",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wings",
+   "word": "wings",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:were",
+   "word": "were",
+   "heard_in_group": "True, taller, then, his, wings, were",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:long",
+   "word": "long",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:strong",
+   "word": "strong",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:got",
+   "word": "got",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:on",
+   "word": "on",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:held",
+   "word": "held",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ran",
+   "word": "ran",
+   "heard_in_group": "Long, strong, got, on, held, ran.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:jumped",
+   "word": "jumped",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:flew",
+   "word": "flew",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:they",
+   "word": "they",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:went",
+   "word": "went",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:up",
+   "word": "up",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grandma's",
+   "word": "Grandma's",
+   "heard_in_group": "jumped, flew, they went up Grandma's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:roof",
+   "word": "roof",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:apple",
+   "word": "apple",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:trees",
+   "word": "trees",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:road",
+   "word": "road",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:yes",
+   "word": "yes",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:shouted",
+   "word": "shouted",
+   "heard_in_group": "Roof, apple, trees, road, yes, shouted.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wind",
+   "word": "wind",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hair",
+   "word": "hair",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:short",
+   "word": "short",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:began",
+   "word": "began",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:down",
+   "word": "down",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tired",
+   "word": "tired",
+   "heard_in_group": "Wind. Hair. Short. Began. Down. Tired.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hold",
+   "word": "hold",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:landed",
+   "word": "landed",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:mud",
+   "word": "mud",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:by",
+   "word": "by",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:slide",
+   "word": "slide",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:is",
+   "word": "is",
+   "heard_in_group": "Hold. Landed. Mud. Buy. Slide. Is.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:move",
+   "word": "move",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:fast",
+   "word": "fast",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:something",
+   "word": "something",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wet",
+   "word": "wet",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:or",
+   "word": "or",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:smooth",
+   "word": "smooth",
+   "heard_in_group": "Move, vast, something, wet or smooth.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:when",
+   "word": "when",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:can't",
+   "word": "can't",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:stop",
+   "word": "stop",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:into",
+   "word": "into",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:splash",
+   "word": "splash",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:stood",
+   "word": "stood",
+   "heard_in_group": "Went, can't, stop, into, splash, stood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:water",
+   "word": "water",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:came",
+   "word": "came",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:legs",
+   "word": "legs",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:lost",
+   "word": "lost",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:one",
+   "word": "one",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:boot",
+   "word": "boot",
+   "heard_in_group": "Water came legs lost one boot",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:shoe",
+   "word": "shoe",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:that",
+   "word": "that",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:goes",
+   "word": "goes",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:your",
+   "word": "your",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:foot",
+   "word": "foot",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:going",
+   "word": "going",
+   "heard_in_group": "Shoe. That. Goes. Your. Foot. Going.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:alone",
+   "word": "alone",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sat",
+   "word": "sat",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:did",
+   "word": "did",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:laugh",
+   "word": "laugh",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:enough",
+   "word": "enough",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:carried",
+   "word": "carried",
+   "heard_in_group": "Alone is that did laugh enough carried",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:mountains",
+   "word": "mountains",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:even",
+   "word": "even",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:home",
+   "word": "home",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:from",
+   "word": "from",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:city",
+   "word": "city",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:only",
+   "word": "only",
+   "heard_in_group": "Mountains. Even. Home. From. City. Only.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:never",
+   "word": "never",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:green",
+   "word": "green",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:smoke",
+   "word": "smoke",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:out",
+   "word": "out",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:of",
+   "word": "of",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:nose",
+   "word": "nose",
+   "heard_in_group": "Never agree in a smoke out of nose",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sad",
+   "word": "sad",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:why",
+   "word": "why",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:away",
+   "word": "away",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:help",
+   "word": "help",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:find",
+   "word": "find",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:vorn",
+   "word": "vorn",
+   "heard_in_group": "Sad. Why. Away. Help. Find. Vorn.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:for",
+   "word": "for",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:so",
+   "word": "so",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:soon",
+   "word": "soon",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:jet's",
+   "word": "Jet's",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wanted",
+   "word": "wanted",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:too",
+   "word": "too",
+   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:what",
+   "word": "what",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:does",
+   "word": "does",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tell",
+   "word": "tell",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:moved",
+   "word": "moved",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:could",
+   "word": "could",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rest",
+   "word": "rest",
+   "heard_in_group": "What, does, tell, moved, could, rest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:walked",
+   "word": "walked",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:slowly",
+   "word": "slowly",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:how",
+   "word": "how",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:feel",
+   "word": "feel",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:end",
+   "word": "end",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:because",
+   "word": "because",
+   "heard_in_group": "Walked, slowly, how, feel, and, because.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:happy",
+   "word": "happy",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:laughed",
+   "word": "laughed",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:angry",
+   "word": "angry",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grandma",
+   "word": "Grandma",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:gave",
+   "word": "gave",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:towel",
+   "word": "towel",
+   "heard_in_group": "Happy laughed angry grandma gave towel",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:cup",
+   "word": "cup",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:hot",
+   "word": "hot",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:milk",
+   "word": "milk",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:need",
+   "word": "need",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:new",
+   "word": "new",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:she",
+   "word": "she",
+   "heard_in_group": "cup, hot, milk, knead, now, I see.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:there",
+   "word": "there",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:an",
+   "word": "an",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:old",
+   "word": "old",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:pair",
+   "word": "pair",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:barn",
+   "word": "barn",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tidy",
+   "word": "tidy",
+   "heard_in_group": "There. And. Old. Pair. Barn. Tidy.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:means",
+   "word": "means",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:every",
+   "word": "every",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:thing",
+   "word": "thing",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:its",
+   "word": "its",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:place",
+   "word": "place",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:nothing",
+   "word": "nothing",
+   "heard_in_group": "...means, every, thing, its, place, nothing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:boxes",
+   "word": "boxes",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tables",
+   "word": "tables",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:bikes",
+   "word": "bikes",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:lot",
+   "word": "lot",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:spiders",
+   "word": "spiders",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:found",
+   "word": "found",
+   "heard_in_group": "Boxes.  Tables.  Bikes.  Lot.  Spiders.  Found.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:boots",
+   "word": "boots",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:under",
+   "word": "under",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:dark",
+   "word": "dark",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:else",
+   "word": "else",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:brown",
+   "word": "brown",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:seat",
+   "word": "seat",
+   "heard_in_group": "Boots.  Thunder.  Dark.  Else.  Brown.  A seat.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:ropes",
+   "word": "ropes",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:each",
+   "word": "each",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:side",
+   "word": "side",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:saddle",
+   "word": "saddle",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:door",
+   "word": "door",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:put",
+   "word": "put",
+   "heard_in_group": "ropes, leech, side, saddle, door, hood",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:animal's",
+   "word": "animal's",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ride",
+   "word": "ride",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:dragon",
+   "word": "dragon",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:whose",
+   "word": "whose",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:box",
+   "word": "box",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:say",
+   "word": "say",
+   "heard_in_group": "animals, ride, dragon, hose, box, say.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:anything",
+   "word": "anything",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:time",
+   "word": "time",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:my",
+   "word": "my",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:last",
+   "word": "last",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:girl",
+   "word": "girl",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:name",
+   "word": "name",
+   "heard_in_group": "Anything. Time. My. Last. Girl. Name.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:bramble",
+   "word": "Bramble",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:other",
+   "word": "other",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:slept",
+   "word": "slept",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:like",
+   "word": "like",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:bush",
+   "word": "bush",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tree",
+   "word": "tree",
+   "heard_in_group": "Bramble, leather, slept, like, bush, tree",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:low",
+   "word": "low",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:full",
+   "word": "full",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:leaves",
+   "word": "leaves",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:people",
+   "word": "people",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:him",
+   "word": "him",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:day",
+   "word": "day",
+   "heard_in_group": "Low, full, leaves, people, hymn, day.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:saw",
+   "word": "saw",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:where",
+   "word": "where",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:softly",
+   "word": "softly",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:night",
+   "word": "night",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:dragons",
+   "word": "dragons",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:stars",
+   "word": "stars",
+   "heard_in_group": "I saw, wear, softly, night, dragons, stars.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:see",
+   "word": "see",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:sometimes",
+   "word": "sometimes",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:small",
+   "word": "small",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:get",
+   "word": "get",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:smiled",
+   "word": "smiled",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:told",
+   "word": "told",
+   "heard_in_group": "I see. Sometimes. Small. Get. Smiled. Told.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grow",
+   "word": "grow",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wants",
+   "word": "wants",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:grows",
+   "word": "grows",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:somebody",
+   "word": "somebody",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:needs",
+   "word": "needs",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:understand",
+   "word": "understand",
+   "heard_in_group": "Grow. Once. Grows. Somebody. Needs. Understand.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:forget",
+   "word": "forget",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:play",
+   "word": "play",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:clean",
+   "word": "clean",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:walk",
+   "word": "walk",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sleeping",
+   "word": "sleeping",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:make",
+   "word": "make",
+   "heard_in_group": "Forget, play, clean, walk, sleeping, make",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:himself",
+   "word": "himself",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:makes",
+   "word": "makes",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:who",
+   "word": "who",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:lots",
+   "word": "lots",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:food",
+   "word": "food",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:wanting",
+   "word": "wanting",
+   "heard_in_group": "himself, makes, who, lots, food, wanting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:much",
+   "word": "much",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:three",
+   "word": "three",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:days",
+   "word": "days",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:later",
+   "word": "later",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rain",
+   "word": "rain",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rained",
+   "word": "rained",
+   "heard_in_group": "Much, three, days, later, rain, rained.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:afternoon",
+   "word": "afternoon",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:nobody",
+   "word": "nobody",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:evening",
+   "word": "evening",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:bed",
+   "word": "bed",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:fire",
+   "word": "fire",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:empty",
+   "word": "empty",
+   "heard_in_group": "Afternoon. Nobody. Evening. Bed. Fire. Empty.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sunny",
+   "word": "Sunny",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:table",
+   "word": "table",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:kitchen",
+   "word": "kitchen",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:behind",
+   "word": "behind",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:window",
+   "word": "window",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:open",
+   "word": "open",
+   "heard_in_group": "A sunny table kitchen behind window open",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:just",
+   "word": "just",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:gold",
+   "word": "gold",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:scale",
+   "word": "scale",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:gus",
+   "word": "Gus",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:farm",
+   "word": "farm",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:her",
+   "word": "her",
+   "heard_in_group": "Just, gold, scale, gusts, farm, differ.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:butterfly",
+   "word": "butterfly",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hills",
+   "word": "hills",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:called",
+   "word": "called",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:this",
+   "word": "this",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:comes",
+   "word": "comes",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tonight",
+   "word": "tonight",
+   "heard_in_group": "Butterfly, hills, culled, this comes tonight.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:jacket",
+   "word": "jacket",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:coat",
+   "word": "coat",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:light",
+   "word": "light",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:far",
+   "word": "far",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:must",
+   "word": "must",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:careful",
+   "word": "careful",
+   "heard_in_group": "Jacket, coat, light, far, must, careful.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:as",
+   "word": "as",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:gus's",
+   "word": "Gus's",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:then",
+   "word": "then",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:goats",
+   "word": "goats",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:goat",
+   "word": "goat",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:animal",
+   "word": "animal",
+   "heard_in_group": "As, gusses, then, goats, goat, animal.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:horns",
+   "word": "horns",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:beard",
+   "word": "beard",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:climb",
+   "word": "climb",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:almost",
+   "word": "almost",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:their",
+   "word": "their",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:shed",
+   "word": "shed",
+   "heard_in_group": "Horns, beard, climb, almost, there, shed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:meh",
+   "word": "meh",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:sounded",
+   "word": "sounded",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:cold",
+   "word": "cold",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:stopped",
+   "word": "stopped",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:listen",
+   "word": "listen",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sound",
+   "word": "sound",
+   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:another",
+   "word": "another",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:voice",
+   "word": "voice",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:singing",
+   "word": "singing",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:song",
+   "word": "song",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:birthday",
+   "word": "birthday",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sings",
+   "word": "sings",
+   "heard_in_group": "Another. Voice. Singing. Song. Birthday. Sings.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:scared",
+   "word": "scared",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:know",
+   "word": "know",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:scales",
+   "word": "scales",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:heard",
+   "word": "heard",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:outside",
+   "word": "outside",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:afraid",
+   "word": "afraid",
+   "heard_in_group": "Scared now scales heard outside afraid",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:would",
+   "word": "would",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:are",
+   "word": "are",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:wolves",
+   "word": "wolves",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:send",
+   "word": "send",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:again",
+   "word": "again",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rocks",
+   "word": "rocks",
+   "heard_in_group": "Wood,lar,wolves,sand,again,rocks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:great",
+   "word": "great",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:middle",
+   "word": "middle",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:black",
+   "word": "black",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rock",
+   "word": "rock",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:claws",
+   "word": "claws",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:waterfall",
+   "word": "waterfall",
+   "heard_in_group": "A great, middle, black, rock, claws, waterfall.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hear",
+   "word": "hear",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:coming",
+   "word": "coming",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:jump",
+   "word": "jump",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:if",
+   "word": "if",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:us",
+   "word": "us",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:made",
+   "word": "made",
+   "heard_in_group": "Here. Coming. Jump. If. Us. Made.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:branches",
+   "word": "branches",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:swing",
+   "word": "swing",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:third",
+   "word": "third",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:two",
+   "word": "two",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:air",
+   "word": "air",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:hit",
+   "word": "hit",
+   "heard_in_group": "Branches. Swing. Third. Two. There. Hit.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:pushed",
+   "word": "pushed",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hurt",
+   "word": "hurt",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:close",
+   "word": "close",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ears",
+   "word": "ears",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:inside",
+   "word": "inside",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:needed",
+   "word": "needed",
+   "heard_in_group": "Pushed. Hurt. Close. Ears. Inside. Needed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:closed",
+   "word": "closed",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:eyes",
+   "word": "eyes",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ice",
+   "word": "ice",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:mean",
+   "word": "mean",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:falling",
+   "word": "falling",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:better",
+   "word": "better",
+   "heard_in_group": "Closed. Eyes. Ice. Man. Falling. Better.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:leaving",
+   "word": "leaving",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:swim",
+   "word": "swim",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:stay",
+   "word": "stay",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:dry",
+   "word": "dry",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:remember",
+   "word": "remember",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:words",
+   "word": "words",
+   "heard_in_group": "Leaving. Swim. Stay. Dry. Remember. Words.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:pip's",
+   "word": "Pip's",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:together",
+   "word": "together",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:tail",
+   "word": "tail",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:growing",
+   "word": "growing",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:bigger",
+   "word": "bigger",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:longer",
+   "word": "longer",
+   "heard_in_group": "Pips, together, tail, growing, bigger, longer.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:opened",
+   "word": "opened",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:any",
+   "word": "any",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:more",
+   "word": "more",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:took",
+   "word": "took",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:always",
+   "word": "always",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:well",
+   "word": "well",
+   "heard_in_group": "Opened.  Any.  More.  Toge.  Always.  Well.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:house",
+   "word": "house",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:warm",
+   "word": "warm",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:next",
+   "word": "next",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sun",
+   "word": "sun",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:wash",
+   "word": "wash",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:off",
+   "word": "off",
+   "heard_in_group": "house, warm, next, sun, wash, off",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:bright",
+   "word": "bright",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:brush",
+   "word": "brush",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:has",
+   "word": "has",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hard",
+   "word": "hard",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hairs",
+   "word": "hairs",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:things",
+   "word": "things",
+   "heard_in_group": "Bright, brush, has, hard, hairs, things.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:liked",
+   "word": "liked",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:cat",
+   "word": "cat",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:right",
+   "word": "right",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:plants",
+   "word": "plants",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:plant",
+   "word": "plant",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grass",
+   "word": "grass",
+   "heard_in_group": "Liked. Cat. Right. Plants. Plant. Grass.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:flowers",
+   "word": "flowers",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:before",
+   "word": "before",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:head",
+   "word": "head",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:hop",
+   "word": "hop",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:blue",
+   "word": "blue",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:red",
+   "word": "red",
+   "heard_in_group": "Flowers. Before. Head. Hop. Blue. Red.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rubi's",
+   "word": "Rubi's",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:silver",
+   "word": "silver",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:flying",
+   "word": "flying",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:different",
+   "word": "different",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grew",
+   "word": "grew",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:lower",
+   "word": "lower",
+   "heard_in_group": "rubies, silver, flying, different, grew, lower.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:still",
+   "word": "still",
+   "heard_in_group": "Still, ready, he should.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:ready",
+   "word": "ready",
+   "heard_in_group": "Still, ready, he should.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:should",
+   "word": "should",
+   "heard_in_group": "Still, ready, he should.",
+   "match_in_group": true,
+   "match_alone": false
+  }
+ ]
+}
