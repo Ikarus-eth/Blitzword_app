@@ -93,7 +93,7 @@
   },
   {
    "id": "m:rubi",
-   "text": "Rubi is the queen of the sky dragons. She is Pip’s mother."
+   "text": "Rubi is the queen of the sky dragons. She is Pip\u2019s mother."
   },
   {
    "id": "w:and",
@@ -145,7 +145,7 @@
   },
   {
    "id": "m:pip",
-   "text": "Pip is the little orange dragon. He is Artus’s friend."
+   "text": "Pip is the little orange dragon. He is Artus\u2019s friend."
   },
   {
    "id": "w:with",
@@ -309,7 +309,7 @@
   },
   {
    "id": "m:jet",
-   "text": "Jet is Pip’s cousin. He is a little red dragon."
+   "text": "Jet is Pip\u2019s cousin. He is a little red dragon."
   },
   {
    "id": "w:but",
@@ -573,7 +573,7 @@
   },
   {
    "id": "m:grandma",
-   "text": "Your mum’s mum or your dad’s mum. Here she is Jet’s grandma."
+   "text": "Your mum\u2019s mum or your dad\u2019s mum. Here she is Jet\u2019s grandma."
   },
   {
    "id": "w:roof",
@@ -701,7 +701,7 @@
   },
   {
    "id": "m:slide",
-   "text": "To slide is to move fast over something wet or smooth, when you can’t stop."
+   "text": "To slide is to move fast over something wet or smooth, when you can\u2019t stop."
   },
   {
    "id": "w:is",
@@ -765,7 +765,7 @@
   },
   {
    "id": "m:cant",
-   "text": "Can’t means can not."
+   "text": "Can\u2019t means can not."
   },
   {
    "id": "w:stop",
@@ -1061,7 +1061,7 @@
   },
   {
    "id": "m:vorn",
-   "text": "Vorn is a big storm dragon. He is Rubi’s brother."
+   "text": "Vorn is a big storm dragon. He is Rubi\u2019s brother."
   },
   {
    "id": "w:for",
@@ -1101,7 +1101,7 @@
   },
   {
    "id": "q:jr-small-q3",
-   "text": "“They began to slide.” What does that tell you?"
+   "text": "\u201cThey began to slide.\u201d What does that tell you?"
   },
   {
    "id": "w:what",
@@ -1489,7 +1489,7 @@
   },
   {
    "id": "m:saddle",
-   "text": "A saddle is a seat you put on an animal’s back, so you can ride."
+   "text": "A saddle is a seat you put on an animal\u2019s back, so you can ride."
   },
   {
    "id": "w:door",
@@ -1849,7 +1849,7 @@
   },
   {
    "id": "q:jr-saddle-q2",
-   "text": "“The barn was not tidy.” What was it like?"
+   "text": "\u201cThe barn was not tidy.\u201d What was it like?"
   },
   {
    "id": "w:clean",
@@ -1897,7 +1897,7 @@
   },
   {
    "id": "q:jr-saddle-q4",
-   "text": "What did Grandma’s grandma say makes a dragon grow?"
+   "text": "What did Grandma\u2019s grandma say makes a dragon grow?"
   },
   {
    "id": "w:makes",
@@ -2257,7 +2257,7 @@
   },
   {
    "id": "m:beard",
-   "text": "A beard is the hair on a man’s face, under his mouth."
+   "text": "A beard is the hair on a man\u2019s face, under his mouth."
   },
   {
    "id": "w:climb",
@@ -2281,7 +2281,7 @@
   },
   {
    "id": "m:their",
-   "text": "Their means it is for them. The owls can’t see their food."
+   "text": "Their means it is for them. The owls can\u2019t see their food."
   },
   {
    "id": "w:shed",
@@ -2421,7 +2421,7 @@
   },
   {
    "id": "q:jr-lost-q2",
-   "text": "Why was Grandma afraid when she heard “the hills”?"
+   "text": "Why was Grandma afraid when she heard \u201cthe hills\u201d?"
   },
   {
    "id": "w:afraid",
@@ -2521,7 +2521,7 @@
   },
   {
    "id": "m:claws",
-   "text": "Claws are the sharp nails on a dragon’s or an animal’s feet."
+   "text": "Claws are the sharp nails on a dragon\u2019s or an animal\u2019s feet."
   },
   {
    "id": "w:waterfall",
@@ -2689,7 +2689,7 @@
   },
   {
    "id": "q:jr-river-q1",
-   "text": "Why could Artus not just walk to Sunny’s rock?"
+   "text": "Why could Artus not just walk to Sunny\u2019s rock?"
   },
   {
    "id": "w:ice",
@@ -2705,7 +2705,7 @@
   },
   {
    "id": "q:jr-river-q3",
-   "text": "What did Artus mean by “Then we get wet”?"
+   "text": "What did Artus mean by \u201cThen we get wet\u201d?"
   },
   {
    "id": "w:mean",
@@ -3101,7 +3101,7 @@
   },
   {
    "id": "q:jr-hop-q4",
-   "text": "What did Grandma mean by “Things grow when it is time”?"
+   "text": "What did Grandma mean by \u201cThings grow when it is time\u201d?"
   },
   {
    "id": "w:ready",
@@ -3119,5 +3119,6 @@
    "id": "m:should",
    "text": "Should means it is good or right to do."
   }
- ]
+ ],
+ "listenOnly": true
 }

@@ -18,14 +18,9 @@ clips = json.loads(src[start:src.index(';\nif(typeof module')])['clips']
 single = {r['id']: r for r in json.loads((req_path.parent / 'voice-asr-report.json').read_text())['words']}
 words = [(cid, c) for cid, c in clips.items() if ':w:' in cid]
 model = WhisperModel('small.en', device='cpu', compute_type='int8')
-flat = lambda s: re.sub(r'[^a-z]', '', s.lower())
-SAME = [{'grey', 'gray'}, {'mum', 'mom'}, {'two', '2', 'to', 'too'}, {'three', '3'}, {'for', '4', 'four'}, {'one', '1', 'won'},
-        {'no', 'know'}, {'wood', 'would'}, {'hole', 'whole'}, {'tail', 'tale'}, {'sam', 'sem'}, {'its', 'its'}, {'eight', '8', 'ate'},
-        {'i', 'eye'}, {'be', 'bee'}, {'see', 'sea'}, {'by', 'buy', 'bye'}, {'here', 'hear'}, {'there', 'their'}, {'right', 'write'},
-        {'night', 'knight'}, {'son', 'sun'}, {'new', 'knew'}, {'red', 'read'}, {'blue', 'blew'}, {'wait', 'weight'}, {'piece', 'peace'}]
-def same(a, b):
-    a, b = flat(a), flat(b)
-    return a == b or any(a in {flat(x) for x in g} and b in {flat(x) for x in g} for g in SAME)
+# Numbers ("70", "5th"), plurals and possessives count as heard (7 December 2026, scripts/voice_words.py).
+sys.path.insert(0, str(Path(__file__).parent))
+from voice_words import flat, same
 
 rows = []
 with tempfile.TemporaryDirectory() as tmp:
