@@ -119,9 +119,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "b464ec841c00fd79d6bea9a030b5e3ae39d4442455fe5e6b02f9b7200eeee4ec",
+      "generatedAt": "2026-12-07T17:09:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gorilla-b",
