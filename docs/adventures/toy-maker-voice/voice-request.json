@@ -2023,5 +2023,6 @@
   }
  ],
  "listenOnly": true,
- "retake": true
+ "retake": true,
+ "retakeRound": 2
 }

@@ -63,6 +63,27 @@ def to_mp3(audio, dest):
                         '-b:a', '64k', str(dest)], check=True)
 
 
+def synth_in_carrier(carrier, word, speed):
+    # 7 December 2026: some words keep an extra sound in front when read alone ("Is that" for "set", "Vox" for
+    # "fox"), whatever the reading. Inside a short phrase the word starts cleanly, so the phrase is read and the
+    # word is cut out at Kokoro's own word timing.
+    for r in pipe(carrier + word + '.', voice=VOICE, speed=speed):
+        audio = getattr(r, 'audio', None)
+        tokens = getattr(r, 'tokens', None)
+        if audio is None or not tokens:
+            return None
+        audio = audio.detach().cpu().numpy() if hasattr(audio, 'detach') else np.asarray(audio)
+        target = re.sub(r'[^a-z]', '', word.lower())
+        hits = [t for t in tokens if re.sub(r'[^a-z]', '', (t.text or '').lower()) == target and t.start_ts is not None]
+        if not hits:
+            return None
+        t = hits[-1]
+        start = max(0, int((t.start_ts - 0.02) * 24000))
+        end = len(audio) if t.end_ts is None else min(len(audio), int((t.end_ts + 0.12) * 24000))
+        return audio[start:end]
+    return None
+
+
 def hear(path):
     segs, _ = model.transcribe(str(path), language='en', beam_size=5, condition_on_previous_text=False, without_timestamps=True)
     return ' '.join(s.text for s in segs).strip()
@@ -82,9 +103,15 @@ for r in todo:
         tries.append({'say': 'current clip', 'heard': cur})
         if heard_alone(word, cur):
             ok = 'current clip'
-        for spoken, speed in ([] if ok else variants):
+        carriers = [(c, sp) for c in ('The word is ', 'Now, ', 'And then, ') for sp in (0.9, 0.8)]
+        tries_list = [] if ok else [(sp, sd, None) for sp, sd in variants] + [(word + ' (from "' + c.strip() + ' ' + word + '")', sd, c) for c, sd in carriers]
+        for spoken, speed, carrier in tries_list:
             dest = Path(tmp) / 'try.mp3'
-            to_mp3(synth(spoken, speed), dest)
+            audio = synth_in_carrier(carrier, word, speed) if carrier else synth(spoken, speed)
+            if audio is None or len(audio) < 2400:
+                tries.append({'say': spoken, 'speed': speed, 'heard': '(no word timing)'})
+                continue
+            to_mp3(audio, dest)
             heard = hear(dest)
             tries.append({'say': spoken, 'speed': speed, 'heard': heard})
             if heard_alone(word, heard):
