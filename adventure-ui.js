@@ -90,11 +90,14 @@
     function startGrowth(){const s=ctx.state(),next=A.growthNext(s);if(!next)return;A.of(s).selectedCampaign=D.byId[next].campaign;ctx.launch(next);}
     // The words for the gate Pip waits at: grow (Pip Grows Up) or fly (Pip Learns to Fly, 30 November 2026).
     function gateVerb(s){return A.gate(s)?.verb||'grow';}
+    // Jet's gate (7 December 2026) uses Jet's name and picture; Pip's gates keep Pip's (renamed) name.
+    function gateName(s){return A.gate(s)?.dragon==='jet'?'Jet':null;}
+    function says(s,text){const n=gateName(s);return n?text.replace(/Pip/g,n):ctx.dragonText(text);}
     function growthBanner(s,inQuest=false){
-      const box=el('section','growthBanner parchment'),art=el('span','sceneSprite growthBannerPip');ctx.paintPip(art);art.setAttribute('aria-hidden','true');
+      const box=el('section','growthBanner parchment'),art=el('span','sceneSprite growthBannerPip');if(gateName(s))ctx.paintJet(art);else ctx.paintPip(art);art.setAttribute('aria-hidden','true');
       const copy=el('div','growthBannerCopy'),next=A.growthNext(s),stuck=next&&A.blocking(s,next);
-      const verb=gateVerb(s);copy.append(el('strong','',ctx.dragonText('Pip is glowing!')),el('p','',ctx.dragonText(inQuest?'Pip is ready to '+verb+'. Read Pip’s story now. Your quest will wait for you.':'Pip is ready to '+verb+'. Read Pip’s story first. Then your quests go on.')));
-      const go=button(ctx.dragonText('Read Pip’s story'),'greenButton',startGrowth);go.id=inQuest?'growthStartQuest':'growthStart';go.disabled=!next||stuck;copy.append(go);
+      const verb=gateVerb(s);copy.append(el('strong','',says(s,'Pip is glowing!')),el('p','',says(s,inQuest?'Pip is ready to '+verb+'. Read Pip’s story now. Your quest will wait for you.':'Pip is ready to '+verb+'. Read Pip’s story first. Then your quests go on.')));
+      const go=button(says(s,'Read Pip’s story'),'greenButton',startGrowth);go.id=inQuest?'growthStartQuest':'growthStart';go.disabled=!next||stuck;copy.append(go);
       if(stuck)copy.append(el('small','growthBannerNote','Finish this fight first.'));
       box.append(art,copy);return box;
     }
@@ -102,7 +105,7 @@
       const top=el('div','missionTop');renderProgress(top);screen.append(top);
       const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');
       const g=A.gate(s),cover=D.campaigns.find(c=>c.id===g.campaign);image.src=cover.scene;image.alt=cover.coverAlt||'';image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);
-      const panel=el('div','missionReading parchment');panel.append(heading(m.name,ctx.dragonText('Pip is glowing!'),ctx.dragonText((g.holdXP==null?g.reason+' Pip':'Pip has '+g.holdXP.toLocaleString('en-GB')+' XP. He')+' is ready to '+g.verb+'! First read his story with him. This quest will wait for you, and you can go on after the story.')));
+      const panel=el('div','missionReading parchment');panel.append(heading(m.name,says(s,'Pip is glowing!'),says(s,(g.holdXP==null?g.reason+' Pip':'Pip has '+g.holdXP.toLocaleString('en-GB')+' XP. He')+' is ready to '+g.verb+'! First read his story with him. This quest will wait for you, and you can go on after the story.')));
       panel.append(growthBanner(s,true),button('Back to camp','textButton',ctx.home));
       const picture=el('div','missionPicture');picture.append(scene);body.append(picture,panel);screen.append(body);
     }
@@ -177,9 +180,14 @@
         const medal=el('span','missionNumber',complete?'✓':String(i+1));art.append(medal);
         const creatures=el('span','missionCreatures');for(const family of m.families){const face=el('span','missionCreature sceneSprite');ctx.paintEnemy(face,family,8);if(!e.book[family]?.seen)face.classList.add('undiscovered');creatures.append(face);}art.append(creatures);
         const copy=el('div','missionCardCopy');copy.append(el('h2','',m.name),el('p','',m.goal));
-        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?ctx.dragonText('After Pip’s story'):!open&&!A.stageReady(s,m.campaign)?ctx.dragonText('When Pip can fly'):!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
+        const status=e.current?.missionId===id&&e.current.phase!=='complete'?(e.current.replay?'Treasure found · playing again · ':'')+A.progress(s).left+' steps left':complete?'Treasure found · play again':!open&&A.growthDue(s)&&!A.isGrowth(id)?says(s,'After Pip’s story'):!open&&!A.stageReady(s,m.campaign)?ctx.dragonText('When Pip can fly'):!open?'Follow the earlier paths':busy?'Your current mission is saved':m.finale?'Final mission':'Choose this path';copy.append(el('span','missionCardStatus',status));card.append(art,copy);grid.append(card);
       });screen.append(grid);
-      const camp=el('footer','adventureCamp'),pip=button('','campPip',ctx.growth);pip.setAttribute('aria-label','See Pip’s growth');const pipArt=el('span','sceneSprite');ctx.paintPip(pipArt);pip.append(pipArt,el('span','',ctx.dragonText('Pip')+' · '+Math.floor(s.dragon.xp||0)+' XP'));camp.append(pip);
+      const camp=el('footer','adventureCamp'),pip=button('','campPip',ctx.growth);
+      // Jet is the companion from 7 December 2026: the camp shows Jet and his own XP; the growth panel shows Pip too.
+      const jet=ctx.jetProgress?.();
+      if(jet){pip.setAttribute('aria-label','See Jet’s growth');const jetArt=el('span','sceneSprite');ctx.paintJet(jetArt);pip.append(jetArt,el('span','',jet.current.name+' · '+Math.floor(jet.xp).toLocaleString('en-GB')+' XP'));}
+      else{pip.setAttribute('aria-label','See Pip’s growth');const pipArt=el('span','sceneSprite');ctx.paintPip(pipArt);pip.append(pipArt,el('span','',ctx.dragonText('Pip')+' · '+Math.floor(s.dragon.xp||0)+' XP'));}
+      camp.append(pip);
       if(A.companion(s)){const friend=button('','campFriend',()=>openBook(e.favourite));const art=el('span','sceneSprite');ctx.paintEnemy(art,e.favourite,8);friend.append(art,el('span','','Your team · '+Content.enemyAt(e.favourite).name));camp.append(friend);}
       else camp.append(button('Choose my animal','bookLauncher',()=>openBook()));
       const controls=el('div','campControls');if(s.settings.storiesEnabled===true)controls.append(button('⌕ Dragon path','textButton',ctx.wimmelbild),button('Story adventures','textButton',ctx.stories));if(s.settings.legacyEnabled===true)controls.append(button('Word trails','textButton',ctx.legacy));controls.append(button('Speed','textButton',ctx.speed),button('Parents','textButton',ctx.parents));camp.append(controls);screen.append(camp);
@@ -305,7 +313,9 @@
     }
     function storyFeedback(result,q){
       if(!result)return;const s=ctx.state(),done=result.storyDone==='end',mid=result.storyDone==='mid';
-      if(result.correct&&result.grows)window.BlitzFeedback.show({kind:'success',title:ctx.dragonText('Pip is growing!'),message:'You read the whole story!'+(result.xpEarned?' +'+result.xpEarned+' XP':'')+ctx.dragonText(' Pip has 45,000 XP now.'),actions:[{label:'Watch Pip grow'}],onClose:()=>{if(!ctx.evolve())renderMission();}});
+      // Jet's story (7 December 2026): Jet grows into Ride on Jet; the growth panel shows him.
+      if(result.correct&&result.grows&&result.grower==='jet'){const j=ctx.jetProgress?.();window.BlitzFeedback.show({kind:'success',title:'Jet is growing!',message:'You read the whole story!'+(result.xpEarned?' +'+result.xpEarned+' XP':'')+' Jet has '+Math.floor(j?.xp||45000).toLocaleString('en-GB')+' XP now. Artus can ride on Jet!',actions:[{label:'See Jet'}],onClose:()=>{renderMission();ctx.growth();}});}
+      else if(result.correct&&result.grows)window.BlitzFeedback.show({kind:'success',title:ctx.dragonText('Pip is growing!'),message:'You read the whole story!'+(result.xpEarned?' +'+result.xpEarned+' XP':'')+ctx.dragonText(' Pip has 45,000 XP now.'),actions:[{label:'Watch Pip grow'}],onClose:()=>{if(!ctx.evolve())renderMission();}});
       else if(result.correct)window.BlitzFeedback.show({kind:'success',title:done?'You finished the story part!':mid?'You finished the story!':'That’s right!',message:(done||mid?'You read it and you understood it.':'Great reading.')+(result.xpEarned?' +'+result.xpEarned+' XP':'')+(result.xpEarned&&!result.firstTry&&!result.grows?'. Right the first time gives more XP.':'')+(result.bonusXp?' Careful reader: every question right the first time! +'+result.bonusXp+' XP':''),actions:[{label:done?'See my treasure':mid?(A.fightsSkipped(s)?'Next story':'Next fight'):'Next question'}],onClose:()=>renderMission()});
       else window.BlitzFeedback.show({kind:'retry',title:'Not quite',message:'The answer is on page '+result.page+'. Let’s look again.',actions:[{label:'Look at page '+result.page,run:()=>{if(!ctx.active()||!A.lookBack(s)||!ctx.save())return false;return true;}}],onClose:()=>renderMission()});
     }

@@ -1,7 +1,7 @@
 (function(root,factory){
-  if(typeof module==='object'&&module.exports)module.exports=factory(require('./assets/enemies/approved-20261129/roster.js'),require('./assets/adventures/star-trail/campaign.js'),require('./assets/adventures/thunder-mountain/campaign.js'),require('./assets/adventures/moon-key/campaign.js'),require('./assets/adventures/pip-grows/campaign.js'),require('./assets/adventures/wizard-tower/campaign.js'),require('./assets/adventures/dark-wizard/campaign.js'),require('./assets/adventures/pip-flies/campaign.js'));
-  else root.BlitzMissions=factory(root.BlitzApprovedEnemies,root.BlitzStarCampaign,root.BlitzThunderCampaign,root.BlitzMoonCampaign,root.BlitzGrowCampaign,root.BlitzTowerCampaign,root.BlitzDarkCampaign,root.BlitzFlyCampaign);
-})(typeof globalThis!=='undefined'?globalThis:this,function(Approved,Stars,Thunder,Moon,Grow,Tower,Dark,Fly){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./assets/enemies/approved-20261129/roster.js'),require('./assets/adventures/star-trail/campaign.js'),require('./assets/adventures/thunder-mountain/campaign.js'),require('./assets/adventures/moon-key/campaign.js'),require('./assets/adventures/pip-grows/campaign.js'),require('./assets/adventures/wizard-tower/campaign.js'),require('./assets/adventures/dark-wizard/campaign.js'),require('./assets/adventures/pip-flies/campaign.js'),require('./assets/adventures/jet-grows/campaign.js'));
+  else root.BlitzMissions=factory(root.BlitzApprovedEnemies,root.BlitzStarCampaign,root.BlitzThunderCampaign,root.BlitzMoonCampaign,root.BlitzGrowCampaign,root.BlitzTowerCampaign,root.BlitzDarkCampaign,root.BlitzFlyCampaign,root.BlitzJetGrowsCampaign);
+})(typeof globalThis!=='undefined'?globalThis:this,function(Approved,Stars,Thunder,Moon,Grow,Tower,Dark,Fly,JetGrows){
   'use strict';
   const choice=(id,label,icon='mark',colour=null)=>({id,label,icon,colour});
   const pick=(id,title,text,prompt,labels,answer,hint,explanation,reward,extra={})=>({
@@ -198,6 +198,8 @@
   if(Grow){campaigns.push(Grow.campaign);missions.push(...Grow.missions);}
   // Pip Learns to Fly (30 November 2026), the second story-only gate: it opens when chapter 9 is finished (any XP) and makes Pip fly.
   if(Fly){campaigns.push(Fly.campaign);missions.push(...Fly.missions);}
+  // Jet Grows Up (7 December 2026), Jet's story gate into Ride on Jet: it opens at 44,000 Jet XP.
+  if(JetGrows){campaigns.push(JetGrows.campaign);missions.push(...JetGrows.missions);}
   const legacyPuzzles=[
         pick('vault-tool','The ticklish lock',['Use something soft with no sharp teeth.','It must brush dust from a tiny lock.'],'Which tool should you take?',[
           choice('saw','Saw','tool'),choice('brush','Soft brush','tool'),choice('comb','Hard comb','tool')],'brush','Think about both the soft bristles and the job.','A soft brush can clear the lock without scratching it.','The dusty lock is clean.'),
@@ -255,5 +257,5 @@
   }
   const byId=Object.fromEntries(missions.map(m=>[m.id,m]));
   const puzzles=Object.fromEntries([...legacyPuzzles,...missions.flatMap(m=>m.riddles)].map(r=>[r.id,r]));
-  return {version:1,campaigns,missions,byId,puzzles,legacyPuzzles,lore,glossary:{...(Thunder?.glossary||{}),...(Moon?.glossary||{}),...(Grow?.glossary||{}),...(Tower?.glossary||{}),...(Dark?.glossary||{}),...(Fly?.glossary||{})}};
+  return {version:1,campaigns,missions,byId,puzzles,legacyPuzzles,lore,glossary:{...(Thunder?.glossary||{}),...(Moon?.glossary||{}),...(Grow?.glossary||{}),...(Tower?.glossary||{}),...(Dark?.glossary||{}),...(Fly?.glossary||{}),...(JetGrows?.glossary||{})}};
 });

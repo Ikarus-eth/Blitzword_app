@@ -1,0 +1,3572 @@
+{
+ "voice": "af_heart",
+ "checked": 417,
+ "matched": 325,
+ "mismatches": [
+  {
+   "id": "story:jet-grows:w:the",
+   "word": "the",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:jet-grows:w:sunny's",
+   "word": "Sunny's",
+   "heard": "The sun is...",
+   "match": false,
+   "confidence": -0.963
+  },
+  {
+   "id": "story:jet-grows:w:rubi",
+   "word": "Rubi",
+   "heard": "Herouba.",
+   "match": false,
+   "confidence": -0.999
+  },
+  {
+   "id": "story:jet-grows:w:ninety",
+   "word": "ninety",
+   "heard": "90.",
+   "match": false,
+   "confidence": -0.352
+  },
+  {
+   "id": "story:jet-grows:w:nine",
+   "word": "nine",
+   "heard": "9.",
+   "match": false,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:jet-grows:w:had",
+   "word": "had",
+   "heard": "Head.",
+   "match": false,
+   "confidence": -0.484
+  },
+  {
+   "id": "story:jet-grows:w:pip",
+   "word": "Pip",
+   "heard": "I'm happy",
+   "match": false,
+   "confidence": -0.767
+  },
+  {
+   "id": "story:jet-grows:w:sea",
+   "word": "sea",
+   "heard": "A C.",
+   "match": false,
+   "confidence": -0.493
+  },
+  {
+   "id": "story:jet-grows:w:sky",
+   "word": "sky",
+   "heard": "This guy.",
+   "match": false,
+   "confidence": -0.455
+  },
+  {
+   "id": "story:jet-grows:w:we",
+   "word": "we",
+   "heard": "We're here.",
+   "match": false,
+   "confidence": -1.069
+  },
+  {
+   "id": "story:jet-grows:w:a",
+   "word": "a",
+   "heard": "Good night.",
+   "match": false,
+   "confidence": -0.462
+  },
+  {
+   "id": "story:jet-grows:w:be",
+   "word": "be",
+   "heard": "Bye-bye.",
+   "match": false,
+   "confidence": -1.208
+  },
+  {
+   "id": "story:jet-grows:w:i",
+   "word": "i",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.399
+  },
+  {
+   "id": "story:jet-grows:w:high",
+   "word": "high",
+   "heard": "Hi.",
+   "match": false,
+   "confidence": -0.3
+  },
+  {
+   "id": "story:jet-grows:w:at",
+   "word": "at",
+   "heard": "Add.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:jet-grows:w:artus",
+   "word": "Artus",
+   "heard": "Artists.",
+   "match": false,
+   "confidence": -0.772
+  },
+  {
+   "id": "story:jet-grows:w:you",
+   "word": "you",
+   "heard": "You'll...",
+   "match": false,
+   "confidence": -1.1
+  },
+  {
+   "id": "story:jet-grows:w:he",
+   "word": "he",
+   "heard": "Here.",
+   "match": false,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:jet-grows:w:carry",
+   "word": "carry",
+   "heard": "Terry.",
+   "match": false,
+   "confidence": -0.856
+  },
+  {
+   "id": "story:jet-grows:w:all",
+   "word": "all",
+   "heard": "Oh.",
+   "match": false,
+   "confidence": -0.782
+  },
+  {
+   "id": "story:jet-grows:w:look",
+   "word": "look",
+   "heard": "Good luck.",
+   "match": false,
+   "confidence": -0.646
+  },
+  {
+   "id": "story:jet-grows:w:me",
+   "word": "me",
+   "heard": "May.",
+   "match": false,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:jet-grows:w:than",
+   "word": "than",
+   "heard": "Then...",
+   "match": false,
+   "confidence": -0.798
+  },
+  {
+   "id": "story:jet-grows:w:long",
+   "word": "long",
+   "heard": "Belong.",
+   "match": false,
+   "confidence": -0.272
+  },
+  {
+   "id": "story:jet-grows:w:ran",
+   "word": "ran",
+   "heard": "Iran.",
+   "match": false,
+   "confidence": -0.968
+  },
+  {
+   "id": "story:jet-grows:w:they",
+   "word": "they",
+   "heard": "There you go.",
+   "match": false,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:jet-grows:w:roof",
+   "word": "roof",
+   "heard": "Ruth.",
+   "match": false,
+   "confidence": -0.457
+  },
+  {
+   "id": "story:jet-grows:w:landed",
+   "word": "landed",
+   "heard": "Alanded.",
+   "match": false,
+   "confidence": -0.702
+  },
+  {
+   "id": "story:jet-grows:w:move",
+   "word": "move",
+   "heard": "Moved.",
+   "match": false,
+   "confidence": -1.248
+  },
+  {
+   "id": "story:jet-grows:w:splash",
+   "word": "splash",
+   "heard": "Is Blash.",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:came",
+   "word": "came",
+   "heard": "Cam.",
+   "match": false,
+   "confidence": -0.994
+  },
+  {
+   "id": "story:jet-grows:w:shoe",
+   "word": "shoe",
+   "heard": "issue.",
+   "match": false,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:jet-grows:w:your",
+   "word": "your",
+   "heard": "You're",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:sat",
+   "word": "sat",
+   "heard": "Is that?",
+   "match": false,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:jet-grows:w:green",
+   "word": "green",
+   "heard": "Agreein.",
+   "match": false,
+   "confidence": -0.564
+  },
+  {
+   "id": "story:jet-grows:w:vorn",
+   "word": "vorn",
+   "heard": "Born.",
+   "match": false,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:jet-grows:w:for",
+   "word": "for",
+   "heard": "before.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:jet-grows:w:too",
+   "word": "too",
+   "heard": "It's you.",
+   "match": false,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:jet-grows:w:how",
+   "word": "how",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.857
+  },
+  {
+   "id": "story:jet-grows:w:laughed",
+   "word": "laughed",
+   "heard": "The left.",
+   "match": false,
+   "confidence": -0.601
+  },
+  {
+   "id": "story:jet-grows:w:gave",
+   "word": "gave",
+   "heard": "Gabe.",
+   "match": false,
+   "confidence": -0.903
+  },
+  {
+   "id": "story:jet-grows:w:towel",
+   "word": "towel",
+   "heard": "Tower.",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:jet-grows:w:cup",
+   "word": "cup",
+   "heard": "Copy.",
+   "match": false,
+   "confidence": -0.362
+  },
+  {
+   "id": "story:jet-grows:w:hot",
+   "word": "hot",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:jet-grows:w:she",
+   "word": "she",
+   "heard": "I see.",
+   "match": false,
+   "confidence": -0.243
+  },
+  {
+   "id": "story:jet-grows:w:an",
+   "word": "an",
+   "heard": "And then...",
+   "match": false,
+   "confidence": -0.641
+  },
+  {
+   "id": "story:jet-grows:w:pair",
+   "word": "pair",
+   "heard": "There.",
+   "match": false,
+   "confidence": -1.1
+  },
+  {
+   "id": "story:jet-grows:w:tidy",
+   "word": "tidy",
+   "heard": "tighty",
+   "match": false,
+   "confidence": -0.666
+  },
+  {
+   "id": "story:jet-grows:w:means",
+   "word": "means",
+   "heard": "Man's",
+   "match": false,
+   "confidence": -0.979
+  },
+  {
+   "id": "story:jet-grows:w:under",
+   "word": "under",
+   "heard": "Thunder.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:jet-grows:w:seat",
+   "word": "seat",
+   "heard": "Azid.",
+   "match": false,
+   "confidence": -0.882
+  },
+  {
+   "id": "story:jet-grows:w:each",
+   "word": "each",
+   "heard": "needs.",
+   "match": false,
+   "confidence": -1.126
+  },
+  {
+   "id": "story:jet-grows:w:put",
+   "word": "put",
+   "heard": "Point.",
+   "match": false,
+   "confidence": -1.121
+  },
+  {
+   "id": "story:jet-grows:w:ride",
+   "word": "ride",
+   "heard": "Right.",
+   "match": false,
+   "confidence": -0.524
+  },
+  {
+   "id": "story:jet-grows:w:whose",
+   "word": "whose",
+   "heard": "Who is...",
+   "match": false,
+   "confidence": -0.502
+  },
+  {
+   "id": "story:jet-grows:w:other",
+   "word": "other",
+   "heard": "Another.",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:slept",
+   "word": "slept",
+   "heard": "is leapt.",
+   "match": false,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:jet-grows:w:like",
+   "word": "like",
+   "heard": "alike.",
+   "match": false,
+   "confidence": -0.691
+  },
+  {
+   "id": "story:jet-grows:w:low",
+   "word": "low",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:jet-grows:w:saw",
+   "word": "saw",
+   "heard": "It's all.",
+   "match": false,
+   "confidence": -0.611
+  },
+  {
+   "id": "story:jet-grows:w:see",
+   "word": "see",
+   "heard": "A C.",
+   "match": false,
+   "confidence": -0.447
+  },
+  {
+   "id": "story:jet-grows:w:wants",
+   "word": "wants",
+   "heard": "Once.",
+   "match": false,
+   "confidence": -0.66
+  },
+  {
+   "id": "story:jet-grows:w:who",
+   "word": "who",
+   "heard": "Hill.",
+   "match": false,
+   "confidence": -0.341
+  },
+  {
+   "id": "story:jet-grows:w:lots",
+   "word": "lots",
+   "heard": "a lot.",
+   "match": false,
+   "confidence": -0.818
+  },
+  {
+   "id": "story:jet-grows:w:rained",
+   "word": "rained",
+   "heard": "Arrained.",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:jet-grows:w:her",
+   "word": "her",
+   "heard": "Ever.",
+   "match": false,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:jet-grows:w:called",
+   "word": "called",
+   "heard": "Cold.",
+   "match": false,
+   "confidence": -0.595
+  },
+  {
+   "id": "story:jet-grows:w:coat",
+   "word": "coat",
+   "heard": "Code.",
+   "match": false,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:jet-grows:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.263
+  },
+  {
+   "id": "story:jet-grows:w:gus's",
+   "word": "Gus's",
+   "heard": "gusses",
+   "match": false,
+   "confidence": -0.587
+  },
+  {
+   "id": "story:jet-grows:w:goat",
+   "word": "goat",
+   "heard": "Egoat.",
+   "match": false,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:jet-grows:w:shed",
+   "word": "shed",
+   "heard": "You said.",
+   "match": false,
+   "confidence": -1.166
+  },
+  {
+   "id": "story:jet-grows:w:meh",
+   "word": "meh",
+   "heard": "I'm a massive.",
+   "match": false,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:jet-grows:w:sings",
+   "word": "sings",
+   "heard": "It's things.",
+   "match": false,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:jet-grows:w:know",
+   "word": "know",
+   "heard": "Now.",
+   "match": false,
+   "confidence": -0.533
+  },
+  {
+   "id": "story:jet-grows:w:would",
+   "word": "would",
+   "heard": "Wood.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:jet-grows:w:are",
+   "word": "are",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.458
+  },
+  {
+   "id": "story:jet-grows:w:send",
+   "word": "send",
+   "heard": "It's end.",
+   "match": false,
+   "confidence": -0.546
+  },
+  {
+   "id": "story:jet-grows:w:if",
+   "word": "if",
+   "heard": "Yes.",
+   "match": false,
+   "confidence": -0.484
+  },
+  {
+   "id": "story:jet-grows:w:us",
+   "word": "us",
+   "heard": "Ah, this is...",
+   "match": false,
+   "confidence": -0.781
+  },
+  {
+   "id": "story:jet-grows:w:two",
+   "word": "two",
+   "heard": "It's you.",
+   "match": false,
+   "confidence": -0.421
+  },
+  {
+   "id": "story:jet-grows:w:air",
+   "word": "air",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.39
+  },
+  {
+   "id": "story:jet-grows:w:ears",
+   "word": "ears",
+   "heard": "Years.",
+   "match": false,
+   "confidence": -0.536
+  },
+  {
+   "id": "story:jet-grows:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:jet-grows:w:leaving",
+   "word": "leaving",
+   "heard": "believing.",
+   "match": false,
+   "confidence": -0.748
+  },
+  {
+   "id": "story:jet-grows:w:pip's",
+   "word": "Pip's",
+   "heard": "Pipsa",
+   "match": false,
+   "confidence": -1.088
+  },
+  {
+   "id": "story:jet-grows:w:any",
+   "word": "any",
+   "heard": "Anyways...",
+   "match": false,
+   "confidence": -0.986
+  },
+  {
+   "id": "story:jet-grows:w:took",
+   "word": "took",
+   "heard": "It's okay.",
+   "match": false,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:jet-grows:w:sun",
+   "word": "sun",
+   "heard": "A son.",
+   "match": false,
+   "confidence": -0.709
+  },
+  {
+   "id": "story:jet-grows:w:off",
+   "word": "off",
+   "heard": "Nice.",
+   "match": false,
+   "confidence": -0.86
+  },
+  {
+   "id": "story:jet-grows:w:grew",
+   "word": "grew",
+   "heard": "The grill.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:jet-grows:w:should",
+   "word": "should",
+   "heard": "He said.",
+   "match": false,
+   "confidence": -0.349
+  }
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:the",
+   "word": "the",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:jet-grows:w:morning",
+   "word": "morning",
+   "heard": "Morning.",
+   "match": true,
+   "confidence": -0.735
+  },
+  {
+   "id": "story:jet-grows:w:after",
+   "word": "after",
+   "heard": "after",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:jet-grows:w:sunny's",
+   "word": "Sunny's",
+   "heard": "The sun is...",
+   "match": false,
+   "confidence": -0.963
+  },
+  {
+   "id": "story:jet-grows:w:party",
+   "word": "party",
+   "heard": "Party.",
+   "match": true,
+   "confidence": -0.54
+  },
+  {
+   "id": "story:jet-grows:w:garden",
+   "word": "garden",
+   "heard": "A garden.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:jet-grows:w:was",
+   "word": "was",
+   "heard": "was.",
+   "match": true,
+   "confidence": -0.613
+  },
+  {
+   "id": "story:jet-grows:w:very",
+   "word": "very",
+   "heard": "Very.",
+   "match": true,
+   "confidence": -0.504
+  },
+  {
+   "id": "story:jet-grows:w:quiet",
+   "word": "quiet",
+   "heard": "Quiet.",
+   "match": true,
+   "confidence": -0.372
+  },
+  {
+   "id": "story:jet-grows:w:rubi",
+   "word": "Rubi",
+   "heard": "Herouba.",
+   "match": false,
+   "confidence": -0.999
+  },
+  {
+   "id": "story:jet-grows:w:and",
+   "word": "and",
+   "heard": "And...",
+   "match": true,
+   "confidence": -0.754
+  },
+  {
+   "id": "story:jet-grows:w:ninety",
+   "word": "ninety",
+   "heard": "90.",
+   "match": false,
+   "confidence": -0.352
+  },
+  {
+   "id": "story:jet-grows:w:nine",
+   "word": "nine",
+   "heard": "9.",
+   "match": false,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:jet-grows:w:babies",
+   "word": "babies",
+   "heard": "Babies.",
+   "match": true,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:jet-grows:w:had",
+   "word": "had",
+   "heard": "Head.",
+   "match": false,
+   "confidence": -0.484
+  },
+  {
+   "id": "story:jet-grows:w:gone",
+   "word": "gone",
+   "heard": "Gone.",
+   "match": true,
+   "confidence": -0.177
+  },
+  {
+   "id": "story:jet-grows:w:pip",
+   "word": "Pip",
+   "heard": "I'm happy",
+   "match": false,
+   "confidence": -0.767
+  },
+  {
+   "id": "story:jet-grows:w:with",
+   "word": "with",
+   "heard": "with.",
+   "match": true,
+   "confidence": -0.868
+  },
+  {
+   "id": "story:jet-grows:w:them",
+   "word": "them",
+   "heard": "to them.",
+   "match": true,
+   "confidence": -0.55
+  },
+  {
+   "id": "story:jet-grows:w:to",
+   "word": "to",
+   "heard": "To a...",
+   "match": true,
+   "confidence": -1.051
+  },
+  {
+   "id": "story:jet-grows:w:learn",
+   "word": "learn",
+   "heard": "Learn!",
+   "match": true,
+   "confidence": -0.635
+  },
+  {
+   "id": "story:jet-grows:w:fly",
+   "word": "fly",
+   "heard": "Fly.",
+   "match": true,
+   "confidence": -0.528
+  },
+  {
+   "id": "story:jet-grows:w:over",
+   "word": "over",
+   "heard": "And over.",
+   "match": true,
+   "confidence": -0.675
+  },
+  {
+   "id": "story:jet-grows:w:sea",
+   "word": "sea",
+   "heard": "A C.",
+   "match": false,
+   "confidence": -0.493
+  },
+  {
+   "id": "story:jet-grows:w:best",
+   "word": "best",
+   "heard": "Best.",
+   "match": true,
+   "confidence": -0.571
+  },
+  {
+   "id": "story:jet-grows:w:teacher",
+   "word": "teacher",
+   "heard": "Teacher.",
+   "match": true,
+   "confidence": -0.874
+  },
+  {
+   "id": "story:jet-grows:w:in",
+   "word": "in",
+   "heard": "In.",
+   "match": true,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:jet-grows:w:sky",
+   "word": "sky",
+   "heard": "This guy.",
+   "match": false,
+   "confidence": -0.455
+  },
+  {
+   "id": "story:jet-grows:w:we",
+   "word": "we",
+   "heard": "We're here.",
+   "match": false,
+   "confidence": -1.069
+  },
+  {
+   "id": "story:jet-grows:w:will",
+   "word": "will",
+   "heard": "Will.",
+   "match": true,
+   "confidence": -0.418
+  },
+  {
+   "id": "story:jet-grows:w:come",
+   "word": "come",
+   "heard": "Come.",
+   "match": true,
+   "confidence": -0.267
+  },
+  {
+   "id": "story:jet-grows:w:back",
+   "word": "back",
+   "heard": "Back.",
+   "match": true,
+   "confidence": -0.346
+  },
+  {
+   "id": "story:jet-grows:w:a",
+   "word": "a",
+   "heard": "Good night.",
+   "match": false,
+   "confidence": -0.462
+  },
+  {
+   "id": "story:jet-grows:w:week",
+   "word": "week",
+   "heard": "Week.",
+   "match": true,
+   "confidence": -0.343
+  },
+  {
+   "id": "story:jet-grows:w:said",
+   "word": "said",
+   "heard": "He said.",
+   "match": true,
+   "confidence": -0.704
+  },
+  {
+   "id": "story:jet-grows:w:be",
+   "word": "be",
+   "heard": "Bye-bye.",
+   "match": false,
+   "confidence": -1.208
+  },
+  {
+   "id": "story:jet-grows:w:good",
+   "word": "good",
+   "heard": "Good.",
+   "match": true,
+   "confidence": -0.158
+  },
+  {
+   "id": "story:jet-grows:w:little",
+   "word": "little",
+   "heard": "a little",
+   "match": true,
+   "confidence": -0.79
+  },
+  {
+   "id": "story:jet-grows:w:brother",
+   "word": "brother",
+   "heard": "Brother.",
+   "match": true,
+   "confidence": -0.556
+  },
+  {
+   "id": "story:jet-grows:w:i",
+   "word": "i",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.399
+  },
+  {
+   "id": "story:jet-grows:w:am",
+   "word": "am",
+   "heard": "AM.",
+   "match": true,
+   "confidence": -0.644
+  },
+  {
+   "id": "story:jet-grows:w:not",
+   "word": "not",
+   "heard": "Not.",
+   "match": true,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:jet-grows:w:jet",
+   "word": "Jet",
+   "heard": "Jet.",
+   "match": true,
+   "confidence": -0.43
+  },
+  {
+   "id": "story:jet-grows:w:but",
+   "word": "but",
+   "heard": "But...",
+   "match": true,
+   "confidence": -0.475
+  },
+  {
+   "id": "story:jet-grows:w:already",
+   "word": "already",
+   "heard": "Already.",
+   "match": true,
+   "confidence": -0.545
+  },
+  {
+   "id": "story:jet-grows:w:high",
+   "word": "high",
+   "heard": "Hi.",
+   "match": false,
+   "confidence": -0.3
+  },
+  {
+   "id": "story:jet-grows:w:clouds",
+   "word": "clouds",
+   "heard": "Clouds.",
+   "match": true,
+   "confidence": -0.693
+  },
+  {
+   "id": "story:jet-grows:w:looked",
+   "word": "looked",
+   "heard": "We looked.",
+   "match": true,
+   "confidence": -0.608
+  },
+  {
+   "id": "story:jet-grows:w:at",
+   "word": "at",
+   "heard": "Add.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:jet-grows:w:artus",
+   "word": "Artus",
+   "heard": "Artists.",
+   "match": false,
+   "confidence": -0.772
+  },
+  {
+   "id": "story:jet-grows:w:do",
+   "word": "do",
+   "heard": "Do.",
+   "match": true,
+   "confidence": -0.592
+  },
+  {
+   "id": "story:jet-grows:w:you",
+   "word": "you",
+   "heard": "You'll...",
+   "match": false,
+   "confidence": -1.1
+  },
+  {
+   "id": "story:jet-grows:w:want",
+   "word": "want",
+   "heard": "Want.",
+   "match": true,
+   "confidence": -0.531
+  },
+  {
+   "id": "story:jet-grows:w:go",
+   "word": "go",
+   "heard": "You go.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:jet-grows:w:river",
+   "word": "river",
+   "heard": "River.",
+   "match": true,
+   "confidence": -0.335
+  },
+  {
+   "id": "story:jet-grows:w:he",
+   "word": "he",
+   "heard": "Here.",
+   "match": false,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:jet-grows:w:asked",
+   "word": "asked",
+   "heard": "asked.",
+   "match": true,
+   "confidence": -0.695
+  },
+  {
+   "id": "story:jet-grows:w:can",
+   "word": "can",
+   "heard": "Can.",
+   "match": true,
+   "confidence": -0.491
+  },
+  {
+   "id": "story:jet-grows:w:carry",
+   "word": "carry",
+   "heard": "Terry.",
+   "match": false,
+   "confidence": -0.856
+  },
+  {
+   "id": "story:jet-grows:w:all",
+   "word": "all",
+   "heard": "Oh.",
+   "match": false,
+   "confidence": -0.782
+  },
+  {
+   "id": "story:jet-grows:w:way",
+   "word": "way",
+   "heard": "Way.",
+   "match": true,
+   "confidence": -0.605
+  },
+  {
+   "id": "story:jet-grows:w:big",
+   "word": "big",
+   "heard": "Big.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:jet-grows:w:now",
+   "word": "now",
+   "heard": "Now.",
+   "match": true,
+   "confidence": -0.447
+  },
+  {
+   "id": "story:jet-grows:w:look",
+   "word": "look",
+   "heard": "Good luck.",
+   "match": false,
+   "confidence": -0.646
+  },
+  {
+   "id": "story:jet-grows:w:me",
+   "word": "me",
+   "heard": "May.",
+   "match": false,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:jet-grows:w:it",
+   "word": "it",
+   "heard": "It.",
+   "match": true,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:jet-grows:w:true",
+   "word": "true",
+   "heard": "True.",
+   "match": true,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:jet-grows:w:taller",
+   "word": "taller",
+   "heard": "Taller",
+   "match": true,
+   "confidence": -0.927
+  },
+  {
+   "id": "story:jet-grows:w:than",
+   "word": "than",
+   "heard": "Then...",
+   "match": false,
+   "confidence": -0.798
+  },
+  {
+   "id": "story:jet-grows:w:his",
+   "word": "his",
+   "heard": "his",
+   "match": true,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:jet-grows:w:wings",
+   "word": "wings",
+   "heard": "Wings.",
+   "match": true,
+   "confidence": -0.318
+  },
+  {
+   "id": "story:jet-grows:w:were",
+   "word": "were",
+   "heard": "were.",
+   "match": true,
+   "confidence": -0.975
+  },
+  {
+   "id": "story:jet-grows:w:long",
+   "word": "long",
+   "heard": "Belong.",
+   "match": false,
+   "confidence": -0.272
+  },
+  {
+   "id": "story:jet-grows:w:strong",
+   "word": "strong",
+   "heard": "Strong.",
+   "match": true,
+   "confidence": -0.281
+  },
+  {
+   "id": "story:jet-grows:w:got",
+   "word": "got",
+   "heard": "I got.",
+   "match": true,
+   "confidence": -0.976
+  },
+  {
+   "id": "story:jet-grows:w:on",
+   "word": "on",
+   "heard": "On.",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:jet-grows:w:held",
+   "word": "held",
+   "heard": "Held.",
+   "match": true,
+   "confidence": -0.689
+  },
+  {
+   "id": "story:jet-grows:w:ran",
+   "word": "ran",
+   "heard": "Iran.",
+   "match": false,
+   "confidence": -0.968
+  },
+  {
+   "id": "story:jet-grows:w:jumped",
+   "word": "jumped",
+   "heard": "Jumped.",
+   "match": true,
+   "confidence": -0.305
+  },
+  {
+   "id": "story:jet-grows:w:flew",
+   "word": "flew",
+   "heard": "I flew.",
+   "match": true,
+   "confidence": -0.691
+  },
+  {
+   "id": "story:jet-grows:w:they",
+   "word": "they",
+   "heard": "There you go.",
+   "match": false,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:jet-grows:w:went",
+   "word": "went",
+   "heard": "Went.",
+   "match": true,
+   "confidence": -0.447
+  },
+  {
+   "id": "story:jet-grows:w:up",
+   "word": "up",
+   "heard": "Up.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:jet-grows:w:grandma's",
+   "word": "Grandma's",
+   "heard": "Grandmas.",
+   "match": true,
+   "confidence": -0.302
+  },
+  {
+   "id": "story:jet-grows:w:roof",
+   "word": "roof",
+   "heard": "Ruth.",
+   "match": false,
+   "confidence": -0.457
+  },
+  {
+   "id": "story:jet-grows:w:apple",
+   "word": "apple",
+   "heard": "Apple.",
+   "match": true,
+   "confidence": -0.372
+  },
+  {
+   "id": "story:jet-grows:w:trees",
+   "word": "trees",
+   "heard": "Trees.",
+   "match": true,
+   "confidence": -0.363
+  },
+  {
+   "id": "story:jet-grows:w:road",
+   "word": "road",
+   "heard": "Road.",
+   "match": true,
+   "confidence": -0.398
+  },
+  {
+   "id": "story:jet-grows:w:yes",
+   "word": "yes",
+   "heard": "Yes.",
+   "match": true,
+   "confidence": -0.264
+  },
+  {
+   "id": "story:jet-grows:w:shouted",
+   "word": "shouted",
+   "heard": "Shouted.",
+   "match": true,
+   "confidence": -0.371
+  },
+  {
+   "id": "story:jet-grows:w:wind",
+   "word": "wind",
+   "heard": "Wind.",
+   "match": true,
+   "confidence": -0.347
+  },
+  {
+   "id": "story:jet-grows:w:hair",
+   "word": "hair",
+   "heard": "Hair.",
+   "match": true,
+   "confidence": -0.744
+  },
+  {
+   "id": "story:jet-grows:w:short",
+   "word": "short",
+   "heard": "in short.",
+   "match": true,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:jet-grows:w:began",
+   "word": "began",
+   "heard": "It began.",
+   "match": true,
+   "confidence": -0.34
+  },
+  {
+   "id": "story:jet-grows:w:down",
+   "word": "down",
+   "heard": "Down.",
+   "match": true,
+   "confidence": -0.504
+  },
+  {
+   "id": "story:jet-grows:w:tired",
+   "word": "tired",
+   "heard": "Tired?",
+   "match": true,
+   "confidence": -0.328
+  },
+  {
+   "id": "story:jet-grows:w:hold",
+   "word": "hold",
+   "heard": "Hold.",
+   "match": true,
+   "confidence": -0.203
+  },
+  {
+   "id": "story:jet-grows:w:landed",
+   "word": "landed",
+   "heard": "Alanded.",
+   "match": false,
+   "confidence": -0.702
+  },
+  {
+   "id": "story:jet-grows:w:mud",
+   "word": "mud",
+   "heard": "MUD.",
+   "match": true,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:jet-grows:w:by",
+   "word": "by",
+   "heard": "Bye!",
+   "match": true,
+   "confidence": -0.318
+  },
+  {
+   "id": "story:jet-grows:w:slide",
+   "word": "slide",
+   "heard": "Slide.",
+   "match": true,
+   "confidence": -0.213
+  },
+  {
+   "id": "story:jet-grows:w:is",
+   "word": "is",
+   "heard": "is.",
+   "match": true,
+   "confidence": -0.553
+  },
+  {
+   "id": "story:jet-grows:w:move",
+   "word": "move",
+   "heard": "Moved.",
+   "match": false,
+   "confidence": -1.248
+  },
+  {
+   "id": "story:jet-grows:w:fast",
+   "word": "fast",
+   "heard": "Fast.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:jet-grows:w:something",
+   "word": "something",
+   "heard": "Something.",
+   "match": true,
+   "confidence": -0.624
+  },
+  {
+   "id": "story:jet-grows:w:wet",
+   "word": "wet",
+   "heard": "Wet.",
+   "match": true,
+   "confidence": -0.414
+  },
+  {
+   "id": "story:jet-grows:w:or",
+   "word": "or",
+   "heard": "Or...",
+   "match": true,
+   "confidence": -0.939
+  },
+  {
+   "id": "story:jet-grows:w:smooth",
+   "word": "smooth",
+   "heard": "Smooth.",
+   "match": true,
+   "confidence": -0.247
+  },
+  {
+   "id": "story:jet-grows:w:when",
+   "word": "when",
+   "heard": "When?",
+   "match": true,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:jet-grows:w:can't",
+   "word": "can't",
+   "heard": "Can't.",
+   "match": true,
+   "confidence": -0.461
+  },
+  {
+   "id": "story:jet-grows:w:stop",
+   "word": "stop",
+   "heard": "Stop.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:jet-grows:w:into",
+   "word": "into",
+   "heard": "into.",
+   "match": true,
+   "confidence": -0.51
+  },
+  {
+   "id": "story:jet-grows:w:splash",
+   "word": "splash",
+   "heard": "Is Blash.",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:stood",
+   "word": "stood",
+   "heard": "I stood.",
+   "match": true,
+   "confidence": -0.352
+  },
+  {
+   "id": "story:jet-grows:w:water",
+   "word": "water",
+   "heard": "Water.",
+   "match": true,
+   "confidence": -0.523
+  },
+  {
+   "id": "story:jet-grows:w:came",
+   "word": "came",
+   "heard": "Cam.",
+   "match": false,
+   "confidence": -0.994
+  },
+  {
+   "id": "story:jet-grows:w:legs",
+   "word": "legs",
+   "heard": "The legs.",
+   "match": true,
+   "confidence": -0.5
+  },
+  {
+   "id": "story:jet-grows:w:lost",
+   "word": "lost",
+   "heard": "Lost.",
+   "match": true,
+   "confidence": -0.654
+  },
+  {
+   "id": "story:jet-grows:w:one",
+   "word": "one",
+   "heard": "One.",
+   "match": true,
+   "confidence": -0.553
+  },
+  {
+   "id": "story:jet-grows:w:boot",
+   "word": "boot",
+   "heard": "Boot.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:jet-grows:w:shoe",
+   "word": "shoe",
+   "heard": "issue.",
+   "match": false,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:jet-grows:w:that",
+   "word": "that",
+   "heard": "That.",
+   "match": true,
+   "confidence": -0.768
+  },
+  {
+   "id": "story:jet-grows:w:goes",
+   "word": "goes",
+   "heard": "goes",
+   "match": true,
+   "confidence": -0.624
+  },
+  {
+   "id": "story:jet-grows:w:your",
+   "word": "your",
+   "heard": "You're",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:foot",
+   "word": "foot",
+   "heard": "Foot.",
+   "match": true,
+   "confidence": -0.567
+  },
+  {
+   "id": "story:jet-grows:w:going",
+   "word": "going",
+   "heard": "The going.",
+   "match": true,
+   "confidence": -0.625
+  },
+  {
+   "id": "story:jet-grows:w:alone",
+   "word": "alone",
+   "heard": "Alone.",
+   "match": true,
+   "confidence": -0.321
+  },
+  {
+   "id": "story:jet-grows:w:sat",
+   "word": "sat",
+   "heard": "Is that?",
+   "match": false,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:jet-grows:w:did",
+   "word": "did",
+   "heard": "Did.",
+   "match": true,
+   "confidence": -0.402
+  },
+  {
+   "id": "story:jet-grows:w:laugh",
+   "word": "laugh",
+   "heard": "You laugh.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:jet-grows:w:enough",
+   "word": "enough",
+   "heard": "Enough.",
+   "match": true,
+   "confidence": -0.279
+  },
+  {
+   "id": "story:jet-grows:w:carried",
+   "word": "carried",
+   "heard": "Carried.",
+   "match": true,
+   "confidence": -0.439
+  },
+  {
+   "id": "story:jet-grows:w:mountains",
+   "word": "mountains",
+   "heard": "mountains",
+   "match": true,
+   "confidence": -0.461
+  },
+  {
+   "id": "story:jet-grows:w:even",
+   "word": "even",
+   "heard": "Even",
+   "match": true,
+   "confidence": -0.448
+  },
+  {
+   "id": "story:jet-grows:w:home",
+   "word": "home",
+   "heard": "Home.",
+   "match": true,
+   "confidence": -0.515
+  },
+  {
+   "id": "story:jet-grows:w:from",
+   "word": "from",
+   "heard": "from.",
+   "match": true,
+   "confidence": -0.834
+  },
+  {
+   "id": "story:jet-grows:w:city",
+   "word": "city",
+   "heard": "City.",
+   "match": true,
+   "confidence": -0.434
+  },
+  {
+   "id": "story:jet-grows:w:only",
+   "word": "only",
+   "heard": "Only.",
+   "match": true,
+   "confidence": -0.491
+  },
+  {
+   "id": "story:jet-grows:w:never",
+   "word": "never",
+   "heard": "Never.",
+   "match": true,
+   "confidence": -0.256
+  },
+  {
+   "id": "story:jet-grows:w:green",
+   "word": "green",
+   "heard": "Agreein.",
+   "match": false,
+   "confidence": -0.564
+  },
+  {
+   "id": "story:jet-grows:w:smoke",
+   "word": "smoke",
+   "heard": "Is smoke.",
+   "match": true,
+   "confidence": -0.821
+  },
+  {
+   "id": "story:jet-grows:w:out",
+   "word": "out",
+   "heard": "Out.",
+   "match": true,
+   "confidence": -0.509
+  },
+  {
+   "id": "story:jet-grows:w:of",
+   "word": "of",
+   "heard": "of",
+   "match": true,
+   "confidence": -0.528
+  },
+  {
+   "id": "story:jet-grows:w:nose",
+   "word": "nose",
+   "heard": "nose.",
+   "match": true,
+   "confidence": -0.881
+  },
+  {
+   "id": "story:jet-grows:w:sad",
+   "word": "sad",
+   "heard": "is sad.",
+   "match": true,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:jet-grows:w:why",
+   "word": "why",
+   "heard": "Why?",
+   "match": true,
+   "confidence": -0.227
+  },
+  {
+   "id": "story:jet-grows:w:away",
+   "word": "away",
+   "heard": "Away.",
+   "match": true,
+   "confidence": -0.402
+  },
+  {
+   "id": "story:jet-grows:w:help",
+   "word": "help",
+   "heard": "Help.",
+   "match": true,
+   "confidence": -0.457
+  },
+  {
+   "id": "story:jet-grows:w:find",
+   "word": "find",
+   "heard": "Find.",
+   "match": true,
+   "confidence": -0.618
+  },
+  {
+   "id": "story:jet-grows:w:vorn",
+   "word": "vorn",
+   "heard": "Born.",
+   "match": false,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:jet-grows:w:for",
+   "word": "for",
+   "heard": "before.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:jet-grows:w:so",
+   "word": "so",
+   "heard": "So.",
+   "match": true,
+   "confidence": -0.701
+  },
+  {
+   "id": "story:jet-grows:w:soon",
+   "word": "soon",
+   "heard": "soon.",
+   "match": true,
+   "confidence": -0.842
+  },
+  {
+   "id": "story:jet-grows:w:jet's",
+   "word": "Jet's",
+   "heard": "Jets",
+   "match": true,
+   "confidence": -0.45
+  },
+  {
+   "id": "story:jet-grows:w:wanted",
+   "word": "wanted",
+   "heard": "Wanted.",
+   "match": true,
+   "confidence": -0.401
+  },
+  {
+   "id": "story:jet-grows:w:too",
+   "word": "too",
+   "heard": "It's you.",
+   "match": false,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:jet-grows:w:what",
+   "word": "what",
+   "heard": "What?",
+   "match": true,
+   "confidence": -0.21
+  },
+  {
+   "id": "story:jet-grows:w:does",
+   "word": "does",
+   "heard": "Does.",
+   "match": true,
+   "confidence": -0.332
+  },
+  {
+   "id": "story:jet-grows:w:tell",
+   "word": "tell",
+   "heard": "Tell.",
+   "match": true,
+   "confidence": -0.544
+  },
+  {
+   "id": "story:jet-grows:w:moved",
+   "word": "moved",
+   "heard": "Moved.",
+   "match": true,
+   "confidence": -0.198
+  },
+  {
+   "id": "story:jet-grows:w:could",
+   "word": "could",
+   "heard": "Could.",
+   "match": true,
+   "confidence": -0.644
+  },
+  {
+   "id": "story:jet-grows:w:rest",
+   "word": "rest",
+   "heard": "Rest.",
+   "match": true,
+   "confidence": -0.157
+  },
+  {
+   "id": "story:jet-grows:w:walked",
+   "word": "walked",
+   "heard": "Walked.",
+   "match": true,
+   "confidence": -0.613
+  },
+  {
+   "id": "story:jet-grows:w:slowly",
+   "word": "slowly",
+   "heard": "Slowly.",
+   "match": true,
+   "confidence": -0.332
+  },
+  {
+   "id": "story:jet-grows:w:how",
+   "word": "how",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.857
+  },
+  {
+   "id": "story:jet-grows:w:feel",
+   "word": "feel",
+   "heard": "Feel.",
+   "match": true,
+   "confidence": -0.542
+  },
+  {
+   "id": "story:jet-grows:w:end",
+   "word": "end",
+   "heard": "End.",
+   "match": true,
+   "confidence": -0.574
+  },
+  {
+   "id": "story:jet-grows:w:because",
+   "word": "because",
+   "heard": "Because...",
+   "match": true,
+   "confidence": -0.661
+  },
+  {
+   "id": "story:jet-grows:w:happy",
+   "word": "happy",
+   "heard": "Happy",
+   "match": true,
+   "confidence": -0.45
+  },
+  {
+   "id": "story:jet-grows:w:laughed",
+   "word": "laughed",
+   "heard": "The left.",
+   "match": false,
+   "confidence": -0.601
+  },
+  {
+   "id": "story:jet-grows:w:angry",
+   "word": "angry",
+   "heard": "Angry.",
+   "match": true,
+   "confidence": -0.664
+  },
+  {
+   "id": "story:jet-grows:w:grandma",
+   "word": "Grandma",
+   "heard": "Grandma.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:jet-grows:w:gave",
+   "word": "gave",
+   "heard": "Gabe.",
+   "match": false,
+   "confidence": -0.903
+  },
+  {
+   "id": "story:jet-grows:w:towel",
+   "word": "towel",
+   "heard": "Tower.",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:jet-grows:w:cup",
+   "word": "cup",
+   "heard": "Copy.",
+   "match": false,
+   "confidence": -0.362
+  },
+  {
+   "id": "story:jet-grows:w:hot",
+   "word": "hot",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:jet-grows:w:milk",
+   "word": "milk",
+   "heard": "Milk",
+   "match": true,
+   "confidence": -0.523
+  },
+  {
+   "id": "story:jet-grows:w:need",
+   "word": "need",
+   "heard": "Need.",
+   "match": true,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:jet-grows:w:new",
+   "word": "new",
+   "heard": "New.",
+   "match": true,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:she",
+   "word": "she",
+   "heard": "I see.",
+   "match": false,
+   "confidence": -0.243
+  },
+  {
+   "id": "story:jet-grows:w:there",
+   "word": "there",
+   "heard": "There.",
+   "match": true,
+   "confidence": -0.348
+  },
+  {
+   "id": "story:jet-grows:w:an",
+   "word": "an",
+   "heard": "And then...",
+   "match": false,
+   "confidence": -0.641
+  },
+  {
+   "id": "story:jet-grows:w:old",
+   "word": "old",
+   "heard": "Old.",
+   "match": true,
+   "confidence": -0.729
+  },
+  {
+   "id": "story:jet-grows:w:pair",
+   "word": "pair",
+   "heard": "There.",
+   "match": false,
+   "confidence": -1.1
+  },
+  {
+   "id": "story:jet-grows:w:barn",
+   "word": "barn",
+   "heard": "Barn.",
+   "match": true,
+   "confidence": -0.657
+  },
+  {
+   "id": "story:jet-grows:w:tidy",
+   "word": "tidy",
+   "heard": "tighty",
+   "match": false,
+   "confidence": -0.666
+  },
+  {
+   "id": "story:jet-grows:w:means",
+   "word": "means",
+   "heard": "Man's",
+   "match": false,
+   "confidence": -0.979
+  },
+  {
+   "id": "story:jet-grows:w:every",
+   "word": "every",
+   "heard": "Every",
+   "match": true,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:jet-grows:w:thing",
+   "word": "thing",
+   "heard": "Thing.",
+   "match": true,
+   "confidence": -0.576
+  },
+  {
+   "id": "story:jet-grows:w:its",
+   "word": "its",
+   "heard": "It's.",
+   "match": true,
+   "confidence": -0.544
+  },
+  {
+   "id": "story:jet-grows:w:place",
+   "word": "place",
+   "heard": "Place.",
+   "match": true,
+   "confidence": -0.33
+  },
+  {
+   "id": "story:jet-grows:w:nothing",
+   "word": "nothing",
+   "heard": "Nothing.",
+   "match": true,
+   "confidence": -0.377
+  },
+  {
+   "id": "story:jet-grows:w:boxes",
+   "word": "boxes",
+   "heard": "Boxes.",
+   "match": true,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:jet-grows:w:tables",
+   "word": "tables",
+   "heard": "Tables.",
+   "match": true,
+   "confidence": -0.558
+  },
+  {
+   "id": "story:jet-grows:w:bikes",
+   "word": "bikes",
+   "heard": "Bikes.",
+   "match": true,
+   "confidence": -0.281
+  },
+  {
+   "id": "story:jet-grows:w:lot",
+   "word": "lot",
+   "heard": "A lot.",
+   "match": true,
+   "confidence": -0.34
+  },
+  {
+   "id": "story:jet-grows:w:spiders",
+   "word": "spiders",
+   "heard": "is spiders.",
+   "match": true,
+   "confidence": -0.873
+  },
+  {
+   "id": "story:jet-grows:w:found",
+   "word": "found",
+   "heard": "Found.",
+   "match": true,
+   "confidence": -0.348
+  },
+  {
+   "id": "story:jet-grows:w:boots",
+   "word": "boots",
+   "heard": "Boots.",
+   "match": true,
+   "confidence": -0.735
+  },
+  {
+   "id": "story:jet-grows:w:under",
+   "word": "under",
+   "heard": "Thunder.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:jet-grows:w:dark",
+   "word": "dark",
+   "heard": "Dark.",
+   "match": true,
+   "confidence": -0.384
+  },
+  {
+   "id": "story:jet-grows:w:else",
+   "word": "else",
+   "heard": "Else.",
+   "match": true,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:jet-grows:w:brown",
+   "word": "brown",
+   "heard": "Brown.",
+   "match": true,
+   "confidence": -0.327
+  },
+  {
+   "id": "story:jet-grows:w:seat",
+   "word": "seat",
+   "heard": "Azid.",
+   "match": false,
+   "confidence": -0.882
+  },
+  {
+   "id": "story:jet-grows:w:ropes",
+   "word": "ropes",
+   "heard": "Ropes.",
+   "match": true,
+   "confidence": -0.374
+  },
+  {
+   "id": "story:jet-grows:w:each",
+   "word": "each",
+   "heard": "needs.",
+   "match": false,
+   "confidence": -1.126
+  },
+  {
+   "id": "story:jet-grows:w:side",
+   "word": "side",
+   "heard": "side.",
+   "match": true,
+   "confidence": -0.506
+  },
+  {
+   "id": "story:jet-grows:w:saddle",
+   "word": "saddle",
+   "heard": "The saddle.",
+   "match": true,
+   "confidence": -0.822
+  },
+  {
+   "id": "story:jet-grows:w:door",
+   "word": "door",
+   "heard": "Door.",
+   "match": true,
+   "confidence": -0.672
+  },
+  {
+   "id": "story:jet-grows:w:put",
+   "word": "put",
+   "heard": "Point.",
+   "match": false,
+   "confidence": -1.121
+  },
+  {
+   "id": "story:jet-grows:w:animal's",
+   "word": "animal's",
+   "heard": "Animals.",
+   "match": true,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:jet-grows:w:ride",
+   "word": "ride",
+   "heard": "Right.",
+   "match": false,
+   "confidence": -0.524
+  },
+  {
+   "id": "story:jet-grows:w:dragon",
+   "word": "dragon",
+   "heard": "Dragon.",
+   "match": true,
+   "confidence": -0.631
+  },
+  {
+   "id": "story:jet-grows:w:whose",
+   "word": "whose",
+   "heard": "Who is...",
+   "match": false,
+   "confidence": -0.502
+  },
+  {
+   "id": "story:jet-grows:w:box",
+   "word": "box",
+   "heard": "Box.",
+   "match": true,
+   "confidence": -0.398
+  },
+  {
+   "id": "story:jet-grows:w:say",
+   "word": "say",
+   "heard": "A say.",
+   "match": true,
+   "confidence": -0.893
+  },
+  {
+   "id": "story:jet-grows:w:anything",
+   "word": "anything",
+   "heard": "Anything.",
+   "match": true,
+   "confidence": -0.455
+  },
+  {
+   "id": "story:jet-grows:w:time",
+   "word": "time",
+   "heard": "Time.",
+   "match": true,
+   "confidence": -0.446
+  },
+  {
+   "id": "story:jet-grows:w:my",
+   "word": "my",
+   "heard": "My.",
+   "match": true,
+   "confidence": -0.647
+  },
+  {
+   "id": "story:jet-grows:w:last",
+   "word": "last",
+   "heard": "The last.",
+   "match": true,
+   "confidence": -0.573
+  },
+  {
+   "id": "story:jet-grows:w:girl",
+   "word": "girl",
+   "heard": "Good girl.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:jet-grows:w:name",
+   "word": "name",
+   "heard": "Name.",
+   "match": true,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:jet-grows:w:bramble",
+   "word": "Bramble",
+   "heard": "The Bramble.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:jet-grows:w:other",
+   "word": "other",
+   "heard": "Another.",
+   "match": false,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:jet-grows:w:slept",
+   "word": "slept",
+   "heard": "is leapt.",
+   "match": false,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:jet-grows:w:like",
+   "word": "like",
+   "heard": "alike.",
+   "match": false,
+   "confidence": -0.691
+  },
+  {
+   "id": "story:jet-grows:w:bush",
+   "word": "bush",
+   "heard": "Bush.",
+   "match": true,
+   "confidence": -0.547
+  },
+  {
+   "id": "story:jet-grows:w:tree",
+   "word": "tree",
+   "heard": "Tree.",
+   "match": true,
+   "confidence": -0.449
+  },
+  {
+   "id": "story:jet-grows:w:low",
+   "word": "low",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:jet-grows:w:full",
+   "word": "full",
+   "heard": "Full.",
+   "match": true,
+   "confidence": -0.301
+  },
+  {
+   "id": "story:jet-grows:w:leaves",
+   "word": "leaves",
+   "heard": "It leaves.",
+   "match": true,
+   "confidence": -0.99
+  },
+  {
+   "id": "story:jet-grows:w:people",
+   "word": "people",
+   "heard": "People.",
+   "match": true,
+   "confidence": -0.635
+  },
+  {
+   "id": "story:jet-grows:w:him",
+   "word": "him",
+   "heard": "Him.",
+   "match": true,
+   "confidence": -0.631
+  },
+  {
+   "id": "story:jet-grows:w:day",
+   "word": "day",
+   "heard": "Day.",
+   "match": true,
+   "confidence": -0.387
+  },
+  {
+   "id": "story:jet-grows:w:saw",
+   "word": "saw",
+   "heard": "It's all.",
+   "match": false,
+   "confidence": -0.611
+  },
+  {
+   "id": "story:jet-grows:w:where",
+   "word": "where",
+   "heard": "Where?",
+   "match": true,
+   "confidence": -0.527
+  },
+  {
+   "id": "story:jet-grows:w:softly",
+   "word": "softly",
+   "heard": "Softly.",
+   "match": true,
+   "confidence": -0.327
+  },
+  {
+   "id": "story:jet-grows:w:night",
+   "word": "night",
+   "heard": "Night.",
+   "match": true,
+   "confidence": -0.414
+  },
+  {
+   "id": "story:jet-grows:w:dragons",
+   "word": "dragons",
+   "heard": "Dragons",
+   "match": true,
+   "confidence": -0.528
+  },
+  {
+   "id": "story:jet-grows:w:stars",
+   "word": "stars",
+   "heard": "It stars.",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:jet-grows:w:see",
+   "word": "see",
+   "heard": "A C.",
+   "match": false,
+   "confidence": -0.447
+  },
+  {
+   "id": "story:jet-grows:w:sometimes",
+   "word": "sometimes",
+   "heard": "Sometimes.",
+   "match": true,
+   "confidence": -0.55
+  },
+  {
+   "id": "story:jet-grows:w:small",
+   "word": "small",
+   "heard": "Small.",
+   "match": true,
+   "confidence": -0.622
+  },
+  {
+   "id": "story:jet-grows:w:get",
+   "word": "get",
+   "heard": "Get.",
+   "match": true,
+   "confidence": -0.76
+  },
+  {
+   "id": "story:jet-grows:w:smiled",
+   "word": "smiled",
+   "heard": "smiled",
+   "match": true,
+   "confidence": -0.566
+  },
+  {
+   "id": "story:jet-grows:w:told",
+   "word": "told",
+   "heard": "Told.",
+   "match": true,
+   "confidence": -0.276
+  },
+  {
+   "id": "story:jet-grows:w:grow",
+   "word": "grow",
+   "heard": "to grow.",
+   "match": true,
+   "confidence": -0.494
+  },
+  {
+   "id": "story:jet-grows:w:wants",
+   "word": "wants",
+   "heard": "Once.",
+   "match": false,
+   "confidence": -0.66
+  },
+  {
+   "id": "story:jet-grows:w:grows",
+   "word": "grows",
+   "heard": "Grows.",
+   "match": true,
+   "confidence": -0.414
+  },
+  {
+   "id": "story:jet-grows:w:somebody",
+   "word": "somebody",
+   "heard": "Somebody.",
+   "match": true,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:jet-grows:w:needs",
+   "word": "needs",
+   "heard": "needs.",
+   "match": true,
+   "confidence": -0.78
+  },
+  {
+   "id": "story:jet-grows:w:understand",
+   "word": "understand",
+   "heard": "Understand.",
+   "match": true,
+   "confidence": -0.36
+  },
+  {
+   "id": "story:jet-grows:w:forget",
+   "word": "forget",
+   "heard": "Forget.",
+   "match": true,
+   "confidence": -0.465
+  },
+  {
+   "id": "story:jet-grows:w:play",
+   "word": "play",
+   "heard": "Play.",
+   "match": true,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:jet-grows:w:clean",
+   "word": "clean",
+   "heard": "Clean.",
+   "match": true,
+   "confidence": -0.22
+  },
+  {
+   "id": "story:jet-grows:w:walk",
+   "word": "walk",
+   "heard": "Walk.",
+   "match": true,
+   "confidence": -0.782
+  },
+  {
+   "id": "story:jet-grows:w:sleeping",
+   "word": "sleeping",
+   "heard": "Sleeping.",
+   "match": true,
+   "confidence": -0.618
+  },
+  {
+   "id": "story:jet-grows:w:make",
+   "word": "make",
+   "heard": "Make.",
+   "match": true,
+   "confidence": -0.506
+  },
+  {
+   "id": "story:jet-grows:w:himself",
+   "word": "himself",
+   "heard": "himself.",
+   "match": true,
+   "confidence": -0.231
+  },
+  {
+   "id": "story:jet-grows:w:makes",
+   "word": "makes",
+   "heard": "makes",
+   "match": true,
+   "confidence": -0.418
+  },
+  {
+   "id": "story:jet-grows:w:who",
+   "word": "who",
+   "heard": "Hill.",
+   "match": false,
+   "confidence": -0.341
+  },
+  {
+   "id": "story:jet-grows:w:lots",
+   "word": "lots",
+   "heard": "a lot.",
+   "match": false,
+   "confidence": -0.818
+  },
+  {
+   "id": "story:jet-grows:w:food",
+   "word": "food",
+   "heard": "Food.",
+   "match": true,
+   "confidence": -0.448
+  },
+  {
+   "id": "story:jet-grows:w:wanting",
+   "word": "wanting",
+   "heard": "Wanting.",
+   "match": true,
+   "confidence": -0.901
+  },
+  {
+   "id": "story:jet-grows:w:much",
+   "word": "much",
+   "heard": "Much.",
+   "match": true,
+   "confidence": -0.468
+  },
+  {
+   "id": "story:jet-grows:w:three",
+   "word": "three",
+   "heard": "Three.",
+   "match": true,
+   "confidence": -0.531
+  },
+  {
+   "id": "story:jet-grows:w:days",
+   "word": "days",
+   "heard": "Days.",
+   "match": true,
+   "confidence": -0.36
+  },
+  {
+   "id": "story:jet-grows:w:later",
+   "word": "later",
+   "heard": "Later.",
+   "match": true,
+   "confidence": -0.357
+  },
+  {
+   "id": "story:jet-grows:w:rain",
+   "word": "rain",
+   "heard": "Rain.",
+   "match": true,
+   "confidence": -0.884
+  },
+  {
+   "id": "story:jet-grows:w:rained",
+   "word": "rained",
+   "heard": "Arrained.",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:jet-grows:w:afternoon",
+   "word": "afternoon",
+   "heard": "Afternoon.",
+   "match": true,
+   "confidence": -0.236
+  },
+  {
+   "id": "story:jet-grows:w:nobody",
+   "word": "nobody",
+   "heard": "Nobody.",
+   "match": true,
+   "confidence": -0.283
+  },
+  {
+   "id": "story:jet-grows:w:evening",
+   "word": "evening",
+   "heard": "evening.",
+   "match": true,
+   "confidence": -0.491
+  },
+  {
+   "id": "story:jet-grows:w:bed",
+   "word": "bed",
+   "heard": "Bed.",
+   "match": true,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:jet-grows:w:fire",
+   "word": "fire",
+   "heard": "Fire.",
+   "match": true,
+   "confidence": -0.424
+  },
+  {
+   "id": "story:jet-grows:w:empty",
+   "word": "empty",
+   "heard": "Empty.",
+   "match": true,
+   "confidence": -0.41
+  },
+  {
+   "id": "story:jet-grows:w:sunny",
+   "word": "Sunny",
+   "heard": "It's sunny.",
+   "match": true,
+   "confidence": -0.344
+  },
+  {
+   "id": "story:jet-grows:w:table",
+   "word": "table",
+   "heard": "Table.",
+   "match": true,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:jet-grows:w:kitchen",
+   "word": "kitchen",
+   "heard": "kitchen",
+   "match": true,
+   "confidence": -0.372
+  },
+  {
+   "id": "story:jet-grows:w:behind",
+   "word": "behind",
+   "heard": "behind.",
+   "match": true,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:jet-grows:w:window",
+   "word": "window",
+   "heard": "window",
+   "match": true,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:jet-grows:w:open",
+   "word": "open",
+   "heard": "Open.",
+   "match": true,
+   "confidence": -0.225
+  },
+  {
+   "id": "story:jet-grows:w:just",
+   "word": "just",
+   "heard": "Just.",
+   "match": true,
+   "confidence": -0.538
+  },
+  {
+   "id": "story:jet-grows:w:gold",
+   "word": "gold",
+   "heard": "Gold.",
+   "match": true,
+   "confidence": -0.37
+  },
+  {
+   "id": "story:jet-grows:w:scale",
+   "word": "scale",
+   "heard": "Scale.",
+   "match": true,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:jet-grows:w:gus",
+   "word": "Gus",
+   "heard": "Gus.",
+   "match": true,
+   "confidence": -0.396
+  },
+  {
+   "id": "story:jet-grows:w:farm",
+   "word": "farm",
+   "heard": "Farm.",
+   "match": true,
+   "confidence": -0.482
+  },
+  {
+   "id": "story:jet-grows:w:her",
+   "word": "her",
+   "heard": "Ever.",
+   "match": false,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:jet-grows:w:butterfly",
+   "word": "butterfly",
+   "heard": "Butterfly.",
+   "match": true,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:jet-grows:w:hills",
+   "word": "hills",
+   "heard": "Hills.",
+   "match": true,
+   "confidence": -0.232
+  },
+  {
+   "id": "story:jet-grows:w:called",
+   "word": "called",
+   "heard": "Cold.",
+   "match": false,
+   "confidence": -0.595
+  },
+  {
+   "id": "story:jet-grows:w:this",
+   "word": "this",
+   "heard": "This.",
+   "match": true,
+   "confidence": -0.544
+  },
+  {
+   "id": "story:jet-grows:w:comes",
+   "word": "comes",
+   "heard": "comes.",
+   "match": true,
+   "confidence": -0.657
+  },
+  {
+   "id": "story:jet-grows:w:tonight",
+   "word": "tonight",
+   "heard": "Tonight.",
+   "match": true,
+   "confidence": -0.326
+  },
+  {
+   "id": "story:jet-grows:w:jacket",
+   "word": "jacket",
+   "heard": "jacket.",
+   "match": true,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:jet-grows:w:coat",
+   "word": "coat",
+   "heard": "Code.",
+   "match": false,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:jet-grows:w:light",
+   "word": "light",
+   "heard": "The light.",
+   "match": true,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:jet-grows:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.263
+  },
+  {
+   "id": "story:jet-grows:w:must",
+   "word": "must",
+   "heard": "Must.",
+   "match": true,
+   "confidence": -0.528
+  },
+  {
+   "id": "story:jet-grows:w:careful",
+   "word": "careful",
+   "heard": "Be careful.",
+   "match": true,
+   "confidence": -0.172
+  },
+  {
+   "id": "story:jet-grows:w:as",
+   "word": "as",
+   "heard": "As.",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:jet-grows:w:gus's",
+   "word": "Gus's",
+   "heard": "gusses",
+   "match": false,
+   "confidence": -0.587
+  },
+  {
+   "id": "story:jet-grows:w:then",
+   "word": "then",
+   "heard": "Then...",
+   "match": true,
+   "confidence": -0.597
+  },
+  {
+   "id": "story:jet-grows:w:goats",
+   "word": "goats",
+   "heard": "Goats.",
+   "match": true,
+   "confidence": -0.564
+  },
+  {
+   "id": "story:jet-grows:w:goat",
+   "word": "goat",
+   "heard": "Egoat.",
+   "match": false,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:jet-grows:w:animal",
+   "word": "animal",
+   "heard": "Animal.",
+   "match": true,
+   "confidence": -0.507
+  },
+  {
+   "id": "story:jet-grows:w:horns",
+   "word": "horns",
+   "heard": "horns",
+   "match": true,
+   "confidence": -0.268
+  },
+  {
+   "id": "story:jet-grows:w:beard",
+   "word": "beard",
+   "heard": "Beard.",
+   "match": true,
+   "confidence": -0.585
+  },
+  {
+   "id": "story:jet-grows:w:climb",
+   "word": "climb",
+   "heard": "Climb.",
+   "match": true,
+   "confidence": -0.233
+  },
+  {
+   "id": "story:jet-grows:w:almost",
+   "word": "almost",
+   "heard": "Almost.",
+   "match": true,
+   "confidence": -0.271
+  },
+  {
+   "id": "story:jet-grows:w:their",
+   "word": "their",
+   "heard": "There.",
+   "match": true,
+   "confidence": -0.349
+  },
+  {
+   "id": "story:jet-grows:w:shed",
+   "word": "shed",
+   "heard": "You said.",
+   "match": false,
+   "confidence": -1.166
+  },
+  {
+   "id": "story:jet-grows:w:meh",
+   "word": "meh",
+   "heard": "I'm a massive.",
+   "match": false,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:jet-grows:w:sounded",
+   "word": "sounded",
+   "heard": "Sounded.",
+   "match": true,
+   "confidence": -0.663
+  },
+  {
+   "id": "story:jet-grows:w:cold",
+   "word": "cold",
+   "heard": "Cold.",
+   "match": true,
+   "confidence": -0.292
+  },
+  {
+   "id": "story:jet-grows:w:stopped",
+   "word": "stopped",
+   "heard": "is stopped.",
+   "match": true,
+   "confidence": -0.379
+  },
+  {
+   "id": "story:jet-grows:w:listen",
+   "word": "listen",
+   "heard": "Listen.",
+   "match": true,
+   "confidence": -0.548
+  },
+  {
+   "id": "story:jet-grows:w:sound",
+   "word": "sound",
+   "heard": "Sound.",
+   "match": true,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:jet-grows:w:another",
+   "word": "another",
+   "heard": "Another.",
+   "match": true,
+   "confidence": -0.539
+  },
+  {
+   "id": "story:jet-grows:w:voice",
+   "word": "voice",
+   "heard": "Voice.",
+   "match": true,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:jet-grows:w:singing",
+   "word": "singing",
+   "heard": "is singing.",
+   "match": true,
+   "confidence": -0.691
+  },
+  {
+   "id": "story:jet-grows:w:song",
+   "word": "song",
+   "heard": "A song.",
+   "match": true,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:jet-grows:w:birthday",
+   "word": "birthday",
+   "heard": "birthday",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:jet-grows:w:sings",
+   "word": "sings",
+   "heard": "It's things.",
+   "match": false,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:jet-grows:w:scared",
+   "word": "scared",
+   "heard": "Scared.",
+   "match": true,
+   "confidence": -0.434
+  },
+  {
+   "id": "story:jet-grows:w:know",
+   "word": "know",
+   "heard": "Now.",
+   "match": false,
+   "confidence": -0.533
+  },
+  {
+   "id": "story:jet-grows:w:scales",
+   "word": "scales",
+   "heard": "It scales.",
+   "match": true,
+   "confidence": -0.568
+  },
+  {
+   "id": "story:jet-grows:w:heard",
+   "word": "heard",
+   "heard": "Heard.",
+   "match": true,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:jet-grows:w:outside",
+   "word": "outside",
+   "heard": "Outside.",
+   "match": true,
+   "confidence": -0.384
+  },
+  {
+   "id": "story:jet-grows:w:afraid",
+   "word": "afraid",
+   "heard": "Afraid.",
+   "match": true,
+   "confidence": -0.212
+  },
+  {
+   "id": "story:jet-grows:w:would",
+   "word": "would",
+   "heard": "Wood.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:jet-grows:w:are",
+   "word": "are",
+   "heard": "Hello.",
+   "match": false,
+   "confidence": -0.458
+  },
+  {
+   "id": "story:jet-grows:w:wolves",
+   "word": "wolves",
+   "heard": "Wolves.",
+   "match": true,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:jet-grows:w:send",
+   "word": "send",
+   "heard": "It's end.",
+   "match": false,
+   "confidence": -0.546
+  },
+  {
+   "id": "story:jet-grows:w:again",
+   "word": "again",
+   "heard": "Again.",
+   "match": true,
+   "confidence": -0.54
+  },
+  {
+   "id": "story:jet-grows:w:rocks",
+   "word": "rocks",
+   "heard": "Rocks.",
+   "match": true,
+   "confidence": -0.605
+  },
+  {
+   "id": "story:jet-grows:w:great",
+   "word": "great",
+   "heard": "Great.",
+   "match": true,
+   "confidence": -0.544
+  },
+  {
+   "id": "story:jet-grows:w:middle",
+   "word": "middle",
+   "heard": "Middle.",
+   "match": true,
+   "confidence": -0.586
+  },
+  {
+   "id": "story:jet-grows:w:black",
+   "word": "black",
+   "heard": "Black.",
+   "match": true,
+   "confidence": -0.386
+  },
+  {
+   "id": "story:jet-grows:w:rock",
+   "word": "rock",
+   "heard": "Rock.",
+   "match": true,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:jet-grows:w:claws",
+   "word": "claws",
+   "heard": "Claws.",
+   "match": true,
+   "confidence": -0.527
+  },
+  {
+   "id": "story:jet-grows:w:waterfall",
+   "word": "waterfall",
+   "heard": "Waterfall.",
+   "match": true,
+   "confidence": -0.21
+  },
+  {
+   "id": "story:jet-grows:w:hear",
+   "word": "hear",
+   "heard": "Here.",
+   "match": true,
+   "confidence": -0.434
+  },
+  {
+   "id": "story:jet-grows:w:coming",
+   "word": "coming",
+   "heard": "Coming.",
+   "match": true,
+   "confidence": -0.394
+  },
+  {
+   "id": "story:jet-grows:w:jump",
+   "word": "jump",
+   "heard": "Jump.",
+   "match": true,
+   "confidence": -0.4
+  },
+  {
+   "id": "story:jet-grows:w:if",
+   "word": "if",
+   "heard": "Yes.",
+   "match": false,
+   "confidence": -0.484
+  },
+  {
+   "id": "story:jet-grows:w:us",
+   "word": "us",
+   "heard": "Ah, this is...",
+   "match": false,
+   "confidence": -0.781
+  },
+  {
+   "id": "story:jet-grows:w:made",
+   "word": "made",
+   "heard": "Made.",
+   "match": true,
+   "confidence": -0.351
+  },
+  {
+   "id": "story:jet-grows:w:branches",
+   "word": "branches",
+   "heard": "Branches",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:jet-grows:w:swing",
+   "word": "swing",
+   "heard": "Swing.",
+   "match": true,
+   "confidence": -0.322
+  },
+  {
+   "id": "story:jet-grows:w:third",
+   "word": "third",
+   "heard": "Third.",
+   "match": true,
+   "confidence": -0.434
+  },
+  {
+   "id": "story:jet-grows:w:two",
+   "word": "two",
+   "heard": "It's you.",
+   "match": false,
+   "confidence": -0.421
+  },
+  {
+   "id": "story:jet-grows:w:air",
+   "word": "air",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.39
+  },
+  {
+   "id": "story:jet-grows:w:hit",
+   "word": "hit",
+   "heard": "Hit.",
+   "match": true,
+   "confidence": -0.245
+  },
+  {
+   "id": "story:jet-grows:w:pushed",
+   "word": "pushed",
+   "heard": "Pushed.",
+   "match": true,
+   "confidence": -0.374
+  },
+  {
+   "id": "story:jet-grows:w:hurt",
+   "word": "hurt",
+   "heard": "It hurt.",
+   "match": true,
+   "confidence": -0.305
+  },
+  {
+   "id": "story:jet-grows:w:close",
+   "word": "close",
+   "heard": "Close.",
+   "match": true,
+   "confidence": -0.678
+  },
+  {
+   "id": "story:jet-grows:w:ears",
+   "word": "ears",
+   "heard": "Years.",
+   "match": false,
+   "confidence": -0.536
+  },
+  {
+   "id": "story:jet-grows:w:inside",
+   "word": "inside",
+   "heard": "Inside.",
+   "match": true,
+   "confidence": -0.437
+  },
+  {
+   "id": "story:jet-grows:w:needed",
+   "word": "needed",
+   "heard": "Needed.",
+   "match": true,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:jet-grows:w:closed",
+   "word": "closed",
+   "heard": "I closed.",
+   "match": true,
+   "confidence": -0.169
+  },
+  {
+   "id": "story:jet-grows:w:eyes",
+   "word": "eyes",
+   "heard": "Eyes.",
+   "match": true,
+   "confidence": -0.38
+  },
+  {
+   "id": "story:jet-grows:w:ice",
+   "word": "ice",
+   "heard": "Ice.",
+   "match": true,
+   "confidence": -0.756
+  },
+  {
+   "id": "story:jet-grows:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:jet-grows:w:falling",
+   "word": "falling",
+   "heard": "Falling.",
+   "match": true,
+   "confidence": -0.606
+  },
+  {
+   "id": "story:jet-grows:w:better",
+   "word": "better",
+   "heard": "Better.",
+   "match": true,
+   "confidence": -0.422
+  },
+  {
+   "id": "story:jet-grows:w:leaving",
+   "word": "leaving",
+   "heard": "believing.",
+   "match": false,
+   "confidence": -0.748
+  },
+  {
+   "id": "story:jet-grows:w:swim",
+   "word": "swim",
+   "heard": "Swim.",
+   "match": true,
+   "confidence": -0.402
+  },
+  {
+   "id": "story:jet-grows:w:stay",
+   "word": "stay",
+   "heard": "Stay.",
+   "match": true,
+   "confidence": -0.233
+  },
+  {
+   "id": "story:jet-grows:w:dry",
+   "word": "dry",
+   "heard": "Dry.",
+   "match": true,
+   "confidence": -0.287
+  },
+  {
+   "id": "story:jet-grows:w:remember",
+   "word": "remember",
+   "heard": "Remember.",
+   "match": true,
+   "confidence": -0.574
+  },
+  {
+   "id": "story:jet-grows:w:words",
+   "word": "words",
+   "heard": "Words.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:jet-grows:w:pip's",
+   "word": "Pip's",
+   "heard": "Pipsa",
+   "match": false,
+   "confidence": -1.088
+  },
+  {
+   "id": "story:jet-grows:w:together",
+   "word": "together",
+   "heard": "Together.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:jet-grows:w:tail",
+   "word": "tail",
+   "heard": "Tail.",
+   "match": true,
+   "confidence": -0.719
+  },
+  {
+   "id": "story:jet-grows:w:growing",
+   "word": "growing",
+   "heard": "The growing.",
+   "match": true,
+   "confidence": -0.642
+  },
+  {
+   "id": "story:jet-grows:w:bigger",
+   "word": "bigger",
+   "heard": "Bigger.",
+   "match": true,
+   "confidence": -0.262
+  },
+  {
+   "id": "story:jet-grows:w:longer",
+   "word": "longer",
+   "heard": "longer.",
+   "match": true,
+   "confidence": -0.305
+  },
+  {
+   "id": "story:jet-grows:w:opened",
+   "word": "opened",
+   "heard": "opened.",
+   "match": true,
+   "confidence": -0.802
+  },
+  {
+   "id": "story:jet-grows:w:any",
+   "word": "any",
+   "heard": "Anyways...",
+   "match": false,
+   "confidence": -0.986
+  },
+  {
+   "id": "story:jet-grows:w:more",
+   "word": "more",
+   "heard": "More.",
+   "match": true,
+   "confidence": -0.385
+  },
+  {
+   "id": "story:jet-grows:w:took",
+   "word": "took",
+   "heard": "It's okay.",
+   "match": false,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:jet-grows:w:always",
+   "word": "always",
+   "heard": "Always.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:jet-grows:w:well",
+   "word": "well",
+   "heard": "Well...",
+   "match": true,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:jet-grows:w:house",
+   "word": "house",
+   "heard": "The house.",
+   "match": true,
+   "confidence": -0.689
+  },
+  {
+   "id": "story:jet-grows:w:warm",
+   "word": "warm",
+   "heard": "warm",
+   "match": true,
+   "confidence": -0.38
+  },
+  {
+   "id": "story:jet-grows:w:next",
+   "word": "next",
+   "heard": "Next.",
+   "match": true,
+   "confidence": -0.461
+  },
+  {
+   "id": "story:jet-grows:w:sun",
+   "word": "sun",
+   "heard": "A son.",
+   "match": false,
+   "confidence": -0.709
+  },
+  {
+   "id": "story:jet-grows:w:wash",
+   "word": "wash",
+   "heard": "Wash.",
+   "match": true,
+   "confidence": -0.34
+  },
+  {
+   "id": "story:jet-grows:w:off",
+   "word": "off",
+   "heard": "Nice.",
+   "match": false,
+   "confidence": -0.86
+  },
+  {
+   "id": "story:jet-grows:w:bright",
+   "word": "bright",
+   "heard": "Bright.",
+   "match": true,
+   "confidence": -0.628
+  },
+  {
+   "id": "story:jet-grows:w:brush",
+   "word": "brush",
+   "heard": "Brush.",
+   "match": true,
+   "confidence": -0.956
+  },
+  {
+   "id": "story:jet-grows:w:has",
+   "word": "has",
+   "heard": "has.",
+   "match": true,
+   "confidence": -0.915
+  },
+  {
+   "id": "story:jet-grows:w:hard",
+   "word": "hard",
+   "heard": "Hard.",
+   "match": true,
+   "confidence": -0.502
+  },
+  {
+   "id": "story:jet-grows:w:hairs",
+   "word": "hairs",
+   "heard": "Hairs.",
+   "match": true,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:jet-grows:w:things",
+   "word": "things",
+   "heard": "Things.",
+   "match": true,
+   "confidence": -0.488
+  },
+  {
+   "id": "story:jet-grows:w:liked",
+   "word": "liked",
+   "heard": "I liked.",
+   "match": true,
+   "confidence": -0.546
+  },
+  {
+   "id": "story:jet-grows:w:cat",
+   "word": "cat",
+   "heard": "Cat.",
+   "match": true,
+   "confidence": -0.447
+  },
+  {
+   "id": "story:jet-grows:w:right",
+   "word": "right",
+   "heard": "Right.",
+   "match": true,
+   "confidence": -0.231
+  },
+  {
+   "id": "story:jet-grows:w:plants",
+   "word": "plants",
+   "heard": "Plants.",
+   "match": true,
+   "confidence": -0.595
+  },
+  {
+   "id": "story:jet-grows:w:plant",
+   "word": "plant",
+   "heard": "Plant.",
+   "match": true,
+   "confidence": -0.866
+  },
+  {
+   "id": "story:jet-grows:w:grass",
+   "word": "grass",
+   "heard": "Grass.",
+   "match": true,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:jet-grows:w:flowers",
+   "word": "flowers",
+   "heard": "Flowers.",
+   "match": true,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:jet-grows:w:before",
+   "word": "before",
+   "heard": "before.",
+   "match": true,
+   "confidence": -0.219
+  },
+  {
+   "id": "story:jet-grows:w:head",
+   "word": "head",
+   "heard": "Head.",
+   "match": true,
+   "confidence": -0.37
+  },
+  {
+   "id": "story:jet-grows:w:hop",
+   "word": "hop",
+   "heard": "and hop it.",
+   "match": true,
+   "confidence": -0.608
+  },
+  {
+   "id": "story:jet-grows:w:blue",
+   "word": "blue",
+   "heard": "Blue.",
+   "match": true,
+   "confidence": -0.487
+  },
+  {
+   "id": "story:jet-grows:w:red",
+   "word": "red",
+   "heard": "Red.",
+   "match": true,
+   "confidence": -0.389
+  },
+  {
+   "id": "story:jet-grows:w:rubi's",
+   "word": "Rubi's",
+   "heard": "Rubi's",
+   "match": true,
+   "confidence": -1.136
+  },
+  {
+   "id": "story:jet-grows:w:silver",
+   "word": "silver",
+   "heard": "Silver.",
+   "match": true,
+   "confidence": -0.582
+  },
+  {
+   "id": "story:jet-grows:w:flying",
+   "word": "flying",
+   "heard": "Flying.",
+   "match": true,
+   "confidence": -0.638
+  },
+  {
+   "id": "story:jet-grows:w:different",
+   "word": "different",
+   "heard": "Different.",
+   "match": true,
+   "confidence": -0.59
+  },
+  {
+   "id": "story:jet-grows:w:grew",
+   "word": "grew",
+   "heard": "The grill.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:jet-grows:w:lower",
+   "word": "lower",
+   "heard": "lower.",
+   "match": true,
+   "confidence": -0.63
+  },
+  {
+   "id": "story:jet-grows:w:still",
+   "word": "still",
+   "heard": "Still.",
+   "match": true,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:jet-grows:w:ready",
+   "word": "ready",
+   "heard": "Ready.",
+   "match": true,
+   "confidence": -0.402
+  },
+  {
+   "id": "story:jet-grows:w:should",
+   "word": "should",
+   "heard": "He said.",
+   "match": false,
+   "confidence": -0.349
+  }
+ ]
+}

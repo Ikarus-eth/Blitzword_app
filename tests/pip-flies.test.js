@@ -9,8 +9,8 @@ function fresh(xp=68490){const s=C.migrate(C.fresh());s.profile={name:'A',age:7,
  Object.assign(s.dragon,{xp,stage:2,evolutionSeen:2,growthOrigin:{stage:2,xp:45000}});return s;}
 
 test('content: five story-only parts of about 1,900 words, four questions each, stretch words within the limit',()=>{
- assert.deepEqual(Content.growths.map(g=>[g.campaign,g.holdXP,g.stage,g.after]),[['pip-grows',44000,2,undefined],['pip-flies',null,3,'ring-memory']]);
- assert.deepEqual(A.GROWTHS.map(g=>g.campaign),['pip-grows','pip-flies']);
+ assert.deepEqual(Content.growths.map(g=>[g.campaign,g.holdXP,g.stage,g.after]),[['pip-grows',44000,2,undefined],['pip-flies',null,3,'ring-memory'],['jet-grows',44000,2,undefined]]);
+ assert.deepEqual(A.GROWTHS.map(g=>g.campaign),['pip-grows','pip-flies','jet-grows']);
  assert.equal(F.missions.length,5);const words=F.missions.reduce((n,m)=>n+m.story.words,0);assert.ok(words>=1800&&words<=2100,words);
  for(const m of F.missions){assert.equal(m.storyOnly,true);assert.equal(m.story.questions.length,4);assert.deepEqual(m.families,[]);
   assert.equal(m.story.art.length,m.story.pages.length);
