@@ -1,13 +1,13 @@
 {
  "model": "whisper small.en",
  "checked": 208,
- "matched_in_group": 191,
- "matched_either": 194,
+ "matched_in_group": 193,
+ "matched_either": 196,
  "retake": [
   {
    "id": "story:dark-wizard:w:bee",
    "word": "bee",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": false,
    "match_alone": false
   },
@@ -36,20 +36,6 @@
    "id": "story:dark-wizard:w:skip",
    "word": "skip",
    "heard_in_group": "Iskip ticket train station city yesterday",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:shoe",
-   "word": "shoe",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:sell",
-   "word": "sell",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
    "match_in_group": false,
    "match_alone": false
   },
@@ -191,42 +177,42 @@
   {
    "id": "story:dark-wizard:w:wrote",
    "word": "wrote",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:ending",
    "word": "ending",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:spider",
    "word": "spider",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:ant",
    "word": "ant",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bee",
    "word": "bee",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:butterfly",
    "word": "butterfly",
-   "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
+   "heard_in_group": "Wrote, ending, spider, ant, bay, butterfly",
    "match_in_group": true,
    "match_alone": true
   },
@@ -485,42 +471,42 @@
   {
    "id": "story:dark-wizard:w:shoe",
    "word": "shoe",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
-   "match_in_group": false,
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:foot",
    "word": "foot",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:dog",
    "word": "dog",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:puppy",
    "word": "puppy",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:kitten",
    "word": "kitten",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:pet",
    "word": "pet",
-   "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
+   "heard_in_group": "Shoe, foot, dog, puppy, kitten, pet.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -737,42 +723,42 @@
   {
    "id": "story:dark-wizard:w:writing",
    "word": "writing",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:sell",
    "word": "sell",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
-   "match_in_group": false,
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:witch",
    "word": "witch",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:birthday",
    "word": "birthday",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:music",
    "word": "music",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:picnic",
    "word": "picnic",
-   "heard_in_group": "Writing, Excel, Witch, Birthday, Music, Picnic",
+   "heard_in_group": "Writing, sell, witch, birthday, music, picnic.",
    "match_in_group": true,
    "match_alone": false
   },

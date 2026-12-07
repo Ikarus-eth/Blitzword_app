@@ -218,9 +218,13 @@
    "sha256": "3d98b2c480d62764c24664032526158bb3d78c1a3438215d19d6cae1da70aa75"
   },
   "story:dark-wizard:w:false": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-false-f6487a58.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-false-8e67d966.mp3",
    "text": "false",
-   "sha256": "1c6f2337a7cd92879608d57bbf742b27b734e70061052ae193642c7dcee32501"
+   "sha256": "e5266c641fd81648b4a5ed6681fb7ec2546c7c4c4bc1895c9b9831bd0ad1109f",
+   "retake": {
+    "say": "false (from \"The word is false\")",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:false": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-false-3e7526a6.mp3",
@@ -248,9 +252,13 @@
    "sha256": "b07f60d870d4559356ba7a095ba426e456ac94e42ad1120b38c32d06e8b40627"
   },
   "story:dark-wizard:w:set": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-set-d94ef4e0.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-set-637ca66d.mp3",
    "text": "set",
-   "sha256": "baf2f1d8cc9b06870e9fcd54b132e4659ea17ea60006c610ce0d4fa21f2a32a1"
+   "sha256": "9abca76dc67780a3dceedd7e6a7cc46fdcc2638181250914de80bdc39d986fac",
+   "retake": {
+    "say": "set (from \"The word is set\")",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:set": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-set-48e0e48d.mp3",
@@ -1076,9 +1084,13 @@
    "sha256": "c678631ce5206fc33b5dcb4903e9fc10d4c7daf7b531f7ccacdd1099e279776f"
   },
   "story:dark-wizard:w:pip's": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-pip-s-b3143685.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-pip-s-0e8c804d.mp3",
    "text": "Pip's",
-   "sha256": "9b0c6e20168e498e8c4857312863a5aacbbd6286f55ade67b4c37e4af402a65d"
+   "sha256": "2d9cccf06c843455ac87493fa3ee3579761d0ee407fe78a8c69487e8fd6b928e",
+   "retake": {
+    "say": "Pip's (from \"The word is Pip's\")",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:q:ne-home-q1": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/q-ne-home-q1-1fa37287.mp3",
@@ -1231,9 +1243,13 @@
    "sha256": "3723d8cffcb5ec64d50fede8eac8b53415c3c4ddc97af3e5a07c84a48a8da28d"
   },
   "story:dark-wizard:w:six": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-six-bd6de882.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-six-4b591cdf.mp3",
    "text": "six",
-   "sha256": "eca1a2edb08d5832fefbaf1c06a5197aeb5f9d0a7086eada428e86817e4395e1"
+   "sha256": "707ab37770427b9e7125606dec12a8baeadc6e8af43d9950667b152d4de26fb9",
+   "retake": {
+    "say": "six (from \"The word is six\")",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:six": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-six-e474352c.mp3",
@@ -1396,9 +1412,13 @@
    "sha256": "15b057231d62e24d882df3241c0a7fe46f9f8b4f68a662bfd0965cc19cb31e91"
   },
   "story:dark-wizard:w:fox": {
-   "file": "assets/adventures/dark-wizard/voice-ch1314/w-fox-ceadb565.mp3",
+   "file": "assets/adventures/dark-wizard/voice-ch1314/w-fox-071005eb.mp3",
    "text": "fox",
-   "sha256": "5ddd44e98bb98fafec7ec2c94b0ffeba3aa412da4e311b249397ee5d73b72197"
+   "sha256": "7a441e17932fc6038c5b202459539165e9f00957cc9c50539213021682631f9b",
+   "retake": {
+    "say": "fox (from \"The word is fox\")",
+    "speed": 0.9
+   }
   },
   "story:dark-wizard:m:fox": {
    "file": "assets/adventures/dark-wizard/voice-ch1314/m-fox-5f4c09d7.mp3",

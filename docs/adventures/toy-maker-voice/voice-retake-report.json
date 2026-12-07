@@ -1,14 +1,9 @@
 {
  "model": "whisper medium.en",
- "retaken": 13,
- "fixed": 6,
+ "retaken": 11,
+ "fixed": 9,
  "listen_by_ear": [
-  "false",
-  "set",
-  "Pip's",
-  "six",
   "pulls",
-  "fox",
   "bought"
  ],
  "words": [
@@ -16,15 +11,10 @@
    "id": "story:dark-wizard:w:bee",
    "word": "bee",
    "fixed": true,
-   "kept": "bee.",
+   "kept": "current clip",
    "tries": [
     {
      "say": "current clip",
-     "heard": "Buh-bye."
-    },
-    {
-     "say": "bee.",
-     "speed": 0.9,
      "heard": "B"
     }
    ]
@@ -32,8 +22,8 @@
   {
    "id": "story:dark-wizard:w:false",
    "word": "false",
-   "fixed": false,
-   "kept": null,
+   "fixed": true,
+   "kept": "false (from \"The word is false\")",
    "tries": [
     {
      "say": "current clip",
@@ -42,7 +32,7 @@
     {
      "say": "false.",
      "speed": 0.9,
-     "heard": "Vols."
+     "heard": "Vols"
     },
     {
      "say": "false!",
@@ -68,14 +58,19 @@
      "say": "False!",
      "speed": 0.8,
      "heard": "Evolve"
+    },
+    {
+     "say": "false (from \"The word is false\")",
+     "speed": 0.9,
+     "heard": "False."
     }
    ]
   },
   {
    "id": "story:dark-wizard:w:set",
    "word": "set",
-   "fixed": false,
-   "kept": null,
+   "fixed": true,
+   "kept": "set (from \"The word is set\")",
    "tries": [
     {
      "say": "current clip",
@@ -89,7 +84,7 @@
     {
      "say": "set!",
      "speed": 0.9,
-     "heard": "Is that?"
+     "heard": "Is that..."
     },
     {
      "say": "Set.",
@@ -99,7 +94,7 @@
     {
      "say": "set.",
      "speed": 0.8,
-     "heard": "Is that"
+     "heard": "Is that?"
     },
     {
      "say": "set!",
@@ -110,6 +105,11 @@
      "say": "Set!",
      "speed": 0.8,
      "heard": "Is that..."
+    },
+    {
+     "say": "set (from \"The word is set\")",
+     "speed": 0.9,
+     "heard": "Set"
     }
    ]
   },
@@ -138,49 +138,10 @@
    ]
   },
   {
-   "id": "story:dark-wizard:w:shoe",
-   "word": "shoe",
-   "fixed": true,
-   "kept": "shoe.",
-   "tries": [
-    {
-     "say": "current clip",
-     "heard": "issue"
-    },
-    {
-     "say": "shoe.",
-     "speed": 0.9,
-     "heard": "Shoe."
-    }
-   ]
-  },
-  {
-   "id": "story:dark-wizard:w:sell",
-   "word": "sell",
-   "fixed": true,
-   "kept": "sell!",
-   "tries": [
-    {
-     "say": "current clip",
-     "heard": "Isel"
-    },
-    {
-     "say": "sell.",
-     "speed": 0.9,
-     "heard": "Isel"
-    },
-    {
-     "say": "sell!",
-     "speed": 0.9,
-     "heard": "Sell."
-    }
-   ]
-  },
-  {
    "id": "story:dark-wizard:w:pip's",
    "word": "Pip's",
-   "fixed": false,
-   "kept": null,
+   "fixed": true,
+   "kept": "Pip's (from \"The word is Pip's\")",
    "tries": [
     {
      "say": "current clip",
@@ -215,14 +176,19 @@
      "say": "Pip's!",
      "speed": 0.8,
      "heard": "Pepsi."
+    },
+    {
+     "say": "Pip's (from \"The word is Pip's\")",
+     "speed": 0.9,
+     "heard": "Pips."
     }
    ]
   },
   {
    "id": "story:dark-wizard:w:six",
    "word": "six",
-   "fixed": false,
-   "kept": null,
+   "fixed": true,
+   "kept": "six (from \"The word is six\")",
    "tries": [
     {
      "say": "current clip",
@@ -231,7 +197,7 @@
     {
      "say": "six.",
      "speed": 0.9,
-     "heard": "is Exa."
+     "heard": "is X."
     },
     {
      "say": "six!",
@@ -246,7 +212,7 @@
     {
      "say": "six.",
      "speed": 0.8,
-     "heard": "Sx"
+     "heard": "S.E.X.A."
     },
     {
      "say": "six!",
@@ -257,6 +223,11 @@
      "say": "Six!",
      "speed": 0.8,
      "heard": "is Exa."
+    },
+    {
+     "say": "six (from \"The word is six\")",
+     "speed": 0.9,
+     "heard": "6."
     }
    ]
   },
@@ -299,14 +270,44 @@
      "say": "Pulls!",
      "speed": 0.8,
      "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"The word is pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"The word is pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"Now, pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"Now, pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"And then, pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"And then, pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
     }
    ]
   },
   {
    "id": "story:dark-wizard:w:fox",
    "word": "fox",
-   "fixed": false,
-   "kept": null,
+   "fixed": true,
+   "kept": "fox (from \"The word is fox\")",
    "tries": [
     {
      "say": "current clip",
@@ -341,6 +342,11 @@
      "say": "Fox!",
      "speed": 0.8,
      "heard": "Vox"
+    },
+    {
+     "say": "fox (from \"The word is fox\")",
+     "speed": 0.9,
+     "heard": "Fox."
     }
    ]
   },
@@ -348,30 +354,10 @@
    "id": "story:dark-wizard:w:fights",
    "word": "fights",
    "fixed": true,
-   "kept": "fights.",
+   "kept": "current clip",
    "tries": [
     {
      "say": "current clip",
-     "heard": "VITES"
-    },
-    {
-     "say": "fights.",
-     "speed": 0.9,
-     "heard": "VITES"
-    },
-    {
-     "say": "fights!",
-     "speed": 0.9,
-     "heard": "VITES"
-    },
-    {
-     "say": "Fights.",
-     "speed": 0.9,
-     "heard": "VITES"
-    },
-    {
-     "say": "fights.",
-     "speed": 0.8,
      "heard": "Fights."
     }
    ]
@@ -413,6 +399,36 @@
     },
     {
      "say": "Bought!",
+     "speed": 0.8,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"The word is bought\")",
+     "speed": 0.9,
+     "heard": "Spot."
+    },
+    {
+     "say": "bought (from \"The word is bought\")",
+     "speed": 0.8,
+     "heard": "Spot."
+    },
+    {
+     "say": "bought (from \"Now, bought\")",
+     "speed": 0.9,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"Now, bought\")",
+     "speed": 0.8,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"And then, bought\")",
+     "speed": 0.9,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"And then, bought\")",
      "speed": 0.8,
      "heard": "Bot."
     }
