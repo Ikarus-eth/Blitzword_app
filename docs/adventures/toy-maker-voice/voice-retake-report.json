@@ -1,0 +1,438 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 11,
+ "fixed": 9,
+ "listen_by_ear": [
+  "pulls",
+  "bought"
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:bee",
+   "word": "bee",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "B"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:false",
+   "word": "false",
+   "fixed": true,
+   "kept": "false (from \"The word is false\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vols"
+    },
+    {
+     "say": "false.",
+     "speed": 0.9,
+     "heard": "Vols"
+    },
+    {
+     "say": "false!",
+     "speed": 0.9,
+     "heard": "Vols"
+    },
+    {
+     "say": "False.",
+     "speed": 0.9,
+     "heard": "vowels"
+    },
+    {
+     "say": "false.",
+     "speed": 0.8,
+     "heard": "Evals"
+    },
+    {
+     "say": "false!",
+     "speed": 0.8,
+     "heard": "Evolve"
+    },
+    {
+     "say": "False!",
+     "speed": 0.8,
+     "heard": "Evolve"
+    },
+    {
+     "say": "false (from \"The word is false\")",
+     "speed": 0.9,
+     "heard": "False."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:set",
+   "word": "set",
+   "fixed": true,
+   "kept": "set (from \"The word is set\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Is that"
+    },
+    {
+     "say": "set.",
+     "speed": 0.9,
+     "heard": "Is that..."
+    },
+    {
+     "say": "set!",
+     "speed": 0.9,
+     "heard": "Is that..."
+    },
+    {
+     "say": "Set.",
+     "speed": 0.9,
+     "heard": "Is that..."
+    },
+    {
+     "say": "set.",
+     "speed": 0.8,
+     "heard": "Is that?"
+    },
+    {
+     "say": "set!",
+     "speed": 0.8,
+     "heard": "Is that..."
+    },
+    {
+     "say": "Set!",
+     "speed": 0.8,
+     "heard": "Is that..."
+    },
+    {
+     "say": "set (from \"The word is set\")",
+     "speed": 0.9,
+     "heard": "Set"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:trip",
+   "word": "trip",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Trip."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:skip",
+   "word": "skip",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "skip"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:pip's",
+   "word": "Pip's",
+   "fixed": true,
+   "kept": "Pip's (from \"The word is Pip's\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Hipster."
+    },
+    {
+     "say": "Pip's.",
+     "speed": 0.9,
+     "heard": "Hipster."
+    },
+    {
+     "say": "Pip's!",
+     "speed": 0.9,
+     "heard": "Hipster."
+    },
+    {
+     "say": "Pip's.",
+     "speed": 0.9,
+     "heard": "Hipster."
+    },
+    {
+     "say": "Pip's.",
+     "speed": 0.8,
+     "heard": "Pepsi."
+    },
+    {
+     "say": "Pip's!",
+     "speed": 0.8,
+     "heard": "Pepsi."
+    },
+    {
+     "say": "Pip's!",
+     "speed": 0.8,
+     "heard": "Pepsi."
+    },
+    {
+     "say": "Pip's (from \"The word is Pip's\")",
+     "speed": 0.9,
+     "heard": "Pips."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:six",
+   "word": "six",
+   "fixed": true,
+   "kept": "six (from \"The word is six\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is Exa."
+    },
+    {
+     "say": "six.",
+     "speed": 0.9,
+     "heard": "is X."
+    },
+    {
+     "say": "six!",
+     "speed": 0.9,
+     "heard": "is Exa."
+    },
+    {
+     "say": "Six.",
+     "speed": 0.9,
+     "heard": "is Exa."
+    },
+    {
+     "say": "six.",
+     "speed": 0.8,
+     "heard": "S.E.X.A."
+    },
+    {
+     "say": "six!",
+     "speed": 0.8,
+     "heard": "is Exa."
+    },
+    {
+     "say": "Six!",
+     "speed": 0.8,
+     "heard": "is Exa."
+    },
+    {
+     "say": "six (from \"The word is six\")",
+     "speed": 0.9,
+     "heard": "6."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:pulls",
+   "word": "pulls",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls.",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls!",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "Pulls.",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls.",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls!",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "Pulls!",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"The word is pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"The word is pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"Now, pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"Now, pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"And then, pulls\")",
+     "speed": 0.9,
+     "heard": "Pause."
+    },
+    {
+     "say": "pulls (from \"And then, pulls\")",
+     "speed": 0.8,
+     "heard": "Pause."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:fox",
+   "word": "fox",
+   "fixed": true,
+   "kept": "fox (from \"The word is fox\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vox"
+    },
+    {
+     "say": "fox.",
+     "speed": 0.9,
+     "heard": "Vox"
+    },
+    {
+     "say": "fox!",
+     "speed": 0.9,
+     "heard": "Vox"
+    },
+    {
+     "say": "Fox.",
+     "speed": 0.9,
+     "heard": "Vox"
+    },
+    {
+     "say": "fox.",
+     "speed": 0.8,
+     "heard": "vox"
+    },
+    {
+     "say": "fox!",
+     "speed": 0.8,
+     "heard": "Vox"
+    },
+    {
+     "say": "Fox!",
+     "speed": 0.8,
+     "heard": "Vox"
+    },
+    {
+     "say": "fox (from \"The word is fox\")",
+     "speed": 0.9,
+     "heard": "Fox."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:fights",
+   "word": "fights",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Fights."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:bought",
+   "word": "bought",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "But..."
+    },
+    {
+     "say": "bought.",
+     "speed": 0.9,
+     "heard": "But..."
+    },
+    {
+     "say": "bought!",
+     "speed": 0.9,
+     "heard": "But..."
+    },
+    {
+     "say": "Bought.",
+     "speed": 0.9,
+     "heard": "But..."
+    },
+    {
+     "say": "bought.",
+     "speed": 0.8,
+     "heard": "But..."
+    },
+    {
+     "say": "bought!",
+     "speed": 0.8,
+     "heard": "Bot."
+    },
+    {
+     "say": "Bought!",
+     "speed": 0.8,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"The word is bought\")",
+     "speed": 0.9,
+     "heard": "Spot."
+    },
+    {
+     "say": "bought (from \"The word is bought\")",
+     "speed": 0.8,
+     "heard": "Spot."
+    },
+    {
+     "say": "bought (from \"Now, bought\")",
+     "speed": 0.9,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"Now, bought\")",
+     "speed": 0.8,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"And then, bought\")",
+     "speed": 0.9,
+     "heard": "Bot."
+    },
+    {
+     "say": "bought (from \"And then, bought\")",
+     "speed": 0.8,
+     "heard": "Bot."
+    }
+   ]
+  }
+ ]
+}
