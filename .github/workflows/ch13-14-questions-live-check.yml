@@ -1,0 +1,29 @@
+name: Verify live chapters 13-14 questions
+on:
+  push:
+    branches: [claude/ch13-14-questions-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 62f649b064827295cfb90c64d38822909653df21
+      - name: Compare live files with merge 62f649b
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/index.html?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe index.html; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice-ch1314/manifest.js assets/adventures/dark-wizard/voice-ch1314/q-ne-book-m1-bb6cbaac.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-m2-a9fda9f4.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-m3-937dbb12.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-q1-0daad27b.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-q2-36176703.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-q3-132f5dd0.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-book-q4-8fe15fad.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-count-m1-26513bee.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-count-m2-8aead774.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-count-m3-0326b9db.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-count-q1-d6454e74.mp3 assets/adventures/dark-wizard/voice-ch1314/q-ne-count-q2-9f31cce1.mp3 ; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="ch13-14-questions-20261207-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
