@@ -3204,7 +3204,18 @@
   const growths=[{...growth,verb:'grow',back:'Ride on Pip: back to '},
     // Chapter 10 shows Pip flying, so it opens only after this story (needsStage 3).
     {holdXP:null,stage:3,campaign:'pip-flies',verb:'fly',back:'Fly with Pip: back to ',after:'ring-memory',tabAfter:'ring-memory',
-      reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'}];
+      reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'},
+    // Jet Grows Up (7 December 2026): Jet's own gate. At 44,000 Jet XP quests pause until his story is read; its last
+    // right answer takes Jet to 45,000 XP and Artus can ride on him. Big Jet needed no story: chapter 13 tells it.
+    {holdXP:44000,stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'toy-maker',
+      reason:'Jet is glowing!',name:'Jet'}];
+  // Jet (decided 5 December 2026, built 7 December 2026): the companion from now on. His XP is every XP Artus earns
+  // from `since` (device-local date of rewards.xpDays). `gated` forms need their own story (Flying Jet: not written yet).
+  const jet={since:'2026-12-05',stages:[
+    {name:'Little Jet',xp:0,src:'assets/evolution/jet-stage-0.webp'},
+    {name:'Big Jet',xp:15000,src:'assets/evolution/jet-stage-1.webp'},
+    {name:'Ride on Jet',xp:45000,src:'assets/evolution/jet-stage-2.webp',gated:true},
+    {name:'Flying Jet',xp:70000,src:'assets/evolution/jet-stage-2.webp',gated:true}]};
   // Flying Pip in fights (30 November 2026). From stage 3 the rider hovers in every fight. A quest fight against
   // one of these flying creatures is a sky battle: a sky picture instead of the place, and both sides hover.
   // rider: the parent's ChatGPT painting, cut out with rembg (900 × 461); staff tip and Pip's mouth measured on it.
@@ -3230,5 +3241,5 @@
   const evolution={intro:"Look! Your dragon is glowing. Let's see what happens.",
     frames:[0,1,3,4].map(art=>'assets/evolution/pip-stage-'+art+'.webp'),
     lines:[null,['I am big.','I can help.'],['Hop on my back.','We can go far.'],['My wings are big.','I can help you.']]};
-  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, flight, artFacing, chapterWordGoal:30};
+  return {teachingVisuals:TeachingVisuals, teachingSource, coreWords, words, legacyWords, assessmentPools, demoWords, enemies, creatures, newEnemies, newEnemyVariants, enemyVariants, enemyAt, enemiesForHealth, enemyMembers, areas, chapters, chapterStories, storyPictures, chapterBackgrounds, campaignBackgrounds, dragonStages, evolution, growth, growths, jet, flight, artFacing, chapterWordGoal:30};
 });

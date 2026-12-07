@@ -48,14 +48,29 @@
   const GROWTHS=(Content.growths||(Content.growth?[Content.growth]:[])).filter(g=>Data.campaigns.some(c=>c.id===g.campaign));
   const GROWTH=GROWTHS[0]||{holdXP:Infinity,stage:Infinity,campaign:null};
   function growthOf(id){const campaign=Data.byId[id]?.campaign||id;return GROWTHS.find(g=>g.campaign===campaign)||null;}
-  function gateAt(stage){return GROWTHS.find(g=>g.stage===stage)||null;}
-  // The gate Pip is waiting at now: the first whose form he has not reached and whose story is unread.
-  function gate(s){const stage=s.dragon?.stage||0;return GROWTHS.find(g=>stage<g.stage&&!campaignComplete(s,g.campaign))||null;}
+  // Jet grows by XP (decided 5 December 2026, built 7 December 2026). Jet's XP is every XP Artus earns from
+  // 5 December 2026: the daily XP record (rewards.xpDays, device-local dates), so nothing earned before this build
+  // is lost and nothing new is saved for it, except `rewards.jetBonus`, the top-up his growth story gives. A Jet form with a
+  // story gate (dragon: 'jet') needs that story read: until then his XP stops one short of the form.
+  const JET=Content.jet||null;
+  const JET_GATES=GROWTHS.filter(g=>g.dragon==='jet');
+  function jetRawXP(s){if(!JET)return 0;let xp=0;for(const [day,d] of Object.entries(s.rewards?.xpDays||{}))if(day>=JET.since)xp+=Math.max(0,d?.total||0);return xp+Math.max(0,Number(s.rewards?.jetBonus)||0);}
+  function jetXP(s){let xp=jetRawXP(s);if(!JET)return 0;for(const g of JET_GATES)if(!campaignComplete(s,g.campaign))xp=Math.min(xp,JET.stages[g.stage].xp-1);
+    // A Jet form whose story is not loaded yet is also out of reach.
+    for(let i=1;i<JET.stages.length;i++)if(JET.stages[i].gated&&!JET_GATES.some(g=>g.stage===i))xp=Math.min(xp,JET.stages[i].xp-1);
+    return xp;}
+  function jetStage(s){if(!JET)return 0;const xp=jetXP(s);let stage=0;JET.stages.forEach((st,i)=>{if(xp>=st.xp)stage=i;});return stage;}
+  function dragonOf(s,g){return g?.dragon==='jet'?{xp:jetXP(s),stage:jetStage(s)}:{xp:s.dragon?.xp||0,stage:s.dragon?.stage||0};}
+  function gateAt(stage){return GROWTHS.find(g=>g.stage===stage&&g.dragon!=='jet')||null;}
+  // The gate Pip (or Jet) is waiting at now: the first whose form he has not reached and whose story is unread.
+  function gate(s){return GROWTHS.find(g=>dragonOf(s,g).stage<g.stage&&!campaignComplete(s,g.campaign))||null;}
+  // Pip's own gate only: XP holds and Pip's growth panel never wait for a Jet story.
+  function pipGate(s){const stage=s.dragon?.stage||0;return GROWTHS.find(g=>g.dragon!=='jet'&&stage<g.stage&&!campaignComplete(s,g.campaign))||null;}
   function isGrowth(id){return !!growthOf(id)&&!!Data.byId[id];}
   function growthCampaign(s){const c=of(s).current;return growthOf(c?.missionId)?.campaign||gate(s)?.campaign||GROWTH.campaign;}
   function growthRead(s,campaign=growthCampaign(s)){return !!campaign&&campaignComplete(s,campaign);}
   function growthHeld(s){return !!gate(s);}
-  function gateReached(s,g){return g.holdXP!=null?(s.dragon?.xp||0)>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
+  function gateReached(s,g){return g.holdXP!=null?dragonOf(s,g).xp>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
   function growthDue(s){const g=gate(s);return !!g&&gateReached(s,g);}
   function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||(g.holdXP==null?gate(s)===g:true)&&gateReached(s,g));}
   // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.
@@ -480,5 +495,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,pipGate,jetXP,jetRawXP,jetStage,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });

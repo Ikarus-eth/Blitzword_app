@@ -20,7 +20,7 @@ let selectedMapArea=null;
 let storyControls=null;
 let parentReport=null,parentWordReturn=null;
 const adventures=window.BlitzAdventureUI.create({Core,Content,state:()=>state,save,show,home,enter,cancelWork,
-  paintEnemy,paintPip,paintHero,heroIndex,dragonText:text=>dragonText(text),speak,growth:()=>openGrowth(),evolve:()=>maybeEvolution(),
+  paintEnemy,paintPip,paintJet,jetProgress:()=>Core.jetProgress(state),paintHero,heroIndex,dragonText:text=>dragonText(text),speak,growth:()=>openGrowth(),evolve:()=>maybeEvolution(),
   parents:()=>openParentGate(),speed:()=>openSpeed(),legacy:legacyAdventure,launch:launchMission,wimmelbild:openWimmelbild,turtleRace:()=>{if(!blocked&&suspendAdventureUI())location.assign('assets/turtle-race/');},stories:()=>{if(!blocked&&state.settings.storiesEnabled===true&&suspendAdventureUI())location.assign('assets/story-pilot/');},
   suspend:suspendAdventureUI,active:()=>!paused&&!blocked&&playing});
 function suspendAdventureUI(){
@@ -126,6 +126,13 @@ function paintEnemy(element,enemyId,health=3,remaining=health){
 function healthSymbols(element,health){
   element.textContent=health<=8?'♥'.repeat(health):'♥ × '+health;
   element.setAttribute('aria-label',health+' hearts');
+}
+// Jet's pictures (7 December 2026): one painting per form, drawn whole like Flying Pip.
+function paintJet(element,stage=Core.jetProgress(state)?.stage??0){
+  const design=Content.jet?.stages[stage];if(!design)return;element.style.backgroundImage='none';element.dataset.jet=String(stage);
+  element.hidden=false;element.innerHTML=`<img class="pipStageArt jetStageArt" src="${design.src}" alt="" aria-hidden="true" draggable="false" decoding="async" style="display:block;width:100%;height:100%;object-fit:contain">`;
+  // A form whose picture is not made yet (Ride on Jet until the art queue is done) is simply not shown.
+  element.querySelector('img').onerror=()=>{element.hidden=true;};
 }
 function paintPip(element,stage=Math.min(state.dragon.stage,state.dragon.evolutionSeen??state.dragon.stage)){
   const design=Content.dragonStages[stage];element.style.setProperty('--pip-scale',design.scale);element.dataset.growth=String(stage);
@@ -1245,7 +1252,18 @@ function openSpeed(){
   $('#speedNote').hidden=!calibrated;panel.hidden=false;$('#mapSpeed').setAttribute('aria-expanded',String(fromMap));
   box.querySelector('[aria-pressed="true"]:not(:disabled)')?.focus?.();
 }
+function renderJetGrowth(){
+  const box=$('#jetGrowth'),j=Core.jetProgress(state);if(!box)return;box.hidden=!j;if(!j)return;
+  paintJet($('#jetNow'),j.stage);$('#jetNext').hidden=!j.next;if(j.next)paintJet($('#jetNext'),j.stage+1);
+  $('#jetGrowthTitle').textContent=j.growthStory?'Jet is glowing!':j.current.name;
+  const n=v=>Math.floor(v||0).toLocaleString('en-GB'),max=j.next?.xp||Math.max(1,Math.floor(j.xp));$('#jetGrowthXP').textContent=n(j.xp)+' / '+n(max)+' XP';
+  const track=$('#jetGrowthTrack');track.querySelector('span').style.width=(j.fraction*100)+'%';track.setAttribute('aria-valuemin',String(j.start));track.setAttribute('aria-valuemax',String(max));track.setAttribute('aria-valuenow',String(Math.floor(j.xp)));
+  $('#jetGrowthNote').textContent=j.growthStory?'Jet has '+n(j.storyAt)+' XP and is glowing. Read Jet’s story in the camp to help him grow.'
+    :!j.next?'Jet is fully grown.':j.later?'Jet will grow again in a later story.'
+    :n(j.remaining)+' XP to '+j.next.name+(j.storyAt?'. At '+n(j.storyAt)+' XP, Jet’s story opens.':'.');
+}
 function openGrowth(){
+  renderJetGrowth();
   const g=Core.dragonProgress(state);paintPip($('#growthPip'));paintPip($('#growthNextPip'),Math.min(g.stage+1,3));
   $('#growthTitle').textContent=dragonText(g.growthStory?'Pip is glowing!':g.next?'Pip is growing':'Pip can fly');
   $('#growthNextName').textContent=dragonText(g.next?.name||g.current.name);

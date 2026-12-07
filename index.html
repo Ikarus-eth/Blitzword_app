@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="blitzword-soundscape" content="continuous-battle-20260924-r1" />
 <meta name="blitzword-scenery" content="35-chapters-20260923-r1" />
-<meta name="blitzword-build" content="ch13-14-questions-20261207-r1" />
+<meta name="blitzword-build" content="jet-xp-20261207-r1" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="styles.css?v=reading-clock-20261104-r1" />
 <link rel="stylesheet" href="enemy-art.css?v=enemy-groups-20260925-r2" />
 <link rel="stylesheet" href="assets/ui/feedback.css?v=visual-pronunciation-20261012-r1" />
-<link rel="stylesheet" href="adventures.css?v=story-fights-20261204-r1" />
+<link rel="stylesheet" href="adventures.css?v=jet-xp-20261207-r1" />
 <link rel="stylesheet" href="assets/battle-motion/runtime.css?v=enemy-motion-20260930-r1" />
 <link rel="stylesheet" href="assets/wimmelbild/quest.css?v=visual-pronunciation-20261012-r1" />
 </head>
@@ -195,7 +195,7 @@
 </section>
 <div id="defeatScene" class="defeatScene" role="status" aria-label="The enemy chuckles and escapes. Your earned XP is safe." hidden><span id="defeatEnemy" class="sceneSprite"></span><span class="enemyChuckle" aria-hidden="true">Hee hee!</span><span class="escapeCaption" aria-hidden="true">Escaped!</span></div>
 <div id="speedPanel" class="modalLayer" role="dialog" aria-modal="true" aria-labelledby="speedTitle" hidden><div class="speedCard parchment"><h2 id="speedTitle">Speed</h2><div id="speedChoices" class="speedChoices"></div><p id="speedNote" hidden></p><button id="speedClose" class="dialogClose" aria-label="Close speed choices">×</button></div></div>
-<div id="growthPanel" class="modalLayer" role="dialog" aria-modal="true" aria-labelledby="growthTitle" hidden><div class="growthCard parchment"><button id="growthClose" class="dialogClose" aria-label="Close Pip’s growth">×</button><h2 id="growthTitle">Pip is growing</h2><div class="growthCompare"><span id="growthPip" class="growthSprite"></span><span id="growthNextPip" class="growthSprite"></span></div><p id="growthNextName"></p><p id="growthStepNote"></p><div id="growthMeters"></div><button id="evolutionReplay" class="secondaryButton" hidden>Watch again</button><button id="renameDragon" class="secondaryButton" hidden>Choose a name</button><p id="growthChapterGate" hidden>Find the last path too.</p></div></div>
+<div id="growthPanel" class="modalLayer" role="dialog" aria-modal="true" aria-labelledby="growthTitle" hidden><div class="growthCard parchment"><button id="growthClose" class="dialogClose" aria-label="Close Pip’s growth">×</button><section id="jetGrowth" class="jetGrowth" aria-labelledby="jetGrowthTitle" hidden><h2 id="jetGrowthTitle">Jet</h2><div class="growthCompare"><span id="jetNow" class="growthSprite"></span><span id="jetNext" class="growthSprite"></span></div><p id="jetGrowthNote"></p><div class="growthMeter"><span>Jet’s XP</span><strong id="jetGrowthXP"></strong><div id="jetGrowthTrack" class="growthTrack" role="progressbar" aria-label="Jet’s XP"><span></span></div></div></section><h2 id="growthTitle">Pip is growing</h2><div class="growthCompare"><span id="growthPip" class="growthSprite"></span><span id="growthNextPip" class="growthSprite"></span></div><p id="growthNextName"></p><p id="growthStepNote"></p><div id="growthMeters"></div><button id="evolutionReplay" class="secondaryButton" hidden>Watch again</button><button id="renameDragon" class="secondaryButton" hidden>Choose a name</button><p id="growthChapterGate" hidden>Find the last path too.</p></div></div>
 <div id="dragonNamePanel" class="modalLayer" role="dialog" aria-modal="true" aria-labelledby="dragonNameTitle" hidden><div class="nameDragonCard parchment"><h2 id="dragonNameTitle">Your dragon grew!</h2><p>What shall we call your dragon?</p><label for="dragonNameInput">Name</label><input id="dragonNameInput" class="nameInput" maxlength="18" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done"/><p id="dragonNameMessage" role="status"></p><button id="dragonNameSave" class="greenButton">Save name</button><button id="dragonNameLater" class="textButton">Later</button></div></div>
 <section id="parentDashboard" class="screen parentDashboard">
  <header class="parentHeader"><div><div class="mapEyebrow">Parents</div><h1>Practice and progress</h1></div><button id="parentHome" class="secondaryButton">Back to map</button></header>
@@ -226,7 +226,7 @@
 <script src="assets/enemies/approved-20261121/roster.js?v=dark-wizard-20261121-r1"></script>
 <script src="assets/enemies/approved-20261129/roster.js?v=chapter9-20261130-r1"></script>
 <script src="assets/teaching/200-400/visuals.js?v=teaching-200-400-20261011-r1"></script>
-<script src="content.js?v=continue-ch11-20261205-r1"></script>
+<script src="content.js?v=jet-xp-20261207-r1"></script>
 <script src="assets/teaching/words/pictures.js?v=word-pictures-20261109-r3"></script>
 <script src="enemy-art-data.js?v=thornling-tail-20260925-r1"></script>
 <script src="enemy-art.js?v=dark-wizard-20261121-r1"></script>
@@ -237,15 +237,15 @@
 <script src="assets/adventures/wizard-tower/campaign.js?v=wizard-tower-20261114-r1"></script>
 <script src="assets/adventures/dark-wizard/campaign.js?v=ch13-14-questions-20261207-r1"></script>
 <script src="assets/adventures/pip-flies/campaign.js?v=pip-flies-20261130-r1"></script>
-<script src="missions.js?v=pip-flies-20261130-r1"></script>
+<script src="missions.js?v=jet-xp-20261207-r1"></script>
 <script src="assets/wimmelbild/quest-data.js?v=ninth-maps-20261010-r1"></script>
 <script src="assets/wimmelbild/river-search-data.js?v=river-search-20261010-r1"></script>
 <script src="assets/wimmelbild/viewer.js?v=map-reading-20261011-r1"></script>
 <script src="assets/adventures/star-trail/search.js?v=sky-stars-20261010-r1"></script>
-<script src="adventure-core.js?v=reading-safeguards-20261206-r1"></script>
-<script src="game-core.js?v=reading-safeguards-20261206-r1"></script>
+<script src="adventure-core.js?v=jet-xp-20261207-r1"></script>
+<script src="game-core.js?v=jet-xp-20261207-r1"></script>
 <script src="assets/ui/feedback.js?v=progress-sync-20261011-r2"></script>
-<script src="adventure-ui.js?v=reading-safeguards-20261206-r1"></script>
+<script src="adventure-ui.js?v=jet-xp-20261207-r1"></script>
 <script src="assets/ui/sync-history.js?v=sync-history-20261011-r1"></script>
 <script src="assets/ui/progress-sync.js?v=github-progress-20261108-r1"></script>
 <script src="storage.js?v=next800-20261009-r1"></script>
@@ -265,4 +265,4 @@
 <script src="assets/battle-motion/manifest.js?v=creature-campaigns-20261003-r1"></script>
 <script src="assets/battle-motion/runtime.js?v=dark-wizard-20261121-r1"></script>
 <script src="rider-fx.js?v=painted-fire-20261112-r1"></script>
-<script src="app.js?v=ipad-audio-20261204-r1"></script></body></html>
+<script src="app.js?v=jet-xp-20261207-r1"></script></body></html>

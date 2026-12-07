@@ -1669,7 +1669,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  // waited. A quest played again never hides a new one: the next new quest is the main button, the replay a text button.
  // The Pip stories sit after their chapters as 6¾ and 9¾.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
- for(const m of A.Data.missions)if(!['little-jet','storm-king'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(now-86400000).toISOString();
+ for(const m of A.Data.missions)if(!['little-jet','storm-king','jet-grows'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(now-86400000).toISOString();
  Object.assign(s.dragon,{xp:75077,stage:3,evolutionSeen:3,named:true,namingPromptSeen:true});
  assert.equal(Core.startMission(s,'first-spark',now),true);assert.equal(A.of(s).current.replay,true);assert.equal(A.of(s).selectedCampaign,'lost-lights');
  assert.equal(Core.startMissionBattle(s,now),true);assert.equal(A.of(s).current.phase,'battle','his saved replay sat in its word fight');

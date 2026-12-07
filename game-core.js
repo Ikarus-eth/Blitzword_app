@@ -302,7 +302,7 @@
   // While Pip waits for his growth story, ordinary XP stops at the hold (44,000); the story's own XP stops one
   // short of the next form, and only its last right answer (`final`) takes Pip there (12 November 2026).
   function xpRoom(s,kind,final){
-    const G=Adventure.gate(s);if(!G||G.holdXP==null)return Infinity;
+    const G=Adventure.pipGate(s);if(!G||G.holdXP==null)return Infinity;
     const cap=kind==='growth'?(final?Infinity:Content.dragonStages[G.stage].xp-1):G.holdXP;
     return Math.max(0,cap-(s.dragon.xp||0));
   }
@@ -310,9 +310,11 @@
     let extra=boost&&bonusProgress(s,now).active?Math.round(base*XP_MULTIPLIER)-base:0,amount=base+extra;
     const room=xpRoom(s,kind,final);if(amount>room){amount=room;extra=Math.max(0,Math.min(extra,amount-base));base=amount-extra;}
     const story=kind==='growth'&&final?Adventure.growthOf(Adventure.of(s).current?.missionId):null;
-    if(story)amount=Math.max(amount,Content.dragonStages[story.stage].xp-(s.dragon.xp||0));
+    if(story&&story.dragon!=='jet')amount=Math.max(amount,Content.dragonStages[story.stage].xp-(s.dragon.xp||0));
     s.dragon.xp+=amount;
     const day=s.rewards.xpDays[dayKey(now)] ||= {total:0,boost:0};day.total+=amount;day.boost+=extra;day[kind]=(day[kind]||0)+base;
+    // Jet's growth story (7 December 2026): its last right answer tops Jet up to his new form, like Pip's stories.
+    if(story?.dragon==='jet'&&Content.jet){const need=Content.jet.stages[story.stage].xp-Adventure.jetRawXP(s);if(need>0)s.rewards.jetBonus=(s.rewards.jetBonus||0)+need;}
     if(trackBattle&&s.battle&&!s.battle.demo)s.battle.xpEarned=(s.battle.xpEarned||0)+amount;
     return amount;
   }
@@ -402,7 +404,7 @@
     // Reading safeguards (6 December 2026): 50 XP when right the first time, 10 after a look-back; a story part with every
     // question right the first time earns a 50 XP careful-reader bonus. Growth stories keep 50 XP for every answer.
     if(result?.correct&&result.firstSolve){awardDaily(s,now);const final=grow&&Adventure.growthRead(s);
-      result.xpEarned=awardXP(s,grow||result.firstTry?STORY_FIRST_TRY_XP:STORY_RETRY_XP,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final)result.grows=true;
+      result.xpEarned=awardXP(s,grow||result.firstTry?STORY_FIRST_TRY_XP:STORY_RETRY_XP,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final){result.grows=true;if(Adventure.growthOf(Adventure.of(s).current?.missionId)?.dragon==='jet')result.grower='jet';}
       Adventure.stats(s).storyQuestions[result.id].xpEarned=result.xpEarned;
       if(!grow&&result.careful&&!Adventure.of(s).current?.replay){result.bonusXp=awardXP(s,STORY_CAREFUL_XP,'riddles',now,{boost:true,trackBattle:false});}
       syncProgress(s,now);}
@@ -853,9 +855,19 @@
     return {xp,stage,current:Content.dragonStages[stage],next,remaining:next?Math.max(0,next.xp-xp):0,activeMs,
       minutesRemaining:0,daysRemaining:0,elapsedDays:0,
       fraction,startXP:start,steps,nextStepXP,stepRemaining:next?Math.ceil(Math.max(0,nextStepXP-xp)):0,
-      growthStory:Adventure.growthDue(s),
+      growthStory:Adventure.growthDue(s)&&Adventure.gate(s)?.dragon!=='jet',
       // Enough XP for the next form, but its story gate is not open yet (Pip Learns to Fly waits for chapter 9).
-      storyWait:next&&xp>=next.xp&&!Adventure.growthDue(s)&&Adventure.gate(s)?.stage===stage+1?Adventure.gate(s).wait||null:null};
+      storyWait:next&&xp>=next.xp&&!Adventure.growthDue(s)&&Adventure.pipGate(s)?.stage===stage+1?Adventure.pipGate(s).wait||null:null};
+  }
+  // Jet's growth (7 December 2026): his own XP from 5 December, his forms and his story gate.
+  function jetProgress(s){
+    const J=Content.jet;if(!J)return null;
+    const xp=Adventure.jetXP(s),stage=Adventure.jetStage(s),current=J.stages[stage],next=J.stages[stage+1]||null;
+    // `def`: the story gate as decided (content); `g`: the same gate with its story loaded in this build.
+    const def=(Content.growths||[]).find(g=>g.dragon==='jet'&&g.stage===stage+1)||null,g=Adventure.GROWTHS.find(g=>g.dragon==='jet'&&g.stage===stage+1)||null;
+    const due=!!g&&Adventure.gate(s)===g&&Adventure.growthDue(s);
+    return {xp,stage,current,next,start:current.xp,remaining:next?Math.max(0,next.xp-xp):0,
+      fraction:next?Math.max(0,Math.min(1,(xp-current.xp)/(next.xp-current.xp))):1,growthStory:due,storyAt:def?.holdXP??null,later:!!next&&!def};
   }
   function syncProgress(s,now=Date.now()){
     for (let i=0;i<Content.areas.length&&s.expedition?.context!=='mission';i++){
@@ -1242,7 +1254,7 @@
     }
   }
   const heldShields=s=>Adventure.heldShields(s);
-  return {heldShields,MAX_SHIELDS:Adventure.MAX_SHIELDS,packSave,unpackSave,Adventure,recordRiddleTime,checkRiddle,checkMap,finishStoryReading,checkStory,noteStoryTap,grantParentXP,startMission,startMissionBattle,fresh,migrate,copy,byWord,TARGET_MS,DAY,GAPS,XP_MULTIPLIER,DAILY_XP,XP_REWARDS,bonusProgress,nameDragon,beginEvolution,advanceEvolution,finishEvolution,chapterState,activeChapterState,beginSession,completeSession,addActiveTime,isSessionDue,
+  return {jetProgress,heldShields,MAX_SHIELDS:Adventure.MAX_SHIELDS,packSave,unpackSave,Adventure,recordRiddleTime,checkRiddle,checkMap,finishStoryReading,checkStory,noteStoryTap,grantParentXP,startMission,startMissionBattle,fresh,migrate,copy,byWord,TARGET_MS,DAY,GAPS,XP_MULTIPLIER,DAILY_XP,XP_REWARDS,bonusProgress,nameDragon,beginEvolution,advanceEvolution,finishEvolution,chapterState,activeChapterState,beginSession,completeSession,addActiveTime,isSessionDue,
     getQuestion,startBattle,prepareBattle,answerBattle,canRequestBattleHelp,startTeaching,leaveTeaching,noteSupport,resolveBattle,
     startAssessment,leaveHandoff,prepareAssessment,answerAssessment,interruptQuestion,shouldStopAssessment,
     enemyChoices,enemyScale,chapterProgress,areaProgress,dragonProgress,storyProgress,currentChapter,chapterLocation,beginChapterStory,advanceChapterStory,answerChapterStory,noteStoryHelp,storyPictureFailed,recordTime,parentProgress,dayKey,
