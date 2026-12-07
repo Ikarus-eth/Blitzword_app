@@ -1,0 +1,259 @@
+{
+ "batch": "jet-grows",
+ "for": "claude/jet-grows",
+ "source": "docs/adventures/jet-grows-up/story-source.js",
+ "output": {
+  "width": 1248,
+  "height": 832,
+  "quality": 84
+ },
+ "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet and of the earlier story pictures. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy letters or labels from the reference sheet. Characters: Artus (C) curly ginger hair, red scarf, armour; in the rain he also wears a short brown jacket and boots. BIG JET (before he grows, parts 1-4): use jet-stage-1 as his reference, NOT the small Jet (E) on the sheet: red scales, cream belly, cream horns, leaf-green wings, amber eyes, about one and a half times as tall as Artus, slim and young; NO saddle. GROWN JET (only where the prompt says grown): use jet-stage-2: the same dragon, bigger, as big as a small house, strong enough to carry Artus, still clearly smaller than Pip. SUNNY: a tiny gold baby dragon with big eyes, as in sk-hatch-b, small enough to sit in Jet's claws. Grandma (F) old pink dragon with glasses and a yellow scarf, always a dragon. Gus (H) friendly giant farmer. Pip (D) big orange dragon with brown saddle and gold-edged wings. RUBI the big red dragon in B.",
+ "globalReferences": [
+  "docs/adventures/dark-wizard/references-ch11-12.png"
+ ],
+ "items": [
+  {
+   "id": "jet-stage-2",
+   "out": "assets/evolution/jet-stage-2.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp",
+    "assets/evolution/pip-stage-3.webp",
+    "assets/evolution/pip-stage-1.webp"
+   ],
+   "prompt": "Ride on Jet: the same dragon as Big Jet in jet-stage-1 (red scales, cream belly, cream horns, leaf-green wings, amber eyes), now grown again: bigger and stronger, wider back, longer neck and tail, bigger wings, still young and friendly. On his back an old, worn, small brown leather saddle with long straps, like Pip's saddle in pip-stage-3 but older and darker. Painted exactly in the game style of the Pip stage pictures: same lighting, same dark green background, square. Whole dragon visible, nothing cut off. No rider.",
+   "mustShow": [
+    "grown Jet alone",
+    "old brown saddle on his back"
+   ],
+   "mustNotShow": [
+    "rider",
+    "Pip",
+    "text"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": "",
+   "output": {
+    "width": 1024,
+    "height": 1024
+   }
+  },
+  {
+   "id": "jr-small-a",
+   "out": "assets/adventures/jet-grows/jr-small-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "Bright morning over Grandma's garden and house. Artus sits on Big Jet's back with his arms up, laughing, wind in his hair; Big Jet flies low over Grandma's roof and the apple trees, wings working hard. Far away high in the blue sky, Pip and Rubi fly off with many tiny baby dragons.",
+   "mustShow": [
+    "Artus riding on Big Jet's back",
+    "Big Jet flying low over a roof and apple trees",
+    "Pip and Rubi small and far away in the sky with tiny baby dragons"
+   ],
+   "mustNotShow": [
+    "saddle on Jet",
+    "Grandma"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-small-b",
+   "out": "assets/adventures/jet-grows/jr-small-b.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "By a small river under trees. Artus stands in the brown river water up to his legs, wet and surprised; one of his boots floats away down the river on its own. Big Jet sits sadly in the mud on the bank, head low, a thin wisp of green smoke coming out of his nose.",
+   "mustShow": [
+    "Artus standing in the river",
+    "one boot floating away",
+    "Big Jet sitting sadly in the mud with green smoke from his nose"
+   ],
+   "mustNotShow": [
+    "saddle on Jet",
+    "Pip"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-saddle-a",
+   "out": "assets/adventures/jet-grows/jr-saddle-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "Inside Grandma's old messy barn: boxes on boxes, old tables, old bikes, spider webs, dusty light from a small window. Artus holds up an old pair of boots; under where they were lies an old, worn, small brown leather saddle with long straps. Big Jet looks at it with big curious eyes. Grandma stands in the barn door.",
+   "mustShow": [
+    "Artus holding old boots",
+    "old brown saddle on the floor",
+    "Big Jet",
+    "Grandma in the door",
+    "messy barn"
+   ],
+   "mustNotShow": [
+    "readable words",
+    "Pip"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-saddle-b",
+   "out": "assets/adventures/jet-grows/jr-saddle-b.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "In the barn, Grandma sits on an old box and smiles softly, remembering. Artus holds the old brown saddle up against Big Jet's back: it is clearly much too big for him and hangs down over his sides. Big Jet looks at it, unsure. Warm dusty light.",
+   "mustShow": [
+    "Grandma sitting on a box",
+    "the old saddle much too big on Big Jet's back",
+    "Artus"
+   ],
+   "mustNotShow": [
+    "Pip",
+    "a girl",
+    "readable words"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-lost-a",
+   "out": "assets/adventures/jet-grows/jr-lost-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "Evening in Grandma's warm kitchen, rain on the windows. A tiny empty dragon bed with a blanket by the fire. The window is open a little, and on it lies one small gold scale. Artus, in a short brown jacket and boots, holds a light; Big Jet looks at the window; Grandma looks worried; Gus, wet all over, stands at the door.",
+   "mustShow": [
+    "empty little bed by the fire",
+    "open window with a small gold scale",
+    "Artus with a light",
+    "Big Jet",
+    "Grandma",
+    "Gus wet at the door"
+   ],
+   "mustNotShow": [
+    "Sunny",
+    "Pip"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-lost-b",
+   "out": "assets/adventures/jet-grows/jr-lost-b.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "prompt": "Dark rainy hills at night. Artus in his jacket and boots holds a light up high and walks beside Big Jet past a small goat shed. Inside, goats with horns and little beards stay out of the rain; one old goat looks out and up at the hills.",
+   "mustShow": [
+    "Artus holding a light up",
+    "Big Jet",
+    "goats in a shed",
+    "rain at night in the hills"
+   ],
+   "mustNotShow": [
+    "Sunny",
+    "Pip",
+    "Grandma"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-river-a",
+   "out": "assets/adventures/jet-grows/jr-river-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "prompt": "Night in the hills in the rain. A wild, high, fast brown river rushes over rocks; a little way down, a waterfall. In the middle of the river, on a big black rock, tiny gold Sunny holds on with all her claws, wet and scared. On the bank, Artus with his light and Big Jet look at her.",
+   "mustShow": [
+    "wild brown river",
+    "waterfall downstream",
+    "tiny Sunny on a black rock in the middle",
+    "Artus and Big Jet on the bank"
+   ],
+   "mustNotShow": [
+    "Pip",
+    "Grandma"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-river-b",
+   "out": "assets/adventures/jet-grows/jr-river-b.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "prompt": "Artus rides on Big Jet's back low over the wild brown river in the rain; a tree on the bank swings its long branches in the wind. Big Jet's wings are straining and the water is very close under them; ahead, tiny gold Sunny waits on her black rock. Big Jet's eyes are closed, determined.",
+   "mustShow": [
+    "Artus on Big Jet's back over the river",
+    "water close under them",
+    "tree branches swinging",
+    "Sunny on the rock ahead"
+   ],
+   "mustNotShow": [
+    "saddle on Jet",
+    "Pip",
+    "glowing light"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-hop-a",
+   "out": "assets/adventures/jet-grows/jr-hop-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-2.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "prompt": "High over the river and the waterfall in the rain at night, Jet is growing: a bright green and gold light shines from his nose to the end of his tail, his wings are opening wide and strong. Artus is on his back, holding on and laughing. In one claw Jet softly holds tiny gold Sunny.",
+   "mustShow": [
+    "grown Jet glowing green and gold",
+    "Artus on his back",
+    "tiny Sunny held softly in his claw",
+    "river and waterfall below"
+   ],
+   "mustNotShow": [
+    "saddle on Jet",
+    "Pip"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "jr-hop-b",
+   "out": "assets/adventures/jet-grows/jr-hop-b.webp",
+   "references": [
+    "assets/evolution/jet-stage-2.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "prompt": "A sunny morning in Grandma's garden full of plants and flowers. Grown Jet, clean and bright, wears the old brown saddle exactly as in jet-stage-2, and Artus sits in it, ready to fly up into the blue sky. Grandma smiles by the flowers; tiny gold Sunny waves from the grass. A brush lies on the grass.",
+   "mustShow": [
+    "grown Jet with the old saddle",
+    "Artus riding in the saddle",
+    "Grandma smiling",
+    "Sunny"
+   ],
+   "mustNotShow": [
+    "Pip",
+    "rain"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  }
+ ]
+}
