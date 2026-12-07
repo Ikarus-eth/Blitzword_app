@@ -1,3 +1,12 @@
+## Harder, fair story questions — requested 7 December 2026
+
+The parent saw 34 of 35 story questions right first try (report of 7 December, 15:39 Bali time, after the reading safeguards) and asked for more challenging questions that improve comprehension without tricking him. From chapter 13 on (all 98 chapter 13–14 questions rewritten before he reached them), and for every new chapter:
+
+- Ask about understanding, not matching: why something happened, how you can tell, what a word means in this place, what a character means by what they say, what comes next, or which detail answers the question. Avoid questions whose answer is a sentence copied from the page.
+- The other answers come from the story itself: things that really happen or are said, but do not answer the question (for "Why did the kitchen smell like cake?": "Grandma put a cake on the table", "Sunny ate a biscuit"). No silly answers that can be ruled out without reading.
+- Fair: exactly one answer is supported by the text, on the page the look-back goes to; no "which is NOT", no double negatives, no answer that depends on a later chapter. Word checks use the new word in its situation rather than repeating its definition.
+- Question words stay within words Artus has met, names, the quest's targets and earlier story text (checked against the latest report); prompts at most about 80 characters, answers about 70.
+
 ## A replay never hides the next chapter; Pip story tabs — requested 5 December 2026
 
 - A replay of a finished quest can be left in any phase, a word fight included (replaces the 1 November rule that a replay holds during a live fight); its fight is dropped and its treasure stays earned.
