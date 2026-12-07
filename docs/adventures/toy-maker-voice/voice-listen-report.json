@@ -1,8 +1,8 @@
 {
  "model": "whisper small.en",
- "checked": 202,
- "matched_in_group": 171,
- "matched_either": 175,
+ "checked": 208,
+ "matched_in_group": 175,
+ "matched_either": 179,
  "retake": [
   {
    "id": "story:dark-wizard:w:bee",
@@ -49,42 +49,42 @@
   {
    "id": "story:dark-wizard:w:fifth",
    "word": "fifth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:sixth",
    "word": "sixth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:seventh",
    "word": "seventh",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:eighth",
    "word": "eighth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ninth",
    "word": "ninth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:trip",
    "word": "trip",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
@@ -99,13 +99,6 @@
    "id": "story:dark-wizard:w:shoe",
    "word": "shoe",
    "heard_in_group": "Eshoo, foot, dog, puppy, kitten, pet",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:truck",
-   "word": "truck",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -126,70 +119,91 @@
   {
    "id": "story:dark-wizard:w:choo",
    "word": "choo",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:baby's",
    "word": "baby's",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:pip's",
+   "word": "Pip's",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:six",
+   "word": "six",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:pulls",
+   "word": "pulls",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fox",
    "word": "fox",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:thirty",
    "word": "thirty",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:forty",
    "word": "forty",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fifty",
    "word": "fifty",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:nineteen",
    "word": "nineteen",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fights",
    "word": "fights",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bought",
    "word": "bought",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:glove",
    "word": "glove",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": false,
    "match_alone": false
   }
@@ -198,42 +212,42 @@
   {
    "id": "story:dark-wizard:w:apple",
    "word": "apple",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:pear",
    "word": "pear",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:lemon",
    "word": "lemon",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:biscuit",
    "word": "biscuit",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:juice",
    "word": "juice",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:salt",
    "word": "salt",
-   "heard_in_group": "apple, pear, lemon, biscuit, juice, salt.",
+   "heard_in_group": "Apple, pear, lemon, biscuit, juice, salt.",
    "match_in_group": true,
    "match_alone": false
   },
@@ -298,7 +312,7 @@
    "word": "spider",
    "heard_in_group": "Wrote, ending, spider, ant, abre, butterfly.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:ant",
@@ -492,42 +506,42 @@
   {
    "id": "story:dark-wizard:w:fifth",
    "word": "fifth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:sixth",
    "word": "sixth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:seventh",
    "word": "seventh",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:eighth",
    "word": "eighth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ninth",
    "word": "ninth",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:trip",
    "word": "trip",
-   "heard_in_group": "5th, 6th, 7th, 8th, 9th, each rib.",
+   "heard_in_group": "5th, 6th, 7th, 8th, 9th, 8th,",
    "match_in_group": false,
    "match_alone": false
   },
@@ -648,7 +662,7 @@
    "word": "bus",
    "heard_in_group": "Engine. Driver. Drove. Street. Bus. Bicycle.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:bicycle",
@@ -660,42 +674,42 @@
   {
    "id": "story:dark-wizard:w:shop",
    "word": "shop",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:truck",
    "word": "truck",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
-   "match_in_group": false,
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
+   "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:country",
    "word": "country",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:woman",
    "word": "woman",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:women",
    "word": "women",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:toy",
    "word": "toy",
-   "heard_in_group": "shop, drug, country, woman, women, toy.",
+   "heard_in_group": "shop, truck, country, woman, women, toy.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -704,7 +718,7 @@
    "word": "doll",
    "heard_in_group": "doll, teddy, puzzle, balloon, price, pay",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:teddy",
@@ -739,7 +753,7 @@
    "word": "pay",
    "heard_in_group": "doll, teddy, puzzle, balloon, price, pay",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:buy",
@@ -786,42 +800,42 @@
   {
    "id": "story:dark-wizard:w:rabbit",
    "word": "rabbit",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:den",
    "word": "den",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:messy",
    "word": "messy",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:drawing",
    "word": "drawing",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:drew",
    "word": "drew",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:draw",
    "word": "draw",
-   "heard_in_group": "Rabbit. Den. Messy. Drawing. Drew. Draw.",
+   "heard_in_group": "Rabbit, den, messy, drawing, drew, draw.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -912,700 +926,742 @@
   {
    "id": "story:dark-wizard:w:choo",
    "word": "choo",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:baby's",
    "word": "baby's",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:nine",
    "word": "nine",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:pip's",
    "word": "Pip's",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
-   "match_in_group": true,
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
+   "match_in_group": false,
    "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:biscuits",
+   "word": "biscuits",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stops",
+   "word": "stops",
+   "heard_in_group": "Two. Babies. Nine. Hips. Biscuits. Estops.",
+   "match_in_group": false,
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:letters",
    "word": "letters",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:chapters",
    "word": "chapters",
-   "heard_in_group": "Two. Babies. Nine. Pips. Letters. Chapters.",
-   "match_in_group": true,
-   "match_alone": true
-  },
-  {
-   "id": "story:dark-wizard:w:lines",
-   "word": "lines",
-   "heard_in_group": "Lines holds the line cut carries a six",
-   "match_in_group": true,
-   "match_alone": true
-  },
-  {
-   "id": "story:dark-wizard:w:holds",
-   "word": "holds",
-   "heard_in_group": "Lines holds the line cut carries a six",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:line",
    "word": "line",
-   "heard_in_group": "Lines holds the line cut carries a six",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lines",
+   "word": "lines",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:holds",
+   "word": "holds",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cut",
    "word": "cut",
-   "heard_in_group": "Lines holds the line cut carries a six",
+   "heard_in_group": "Letters, chapters, line, lines, holds, cut.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:write",
+   "word": "write",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:carries",
    "word": "carries",
-   "heard_in_group": "Lines holds the line cut carries a six",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:six",
    "word": "six",
-   "heard_in_group": "Lines holds the line cut carries a six",
-   "match_in_group": true,
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
+   "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:ants",
    "word": "ants",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bees",
    "word": "bees",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:branches",
    "word": "branches",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
+   "heard_in_group": "Right. Carries. Isics. Ants. Bees. Branches.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:spider's",
    "word": "spider's",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
-   "match_in_group": false,
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:web",
    "word": "web",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:spiders",
    "word": "spiders",
-   "heard_in_group": "ants, bees, branches, ispiders, web, ispiders.",
-   "match_in_group": false,
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
+   "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:falls",
    "word": "falls",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:changes",
    "word": "changes",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:stays",
    "word": "stays",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
+   "heard_in_group": "Is spiders web is spiders falls changes stays",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:pulls",
    "word": "pulls",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
-   "match_in_group": true,
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
+   "match_in_group": false,
    "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:cuts",
+   "word": "cuts",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
+   "match_in_group": true,
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:touches",
    "word": "touches",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:caves",
    "word": "caves",
-   "heard_in_group": "falls, changes, stays, pulls, touches, caves.",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:fox",
    "word": "fox",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:wolves",
    "word": "wolves",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Pools, Cuts, Touches, Caves, Vox, Wolves",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:vorn's",
    "word": "vorn's",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:tails",
    "word": "tails",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:thirty",
    "word": "thirty",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:forty",
    "word": "forty",
-   "heard_in_group": "Vox, Wolves, Vorns, Tails, 30, 40.",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fifty",
    "word": "fifty",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:tens",
    "word": "tens",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "Vorns, tails, 30, 40, 50, 10s",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:nineteen",
    "word": "nineteen",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:fights",
    "word": "fights",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:sword",
    "word": "sword",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:knights",
    "word": "knights",
-   "heard_in_group": "50, 10s, 19, vites, sword, knights",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:faces",
    "word": "faces",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:swords",
    "word": "swords",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
-   "match_in_group": true,
-   "match_alone": false
-  },
-  {
-   "id": "story:dark-wizard:w:quarters",
-   "word": "quarters",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
+   "heard_in_group": "19. Vites. Sword. Knights. Faces. Swords.",
    "match_in_group": true,
    "match_alone": true
   },
   {
-   "id": "story:dark-wizard:w:men",
-   "word": "men",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
+   "id": "story:dark-wizard:w:quarters",
+   "word": "quarters",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:brothers",
    "word": "brothers",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cousins",
    "word": "cousins",
-   "heard_in_group": "faces, swords, quarters, men, brothers, cousins.",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:asks",
+   "word": "asks",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:jet's",
    "word": "jet's",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:mothers",
    "word": "mothers",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Quarters, brothers, cousins, asks, jets, mothers.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:toys",
    "word": "toys",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:clues",
    "word": "clues",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:man's",
    "word": "man's",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:stand",
    "word": "stand",
-   "heard_in_group": "Jets, mothers, toys, clues, mans, stand.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:monday",
    "word": "monday",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:sunday",
    "word": "sunday",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Toys, Clues, Mans, Stand, Monday, Sunday",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cars",
    "word": "cars",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:town",
    "word": "town",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:doors",
    "word": "doors",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:aren't",
    "word": "aren't",
-   "heard_in_group": "Monday. Sunday. Cars. Town. Doors. Aren't.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bags",
    "word": "bags",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:scale",
    "word": "scale",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Cars. Town. Doors. Aren't. Bags. Scale.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:tickets",
    "word": "tickets",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:woof",
    "word": "woof",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:dogs",
    "word": "dogs",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:wizards",
    "word": "wizards",
-   "heard_in_group": "Bags. Scale. Tickets. Woof. Dogs. Wizards.",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:car",
    "word": "car",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
-   "match_in_group": true,
-   "match_alone": true
-  },
-  {
-   "id": "story:dark-wizard:w:biscuits",
-   "word": "biscuits",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:farms",
    "word": "farms",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Tickets. Woof. Dogs. Wizards. Car. Farms.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:bought",
    "word": "bought",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:roofs",
    "word": "roofs",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:maker",
    "word": "maker",
-   "heard_in_group": "Car, biscuits, farms, bot, roofs, maker",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:men",
+   "word": "men",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:road",
    "word": "road",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:shops",
    "word": "shops",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
+   "heard_in_group": "Bot. Roofs. Maker. Men. Road. Shops.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:wheels",
    "word": "wheels",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:bike",
    "word": "bike",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": true,
    "match_alone": true
   },
   {
+   "id": "story:dark-wizard:w:buses",
+   "word": "buses",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
    "id": "story:dark-wizard:w:detective",
    "word": "detective",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:finds",
    "word": "finds",
-   "heard_in_group": "Road. Shops. Wheels. Bike. Detective. Finds.",
-   "match_in_group": true,
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:glove",
    "word": "glove",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Wheels, bike, buses, detective, fines, gloves.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:bell",
    "word": "bell",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:boats",
    "word": "boats",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:trains",
    "word": "trains",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:boxes",
    "word": "boxes",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:dress",
    "word": "dress",
-   "heard_in_group": "Gloves, Bell, Boats, Trains, Boxes, Dress",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:balloons",
    "word": "balloons",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "Bell. Boats. Trains. Boxes. Dress. Balloons.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:dreams",
    "word": "dreams",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:maker's",
    "word": "maker's",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:calls",
    "word": "calls",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:dog's",
    "word": "dog's",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:talks",
    "word": "talks",
-   "heard_in_group": "Balloons, dreams, makers, calls, dogs, talks.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:talking",
    "word": "talking",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "dreams, makers, calls, dogs, talks, talking.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:watch",
    "word": "watch",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:rabbit's",
    "word": "rabbit's",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:elephant's",
    "word": "elephant's",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:elephants",
    "word": "elephants",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:monkey's",
+   "word": "monkey's",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:hides",
    "word": "hides",
-   "heard_in_group": "Talking. Watch. Rabbits. Elephants. Elephants. Hides.",
+   "heard_in_group": "Watch. Rabbits. Elephants. Elephants. Monkeys. Hides.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:cups",
    "word": "cups",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:dark-wizard:w:papers",
    "word": "papers",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:pencil",
    "word": "pencil",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:rings",
    "word": "rings",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
    "match_alone": true
   },
   {
-   "id": "story:dark-wizard:w:witches",
-   "word": "witches",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "id": "story:dark-wizard:w:drawings",
+   "word": "drawings",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:pull",
    "word": "pull",
-   "heard_in_group": "Cups, papers, pencil, rings, witches, pull.",
+   "heard_in_group": "Cups, papers, pencil, rings, drawings, pull.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:child's",
    "word": "child's",
-   "heard_in_group": "Childs. Kings. Weeks. Yours.",
-   "match_in_group": true,
-   "match_alone": true
-  },
-  {
-   "id": "story:dark-wizard:w:kings",
-   "word": "kings",
-   "heard_in_group": "Childs. Kings. Weeks. Yours.",
+   "heard_in_group": "Childs. Weeks. Yours. Plays.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:weeks",
    "word": "weeks",
-   "heard_in_group": "Childs. Kings. Weeks. Yours.",
+   "heard_in_group": "Childs. Weeks. Yours. Plays.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:yours",
    "word": "yours",
-   "heard_in_group": "Childs. Kings. Weeks. Yours.",
+   "heard_in_group": "Childs. Weeks. Yours. Plays.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:plays",
+   "word": "plays",
+   "heard_in_group": "Childs. Weeks. Yours. Plays.",
    "match_in_group": true,
    "match_alone": true
   }
