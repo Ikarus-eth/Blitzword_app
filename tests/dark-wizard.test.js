@@ -20,7 +20,7 @@ function answerAll(s,now=NOW){let r;for(const q of A.currentStory(s).questions){
 const CH8=M.campaigns.some(c=>c.id==='wizard-fall');
 test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, new curriculum targets, longer stories',()=>{
   const i=D.campaigns.findIndex(c=>c.id==='dark-wizard');assert.equal(D.campaigns[i-1].id,'wizard-tower');if(CH8)assert.equal(D.campaigns[i+1].id,'wizard-fall');
-  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7].slice(0,M.campaigns.length));
+  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7,7,7].slice(0,M.campaigns.length));
   const targets=M.missions.flatMap(m=>m.story.targets);assert.equal(new Set(targets).size,targets.length);assert.ok(targets.length>=M.missions.length*7);
   for(const w of targets)assert.ok(Content.words.some(i=>i.w===w),w);
   const earlier=D.missions.filter(m=>!ids.has(m.id)).flatMap(m=>m.targets||m.story?.targets||[]);
@@ -31,7 +31,7 @@ test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, n
   for(const m of M.missions){
     assert.equal(m.riddles.length,0);assert.deepEqual(m.stories,[m.mid,m.story]);assert.equal(m.voiceSet,'dark-wizard');
     assert.ok(m.mid.pages.length>=4&&m.story.pages.length>=6,m.id);// Harder questions from 4 December 2026: chapter 10 has three per mid story and four per end story, the chapter 9 finale four at the end.
-    const harder=['hidden-garden','little-jet','storm-king'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
+    const harder=['hidden-garden','little-jet','storm-king','ninety-nine','toy-maker'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
     // Longer than the Wizard’s Tower (parent, 21 November 2026): mid stories at least 190 words, end stories at least 290.
     assert.ok(m.mid.words>=190,m.id+' mid '+m.mid.words);assert.ok(m.story.words>=290,m.id+' end '+m.story.words);total+=m.mid.words+m.story.words;
     for(const st of m.stories)for(const q of st.questions){qids.add(q.id);assert.equal(new Set(q.options.map(o=>o.id)).size,3);assert.ok(q.options.some(o=>o.id===q.answer));assert.ok(q.page>=1&&q.page<=st.pages.length);}
