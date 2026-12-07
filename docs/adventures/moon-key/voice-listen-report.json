@@ -1,7 +1,7 @@
 {
  "model": "whisper small.en",
  "checked": 387,
- "matched_in_group": 345,
+ "matched_in_group": 342,
  "matched_either": 355,
  "retake": [
   {
@@ -14,14 +14,7 @@
   {
    "id": "story:moon-key:w:no",
    "word": "no",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:moon-key:w:see",
-   "word": "see",
-   "heard_in_group": "Soon, going, to a, maybe, will, a-see.",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -42,14 +35,21 @@
   {
    "id": "story:moon-key:w:an",
    "word": "an",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:sits",
    "word": "sits",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:moon-key:w:you",
+   "word": "you",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": false,
    "match_alone": false
   },
@@ -75,9 +75,16 @@
    "match_alone": false
   },
   {
+   "id": "story:moon-key:w:your",
+   "word": "your",
+   "heard_in_group": "Animals know about happy we you're",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
    "id": "story:moon-key:w:forest",
    "word": "forest",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -91,14 +98,14 @@
   {
    "id": "story:moon-key:w:than",
    "word": "than",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:puts",
    "word": "puts",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": false,
    "match_alone": false
   },
@@ -112,21 +119,21 @@
   {
    "id": "story:moon-key:w:sit",
    "word": "sit",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:too",
    "word": "too",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:other",
    "word": "other",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -145,16 +152,16 @@
    "match_alone": false
   },
   {
-   "id": "story:moon-key:w:me",
-   "word": "me",
-   "heard_in_group": "goes, good, right, may, brings, here.",
+   "id": "story:moon-key:w:be",
+   "word": "be",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": false,
    "match_alone": false
   },
   {
-   "id": "story:moon-key:w:be",
-   "word": "be",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "id": "story:moon-key:w:pulls",
+   "word": "pulls",
+   "heard_in_group": "Cloud. Runs. Full. Rope. Tree. Pools.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -173,13 +180,6 @@
    "match_alone": false
   },
   {
-   "id": "story:moon-key:w:fish",
-   "word": "fish",
-   "heard_in_group": "Vish, put, starts, wind, helps, ropes.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
    "id": "story:moon-key:w:shout",
    "word": "shout",
    "heard_in_group": "Scared is out break fall swim everywhere",
@@ -189,14 +189,14 @@
   {
    "id": "story:moon-key:w:under",
    "word": "under",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:her",
    "word": "her",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -233,84 +233,84 @@
   {
    "id": "story:moon-key:w:brave",
    "word": "brave",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:animal",
    "word": "animal",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:please",
    "word": "please",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:need",
    "word": "need",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:gold",
    "word": "gold",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:island",
    "word": "island",
-   "heard_in_group": "Brave. Animal. Please. Need. Gold. Island.",
+   "heard_in_group": "Brave, animal, please, need, gold, island",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:cake",
    "word": "cake",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:smile",
    "word": "smile",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:it",
    "word": "it",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:is",
    "word": "is",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:night",
    "word": "night",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:and",
    "word": "and",
-   "heard_in_group": "Cake, smile, it, is, night, and...",
+   "heard_in_group": "Cake. Smile. It. Is. Night. And...",
    "match_in_group": true,
    "match_alone": true
   },
@@ -401,84 +401,84 @@
   {
    "id": "story:moon-key:w:dark",
    "word": "dark",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:there",
    "word": "there",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:are",
    "word": "are",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:no",
    "word": "no",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:stars",
    "word": "stars",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:moon",
    "word": "moon",
-   "heard_in_group": "Dark, there, are, now, stars, moon",
+   "heard_in_group": "Dark, there, are, now, stars, the moon.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:where",
    "word": "where",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:says",
    "word": "says",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:pip",
    "word": "Pip",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:by",
    "word": "by",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:fire",
    "word": "fire",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:sleepy",
    "word": "sleepy",
-   "heard_in_group": "Where, says, Pip, by, Fire, Sleepy",
+   "heard_in_group": "Where, says, Pip, Bye, Fire, Sleepy.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -501,7 +501,7 @@
    "word": "to",
    "heard_in_group": "Soon, going, to a, maybe, will, a-see.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:moon-key:w:maybe",
@@ -522,7 +522,7 @@
    "word": "see",
    "heard_in_group": "Soon, going, to a, maybe, will, a-see.",
    "match_in_group": false,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:bread",
@@ -613,7 +613,7 @@
    "word": "look",
    "heard_in_group": "Look. Up. Morning. Time. For. Breakfast.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:moon-key:w:up",
@@ -653,42 +653,42 @@
   {
    "id": "story:moon-key:w:an",
    "word": "an",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:opens",
    "word": "opens",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:sits",
    "word": "sits",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:thank",
    "word": "thank",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:you",
    "word": "you",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
-   "match_in_group": true,
+   "heard_in_group": "Anne opens a zit thank your cold",
+   "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:cold",
    "word": "cold",
-   "heard_in_group": "N opens, is it? Thank you, cold.",
+   "heard_in_group": "Anne opens a zit thank your cold",
    "match_in_group": true,
    "match_alone": true
   },
@@ -863,43 +863,43 @@
   {
    "id": "story:moon-key:w:animals",
    "word": "animals",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
+   "heard_in_group": "Animals know about happy we you're",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:know",
    "word": "know",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
+   "heard_in_group": "Animals know about happy we you're",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:about",
    "word": "about",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
+   "heard_in_group": "Animals know about happy we you're",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:happy",
    "word": "happy",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
+   "heard_in_group": "Animals know about happy we you're",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:we",
    "word": "we",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
+   "heard_in_group": "Animals know about happy we you're",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:your",
    "word": "your",
-   "heard_in_group": "Animals. Know. About. Happy. We. Your.",
-   "match_in_group": true,
+   "heard_in_group": "Animals know about happy we you're",
+   "match_in_group": false,
    "match_alone": false
   },
   {
@@ -947,42 +947,42 @@
   {
    "id": "story:moon-key:w:them",
    "word": "them",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:has",
    "word": "has",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:castle",
    "word": "castle",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:high",
    "word": "high",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:rock",
    "word": "rock",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:every",
    "word": "every",
-   "heard_in_group": "Them, has, castle, high, rock, every",
+   "heard_in_group": "Them. Has. Castle. High. Rock. Every.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1005,7 +1005,7 @@
    "word": "gives",
    "heard_in_group": "Takes. Key. Gives. Light. Did. Not.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:light",
@@ -1073,42 +1073,42 @@
   {
    "id": "story:moon-key:w:went",
    "word": "went",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:away",
    "word": "away",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:over",
    "word": "over",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:forest",
    "word": "forest",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:three",
    "word": "three",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:nights",
    "word": "nights",
-   "heard_in_group": "Went away, over, vorist, three nights.",
+   "heard_in_group": "Went. Away. Over.  Vorest. Three. Nights.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1199,42 +1199,42 @@
   {
    "id": "story:moon-key:w:ocean",
    "word": "ocean",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:down",
    "word": "down",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:river",
    "word": "river",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:ship",
    "word": "ship",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:small",
    "word": "small",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:bell",
    "word": "bell",
-   "heard_in_group": "ocean, down, river, ship, small, bell",
+   "heard_in_group": "Ocean. Down. River. Ship. Small. Bell.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1367,42 +1367,42 @@
   {
    "id": "story:moon-key:w:friends",
    "word": "friends",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:than",
    "word": "than",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:two",
    "word": "two",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:puts",
    "word": "puts",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:map",
    "word": "map",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:more",
    "word": "more",
-   "heard_in_group": "friends then to put map more",
+   "heard_in_group": "friends, then, to, put, map, more",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1451,42 +1451,42 @@
   {
    "id": "story:moon-key:w:boat",
    "word": "boat",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:stick",
    "word": "stick",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:wait",
    "word": "wait",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:strong",
    "word": "strong",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:lot",
    "word": "lot",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:angry",
    "word": "angry",
-   "heard_in_group": "Boat, stick, weight, strong, lot, angry",
+   "heard_in_group": "boat, stick, weight, strong, lot, angry",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1619,42 +1619,42 @@
   {
    "id": "story:moon-key:w:rocks",
    "word": "rocks",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:safe",
    "word": "safe",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:sit",
    "word": "sit",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:too",
    "word": "too",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:beaver",
    "word": "beaver",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:other",
    "word": "other",
-   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother",
+   "heard_in_group": "Rocks, safe, a-sit, a-to, beaver, a-sother.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -1726,7 +1726,7 @@
    "word": "me",
    "heard_in_group": "goes, good, right, may, brings, here.",
    "match_in_group": false,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:brings",
@@ -1787,43 +1787,43 @@
   {
    "id": "story:moon-key:w:be",
    "word": "be",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:warm",
    "word": "warm",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:green",
    "word": "green",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:turtle",
    "word": "turtle",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:old",
    "word": "old",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:when",
    "word": "when",
-   "heard_in_group": "A day, warm, a green, a turtle, old, when...",
-   "match_in_group": true,
+   "heard_in_group": "A bay, warm, green, turtle, old, wend.",
+   "match_in_group": false,
    "match_alone": true
   },
   {
@@ -1871,42 +1871,42 @@
   {
    "id": "story:moon-key:w:lonely",
    "word": "lonely",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:hole",
    "word": "hole",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:quiet",
    "word": "quiet",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:voice",
    "word": "voice",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:tail",
    "word": "tail",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:land",
    "word": "land",
-   "heard_in_group": "lonely, whole, quiet, voice, tale, land",
+   "heard_in_group": "lonely, whole, quiet, voice, tale, land.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -1950,7 +1950,7 @@
    "word": "like",
    "heard_in_group": "Nast, mud, bright, fog, don't, like.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:moon-key:w:cloud",
@@ -1992,7 +1992,7 @@
    "word": "pulls",
    "heard_in_group": "Cloud. Runs. Full. Rope. Tree. Pools.",
    "match_in_group": false,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:moon-key:w:oh",
@@ -2081,42 +2081,42 @@
   {
    "id": "story:moon-key:w:ghost",
    "word": "ghost",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:ghosts",
    "word": "ghosts",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:likes",
    "word": "likes",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:man",
    "word": "man",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:called",
    "word": "called",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:sam",
    "word": "Sam",
-   "heard_in_group": "Ghost. Ghosts. Likes. Man. Called. Sam.",
+   "heard_in_group": "Ghost, ghosts, likes, man, called, Sam.",
    "match_in_group": true,
    "match_alone": false
   },
@@ -2251,14 +2251,14 @@
    "word": "fish",
    "heard_in_group": "Vish, put, starts, wind, helps, ropes.",
    "match_in_group": false,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:put",
    "word": "put",
    "heard_in_group": "Vish, put, starts, wind, helps, ropes.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:starts",
@@ -2291,42 +2291,42 @@
   {
    "id": "story:moon-key:w:well",
    "word": "well",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:day",
    "word": "day",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:would",
    "word": "would",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:shark",
    "word": "shark",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:eat",
    "word": "eat",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": false,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:friend",
    "word": "friend",
-   "heard_in_group": "Well, day, wood, shark, meat, friend",
+   "heard_in_group": "Well, day, wood, shark, meat, friend.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2419,7 +2419,7 @@
    "word": "tall",
    "heard_in_group": "Tall. Top. Hold. Lightning. Rain. Bigger.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:top",
@@ -2447,7 +2447,7 @@
    "word": "rain",
    "heard_in_group": "Tall. Top. Hold. Lightning. Rain. Bigger.",
    "match_in_group": true,
-   "match_alone": true
+   "match_alone": false
   },
   {
    "id": "story:moon-key:w:bigger",
@@ -2459,126 +2459,126 @@
   {
    "id": "story:moon-key:w:shouts",
    "word": "shouts",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:wing",
    "word": "wing",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:wave",
    "word": "wave",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:breaks",
    "word": "breaks",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:falls",
    "word": "falls",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:holds",
    "word": "holds",
-   "heard_in_group": "Shouts, wing, wave, breaks, falls, holds",
+   "heard_in_group": "Shouts, Wing, Wave, Breaks, Falls, Holds",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:stop",
    "word": "stop",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:wings",
    "word": "wings",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:wet",
    "word": "wet",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:under",
    "word": "under",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:her",
    "word": "her",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:swims",
    "word": "swims",
-   "heard_in_group": "Stop. Wings. Wet. Thunder. Ever. Swims.",
+   "heard_in_group": "Stop. Wings. Wet. Lunder. Ever. Swims.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:give",
    "word": "give",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:stops",
    "word": "stops",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:rainbow",
    "word": "rainbow",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:keep",
    "word": "keep",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:cousin",
    "word": "cousin",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:careful",
    "word": "careful",
-   "heard_in_group": "Give, stops, rainbow, keep, cousin, careful",
+   "heard_in_group": "Give.  Stops.  Rainbow.  Keep.  Cousin.  Careful.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2727,7 +2727,7 @@
    "word": "plays",
    "heard_in_group": "mom, dad, plays, may, looking, secret",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:may",
@@ -2753,42 +2753,42 @@
   {
    "id": "story:moon-key:w:climb",
    "word": "climb",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:chick",
    "word": "chick",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": false
   },
   {
    "id": "story:moon-key:w:slowly",
    "word": "slowly",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:middle",
    "word": "middle",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:hurt",
    "word": "hurt",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:moon-key:w:bad",
    "word": "bad",
-   "heard_in_group": "Climb. Chick. Slowly. Middle. Hurt. Bad.",
+   "heard_in_group": "Climb.  Chick.  Slowly.  Middle.  Hurt.  Bad.",
    "match_in_group": true,
    "match_alone": true
   },
@@ -2825,7 +2825,7 @@
    "word": "any",
    "heard_in_group": "It took a show, shows, wiles, any chicks.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:moon-key:w:chicks",
