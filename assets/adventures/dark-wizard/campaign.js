@@ -9887,19 +9887,19 @@
    "questions": [
     {
      "id": "ne-home-m1",
-     "prompt": "What is a pear?",
+     "prompt": "Which fruit was green or yellow, and thin at the top?",
      "options": [
       {
        "id": "0",
-       "label": "A green or yellow fruit, thin at the top"
+       "label": "The pear"
       },
       {
        "id": "1",
-       "label": "A small, hard, sweet cake"
+       "label": "The apple"
       },
       {
        "id": "2",
-       "label": "A drink that you make from fruit"
+       "label": "The lemon"
       }
      ],
      "answer": "0",
@@ -9908,19 +9908,19 @@
     },
     {
      "id": "ne-home-m2",
-     "prompt": "Why did gold fire come out of Sunny’s nose?",
+     "prompt": "Why did everybody laugh at Sunny in the kitchen?",
      "options": [
       {
        "id": "0",
-       "label": "She ate a lemon, and it was not sweet"
+       "label": "The lemon made a little gold fire come out of her nose"
       },
       {
        "id": "1",
-       "label": "She was angry with Grandma"
+       "label": "She ate a whole apple in one go"
       },
       {
        "id": "2",
-       "label": "Gus gave her some meat"
+       "label": "She was sleeping in a bowl of apples"
       }
      ],
      "answer": "0",
@@ -9928,19 +9928,19 @@
     },
     {
      "id": "ne-home-m3",
-     "prompt": "What does Grandma mean by “Ask Jet”?",
+     "prompt": "Grandma says, “Babies grow. Ask Jet.” What does she mean?",
      "options": [
       {
        "id": "0",
-       "label": "Jet was little once, and now he is big"
+       "label": "Jet was a hungry baby once, and look how big he is now"
       },
       {
        "id": "1",
-       "label": "Jet knows where the food goes"
+       "label": "Jet knows where Sunny put all the food"
       },
       {
        "id": "2",
-       "label": "Jet ate all the sugar"
+       "label": "Jet can tell Gus what to give Sunny next"
       }
      ],
      "answer": "0",
@@ -10011,19 +10011,19 @@
    "questions": [
     {
      "id": "ne-home-q1",
-     "prompt": "Why did the kitchen smell like cake?",
+     "prompt": "Why did the kitchen begin to smell like cake?",
      "options": [
       {
        "id": "0",
-       "label": "Sunny’s fire made the sugar hot"
+       "label": "Sunny’s fire went into the sugar and made it hot"
       },
       {
        "id": "1",
-       "label": "Grandma made a cake"
+       "label": "Grandma put a cake on the table for everybody"
       },
       {
        "id": "2",
-       "label": "Gus came in with a cake"
+       "label": "Sunny ate a biscuit, and biscuits are sweet"
       }
      ],
      "answer": "0",
@@ -10032,19 +10032,19 @@
     },
     {
      "id": "ne-home-q2",
-     "prompt": "Why does Grax want the eggs, as Oren tells it?",
+     "prompt": "Why is a baby’s first fire such strong magic, as Oren tells it?",
      "options": [
       {
        "id": "0",
-       "label": "A baby’s first fire is very strong magic"
+       "label": "It is new, and nothing bad has ever been near it"
       },
       {
        "id": "1",
-       "label": "He wants baby dragons to play with"
+       "label": "It is gold, like the sun"
       },
       {
        "id": "2",
-       "label": "He is very hungry"
+       "label": "It is the most big and hot fire there is"
       }
      ],
      "answer": "0",
@@ -10052,19 +10052,19 @@
     },
     {
      "id": "ne-home-q3",
-     "prompt": "Why is it good that Sunny saw Jet first?",
+     "prompt": "Why does Jet sit by the window and not eat?",
      "options": [
       {
        "id": "0",
-       "label": "Vorn wanted the babies to see only him"
+       "label": "He is thinking about what Vorn said about the babies"
       },
       {
        "id": "1",
-       "label": "Sunny can only see green things"
+       "label": "He ate before everybody else"
       },
       {
        "id": "2",
-       "label": "Jet wants to be a king"
+       "label": "He wants Pip to come home first"
       }
      ],
      "answer": "0",
@@ -10072,19 +10072,19 @@
     },
     {
      "id": "ne-home-q4",
-     "prompt": "What will they do tomorrow?",
+     "prompt": "What is the plan at the end of the evening?",
      "options": [
       {
        "id": "0",
-       "label": "Go to Oren’s tower to look at an old book"
+       "label": "Look in Oren’s old book for a way to help"
       },
       {
        "id": "1",
-       "label": "Fly to Vorn’s castle"
+       "label": "Fly to the castle that night to get Pip"
       },
       {
        "id": "2",
-       "label": "Make a cake for Sunny"
+       "label": "Wait at home until the rain stops"
       }
      ],
      "answer": "0",
@@ -10163,19 +10163,19 @@
    "questions": [
     {
      "id": "ne-book-m1",
-     "prompt": "What is the title of the old book?",
+     "prompt": "Artus read the gold letters: “The Book of the Sky.” What are those words?",
      "options": [
       {
        "id": "0",
-       "label": "The Book of the Sky"
+       "label": "The title, the name of the book"
       },
       {
        "id": "1",
-       "label": "The Book of Storms"
+       "label": "The first line of a poem"
       },
       {
        "id": "2",
-       "label": "The Sky Dragons"
+       "label": "The name of the one who wrote it"
       }
      ],
      "answer": "0",
@@ -10184,19 +10184,19 @@
     },
     {
      "id": "ne-book-m2",
-     "prompt": "Who wrote the book?",
+     "prompt": "The old queen wrote the book. When did she do it?",
      "options": [
       {
        "id": "0",
-       "label": "The old queen of the sky dragons"
+       "label": "Long ago, before Rubi and Vorn came out of their eggs"
       },
       {
        "id": "1",
-       "label": "Oren, when he was young"
+       "label": "Last spring, after Vorn took the eggs"
       },
       {
        "id": "2",
-       "label": "Rubi, last spring"
+       "label": "When Oren was a boy at school"
       }
      ],
      "answer": "0",
@@ -10205,19 +10205,19 @@
     },
     {
      "id": "ne-book-m3",
-     "prompt": "Why did Artus stop at one sentence?",
+     "prompt": "Why did Artus shout “Here!”?",
      "options": [
       {
        "id": "0",
-       "label": "It was about nets of lightning"
+       "label": "The sentence was about nets of lightning, like the one on Rubi"
       },
       {
        "id": "1",
-       "label": "The words were too long"
+       "label": "It was the first sentence he could read with no help"
       },
       {
        "id": "2",
-       "label": "Oren told him to stop"
+       "label": "It had Vorn’s name in it"
       }
      ],
      "answer": "0",
@@ -10288,19 +10288,19 @@
    "questions": [
     {
      "id": "ne-book-q1",
-     "prompt": "What does the book say about a net of lightning?",
+     "prompt": "Why did Jet say “Then it is no good”?",
      "options": [
       {
        "id": "0",
-       "label": "Fire and claws can’t break it"
+       "label": "The book said fire and claws can’t break a net of lightning"
       },
       {
        "id": "1",
-       "label": "It is easy to break"
+       "label": "The book had no chapter about nets"
       },
       {
        "id": "2",
-       "label": "Only a queen can make it"
+       "label": "Artus could not read the long words"
       }
      ],
      "answer": "0",
@@ -10308,40 +10308,40 @@
     },
     {
      "id": "ne-book-q2",
-     "prompt": "In the poem, what holds all the other lines?",
+     "prompt": "How could Artus tell that the end of the chapter was a poem?",
      "options": [
       {
        "id": "0",
-       "label": "One true line"
+       "label": "The lines were short, and some words at the end sound the same"
       },
       {
        "id": "1",
-       "label": "The biggest line"
+       "label": "It was in big gold letters"
       },
       {
        "id": "2",
-       "label": "The last line"
+       "label": "It had music with it"
       }
      ],
      "answer": "0",
-     "page": 3,
+     "page": 2,
      "word": "poem"
     },
     {
      "id": "ne-book-q3",
-     "prompt": "Why could Artus not read the ending of the chapter?",
+     "prompt": "Why did the chapter have a beginning but no ending?",
      "options": [
       {
        "id": "0",
-       "label": "Somebody cut the last page out of the book"
+       "label": "Somebody cut the last page out, a long time ago"
       },
       {
        "id": "1",
-       "label": "The words were too small"
+       "label": "The old queen did not write an ending"
       },
       {
        "id": "2",
-       "label": "It was too dark in the tower"
+       "label": "The rain made the last page wet"
       }
      ],
      "answer": "0",
@@ -10354,15 +10354,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Jet’s fire is new and little"
+       "label": "Jet’s fire is new and little, like in the last line"
       },
       {
        "id": "1",
-       "label": "Jet is a king"
+       "label": "Jet is the true line in the net"
       },
       {
        "id": "2",
-       "label": "Jet wrote the poem"
+       "label": "Jet found the book in the tower"
       }
      ],
      "answer": "0",
@@ -10443,19 +10443,19 @@
    "questions": [
     {
      "id": "ne-web-m1",
-     "prompt": "What did the snail do when Sunny looked at it?",
+     "prompt": "Why could the snail hide from Sunny so quickly?",
      "options": [
       {
        "id": "0",
-       "label": "It went into its house"
+       "label": "It carries its house on its back"
       },
       {
        "id": "1",
-       "label": "It ran away very quickly"
+       "label": "It went into the ground, like the worm"
       },
       {
        "id": "2",
-       "label": "It jumped on her nose"
+       "label": "It can go very fast"
       }
      ],
      "answer": "0",
@@ -10464,19 +10464,19 @@
     },
     {
      "id": "ne-web-m2",
-     "prompt": "What did the ant show Jet?",
+     "prompt": "What did Artus want Jet to learn from the ant?",
      "options": [
       {
        "id": "0",
-       "label": "Small is not the same as weak"
+       "label": "Something small can still be very strong"
       },
       {
        "id": "1",
-       "label": "Ants can fly"
+       "label": "Ants like bread more than dragons do"
       },
       {
        "id": "2",
-       "label": "Bread is the best food"
+       "label": "You must carry food home for the babies"
       }
      ],
      "answer": "0",
@@ -10485,19 +10485,19 @@
     },
     {
      "id": "ne-web-m3",
-     "prompt": "Why did Jet shout “It is a net!”?",
+     "prompt": "Why did the spider’s web make Jet shout?",
      "options": [
       {
        "id": "0",
-       "label": "The spider’s web looked like a net of lightning"
+       "label": "It was a net, and they had to find a way to break a net"
       },
       {
        "id": "1",
-       "label": "He was caught in it"
+       "label": "The spider was going to catch Sunny"
       },
       {
        "id": "2",
-       "label": "Sunny was in it"
+       "label": "The butterfly was caught in it"
       }
      ],
      "answer": "0",
@@ -10566,19 +10566,19 @@
    "questions": [
     {
      "id": "ne-web-q1",
-     "prompt": "What will the web do if the true line goes?",
+     "prompt": "What will the web do if somebody cuts the one true line?",
      "options": [
       {
        "id": "0",
-       "label": "The whole web will fall"
+       "label": "The whole web falls"
       },
       {
        "id": "1",
-       "label": "Nothing will change"
+       "label": "Only that one line falls"
       },
       {
        "id": "2",
-       "label": "The web will get bigger"
+       "label": "Nothing changes"
       }
      ],
      "answer": "0",
@@ -10586,19 +10586,19 @@
     },
     {
      "id": "ne-web-q2",
-     "prompt": "What is a false line?",
+     "prompt": "If you cut a false line, what will the web do?",
      "options": [
       {
        "id": "0",
-       "label": "A line that is not the true one"
+       "label": "Nothing changes, and the web stays up"
       },
       {
        "id": "1",
-       "label": "A line that hurts"
+       "label": "The whole web falls down"
       },
       {
        "id": "2",
-       "label": "A line at the very top"
+       "label": "The spider falls out of the web"
       }
      ],
      "answer": "0",
@@ -10607,19 +10607,19 @@
     },
     {
      "id": "ne-web-q3",
-     "prompt": "How do you find the true line?",
+     "prompt": "How can you tell the true line from a false one?",
      "options": [
       {
        "id": "0",
-       "label": "The whole web moves when you touch it"
+       "label": "Touch it, and the whole web moves"
       },
       {
        "id": "1",
-       "label": "It is the biggest line"
+       "label": "Touch it, and only that one line moves"
       },
       {
        "id": "2",
-       "label": "It is the only red line"
+       "label": "It is the biggest line"
       }
      ],
      "answer": "0",
@@ -10627,19 +10627,19 @@
     },
     {
      "id": "ne-web-q4",
-     "prompt": "Why must Jet pick the right line quickly?",
+     "prompt": "Why must Jet pick the right line quickly at the gate?",
      "options": [
       {
        "id": "0",
-       "label": "The lightning hurts every time he touches it"
+       "label": "Every line he touches hurts him"
       },
       {
        "id": "1",
-       "label": "The spider wants to sleep"
+       "label": "The spider will only help them for one day"
       },
       {
        "id": "2",
-       "label": "It will rain soon"
+       "label": "His little fire goes out at night"
       }
      ],
      "answer": "0",
@@ -10721,19 +10721,19 @@
    "questions": [
     {
      "id": "ne-gate-m1",
-     "prompt": "What is it to set off?",
+     "prompt": "“Early the next morning, they set off.” What did they do?",
      "options": [
       {
        "id": "0",
-       "label": "To begin a journey"
+       "label": "They began their journey"
       },
       {
        "id": "1",
-       "label": "To go to sleep"
+       "label": "They put Sunny to bed"
       },
       {
        "id": "2",
-       "label": "To stop and sit down"
+       "label": "They stopped to rest"
       }
      ],
      "answer": "0",
@@ -10742,19 +10742,19 @@
     },
     {
      "id": "ne-gate-m2",
-     "prompt": "What were the holes in the net like?",
+     "prompt": "Which of these is like the holes in Rubi’s net?",
      "options": [
       {
        "id": "0",
-       "label": "Square, like a window"
+       "label": "A window, with four sides that are the same"
       },
       {
        "id": "1",
-       "label": "Round, like an egg"
+       "label": "An egg, round and white"
       },
       {
        "id": "2",
-       "label": "Long, like a tail"
+       "label": "A spider’s web, with long thin lines"
       }
      ],
      "answer": "0",
@@ -10763,19 +10763,19 @@
     },
     {
      "id": "ne-gate-m3",
-     "prompt": "What was the fur of the storm wolves?",
+     "prompt": "What was the fur of the storm wolves like?",
      "options": [
       {
        "id": "0",
-       "label": "Grey cloud, with little lightning on it"
+       "label": "Grey cloud, with little lightning coming off it"
       },
       {
        "id": "1",
-       "label": "Soft and red"
+       "label": "Long and red, like Rubi’s wings"
       },
       {
        "id": "2",
-       "label": "Grey stone"
+       "label": "Silver, like Vorn’s eyes"
       }
      ],
      "answer": "0",
@@ -10848,19 +10848,19 @@
    "questions": [
     {
      "id": "ne-gate-q1",
-     "prompt": "Why did Flint fly right over the storm wolves?",
+     "prompt": "Why did Flint shout “Come and catch me!” to the wolves?",
      "options": [
       {
        "id": "0",
-       "label": "So they would go after him and not Jet"
+       "label": "So they would run after him, away from the rock"
       },
       {
        "id": "1",
-       "label": "He wanted to fight them"
+       "label": "He wanted to fight all six of them"
       },
       {
        "id": "2",
-       "label": "He did not see them"
+       "label": "He wanted to show Jet how fast he was"
       }
      ],
      "answer": "0",
@@ -10868,19 +10868,19 @@
     },
     {
      "id": "ne-gate-q2",
-     "prompt": "What will Rubi think about when she thinks of Jet?",
+     "prompt": "What did Rubi say when Jet told her he was sorry?",
      "options": [
       {
        "id": "0",
-       "label": "That he came back"
+       "label": "She will think of him as the one who came back"
       },
       {
        "id": "1",
-       "label": "That he opened the gate"
+       "label": "She is still angry about the gate"
       },
       {
        "id": "2",
-       "label": "That he is very little"
+       "label": "He must go home and stay there"
       }
      ],
      "answer": "0",
@@ -10888,19 +10888,19 @@
     },
     {
      "id": "ne-gate-q3",
-     "prompt": "When the wolves came back, there were double. How many were there?",
+     "prompt": "When the wolves came back, how many were there?",
      "options": [
       {
        "id": "0",
-       "label": "Twelve"
+       "label": "Twelve, double the six from before"
       },
       {
        "id": "1",
-       "label": "Six"
+       "label": "Six, the same as before"
       },
       {
        "id": "2",
-       "label": "Eight"
+       "label": "Eight, two more than before"
       }
      ],
      "answer": "0",
@@ -10909,19 +10909,19 @@
     },
     {
      "id": "ne-gate-q4",
-     "prompt": "What does Rubi mean by “I don’t think you are so little any more”?",
+     "prompt": "Why does Rubi say Jet is not so little any more?",
      "options": [
       {
        "id": "0",
-       "label": "Jet did something big and brave"
+       "label": "He did something big and brave for her"
       },
       {
        "id": "1",
-       "label": "Jet is as tall as she is"
+       "label": "He is now as big as she is"
       },
       {
        "id": "2",
-       "label": "Jet ate a lot of food"
+       "label": "His fire is now very big"
       }
      ],
      "answer": "0",
@@ -10996,7 +10996,7 @@
    "questions": [
     {
      "id": "ne-count-m1",
-     "prompt": "What is seventy plus ten?",
+     "prompt": "Sixty plus ten, plus ten more. How many dragons is that?",
      "options": [
       {
        "id": "0",
@@ -11004,7 +11004,7 @@
       },
       {
        "id": "1",
-       "label": "Sixty"
+       "label": "Seventy"
       },
       {
        "id": "2",
@@ -11017,19 +11017,19 @@
     },
     {
      "id": "ne-count-m2",
-     "prompt": "Why was the old green dragon angry?",
+     "prompt": "Why did the old green dragon not want Jet there?",
      "options": [
       {
        "id": "0",
-       "label": "Jet opened the gate, and Vorn took the eggs"
+       "label": "Jet opened the gate, and so Vorn has the eggs"
       },
       {
        "id": "1",
-       "label": "Jet was too small to help"
+       "label": "Jet was too young to help"
       },
       {
        "id": "2",
-       "label": "Jet sat on his rock"
+       "label": "Jet came with a boy and not with dragons"
       }
      ],
      "answer": "0",
@@ -11037,19 +11037,19 @@
     },
     {
      "id": "ne-count-m3",
-     "prompt": "Why didn’t Jet fly away this time?",
+     "prompt": "What made all the dragons go quiet?",
      "options": [
       {
        "id": "0",
-       "label": "He wanted to help, not run away"
+       "label": "Jet said that the mistake was his"
       },
       {
        "id": "1",
-       "label": "He was too tired"
+       "label": "Rubi made a great call"
       },
       {
        "id": "2",
-       "label": "Rubi held him"
+       "label": "Vorn’s storm came near"
       }
      ],
      "answer": "0",
@@ -11122,36 +11122,36 @@
      "options": [
       {
        "id": "0",
-       "label": "Artus took one egg, and that egg is Sunny"
+       "label": "Artus took one gold egg, and that egg is Sunny"
       },
       {
        "id": "1",
-       "label": "One egg was broken"
+       "label": "One egg broke in the storm"
       },
       {
        "id": "2",
-       "label": "One dragon was lost"
+       "label": "Vorn kept one egg for himself"
       }
      ],
      "answer": "0",
-     "page": 2,
+     "page": 1,
      "word": "minus"
     },
     {
      "id": "ne-count-q2",
-     "prompt": "How can eighty dragons carry ninety nine eggs?",
+     "prompt": "There are eighty dragons and ninety nine eggs. Why is that enough?",
      "options": [
       {
        "id": "0",
-       "label": "Big dragons can carry two, one in each claw"
+       "label": "Big dragons can carry two eggs, one in each claw"
       },
       {
        "id": "1",
-       "label": "They go there two times"
+       "label": "Pip and Jet will carry the rest"
       },
       {
        "id": "2",
-       "label": "The eggs can fly"
+       "label": "Some eggs are so small that one dragon can carry ten"
       }
      ],
      "answer": "0",
@@ -11160,19 +11160,19 @@
     },
     {
      "id": "ne-count-q3",
-     "prompt": "Why must somebody small go in first?",
+     "prompt": "Why does everybody look at Jet?",
      "options": [
       {
        "id": "0",
-       "label": "Small and quiet, with a little fire to break the net"
+       "label": "He is small and quiet, with a little fire that can break the net"
       },
       {
        "id": "1",
-       "label": "Small dragons are never scared"
+       "label": "He is the one who opened the gate"
       },
       {
        "id": "2",
-       "label": "Rubi is too old"
+       "label": "He is the only one who knows the castle"
       }
      ],
      "answer": "0",
@@ -11180,19 +11180,19 @@
     },
     {
      "id": "ne-count-q4",
-     "prompt": "Why did Artus think the castle was “too quiet”?",
+     "prompt": "Why does Artus think the castle is “too quiet”?",
      "options": [
       {
        "id": "0",
-       "label": "Vorn was not there"
+       "label": "Vorn should be there, but there is no sign of him"
       },
       {
        "id": "1",
-       "label": "The eggs were gone"
+       "label": "The eggs are not making any sound"
       },
       {
        "id": "2",
-       "label": "Flint was sleeping"
+       "label": "Everybody in the castle is sleeping"
       }
      ],
      "answer": "0",
@@ -11269,19 +11269,19 @@
    "questions": [
     {
      "id": "ne-knights-m1",
-     "prompt": "What were the knights on the stairs like?",
+     "prompt": "How were these knights different from real knights?",
      "options": [
       {
        "id": "0",
-       "label": "Grey stone, with no faces"
+       "label": "They were made of stone and had no faces"
       },
       {
        "id": "1",
-       "label": "Real men with swords"
+       "label": "They had no swords"
       },
       {
        "id": "2",
-       "label": "Wolves made of cloud"
+       "label": "They were very small"
       }
      ],
      "answer": "0",
@@ -11290,40 +11290,40 @@
     },
     {
      "id": "ne-knights-m2",
-     "prompt": "What is a quarter?",
+     "prompt": "Three quarters of the gold sun were black. What did that tell Artus?",
      "options": [
       {
        "id": "0",
-       "label": "One of four pieces that are all as big as each other"
+       "label": "They only had one quarter of the time"
       },
       {
        "id": "1",
-       "label": "Half of something"
+       "label": "Three knights could move"
       },
       {
        "id": "2",
-       "label": "A kind of door"
+       "label": "The door would open three times"
       }
      ],
      "answer": "0",
-     "page": 3,
+     "page": 4,
      "word": "quarter"
     },
     {
      "id": "ne-knights-m3",
-     "prompt": "The holes in the two nets were equal. What does that tell you?",
+     "prompt": "The holes in the two nets were equal. What does that mean?",
      "options": [
       {
        "id": "0",
-       "label": "They were all as big as each other"
+       "label": "Every hole was as big as every other hole"
       },
       {
        "id": "1",
-       "label": "They were very big"
+       "label": "One net was inside the other net"
       },
       {
        "id": "2",
-       "label": "They were all red"
+       "label": "The holes were too small for a claw"
       }
      ],
      "answer": "0",
@@ -11397,7 +11397,7 @@
    "questions": [
     {
      "id": "ne-knights-q1",
-     "prompt": "Why was the second net not so easy?",
+     "prompt": "Why was the second net not so easy as the first?",
      "options": [
       {
        "id": "0",
@@ -11405,11 +11405,11 @@
       },
       {
        "id": "1",
-       "label": "It was made of stone"
+       "label": "Jet’s fire was gone"
       },
       {
        "id": "2",
-       "label": "Pip would not keep still"
+       "label": "The knights were already on the stairs"
       }
      ],
      "answer": "0",
@@ -11417,19 +11417,19 @@
     },
     {
      "id": "ne-knights-q2",
-     "prompt": "What does Jet mean by “Little by little”?",
+     "prompt": "Pip asks, “When did you get so big?” What does Jet mean by “Little by little”?",
      "options": [
       {
        "id": "0",
-       "label": "He grew slowly, a bit every day"
+       "label": "He grew slowly, a bit at a time"
       },
       {
        "id": "1",
-       "label": "He is still very little"
+       "label": "He is still a little dragon"
       },
       {
        "id": "2",
-       "label": "He came up the stairs slowly"
+       "label": "He broke the net line by line"
       }
      ],
      "answer": "0",
@@ -11437,19 +11437,19 @@
     },
     {
      "id": "ne-knights-q3",
-     "prompt": "What did the knights do when the time was finished?",
+     "prompt": "What did the stone knights do when the time was finished?",
      "options": [
       {
        "id": "0",
-       "label": "They began to walk up the stairs"
+       "label": "The sun on the door went all black, and they began to walk up"
       },
       {
        "id": "1",
-       "label": "They went to sleep"
+       "label": "They went to sleep on the stairs"
       },
       {
        "id": "2",
-       "label": "They opened the window"
+       "label": "They opened the big window"
       }
      ],
      "answer": "0",
@@ -11458,7 +11458,7 @@
     },
     {
      "id": "ne-knights-q4",
-     "prompt": "Why does Pip say they are brothers now?",
+     "prompt": "Why does Pip call Jet his brother?",
      "options": [
       {
        "id": "0",
@@ -11466,11 +11466,11 @@
       },
       {
        "id": "1",
-       "label": "They have the same mother"
+       "label": "They came out of the same egg"
       },
       {
        "id": "2",
-       "label": "They are as big as each other"
+       "label": "Jet is now as big as Pip"
       }
      ],
      "answer": "0",
@@ -11553,7 +11553,7 @@
    "questions": [
     {
      "id": "ne-hatch-m1",
-     "prompt": "What came out of the sixth egg?",
+     "prompt": "Count the eggs as they open. What came out of the sixth egg?",
      "options": [
       {
        "id": "0",
@@ -11565,7 +11565,7 @@
       },
       {
        "id": "2",
-       "label": "A gold baby"
+       "label": "A green baby"
       }
      ],
      "answer": "0",
@@ -11574,7 +11574,7 @@
     },
     {
      "id": "ne-hatch-m2",
-     "prompt": "Why did Vorn want to be the first face the babies saw?",
+     "prompt": "Why did Vorn want the babies to see him first?",
      "options": [
       {
        "id": "0",
@@ -11582,11 +11582,11 @@
       },
       {
        "id": "1",
-       "label": "So they would not be scared"
+       "label": "So they would not be scared of the storm"
       },
       {
        "id": "2",
-       "label": "So he could see them grow"
+       "label": "So he could count them"
       }
      ],
      "answer": "0",
@@ -11594,19 +11594,19 @@
     },
     {
      "id": "ne-hatch-m3",
-     "prompt": "What is it to skip?",
+     "prompt": "The babies skip all over Jet. How do they move?",
      "options": [
       {
        "id": "0",
-       "label": "To jump on one foot and then the other"
+       "label": "They jump on one foot, then the other"
       },
       {
        "id": "1",
-       "label": "To fly up very high"
+       "label": "They fly up high"
       },
       {
        "id": "2",
-       "label": "To go to sleep"
+       "label": "They sleep on his back"
       }
      ],
      "answer": "0",
@@ -11676,19 +11676,19 @@
    "questions": [
     {
      "id": "ne-hatch-q1",
-     "prompt": "What is a trip?",
+     "prompt": "Why is it a trip and not a long journey?",
      "options": [
       {
        "id": "0",
-       "label": "A short journey to a place and back"
+       "label": "They went to a place and came back again"
       },
       {
        "id": "1",
-       "label": "A long sleep"
+       "label": "It was very long and very cold"
       },
       {
        "id": "2",
-       "label": "A kind of egg"
+       "label": "They went by train"
       }
      ],
      "answer": "0",
@@ -11701,15 +11701,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Vorn was not in his castle, and Jet did not know why"
+       "label": "Vorn was never in his castle, and Jet did not know why"
       },
       {
        "id": "1",
-       "label": "He was too tired to fly"
+       "label": "He was too tired to fly home"
       },
       {
        "id": "2",
-       "label": "He wanted to ride on Pip"
+       "label": "Artus wanted to ride on him"
       }
      ],
      "answer": "0",
@@ -11721,15 +11721,15 @@
      "options": [
       {
        "id": "0",
-       "label": "To take Sunny while they were away"
+       "label": "He went to Grandma’s house to take Sunny"
       },
       {
        "id": "1",
-       "label": "He was scared of Rubi"
+       "label": "He was scared of Rubi’s dragons"
       },
       {
        "id": "2",
-       "label": "To find more eggs"
+       "label": "He went to look for more eggs"
       }
      ],
      "answer": "0",
@@ -11737,19 +11737,19 @@
     },
     {
      "id": "ne-hatch-q4",
-     "prompt": "What clue did Vorn lose?",
+     "prompt": "What clue could help them find Sunny?",
      "options": [
       {
        "id": "0",
-       "label": "A ticket for the train to the city"
+       "label": "A train ticket that Vorn lost on the way out"
       },
       {
        "id": "1",
-       "label": "His grey coat"
+       "label": "The broken kitchen window"
       },
       {
        "id": "2",
-       "label": "The black stone"
+       "label": "The sleeping spell on Grandma"
       }
      ],
      "answer": "0",
@@ -11831,19 +11831,19 @@
    "questions": [
     {
      "id": "tm-clue-m1",
-     "prompt": "Why did Artus want clues first?",
+     "prompt": "Why did Artus stop Jet from flying after Vorn at once?",
      "options": [
       {
        "id": "0",
-       "label": "If they go the wrong way, they can lose Sunny"
+       "label": "If they go the wrong way, they could lose Sunny"
       },
       {
        "id": "1",
-       "label": "He was too tired to fly"
+       "label": "Jet was still too tired after the castle"
       },
       {
        "id": "2",
-       "label": "Jet was hurt"
+       "label": "They had to wait for Pip"
       }
      ],
      "answer": "0",
@@ -11851,40 +11851,40 @@
     },
     {
      "id": "tm-clue-m2",
-     "prompt": "How did Artus know that Vorn came in as a man?",
+     "prompt": "What did the shoe in the mud tell Artus?",
      "options": [
       {
        "id": "0",
-       "label": "A dragon has claws, but this was a shoe"
+       "label": "Vorn came in as a man, not as a dragon"
       },
       {
        "id": "1",
-       "label": "Grandma told him"
+       "label": "Vorn came in through the window"
       },
       {
        "id": "2",
-       "label": "He saw him in the window"
+       "label": "Grandma went out into the garden"
       }
      ],
      "answer": "0",
-     "page": 3,
+     "page": 2,
      "word": "shoe"
     },
     {
      "id": "tm-clue-m3",
-     "prompt": "How did Grandma know it was Monday?",
+     "prompt": "Today is Monday, and yesterday was Sunday. What is yesterday?",
      "options": [
       {
        "id": "0",
-       "label": "Yesterday was Sunday"
+       "label": "The day before today"
       },
       {
        "id": "1",
-       "label": "It said so on the ticket"
+       "label": "The day after today"
       },
       {
        "id": "2",
-       "label": "There was a train that day"
+       "label": "This morning"
       }
      ],
      "answer": "0",
@@ -11958,40 +11958,40 @@
    "questions": [
     {
      "id": "tm-clue-q1",
-     "prompt": "Why can’t they fly to the city?",
+     "prompt": "Why can’t Jet just fly into the city?",
      "options": [
       {
        "id": "0",
-       "label": "People would see a dragon, and Vorn would know they are coming"
+       "label": "People would run and shout, and Vorn would know they are coming"
       },
       {
        "id": "1",
-       "label": "The city is too cold"
+       "label": "It is a long way to the city for him to fly"
       },
       {
        "id": "2",
-       "label": "Jet is too small"
+       "label": "The city has no place for a dragon to come down"
       }
      ],
      "answer": "0",
-     "page": 1,
+     "page": 2,
      "word": "city"
     },
     {
      "id": "tm-clue-q2",
-     "prompt": "What did they find at the station?",
+     "prompt": "How did they know Vorn took Sunny through the station?",
      "options": [
       {
        "id": "0",
-       "label": "A little gold scale from Sunny"
+       "label": "They found a little gold scale from Sunny"
       },
       {
        "id": "1",
-       "label": "Vorn’s grey coat"
+       "label": "A man at the station saw him"
       },
       {
        "id": "2",
-       "label": "A black stone"
+       "label": "His shoe was in the mud there"
       }
      ],
      "answer": "0",
@@ -12000,19 +12000,19 @@
     },
     {
      "id": "tm-clue-q3",
-     "prompt": "How many tickets did Oren want, and why?",
+     "prompt": "Why did Oren ask for a ticket for a dog?",
      "options": [
       {
        "id": "0",
-       "label": "Three, and one was for his dog"
+       "label": "So that nobody would know Jet is a dragon"
       },
       {
        "id": "1",
-       "label": "Two, for him and Artus"
+       "label": "He has a dog at home"
       },
       {
        "id": "2",
-       "label": "One, for Jet"
+       "label": "Dogs need two tickets"
       }
      ],
      "answer": "0",
@@ -12021,19 +12021,19 @@
     },
     {
      "id": "tm-clue-q4",
-     "prompt": "Why did Artus laugh so much?",
+     "prompt": "How long will Jet be a dog?",
      "options": [
       {
        "id": "0",
-       "label": "Jet was a big black dog and said “Woof”"
+       "label": "Only until tonight"
       },
       {
        "id": "1",
-       "label": "Oren fell over"
+       "label": "For ever"
       },
       {
        "id": "2",
-       "label": "The train was late"
+       "label": "Until they find Sunny"
       }
      ],
      "answer": "0",
@@ -12111,19 +12111,19 @@
    "questions": [
     {
      "id": "tm-train-m1",
-     "prompt": "What does an engine do?",
+     "prompt": "What made the white smoke and the great sound?",
      "options": [
       {
        "id": "0",
-       "label": "It makes a train or a car go"
+       "label": "The engine at the head of the train"
       },
       {
        "id": "1",
-       "label": "It makes the train stop"
+       "label": "The driver at his window"
       },
       {
        "id": "2",
-       "label": "It opens the doors"
+       "label": "The rain on the roof"
       }
      ],
      "answer": "0",
@@ -12132,11 +12132,11 @@
     },
     {
      "id": "tm-train-m2",
-     "prompt": "Why did Artus say Jet was his pet?",
+     "prompt": "Why did Artus say that Jet was his pet?",
      "options": [
       {
        "id": "0",
-       "label": "Nobody on the train can know who they are"
+       "label": "So nobody on the train would know Jet is a dragon"
       },
       {
        "id": "1",
@@ -12144,7 +12144,7 @@
       },
       {
        "id": "2",
-       "label": "The girl wanted a pet"
+       "label": "The girl wanted a pet too"
       }
      ],
      "answer": "0",
@@ -12153,19 +12153,19 @@
     },
     {
      "id": "tm-train-m3",
-     "prompt": "Why did Jet jump under Oren’s coat?",
+     "prompt": "Why is it funny that Jet jumped under Oren’s coat?",
      "options": [
       {
        "id": "0",
-       "label": "The kitten made an angry sound at him"
+       "label": "A big dragon was afraid of a little kitten"
       },
       {
        "id": "1",
-       "label": "He was cold"
+       "label": "Dogs can’t get under a coat"
       },
       {
        "id": "2",
-       "label": "The train stopped"
+       "label": "The kitten wanted his biscuit"
       }
      ],
      "answer": "0",
@@ -12241,19 +12241,19 @@
    "questions": [
     {
      "id": "tm-train-q1",
-     "prompt": "How did Jet know that Vorn was on the train?",
+     "prompt": "How did Jet find out that Vorn was on the train?",
      "options": [
       {
        "id": "0",
-       "label": "He found a little piece of cold grey cloud"
+       "label": "His nose took him to a little piece of cold grey cloud"
       },
       {
        "id": "1",
-       "label": "He saw Vorn"
+       "label": "He saw Vorn at the end of the train"
       },
       {
        "id": "2",
-       "label": "The girl told him"
+       "label": "The man in the red hat told him"
       }
      ],
      "answer": "0",
@@ -12261,19 +12261,19 @@
     },
     {
      "id": "tm-train-q2",
-     "prompt": "Where does the man in the grey coat go every Monday?",
+     "prompt": "Who told Artus where the man in the grey coat goes?",
      "options": [
       {
        "id": "0",
-       "label": "To the toy shop on Long Street"
+       "label": "An old man by the door"
       },
       {
        "id": "1",
-       "label": "To the zoo"
+       "label": "The little girl with the kitten"
       },
       {
        "id": "2",
-       "label": "To the station by the river"
+       "label": "The man in the red hat"
       }
      ],
      "answer": "0",
@@ -12285,15 +12285,15 @@
      "options": [
       {
        "id": "0",
-       "label": "He thinks he knows who the toy maker is"
+       "label": "He thinks the toy maker is Max, who made little dragons of wood"
       },
       {
        "id": "1",
-       "label": "He was ill"
+       "label": "He was cold from the piece of cloud"
       },
       {
        "id": "2",
-       "label": "The train was too fast"
+       "label": "He was afraid of the big city"
       }
      ],
      "answer": "0",
@@ -12301,19 +12301,19 @@
     },
     {
      "id": "tm-train-q4",
-     "prompt": "What did the driver do at the end?",
+     "prompt": "What did the driver do at the end of the trip?",
      "options": [
       {
        "id": "0",
-       "label": "He drove the train into a big station with a glass roof"
+       "label": "He drove the train slowly into a big station"
       },
       {
        "id": "1",
-       "label": "He got out and ran away"
+       "label": "He stopped the train on the long bridge"
       },
       {
        "id": "2",
-       "label": "He stopped the train on the bridge"
+       "label": "He got off at a small station in the hills"
       }
      ],
      "answer": "0",
@@ -12393,7 +12393,7 @@
    "questions": [
     {
      "id": "tm-street-m1",
-     "prompt": "How is the city different from the country, as Oren tells it?",
+     "prompt": "How is the country different from the city, as Oren tells it?",
      "options": [
       {
        "id": "0",
@@ -12401,11 +12401,11 @@
       },
       {
        "id": "1",
-       "label": "The country has more people"
+       "label": "The country has more people and more buses"
       },
       {
        "id": "2",
-       "label": "The city has more fields"
+       "label": "In the country, nobody has a bag"
       }
      ],
      "answer": "0",
@@ -12414,19 +12414,19 @@
     },
     {
      "id": "tm-street-m2",
-     "prompt": "What is a truck?",
+     "prompt": "What went by so close that the water went all over them?",
      "options": [
       {
        "id": "0",
-       "label": "A big car that carries heavy things"
+       "label": "A truck, a big car that carries heavy things"
       },
       {
        "id": "1",
-       "label": "A long car that carries a lot of people"
+       "label": "A red bus full of people"
       },
       {
        "id": "2",
-       "label": "A bike with two wheels"
+       "label": "A boy on a bike"
       }
      ],
      "answer": "0",
@@ -12435,19 +12435,19 @@
     },
     {
      "id": "tm-street-m3",
-     "prompt": "Why did the woman go to the other side of the street?",
+     "prompt": "Why did one woman go to the other side of the street?",
      "options": [
       {
        "id": "0",
-       "label": "She was afraid of the big dog"
+       "label": "She was afraid of the very big dog"
       },
       {
        "id": "1",
-       "label": "Her bus was there"
+       "label": "Her bus was on the other side"
       },
       {
        "id": "2",
-       "label": "She knew Artus"
+       "label": "She wanted to go to the zoo"
       }
      ],
      "answer": "0",
@@ -12519,19 +12519,19 @@
    "questions": [
     {
      "id": "tm-street-q1",
-     "prompt": "Why didn’t Artus go into the shop at once?",
+     "prompt": "Why did Artus look at the shop from across the street first?",
      "options": [
       {
        "id": "0",
-       "label": "A good detective looks first"
+       "label": "A good detective looks before going in"
       },
       {
        "id": "1",
-       "label": "The shop was closed"
+       "label": "The red door was closed"
       },
       {
        "id": "2",
-       "label": "Oren said no"
+       "label": "He wanted to get on a bus"
       }
      ],
      "answer": "0",
@@ -12539,19 +12539,19 @@
     },
     {
      "id": "tm-street-q2",
-     "prompt": "Why did the dragons in the window make Artus think?",
+     "prompt": "Why did the toy dragons in the window make Artus think?",
      "options": [
       {
        "id": "0",
-       "label": "A man in the city can’t know what Rubi and Vorn look like"
+       "label": "They looked like Rubi and Vorn, and a man in the city can’t know them"
       },
       {
        "id": "1",
-       "label": "They were very good toys"
+       "label": "They were better than his own toys"
       },
       {
        "id": "2",
-       "label": "They were red and blue"
+       "label": "There was no green one like Jet"
       }
      ],
      "answer": "0",
@@ -12559,19 +12559,19 @@
     },
     {
      "id": "tm-street-q3",
-     "prompt": "What did the two women say about the toy maker?",
+     "prompt": "What did the two women think of the toy maker?",
      "options": [
       {
        "id": "0",
-       "label": "He makes toys so that children smile"
+       "label": "He is a kind old man who makes children smile"
       },
       {
        "id": "1",
-       "label": "He is very old and ill"
+       "label": "His toys are too much money"
       },
       {
        "id": "2",
-       "label": "He is not kind"
+       "label": "He is not kind to children"
       }
      ],
      "answer": "0",
@@ -12580,19 +12580,19 @@
     },
     {
      "id": "tm-street-q4",
-     "prompt": "What did the toy maker do in the window of his shop?",
+     "prompt": "What did the toy maker do when he saw Artus from his shop?",
      "options": [
       {
        "id": "0",
-       "label": "He looked right at Artus and smiled"
+       "label": "He looked right at him and smiled"
       },
       {
        "id": "1",
-       "label": "He closed the shop"
+       "label": "He put on his black glove"
       },
       {
        "id": "2",
-       "label": "He put a sign in the window"
+       "label": "He closed the red door"
       }
      ],
      "answer": "0",
@@ -12676,19 +12676,19 @@
    "questions": [
     {
      "id": "tm-shop-m1",
-     "prompt": "What was not right with the puzzle?",
+     "prompt": "What was not right with the puzzle on the table?",
      "options": [
       {
        "id": "0",
-       "label": "One piece in the middle was not in it"
+       "label": "One piece in the middle was not there"
       },
       {
        "id": "1",
-       "label": "It was too big for the table"
+       "label": "It was a castle in the sea"
       },
       {
        "id": "2",
-       "label": "It was a puzzle of a dog"
+       "label": "Two of the pieces were the same"
       }
      ],
      "answer": "0",
@@ -12697,19 +12697,19 @@
     },
     {
      "id": "tm-shop-m2",
-     "prompt": "How did Artus know the toy maker’s voice?",
+     "prompt": "Artus knew the toy maker’s voice. Why was that bad?",
      "options": [
       {
        "id": "0",
-       "label": "From the black stone on Vorn’s chain"
+       "label": "It was the voice from the black stone and from his worst dreams"
       },
       {
        "id": "1",
-       "label": "From the train"
+       "label": "It was Oren’s voice"
       },
       {
        "id": "2",
-       "label": "From Oren’s tower"
+       "label": "It was the voice of the man on the train"
       }
      ],
      "answer": "0",
@@ -12717,23 +12717,23 @@
     },
     {
      "id": "tm-shop-m3",
-     "prompt": "What is the price of a thing?",
+     "prompt": "Why would the toy maker not tell Artus a price for the gold dragon?",
      "options": [
       {
        "id": "0",
-       "label": "How much money you have to pay for it"
+       "label": "No money was enough for that one"
       },
       {
        "id": "1",
-       "label": "The name of the thing"
+       "label": "Artus had no money"
       },
       {
        "id": "2",
-       "label": "Where you can buy it"
+       "label": "It was for his own little sister"
       }
      ],
      "answer": "0",
-     "page": 4,
+     "page": 5,
      "word": "price"
     }
    ]
@@ -12799,19 +12799,19 @@
    "questions": [
     {
      "id": "tm-shop-q1",
-     "prompt": "How do you know the toy maker knew who Jet was?",
+     "prompt": "How do you know the toy maker knew who the dog was?",
      "options": [
       {
        "id": "0",
-       "label": "He asked the dog if he wanted his baby back"
+       "label": "He asked the dog, “Do you want your baby back?”"
       },
       {
        "id": "1",
-       "label": "He said Jet’s name"
+       "label": "He gave the dog a biscuit"
       },
       {
        "id": "2",
-       "label": "He gave Jet a biscuit"
+       "label": "He said the dog had green eyes"
       }
      ],
      "answer": "0",
@@ -12819,19 +12819,19 @@
     },
     {
      "id": "tm-shop-q2",
-     "prompt": "What did Oren call the toy maker?",
+     "prompt": "Oren called him Max. What did the toy maker say to that?",
      "options": [
       {
        "id": "0",
-       "label": "Max"
+       "label": "Nobody calls him that now"
       },
       {
        "id": "1",
-       "label": "Grax"
+       "label": "He did not know a Max"
       },
       {
        "id": "2",
-       "label": "Vorn"
+       "label": "Max was his brother"
       }
      ],
      "answer": "0",
@@ -12839,19 +12839,19 @@
     },
     {
      "id": "tm-shop-q3",
-     "prompt": "What was in the red balloon?",
+     "prompt": "What would the red balloon do if the toy maker let it go?",
      "options": [
       {
        "id": "0",
-       "label": "A little piece of Vorn’s storm"
+       "label": "Storm would stop their train for a week"
       },
       {
        "id": "1",
-       "label": "Only air"
+       "label": "It would go up to the roof with the others"
       },
       {
        "id": "2",
-       "label": "Gold fire"
+       "label": "Sunny would come back"
       }
      ],
      "answer": "0",
@@ -12860,19 +12860,19 @@
     },
     {
      "id": "tm-shop-q4",
-     "prompt": "What will they do tonight?",
+     "prompt": "What is Artus’s plan at the end?",
      "options": [
       {
        "id": "0",
-       "label": "Come back when the shop is closed"
+       "label": "Watch, wait, and come back at night when the shop is closed"
       },
       {
        "id": "1",
-       "label": "Go home on the train"
+       "label": "Go home and wait for the toy maker to send Sunny"
       },
       {
        "id": "2",
-       "label": "Buy a toy for Sunny"
+       "label": "Come back in the morning and buy the gold dragon"
       }
      ],
      "answer": "0",
@@ -12949,19 +12949,19 @@
    "questions": [
     {
      "id": "tm-zoo-m1",
-     "prompt": "What happened at midnight?",
+     "prompt": "Why was Jet so happy at midnight?",
      "options": [
       {
        "id": "0",
-       "label": "Jet was a dragon again"
+       "label": "Oren’s magic was over, and he was a dragon again"
       },
       {
        "id": "1",
-       "label": "The shop closed"
+       "label": "The shop closed, and Vorn went home"
       },
       {
        "id": "2",
-       "label": "It began to rain"
+       "label": "Sunny flew to him"
       }
      ],
      "answer": "0",
@@ -12969,23 +12969,23 @@
     },
     {
      "id": "tm-zoo-m2",
-     "prompt": "Where did the little gold light go?",
+     "prompt": "Sunny went into the zoo. What kind of place is that?",
      "options": [
       {
        "id": "0",
-       "label": "Over the green gate, into the zoo"
+       "label": "A place where people keep animals so you can see them"
       },
       {
        "id": "1",
-       "label": "Into the toy shop"
+       "label": "A place where people make toys"
       },
       {
        "id": "2",
-       "label": "Up to the stars"
+       "label": "A place where trains stop"
       }
      ],
      "answer": "0",
-     "page": 2,
+     "page": 3,
      "word": "zoo"
     },
     {
@@ -12994,7 +12994,7 @@
      "options": [
       {
        "id": "0",
-       "label": "It turned its head to show them the way"
+       "label": "It turned its head to show which way to go"
       },
       {
        "id": "1",
@@ -13002,7 +13002,7 @@
       },
       {
        "id": "2",
-       "label": "It told Vorn where they were"
+       "label": "It told them Vorn was near"
       }
      ],
      "answer": "0",
@@ -13071,28 +13071,28 @@
    "questions": [
     {
      "id": "tm-zoo-q1",
-     "prompt": "How long were the elephant’s two white teeth?",
+     "prompt": "Where did Sunny hide?",
      "options": [
       {
        "id": "0",
-       "label": "As long as Artus"
+       "label": "Behind one of the elephant’s big ears"
       },
       {
        "id": "1",
-       "label": "As small as a mouse"
+       "label": "High up in the monkey’s tree"
       },
       {
        "id": "2",
-       "label": "As long as a train"
+       "label": "In the water with the frog"
       }
      ],
      "answer": "0",
-     "page": 1,
+     "page": 2,
      "word": "elephant"
     },
     {
      "id": "tm-zoo-q2",
-     "prompt": "How did the monkey help?",
+     "prompt": "How did the monkey help, with no words?",
      "options": [
       {
        "id": "0",
@@ -13100,11 +13100,11 @@
       },
       {
        "id": "1",
-       "label": "It took Sunny up the tree"
+       "label": "It took Sunny up into the tree"
       },
       {
        "id": "2",
-       "label": "It ate her banana"
+       "label": "It ran to get the mouse"
       }
      ],
      "answer": "0",
@@ -13113,19 +13113,19 @@
     },
     {
      "id": "tm-zoo-q3",
-     "prompt": "Who told them why the elephant hid Sunny?",
+     "prompt": "Why did the elephant hide Sunny, as the mouse tells it?",
      "options": [
       {
        "id": "0",
-       "label": "A little grey mouse"
+       "label": "Elephants never forget a baby that needs help, and she was scared"
       },
       {
        "id": "1",
-       "label": "The monkey"
+       "label": "The elephant wanted to keep her"
       },
       {
        "id": "2",
-       "label": "Sunny"
+       "label": "Sunny gave the elephant some banana"
       }
      ],
      "answer": "0",
@@ -13134,7 +13134,7 @@
     },
     {
      "id": "tm-zoo-q4",
-     "prompt": "How did Jet keep Sunny safe in the net?",
+     "prompt": "How did Jet keep Sunny safe when the net came down?",
      "options": [
       {
        "id": "0",
@@ -13142,11 +13142,11 @@
       },
       {
        "id": "1",
-       "label": "He flew away with her"
+       "label": "He gave her to Artus to hold"
       },
       {
        "id": "2",
-       "label": "He gave her to Artus"
+       "label": "He put his little fire on the true line"
       }
      ],
      "answer": "0",
@@ -13226,19 +13226,19 @@
    "questions": [
     {
      "id": "tm-den-m1",
-     "prompt": "What is a den?",
+     "prompt": "Why is the room under the shop called a den?",
      "options": [
       {
        "id": "0",
-       "label": "A secret room, like the home of a wild animal"
+       "label": "It is a secret room where somebody hides"
       },
       {
        "id": "1",
-       "label": "A big shop"
+       "label": "It is very messy"
       },
       {
        "id": "2",
-       "label": "A kind of glass box"
+       "label": "It is full of toys"
       }
      ],
      "answer": "0",
@@ -13247,19 +13247,19 @@
     },
     {
      "id": "tm-den-m2",
-     "prompt": "What was in every drawing on the walls?",
+     "prompt": "What do the drawings on the walls tell Oren about Max?",
      "options": [
       {
        "id": "0",
-       "label": "The black ring"
+       "label": "He can’t stop thinking about the black ring"
       },
       {
        "id": "1",
-       "label": "A dragon"
+       "label": "He likes to draw dragons"
       },
       {
        "id": "2",
-       "label": "A toy shop"
+       "label": "He wants to make new toys"
       }
      ],
      "answer": "0",
@@ -13276,11 +13276,11 @@
       },
       {
        "id": "1",
-       "label": "He can’t do magic"
+       "label": "He can’t do any magic"
       },
       {
        "id": "2",
-       "label": "Witches are very kind"
+       "label": "A witch is always kind"
       }
      ],
      "answer": "0",
@@ -13347,15 +13347,15 @@
    "questions": [
     {
      "id": "tm-den-q1",
-     "prompt": "How did Artus know the old page was from the Book of the Sky?",
+     "prompt": "How did Artus know the page came from the Book of the Sky?",
      "options": [
       {
        "id": "0",
-       "label": "The writing was the same"
+       "label": "The writing was the same, small and brown"
       },
       {
        "id": "1",
-       "label": "It said so at the top"
+       "label": "Its title was at the top"
       },
       {
        "id": "2",
@@ -13368,19 +13368,19 @@
     },
     {
      "id": "tm-den-q2",
-     "prompt": "What would the toy maker sell for a new ring?",
+     "prompt": "The toy maker would sell everything he has. What does that show?",
      "options": [
       {
        "id": "0",
-       "label": "Everything he has, his shop and all his toys"
+       "label": "He wants a new ring more than anything"
       },
       {
        "id": "1",
-       "label": "Only one toy"
+       "label": "He needs a lot of money"
       },
       {
        "id": "2",
-       "label": "Nothing at all"
+       "label": "He does not like his toys any more"
       }
      ],
      "answer": "0",
@@ -13393,15 +13393,15 @@
      "options": [
       {
        "id": "0",
-       "label": "He never had a friend"
+       "label": "He wanted a friend, but he never had one"
       },
       {
        "id": "1",
-       "label": "He wanted a ring"
+       "label": "He liked rings, even then"
       },
       {
        "id": "2",
-       "label": "He was very happy"
+       "label": "He made toys for money"
       }
      ],
      "answer": "0",
@@ -13410,23 +13410,23 @@
     },
     {
      "id": "tm-den-q4",
-     "prompt": "What does the last sentence on the page say?",
+     "prompt": "What did Max never think about on the old page?",
      "options": [
       {
        "id": "0",
-       "label": "Fire that is taken goes out. Fire that is given grows."
+       "label": "The ending: fire that is taken goes out"
       },
       {
        "id": "1",
-       "label": "Fire that is taken grows."
+       "label": "The beginning: how to take a baby’s fire"
       },
       {
        "id": "2",
-       "label": "Fire is only for kings."
+       "label": "The title of the chapter"
       }
      ],
      "answer": "0",
-     "page": 6
+     "page": 5
     }
    ]
   },
@@ -13505,15 +13505,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Sunny gave it to him"
+       "label": "Sunny gave it to him, all of it"
       },
       {
        "id": "1",
-       "label": "He took it from her"
+       "label": "He took it from her with the black stone"
       },
       {
        "id": "2",
-       "label": "The black stone gave it to him"
+       "label": "The toy maker gave it to him"
       }
      ],
      "answer": "0",
@@ -13521,19 +13521,19 @@
     },
     {
      "id": "tm-end-m2",
-     "prompt": "Why did Vorn go away?",
+     "prompt": "Why did Vorn go away without a word?",
      "options": [
       {
        "id": "0",
-       "label": "The toy maker said the fire was for Vorn, and it was not true"
+       "label": "The toy maker’s words to him were not true, and the ring was gone"
       },
       {
        "id": "1",
-       "label": "Jet hit him with fire"
+       "label": "Jet hit him with green fire"
       },
       {
        "id": "2",
-       "label": "He was scared of Sunny"
+       "label": "He was afraid of Sunny"
       }
      ],
      "answer": "0",
@@ -13545,15 +13545,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Maybe in a month"
+       "label": "Maybe in about four weeks"
       },
       {
        "id": "1",
-       "label": "Never"
+       "label": "Tomorrow"
       },
       {
        "id": "2",
-       "label": "Tomorrow morning"
+       "label": "Never"
       }
      ],
      "answer": "0",
@@ -13623,19 +13623,19 @@
    "questions": [
     {
      "id": "tm-end-q1",
-     "prompt": "How old was Sunny on her birthday?",
+     "prompt": "Why could Sunny have a party when she was only one week old?",
      "options": [
       {
        "id": "0",
-       "label": "One week old"
+       "label": "Grandma said a week was enough for a birthday party"
       },
       {
        "id": "1",
-       "label": "One month old"
+       "label": "Her egg opened on that day a year ago"
       },
       {
        "id": "2",
-       "label": "One year old"
+       "label": "It was Jet’s birthday too"
       }
      ],
      "answer": "0",
@@ -13644,19 +13644,19 @@
     },
     {
      "id": "tm-end-q2",
-     "prompt": "What was there no food of at the picnic?",
+     "prompt": "What food was at the picnic?",
      "options": [
       {
        "id": "0",
-       "label": "Salt"
+       "label": "Bread, meat, apples and biscuits, but no salt"
       },
       {
        "id": "1",
-       "label": "Biscuits"
+       "label": "Bread, meat and salt, but no biscuits"
       },
       {
        "id": "2",
-       "label": "Apples"
+       "label": "Only cake and lemon juice"
       }
      ],
      "answer": "0",
@@ -13673,11 +13673,11 @@
       },
       {
        "id": "1",
-       "label": "A teddy"
+       "label": "A red ball to play catch"
       },
       {
        "id": "2",
-       "label": "A red ball"
+       "label": "A song on Oren’s staff"
       }
      ],
      "answer": "0",
@@ -13686,19 +13686,19 @@
     },
     {
      "id": "tm-end-q4",
-     "prompt": "Who made the present, do you think?",
+     "prompt": "Who made the present, do you think, and how do you know?",
      "options": [
       {
        "id": "0",
-       "label": "The old toy maker, Max"
+       "label": "Max, because he made toys long ago for children who laughed at him"
       },
       {
        "id": "1",
-       "label": "Oren"
+       "label": "Oren, because he plays magic music"
       },
       {
        "id": "2",
-       "label": "Grandma"
+       "label": "Gus, because he made the picnic"
       }
      ],
      "answer": "0",

@@ -3,6 +3,7 @@
 // (voice-ch1314), whose manifest is loaded after the others, so nothing in the existing voice sets changes. Every word in an answer can be tapped, so answer words get
 // word clips (and meanings where a meaning exists). The chapters are still unreleased, so a trial build is read.
 // Usage: node docs/adventures/toy-maker-voice/make-voice-request.js
+// 7 December 2026 (r2): chapters 13-14 questions rewritten to be harder but fair; the request is rebuilt for the new prompts and answer words.
 const fs = require('fs'), path = require('path'), os = require('os'), { execFileSync } = require('child_process');
 const trial = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'blitz-voice-')), 'campaign.js');
 execFileSync(process.execPath, [path.join(__dirname, '../dark-wizard/build-campaign.js')], { env: { ...process.env, BLITZ_OUT: trial, BLITZ_CHAPTERS: '7,8,9,10,11,12,13,14' } });
@@ -30,7 +31,7 @@ for (const m of ms) for (const st of m.stories) {
   for (const q of st.questions) { add('q:' + q.id, q.prompt); words(q.prompt); for (const o of q.options) words(o.label); }
 }
 const slow = ['w:artus', 'w:jet', 'w:vorn', 'w:rubi', 'w:sunny', 'w:no', 'w:a', 'w:an', 'w:too', 'w:be', 'w:her', 'w:took', 'w:ant', 'w:bee', 'w:den', 'w:pet', 'w:bus', 'w:fur', 'w:set', 'w:pay', 'w:salt', 'w:pear', 'w:toy', 'w:shoe', 'w:woof', 'w:web', 'w:sell', 'w:skip', 'w:trip', 'w:met'];
-const request = { version: 'dark-wizard-ch1314-20261206-r1', campaign: 'dark-wizard', voice: 'af_heart', output: 'assets/adventures/dark-wizard/voice-ch1314',
+const request = { version: 'dark-wizard-ch1314-20261207-r2', campaign: 'dark-wizard', voice: 'af_heart', output: 'assets/adventures/dark-wizard/voice-ch1314',
   say: {}, slow: slow.filter(id => seen.has(id)), items };
 fs.writeFileSync(path.join(__dirname, 'voice-request.json'), JSON.stringify(request, null, 1));
 console.log(items.length, 'clips:', items.filter(i => i.id.startsWith('w:')).length, 'words,', items.filter(i => i.id.startsWith('m:')).length, 'meanings,', items.filter(i => i.id.startsWith('q:')).length, 'questions');

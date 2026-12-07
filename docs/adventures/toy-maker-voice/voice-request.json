@@ -1,5 +1,5 @@
 {
- "version": "dark-wizard-ch1314-20261206-r1",
+ "version": "dark-wizard-ch1314-20261207-r2",
  "campaign": "dark-wizard",
  "voice": "af_heart",
  "output": "assets/adventures/dark-wizard/voice-ch1314",
@@ -827,7 +827,7 @@
   },
   {
    "id": "m:sunny",
-   "text": "Sunny means the sun is out."
+   "text": "Sunny means the sun is out. Sunny is also the name of the little gold baby dragon."
   },
   {
    "id": "w:sweet",
@@ -851,15 +851,15 @@
   },
   {
    "id": "q:ne-home-m1",
-   "text": "What is a pear?"
+   "text": "Which fruit was green or yellow, and thin at the top?"
   },
   {
    "id": "q:ne-home-m2",
-   "text": "Why did gold fire come out of Sunny’s nose?"
+   "text": "Why did everybody laugh at Sunny in the kitchen?"
   },
   {
    "id": "q:ne-home-m3",
-   "text": "What does Grandma mean by “Ask Jet”?"
+   "text": "Grandma says, “Babies grow. Ask Jet.” What does she mean?"
   },
   {
    "id": "w:baby's",
@@ -879,19 +879,35 @@
   },
   {
    "id": "q:ne-home-q1",
-   "text": "Why did the kitchen smell like cake?"
+   "text": "Why did the kitchen begin to smell like cake?"
+  },
+  {
+   "id": "w:biscuits",
+   "text": "biscuits"
+  },
+  {
+   "id": "m:biscuits",
+   "text": "Biscuits are small, hard, sweet cakes."
   },
   {
    "id": "q:ne-home-q2",
-   "text": "Why does Grax want the eggs, as Oren tells it?"
+   "text": "Why is a baby’s first fire such strong magic, as Oren tells it?"
   },
   {
    "id": "q:ne-home-q3",
-   "text": "Why is it good that Sunny saw Jet first?"
+   "text": "Why does Jet sit by the window and not eat?"
   },
   {
    "id": "q:ne-home-q4",
-   "text": "What will they do tomorrow?"
+   "text": "What is the plan at the end of the evening?"
+  },
+  {
+   "id": "w:stops",
+   "text": "stops"
+  },
+  {
+   "id": "m:stops",
+   "text": "Stops means stop. It does not go on."
   },
   {
    "id": "w:letters",
@@ -911,15 +927,23 @@
   },
   {
    "id": "q:ne-book-m1",
-   "text": "What is the title of the old book?"
+   "text": "Artus read the gold letters: “The Book of the Sky.” What are those words?"
+  },
+  {
+   "id": "w:line",
+   "text": "line"
+  },
+  {
+   "id": "m:line",
+   "text": "A line is long and thin, like the lines in a spider’s web."
   },
   {
    "id": "q:ne-book-m2",
-   "text": "Who wrote the book?"
+   "text": "The old queen wrote the book. When did she do it?"
   },
   {
    "id": "q:ne-book-m3",
-   "text": "Why did Artus stop at one sentence?"
+   "text": "Why did Artus shout “Here!”?"
   },
   {
    "id": "w:lines",
@@ -938,14 +962,6 @@
    "text": "Holds means hold. He holds the rope and does not let go."
   },
   {
-   "id": "w:line",
-   "text": "line"
-  },
-  {
-   "id": "m:line",
-   "text": "A line is long and thin, like the lines in a spider’s web."
-  },
-  {
    "id": "w:cut",
    "text": "cut"
   },
@@ -955,15 +971,19 @@
   },
   {
    "id": "q:ne-book-q1",
-   "text": "What does the book say about a net of lightning?"
+   "text": "Why did Jet say “Then it is no good”?"
   },
   {
    "id": "q:ne-book-q2",
-   "text": "In the poem, what holds all the other lines?"
+   "text": "How could Artus tell that the end of the chapter was a poem?"
   },
   {
    "id": "q:ne-book-q3",
-   "text": "Why could Artus not read the ending of the chapter?"
+   "text": "Why did the chapter have a beginning but no ending?"
+  },
+  {
+   "id": "w:write",
+   "text": "write"
   },
   {
    "id": "q:ne-book-q4",
@@ -1027,15 +1047,15 @@
   },
   {
    "id": "q:ne-web-m1",
-   "text": "What did the snail do when Sunny looked at it?"
+   "text": "Why could the snail hide from Sunny so quickly?"
   },
   {
    "id": "q:ne-web-m2",
-   "text": "What did the ant show Jet?"
+   "text": "What did Artus want Jet to learn from the ant?"
   },
   {
    "id": "q:ne-web-m3",
-   "text": "Why did Jet shout “It is a net!”?"
+   "text": "Why did the spider’s web make Jet shout?"
   },
   {
    "id": "w:spiders",
@@ -1079,19 +1099,23 @@
   },
   {
    "id": "q:ne-web-q1",
-   "text": "What will the web do if the true line goes?"
+   "text": "What will the web do if somebody cuts the one true line?"
+  },
+  {
+   "id": "w:cuts",
+   "text": "cuts"
   },
   {
    "id": "q:ne-web-q2",
-   "text": "What is a false line?"
+   "text": "If you cut a false line, what will the web do?"
   },
   {
    "id": "q:ne-web-q3",
-   "text": "How do you find the true line?"
+   "text": "How can you tell the true line from a false one?"
   },
   {
    "id": "q:ne-web-q4",
-   "text": "Why must Jet pick the right line quickly?"
+   "text": "Why must Jet pick the right line quickly at the gate?"
   },
   {
    "id": "w:touches",
@@ -1127,15 +1151,15 @@
   },
   {
    "id": "q:ne-gate-m1",
-   "text": "What is it to set off?"
+   "text": "“Early the next morning, they set off.” What did they do?"
   },
   {
    "id": "q:ne-gate-m2",
-   "text": "What were the holes in the net like?"
+   "text": "Which of these is like the holes in Rubi’s net?"
   },
   {
    "id": "q:ne-gate-m3",
-   "text": "What was the fur of the storm wolves?"
+   "text": "What was the fur of the storm wolves like?"
   },
   {
    "id": "w:tails",
@@ -1147,19 +1171,19 @@
   },
   {
    "id": "q:ne-gate-q1",
-   "text": "Why did Flint fly right over the storm wolves?"
+   "text": "Why did Flint shout “Come and catch me!” to the wolves?"
   },
   {
    "id": "q:ne-gate-q2",
-   "text": "What will Rubi think about when she thinks of Jet?"
+   "text": "What did Rubi say when Jet told her he was sorry?"
   },
   {
    "id": "q:ne-gate-q3",
-   "text": "When the wolves came back, there were double. How many were there?"
+   "text": "When the wolves came back, how many were there?"
   },
   {
    "id": "q:ne-gate-q4",
-   "text": "What does Rubi mean by “I don’t think you are so little any more”?"
+   "text": "Why does Rubi say Jet is not so little any more?"
   },
   {
    "id": "w:thirty",
@@ -1195,15 +1219,15 @@
   },
   {
    "id": "q:ne-count-m1",
-   "text": "What is seventy plus ten?"
+   "text": "Sixty plus ten, plus ten more. How many dragons is that?"
   },
   {
    "id": "q:ne-count-m2",
-   "text": "Why was the old green dragon angry?"
+   "text": "Why did the old green dragon not want Jet there?"
   },
   {
    "id": "q:ne-count-m3",
-   "text": "Why didn’t Jet fly away this time?"
+   "text": "What made all the dragons go quiet?"
   },
   {
    "id": "w:nineteen",
@@ -1219,15 +1243,15 @@
   },
   {
    "id": "q:ne-count-q2",
-   "text": "How can eighty dragons carry ninety nine eggs?"
+   "text": "There are eighty dragons and ninety nine eggs. Why is that enough?"
   },
   {
    "id": "q:ne-count-q3",
-   "text": "Why must somebody small go in first?"
+   "text": "Why does everybody look at Jet?"
   },
   {
    "id": "q:ne-count-q4",
-   "text": "Why did Artus think the castle was “too quiet”?"
+   "text": "Why does Artus think the castle is “too quiet”?"
   },
   {
    "id": "m:stair",
@@ -1283,23 +1307,15 @@
   },
   {
    "id": "q:ne-knights-m1",
-   "text": "What were the knights on the stairs like?"
-  },
-  {
-   "id": "w:men",
-   "text": "men"
-  },
-  {
-   "id": "m:men",
-   "text": "Men are grown-up boys. One man, two men."
+   "text": "How were these knights different from real knights?"
   },
   {
    "id": "q:ne-knights-m2",
-   "text": "What is a quarter?"
+   "text": "Three quarters of the gold sun were black. What did that tell Artus?"
   },
   {
    "id": "q:ne-knights-m3",
-   "text": "The holes in the two nets were equal. What does that tell you?"
+   "text": "The holes in the two nets were equal. What does that mean?"
   },
   {
    "id": "w:brothers",
@@ -1319,19 +1335,27 @@
   },
   {
    "id": "q:ne-knights-q1",
-   "text": "Why was the second net not so easy?"
+   "text": "Why was the second net not so easy as the first?"
   },
   {
    "id": "q:ne-knights-q2",
-   "text": "What does Jet mean by “Little by little”?"
+   "text": "Pip asks, “When did you get so big?” What does Jet mean by “Little by little”?"
+  },
+  {
+   "id": "w:asks",
+   "text": "asks"
+  },
+  {
+   "id": "m:asks",
+   "text": "Asks means ask. He asks a question."
   },
   {
    "id": "q:ne-knights-q3",
-   "text": "What did the knights do when the time was finished?"
+   "text": "What did the stone knights do when the time was finished?"
   },
   {
    "id": "q:ne-knights-q4",
-   "text": "Why does Pip say they are brothers now?"
+   "text": "Why does Pip call Jet his brother?"
   },
   {
    "id": "w:jet's",
@@ -1347,15 +1371,15 @@
   },
   {
    "id": "q:ne-hatch-m1",
-   "text": "What came out of the sixth egg?"
+   "text": "Count the eggs as they open. What came out of the sixth egg?"
   },
   {
    "id": "q:ne-hatch-m2",
-   "text": "Why did Vorn want to be the first face the babies saw?"
+   "text": "Why did Vorn want the babies to see him first?"
   },
   {
    "id": "q:ne-hatch-m3",
-   "text": "What is it to skip?"
+   "text": "The babies skip all over Jet. How do they move?"
   },
   {
    "id": "w:toys",
@@ -1367,7 +1391,7 @@
   },
   {
    "id": "q:ne-hatch-q1",
-   "text": "What is a trip?"
+   "text": "Why is it a trip and not a long journey?"
   },
   {
    "id": "q:ne-hatch-q2",
@@ -1379,7 +1403,7 @@
   },
   {
    "id": "q:ne-hatch-q4",
-   "text": "What clue did Vorn lose?"
+   "text": "What clue could help them find Sunny?"
   },
   {
    "id": "w:clues",
@@ -1443,15 +1467,15 @@
   },
   {
    "id": "q:tm-clue-m1",
-   "text": "Why did Artus want clues first?"
+   "text": "Why did Artus stop Jet from flying after Vorn at once?"
   },
   {
    "id": "q:tm-clue-m2",
-   "text": "How did Artus know that Vorn came in as a man?"
+   "text": "What did the shoe in the mud tell Artus?"
   },
   {
    "id": "q:tm-clue-m3",
-   "text": "How did Grandma know it was Monday?"
+   "text": "Today is Monday, and yesterday was Sunday. What is yesterday?"
   },
   {
    "id": "w:aren't",
@@ -1511,19 +1535,19 @@
   },
   {
    "id": "q:tm-clue-q1",
-   "text": "Why can’t they fly to the city?"
+   "text": "Why can’t Jet just fly into the city?"
   },
   {
    "id": "q:tm-clue-q2",
-   "text": "What did they find at the station?"
+   "text": "How did they know Vorn took Sunny through the station?"
   },
   {
    "id": "q:tm-clue-q3",
-   "text": "How many tickets did Oren want, and why?"
+   "text": "Why did Oren ask for a ticket for a dog?"
   },
   {
    "id": "q:tm-clue-q4",
-   "text": "Why did Artus laugh so much?"
+   "text": "How long will Jet be a dog?"
   },
   {
    "id": "w:car",
@@ -1532,14 +1556,6 @@
   {
    "id": "m:car",
    "text": "A car takes people on roads. It has four wheels."
-  },
-  {
-   "id": "w:biscuits",
-   "text": "biscuits"
-  },
-  {
-   "id": "m:biscuits",
-   "text": "Biscuits are small, hard, sweet cakes."
   },
   {
    "id": "w:farms",
@@ -1551,15 +1567,15 @@
   },
   {
    "id": "q:tm-train-m1",
-   "text": "What does an engine do?"
+   "text": "What made the white smoke and the great sound?"
   },
   {
    "id": "q:tm-train-m2",
-   "text": "Why did Artus say Jet was his pet?"
+   "text": "Why did Artus say that Jet was his pet?"
   },
   {
    "id": "q:tm-train-m3",
-   "text": "Why did Jet jump under Oren’s coat?"
+   "text": "Why is it funny that Jet jumped under Oren’s coat?"
   },
   {
    "id": "w:bought",
@@ -1579,11 +1595,11 @@
   },
   {
    "id": "q:tm-train-q1",
-   "text": "How did Jet know that Vorn was on the train?"
+   "text": "How did Jet find out that Vorn was on the train?"
   },
   {
    "id": "q:tm-train-q2",
-   "text": "Where does the man in the grey coat go every Monday?"
+   "text": "Who told Artus where the man in the grey coat goes?"
   },
   {
    "id": "q:tm-train-q3",
@@ -1599,7 +1615,15 @@
   },
   {
    "id": "q:tm-train-q4",
-   "text": "What did the driver do at the end?"
+   "text": "What did the driver do at the end of the trip?"
+  },
+  {
+   "id": "w:men",
+   "text": "men"
+  },
+  {
+   "id": "m:men",
+   "text": "Men are grown-up boys. One man, two men."
   },
   {
    "id": "w:road",
@@ -1635,15 +1659,19 @@
   },
   {
    "id": "q:tm-street-m1",
-   "text": "How is the city different from the country, as Oren tells it?"
+   "text": "How is the country different from the city, as Oren tells it?"
+  },
+  {
+   "id": "w:buses",
+   "text": "buses"
   },
   {
    "id": "q:tm-street-m2",
-   "text": "What is a truck?"
+   "text": "What went by so close that the water went all over them?"
   },
   {
    "id": "q:tm-street-m3",
-   "text": "Why did the woman go to the other side of the street?"
+   "text": "Why did one woman go to the other side of the street?"
   },
   {
    "id": "w:detective",
@@ -1671,19 +1699,19 @@
   },
   {
    "id": "q:tm-street-q1",
-   "text": "Why didn’t Artus go into the shop at once?"
+   "text": "Why did Artus look at the shop from across the street first?"
   },
   {
    "id": "q:tm-street-q2",
-   "text": "Why did the dragons in the window make Artus think?"
+   "text": "Why did the toy dragons in the window make Artus think?"
   },
   {
    "id": "q:tm-street-q3",
-   "text": "What did the two women say about the toy maker?"
+   "text": "What did the two women think of the toy maker?"
   },
   {
    "id": "q:tm-street-q4",
-   "text": "What did the toy maker do in the window of his shop?"
+   "text": "What did the toy maker do when he saw Artus from his shop?"
   },
   {
    "id": "w:bell",
@@ -1743,11 +1771,11 @@
   },
   {
    "id": "q:tm-shop-m1",
-   "text": "What was not right with the puzzle?"
+   "text": "What was not right with the puzzle on the table?"
   },
   {
    "id": "q:tm-shop-m2",
-   "text": "How did Artus know the toy maker’s voice?"
+   "text": "Artus knew the toy maker’s voice. Why was that bad?"
   },
   {
    "id": "w:maker's",
@@ -1755,7 +1783,7 @@
   },
   {
    "id": "q:tm-shop-m3",
-   "text": "What is the price of a thing?"
+   "text": "Why would the toy maker not tell Artus a price for the gold dragon?"
   },
   {
    "id": "w:calls",
@@ -1795,19 +1823,19 @@
   },
   {
    "id": "q:tm-shop-q1",
-   "text": "How do you know the toy maker knew who Jet was?"
+   "text": "How do you know the toy maker knew who the dog was?"
   },
   {
    "id": "q:tm-shop-q2",
-   "text": "What did Oren call the toy maker?"
+   "text": "Oren called him Max. What did the toy maker say to that?"
   },
   {
    "id": "q:tm-shop-q3",
-   "text": "What was in the red balloon?"
+   "text": "What would the red balloon do if the toy maker let it go?"
   },
   {
    "id": "q:tm-shop-q4",
-   "text": "What will they do tonight?"
+   "text": "What is Artus’s plan at the end?"
   },
   {
    "id": "w:rabbit's",
@@ -1815,11 +1843,11 @@
   },
   {
    "id": "q:tm-zoo-m1",
-   "text": "What happened at midnight?"
+   "text": "Why was Jet so happy at midnight?"
   },
   {
    "id": "q:tm-zoo-m2",
-   "text": "Where did the little gold light go?"
+   "text": "Sunny went into the zoo. What kind of place is that?"
   },
   {
    "id": "q:tm-zoo-m3",
@@ -1839,19 +1867,23 @@
   },
   {
    "id": "q:tm-zoo-q1",
-   "text": "How long were the elephant’s two white teeth?"
+   "text": "Where did Sunny hide?"
+  },
+  {
+   "id": "w:monkey's",
+   "text": "monkey's"
   },
   {
    "id": "q:tm-zoo-q2",
-   "text": "How did the monkey help?"
+   "text": "How did the monkey help, with no words?"
   },
   {
    "id": "q:tm-zoo-q3",
-   "text": "Who told them why the elephant hid Sunny?"
+   "text": "Why did the elephant hide Sunny, as the mouse tells it?"
   },
   {
    "id": "q:tm-zoo-q4",
-   "text": "How did Jet keep Sunny safe in the net?"
+   "text": "How did Jet keep Sunny safe when the net came down?"
   },
   {
    "id": "w:hides",
@@ -1895,19 +1927,19 @@
   },
   {
    "id": "q:tm-den-m1",
-   "text": "What is a den?"
+   "text": "Why is the room under the shop called a den?"
   },
   {
    "id": "q:tm-den-m2",
-   "text": "What was in every drawing on the walls?"
+   "text": "What do the drawings on the walls tell Oren about Max?"
+  },
+  {
+   "id": "w:drawings",
+   "text": "drawings"
   },
   {
    "id": "q:tm-den-m3",
    "text": "Why does the toy maker say he is not a witch?"
-  },
-  {
-   "id": "w:witches",
-   "text": "witches"
   },
   {
    "id": "w:pull",
@@ -1919,11 +1951,11 @@
   },
   {
    "id": "q:tm-den-q1",
-   "text": "How did Artus know the old page was from the Book of the Sky?"
+   "text": "How did Artus know the page came from the Book of the Sky?"
   },
   {
    "id": "q:tm-den-q2",
-   "text": "What would the toy maker sell for a new ring?"
+   "text": "The toy maker would sell everything he has. What does that show?"
   },
   {
    "id": "q:tm-den-q3",
@@ -1935,11 +1967,7 @@
   },
   {
    "id": "q:tm-den-q4",
-   "text": "What does the last sentence on the page say?"
-  },
-  {
-   "id": "w:kings",
-   "text": "kings"
+   "text": "What did Max never think about on the old page?"
   },
   {
    "id": "w:weeks",
@@ -1963,7 +1991,7 @@
   },
   {
    "id": "q:tm-end-m2",
-   "text": "Why did Vorn go away?"
+   "text": "Why did Vorn go away without a word?"
   },
   {
    "id": "q:tm-end-m3",
@@ -1971,11 +1999,11 @@
   },
   {
    "id": "q:tm-end-q1",
-   "text": "How old was Sunny on her birthday?"
+   "text": "Why could Sunny have a party when she was only one week old?"
   },
   {
    "id": "q:tm-end-q2",
-   "text": "What was there no food of at the picnic?"
+   "text": "What food was at the picnic?"
   },
   {
    "id": "q:tm-end-q3",
@@ -1983,7 +2011,15 @@
   },
   {
    "id": "q:tm-end-q4",
-   "text": "Who made the present, do you think?"
+   "text": "Who made the present, do you think, and how do you know?"
+  },
+  {
+   "id": "w:plays",
+   "text": "plays"
+  },
+  {
+   "id": "m:plays",
+   "text": "Plays means play. No one plays with her."
   }
  ]
 }
