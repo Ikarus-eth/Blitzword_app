@@ -50,6 +50,8 @@ jobs:
         run: |
           if [ "$(jq -r '.listenOnly // false' "$REQUEST")" != "true" ]; then python scripts/record-story-voice.py "$REQUEST"; fi
           python scripts/listen-story-voice.py "$REQUEST"
+          # 7 December 2026: "retake": true tries other readings of the words both checks missed.
+          if [ "$(jq -r '.retake // false' "$REQUEST")" = "true" ]; then python scripts/retake-story-voice.py "$REQUEST"; fi
       - name: Commit the clips to this branch
         run: |
           out=$(jq -r '.output' "$REQUEST")
