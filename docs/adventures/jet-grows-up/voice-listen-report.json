@@ -1,16 +1,9 @@
 {
  "model": "whisper small.en",
  "checked": 417,
- "matched_in_group": 375,
- "matched_either": 386,
+ "matched_in_group": 378,
+ "matched_either": 389,
  "retake": [
-  {
-   "id": "story:jet-grows:w:sunny's",
-   "word": "Sunny's",
-   "heard_in_group": "The morning after sunnies, party, garden",
-   "match_in_group": false,
-   "match_alone": false
-  },
   {
    "id": "story:jet-grows:w:rubi",
    "word": "Rubi",
@@ -78,20 +71,6 @@
    "id": "story:jet-grows:w:green",
    "word": "green",
    "heard_in_group": "Never agree in a smoke out of nose",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:jet-grows:w:for",
-   "word": "for",
-   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
-   "match_in_group": false,
-   "match_alone": false
-  },
-  {
-   "id": "story:jet-grows:w:too",
-   "word": "too",
-   "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -175,7 +154,7 @@
   {
    "id": "story:jet-grows:w:meh",
    "word": "meh",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": false,
    "match_alone": false
   },
@@ -248,7 +227,7 @@
    "id": "story:jet-grows:w:sunny's",
    "word": "Sunny's",
    "heard_in_group": "The morning after sunnies, party, garden",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1277,7 +1256,7 @@
    "id": "story:jet-grows:w:for",
    "word": "for",
    "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -1312,7 +1291,7 @@
    "id": "story:jet-grows:w:too",
    "word": "too",
    "heard_in_group": "4. So. Soon. Jets. Wanted. 2.",
-   "match_in_group": false,
+   "match_in_group": true,
    "match_alone": false
   },
   {
@@ -2410,42 +2389,42 @@
   {
    "id": "story:jet-grows:w:meh",
    "word": "meh",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": false,
    "match_alone": false
   },
   {
    "id": "story:jet-grows:w:sounded",
    "word": "sounded",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:jet-grows:w:cold",
    "word": "cold",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:jet-grows:w:stopped",
    "word": "stopped",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:jet-grows:w:listen",
    "word": "listen",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:jet-grows:w:sound",
    "word": "sound",
-   "heard_in_group": "The Matthew sounded, cold, and stopped.  Listen, sound.",
+   "heard_in_group": "M-M-M-M-M-Massy, sounded, cold, stopped.  Listen, sound.",
    "match_in_group": true,
    "match_alone": true
   },

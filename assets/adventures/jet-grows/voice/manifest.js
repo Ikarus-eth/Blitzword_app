@@ -1,5 +1,5 @@
 (function(root){const voice={
- "version": "jet-grows-voice-20261207-r1",
+ "version": "jet-grows-voice-20261207-r1-retake",
  "voice": "Kokoro-82M af_heart (local, free)",
  "campaign": "jet-grows",
  "clips": {
@@ -149,9 +149,13 @@
    "sha256": "8660b42b5532b0a4a942394ce84326aa6bf271647e3194c894548c66ae1cea61"
   },
   "story:jet-grows:w:pip": {
-   "file": "assets/adventures/jet-grows/voice/w-pip-0c0d7650.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-pip-4eb1cb1b.mp3",
    "text": "Pip",
-   "sha256": "9e080a9ea8f02b446c5267bec11b97947e2acc1e942692f75693d5bd70f3d1e8"
+   "sha256": "ae3a2c909c81e3126fdaf79b9d12f5010439173f4a051f314477b733f8b5c9fd",
+   "retake": {
+    "say": "Pip!",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:pip": {
    "file": "assets/adventures/jet-grows/voice/m-pip-6a6ab82d.mp3",
@@ -279,9 +283,13 @@
    "sha256": "834efe2bf03e6973bdb46b7c1b399387548851820d2a9f5553e213c942b1f195"
   },
   "story:jet-grows:w:a": {
-   "file": "assets/adventures/jet-grows/voice/w-a-bf5216c3.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-a-12438af2.mp3",
    "text": "a",
-   "sha256": "9aaa3801bf28feb4f25c7cd0a2249767bb28de09dde4b23714384e953ad269aa"
+   "sha256": "6fbaef7c17daba4560944d659f3cdec4a8a292fbdf13d7f4e392449f9ccef8fb",
+   "retake": {
+    "say": "a (from \"The word is a\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:week": {
    "file": "assets/adventures/jet-grows/voice/w-week-f573dd99.mp3",
@@ -304,9 +312,13 @@
    "sha256": "a6af691c0f14d8f16b9165e5236aecd3b7711f81688d3837dd324419c2f6f5b5"
   },
   "story:jet-grows:w:be": {
-   "file": "assets/adventures/jet-grows/voice/w-be-7506b746.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-be-efc2b74b.mp3",
    "text": "be",
-   "sha256": "fb530bb8eb589ed23676ae10528c89c576b823e4d5dda18957b4eda6198a697c"
+   "sha256": "b2964edfdd53c166547f6705df5c49027518417cd7197b2a65540c0ae6a3180d",
+   "retake": {
+    "say": "be.",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:good": {
    "file": "assets/adventures/jet-grows/voice/w-good-ff4ea793.mp3",
@@ -339,9 +351,13 @@
    "sha256": "319b67666385a02d584617d8af63fd6cff0f0de712fbe7c7eb423342bbd30d92"
   },
   "story:jet-grows:w:i": {
-   "file": "assets/adventures/jet-grows/voice/w-i-23a5b1e1.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-i-6d59f711.mp3",
    "text": "i",
-   "sha256": "caeb2f5b37bfdf71a0da5fc5a5c66a3252fddfbef8153d3e89cef643ede39351"
+   "sha256": "df91b7cd6f1a04d3149d827a743b5665745080ab2b07b72c4c1052bdfaf92f42",
+   "retake": {
+    "say": "i (from \"The word is i\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:am": {
    "file": "assets/adventures/jet-grows/voice/w-am-9c7f8e6a.mp3",
@@ -1089,9 +1105,13 @@
    "sha256": "6d535a24ef41ec8612eda44388a05f8819aa4d51806b3fd682d562c5daa078a6"
   },
   "story:jet-grows:w:sat": {
-   "file": "assets/adventures/jet-grows/voice/w-sat-67a8e2ca.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-sat-50ca0f67.mp3",
    "text": "sat",
-   "sha256": "270f6afaebcaaac85f393c4f4b7b765132d9bb4d0293d792ef7147d2e4f862e7"
+   "sha256": "91896587c1b7f473cdce494fae30765a135c0649a4bbe2899cbf8ee70e080bd1",
+   "retake": {
+    "say": "sat (from \"The word is sat\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:sat": {
    "file": "assets/adventures/jet-grows/voice/m-sat-0bf2e39b.mp3",
@@ -1194,9 +1214,13 @@
    "sha256": "881739c02caa227005aa90670f86cf66dbcfe95bd7af48ada4905790ffbb2a21"
   },
   "story:jet-grows:w:green": {
-   "file": "assets/adventures/jet-grows/voice/w-green-496976ce.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-green-1e58613a.mp3",
    "text": "green",
-   "sha256": "6a56b41fe05d1f2e1acb58828d853c208acf9b3ac5146dad5bb25a9cd005707a"
+   "sha256": "48224bae11e4ca528353e07859a602a5d7747b501bc18578e1e3dfe938683efc",
+   "retake": {
+    "say": "green (from \"The word is green\")",
+    "speed": 0.8
+   }
   },
   "story:jet-grows:m:green": {
    "file": "assets/adventures/jet-grows/voice/m-green-d64a845c.mp3",
@@ -1579,9 +1603,13 @@
    "sha256": "9f0e80e703f1ddcfae8c1ab4632a2372c16166eb3bc45d675dee3616fc8e8ba2"
   },
   "story:jet-grows:w:she": {
-   "file": "assets/adventures/jet-grows/voice/w-she-d5b17493.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-she-2c21aa6c.mp3",
    "text": "she",
-   "sha256": "b7d7579f11c9a62a67a936d3f13acf0e2a673a917e0a76a2fb40e8fb1e887317"
+   "sha256": "66679a7c2e3f358582144d6db8750effe2a6bfe104b105badb91520cd1008053",
+   "retake": {
+    "say": "she (from \"The word is she\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:there": {
    "file": "assets/adventures/jet-grows/voice/w-there-6ed44dcc.mp3",
@@ -1809,9 +1837,13 @@
    "sha256": "81c28387591f5b3c1aef1f858fbab8cd571f0bbbee247df30e7f00a2a9c3e731"
   },
   "story:jet-grows:w:each": {
-   "file": "assets/adventures/jet-grows/voice/w-each-45a7792d.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-each-419265c9.mp3",
    "text": "each",
-   "sha256": "449f5e1d6a3c2897b40f883a650ef219750cc6e47820689a09f885174c49d2d6"
+   "sha256": "803cba08d461e40c4ba0c694f83710b7e393a1d2cd40df6b1ffee4f151146d4b",
+   "retake": {
+    "say": "each (from \"The word is each\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:each": {
    "file": "assets/adventures/jet-grows/voice/m-each-20eb371f.mp3",
@@ -1889,9 +1921,13 @@
    "sha256": "9cd20d0402203a81bd2c92659624e7e03860adaeb3cb2cab513c1747927acf33"
   },
   "story:jet-grows:w:whose": {
-   "file": "assets/adventures/jet-grows/voice/w-whose-0f7b6961.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-whose-e66e3b84.mp3",
    "text": "whose",
-   "sha256": "7d37d2da9b15631a41164d591d0eddf6c57ffdd4c216220ba112afe9dfbd5c86"
+   "sha256": "1df0adcf2b0313ebb04b0b0d37057b48329ade837a63e3499a2446d73cf27b73",
+   "retake": {
+    "say": "whose.",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:whose": {
    "file": "assets/adventures/jet-grows/voice/m-whose-47351fed.mp3",
@@ -2209,9 +2245,13 @@
    "sha256": "463be03dafbcf820aad06e9ae06c10cd4a4f72f6867bfef6a1be3deda0d8bff1"
   },
   "story:jet-grows:w:wants": {
-   "file": "assets/adventures/jet-grows/voice/w-wants-a2e99d4d.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-wants-4695175f.mp3",
    "text": "wants",
-   "sha256": "fa34157f81adcaa5488cd074bb305e06be75de56622b6486d0997955d8811a41"
+   "sha256": "d1c0199b8c9f1d8675d42daaf70595da95cc05c08eaecda3a1ee1e5dd2456bc3",
+   "retake": {
+    "say": "wants (from \"The word is wants\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:wants": {
    "file": "assets/adventures/jet-grows/voice/m-wants-4f8f78f4.mp3",
@@ -2614,9 +2654,13 @@
    "sha256": "4937a175a5377282dbcb6142d78369f1b205debc541123b5ecb072d5706db071"
   },
   "story:jet-grows:w:her": {
-   "file": "assets/adventures/jet-grows/voice/w-her-323963b5.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-her-3067a428.mp3",
    "text": "her",
-   "sha256": "ed0990a9390dc4326486840fea902e96da82ffcff1d39156211d335df84b7527"
+   "sha256": "f2e409b217e56c2f089212369203fa56c1e80e401fd829371afa4bb9a0881569",
+   "retake": {
+    "say": "her!",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:butterfly": {
    "file": "assets/adventures/jet-grows/voice/w-butterfly-822a888d.mp3",
@@ -3024,9 +3068,13 @@
    "sha256": "d18085f7959eb92735bbe9142baa52389f37842089bf3f893bc55f1060a595ac"
   },
   "story:jet-grows:w:are": {
-   "file": "assets/adventures/jet-grows/voice/w-are-de4dd9ca.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-are-311d1377.mp3",
    "text": "are",
-   "sha256": "974e9bc827b439defe882ae9dbfb99b3f5c81e042b2ab3180eb15ec5c613dbc2"
+   "sha256": "02669bfa6356d123491b38dfc74824cb5139c5dd0c0163527bd191c7937f96de",
+   "retake": {
+    "say": "are (from \"Now, are\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:wolves": {
    "file": "assets/adventures/jet-grows/voice/w-wolves-3a7c861d.mp3",
@@ -3044,9 +3092,13 @@
    "sha256": "c9e9a7ab39918d39c740d802e117c03fef6625754a47d58e29cabb7409b52478"
   },
   "story:jet-grows:w:send": {
-   "file": "assets/adventures/jet-grows/voice/w-send-1b2653cf.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-send-fc87d956.mp3",
    "text": "send",
-   "sha256": "fe613e07d34528decf57b55cb8beb7b4d4d1507cfbf9fe34bffe8989a9a23528"
+   "sha256": "5057360b2b14a2cc2e449bce58c6dbad7a53484509427eceb842894864c30ff7",
+   "retake": {
+    "say": "send (from \"The word is send\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:send": {
    "file": "assets/adventures/jet-grows/voice/m-send-f4d164db.mp3",
@@ -3239,9 +3291,13 @@
    "sha256": "030254e574b4fe8611b3437216df8505a8073114efdeba3f6fef8e4461cf159f"
   },
   "story:jet-grows:w:air": {
-   "file": "assets/adventures/jet-grows/voice/w-air-6e85178a.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-air-5d8a7bf7.mp3",
    "text": "air",
-   "sha256": "0c4567a074bf42241cee52eee0b18950d2cc5d08c02cbb8dde173ce7e94b8ea0"
+   "sha256": "903b5a13ece02c1453014907e22092a2e5dda9b11961161e5dde01622e51902b",
+   "retake": {
+    "say": "air (from \"The word is air\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:air": {
    "file": "assets/adventures/jet-grows/voice/m-air-e9ffddc4.mp3",
@@ -3359,9 +3415,13 @@
    "sha256": "0cb7a2764a054c9f1d61f04d0e2ded86e89f56a3115167279ea6fa0a24d23629"
   },
   "story:jet-grows:w:mean": {
-   "file": "assets/adventures/jet-grows/voice/w-mean-e2e88dea.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-mean-020cc5dd.mp3",
    "text": "mean",
-   "sha256": "de47628948fd7aa4fca31f3df8547e85d5a564bcf2c545a1e769d764dc77bb66"
+   "sha256": "48645e2137856c77d7ceb87d2561c10fb1e0822c4f9df8bd58d813d4de6041aa",
+   "retake": {
+    "say": "mean (from \"The word is mean\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:w:falling": {
    "file": "assets/adventures/jet-grows/voice/w-falling-c3f342ec.mp3",
@@ -3514,9 +3574,13 @@
    "sha256": "93bd5df10fae4528d932333ed744821844deb1b2daa7fb3a0796c4e4c673cb49"
   },
   "story:jet-grows:w:took": {
-   "file": "assets/adventures/jet-grows/voice/w-took-e320dd9c.mp3",
+   "file": "assets/adventures/jet-grows/voice/w-took-4e4d47aa.mp3",
    "text": "took",
-   "sha256": "9f12d7152b8a9bbc71d502c2c19d5f98e141276d668742747c7ded38601e3296"
+   "sha256": "e024f2a86aa2eb3061dcd88ec800ee595d6e26639ffec56f8852b6440089be8b",
+   "retake": {
+    "say": "took (from \"Now, took\")",
+    "speed": 0.9
+   }
   },
   "story:jet-grows:m:took": {
    "file": "assets/adventures/jet-grows/voice/m-took-59f74f47.mp3",

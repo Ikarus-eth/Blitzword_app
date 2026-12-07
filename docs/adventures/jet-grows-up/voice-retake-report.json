@@ -1,0 +1,1186 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 28,
+ "fixed": 22,
+ "listen_by_ear": [
+  "Rubi",
+  "Artus",
+  "than",
+  "an",
+  "Gus's",
+  "meh"
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:rubi",
+   "word": "Rubi",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Aruba."
+    },
+    {
+     "say": "Rubi.",
+     "speed": 0.9,
+     "heard": "Ruba"
+    },
+    {
+     "say": "Rubi!",
+     "speed": 0.9,
+     "heard": "Ruba"
+    },
+    {
+     "say": "Rubi.",
+     "speed": 0.9,
+     "heard": "Ruba"
+    },
+    {
+     "say": "Rubi.",
+     "speed": 0.8,
+     "heard": "Rube."
+    },
+    {
+     "say": "Rubi!",
+     "speed": 0.8,
+     "heard": "Aruba."
+    },
+    {
+     "say": "Rubi!",
+     "speed": 0.8,
+     "heard": "Aruba."
+    },
+    {
+     "say": "Rubi (from \"The word is Rubi\")",
+     "speed": 0.9,
+     "heard": "through by."
+    },
+    {
+     "say": "Rubi (from \"The word is Rubi\")",
+     "speed": 0.8,
+     "heard": "through by."
+    },
+    {
+     "say": "Rubi (from \"Now, Rubi\")",
+     "speed": 0.9,
+     "heard": "Rubai"
+    },
+    {
+     "say": "Rubi (from \"Now, Rubi\")",
+     "speed": 0.8,
+     "heard": "Rubai"
+    },
+    {
+     "say": "Rubi (from \"And then, Rubi\")",
+     "speed": 0.9,
+     "heard": "Ruby"
+    },
+    {
+     "say": "Rubi (from \"And then, Rubi\")",
+     "speed": 0.8,
+     "heard": "Rubies."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:pip",
+   "word": "Pip",
+   "fixed": true,
+   "kept": "Pip!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Pappy."
+    },
+    {
+     "say": "Pip.",
+     "speed": 0.9,
+     "heard": "Pappy."
+    },
+    {
+     "say": "Pip!",
+     "speed": 0.9,
+     "heard": "PIP."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:a",
+   "word": "a",
+   "fixed": true,
+   "kept": "a (from \"The word is a\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "tonight."
+    },
+    {
+     "say": "a.",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "a!",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "A.",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "a.",
+     "speed": 0.8,
+     "heard": "Today."
+    },
+    {
+     "say": "a!",
+     "speed": 0.8,
+     "heard": "They."
+    },
+    {
+     "say": "A!",
+     "speed": 0.8,
+     "heard": "They."
+    },
+    {
+     "say": "a (from \"The word is a\")",
+     "speed": 0.9,
+     "heard": "A."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:be",
+   "word": "be",
+   "fixed": true,
+   "kept": "be.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A BLEE."
+    },
+    {
+     "say": "be.",
+     "speed": 0.9,
+     "heard": "B"
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:i",
+   "word": "i",
+   "fixed": true,
+   "kept": "i (from \"The word is i\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Sigh"
+    },
+    {
+     "say": "i.",
+     "speed": 0.9,
+     "heard": "Bye."
+    },
+    {
+     "say": "i!",
+     "speed": 0.9,
+     "heard": "Hi."
+    },
+    {
+     "say": "I.",
+     "speed": 0.9,
+     "heard": "Sigh"
+    },
+    {
+     "say": "i.",
+     "speed": 0.8,
+     "heard": "Good night."
+    },
+    {
+     "say": "i!",
+     "speed": 0.8,
+     "heard": "Xi."
+    },
+    {
+     "say": "I!",
+     "speed": 0.8,
+     "heard": "Bye."
+    },
+    {
+     "say": "i (from \"The word is i\")",
+     "speed": 0.9,
+     "heard": "I."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:artus",
+   "word": "Artus",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus.",
+     "speed": 0.9,
+     "heard": "Artists"
+    },
+    {
+     "say": "Artus!",
+     "speed": 0.9,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus.",
+     "speed": 0.9,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus.",
+     "speed": 0.8,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus!",
+     "speed": 0.8,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus!",
+     "speed": 0.8,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus (from \"The word is Artus\")",
+     "speed": 0.9,
+     "heard": "artists."
+    },
+    {
+     "say": "Artus (from \"The word is Artus\")",
+     "speed": 0.8,
+     "heard": "Artists."
+    },
+    {
+     "say": "Artus (from \"Now, Artus\")",
+     "speed": 0.9,
+     "heard": "artists."
+    },
+    {
+     "say": "Artus (from \"Now, Artus\")",
+     "speed": 0.8,
+     "heard": "artists."
+    },
+    {
+     "say": "Artus (from \"And then, Artus\")",
+     "speed": 0.9,
+     "heard": "artists."
+    },
+    {
+     "say": "Artus (from \"And then, Artus\")",
+     "speed": 0.8,
+     "heard": "artists."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:all",
+   "word": "all",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "All."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:than",
+   "word": "than",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Then..."
+    },
+    {
+     "say": "than.",
+     "speed": 0.9,
+     "heard": "Then..."
+    },
+    {
+     "say": "than!",
+     "speed": 0.9,
+     "heard": "Then..."
+    },
+    {
+     "say": "Than.",
+     "speed": 0.9,
+     "heard": "Then..."
+    },
+    {
+     "say": "than.",
+     "speed": 0.8,
+     "heard": "Or then..."
+    },
+    {
+     "say": "than!",
+     "speed": 0.8,
+     "heard": "Or then..."
+    },
+    {
+     "say": "Than!",
+     "speed": 0.8,
+     "heard": "Then..."
+    },
+    {
+     "say": "than (from \"The word is than\")",
+     "speed": 0.9,
+     "heard": "then."
+    },
+    {
+     "say": "than (from \"The word is than\")",
+     "speed": 0.8,
+     "heard": "then."
+    },
+    {
+     "say": "than (from \"Now, than\")",
+     "speed": 0.9,
+     "heard": "then."
+    },
+    {
+     "say": "than (from \"Now, than\")",
+     "speed": 0.8,
+     "heard": "then."
+    },
+    {
+     "say": "than (from \"And then, than\")",
+     "speed": 0.9,
+     "heard": "then."
+    },
+    {
+     "say": "than (from \"And then, than\")",
+     "speed": 0.8,
+     "heard": "then."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:sat",
+   "word": "sat",
+   "fixed": true,
+   "kept": "sat (from \"The word is sat\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Is that?"
+    },
+    {
+     "say": "sat.",
+     "speed": 0.9,
+     "heard": "Is that?"
+    },
+    {
+     "say": "sat!",
+     "speed": 0.9,
+     "heard": "Is that?"
+    },
+    {
+     "say": "Sat.",
+     "speed": 0.9,
+     "heard": "Is that?"
+    },
+    {
+     "say": "sat.",
+     "speed": 0.8,
+     "heard": "Is that"
+    },
+    {
+     "say": "sat!",
+     "speed": 0.8,
+     "heard": "Is that..."
+    },
+    {
+     "say": "Sat!",
+     "speed": 0.8,
+     "heard": "Is that..."
+    },
+    {
+     "say": "sat (from \"The word is sat\")",
+     "speed": 0.9,
+     "heard": "Sat"
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:green",
+   "word": "green",
+   "fixed": true,
+   "kept": "green (from \"The word is green\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A green."
+    },
+    {
+     "say": "green.",
+     "speed": 0.9,
+     "heard": "A green."
+    },
+    {
+     "say": "green!",
+     "speed": 0.9,
+     "heard": "A green."
+    },
+    {
+     "say": "Green.",
+     "speed": 0.9,
+     "heard": "A green."
+    },
+    {
+     "say": "green.",
+     "speed": 0.8,
+     "heard": "A green."
+    },
+    {
+     "say": "green!",
+     "speed": 0.8,
+     "heard": "A green."
+    },
+    {
+     "say": "Green!",
+     "speed": 0.8,
+     "heard": "A green."
+    },
+    {
+     "say": "green (from \"The word is green\")",
+     "speed": 0.9,
+     "heard": "screen."
+    },
+    {
+     "say": "green (from \"The word is green\")",
+     "speed": 0.8,
+     "heard": "Green."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:she",
+   "word": "she",
+   "fixed": true,
+   "kept": "she (from \"The word is she\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "I see."
+    },
+    {
+     "say": "she.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "she!",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "She.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "she.",
+     "speed": 0.8,
+     "heard": "S.E"
+    },
+    {
+     "say": "she!",
+     "speed": 0.8,
+     "heard": "S.E"
+    },
+    {
+     "say": "She!",
+     "speed": 0.8,
+     "heard": "Eshii"
+    },
+    {
+     "say": "she (from \"The word is she\")",
+     "speed": 0.9,
+     "heard": "She."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:an",
+   "word": "an",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "N"
+    },
+    {
+     "say": "an.",
+     "speed": 0.9,
+     "heard": "N"
+    },
+    {
+     "say": "an!",
+     "speed": 0.9,
+     "heard": "N"
+    },
+    {
+     "say": "An.",
+     "speed": 0.9,
+     "heard": "N"
+    },
+    {
+     "say": "an.",
+     "speed": 0.8,
+     "heard": "N"
+    },
+    {
+     "say": "an!",
+     "speed": 0.8,
+     "heard": "And."
+    },
+    {
+     "say": "An!",
+     "speed": 0.8,
+     "heard": "And."
+    },
+    {
+     "say": "an (from \"The word is an\")",
+     "speed": 0.9,
+     "heard": "10."
+    },
+    {
+     "say": "an (from \"The word is an\")",
+     "speed": 0.8,
+     "heard": "Done."
+    },
+    {
+     "say": "an (from \"Now, an\")",
+     "speed": 0.9,
+     "heard": "N"
+    },
+    {
+     "say": "an (from \"Now, an\")",
+     "speed": 0.8,
+     "heard": "N."
+    },
+    {
+     "say": "an (from \"And then, an\")",
+     "speed": 0.9,
+     "heard": "End."
+    },
+    {
+     "say": "an (from \"And then, an\")",
+     "speed": 0.8,
+     "heard": "And."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:under",
+   "word": "under",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Under."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:each",
+   "word": "each",
+   "fixed": true,
+   "kept": "each (from \"The word is each\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Neat!"
+    },
+    {
+     "say": "each.",
+     "speed": 0.9,
+     "heard": "Neat!"
+    },
+    {
+     "say": "each!",
+     "speed": 0.9,
+     "heard": "Neat!"
+    },
+    {
+     "say": "Each.",
+     "speed": 0.9,
+     "heard": "Neat!"
+    },
+    {
+     "say": "each.",
+     "speed": 0.8,
+     "heard": "Leech."
+    },
+    {
+     "say": "each!",
+     "speed": 0.8,
+     "heard": "Leech"
+    },
+    {
+     "say": "Each!",
+     "speed": 0.8,
+     "heard": "Leech"
+    },
+    {
+     "say": "each (from \"The word is each\")",
+     "speed": 0.9,
+     "heard": "each."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:put",
+   "word": "put",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Put."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:whose",
+   "word": "whose",
+   "fixed": true,
+   "kept": "whose.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Who's?"
+    },
+    {
+     "say": "whose.",
+     "speed": 0.9,
+     "heard": "Whose?"
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:other",
+   "word": "other",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Other."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:wants",
+   "word": "wants",
+   "fixed": true,
+   "kept": "wants (from \"The word is wants\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Once."
+    },
+    {
+     "say": "wants.",
+     "speed": 0.9,
+     "heard": "Once."
+    },
+    {
+     "say": "wants!",
+     "speed": 0.9,
+     "heard": "Once."
+    },
+    {
+     "say": "Wants.",
+     "speed": 0.9,
+     "heard": "once."
+    },
+    {
+     "say": "wants.",
+     "speed": 0.8,
+     "heard": "you want."
+    },
+    {
+     "say": "wants!",
+     "speed": 0.8,
+     "heard": "you want."
+    },
+    {
+     "say": "Wants!",
+     "speed": 0.8,
+     "heard": "you want."
+    },
+    {
+     "say": "wants (from \"The word is wants\")",
+     "speed": 0.9,
+     "heard": "wants."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:her",
+   "word": "her",
+   "fixed": true,
+   "kept": "her!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Ever."
+    },
+    {
+     "say": "her.",
+     "speed": 0.9,
+     "heard": "Ever."
+    },
+    {
+     "say": "her!",
+     "speed": 0.9,
+     "heard": "Her."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:called",
+   "word": "called",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Called."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:gus's",
+   "word": "Gus's",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's.",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's!",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's.",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's.",
+     "speed": 0.8,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's!",
+     "speed": 0.8,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's!",
+     "speed": 0.8,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's (from \"The word is Gus's\")",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's (from \"The word is Gus's\")",
+     "speed": 0.8,
+     "heard": "Gases."
+    },
+    {
+     "say": "Gus's (from \"Now, Gus's\")",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's (from \"Now, Gus's\")",
+     "speed": 0.8,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's (from \"And then, Gus's\")",
+     "speed": 0.9,
+     "heard": "Gusses"
+    },
+    {
+     "say": "Gus's (from \"And then, Gus's\")",
+     "speed": 0.8,
+     "heard": "Gusses."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:meh",
+   "word": "meh",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "M-massy."
+    },
+    {
+     "say": "meh.",
+     "speed": 0.9,
+     "heard": "Matthew."
+    },
+    {
+     "say": "meh!",
+     "speed": 0.9,
+     "heard": "Mahi."
+    },
+    {
+     "say": "Meh.",
+     "speed": 0.9,
+     "heard": "Matthew."
+    },
+    {
+     "say": "meh.",
+     "speed": 0.8,
+     "heard": "M-massy."
+    },
+    {
+     "say": "meh!",
+     "speed": 0.8,
+     "heard": "Math."
+    },
+    {
+     "say": "Meh!",
+     "speed": 0.8,
+     "heard": "Math"
+    },
+    {
+     "say": "meh (from \"The word is meh\")",
+     "speed": 0.9,
+     "heard": "Smash."
+    },
+    {
+     "say": "meh (from \"The word is meh\")",
+     "speed": 0.8,
+     "heard": "Smash."
+    },
+    {
+     "say": "meh (from \"Now, meh\")",
+     "speed": 0.9,
+     "heard": "Math."
+    },
+    {
+     "say": "meh (from \"Now, meh\")",
+     "speed": 0.8,
+     "heard": "Math."
+    },
+    {
+     "say": "meh (from \"And then, meh\")",
+     "speed": 0.9,
+     "heard": "Mass."
+    },
+    {
+     "say": "meh (from \"And then, meh\")",
+     "speed": 0.8,
+     "heard": "Mass."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:know",
+   "word": "know",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "No."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:are",
+   "word": "are",
+   "fixed": true,
+   "kept": "are (from \"Now, are\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "R"
+    },
+    {
+     "say": "are.",
+     "speed": 0.9,
+     "heard": "R"
+    },
+    {
+     "say": "are!",
+     "speed": 0.9,
+     "heard": "R"
+    },
+    {
+     "say": "Are.",
+     "speed": 0.9,
+     "heard": "R"
+    },
+    {
+     "say": "are.",
+     "speed": 0.8,
+     "heard": "I are."
+    },
+    {
+     "say": "are!",
+     "speed": 0.8,
+     "heard": "They are."
+    },
+    {
+     "say": "Are!",
+     "speed": 0.8,
+     "heard": "Czar."
+    },
+    {
+     "say": "are (from \"The word is are\")",
+     "speed": 0.9,
+     "heard": "star."
+    },
+    {
+     "say": "are (from \"The word is are\")",
+     "speed": 0.8,
+     "heard": "star."
+    },
+    {
+     "say": "are (from \"Now, are\")",
+     "speed": 0.9,
+     "heard": "are."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:send",
+   "word": "send",
+   "fixed": true,
+   "kept": "send (from \"The word is send\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Ascend."
+    },
+    {
+     "say": "send.",
+     "speed": 0.9,
+     "heard": "Ascend."
+    },
+    {
+     "say": "send!",
+     "speed": 0.9,
+     "heard": "Ascend."
+    },
+    {
+     "say": "Send.",
+     "speed": 0.9,
+     "heard": "Ascend."
+    },
+    {
+     "say": "send.",
+     "speed": 0.8,
+     "heard": "Ascend."
+    },
+    {
+     "say": "send!",
+     "speed": 0.8,
+     "heard": "Ascend."
+    },
+    {
+     "say": "Send!",
+     "speed": 0.8,
+     "heard": "Ascend."
+    },
+    {
+     "say": "send (from \"The word is send\")",
+     "speed": 0.9,
+     "heard": "Send."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:air",
+   "word": "air",
+   "fixed": true,
+   "kept": "air (from \"The word is air\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "There."
+    },
+    {
+     "say": "air.",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "air!",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "Air.",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "air.",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "air!",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "Air!",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "air (from \"The word is air\")",
+     "speed": 0.9,
+     "heard": "Air."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:mean",
+   "word": "mean",
+   "fixed": true,
+   "kept": "mean (from \"The word is mean\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Man."
+    },
+    {
+     "say": "mean.",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "mean!",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "Mean.",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "mean.",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "mean!",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "Mean!",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "mean (from \"The word is mean\")",
+     "speed": 0.9,
+     "heard": "mean."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:took",
+   "word": "took",
+   "fixed": true,
+   "kept": "took (from \"Now, took\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "It's okay."
+    },
+    {
+     "say": "took.",
+     "speed": 0.9,
+     "heard": "in toky"
+    },
+    {
+     "say": "took!",
+     "speed": 0.9,
+     "heard": "It's okay"
+    },
+    {
+     "say": "Took.",
+     "speed": 0.9,
+     "heard": "in toky"
+    },
+    {
+     "say": "took.",
+     "speed": 0.8,
+     "heard": "It's okay."
+    },
+    {
+     "say": "took!",
+     "speed": 0.8,
+     "heard": "It's okay."
+    },
+    {
+     "say": "Took!",
+     "speed": 0.8,
+     "heard": "It's okay."
+    },
+    {
+     "say": "took (from \"The word is took\")",
+     "speed": 0.9,
+     "heard": "Tuck."
+    },
+    {
+     "say": "took (from \"The word is took\")",
+     "speed": 0.8,
+     "heard": "Tuck."
+    },
+    {
+     "say": "took (from \"Now, took\")",
+     "speed": 0.9,
+     "heard": "Took."
+    }
+   ]
+  }
+ ]
+}
