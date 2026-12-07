@@ -179,9 +179,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "21016e66550941f8c3373cb68dc5af2776df17a3aeb32f03b13a8873043fc678",
+      "generatedAt": "2026-12-07T17:11:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "orangutan-a",
