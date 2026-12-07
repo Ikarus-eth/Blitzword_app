@@ -1,0 +1,2084 @@
+{
+  "batch": "creatures-batch4",
+  "for": "claude/creature-vote-batch4 (vote page rebuilt from these pictures; nothing enters the game)",
+  "source": "docs/enemies/creature-batch4/make-queue.py",
+  "output": {
+    "width": 1254,
+    "height": 1254,
+    "quality": 90
+  },
+  "style": "Creature selection card in exactly the painted style of the attached look reference (Storybook, Elemental or Champion), like the earlier BlitzWord creature vote pictures. Draw only the creature named in the prompt. The reference is a style example only: this batch has no recurring characters, so the rule that characters match their reference does not apply.",
+  "globalReferences": [],
+  "items": [
+    {
+      "id": "lion-a",
+      "out": "assets/creature-expansion-batch4-20261207/lion-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Lion option A, Storybook. Subject: Golden coat, warm brown mane, calm proud face, tiny leaf charm on a cord. Essential anatomy: Big cat with four paws, full shaggy mane, tufted tail tip, round ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole lion, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "lion-b",
+      "out": "assets/creature-expansion-batch4-20261207/lion-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Lion option B, Elemental. Subject: Mane of soft sunlight flames, glowing amber eyes, small sparks at the paws. Essential anatomy: Big cat with four paws, full shaggy mane, tufted tail tip, round ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole lion, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: mane of soft sunlight flames"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "lion-c",
+      "out": "assets/creature-expansion-batch4-20261207/lion-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Lion option C, Champion. Subject: Natural coat, crimson shoulder cape, bronze sun-shaped chest guard, leather collar with a brass buckle. Essential anatomy: Big cat with four paws, full shaggy mane, tufted tail tip, round ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole lion, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: crimson shoulder cape, bronze sun-shaped chest guard, leather collar with a brass buckle"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gorilla-a",
+      "out": "assets/creature-expansion-batch4-20261207/gorilla-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Gorilla option A, Storybook. Subject: Dark grey fur with a silver back, kind thoughtful eyes, a vine bracelet. Essential anatomy: Great ape walking on knuckles, broad chest, long strong arms, short legs, silver back. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole gorilla, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gorilla-b",
+      "out": "assets/creature-expansion-batch4-20261207/gorilla-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Gorilla option B, Elemental. Subject: Mossy stone patches on shoulders and forearms, faint green glow from cracks, small pebbles floating nearby. Essential anatomy: Great ape walking on knuckles, broad chest, long strong arms, short legs, silver back. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole gorilla, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: mossy stone patches on shoulders and forearms"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gorilla-c",
+      "out": "assets/creature-expansion-batch4-20261207/gorilla-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Gorilla option C, Champion. Subject: Natural fur, wide leather belt, bark-brown chest plate with a leaf emblem, wrapped forearms. Essential anatomy: Great ape walking on knuckles, broad chest, long strong arms, short legs, silver back. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole gorilla, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: wide leather belt, bark-brown chest plate with a leaf emblem, wrapped forearms"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orangutan-a",
+      "out": "assets/creature-expansion-batch4-20261207/orangutan-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orangutan option A, Storybook. Subject: Rusty orange hair, gentle wise face, holding a small green leaf. Essential anatomy: Ape with very long arms, shaggy orange-red hair, short legs, wide cheek pads optional. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orangutan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orangutan-b",
+      "out": "assets/creature-expansion-batch4-20261207/orangutan-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orangutan option B, Elemental. Subject: Glowing jungle vines wound around the arms, tiny floating seeds of green light. Essential anatomy: Ape with very long arms, shaggy orange-red hair, short legs, wide cheek pads optional. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orangutan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: glowing jungle vines wound around the arms"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orangutan-c",
+      "out": "assets/creature-expansion-batch4-20261207/orangutan-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orangutan option C, Champion. Subject: Natural hair, woven green poncho, bamboo arm guards, small satchel of fruit. Essential anatomy: Ape with very long arms, shaggy orange-red hair, short legs, wide cheek pads optional. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orangutan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: woven green poncho, bamboo arm guards, small satchel of fruit"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "rhino-a",
+      "out": "assets/creature-expansion-batch4-20261207/rhino-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Rhino option A, Storybook. Subject: Warm grey skin, kind small eyes, a little oxpecker-feather tuft on one ear. Essential anatomy: Heavy four-legged body, thick folded grey skin, two horns on the nose, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole rhino, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "rhino-b",
+      "out": "assets/creature-expansion-batch4-20261207/rhino-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Rhino option B, Elemental. Subject: Lava cracks glowing orange along the skin, horn tip glowing like hot coal, wisps of steam. Essential anatomy: Heavy four-legged body, thick folded grey skin, two horns on the nose, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole rhino, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: lava cracks glowing orange along the skin"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "rhino-c",
+      "out": "assets/creature-expansion-batch4-20261207/rhino-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Rhino option C, Champion. Subject: Natural skin, riveted bronze shoulder plates, red banner cloth on the back, leather harness. Essential anatomy: Heavy four-legged body, thick folded grey skin, two horns on the nose, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole rhino, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: riveted bronze shoulder plates, red banner cloth on the back, leather harness"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hippo-a",
+      "out": "assets/creature-expansion-batch4-20261207/hippo-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hippo option A, Storybook. Subject: Purple-grey skin with pink cheeks, cheerful face, a water-lily flower behind one ear. Essential anatomy: Barrel-shaped body on four short legs, huge head and wide mouth, small ears, tiny tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hippo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hippo-b",
+      "out": "assets/creature-expansion-batch4-20261207/hippo-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hippo option B, Elemental. Subject: Body made partly of swirling river water, bubbles rising, glowing blue droplets. Essential anatomy: Barrel-shaped body on four short legs, huge head and wide mouth, small ears, tiny tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hippo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: body made partly of swirling river water"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hippo-c",
+      "out": "assets/creature-expansion-batch4-20261207/hippo-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hippo option C, Champion. Subject: Natural skin, wide reed-woven saddle blanket, bronze shell-shaped helmet, rope belt. Essential anatomy: Barrel-shaped body on four short legs, huge head and wide mouth, small ears, tiny tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hippo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: wide reed-woven saddle blanket, bronze shell-shaped helmet, rope belt"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "giraffe-a",
+      "out": "assets/creature-expansion-batch4-20261207/giraffe-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Giraffe option A, Storybook. Subject: Honey and chestnut patches, long eyelashes, a small bell on a ribbon. Essential anatomy: Very long neck, long thin legs, patchy brown pattern, two small horns (ossicones). Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole giraffe, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "giraffe-b",
+      "out": "assets/creature-expansion-batch4-20261207/giraffe-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Giraffe option B, Elemental. Subject: Patches that glow like stars, a soft night-sky shimmer down the neck, tiny star sparks. Essential anatomy: Very long neck, long thin legs, patchy brown pattern, two small horns (ossicones). Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole giraffe, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: patches that glow like stars"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "giraffe-c",
+      "out": "assets/creature-expansion-batch4-20261207/giraffe-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Giraffe option C, Champion. Subject: Natural coat, embroidered blue neck scarf, light bronze chest guard, small saddle bag. Essential anatomy: Very long neck, long thin legs, patchy brown pattern, two small horns (ossicones). Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole giraffe, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: embroidered blue neck scarf, light bronze chest guard, small saddle bag"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "crocodile-a",
+      "out": "assets/creature-expansion-batch4-20261207/crocodile-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Crocodile option A, Storybook. Subject: Olive-green scales, sly friendly grin, a reed tied around the tail. Essential anatomy: Long low four-legged reptile, long toothy snout, armoured scaly back, thick long tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole crocodile, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "crocodile-b",
+      "out": "assets/creature-expansion-batch4-20261207/crocodile-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Crocodile option B, Elemental. Subject: Swamp-mist curling from its back, scales glowing with green marsh light. Essential anatomy: Long low four-legged reptile, long toothy snout, armoured scaly back, thick long tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole crocodile, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: swamp-mist curling from its back"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "crocodile-c",
+      "out": "assets/creature-expansion-batch4-20261207/crocodile-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Crocodile option C, Champion. Subject: Natural scales, bronze ridge armour along the back, leather belly strap, small shell shield on the shoulder. Essential anatomy: Long low four-legged reptile, long toothy snout, armoured scaly back, thick long tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole crocodile, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: bronze ridge armour along the back, leather belly strap, small shell shield on the shoulder"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "komodo-a",
+      "out": "assets/creature-expansion-batch4-20261207/komodo-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Komodo Dragon option A, Storybook. Subject: Dusty grey-brown scales, alert eyes, forked tongue out, a frangipani flower by its foot. Essential anatomy: Large monitor lizard on four bent legs, long forked tongue, heavy body, long tail. No wings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole komodo dragon, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "komodo-b",
+      "out": "assets/creature-expansion-batch4-20261207/komodo-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Komodo Dragon option B, Elemental. Subject: Volcano-ash scales with glowing orange heat lines, small embers drifting up. Essential anatomy: Large monitor lizard on four bent legs, long forked tongue, heavy body, long tail. No wings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole komodo dragon, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: volcano-ash scales with glowing orange heat lines"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "komodo-c",
+      "out": "assets/creature-expansion-batch4-20261207/komodo-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Komodo Dragon option C, Champion. Subject: Natural scales, carved wooden armband, woven sash with a red-and-gold pattern, bronze headpiece. Essential anatomy: Large monitor lizard on four bent legs, long forked tongue, heavy body, long tail. No wings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole komodo dragon, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: carved wooden armband, woven sash with a red-and-gold pattern, bronze headpiece"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "meerkat-a",
+      "out": "assets/creature-expansion-batch4-20261207/meerkat-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Meerkat option A, Storybook. Subject: Sandy fur, curious face, standing tall on lookout, tiny pebble necklace. Essential anatomy: Small slim mammal standing up on hind legs, dark eye patches, thin tail used for balance. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole meerkat, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "meerkat-b",
+      "out": "assets/creature-expansion-batch4-20261207/meerkat-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Meerkat option B, Elemental. Subject: Sand swirling in a little whirlwind around it, glowing gold eyes. Essential anatomy: Small slim mammal standing up on hind legs, dark eye patches, thin tail used for balance. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole meerkat, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: sand swirling in a little whirlwind around it"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "meerkat-c",
+      "out": "assets/creature-expansion-batch4-20261207/meerkat-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Meerkat option C, Champion. Subject: Natural fur, explorer scarf, tiny leather goggles pushed up, brass spyglass on a strap. Essential anatomy: Small slim mammal standing up on hind legs, dark eye patches, thin tail used for balance. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole meerkat, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: explorer scarf, tiny leather goggles pushed up, brass spyglass on a strap"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "kangaroo-a",
+      "out": "assets/creature-expansion-batch4-20261207/kangaroo-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Kangaroo option A, Storybook. Subject: Red-brown fur, bright eyes, a joey peeking from the pouch. Essential anatomy: Large hopping marsupial, big hind legs and feet, thick tail, small front paws, upright ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole kangaroo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "kangaroo-b",
+      "out": "assets/creature-expansion-batch4-20261207/kangaroo-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Kangaroo option B, Elemental. Subject: Crackling blue lightning around the feet and tail, glowing eyes. Essential anatomy: Large hopping marsupial, big hind legs and feet, thick tail, small front paws, upright ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole kangaroo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: crackling blue lightning around the feet and tail"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "kangaroo-c",
+      "out": "assets/creature-expansion-batch4-20261207/kangaroo-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Kangaroo option C, Champion. Subject: Natural fur, padded leather vest, red sports-style headband, wrapped front paws. Essential anatomy: Large hopping marsupial, big hind legs and feet, thick tail, small front paws, upright ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole kangaroo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: padded leather vest, red sports-style headband, wrapped front paws"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "koala-a",
+      "out": "assets/creature-expansion-batch4-20261207/koala-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Koala option A, Storybook. Subject: Soft grey fur, sleepy happy face, hugging a eucalyptus branch. Essential anatomy: Round fluffy grey body, big fluffy ears, large dark nose, strong climbing claws. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole koala, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "koala-b",
+      "out": "assets/creature-expansion-batch4-20261207/koala-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Koala option B, Elemental. Subject: Glowing mint-green eucalyptus leaves orbiting it, soft green light in the fur. Essential anatomy: Round fluffy grey body, big fluffy ears, large dark nose, strong climbing claws. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole koala, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: glowing mint-green eucalyptus leaves orbiting it"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "koala-c",
+      "out": "assets/creature-expansion-batch4-20261207/koala-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Koala option C, Champion. Subject: Natural fur, small green cloak, acorn-cap helmet, leather satchel of leaves. Essential anatomy: Round fluffy grey body, big fluffy ears, large dark nose, strong climbing claws. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole koala, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: small green cloak, acorn-cap helmet, leather satchel of leaves"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "platypus-a",
+      "out": "assets/creature-expansion-batch4-20261207/platypus-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Platypus option A, Storybook. Subject: Brown fur, curious face, a small shell held in a webbed foot. Essential anatomy: Flat duck-like bill, webbed feet, flat beaver-like tail, sleek brown fur. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole platypus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "platypus-b",
+      "out": "assets/creature-expansion-batch4-20261207/platypus-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Platypus option B, Elemental. Subject: Shimmering water ripples around it, bill and tail edged in glowing blue. Essential anatomy: Flat duck-like bill, webbed feet, flat beaver-like tail, sleek brown fur. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole platypus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: shimmering water ripples around it"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "platypus-c",
+      "out": "assets/creature-expansion-batch4-20261207/platypus-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Platypus option C, Champion. Subject: Natural fur, tiny diving helmet, brass buckles, small belt with a pouch. Essential anatomy: Flat duck-like bill, webbed feet, flat beaver-like tail, sleek brown fur. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole platypus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny diving helmet, brass buckles, small belt with a pouch"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "red-panda-a",
+      "out": "assets/creature-expansion-batch4-20261207/red-panda-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Red Panda option A, Storybook. Subject: Bright rust-red fur, cheeky smile, curled ringed tail, tiny bamboo bead bracelet. Essential anatomy: Small fox-sized mammal, red fur, white face markings, long ringed bushy tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole red panda, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "red-panda-b",
+      "out": "assets/creature-expansion-batch4-20261207/red-panda-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Red Panda option B, Elemental. Subject: Autumn leaves swirling around it, tail tip glowing like an ember. Essential anatomy: Small fox-sized mammal, red fur, white face markings, long ringed bushy tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole red panda, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: autumn leaves swirling around it"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "red-panda-c",
+      "out": "assets/creature-expansion-batch4-20261207/red-panda-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Red Panda option C, Champion. Subject: Natural fur, quilted travel jacket, small bamboo shield on its back, paper lantern on a cord. Essential anatomy: Small fox-sized mammal, red fur, white face markings, long ringed bushy tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole red panda, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: quilted travel jacket, small bamboo shield on its back, paper lantern on a cord"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "sloth-a",
+      "out": "assets/creature-expansion-batch4-20261207/sloth-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Sloth option A, Storybook. Subject: Shaggy tan fur, smiling sleepy face, hanging from a small branch. Essential anatomy: Slow tree mammal with long arms, long curved claws, shaggy fur, sleepy face markings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole sloth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "sloth-b",
+      "out": "assets/creature-expansion-batch4-20261207/sloth-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Sloth option B, Elemental. Subject: Moss and tiny glowing flowers growing in the fur, fireflies of green light around it. Essential anatomy: Slow tree mammal with long arms, long curved claws, shaggy fur, sleepy face markings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole sloth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: moss and tiny glowing flowers growing in the fur"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "sloth-c",
+      "out": "assets/creature-expansion-batch4-20261207/sloth-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Sloth option C, Champion. Subject: Natural fur, woven hammock-cloth cape, wooden bead armour, tiny leaf crown. Essential anatomy: Slow tree mammal with long arms, long curved claws, shaggy fur, sleepy face markings. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole sloth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: woven hammock-cloth cape, wooden bead armour, tiny leaf crown"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "tarsier-a",
+      "out": "assets/creature-expansion-batch4-20261207/tarsier-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Tarsier option A, Storybook. Subject: Soft brown fur, huge golden eyes, clinging to a thin twig. Essential anatomy: Tiny primate with enormous round eyes, long thin fingers, long thin tail, big ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole tarsier, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "tarsier-b",
+      "out": "assets/creature-expansion-batch4-20261207/tarsier-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Tarsier option B, Elemental. Subject: Eyes glowing like two moons, a ring of soft night-light around it, tiny stars. Essential anatomy: Tiny primate with enormous round eyes, long thin fingers, long thin tail, big ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole tarsier, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: eyes glowing like two moons"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "tarsier-c",
+      "out": "assets/creature-expansion-batch4-20261207/tarsier-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Tarsier option C, Champion. Subject: Natural fur, tiny dark-blue hooded cloak, brass night-lantern on its belt. Essential anatomy: Tiny primate with enormous round eyes, long thin fingers, long thin tail, big ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole tarsier, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny dark-blue hooded cloak, brass night-lantern on its belt"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "toucan-a",
+      "out": "assets/creature-expansion-batch4-20261207/toucan-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Toucan option A, Storybook. Subject: Glossy black feathers, orange-yellow beak, perched on a short branch. Essential anatomy: Bird with a huge colourful curved beak, black body, white throat, perching feet. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole toucan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "toucan-b",
+      "out": "assets/creature-expansion-batch4-20261207/toucan-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Toucan option B, Elemental. Subject: Beak glowing with rainbow light, small bright colour sparks trailing from the wings. Essential anatomy: Bird with a huge colourful curved beak, black body, white throat, perching feet. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole toucan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: beak glowing with rainbow light"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "toucan-c",
+      "out": "assets/creature-expansion-batch4-20261207/toucan-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Toucan option C, Champion. Subject: Natural feathers, tiny leather harness, green feathered cap, brass beak ring. Essential anatomy: Bird with a huge colourful curved beak, black body, white throat, perching feet. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole toucan, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny leather harness, green feathered cap, brass beak ring"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "flamingo-a",
+      "out": "assets/creature-expansion-batch4-20261207/flamingo-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Flamingo option A, Storybook. Subject: Soft pink feathers, standing on one leg, a tiny shell anklet. Essential anatomy: Tall pink wading bird, long thin legs, long curved neck, bent beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole flamingo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "flamingo-b",
+      "out": "assets/creature-expansion-batch4-20261207/flamingo-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Flamingo option B, Elemental. Subject: Feathers glowing like a sunset, warm orange-pink light rippling from the wings. Essential anatomy: Tall pink wading bird, long thin legs, long curved neck, bent beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole flamingo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: feathers glowing like a sunset"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "flamingo-c",
+      "out": "assets/creature-expansion-batch4-20261207/flamingo-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Flamingo option C, Champion. Subject: Natural feathers, silky purple sash, light bronze wing guard, feather plume on the head. Essential anatomy: Tall pink wading bird, long thin legs, long curved neck, bent beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole flamingo, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: silky purple sash, light bronze wing guard, feather plume on the head"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hummingbird-a",
+      "out": "assets/creature-expansion-batch4-20261207/hummingbird-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hummingbird option A, Storybook. Subject: Emerald-green and ruby throat feathers, hovering beside a small flower. Essential anatomy: Tiny bird hovering with blurred fast wings, long thin beak, iridescent feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hummingbird, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hummingbird-b",
+      "out": "assets/creature-expansion-batch4-20261207/hummingbird-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hummingbird option B, Elemental. Subject: Wings trailing ribbons of shining crystal light, tiny gems sparkling. Essential anatomy: Tiny bird hovering with blurred fast wings, long thin beak, iridescent feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hummingbird, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: wings trailing ribbons of shining crystal light"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "hummingbird-c",
+      "out": "assets/creature-expansion-batch4-20261207/hummingbird-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Hummingbird option C, Champion. Subject: Natural feathers, tiny silver chest plate, red cloak streaming, tiny feathered cap. Essential anatomy: Tiny bird hovering with blurred fast wings, long thin beak, iridescent feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole hummingbird, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny silver chest plate, red cloak streaming, tiny feathered cap"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "penguin-a",
+      "out": "assets/creature-expansion-batch4-20261207/penguin-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Penguin option A, Storybook. Subject: Glossy black and white, round belly, bright eyes, a small woolly scarf. Essential anatomy: Upright bird with black back, white belly, flipper wings, orange feet, short beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole penguin, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "penguin-b",
+      "out": "assets/creature-expansion-batch4-20261207/penguin-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Penguin option B, Elemental. Subject: Frost crystals growing on the flippers, cold blue glow, snowflakes swirling. Essential anatomy: Upright bird with black back, white belly, flipper wings, orange feet, short beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole penguin, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: frost crystals growing on the flippers"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "penguin-c",
+      "out": "assets/creature-expansion-batch4-20261207/penguin-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Penguin option C, Champion. Subject: Natural feathers, icy-blue padded armour vest, fur-lined hood, small brass whistle. Essential anatomy: Upright bird with black back, white belly, flipper wings, orange feet, short beak. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole penguin, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: icy-blue padded armour vest, fur-lined hood, small brass whistle"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "walrus-a",
+      "out": "assets/creature-expansion-batch4-20261207/walrus-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Walrus option A, Storybook. Subject: Warm brown skin, big friendly whiskers, long tusks, a small anchor charm. Essential anatomy: Huge blubbery body with front flippers, two long white tusks, bristly whiskers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole walrus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "walrus-b",
+      "out": "assets/creature-expansion-batch4-20261207/walrus-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Walrus option B, Elemental. Subject: Icy-blue glow along the tusks, frost on the whiskers, chunks of floating ice. Essential anatomy: Huge blubbery body with front flippers, two long white tusks, bristly whiskers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole walrus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: icy-blue glow along the tusks"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "walrus-c",
+      "out": "assets/creature-expansion-batch4-20261207/walrus-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Walrus option C, Champion. Subject: Natural skin, captain-style blue coat, brass buttons, knitted sailor hat. Essential anatomy: Huge blubbery body with front flippers, two long white tusks, bristly whiskers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole walrus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: captain-style blue coat, brass buttons, knitted sailor hat"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mammoth-a",
+      "out": "assets/creature-expansion-batch4-20261207/mammoth-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Mammoth option A, Storybook. Subject: Thick chestnut fur, long curling tusks, gentle eyes, snow on its back. Essential anatomy: Huge elephant-like body with long shaggy fur, long curved tusks, trunk, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole mammoth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mammoth-b",
+      "out": "assets/creature-expansion-batch4-20261207/mammoth-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Mammoth option B, Elemental. Subject: Glacier ice plates on the shoulders, blue glow inside the tusks, swirling snow. Essential anatomy: Huge elephant-like body with long shaggy fur, long curved tusks, trunk, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole mammoth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: glacier ice plates on the shoulders"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mammoth-c",
+      "out": "assets/creature-expansion-batch4-20261207/mammoth-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Mammoth option C, Champion. Subject: Natural fur, wooden and bronze tusk caps, woven blanket with a tribal pattern, small bell. Essential anatomy: Huge elephant-like body with long shaggy fur, long curved tusks, trunk, small ears. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole mammoth, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: wooden and bronze tusk caps, woven blanket with a tribal pattern, small bell"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "narwhal-a",
+      "out": "assets/creature-expansion-batch4-20261207/narwhal-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Narwhal option A, Storybook. Subject: Speckled grey-white body, long spiral tusk, swimming in a small splash of water. Essential anatomy: Whale with a single long spiral tusk, speckled grey body, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole narwhal, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "narwhal-b",
+      "out": "assets/creature-expansion-batch4-20261207/narwhal-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Narwhal option B, Elemental. Subject: Tusk glowing like a beam of starlight, aurora colours shimmering along the body. Essential anatomy: Whale with a single long spiral tusk, speckled grey body, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole narwhal, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: tusk glowing like a beam of starlight"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "narwhal-c",
+      "out": "assets/creature-expansion-batch4-20261207/narwhal-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Narwhal option C, Champion. Subject: Natural skin, silver tusk ring, light blue chest plate shaped like a shell, flowing sea-ribbon. Essential anatomy: Whale with a single long spiral tusk, speckled grey body, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole narwhal, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: silver tusk ring, light blue chest plate shaped like a shell, flowing sea-ribbon"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orca-a",
+      "out": "assets/creature-expansion-batch4-20261207/orca-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orca option A, Storybook. Subject: Shiny black and white body, friendly face, leaping out of a small splash. Essential anatomy: Black and white whale, tall dorsal fin, white eye patch, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orca, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orca-b",
+      "out": "assets/creature-expansion-batch4-20261207/orca-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orca option B, Elemental. Subject: Body edged with crashing wave foam, glowing teal lines, swirling water spray. Essential anatomy: Black and white whale, tall dorsal fin, white eye patch, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orca, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: body edged with crashing wave foam"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "orca-c",
+      "out": "assets/creature-expansion-batch4-20261207/orca-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Orca option C, Champion. Subject: Natural colours, bronze fin cap, chest harness with a compass, flowing sea-green banner. Essential anatomy: Black and white whale, tall dorsal fin, white eye patch, flippers and tail flukes. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole orca, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: bronze fin cap, chest harness with a compass, flowing sea-green banner"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "manta-ray-a",
+      "out": "assets/creature-expansion-batch4-20261207/manta-ray-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Manta Ray option A, Storybook. Subject: Dark blue back, white belly, gliding gracefully above a few bubbles. Essential anatomy: Huge flat diamond-shaped fish with wide wing fins, two head fins, thin tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole manta ray, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "manta-ray-b",
+      "out": "assets/creature-expansion-batch4-20261207/manta-ray-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Manta Ray option B, Elemental. Subject: Wing tips glowing with bioluminescent blue patterns, sparkling water trail. Essential anatomy: Huge flat diamond-shaped fish with wide wing fins, two head fins, thin tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole manta ray, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: wing tips glowing with bioluminescent blue patterns"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "manta-ray-c",
+      "out": "assets/creature-expansion-batch4-20261207/manta-ray-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Manta Ray option C, Champion. Subject: Natural colours, light silver headpiece, embroidered blue wing banners, small shell medallion. Essential anatomy: Huge flat diamond-shaped fish with wide wing fins, two head fins, thin tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole manta ray, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: light silver headpiece, embroidered blue wing banners, small shell medallion"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "seahorse-a",
+      "out": "assets/creature-expansion-batch4-20261207/seahorse-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Seahorse option A, Storybook. Subject: Coral-orange with cream spots, curled tail, tiny bubble near the snout. Essential anatomy: Small upright fish with a horse-like head, curled tail, tiny back fin, bony ridges. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole seahorse, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "seahorse-b",
+      "out": "assets/creature-expansion-batch4-20261207/seahorse-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Seahorse option B, Elemental. Subject: Body sparkling like pearl, ring of glowing bubbles around it, pink light. Essential anatomy: Small upright fish with a horse-like head, curled tail, tiny back fin, bony ridges. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole seahorse, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: body sparkling like pearl"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "seahorse-c",
+      "out": "assets/creature-expansion-batch4-20261207/seahorse-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Seahorse option C, Champion. Subject: Natural colours, tiny shell helmet, pearl chest plate, small seaweed cape. Essential anatomy: Small upright fish with a horse-like head, curled tail, tiny back fin, bony ridges. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole seahorse, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny shell helmet, pearl chest plate, small seaweed cape"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "jellyfish-a",
+      "out": "assets/creature-expansion-batch4-20261207/jellyfish-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Jellyfish option A, Storybook. Subject: Pale lilac see-through bell, soft frilly tentacles, gentle floating pose. Essential anatomy: Soft round bell-shaped body, long flowing tentacles, see-through jelly. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole jellyfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "jellyfish-b",
+      "out": "assets/creature-expansion-batch4-20261207/jellyfish-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Jellyfish option B, Elemental. Subject: Glowing electric-blue tentacles, soft lightning flickers inside the bell. Essential anatomy: Soft round bell-shaped body, long flowing tentacles, see-through jelly. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole jellyfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: glowing electric-blue tentacles"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "jellyfish-c",
+      "out": "assets/creature-expansion-batch4-20261207/jellyfish-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Jellyfish option C, Champion. Subject: Natural jelly, tiny silver crown on the bell, ribbon tentacles with small pearls, shell clasp. Essential anatomy: Soft round bell-shaped body, long flowing tentacles, see-through jelly. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole jellyfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: tiny silver crown on the bell, ribbon tentacles with small pearls, shell clasp"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "anglerfish-a",
+      "out": "assets/creature-expansion-batch4-20261207/anglerfish-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Anglerfish option A, Storybook. Subject: Dark brown body, funny grumpy face, small glowing lure light. Essential anatomy: Deep-sea fish with a big round head, wide toothy mouth, glowing lure on a stalk. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole anglerfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "anglerfish-b",
+      "out": "assets/creature-expansion-batch4-20261207/anglerfish-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Anglerfish option B, Elemental. Subject: Lure shining like a little star, body covered in glowing blue dots, dark-water mist. Essential anatomy: Deep-sea fish with a big round head, wide toothy mouth, glowing lure on a stalk. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole anglerfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: lure shining like a little star"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "anglerfish-c",
+      "out": "assets/creature-expansion-batch4-20261207/anglerfish-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Anglerfish option C, Champion. Subject: Natural colours, brass deep-sea diving collar, lantern-shaped lure cap, leather fin straps. Essential anatomy: Deep-sea fish with a big round head, wide toothy mouth, glowing lure on a stalk. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole anglerfish, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: brass deep-sea diving collar, lantern-shaped lure cap, leather fin straps"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "pterodactyl-a",
+      "out": "assets/creature-expansion-batch4-20261207/pterodactyl-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Pterodactyl option A, Storybook. Subject: Rust-brown leathery wings, cream crest, perched with wings half open. Essential anatomy: Flying reptile with leathery wings, long pointed beak, bony head crest, clawed feet. No feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole pterodactyl, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "pterodactyl-b",
+      "out": "assets/creature-expansion-batch4-20261207/pterodactyl-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Pterodactyl option B, Elemental. Subject: Wings crackling with storm lightning, glowing blue crest, small clouds around it. Essential anatomy: Flying reptile with leathery wings, long pointed beak, bony head crest, clawed feet. No feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole pterodactyl, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: wings crackling with storm lightning"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "pterodactyl-c",
+      "out": "assets/creature-expansion-batch4-20261207/pterodactyl-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Pterodactyl option C, Champion. Subject: Natural skin, bronze crest guard, leather chest harness, red banner ribbons on the wings. Essential anatomy: Flying reptile with leathery wings, long pointed beak, bony head crest, clawed feet. No feathers. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole pterodactyl, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: bronze crest guard, leather chest harness, red banner ribbons on the wings"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ankylosaurus-a",
+      "out": "assets/creature-expansion-batch4-20261207/ankylosaurus-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Ankylosaurus option A, Storybook. Subject: Olive and sand-coloured armour plates, small friendly eyes, club tail resting. Essential anatomy: Low wide four-legged dinosaur, armoured back plates and spikes, heavy club tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole ankylosaurus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ankylosaurus-b",
+      "out": "assets/creature-expansion-batch4-20261207/ankylosaurus-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Ankylosaurus option B, Elemental. Subject: Armour plates made of glowing purple crystal, small crystals floating nearby. Essential anatomy: Low wide four-legged dinosaur, armoured back plates and spikes, heavy club tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole ankylosaurus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: armour plates made of glowing purple crystal"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ankylosaurus-c",
+      "out": "assets/creature-expansion-batch4-20261207/ankylosaurus-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, Ankylosaurus option C, Champion. Subject: Natural plates, bronze rims on the spikes, red-and-gold saddle cloth, leather straps. Essential anatomy: Low wide four-legged dinosaur, armoured back plates and spikes, heavy club tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole ankylosaurus, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: bronze rims on the spikes, red-and-gold saddle cloth, leather straps"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "t-rex-a",
+      "out": "assets/creature-expansion-batch4-20261207/t-rex-a.webp",
+      "references": [
+        "art-queue/references/creature-look-a.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, T-Rex option A, Storybook. Subject: Green-brown scales with a lighter belly, big head, a slightly silly proud grin. Essential anatomy: Big two-legged dinosaur, huge head with many teeth, tiny two-fingered arms, thick tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Storybook); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole t-rex, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "natural painted animal, little or no magic"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "t-rex-b",
+      "out": "assets/creature-expansion-batch4-20261207/t-rex-b.webp",
+      "references": [
+        "art-queue/references/creature-look-b.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, T-Rex option B, Elemental. Subject: Glowing volcanic cracks along the back, smoke puffing from the nostrils, embers. Essential anatomy: Big two-legged dinosaur, huge head with many teeth, tiny two-fingered arms, thick tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Elemental); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole t-rex, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "a clear elemental power: glowing volcanic cracks along the back"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "t-rex-c",
+      "out": "assets/creature-expansion-batch4-20261207/t-rex-c.webp",
+      "references": [
+        "art-queue/references/creature-look-c.webp"
+      ],
+      "prompt": "Use case: stylized-concept. Exactly ONE standalone BlitzWord creature selection card, T-Rex option C, Champion. Subject: Natural scales, bronze head crest helmet, wide leather belt, tiny bracers on the small arms. Essential anatomy: Big two-legged dinosaur, huge head with many teeth, tiny two-fingered arms, thick tail. Match the established BlitzWord creature concept series and the attached look reference: sophisticated warm painted storybook fantasy, fine gouache brushwork, natural animal proportions, dimensional shading, expressive believable animal eyes, textured natural materials. The attached picture shows only the painting style, card, lighting and kind of look (Champion); do not copy its animal. Full body three-quarter view facing left, centered with generous margins and ALL extremities visible. Warm cream parchment background with a restrained thin botanical border and soft grounding shadow. No landscape or other creatures. No caption or lettering. No humanoid anatomy, weapons, chibi, anime, plastic 3D, photorealism, cropped parts, excessive armour.",
+      "mustShow": [
+        "one whole t-rex, nothing cut off",
+        "cream parchment card with thin botanical border",
+        "gear or clothing: bronze head crest helmet, wide leather belt, tiny bracers on the small arms"
+      ],
+      "mustNotShow": [
+        "a hyena (the reference animal)",
+        "any caption, label or letters",
+        "a second creature",
+        "weapons",
+        "human body or human hands"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}
