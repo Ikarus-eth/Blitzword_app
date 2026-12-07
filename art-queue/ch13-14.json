@@ -1,0 +1,809 @@
+{
+  "batch": "ch13-14",
+  "for": "claude/ch13-14-story",
+  "source": "docs/adventures/dark-wizard/story-source.js (chapters 13 and 14)",
+  "output": {
+    "width": 1248,
+    "height": 832,
+    "quality": 84
+  },
+  "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy the letters or labels from the reference sheet. Characters: Artus (C) curly ginger hair, red scarf, armour. Pip (D) big orange dragon with brown saddle; flies with big wings with gold edges. BIG JET: Jet has grown. Use the picture jet-stage-1 as his reference, NOT the small Jet (E) on the sheet: the same red dragon with cream belly, cream horns, leaf-green wings and amber eyes, now about one and a half times as tall as Artus, slim and young, always clearly smaller than Pip; he cannot carry Artus. SUNNY: a tiny gold baby dragon with big eyes, as in sk-hatch-b, small enough to sit in Jet's claws. Grandma (F) old pink dragon with glasses and a yellow scarf, always a dragon. Oren (G) old wizard in a blue starry robe. Gus (H) friendly giant farmer. RUBI the big red dragon in B, queen of the sky dragons. FLINT a young blue dragon, a little smaller than Big Jet, cheeky grin. VORN huge, long, thin storm dragon, dark blue-grey scales, cold silver eyes, torn wing edge, lightning sparks around his horns, a black stone on a chain round his neck; in the city he is a tall old man in a long grey coat with silver eyes. THE TOY MAKER: use the picture toy-maker as his reference.",
+  "globalReferences": [
+    "docs/adventures/dark-wizard/references-ch11-12.png"
+  ],
+  "items": [
+    {
+      "id": "jet-stage-1",
+      "out": "assets/evolution/jet-stage-1.webp",
+      "output": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        "assets/evolution/jet-stage-0.webp",
+        "assets/evolution/pip-stage-1.webp",
+        "assets/evolution/pip-stage-0.webp"
+      ],
+      "prompt": "Big Jet: the same dragon as little Jet in jet-stage-0 (red, cream belly, cream horns, leaf-green wings, amber eyes), now grown: longer neck and tail, bigger horns and wings, slim and young, proud and happy. Painted exactly in the game style of the Pip stage pictures: same lighting, same dark green background, square. Whole dragon visible, nothing cut off. No saddle, no rider.",
+      "mustShow": [
+        "Big Jet alone"
+      ],
+      "mustNotShow": [
+        "saddle",
+        "rider"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "fa573cdfd9bb85ba27e1c09f74a97423b677ec601212ac3ac9bfff7d5bb81f3c",
+      "generatedAt": "2026-12-06T19:12:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "toy-maker",
+      "out": "assets/adventures/dark-wizard/toy-maker.webp",
+      "references": [
+        "assets/adventures/dark-wizard/wf-ring-b.webp",
+        "assets/adventures/dark-wizard/rm-sleep-b.webp"
+      ],
+      "prompt": "The toy maker, full body, on a plain warm cream background. A thin, very old man with white hair, a kind smile and a brown coat; tired, sad eyes. His face is the dark wizard Grax from wf-ring-b grown very old and without magic, and a little of the boy Max from rm-sleep-b. A black glove on his left hand. Holds a small red toy dragon made of wood.",
+      "mustShow": [
+        "old toy maker",
+        "black glove"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "324c31288c4cc4f70c8cb58a8c508d8ec53ae162c455dcba7743cd153e1aeae4",
+      "generatedAt": "2026-12-06T19:14:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-home-a",
+      "out": "assets/adventures/dark-wizard/ne-home-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp"
+      ],
+      "prompt": "Grandma's warm kitchen. Tiny gold Sunny sits on the table among apples, a pear, biscuits and a bowl of sugar, pulling a sour face after eating a lemon; a little puff of gold fire comes out of her nose. Big Jet, Grandma and Gus laugh. Gus stands outside, his big head and hand at the open door with a plate of meat.",
+      "mustShow": [
+        "Sunny",
+        "Big Jet",
+        "Grandma",
+        "Gus"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "353ccb5e07e03e2ab6bcc16fb5d2b87db3a8b61969c9aadf548e7fe413c73726",
+      "generatedAt": "2026-12-06T19:15:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-home-b",
+      "out": "assets/adventures/dark-wizard/ne-home-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp"
+      ],
+      "prompt": "Evening in Grandma's kitchen. Baby Sunny breathes a real gold flame across the room into a bowl of sugar, which goes brown and smokes. Oren stands up, amazed. Artus, Big Jet and Flint watch.",
+      "mustShow": [
+        "Sunny",
+        "Big Jet",
+        "Oren",
+        "Artus",
+        "Flint"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "80d2ef1f54f725cfc2215daaff8c6108c9e4a89e0e31f923e52f72853cd8d743",
+      "generatedAt": "2026-12-06T19:17:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-book-a",
+      "out": "assets/adventures/dark-wizard/ne-book-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Oren's tower room full of books everywhere, rain at the window. A huge old book lies open on the table with big gold letters on its cover. Artus reads it with his finger under the words; Oren helps him; Big Jet looks over his shoulder with Sunny in his claws.",
+      "mustShow": [
+        "Artus",
+        "Oren",
+        "Big Jet",
+        "Sunny"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "77685a21d921de95bd3f2c8d05c17e6b12949f386b0ddb8cac2153a7919c5cc6",
+      "generatedAt": "2026-12-06T19:18:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-book-b",
+      "out": "assets/adventures/dark-wizard/ne-book-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Close view in the tower: the old book open at the last page of a chapter, where a page has clearly been cut out long ago, a thin edge left. Artus points at a short poem; Big Jet puts one claw on its last line; Oren looks shocked and pale. No readable text.",
+      "mustShow": [
+        "Artus",
+        "Big Jet",
+        "Oren",
+        "old book with a cut-out page"
+      ],
+      "mustNotShow": [
+        "readable words"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "eee7078f41ed68c21273f2648e2af2c422139f62d4ceb6c5c8f21fdbcddc7131",
+      "generatedAt": "2026-12-06T19:19:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-web-a",
+      "out": "assets/adventures/dark-wizard/ne-web-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp"
+      ],
+      "prompt": "Grandma's garden in the afternoon sun after rain. Baby Sunny chases a blue and orange butterfly; a snail, a worm, an ant carrying bread and a bee are in the grass and flowers. Artus sits on the grass with the old book; Big Jet watches.",
+      "mustShow": [
+        "Sunny",
+        "Artus",
+        "Big Jet",
+        "butterfly",
+        "snail"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7c8ac00f533f250fcb6e4e87504ac9fe1cfebe64cac0f49e77eadd5b20501d82",
+      "generatedAt": "2026-12-06T19:20:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-web-b",
+      "out": "assets/adventures/dark-wizard/ne-web-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp"
+      ],
+      "prompt": "Under the old tree: a big round spider's web between two branches, wet and bright in the sun. A big friendly brown spider in the middle touches one line at the top with a leg, and the whole web moves. Artus, Big Jet and Sunny look at it closely, amazed.",
+      "mustShow": [
+        "spider web",
+        "spider",
+        "Artus",
+        "Big Jet",
+        "Sunny"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "853f9032e392f7def1de01aefc456ec9c887f73de33d2d494cfda3640cef8c0a",
+      "generatedAt": "2026-12-06T19:22:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-gate-a",
+      "out": "assets/adventures/dark-wizard/ne-gate-a.webp",
+      "references": [],
+      "prompt": "Above the clouds by the big white gate with two stone dragons. Rubi lies tired on a rock inside a big net of white lightning with square holes. Six wolves made of grey storm cloud with silver eyes walk around the rock. Artus on Flint's back and Big Jet hide behind a cloud, watching.",
+      "mustShow": [
+        "Rubi in a lightning net",
+        "storm wolves",
+        "Artus",
+        "Flint",
+        "Big Jet"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ef1f8574bde478522a6199f5849c7ffe90ce65c37f2e2bf49380d36e94448d64",
+      "generatedAt": "2026-12-06T19:23:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-gate-b",
+      "out": "assets/adventures/dark-wizard/ne-gate-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "The lightning net falls apart in a shower of little lights as Big Jet's very thin, small flame cuts its top line. Rubi rises, opening her great red wings like a queen. In the distance Flint flies fast with storm wolves running after him.",
+      "mustShow": [
+        "Big Jet",
+        "Rubi",
+        "net breaking"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d3f2dd6fe0ac4f4620e799ba54ab8003396a1314c97d81fc1d0a719798a84d59",
+      "generatedAt": "2026-12-06T19:24:36+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-count-a",
+      "out": "assets/adventures/dark-wizard/ne-count-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "A sky mountain above the clouds, many sky dragons of all colours (red, blue, green, old and young) landing around Queen Rubi. Big Jet stands in front of the crowd, brave, speaking. An old green dragon looks at him, cross. Artus and Flint next to Rubi.",
+      "mustShow": [
+        "Rubi",
+        "Big Jet",
+        "crowd of sky dragons",
+        "Artus",
+        "Flint"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d4ef127e96775a17fd150bf32310da32d58b2bca526854488f686c837363a9d6",
+      "generatedAt": "2026-12-06T19:25:53+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-count-b",
+      "out": "assets/adventures/dark-wizard/ne-count-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Night. Eighty sky dragons sit quietly on dark clouds around a huge castle made of storm clouds with lightning running down its walls. Rubi at the front. Big Jet, Flint and Artus fly towards a dark hole in the wall.",
+      "mustShow": [
+        "castle of storms",
+        "Rubi",
+        "Big Jet",
+        "Flint",
+        "Artus"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6c917c5801171b0824b26e898775a732ea7296daf4a542e36eb10a1ffee8da53",
+      "generatedAt": "2026-12-06T19:27:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-knights-a",
+      "out": "assets/adventures/dark-wizard/ne-knights-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grey stairs inside the castle of storms. On every stair stands a stone knight with no face, holding a sword, very still. Artus, Big Jet and Flint creep past them. At the top, a round door with a gold sun cut into four quarters, three of them black.",
+      "mustShow": [
+        "stone knights",
+        "Artus",
+        "Big Jet",
+        "Flint",
+        "round door with gold sun"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "82562848b824ff07eac9437f3b93c95048cd68feb3f75e16c465ed484d71aeda",
+      "generatedAt": "2026-12-06T19:28:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-knights-b",
+      "out": "assets/adventures/dark-wizard/ne-knights-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "In a grey room Pip, free from two broken nets of lightning, puts his big gold-edged wings around Big Jet and Artus. Behind them a stone knight falls backwards down the stairs after Pip's kick.",
+      "mustShow": [
+        "Pip",
+        "Big Jet",
+        "Artus",
+        "stone knight"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9097c42e7a453b9bbb1f3c8c8558818e11932b0a9f180a59aed192cad34a6654",
+      "generatedAt": "2026-12-06T19:29:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-hatch-a",
+      "out": "assets/adventures/dark-wizard/ne-hatch-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "The top room of the castle with a big window. The nests are full of opening eggs; dozens of tiny baby dragons (red, blue, green, gold) climb all over Big Jet, on his back, tail and head, one sitting on his nose. Artus laughs; Pip opens the window to the night sky.",
+      "mustShow": [
+        "Big Jet",
+        "many baby dragons",
+        "Artus",
+        "Pip"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8c4362516c314a8fc5544fc18ae48ee5c958178e8029d42004fe65f28189b2db",
+      "generatedAt": "2026-12-06T19:31:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "ne-hatch-b",
+      "out": "assets/adventures/dark-wizard/ne-hatch-b.webp",
+      "references": [],
+      "prompt": "Morning in Grandma's kitchen after a break-in: broken window, open door, grey cloud in the garden. Grandma and Gus sleep under a spell (Gus outside at the window). Artus holds a note; Pip looks around; a small paper train ticket lies on the table.",
+      "mustShow": [
+        "Artus",
+        "Pip",
+        "Grandma asleep",
+        "ticket"
+      ],
+      "mustNotShow": [
+        "Sunny",
+        "Vorn"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "862e047b4e25a8498b8e9b5b9bc7dfcc078fb5044668a5ddc9780c8c0c47cc5c",
+      "generatedAt": "2026-12-06T19:33:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-clue-a",
+      "out": "assets/adventures/dark-wizard/tm-clue-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grandma's kitchen floor with muddy footprints of a big man's shoe leading to the door. Artus kneels like a detective, looking at the prints. Big Jet looks at his own clawed foot next to a print. Flint brings Grandma a cup of milk; Pip helps her sit up.",
+      "mustShow": [
+        "Artus",
+        "Big Jet",
+        "footprints of a shoe",
+        "Grandma"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "5e2820946f98f30509ae865232b73618747a9bf26703251a7888d742729326d8",
+      "generatedAt": "2026-12-06T19:35:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-clue-b",
+      "out": "assets/adventures/dark-wizard/tm-clue-b.webp",
+      "references": [],
+      "prompt": "A country train station in the afternoon rain. Oren puts his hand on the head of a very big black dog with green eyes (Jet under a spell), a little green light around it. Artus laughs, sitting on the floor. A blue train waits.",
+      "mustShow": [
+        "Oren",
+        "big black dog with green eyes",
+        "Artus",
+        "train"
+      ],
+      "mustNotShow": [
+        "dragon"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "19f44a55d7b985d7d414f771167440d665effd8c462963c6db1fdcb966a1e5c3",
+      "generatedAt": "2026-12-06T19:36:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-train-a",
+      "out": "assets/adventures/dark-wizard/tm-train-a.webp",
+      "references": [],
+      "prompt": "Inside a train carriage. A little girl with a white kitten in a basket strokes a very big black dog with green eyes; the kitten hisses and the dog hides under old Oren's coat. Artus sits next to them smiling. Fields go by outside the window.",
+      "mustShow": [
+        "big black dog",
+        "kitten",
+        "girl",
+        "Oren",
+        "Artus"
+      ],
+      "mustNotShow": [
+        "dragon"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "dea39b99a7c16ae5ee708adfcbe03e6cddd7b3ba9b5b60ba3b7bf1780067ea04",
+      "generatedAt": "2026-12-06T19:37:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-train-b",
+      "out": "assets/adventures/dark-wizard/tm-train-b.webp",
+      "references": [],
+      "prompt": "The train comes into a huge city station with a glass roof full of people. Artus, Oren and the big black dog with green eyes step out; the dog's nose is up, smelling the way.",
+      "mustShow": [
+        "Artus",
+        "Oren",
+        "big black dog",
+        "glass roof station"
+      ],
+      "mustNotShow": [
+        "dragon"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8c16ca45cfdab7935dc2477f487c38fb258f85c4f250d22ac6db3cb91e5564d2",
+      "generatedAt": "2026-12-06T19:40:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-street-a",
+      "out": "assets/adventures/dark-wizard/tm-street-a.webp",
+      "references": [],
+      "prompt": "A busy city street: a red bus, a truck splashing water, a boy on a bicycle, women with bags. Artus, Oren and the big black dog with green eyes walk among them. At the end of the street a green gate with a zoo sign shape (no letters) and a small old shop with a red door.",
+      "mustShow": [
+        "Artus",
+        "Oren",
+        "big black dog",
+        "red bus",
+        "bicycle"
+      ],
+      "mustNotShow": [
+        "dragon",
+        "letters"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "163cb3b1277655aa93a07c9ff5a620008ff66b71ccf4a27bb35cfe4a91a1eac7",
+      "generatedAt": "2026-12-06T19:41:26+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-street-b",
+      "out": "assets/adventures/dark-wizard/tm-street-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/toy-maker.webp",
+        "assets/adventures/dark-wizard/vorn.webp"
+      ],
+      "prompt": "The toy shop window from across the street: wooden toy dragons, a big red queen dragon with a crown, a long grey dragon with silver eyes, and a tiny gold dragon in a glass box. Behind the glass the old toy maker looks out and smiles. Artus, Oren and the black dog watch from a bus stop.",
+      "mustShow": [
+        "toy shop window",
+        "toy maker",
+        "Artus",
+        "big black dog"
+      ],
+      "mustNotShow": [
+        "letters"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "26eb54dcec3cf144777f6095f679406a0edb6ece0e211c664a750f2106c9f7cd",
+      "generatedAt": "2026-12-06T19:44:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-shop-a",
+      "out": "assets/adventures/dark-wizard/tm-shop-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/toy-maker.webp"
+      ],
+      "prompt": "Inside the warm toy shop full of wooden toys: a doll in a blue dress, a sad teddy on a box, a puzzle of a castle in the clouds with one piece missing, red, yellow and blue balloons up high. The toy maker stands behind a long table, smiling. Artus and Oren in front, the big black dog with its fur up.",
+      "mustShow": [
+        "toy maker",
+        "Artus",
+        "Oren",
+        "big black dog",
+        "balloons",
+        "teddy"
+      ],
+      "mustNotShow": [
+        "dragon"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c5f844011bb36e26d25037d4f481d788801449377c797cd5a886dac062cd9bed",
+      "generatedAt": "2026-12-06T19:46:36+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-shop-b",
+      "out": "assets/adventures/dark-wizard/tm-shop-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/toy-maker.webp"
+      ],
+      "prompt": "The toy maker holds up a red balloon with grey storm cloud turning inside it. His black glove lies on the table and his hand is black like burnt wood. Artus and Oren face him; Oren holds his staff; the big black dog stands ready.",
+      "mustShow": [
+        "toy maker",
+        "red balloon with storm inside",
+        "Artus",
+        "Oren",
+        "big black dog"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 4,
+      "notes": "Passed on retry: indoor shop, bare burnt left hand, removed glove on counter, Artus, Oren and the black dog.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2223d1570fa5d3aa68fba29d8a0b1441dd1ef5fac86dab623dc57b86ead9f1e2",
+      "generatedAt": "2026-12-06T20:14:54+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-zoo-a",
+      "out": "assets/adventures/dark-wizard/tm-zoo-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Night at the city zoo, in the rain. Big Jet (a dragon again), Artus and Oren walk quietly past animal houses: a deer with big eyes, a frog jumping into water, a brown rabbit with its ears up turning its head to show the way. A little gold light flies far ahead.",
+      "mustShow": [
+        "Big Jet",
+        "Artus",
+        "Oren",
+        "rabbit",
+        "deer"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d986fba358fca1a32c4cb17d2906b02840f49556396cf31330b7c7deecfb4975",
+      "generatedAt": "2026-12-06T19:51:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-zoo-b",
+      "out": "assets/adventures/dark-wizard/tm-zoo-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp",
+        "assets/adventures/dark-wizard/vorn.webp"
+      ],
+      "prompt": "In a zoo field at night: an old elephant with long white tusks; a monkey in the tree; a little grey mouse on the elephant's head; baby Sunny peeks out from behind the elephant's big ear with banana in her mouth. Big Jet reaches for her; Artus smiles. Vorn's grey storm cloud comes over the trees.",
+      "mustShow": [
+        "elephant",
+        "Sunny",
+        "Big Jet",
+        "Artus",
+        "monkey",
+        "mouse"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1ab68138d01cd3444638124dc9e5eceebed8a5e358641cbdc37e37e7ce0f57a4",
+      "generatedAt": "2026-12-06T19:53:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-den-a",
+      "out": "assets/adventures/dark-wizard/tm-den-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp",
+        "assets/adventures/dark-wizard/toy-maker.webp"
+      ],
+      "prompt": "A messy den under the toy shop: toys, wood, glass boxes, papers everywhere, and drawings of a black ring on every wall. Baby Sunny inside a glass box on the table. Big Jet lies in a lightning net. The toy maker holds up his black hand with a black stone glowing darkly; Vorn as a tall old man in a grey coat with silver eyes stands next to him.",
+      "mustShow": [
+        "den",
+        "Sunny in glass box",
+        "Big Jet in net",
+        "toy maker",
+        "Vorn as a man"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4d18e0a07c36929967f7bf326050356e50b6d7b76e0cd6b5ae6c120153253233",
+      "generatedAt": "2026-12-06T19:54:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-den-b",
+      "out": "assets/adventures/dark-wizard/tm-den-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/toy-maker.webp"
+      ],
+      "prompt": "In the den Artus kneels among papers and holds up an old brown page in his biggest voice; next to him a child's drawing of a little wooden dragon. Oren holds his staff. The toy maker and the tall grey man freeze, listening. No readable text.",
+      "mustShow": [
+        "Artus",
+        "old page",
+        "Oren",
+        "toy maker"
+      ],
+      "mustNotShow": [
+        "readable words"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d0e0ab05c808e33d767581f19f0518e942626b56d181e5deb4bb28399b1d0d8a",
+      "generatedAt": "2026-12-06T19:56:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-end-a",
+      "out": "assets/adventures/dark-wizard/tm-end-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp",
+        "assets/adventures/dark-wizard/toy-maker.webp"
+      ],
+      "prompt": "Baby Sunny breathes her gold fire through the glass box into Big Jet; Big Jet stands up out of the net and breathes a thin green-and-gold flame at the black stone on the toy maker's hand, which breaks with a bright white flash. Artus and Oren shield their eyes.",
+      "mustShow": [
+        "Sunny",
+        "Big Jet",
+        "toy maker",
+        "breaking stone"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "81aed58a66efa0d3dba6412a17187e28f0acbb99a3be9f95fc67348c0b47f577",
+      "generatedAt": "2026-12-06T19:58:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "tm-end-b",
+      "out": "assets/adventures/dark-wizard/tm-end-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp",
+        "assets/adventures/dark-wizard/sk-hatch-b.webp"
+      ],
+      "prompt": "Sunny's birthday picnic in Grandma's garden, sunny day: ninety-nine baby dragons play, Rubi, Pip, Flint, Grandma and Gus around a picnic with biscuits and a cake; Oren plays music with his glowing staff; the old turtle arrives slowly. Artus gives Sunny a small gold wooden dragon; Big Jet smiles.",
+      "mustShow": [
+        "Sunny",
+        "Artus",
+        "Big Jet",
+        "Pip",
+        "Rubi",
+        "Grandma",
+        "baby dragons"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fc0f30428ebf1ead21f9773dfb426fc692b93728cb6eb19fe8873a9ca4ce0f11",
+      "generatedAt": "2026-12-06T20:01:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    }
+  ]
+}
