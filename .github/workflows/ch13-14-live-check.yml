@@ -1,0 +1,29 @@
+name: Verify live chapters 13-14
+on:
+  push:
+    branches: [claude/ch13-14-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 0cba976ed23eb326c739c95b19af681aa86d8472
+      - name: Compare live files with merge 0cba976
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          for attempt in $(seq 1 30); do
+            curl -s -o probe "$B/index.html?cb=$GITHUB_RUN_ID-$attempt"
+            if cmp -s probe index.html; then echo "live after attempt $attempt"; break; fi
+            sleep 30
+          done
+          bad=0; n=0
+          for f in index.html assets/adventures/dark-wizard/campaign.js assets/adventures/dark-wizard/voice-ch1314/manifest.js assets/adventures/dark-wizard/ne-book-a.webp assets/adventures/dark-wizard/ne-book-b.webp assets/adventures/dark-wizard/ne-count-a.webp assets/adventures/dark-wizard/ne-count-b.webp assets/adventures/dark-wizard/ne-gate-a.webp assets/adventures/dark-wizard/ne-gate-b.webp assets/adventures/dark-wizard/ne-hatch-a.webp assets/adventures/dark-wizard/ne-hatch-b.webp assets/adventures/dark-wizard/ne-home-a.webp assets/adventures/dark-wizard/ne-home-b.webp assets/adventures/dark-wizard/ne-knights-a.webp assets/adventures/dark-wizard/ne-knights-b.webp assets/adventures/dark-wizard/ne-web-a.webp assets/adventures/dark-wizard/ne-web-b.webp assets/adventures/dark-wizard/tm-clue-a.webp assets/adventures/dark-wizard/tm-clue-b.webp assets/adventures/dark-wizard/tm-den-a.webp assets/adventures/dark-wizard/tm-den-b.webp assets/adventures/dark-wizard/tm-end-a.webp assets/adventures/dark-wizard/tm-end-b.webp assets/adventures/dark-wizard/tm-shop-a.webp assets/adventures/dark-wizard/tm-shop-b.webp assets/adventures/dark-wizard/tm-street-a.webp assets/adventures/dark-wizard/tm-street-b.webp assets/adventures/dark-wizard/tm-train-a.webp assets/adventures/dark-wizard/tm-train-b.webp assets/adventures/dark-wizard/tm-zoo-a.webp assets/adventures/dark-wizard/tm-zoo-b.webp  assets/adventures/dark-wizard/voice-ch1314/m-double-00395082.mp3 assets/adventures/dark-wizard/voice-ch1314/m-pear-547f29f4.mp3 assets/adventures/dark-wizard/voice-ch1314/w-branches-0703fe76.mp3 assets/adventures/dark-wizard/voice-ch1314/m-brothers-616c39a2.mp3 assets/adventures/dark-wizard/voice-ch1314/m-boxes-56615678.mp3 assets/adventures/dark-wizard/voice-ch1314/m-cut-3aa657a5.mp3 assets/adventures/dark-wizard/voice-ch1314/m-changes-fe71b1c1.mp3 assets/adventures/dark-wizard/voice-ch1314/m-dress-0734d881.mp3 assets/adventures/dark-wizard/voice-ch1314/w-stand-ad7adb7c.mp3 assets/adventures/dark-wizard/voice-ch1314/w-yours-60126155.mp3 assets/adventures/dark-wizard/voice-ch1314/w-pulls-aea57fa2.mp3 assets/adventures/dark-wizard/voice-ch1314/m-line-0cbfc6a7.mp3 ; do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="ch13-14-20261207-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
