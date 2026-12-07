@@ -29,6 +29,14 @@
 // here (tricked like a cub, he runs away); his first growth story follows at 15,000 Jet XP. Vorn, Rubi’s brother, is the
 // new villain; he wears a piece of Grax’s ring. Targets: 8 per quest from curriculum words he had never met (report of
 // 5 December 2026, 06:21 UTC); stretch lists computed from the same report, with earlier quest targets counted as met.
+// Chapters 13 and 14 (6 December 2026): Jet and the Ninety-Nine Eggs, and The Toy Maker. Jet has had his first growth
+// (Big Jet: taller than Artus, smaller than Pip, cannot carry Artus yet). Chapter 13: the old queen's Book of the Sky, a poem
+// about the one true line in a net, a garden spider shows how to find it; Jet's new, little fire frees Rubi, Pip and the
+// ninety-nine eggs, and the babies see Jet first; Vorn takes Sunny while they are away. Chapter 14 is a crime story: clues in the
+// kitchen, a train to the city with Jet turned into a dog, a toy shop by the zoo, the toy maker is old Max/Grax; the missing
+// last page of the book says fire that is taken goes out and fire that is given grows; Sunny gives Jet her fire, the last piece of
+// the ring breaks, Vorn leaves, Oren takes Max to his tower. Targets: 8 per quest from curriculum words Artus had never met
+// (report of 6 December 2026, 08:24 UTC); stretch lists computed from the same report, earlier quest targets counted as met.
 module.exports = {
  names: [
   "artus",
@@ -43,7 +51,8 @@ module.exports = {
   "rubi",
   "flint",
   "vorn",
-  "daisy"
+  "daisy",
+  "sunny"
  ],
  // Harder questions (4 December 2026) may use a few more words: every word in a question or answer can be tapped to hear it.
  questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong',
@@ -103,7 +112,15 @@ module.exports = {
   "hood",
   "turtle",
   "scarf",
-  "tap"
+  "tap",
+  "line",
+  "web",
+  "wolves",
+  "maker",
+  "glove",
+  "scale",
+  "woof",
+  "detective"
  ],
  quests: [
   {
@@ -3524,6 +3541,1292 @@ module.exports = {
      "bear",
      "claws",
      "storm",
+     "turtle"
+    ]
+   }
+  },
+  {
+   id: "ne-home",
+   chapter: 13,
+   targets: [
+    "apple",
+    "pear",
+    "lemon",
+    "biscuit",
+    "juice",
+    "salt",
+    "sugar",
+    "meat"
+   ],
+   mid: {
+    title: "Sunny Eats Everything",
+    pages: [
+     [
+      "Jet flew first, all the way home over the sea. He did not look back at the storm.",
+      "He was not the little dragon from the beach any more. After that night on the island, he grew and grew. Now his head was over Artus’s head, and his green wings were long and strong. He was still not as big as Pip, and Artus could not sit on his back yet. But Jet could carry the baby.",
+      "The little gold dragon was sleeping in his claws. On the way, Jet gave her a name: Sunny, because she was as gold as the sun."
+     ],
+     [
+      "Grandma ran out of the house. “Jet!” she shouted, and she put her wings around him. “Oh, Jet. You came back. And look at you! You are so big!”",
+      "Then she saw what was in his claws. “And who is this?”",
+      "“This is Sunny,” said Jet. “She came out of her egg this morning. She is hungry. She is always hungry.”"
+     ],
+     [
+      "In the kitchen, Grandma gave Sunny an apple. An apple is a round fruit, red or green. Sunny ate the whole apple in one go.",
+      "Then Grandma gave her a pear. A pear is a green or yellow fruit, thin at the top and round at the end. Sunny ate the pear too.",
+      "Then she saw a lemon on the table. A lemon is a yellow fruit, but it is not sweet at all. Before Grandma could stop her, she ate the lemon."
+     ],
+     [
+      "Sunny’s eyes went big and round. Her whole face went small. “Ah… ah… CHOO!” A little gold fire came out of her nose, and everybody laughed.",
+      "So Grandma gave her a biscuit. A biscuit is a small, hard, sweet cake. Sunny was very happy with the biscuit, much more than with the lemon. Then she had a cup of apple juice. Juice is a drink that you make from fruit."
+     ],
+     [
+      "Next, Sunny found the salt. Salt is white, but it is not sweet. You put a little salt on your food. She ate a lot of salt and made a face.",
+      "Then she found the sugar. Sugar is white too, but it is very sweet. Sugar is what makes a cake sweet. The sugar made her very, very happy.",
+      "Then Gus came in with some meat for the dragons, and Sunny ate the meat too. “Where does it all go?” said Gus. “She is only as big as my hand!”",
+      "Grandma laughed. “Babies grow,” she said. “Ask Jet.”"
+     ]
+    ],
+    stretch: [
+     "ah",
+     "choo",
+     "claws",
+     "storm"
+    ]
+   },
+   end: {
+    title: "Gold Fire in the Kitchen",
+    pages: [
+     [
+      "That evening everybody sat in the warm kitchen: Grandma and Gus, Oren and Flint, Artus and Jet. Sunny was sleeping in a bowl of apples.",
+      "Artus told them about the castle of storms. He told them about the eggs under the net of lightning, and about Pip.",
+      "“Vorn has Pip,” he said. “And Rubi is still in a net by the white gate.” Nobody said anything for a long time."
+     ],
+     [
+      "Then Sunny woke up. She looked at Jet and opened her mouth. “More,” she said.",
+      "Jet gave her a biscuit. But this time, when she opened her mouth, fire came out. Not a little gold fire from her nose. A real fire, gold and bright!",
+      "It went right across the kitchen and into the bowl of sugar. The sugar went brown and hot, and the whole kitchen began to smell like cake."
+     ],
+     [
+      "Oren stood up. He looked at the brown sugar, and then at Sunny. “Gold fire,” he said slowly. “A baby’s first fire. Now I know why.”",
+      "“Why what?” said Artus.",
+      "“Why Grax wants the eggs,” said Oren. “No magic in the world is as strong as the first fire of a baby dragon. It is new. Nothing bad has ever been near it. With the first fire of ninety nine babies, Grax could make his black ring again.”"
+     ],
+     [
+      "“Then we must get the eggs back before they open,” said Artus. “And Pip. And Rubi.”",
+      "“How?” said Gus. “Vorn has nets of lightning. Pip’s fire didn’t break them. Rubi’s fire didn’t break them.”",
+      "Nobody had an answer. So Grandma put out bread and meat, with salt, apples, a pear and a cup of lemon juice for everybody. “Eat,” she said. “Nobody thinks well when they are hungry.”"
+     ],
+     [
+      "But Jet did not eat. He sat by the window with Sunny. Artus came and sat next to him.",
+      "“Vorn said the babies would see only him,” said Jet. “He said they would think he is their king. But Sunny saw me first.”",
+      "“Yes,” said Artus. “She saw you first. And she will never forget it.”"
+     ],
+     [
+      "Oren put down his cup. “There is a very old book in my tower,” he said. “The first book ever made about the sky dragons. Maybe it can help us.”",
+      "“Then tomorrow we go to the tower,” said Artus.",
+      "Outside, the rain came down, and the kitchen still had the smell of hot sugar. And in Jet’s claws, Sunny ate one more biscuit in her sleep."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "ninety",
+     "ring",
+     "smell",
+     "storms",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "ne-book",
+   chapter: 13,
+   targets: [
+    "reading",
+    "chapter",
+    "title",
+    "sentence",
+    "poem",
+    "wrote",
+    "beginning",
+    "ending"
+   ],
+   mid: {
+    title: "The Old Book",
+    pages: [
+     [
+      "In the morning they flew to Oren’s tower through the rain. Jet had Sunny in his claws, and Artus rode on Flint.",
+      "Oren’s tower was full of books. There were books on the floor and books on the stairs and books on the bed. Oren went up and down, looking for one book.",
+      "“Here it is,” he said at last. He put a very big, very old book on the table."
+     ],
+     [
+      "On the book there were big gold letters. Artus began reading them, one word at a time. Reading is when you look at words and know what they say.",
+      "“The Book of the Sky,” he read.",
+      "“That is the title,” said Oren. “The title is the name of a book. Well done, Artus. You read it with no help.”"
+     ],
+     [
+      "“Who wrote it?” asked Jet.",
+      "“The old queen of the sky dragons,” said Oren. “Rubi and Vorn’s mother. She wrote it a long time ago, before they came out of their eggs.” Wrote is what you say when somebody put words on paper before now.",
+      "He opened the book. Inside, the letters were small and brown, and the pages were thin and old."
+     ],
+     [
+      "The book had twelve chapters. A chapter is like a small story inside a big book. Every chapter had a title.",
+      "There was a chapter about the white gate. There was a chapter about the nests and the eggs. And there was a chapter about storms.",
+      "“Read the chapter about the storms,” said Jet."
+     ],
+     [
+      "So Artus began reading again. He read slowly. Some of the words were very long. But Oren was there to help him, and Jet looked at every sentence with him.",
+      "A sentence is a group of words that says one thing, like “The sky is blue.”",
+      "The beginning of the chapter was about rain and wind. Then there was a sentence that made Artus stop. “Lightning can make a net,” he read. “Here! It is about the nets!”"
+     ]
+    ],
+    stretch: [
+     "claws",
+     "storms",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Poem With No Ending",
+    pages: [
+     [
+      "“Read on,” said Oren. Artus read the next sentence, and the next.",
+      "“No net in the sky is as strong as a net of lightning. Fire can’t break it. Claws can’t break it. A dragon who is caught in it can’t get out alone.”",
+      "Jet looked at the floor. “Then it is no good,” he said."
+     ],
+     [
+      "“Wait,” said Artus. “There is more. Look, at the end of the chapter. The lines are short. It is a poem.”",
+      "A poem is like a song with no music. The words go together like a song, and some of them sound the same at the end.",
+      "Artus read the poem to them, very slowly."
+     ],
+     [
+      "“A net of light is strong and high,",
+      "Its lines go out across the sky.",
+      "But one is true, and holds the rest.",
+      "And new fire, little fire, is best.”"
+     ],
+     [
+      "“New fire,” said Oren. “Little fire. What is that?”",
+      "“And which line is the true one?” said Flint. “There are hundreds of lines in a net.”",
+      "Artus turned the page to read the ending of the chapter. But there was no next page. Somebody had cut it out of the book, a long time ago. The chapter had a beginning, but it had no ending."
+     ],
+     [
+      "Oren went white. “Only one person ever read this book after me,” he said. “A boy from my old school. He was the best at reading. He read every book I had.”",
+      "“Max,” said Artus.",
+      "“Max,” said Oren. “The boy who became Grax. He took the ending. He knew, even then, that he would want it one day.”"
+     ],
+     [
+      "They all looked at the poem for a long time. Outside, the rain went on and on.",
+      "Then Jet put his claw on the last sentence. “New fire,” he said. “Little fire. Oren, my fire is new. I only began to make it this year. And it is little.”",
+      "Artus looked at him. Then at the poem. Then at him again. “Jet,” he said, “I think the poem is about you.”"
+     ]
+    ],
+    stretch: [
+     "claw",
+     "claws",
+     "line",
+     "lines",
+     "music"
+    ]
+   }
+  },
+  {
+   id: "ne-web",
+   chapter: 13,
+   targets: [
+    "spider",
+    "ant",
+    "bee",
+    "butterfly",
+    "snail",
+    "worm",
+    "pick",
+    "false"
+   ],
+   mid: {
+    title: "Small Things in the Garden",
+    pages: [
+     [
+      "They went back to Grandma’s house. That afternoon, for the first time in a week, the rain stopped. The sun came out over the garden.",
+      "Artus sat on the grass with the old book. He read the poem again and again. “But one is true, and holds the rest.” Which line? How do you find it?"
+     ],
+     [
+      "Sunny ran around the garden. She had never been in a garden before, and everything was new.",
+      "First she found a worm. A worm is long and thin, with no legs, and it lives in the ground. The worm went back into the ground very quickly.",
+      "Then she found a snail. A snail is small, it can only go slowly, and it carries its house on its back. When Sunny looked at it, the snail went into its house and did not come out."
+     ],
+     [
+      "Then she found an ant. An ant is a very small animal with six legs. This ant was carrying a piece of bread that was bigger than its head.",
+      "“How can it carry that?” said Jet. “It is so small.”",
+      "“Ants are very strong,” said Artus. “Small is not the same as weak. You know that.”"
+     ],
+     [
+      "A bee went by, from flower to flower. A bee is a small yellow and black animal with wings. Bees make honey.",
+      "Then a butterfly came down on Sunny’s nose. A butterfly is a small animal with big, lovely wings. Its wings were blue and orange.",
+      "Sunny looked at the butterfly. The butterfly looked at Sunny. Then Sunny opened her mouth, and the butterfly went up into the air, very quickly."
+     ],
+     [
+      "Sunny ran after it, across the garden, to the old tree. And there she stopped.",
+      "Between two branches there was a spider’s web. A spider is a small animal with eight legs. It makes a net of very thin lines, called a web, to catch things.",
+      "The web was still wet with rain, and the sun made it bright.",
+      "“Artus!” shouted Jet. “Come and look at this! It is a net!”"
+     ]
+    ],
+    stretch: [
+     "afternoon",
+     "line",
+     "lines",
+     "lives",
+     "web"
+    ]
+   },
+   end: {
+    title: "The Spider’s Secret",
+    pages: [
+     [
+      "In the middle of the web sat a big brown spider. She looked at them with all her eyes.",
+      "“A boy, a dragon and a baby,” she said. “In my garden. What do you want?”",
+      "Artus didn’t know that spiders could talk. But a lot of things can talk, if you are kind and you take time to listen."
+     ],
+     [
+      "“We want to know about nets,” said Artus. “How do you make a net so strong?”",
+      "The spider was very happy to be asked. “Look,” she said. “My web has lots of lines. But they are not all the same. Most lines only hold a little. One line holds all the rest. If that line goes, the whole web falls.”",
+      "“Just like the poem!” said Jet."
+     ],
+     [
+      "“Which one is it?” said Artus. “How do you pick the right line?”",
+      "The spider laughed. “That is the question,” she said. “Most of them are false. False is not true. If you cut a false line, nothing changes. The web stays up.”",
+      "“So how do you pick the true one?”"
+     ],
+     [
+      "“You touch the lines, one by one, very slowly,” said the spider. “When you touch a false line, only that line will move. But when you touch the true line, the whole web will move with it. Every other line pulls on it.”",
+      "She put one of her legs on a line. Only that line began to move. She put her legs on another line, at the top. And the whole web began to move, from end to end.",
+      "“That one,” she said."
+     ],
+     [
+      "Jet looked at the web for a long time. “A net of lightning is just a very big web,” he said slowly. “If I touch the lines, I can find the true one.”",
+      "“But it will hurt,” said Artus. “The lightning hurt Rubi every time she put a claw on it.”",
+      "“Then I must pick the right line quickly,” said Jet. “And then my new fire. My little fire.”"
+     ],
+     [
+      "The spider looked at Jet with all her eyes. “Little fire for one thin line,” she said. “Yes. A big fire goes everywhere. A little fire can go just where you want it.”",
+      "Artus closed the book. “We go tomorrow,” he said. “Rubi first. Then Pip. Then the eggs.”",
+      "That night, Jet didn’t sleep much. He sat in the garden and made his fire small, and then very, very small, until it was as thin as a line in a spider’s web."
+     ]
+    ],
+    stretch: [
+     "claw",
+     "line",
+     "lines",
+     "web"
+    ]
+   }
+  },
+  {
+   id: "ne-gate",
+   chapter: 13,
+   targets: [
+    "wolf",
+    "fur",
+    "set",
+    "square",
+    "double",
+    "running",
+    "walking",
+    "met"
+   ],
+   mid: {
+    title: "The Storm Wolves",
+    pages: [
+     [
+      "Early the next morning, they set off. To set off is to begin a journey. Sunny had to stay with Grandma and Gus. She was not happy about it.",
+      "Artus rode on Flint’s back, and Jet flew next to them. They went up through the rain and the black clouds, and up, and up.",
+      "Above the clouds it was very quiet. There was no sun, and no sky dragons anywhere. Only a long, cold wind."
+     ],
+     [
+      "“Where are the dragons?” whispered Flint.",
+      "“Inside the mountains, I think,” said Artus. “In the caves. Vorn’s storm is everywhere.”",
+      "Then they saw the white gate. And next to it, on a big rock, was Rubi in her net of lightning."
+     ],
+     [
+      "She was so tired. She lay with her head on the rock, and her red wings did not move. The net was all around her, white and bright.",
+      "The holes in the net were square. A square has four sides that are all the same, like a window.",
+      "But Rubi was not alone. Around the rock, there was a wolf. Then another wolf, and another."
+     ],
+     [
+      "A wolf is a wild animal with long teeth. A wolf looks a little like a fox, but bigger.",
+      "But these were storm wolves. Every wolf was made of storm. Their fur was grey cloud. Fur is the soft hair of an animal. Their eyes were cold and silver, like Vorn’s. When they walked, little lightning came off their fur.",
+      "There were six of them, walking around and around the rock."
+     ],
+     [
+      "“Storm wolves,” said Flint. “Vorn made them to keep the queen in.”",
+      "“Then we need a plan,” said Artus. He looked at the wolves walking around the rock. “Flint, can you fly fast and low?”",
+      "“Very fast,” said Flint. “But Jet nearly won our race, you know.”",
+      "Artus smiled. “Then here is the plan.”"
+     ]
+    ],
+    stretch: [
+     "race",
+     "storm",
+     "teeth",
+     "wolves"
+    ]
+   },
+   end: {
+    title: "The True Line",
+    pages: [
+     [
+      "Flint flew down, right over the storm wolves, as fast as he could. “Here, little wolves!” he shouted. “Come and catch me!”",
+      "Every wolf went after him, all six of them, running over the clouds. Running is going fast on your legs. Walking is going slowly. Their grey fur went up in the wind.",
+      "Then Jet and Artus went down to the rock."
+     ],
+     [
+      "Rubi opened one eye. “Jet,” she said. Her voice was very small. “You came back.”",
+      "“I am sorry,” said Jet. “I am so sorry. I opened the gate.”",
+      "“I know,” said Rubi. “And now you are here. That is what I will think about when I think of you. We met at the nests, little one, and now we have met again.”"
+     ],
+     [
+      "Jet looked at the net. It was huge, a hundred lines, with square holes. He put one claw on the first line. The lightning hurt, and he pulled his claw back. Only that line began to move. A false one.",
+      "He put his claw on another. It hurt again. False. And another. False.",
+      "His claw was hot and it hurt, but he didn’t stop. He went around and around the net, line by line."
+     ],
+     [
+      "Then, behind them, they heard the storm wolves. They were coming back, running, and now there were not six of them. There were twelve. Double. Double is two times as many.",
+      "“Jet!” shouted Flint from the sky. “They are coming! Quickly!”",
+      "Jet put his claw on a line at the very top of the net. And the whole net began to move, from end to end, like the spider’s web in the sun."
+     ],
+     [
+      "Jet made his fire small. As small as he could, as thin as a line in a web. He put it on the true line.",
+      "For a moment, nothing was different. Then the line went red, and then it broke. And the whole net fell down like rain, in a hundred little pieces of light.",
+      "Rubi stood up. She opened her great red wings, and she was a queen again."
+     ],
+     [
+      "The storm wolves stopped. The queen of the sky dragons looked at them, and they put their tails down.",
+      "“Wolf,” said Rubi, “we have met before, I think. Tell my brother I am out of his net. Tell him I am coming.”",
+      "Then she made a fire so big and so hot that every wolf went back into cloud and went away in the wind. Rubi put her head down next to Jet. “Thank you, little one,” she said. “But I don’t think you are so little any more.”"
+     ]
+    ],
+    stretch: [
+     "claw",
+     "line",
+     "lines",
+     "sorry",
+     "storm",
+     "web",
+     "wolves"
+    ]
+   }
+  },
+  {
+   id: "ne-count",
+   chapter: 13,
+   targets: [
+    "sixty",
+    "seventy",
+    "eighty",
+    "ninety",
+    "number",
+    "total",
+    "plus",
+    "minus"
+   ],
+   mid: {
+    title: "The Dragons Come Out",
+    pages: [
+     [
+      "Rubi flew up to the top of her mountain and made a great call. It went over the whole sky.",
+      "One by one, the sky dragons came out of the caves. Red ones, blue ones, green ones, old ones and young ones. They flew to the mountain and came down around their queen."
+     ],
+     [
+      "Jet began to count them. “Ten, twenty, thirty, forty, fifty, sixty…” There were sixty dragons on the mountain, and more were coming.",
+      "“Sixty plus ten is seventy,” said Flint. “Plus is when you put more with it.” And then more came. “Seventy plus ten is eighty!”",
+      "In the end, there were eighty sky dragons on the mountain. Eighty is eight tens."
+     ],
+     [
+      "But not all of them looked happy to see Jet. A big old green dragon stood up. “That is the little one who opened the gate,” he said. “Because of him, Vorn has our eggs. Why is he here?”",
+      "Some of the other dragons began to talk, all at the same time. Jet wanted to fly away. But he didn’t. Not this time."
+     ],
+     [
+      "“He is right,” said Jet. His voice was not big, but they all heard it. “I opened the gate. I trusted somebody I didn’t know, and I didn’t tell anyone. It was my mistake.”",
+      "The dragons were very quiet now.",
+      "“I can’t take it back,” said Jet. “But I can help get the eggs back. That is why I am here.”"
+     ],
+     [
+      "Rubi stood up next to him. “And it was Jet who got me out of the net,” she said. “Not me. Not all of you. Jet.”",
+      "The old green dragon looked at Jet for a long time. Then he put his head down, just a little. “Then I am sorry I said those things about you,” he said. “What do we do, my queen?”"
+     ]
+    ],
+    stretch: [
+     "sorry",
+     "trusted"
+    ]
+   },
+   end: {
+    title: "Ninety-Nine",
+    pages: [
+     [
+      "“First, how many eggs did Vorn take?” said Rubi.",
+      "“There were one hundred eggs in the nests,” said Jet. “That is the number I heard in spring.” A number tells you how many: one, two, ten, a hundred.",
+      "“And Artus took one gold egg,” said Flint. “And that egg is Sunny.”"
+     ],
+     [
+      "“So it is one hundred minus one,” said Artus. “Minus is when you take one away. One hundred minus one is ninety nine.”",
+      "“Ninety nine eggs,” said Rubi. Ninety is nine tens. “Ninety nine babies, under a net in the castle of storms.”",
+      "Nobody said anything. Ninety nine was a very big number."
+     ],
+     [
+      "“Can each dragon carry one egg?” asked Artus. “There are eighty of us.”",
+      "“Eighty is not enough,” said Flint. “We need ninety nine. We are short nineteen dragons.”",
+      "Rubi thought about it. “No,” she said. “Big dragons can carry two eggs, one in each claw. That is the total we need. The total is all of them, put together.”"
+     ],
+     [
+      "“Then we have a plan,” said Rubi. “When the net is down, my dragons go in and take the eggs. One or two in every claw.”",
+      "“But the net is in the middle of the castle,” said Flint. “And Pip is in there too. In a net of his own.”",
+      "“Then somebody small must go in first,” said Jet. “Small, and quiet, and with a little fire.” Everybody looked at him."
+     ],
+     [
+      "That night, the storm was less strong, the same as before. Eighty sky dragons sat on the dark clouds around Vorn’s castle, without a sound.",
+      "Rubi was the first in the line. She looked at Jet, and Flint, and Artus. “The total of all of my children is on the other side of that wall,” she said. “Pip, and ninety nine more.”",
+      "“We will get them,” said Artus."
+     ],
+     [
+      "Then Jet, Flint and Artus went in, through the same hole in the wall. The castle was grey and cold, and it was very quiet.",
+      "Too quiet, thought Artus. Where was Vorn?",
+      "But there was no time to think about that. Somewhere above them, ninety nine babies were still in their eggs."
+     ]
+    ],
+    stretch: [
+     "claw",
+     "line",
+     "storm",
+     "storms"
+    ]
+   }
+  },
+  {
+   id: "ne-knights",
+   chapter: 13,
+   targets: [
+    "knight",
+    "quarter",
+    "equal",
+    "build",
+    "finished",
+    "shared",
+    "kick",
+    "live"
+   ],
+   mid: {
+    title: "The Stone Knights",
+    pages: [
+     [
+      "They went up the grey stairs, slowly. On every stair there was a knight. A knight is a man who fights for a king, with a big sword and a hard hat on his head.",
+      "But these knights were made of grey stone, and they had no faces. They stood very still, with their swords in their hands.",
+      "“Are they sleeping?” whispered Flint.",
+      "“I hope so,” whispered Artus."
+     ],
+     [
+      "“Vorn likes to build things,” said Jet. “He built the castle. He built the wolves. Now he has built knights.” To build is to make something big, like a house or a wall.",
+      "They went by the first knight. Then the second. Then the third. The knights did not move."
+     ],
+     [
+      "At the top of the stairs there was a big round door. On the door there was a gold sun, cut into four pieces.",
+      "“Each piece is a quarter,” said Artus. “A quarter is one of four pieces that are all as big as each other.” Three of the quarters were black. One was gold.",
+      "“It is a kind of magic sun,” said Flint. “When the last quarter is black, the time is finished.” Finished is the same as at an end."
+     ],
+     [
+      "“And what will the knights do then?” said Jet.",
+      "Artus looked at the gold sun. The black was going slowly into the last quarter. “I don’t want to find out,” he said. “Quickly. We only have one quarter of the time.”",
+      "They opened the door."
+     ],
+     [
+      "There, in the middle of the room, was Pip. He was not in one net. He was in two nets, one in the other. The holes in the two nets were all as big as each other. They were equal. Equal is the same.",
+      "Pip opened his eyes and saw them. “Artus,” he said. “Jet? Is that Jet?”",
+      "“It is me,” said Jet. “Don’t move. I am going to get you out.”"
+     ]
+    ],
+    stretch: [
+     "wolves"
+    ]
+   },
+   end: {
+    title: "The Clock Goes Black",
+    pages: [
+     [
+      "Jet put his claw on the first line of the first net. It hurt. False. The next one. False.",
+      "Pip looked at him. “Jet,” he said. “Your claws. They are hurt.”",
+      "“I know,” said Jet. “It is all right.” He went on, line by line. And at last the whole net began to move. He made his fire small and thin, and the first net fell."
+     ],
+     [
+      "The second net was not so easy. The lines were all equal. Every one of them looked the same, and every one of them hurt.",
+      "Artus looked at the gold sun on the door. The black was half way across the last quarter. “Jet,” he said in a small voice. “We have very little time.”",
+      "Jet didn’t say anything. He just went on. Line, and line, and line."
+     ],
+     [
+      "Then, at the very end, the whole net began to move. Jet made his fire as small as a spider’s line. The second net fell.",
+      "Pip stood up and opened his gold wings. Then he put them around Jet, and around Artus too, and held them.",
+      "“You are big,” he said to Jet. “When did you get so big?”",
+      "“Little by little,” said Jet, and they both laughed."
+     ],
+     [
+      "Then they heard it. A sound like stone on stone, from the stairs.",
+      "The sun on the door was all black. The time was finished. And on the stairs, the stone knights were walking up.",
+      "The first knight came through the door with its sword up. Pip turned and gave it a big kick with his back legs. To kick is to hit with your foot. The knight fell down the stairs, and it took three more knights with it."
+     ],
+     [
+      "“There are more!” shouted Flint. “Lots more!”",
+      "“Then we go up, not down,” said Pip. “The eggs are at the top. Vorn wants them to live up there, in a room with a big window. I saw it from the net. To live in a place is to have your home there.”",
+      "So they ran up, by the room, up the last grey stairs, with the stone knights behind them."
+     ],
+     [
+      "On the way, Jet looked at Pip. “I am sorry,” he said. “About the gate. About all of it.”",
+      "Pip didn’t stop running. “You came back, and you shared your fire with me,” he said. “You shared what you had. That is what brothers do. Not cousins. Brothers.”",
+      "Jet didn’t know what to say. So he flew next to Pip, wing to wing. And above them, behind the last door, they heard a sound. Tap. Tap, tap. The eggs began to open."
+     ]
+    ],
+    stretch: [
+     "claw",
+     "claws",
+     "foot",
+     "line",
+     "lines",
+     "sorry",
+     "tap"
+    ]
+   }
+  },
+  {
+   id: "ne-hatch",
+   chapter: 13,
+   targets: [
+    "fifth",
+    "sixth",
+    "seventh",
+    "eighth",
+    "ninth",
+    "trip",
+    "ride",
+    "skip"
+   ],
+   mid: {
+    title: "Ninety-Nine Babies",
+    pages: [
+     [
+      "They ran into the top room. The nests were there, every one of them, under the big net of lightning. And the eggs began to move.",
+      "Tap, tap. Tap. One egg opened. Then another. Then a third, a fourth, a fifth. A little red nose came out of the fifth egg. Then the sixth egg opened, and a blue tail came out of the sixth.",
+      "“They are coming out!” shouted Flint. “All of them!”"
+     ],
+     [
+      "Jet went to the net. No time to go slowly now. He put his claw on one line, then the next, then the next. False, false, false. His claws hurt so much. But he didn’t stop.",
+      "The seventh egg opened, and the eighth. The seventh baby was red, the eighth baby was blue. Then a little green baby came out of the ninth egg. The ninth baby looked around with big eyes.",
+      "Then the whole net began to move. Jet made his fire small, and thin, and the net fell."
+     ],
+     [
+      "And the babies looked up. Ninety nine little dragons, red and blue and green and gold, wet and new, with very big eyes.",
+      "Vorn wanted them to see him first. He wanted to be the first face they saw, so they would follow him.",
+      "But Vorn was not there. The first face they saw was Jet’s."
+     ],
+     [
+      "“Don’t be scared,” said Jet in a soft voice. Your mothers are out there for you.”",
+      "The babies came to him, all of them at once. They began to skip and jump all over him. To skip is to jump on one foot and then the other. They got on his back and his tail and his head. One of them sat on his nose. Another one tried to ride on his tail, like Artus on Pip.",
+      "Artus laughed. “I think you have ninety nine more babies like Sunny,” he said."
+     ],
+     [
+      "Pip opened the big window. Outside, in the night, the sky dragons were ready. “Now!” shouted Pip. “Rubi, now!”",
+      "And eighty sky dragons came out of the clouds. They flew in through the window, one by one, and each of them took one baby, or two, and flew away with them into the night.",
+      "Behind them, the stone knights came through the door. But they were too late. The nests were empty."
+     ]
+    ],
+    stretch: [
+     "claw",
+     "claws",
+     "foot",
+     "line",
+     "tap"
+    ]
+   },
+   end: {
+    title: "Where Is Vorn?",
+    pages: [
+     [
+      "They flew home all night. The babies were safe with their mothers on the mountain, and Rubi was a queen again.",
+      "Artus rode on Pip, Pip flew next to Jet, and Flint flew behind them. Flint was so happy that he began to skip from cloud to cloud.",
+      "“We did it,” said Artus. “Ninety nine babies. And Pip. And Rubi.”"
+     ],
+     [
+      "“One day I will ride on you, Jet,” said Artus. To ride is to sit on an animal and go with it. Jet smiled. But then he stopped. “Where was Vorn?” he said. “He was not in the castle. Not once. Why would he leave his castle on the night we came?”",
+      "Nobody had an answer. And for the rest of the trip, nobody said very much. A trip is a short journey to a place and back."
+     ],
+     [
+      "When the sun came up, they came down over Grandma’s house. And at once Artus knew that something was not right.",
+      "The kitchen window was broken. The door was open. And the garden was full of cold grey cloud, like on the night Vorn came to the gate."
+     ],
+     [
+      "They ran inside. Grandma was on the kitchen floor, sleeping. Gus was sleeping next to her, with his big head on the table. They were not hurt. But they did not wake up, not even when Artus shouted.",
+      "“A sleeping spell,” said Pip. “Storm magic.”",
+      "Jet looked around the kitchen. Then he ran through every room. “Sunny!” he shouted. “SUNNY!” But there was no little gold dragon anywhere."
+     ],
+     [
+      "On the table there was a piece of paper. Artus read it to them, one sentence at a time. It said:",
+      "“Thank you for the trip to my castle. While you were there, I came here. Ninety nine babies are nothing. I only need one: the first baby to make her fire. Her fire is the most strong of all. My good friend will take care of her. He makes toys. Vorn.”"
+     ],
+     [
+      "Jet held the paper. His claws would not keep still.",
+      "Then Grandma opened her eyes. “A man,” she said slowly. “A tall old man in a long grey coat. With silver eyes. He took her. And on the way out, he lost something.”",
+      "She opened her claw. In it was a small paper ticket. And on the ticket were the words: “The Train to the City.”"
+     ]
+    ],
+    stretch: [
+     "city",
+     "claw",
+     "claws",
+     "storm",
+     "ticket",
+     "toys",
+     "train"
+    ]
+   }
+  },
+  {
+   id: "tm-clue",
+   chapter: 14,
+   targets: [
+    "ticket",
+    "train",
+    "station",
+    "city",
+    "yesterday",
+    "shoe",
+    "foot",
+    "afternoon"
+   ],
+   mid: {
+    title: "Clues in the Kitchen",
+    pages: [
+     [
+      "Jet wanted to fly after Vorn at once. “Where did he go?” he shouted. “Which way? Tell me!”",
+      "“Wait,” said Artus. “If we fly off and it is not the right way, we lose Sunny for ever. First we need clues. A clue is a little thing that helps you find the answer.”",
+      "Jet stopped. He didn’t like it. But he knew Artus was right."
+     ],
+     [
+      "So Artus looked at everything in the kitchen, very slowly. Pip went to help Grandma and Gus to sit up. Flint made them hot milk.",
+      "First, Artus looked at the floor. There was mud on it, from the garden. And in the mud, you could see where a shoe went. A shoe is what you wear on your foot when you go out.",
+      "“A man’s shoe,” said Artus. “Look, here is the shoe again, and again, to the door. “Vorn didn’t come in as a dragon. He came in as a man.”"
+     ],
+     [
+      "“How do you know?” asked Jet.",
+      "“Look,” said Artus. “A dragon has claws. This was a foot in a shoe. Your foot is at the end of your legs. You stand on it.”",
+      "Jet looked down at his own foot, with its four green claws. Then at the mud. “You are right,” he said. “A dragon doesn’t wear a shoe.”"
+     ],
+     [
+      "Next, Artus looked at the paper ticket from Grandma’s claw. A ticket is a piece of paper that you need to go on a train or a bus.",
+      "On the ticket it said: “The Train to the City. Monday. Morning.”",
+      "“What day is it?” said Artus.",
+      "“It is Monday,” said Grandma. “Yesterday was Sunday. Today is Monday.”"
+     ],
+     [
+      "“Then Vorn is on the morning train,” said Artus. “Or he was. A train is a lot of long cars that go on lines on the ground, one after the other.”",
+      "“And a city,” said Gus, “is a very big town, with a lot of houses and a lot of people. I went to the city once, when I was young. I didn’t like it. The doors were too small.”",
+      "Everybody laughed, just a little. It was the first time they laughed all day."
+     ]
+    ],
+    stretch: [
+     "bus",
+     "claw",
+     "claws",
+     "doesnt",
+     "lines",
+     "monday",
+     "sunday"
+    ]
+   },
+   end: {
+    title: "The Station in the Rain",
+    pages: [
+     [
+      "“The train goes from the station by the river,” said Oren. A station is the place where you get on and off a train. “We can be there this afternoon.” The afternoon is the time after the middle of the day, before the evening.",
+      "“Then let’s fly to the city,” said Jet. “Now!”",
+      "“No,” said Oren. “Think, Jet. What do the people in a city do when a big green dragon comes down in the street?”"
+     ],
+     [
+      "Jet thought about it. “They run?” he said.",
+      "“They run, and they shout,” said Oren. “And then Vorn knows that we are coming. No. We must go the way he went. On the train. And nobody can know who we are.”",
+      "“But I am a dragon,” said Jet.",
+      "“Not on Monday,” said Oren, and he smiled. “Not on Monday, you aren’t.”"
+     ],
+     [
+      "Pip had to stay with Grandma and Gus, and Flint flew to tell Rubi. Artus, Oren and Jet went to the station in the rain.",
+      "It was the afternoon now. At the station there were a lot of people with bags. Yesterday the station was empty. But today was Monday, and on Monday everybody goes to the city."
+     ],
+     [
+      "Then Artus saw something on the ground by the door. It was a little gold scale, like a very small, bright stone. A scale is one of the small, hard pieces on a fish or a dragon.",
+      "“It’s from Sunny,” said Jet. He took it in his claw. “She was here. Vorn took her through this station.”",
+      "“Then we are on the right way,” said Artus."
+     ],
+     [
+      "Oren went to the man at the window. “Three tickets for the city, please,” he said. “Two for us, and one for my dog.”",
+      "“Your dog?” said Jet. “What dog?”",
+      "Oren put his hand on Jet’s head and said a long, old word. There was a little green light. And where Jet was, there was now a very big black dog with green eyes."
+     ],
+     [
+      "Jet looked down at his four big black feet. He looked at his tail. He opened his mouth to say something, and what came out was: “Woof.”",
+      "Artus laughed so much that he had to sit down on the floor of the station.",
+      "“It will not last for ever,” said Oren. “Only until tonight. Come, the train is here. And it does not wait for dogs, or for wizards.”"
+     ]
+    ],
+    stretch: [
+     "arent",
+     "claw",
+     "dog",
+     "dogs",
+     "monday",
+     "scale",
+     "street",
+     "woof"
+    ]
+   }
+  },
+  {
+   id: "tm-train",
+   chapter: 14,
+   targets: [
+    "dog",
+    "puppy",
+    "kitten",
+    "pet",
+    "engine",
+    "driver",
+    "drove",
+    "glass"
+   ],
+   mid: {
+    title: "A Dog on the Train",
+    pages: [
+     [
+      "The train was long and blue, and at the head of it there was a big black engine. An engine is the thing that makes a train or a car go. It made white smoke and a great sound.",
+      "The driver looked out of the window and put up his hand to them. A driver is the person who makes a train, a car or a bus go where it must go."
+     ],
+     [
+      "They got in and sat down. Jet sat on the floor between their feet, because dogs don’t sit up with people. He didn’t look very happy about it.",
+      "A little girl next to them looked at him. “What a big dog!” she said. “Is he your pet?” A pet is an animal that lives in your house with you, like a cat or a dog.",
+      "“Yes,” said Artus. “He is my pet. His name is Jet.”"
+     ],
+     [
+      "“Can I give him a biscuit?” said the girl.",
+      "Jet looked at Artus. Artus looked at Jet. “Yes,” said Artus. “He likes biscuits.”",
+      "The girl gave Jet a biscuit, and Jet ate it. Then she put her hand on his head. “Good dog,” she said. “Good puppy.” A puppy is a very young dog.",
+      "“He is not a puppy,” said Artus. “He is bigger than he looks.”"
+     ],
+     [
+      "The girl had a kitten in a basket. A kitten is a very young cat. It was small and white, and it looked at Jet with big blue eyes.",
+      "Jet looked at the kitten. The kitten looked at Jet. Then the kitten made a small, angry sound, and Jet jumped back under Oren’s coat.",
+      "Oren laughed. “The great dragon,” he said in a soft voice, “and the little kitten.”"
+     ],
+     [
+      "The train drove on through the rain. Outside the glass of the window, the fields and farms went by, and the rivers, and the hills.",
+      "Glass is hard, and you can see through it. Artus put his face on the cold glass and looked out. Somewhere at the end of these lines was the city. And somewhere in the city was Sunny."
+     ]
+    ],
+    stretch: [
+     "basket",
+     "bus",
+     "lines"
+    ]
+   },
+   end: {
+    title: "The Man in the Grey Coat",
+    pages: [
+     [
+      "After a long time, the train stopped at a small station in the hills. A man in a red hat got on. He sat down across from them.",
+      "Jet put his nose up. He took in the smell of the air. Then he put his nose down on the floor and did the same. And then he made a low, angry sound.",
+      "“What is it?” whispered Artus."
+     ],
+     [
+      "Jet went down the train, from door to door, with his nose on the floor. Artus went after him.",
+      "At the very end of the train, Jet stopped. On the floor, there was a small piece of grey cloud. It was cold, like a little piece of winter.",
+      "“Vorn,” said Artus. “He sat here.”"
+     ],
+     [
+      "Artus went to the old man next to the door. “Did you see a tall man in a long grey coat?” he asked. “With silver eyes?”",
+      "“Oh, yes,” said the old man. “On the first train this morning. I see him every Monday. He goes to the toy shop on Long Street, by the zoo.”",
+      "“A toy shop?” said Artus."
+     ],
+     [
+      "“Yes, yes,” said the old man. “A new shop. The man there makes the best toys in the city. Lovely little dragons. My son bought one for his girl.”",
+      "He looked down at Jet. “Your dog is very big,” he said. “I had a dog like that once. A good dog. But he never had green eyes.”",
+      "Jet looked away."
+     ],
+     [
+      "Artus went back to Oren. “The toy shop on Long Street,” he said. “Vorn’s letter said: My good friend will take care of her. He makes toys.”",
+      "Oren did not say anything. He looked out of the glass for a long time. His face was grey.",
+      "“Oren?” said Artus. “Do you know who it is?”",
+      "“I think I do,” said Oren. “When Max was a boy, at my school, he made little toys. Little dragons, made of wood. He made them for the other children. But they only laughed at them.”"
+     ],
+     [
+      "The train went over a long bridge. Below them was a big river, and then a lot of roofs, more roofs than Artus had ever seen. Then the driver made a long sound, and the train began to go slowly.",
+      "“The city,” said Oren. The driver drove the train into a huge station with a glass roof. The doors opened, and a hundred people got out at once.",
+      "Jet put his nose up. “This way,” said Artus. “Jet knows the way.”"
+     ]
+    ],
+    stretch: [
+     "bought",
+     "monday",
+     "shop",
+     "smell",
+     "son",
+     "street",
+     "toy",
+     "toys",
+     "zoo"
+    ]
+   }
+  },
+  {
+   id: "tm-street",
+   chapter: 14,
+   targets: [
+    "street",
+    "bus",
+    "bicycle",
+    "shop",
+    "truck",
+    "country",
+    "woman",
+    "women"
+   ],
+   mid: {
+    title: "The Big City",
+    pages: [
+     [
+      "Artus had never seen so many people. There were men and women everywhere, and children too, all going somewhere very quickly. Women is the word for more than one woman.",
+      "Everyone had a bag or a box, and nobody looked at the others.",
+      "“In the country it is not like this,” said Oren. The country is the land a long way from the city, with fields and farms. “In the country, people say good morning.”"
+     ],
+     [
+      "They went out of the station, into the street. A street is a road in a town or a city, with houses or shops on each side.",
+      "The street was full of things that made a lot of sound. A big red bus went by, full of people. A bus is like a long car that carries a lot of people.",
+      "Then a truck went by, so close that the water from the road went all over them. A truck is a big car that carries heavy things."
+     ],
+     [
+      "A boy went by on a bicycle. A bicycle has two wheels, and you make it go with your feet. Another word for a bicycle is a bike.",
+      "The boy on the bike looked at Jet. “Look at that big dog!” he shouted. And then he nearly went into a bus.",
+      "Jet put his ears down. He didn’t like the city at all."
+     ],
+     [
+      "They went down the street, and down the next street, and the next. Jet went first, with his nose on the ground. A woman with a lot of bags looked at him and went to the other side of the street.",
+      "“I think she is afraid of me,” said Jet in a very small voice, so only Artus could hear.",
+      "“You are a very big dog,” said Artus. “And you have green eyes.”"
+     ],
+     [
+      "At last they came to a long street with a lot of shops. At the end of it there was a big green gate, and over the gate there was a sign: “City Zoo.”",
+      "“Long Street,” said Oren. “By the zoo. This is the place.”",
+      "And there, next to the zoo, was a small old shop with a red door. In the window there were toys. And every one of the toys was a dragon."
+     ]
+    ],
+    stretch: [
+     "bike",
+     "toys",
+     "zoo"
+    ]
+   },
+   end: {
+    title: "Dragons in the Window",
+    pages: [
+     [
+      "They stood across the street from the shop, next to a bus stop, and looked at it. Artus didn’t want to go in yet. A detective is somebody who finds out who did something bad. And a good detective looks first.",
+      "In the window there were red dragons and blue dragons and green dragons, made of wood. They were very good. Every one of them looked like a real sky dragon."
+     ],
+     [
+      "There was a big red dragon with a gold crown on her head, like a queen. Next to her was a long grey dragon with silver eyes.",
+      "“Rubi,” whispered Artus. “And Vorn. How does a man in the city know what they look like?”",
+      "In the middle of the window, in a glass box, there was a little gold dragon. It was not as big as Artus’s hand.",
+      "Jet made a low sound. “Sunny,” he said. “It looks just like Sunny.”"
+     ],
+     [
+      "Then the red door opened, and two women came out of the shop with a girl. The girl had a little toy dragon in her hands. She was very happy.",
+      "“What a lovely old man,” said one of the women. “He makes everything himself, you know.”",
+      "“And he gives away a lot of them,” said the other woman. “He says he doesn’t make toys for money. He makes them so that children smile.”"
+     ],
+     [
+      "A big truck stopped by the shop. Two men got out and took a long box in through the red door. On the box it said: “For the toy maker. Glass. Be careful!”",
+      "“Why does a toy maker need so much glass?” said Artus.",
+      "Oren didn’t answer. He was looking at the window, at the little gold dragon in the glass box."
+     ],
+     [
+      "Then a bus came and stopped next to them. When the bus went away, the toy maker was in his window.",
+      "He was an old man, thin and white, in a brown coat. He had a kind face and a big smile. On one hand, he had a black glove. A glove is a coat for your hand.",
+      "He put the little gold dragon on a table. Then he looked out of the window, across the street, right at Artus. And he smiled."
+     ],
+     [
+      "Artus felt very cold. “Oren,” he said. “Does he know us?”",
+      "“I don’t know,” said Oren. “But there is only one way to find out.”",
+      "Jet stood up. His black dog fur was up all over his back. “Then we go in,” he said. “All of us.”"
+     ]
+    ],
+    stretch: [
+     "detective",
+     "doesnt",
+     "glove",
+     "maker",
+     "toy",
+     "toys"
+    ]
+   }
+  },
+  {
+   id: "tm-shop",
+   chapter: 14,
+   targets: [
+    "toy",
+    "doll",
+    "teddy",
+    "puzzle",
+    "balloon",
+    "price",
+    "pay",
+    "buy"
+   ],
+   mid: {
+    title: "In the Toy Shop",
+    pages: [
+     [
+      "A little bell made a sound when they opened the door. Inside, the shop was warm and had the smell of wood.",
+      "There were toys everywhere. A toy is a thing that children play with. There were boats and trains, and boxes with hundreds of small pieces in them. There was a doll in a blue dress. A doll is a toy that looks like a little person."
+     ],
+     [
+      "There was a teddy on a box. A teddy is a soft toy bear. One of its ears was up and one was down, and it looked a little sad.",
+      "On the table there was a puzzle of a castle in the clouds. A puzzle is a picture in lots of pieces that you put together. One piece was not in it. Just one, in the middle.",
+      "Balloons were up high, at the top of the shop, red and yellow and blue. A balloon is a thin round bag full of air. Children hold them on a long line."
+     ],
+     [
+      "“Good afternoon,” said the toy maker. He came out from behind a long table. “What can I do for you?”",
+      "His voice was soft and kind. But Artus knew that voice. He knew it from the black stone on Vorn’s chain. He knew it from his worst dreams.",
+      "Jet knew it too. His fur went up again. He did not make a sound."
+     ],
+     [
+      "“My friend wants to buy a toy,” said Oren. To buy is to give money and take a thing for it. “For his little sister.”",
+      "Artus didn’t have a sister. But he said: “Yes. The little gold dragon in the window. What is the price?” The price is how much money you have to pay for something.",
+      "“Ah,” said the toy maker. “That one is not for you to buy. Look at the other dragons, my boy.”"
+     ],
+     [
+      "“Can I pay you a lot for it?” said Artus. To pay is to give the money. “I really want it.”",
+      "“No price is enough,” said the toy maker. He smiled at Artus with his kind face. But his eyes did not smile. “Not for that one. Not for any money in the world.”",
+      "Then he took off his glove and put it on the table. And Artus saw that under the glove, the man’s hand was black. Black, like an old fire."
+     ]
+    ],
+    stretch: [
+     "ah",
+     "bear",
+     "chain",
+     "dress",
+     "glove",
+     "line",
+     "maker",
+     "smell"
+    ]
+   },
+   end: {
+    title: "The Toy Maker Knows",
+    pages: [
+     [
+      "“What a lovely dog,” said the toy maker. He looked down at Jet. “So big. And such green eyes.”",
+      "He went down, very slowly, like an old man. “Do you want a biscuit, dog?” he said. Then, in a voice so soft that only Jet and Artus could hear: “Or do you want your baby back?”",
+      "Jet did not move. Artus did not move."
+     ],
+     [
+      "The toy maker stood up. “You are a long way from Grandma’s house, Artus,” he said. “And the wizard, too. Good afternoon to you, Oren. You are old now.”",
+      "Oren held his staff. “So are you, Max.”",
+      "For one moment, something went over the toy maker’s face. Then it was gone. “Nobody calls me that now,” he said."
+     ],
+     [
+      "“Where is she?” said Artus. “Where is Sunny?”",
+      "“Safe,” said the toy maker. “Safe, and warm, and with lots to eat. I am not a monster, Artus. I only need a little of her fire. A little gold fire, to make one new ring. Then she can go home.”",
+      "“That is not true,” said Jet. It was the first time he said a word in the shop. His voice was a dog’s voice, but the words were his."
+     ],
+     [
+      "The toy maker laughed. “A dog that talks,” he said. “I have so many toys, dog. A talking dog would look very good in my window.”",
+      "He took a red balloon from the table. There was something in it: grey cloud, going around and around. “Do you know what this is?” he said. “It is a little piece of Vorn’s storm. If I let it go, here, now, your train will not go home for a week.”"
+     ],
+     [
+      "“So go,” said the toy maker. “Go home, and I will send her back to you when I am finished. Or stay, and play, and lose.”",
+      "He put the balloon next to the teddy. Then he went into the back of the shop and closed the door.",
+      "In the shop, nobody said anything for a long time. Only the balloons began to move, very slowly, up high."
+     ],
+     [
+      "“What do we do?” said Jet. He looked very small, for a very big dog.",
+      "Artus looked at the puzzle on the table. The castle in the clouds, with one piece not in it. He thought about it. Then he took the last piece from under the table and put it in the middle of the puzzle.",
+      "“We do what a detective does,” he said. “We watch. We wait. And tonight, when the shop is closed, we come back.”"
+     ]
+    ],
+    stretch: [
+     "detective",
+     "maker",
+     "ring",
+     "staff",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "tm-zoo",
+   chapter: 14,
+   targets: [
+    "zoo",
+    "elephant",
+    "monkey",
+    "mouse",
+    "deer",
+    "frog",
+    "rabbit",
+    "teeth"
+   ],
+   mid: {
+    title: "Sunny Gets Out",
+    pages: [
+     [
+      "That night, the street was dark and quiet. Artus, Oren and Jet stood in the rain across from the toy shop.",
+      "At midnight, the green light came back around Jet, and he was a dragon again. “At last,” he said, and he opened his wings. “I never want to be a dog again. Never.”"
+     ],
+     [
+      "Then they heard a sound in the shop. Glass. Something broke. A shout. The toy maker’s window went bright, then dark.",
+      "And then, out of a little hole in the roof, came something small and gold. It went across the dark street, like a little star. Over the green gate. Into the zoo.",
+      "“SUNNY!” said Jet."
+     ],
+     [
+      "The red door opened, and a tall man in a long grey coat ran out into the street. Vorn. He looked up at the zoo with his silver eyes. Then he ran to the green gate.",
+      "“She got out,” said Artus. “She broke her glass box! She went into the zoo!”",
+      "A zoo is a place where people keep animals from all over the world, so that you can go and see them."
+     ],
+     [
+      "Jet was over the gate before Artus could say anything. Artus and Oren went after him.",
+      "Inside, the zoo was very dark. They went by big houses with animals inside. A deer looked up at them with big brown eyes. A deer is a fast animal with long legs, and the boy deer have horns.",
+      "Then a frog jumped out of the grass. A frog is small and green, and it can jump a long way. It looked at them, said nothing, and jumped back into the water."
+     ],
+     [
+      "In the next house there was a big brown rabbit. A rabbit is a small animal with long ears and a short, soft tail. It looked up at Artus and its nose began to move.",
+      "“Did you see a little gold dragon?” whispered Artus.",
+      "The rabbit’s nose went again. Then it put its ears up, and turned its head to one side. Every animal in the zoo was awake, and they were all looking the same way."
+     ]
+    ],
+    stretch: [
+     "horns",
+     "maker"
+    ]
+   },
+   end: {
+    title: "The Elephant’s Secret",
+    pages: [
+     [
+      "They went that way, by the trees. And there, in a big field, was an elephant. An elephant is the biggest animal on land. It is grey, with very big ears and a very long nose.",
+      "This elephant was old. It had two long white teeth that came out of its mouth and went up. They were as long as Artus."
+     ],
+     [
+      "High in the tree next to the elephant, there was a monkey. A monkey is an animal with long legs and a long tail. It can climb up a tree very quickly.",
+      "The monkey looked down at them. Then it laughed and looked at the elephant’s big ears.",
+      "Artus looked. Behind one of the elephant’s ears there was a little gold light."
+     ],
+     [
+      "“Sunny?” said Jet, in a very soft voice.",
+      "A little gold head came out from behind one of the big grey ears. Sunny had a piece of banana in her mouth. She looked very happy.",
+      "“Jet!” she said, with her mouth full. Then she jumped right off the elephant into Jet’s claws.",
+      "Jet held her so close that she gave a little cough."
+     ],
+     [
+      "A little grey mouse ran down the elephant’s back and sat on its head. A mouse is a very small animal with a long tail. “The elephant saw her come over the wall,” said the mouse. “She was so scared. So the elephant hid her. Elephants never forget a baby that needs help.”",
+      "The old elephant’s big ears went up and down, and it made a long, soft sound.",
+      "“Thank you,” said Artus. “Thank you all.”"
+     ],
+     [
+      "Then the monkey began to shout. The mouse ran back down. And all the animals in the zoo began to shout and call, all at once.",
+      "A cold wind came across the field. The trees began to move. And out of the dark came a long grey dragon, as big as a house, with silver eyes and lightning in his teeth.",
+      "Vorn was not a man now."
+     ],
+     [
+      "“Thank you, little Jet,” said Vorn. “Again. You found her for me.”",
+      "Lightning came out of his horns, and a net of white light came down over Jet and Sunny. Jet held Sunny close and made his body into a wall around her. The lightning hurt him, but he didn’t let go.",
+      "Then a great grey cloud came down over all of them. When it went away, the field was empty. Jet, Sunny and Vorn were gone. Only the elephant was there, and a little mouse, and the rain."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "cough",
+     "horns"
+    ]
+   }
+  },
+  {
+   id: "tm-den",
+   chapter: 14,
+   targets: [
+    "den",
+    "messy",
+    "drawing",
+    "drew",
+    "draw",
+    "writing",
+    "sell",
+    "witch"
+   ],
+   mid: {
+    title: "Under the Toy Shop",
+    pages: [
+     [
+      "“The shop,” said Artus. “He took them to the shop!”",
+      "They ran out of the zoo and back across the street. The red door was open. The shop was dark, and the toys looked at them from every table.",
+      "In the back of the shop there were stairs, going down under the ground."
+     ],
+     [
+      "At the end of the stairs was a den. A den is a secret room where somebody hides, like the home of a wild animal under the ground.",
+      "The den was very messy. Messy is when things are all over the place. There were toys and books and pieces of wood all over the floor. There were boxes of glass, and old cups, and papers everywhere."
+     ],
+     [
+      "On every wall there was a drawing. A drawing is a picture that somebody makes with a pencil. Every drawing was of the black ring.",
+      "Big rings, small rings, rings with fire in them. Somebody drew the ring again and again, a hundred times. Drew is what you say when somebody made a drawing before now.",
+      "“He can’t stop thinking about it,” said Oren in a small voice. “Even now. Max.”"
+     ],
+     [
+      "In the middle of the den there was a big table, and on the table there was a large glass box. Inside the box was Sunny. She hit the glass again and again with her little claws.",
+      "Next to the box, Jet lay in his net of lightning. His eyes were closed.",
+      "And next to Jet stood Vorn, as a tall man in a grey coat. And the toy maker."
+     ],
+     [
+      "“So, you are here,” said the toy maker. “I am sorry my den is so messy. Some people say I am a bad old witch.” He laughed. “But a witch is a woman who does magic, and I am a wizard. Or I was.”",
+      "He held up his black hand. On it was the black stone from Vorn’s chain. Little by little, it began to give out a dark light."
+     ]
+    ],
+    stretch: [
+     "chain",
+     "claws",
+     "maker",
+     "ring",
+     "rings",
+     "sorry"
+    ]
+   },
+   end: {
+    title: "The Last Page",
+    pages: [
+     [
+      "“Now,” said the toy maker. “Let me show you something, Oren.” He took a very old piece of paper from the table. The writing on it was small and brown. Writing is words that somebody put on paper.",
+      "Artus knew that writing at once. It was the same as in the Book of the Sky.",
+      "“The last page,” he whispered. “The ending of the chapter. You took it.”"
+     ],
+     [
+      "“I took it when I was ten,” said the toy maker. “I read it, and I never forgot it. Do you want to know what it says? It says how to take the fire from a baby dragon. How to draw it out.” To draw something out is to pull it out, slowly.",
+      "He put his black hand on the glass box. The stone began to give out its dark light. And Sunny began to cry."
+     ],
+     [
+      "“STOP!” shouted Artus. He ran at the table. But Vorn put out one hand, and a cold wind threw Artus back into the boxes.",
+      "Oren held up his staff. A white light came out of it, but Vorn’s wind took it away like smoke.",
+      "“I would sell everything I have for this,” said the toy maker. To sell is to give a thing for money. “My shop. My toys. All of it. One new ring, that is all I want.”"
+     ],
+     [
+      "Artus was on the floor, in the papers. And there, right next to his face, was a drawing that was not like the others.",
+      "It was not a ring. It was a little dragon made of wood, in a drawing by a child. Under it, in the writing of a child, it said: “For my friend. From Max.” But there was no name of a friend. There had never been a friend."
+     ],
+     [
+      "Artus took the old page from the floor. It was there next to the drawing. He began to read, very quickly. He read the first sentence, and the next. Then he read the last sentence, and his eyes went big.",
+      "He looked up at the toy maker. “You didn’t read it right,” he said. “Max, you didn’t read it right. You read the beginning. But you never thought about the ending.”",
+      "The toy maker stopped. “What?”"
+     ],
+     [
+      "Artus held up the page and read the last sentence to all of them, in his biggest voice.",
+      "“Fire that is taken goes out. Fire that is given grows.”",
+      "For a moment, the den was very, very quiet. Even Vorn did not move. And in the glass box, Sunny was quiet. She looked at Jet in his net, with her big gold eyes."
+     ]
+    ],
+    stretch: [
+     "maker",
+     "ring",
+     "staff"
+    ]
+   }
+  },
+  {
+   id: "tm-end",
+   chapter: 14,
+   targets: [
+    "birthday",
+    "present",
+    "music",
+    "picnic",
+    "played",
+    "playing",
+    "month",
+    "adventure"
+   ],
+   mid: {
+    title: "Fire That Is Given",
+    pages: [
+     [
+      "Sunny put her little face on the glass, as close to Jet as she could. And then she opened her mouth and gave him her fire.",
+      "Not a little gold fire from her nose. All of it. Her first fire, her baby fire, given. It went right through the glass, like it was not there, and into Jet."
+     ],
+     [
+      "Jet opened his eyes. There was gold in them now. He stood up in his net of lightning, and the net was nothing. It went away like rain.",
+      "Then Jet opened his mouth, and the fire that came out was green and gold together. It was not a big fire. It was little, and thin, and new. It went right at the black stone on the toy maker’s hand."
+     ],
+     [
+      "The stone went red, then white. Then it broke into a thousand pieces, with a sound like glass. And all the dark light in the room went out.",
+      "The toy maker fell down. When he stood up, he was only an old man. A tired, thin old man with a black hand, in a messy room full of toys.",
+      "The last piece of the ring was gone. For ever."
+     ],
+     [
+      "Vorn looked at the broken stone on the floor. Then he looked at the toy maker. “You said the fire was for me,” he said slowly. “You said the babies would follow me. You said the sky would be for me.”",
+      "“I said a lot of things,” said the old man. He did not look up. “I always do.”",
+      "Vorn looked at Jet for a long time. He did not say a word. Then he turned into storm, and went up through the stairs, up through the shop, and out into the night sky."
+     ],
+     [
+      "Outside, the rain stopped. For the first time in many days, the clouds went away. And over the city, the stars came out.",
+      "Jet opened the glass box, and Sunny jumped into his claws. Her voice was very small. “No more fire,” she said.",
+      "“It will come back,” said Jet. “Maybe in a month. A month is about four weeks. Fire that is given grows. And I will keep yours safe for you until it does.”"
+     ]
+    ],
+    stretch: [
+     "claws",
+     "maker",
+     "ring",
+     "storm"
+    ]
+   },
+   end: {
+    title: "Sunny’s Birthday",
+    pages: [
+     [
+      "They flew home by night, without a train. Jet had Sunny in his claws, and Artus sat on his back for the first time. Only for a short way. Jet was still not big enough to carry him a long way. But it was a beginning.",
+      "Oren took the old toy maker home to his tower. “He is not Grax any more,” said Oren. “I don’t know who he is now. Maybe it is not too late for Max.”"
+     ],
+     [
+      "A week later, it was Sunny’s birthday. Your birthday is the day you came out of your egg, or the day you came into the world. Sunny was only one week old, but Grandma said a week was enough for a party.",
+      "“When you are one month old, we can have another one,” said Grandma.",
+      "“Every month a birthday!” said Sunny. Her fire was back, a little, and she made the birthday cake very hot."
+     ],
+     [
+      "Everybody came to the party. Rubi came with the ninety nine babies, and they played all over Grandma’s garden. Flint and Pip played catch with a red ball.",
+      "Gus made a big picnic on the grass. A picnic is when you eat outside, on the ground. There was bread and meat and apples and lemon juice, and lots of biscuits, and no salt at all."
+     ],
+     [
+      "The spider came, and the bees. The old turtle came from his island, very slowly, and he was only a week late. The ants took bread away all day.",
+      "There was music, too. Music is the sound of songs, or of people playing on things that make a song. Oren was playing music with his staff, a little magic song, and the babies began to jump to it.",
+      "Artus gave Sunny a present. A present is a thing you give to someone on their birthday. It was a little dragon, made of wood. Gold."
+     ],
+     [
+      "“Where did it come from?” asked Jet.",
+      "“Oren brought it,” said Artus. “Somebody in his tower made it. Somebody old, who made toys long ago for children who laughed at him.”",
+      "Jet looked at the little dragon for a long time. “That is a good present,” he said."
+     ],
+     [
+      "That night, after the party, Artus and Jet lay on Grandma’s roof and looked at the stars. The old dragons were there, flying across the sky.",
+      "“What a big adventure,” said Artus. An adventure is a journey full of new and big things that you never did before.",
+      "“The biggest,” said Jet. Then he looked at the sky, to the end of it, where it was dark. “Where do you think Vorn is now?”",
+      "“I don’t know,” said Artus. “But I think we will see him again.” And in the stars, a long grey cloud went by, very slowly, and was gone."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "maker",
+     "staff",
+     "tower",
      "turtle"
     ]
    }

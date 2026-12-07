@@ -40,7 +40,7 @@ test('chapters 11 and 12: every story has a question that checks one of its new 
     for(const q of checked){assert.equal(checks[q.id],q.word);assert.ok(m.targets.includes(q.word),q.id);
       assert.ok(words(st.pages.flat().join(' ')).map(readerKey).some(k=>forms(k).includes(q.word)),q.id+' word in the story');}
   }
-  assert.equal(Object.keys(checks).length,ms.flatMap(m=>m.stories.flatMap(st=>st.questions)).filter(q=>q.word).length);
+  assert.equal(Object.keys(checks).filter(k=>ms.some(m=>k.startsWith(m.id+'-'))).length,ms.flatMap(m=>m.stories.flatMap(st=>st.questions)).filter(q=>q.word).length);
 });
 test('chapters 11 and 12: every word is a name, a target so far, a curriculum word or a listed story word',()=>{
   const curriculum=new Set(Content.words.map(i=>i.w.toLowerCase())),known=new Set([...S.names,...S.storyWords]);
