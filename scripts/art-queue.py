@@ -128,11 +128,19 @@ def full_prompt(q, it):
 
 
 def cmd_pending(_a):
-    subprocess.run(['git', 'fetch', '--quiet', 'origin', '+refs/heads/art/*:refs/remotes/origin/art/*'],
-                   cwd=ROOT, check=False)
+    # 8 December 2026: batches are listed in priority order (art-queue/PRIORITY.txt on main, one batch name per
+    # line, first = most urgent), so a run that can only finish part of the work does the urgent batch first.
+    subprocess.run(['git', 'fetch', '--quiet', 'origin', '+refs/heads/art/*:refs/remotes/origin/art/*',
+                    '+refs/heads/main:refs/remotes/origin/main'], cwd=ROOT, check=False)
     refs = subprocess.run(['git', 'for-each-ref', '--format=%(refname:short)', 'refs/remotes/origin/art/'],
                           cwd=ROOT, capture_output=True, text=True).stdout.split()
-    found = False
+    order_raw = subprocess.run(['git', 'show', 'origin/main:art-queue/PRIORITY.txt'], cwd=ROOT,
+                               capture_output=True, text=True).stdout
+    local = ROOT / 'art-queue' / 'PRIORITY.txt'
+    if not order_raw and local.exists():
+        order_raw = local.read_text()
+    order = [l.strip() for l in order_raw.splitlines() if l.strip() and not l.lstrip().startswith('#')]
+    rows = []
     for ref in refs:
         files = subprocess.run(['git', 'ls-tree', '--name-only', ref, 'art-queue/'], cwd=ROOT,
                                capture_output=True, text=True).stdout.split()
@@ -145,16 +153,24 @@ def cmd_pending(_a):
             except json.JSONDecodeError:
                 print(f'{ref} {f}: not valid JSON')
                 continue
+            branch = ref.removeprefix('origin/')
+            # A queue file is only that branch's own batch (branches made from main can carry older, finished queues).
+            if q.get('batch') and branch != 'art/' + q['batch']:
+                continue
             todo = [it['id'] for it in q.get('items', []) if it.get('status', 'pending') == 'pending']
             flagged = [it['id'] for it in q.get('items', []) if it.get('status') == 'needs-review']
             done = sum(1 for it in q.get('items', []) if it.get('status') == 'done')
-            if todo:
-                found = True
-            branch = ref.removeprefix('origin/')
-            print(f'{branch}  {f}  pending {len(todo)}, done {done}, needs-review {len(flagged)}')
-            if todo:
-                print('  to make: ' + ', '.join(todo))
-    if not found:
+            rank = order.index(q.get('batch')) if q.get('batch') in order else len(order)
+            rows.append((0 if todo else 1, rank, branch, f, todo, done, flagged))
+    rows.sort(key=lambda r: (r[0], r[1], r[2]))
+    waiting = [r for r in rows if r[4]]
+    for _, _, branch, f, todo, done, flagged in rows:
+        print(f'{branch}  {f}  pending {len(todo)}, done {done}, needs-review {len(flagged)}')
+        if todo:
+            print('  to make: ' + ', '.join(todo))
+    if waiting:
+        print(f'Work on {waiting[0][2]} first. When it has nothing pending, run pending again and go on with the next branch.')
+    else:
         print('No pictures waiting.')
 
 

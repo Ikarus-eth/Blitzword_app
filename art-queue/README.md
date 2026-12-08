@@ -12,14 +12,15 @@ This replaces the `CHATGPT_BATCHES*.txt` paste-in-ChatGPT flow used for chapters
 
 ## Codex steps
 
-1. `python3 scripts/art-queue.py pending`. If it prints `No pictures waiting.`, stop and say so.
-2. For the branch it lists: `git switch art/<batch>` (create the tracking branch if needed) and `git pull --ff-only`. Never work on `main`.
+1. `python3 scripts/art-queue.py pending`. If it prints `No pictures waiting.`, stop and say so. Otherwise it names the branch to work on first (priority order from `art-queue/PRIORITY.txt` on main).
+2. For the branch it names first: `git switch art/<batch>` (create the tracking branch if needed) and `git pull --ff-only`. Never work on `main`.
 3. Take the pending pictures in order, one at a time: `python3 scripts/art-queue.py next art-queue/<batch>.json`. It prints the full prompt, the reference files and the checklist.
 4. Generate exactly one image with built-in image generation (`$imagegen`), attaching every listed reference file from the working tree as an input image. Never ask for several pictures in one generation. Never switch to an API key or another paid service; if built-in generation is unavailable or the usage limit is reached, stop after committing what is finished and report that.
 5. Open the result and tick the checklist honestly: one single painting (no collage, panels or grid), no text, the named characters present and matching their references, nothing from "does NOT show". If anything fails, generate again with a prompt that names the specific problem. At most 3 attempts per picture per run.
 6. Passed: `python3 scripts/art-queue.py finish art-queue/<batch>.json <id> <generated-file> --attempts <n>`. Failed three times: `python3 scripts/art-queue.py flag art-queue/<batch>.json <id> --attempts 3 --note "<what kept going wrong>"`.
 7. After every picture: `git add` the WebP and the queue file, commit `Art queue <batch>: <id>`, `git push origin art/<batch>`. Committing each picture keeps the work if the run stops.
-8. At the end report: done, flagged (with reasons), still pending.
+8. Keep going without stopping to report or to ask: next picture, and when this branch has nothing pending, run step 1 again and go on with the next branch. Stop only when `pending` prints `No pictures waiting.`, or when image generation or the usage limit stops you.
+9. At the end report: done, flagged (with reasons), still pending, and why you stopped (finished, usage limit, or an error with its exact message).
 
 Codex must not edit game code, merge, deploy, or touch other branches during an art-queue run.
 
@@ -27,9 +28,9 @@ Codex must not edit game code, merge, deploy, or touch other branches during an 
 
 In the Codex app, Automations → New, project BlitzWord, run in a worktree, every hour, prompt:
 
-> Process the BlitzWord art queue as described in art-queue/README.md. If no pictures are waiting, archive with nothing to report.
+> Process the BlitzWord art queue as described in art-queue/README.md: run `python3 scripts/art-queue.py pending`, start with the branch it names first, and keep going picture after picture and branch after branch until no pictures are waiting or the usage limit stops you. If no pictures are waiting, archive with nothing to report.
 
-Project automations need the Codex app open and the computer awake. One run usually finishes a batch; the hourly repeat only matters when the usage limit stops a run.
+Project automations need the Codex app open and the computer awake (on a Mac: System Settings → Battery/Energy, prevent automatic sleeping while the display is off, or run `caffeinate -di` in a Terminal while Codex works). A run usually stops early for one of three reasons: the Codex usage limit (ChatGPT Plus has a rolling limit; image generation uses it up fast), the computer sleeping, or the run ending its turn to report. The hourly automation covers all three, because every run starts again from the queue files on GitHub: pictures already pushed are never made twice. Since 8 December 2026 `pending` lists batches in priority order (`art-queue/PRIORITY.txt` on main), so the urgent batch is made first even when a run is cut short.
 
 ## Queue file format
 

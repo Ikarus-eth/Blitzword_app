@@ -1,0 +1,4 @@
+# Art queue priority (one batch name per line, most urgent first). Read by `python3 scripts/art-queue.py pending`.
+# 8 December 2026: Jet Grows Up opens at 44,000 Jet XP (about 12 December); the creature vote can wait.
+jet-grows
+creatures-batch4
