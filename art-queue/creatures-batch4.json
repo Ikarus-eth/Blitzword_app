@@ -329,9 +329,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2fa12b818fd899dea8f06ec149589e43b58b5641c63dcd7fec82dcee4c5e80da",
+      "generatedAt": "2026-12-09T04:02:25+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "rhino-c",
