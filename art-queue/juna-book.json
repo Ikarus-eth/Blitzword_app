@@ -483,9 +483,16 @@
         "speech bubbles",
         "any text"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "0153e360c9660d7fbc8cbce435fe87f51e160e848ec1603637ee57334c9cdec0",
+      "generatedAt": "2026-12-10T05:15:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
