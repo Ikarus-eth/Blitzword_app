@@ -50,9 +50,16 @@
         "Rohn, Jet and Mina in capes at a desk"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "1a9afddfd386548c55e6557725d23c9a349daa532deeaebd89c0caec8adf37cc",
+      "generatedAt": "2026-12-10T04:19:54+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch05",
