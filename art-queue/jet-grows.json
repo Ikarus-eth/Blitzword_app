@@ -61,9 +61,16 @@
         "saddle on Jet",
         "Grandma"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7bc86e366f38d3fce79144fd092c18fccb527500f52e8148ccde36060764bd2f",
+      "generatedAt": "2026-12-09T23:18:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-small-b",
