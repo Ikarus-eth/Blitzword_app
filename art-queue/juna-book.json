@@ -431,9 +431,16 @@
         "school capes",
         "words on the letter"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "61d79a014675ed9bb0da37da6d2447582addbe6c52d232b2b6b98448e07273f3",
+      "generatedAt": "2026-12-10T04:57:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover",
