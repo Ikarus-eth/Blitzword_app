@@ -233,9 +233,16 @@
         "Pip",
         "Grandma"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "a175951644d1182c09e6a9a1d71f0d91019df630f99f4b10d4fbc9b5221134c6",
+      "generatedAt": "2026-12-09T23:28:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-river-b",
