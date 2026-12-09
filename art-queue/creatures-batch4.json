@@ -2099,9 +2099,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2a7c420bf017ab1483c16fc439ed611a3603d2501f3b0f9bbe33386444268a09",
+      "generatedAt": "2026-12-10T03:17:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "manta-ray-b",
