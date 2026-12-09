@@ -1469,9 +1469,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "855119a74ef0fa6116b1f55441fcbf5060cb2b97bae0c793795d08fa39d5f50f",
+      "generatedAt": "2026-12-10T00:19:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "flamingo-b",
