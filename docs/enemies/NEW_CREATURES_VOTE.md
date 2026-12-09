@@ -69,3 +69,11 @@ Selected (16): Zebra C, Saiga C, Echidna C, Swan C, Kiwi B, Woodpecker C, Mantis
 Tied on Artus's top score, decided by Ikarus on 29 November: Dolphin B, Sea Slug A, Cockatoo B, Skunk A. All 20 creatures now have a selected look.
 
 The 20 winners are cut out to 512 × 512 RGBA PNG in `assets/enemies/approved-20261129/` with `docs/enemies/cut-creature.py` (rembg isnet-general-use; frame and caption strip trimmed before cutting, specks under 0.4 % of the main shape removed, no redrawing). They are not in the game yet: no roster file loads them. They join through a roster file when chapters 9–10 place them in quests.
+
+## 7 December: batch 4 requested (30 creatures × 3 looks)
+
+The parent asked for 30 more creatures with three looks each, painted by ChatGPT through the art queue. Queue `art-queue/creatures-batch4.json` on `art/creatures-batch4` (90 pictures, Lion to T-Rex); species, references and the steps after Codex are in `docs/enemies/creature-batch4/README.md`. The vote page will be rebuilt with a new review id once the pictures exist.
+
+## 9 December: batch 4 vote page built
+
+All 90 pictures were made by Codex and checked by Claude (none redone). The vote page shows the 30 creatures in queue order with review id `new-creatures-20261207` and storage key `blitzword-new-creatures-20261207-v1`; votes start fresh. Same rules as before: Artus rates 1–5, a unique top score of at least 3 wins, Juna breaks ties.

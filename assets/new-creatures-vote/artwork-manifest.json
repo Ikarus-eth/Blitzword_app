@@ -1,425 +1,635 @@
 {
- "method": "Built-in ImageGen (ChatGPT) 1254 px PNG originals on the concept branch; 900 px WebP q84 copies for the vote page",
+ "method": "Built-in ImageGen (ChatGPT, Codex art queue creatures-batch4) 1254 px WebP q90 originals on art/creatures-batch4; 900 px WebP q84 copies for the vote page",
  "pictures": [
   {
-   "file": "pictures/zebra-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/zebra-a.png",
-   "sourceSha256": "befec5fc763cb7a6bf1ae42531855cf5562f09d4ae29246a29ba9b76bb28b757",
-   "sha256": "eb5ab8f7fc9145ab0f483af9f2d3c291abc41f03bf4cd4e344f2130783243381",
-   "bytes": 115318
+   "file": "pictures/lion-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/lion-a.webp",
+   "sourceSha256": "23b89fcddf693a196b23fc265627a33e444404f8699cb60e62030c39ae5c5027",
+   "sha256": "b412da3505f6f093d4839d0d8b8993ae517ad55b02535fc59ca5b556d730dfde",
+   "bytes": 106804
   },
   {
-   "file": "pictures/zebra-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/zebra-b.png",
-   "sourceSha256": "67b2c39abbda44b69b6007c6fbdc91b1e1ea0db6e1f8d0c9ae47047d34f8b6a1",
-   "sha256": "0a84cef5bb660471e830851cd153ad325d777ea4a7d3a18ea791404291712a29",
-   "bytes": 141514
+   "file": "pictures/lion-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/lion-b.webp",
+   "sourceSha256": "b33fed618d29e0463fd3d78f6189f78c27be6a692839d0122775f502742e712f",
+   "sha256": "7b50597c45459744c423ca82d3a5ada96d77a4e60b7671d95a679913a9d57224",
+   "bytes": 117644
   },
   {
-   "file": "pictures/zebra-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/zebra-c.png",
-   "sourceSha256": "60522844af67646d7fe5e276f11432b0e8a0dfd8ca37884936ce7ad796c2ee9a",
-   "sha256": "f515bfa80e74c21d4f81a54a6f5bebd87c5140774ad2d753f3c294a9bcf452f6",
-   "bytes": 128318
+   "file": "pictures/lion-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/lion-c.webp",
+   "sourceSha256": "4c292cc6d49fcc81e11c3518631c2222ef16291d9db17b86dbb692d043024257",
+   "sha256": "7a57cdd625a17fb4dd49e3b6d5fa095f82cb0a70e455f26095ec13300b73ed97",
+   "bytes": 111080
   },
   {
-   "file": "pictures/saiga-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/saiga-a.png",
-   "sourceSha256": "8568ed6b924b90d3ae2247109c354021c4625f8ccfa168689b8878c026b4b144",
-   "sha256": "264c4cd4330a8d044f4b6294189a54acfc092975886bf5ae6ef5e1aa1417f198",
-   "bytes": 111984
+   "file": "pictures/gorilla-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/gorilla-a.webp",
+   "sourceSha256": "b464ec841c00fd79d6bea9a030b5e3ae39d4442455fe5e6b02f9b7200eeee4ec",
+   "sha256": "7fd4827378eaefb82ea87db7c536dcdd372c0838bb0ebced07805f4b4ffb8068",
+   "bytes": 111332
   },
   {
-   "file": "pictures/saiga-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/saiga-b.png",
-   "sourceSha256": "2bf01501da46be6801e25137b534bb8b61dd319fe2c5426f37eb048aaeaf69a2",
-   "sha256": "d0f41e3d8dc4540bbbca3e01396781bfa31ae8464277bdc243b635863fb7593a",
-   "bytes": 117574
+   "file": "pictures/gorilla-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/gorilla-b.webp",
+   "sourceSha256": "4577edf3afd31bac40a63853f6ec78aaccdb59d1b5268e91a4587e8ff9f03fbf",
+   "sha256": "69c5819818844c0890c6d2daf2f9e97f25609e0ada549142729628351308267f",
+   "bytes": 134098
   },
   {
-   "file": "pictures/saiga-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/saiga-c.png",
-   "sourceSha256": "d50b9126d292fb1644a73c88f2ad54913d148c2abaffdbb1449c9a251f3bfb6c",
-   "sha256": "187851b6e95a85f8b1132b8bc65ab7ae4e3b8664fb64701f398241c11ee77883",
-   "bytes": 102972
+   "file": "pictures/gorilla-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/gorilla-c.webp",
+   "sourceSha256": "21016e66550941f8c3373cb68dc5af2776df17a3aeb32f03b13a8873043fc678",
+   "sha256": "ad3980325f8bdfdaec1433bd1ec2a23e45330574e57c54c017082256f32ebf40",
+   "bytes": 125266
   },
   {
-   "file": "pictures/echidna-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/echidna-a.png",
-   "sourceSha256": "5de22052e5b8d82ed9181f05def5b642b8473ef5db83a8c1a5e431a4a01120ab",
-   "sha256": "1e7c326da0c8bb650defe4974550cc654272c02f3db9b00aa6daea1871d9b662",
-   "bytes": 173400
+   "file": "pictures/orangutan-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orangutan-a.webp",
+   "sourceSha256": "cac0f5c2495158fad8a50301dd714021d2f830a6f67ba13843dc75b0526b422d",
+   "sha256": "f0752be4c85aec6551d462691c76588ab34fa2de1d1f215df50bc5ec419adfbe",
+   "bytes": 124206
   },
   {
-   "file": "pictures/echidna-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/echidna-b.png",
-   "sourceSha256": "88f8a4b6921a2d28ee3b0ffb92a8b8d0769b70519373b18b324bcbf136af17f6",
-   "sha256": "bcfe418e74a80bee03f2ea49c172315c9fcd24d2f75be5eb9a793b149bf525ff",
-   "bytes": 163190
+   "file": "pictures/orangutan-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orangutan-b.webp",
+   "sourceSha256": "fa11e755d8497e63b590504854f7e5bad9ad981ce936f5e9548ca47a2d10f1c8",
+   "sha256": "2fa34761124c70ee98d29abb10bc247ed0b6a21cdfceec134b5786069bf64c4b",
+   "bytes": 145614
   },
   {
-   "file": "pictures/echidna-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/echidna-c.png",
-   "sourceSha256": "8cb9fa5bcd7e2739f78c83fff55c1516b108fd4ec82ba790d7c1cc2401688b58",
-   "sha256": "1534b814c0c291a8f018d7bc29bb9ded0567a7f2d596ab55d2dcc927e2461e5b",
-   "bytes": 176752
+   "file": "pictures/orangutan-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orangutan-c.webp",
+   "sourceSha256": "a68fe0a8ddf478fa2c10e6a6a0c96145c498f1c98b2a5852c8afab8fa70728c2",
+   "sha256": "f202acf5cbb6c64337de90d0270e0ed0575c616c38a91c265dafce310bfc2b77",
+   "bytes": 127294
   },
   {
-   "file": "pictures/swan-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/swan-a.png",
-   "sourceSha256": "5bb9e92d494cc4b249aca96762fb56cff3dfd3b3b524082f154be48f69298e53",
-   "sha256": "6f42858e8c833b4a9610b6c9ae9a4b7ce9b6f0704a2ce277806fbdf18899569a",
-   "bytes": 97782
+   "file": "pictures/rhino-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/rhino-a.webp",
+   "sourceSha256": "ed30c0570d9113d94317442a785e96e3b798302ca0a96aff934cd052f2746fd7",
+   "sha256": "bd8b79631d01c13551d4226a6fd93e21b0efbbfc76d3722cdfc7177c18ffb4e0",
+   "bytes": 117996
   },
   {
-   "file": "pictures/swan-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/swan-b.png",
-   "sourceSha256": "43ab524a7b0998ebad9c31898bf8dbb635c93afeff35f7409e65b28e918b9ba7",
-   "sha256": "54e855c641dc52825c68fe928560679636c48bcbfabb115694f70d2d6d1632c2",
-   "bytes": 113652
+   "file": "pictures/rhino-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/rhino-b.webp",
+   "sourceSha256": "2fa12b818fd899dea8f06ec149589e43b58b5641c63dcd7fec82dcee4c5e80da",
+   "sha256": "8902ac883a41b585b9c3c52ec75ccfe6a56b08c5c480a1d1c02a0d43404fd2c6",
+   "bytes": 136068
   },
   {
-   "file": "pictures/swan-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/swan-c.png",
-   "sourceSha256": "bed711c29553712c119e5bc9d17847291a4f8384adef13c5e15abee42492ee07",
-   "sha256": "2747e5997e7a23291c2f5df9b07ef30b489724177f497b62b1523ad89b1b3b14",
-   "bytes": 109132
+   "file": "pictures/rhino-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/rhino-c.webp",
+   "sourceSha256": "5db1be4060404ef96b624cadcaa9ad29477233769a657e42edf54ae435203f2d",
+   "sha256": "f086566f94908b5033f112a88f6985173dbb585baea96e71bf23e5394ef0f62c",
+   "bytes": 111130
   },
   {
-   "file": "pictures/kiwi-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/kiwi-a.png",
-   "sourceSha256": "f29401fd5f14274518c20658b59d624a20ec0275b6acc620ffef4fe592e2836c",
-   "sha256": "5c0ce7667509ce4ea123f6c677ff79c9b38c5ab72f4e0534dabae79f64c5c712",
-   "bytes": 137490
+   "file": "pictures/hippo-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hippo-a.webp",
+   "sourceSha256": "02d1dbf1f3329c4e3291019a194ade14942d471ea3b3167333bcc23e64dd821e",
+   "sha256": "a8d54614e3ce266515777bbe8ebb051a0d472e212f76470d053b43112532e68e",
+   "bytes": 109274
   },
   {
-   "file": "pictures/kiwi-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/kiwi-b.png",
-   "sourceSha256": "8f4f3d9e62362d4c0b330144850d0d16d56a7e6bec15c6fe47c90f9a3f8762c7",
-   "sha256": "880b1c7639bfb1e2a3b73be2dbaf2e530aec340c9bc47435caa9e0ea9754c707",
-   "bytes": 130172
+   "file": "pictures/hippo-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hippo-b.webp",
+   "sourceSha256": "25fef190bdc68b0953498b3d90640a165388422aea960589fd8ecad8037c5959",
+   "sha256": "37ecd1108ee0f3443881ddd1b2f14dfaad048677b00d012c8a0819021d7840c7",
+   "bytes": 156968
   },
   {
-   "file": "pictures/kiwi-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/kiwi-c.png",
-   "sourceSha256": "c3f5a2b0d6793ce1c7fe48e208220aca290c8a2400cc750f1c3e5fe946288611",
-   "sha256": "0fd2500a455df8fe6fa1c801f31a3d770ad71fed77fce0f128ec00a58e05b098",
-   "bytes": 124290
+   "file": "pictures/hippo-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hippo-c.webp",
+   "sourceSha256": "5cf6b4eb7a2b58dab3e9921200ad3a8c5582ac6caeb105020229289681278c3d",
+   "sha256": "c5096d2b1c7061e27d3de9cf1fcbf7dee135cac699004275b5bed7507f502fe2",
+   "bytes": 131740
   },
   {
-   "file": "pictures/woodpecker-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/woodpecker-a.png",
-   "sourceSha256": "3ae793ab85c1860ed96c528e320aa4f5b49585df4dfb6a51cb045174fab651ca",
-   "sha256": "2f69dde409ccd93c522646a3e24959cd32dfb68ca97e6e00a2870a603b9dd728",
-   "bytes": 120176
+   "file": "pictures/giraffe-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/giraffe-a.webp",
+   "sourceSha256": "1944489f43a7c5a8003b755846ad833108f61baaa78aefc07c49d45bc66449a0",
+   "sha256": "d5ea5e70d062ba1e369ff738147f368c8305c9125aa3f9101d890e666021391a",
+   "bytes": 61260
   },
   {
-   "file": "pictures/woodpecker-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/woodpecker-b.png",
-   "sourceSha256": "bff1f2124f8369f7c94eeffad3400095b4140ab0267a0581285f548620b52fb1",
-   "sha256": "ed11911af1792f33203c748a5db9e574db09f71dd1080edb442c5dcb45b20972",
-   "bytes": 112436
+   "file": "pictures/giraffe-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/giraffe-b.webp",
+   "sourceSha256": "79b4a8b71e60da12b4dce0a773be7ecc2a51c251601bef827cbd392eebbeb66e",
+   "sha256": "4b3b49a4599ebbbfb40432e2d40455ed3a608bb6602ef2000a20b03b1bda2269",
+   "bytes": 78780
   },
   {
-   "file": "pictures/woodpecker-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/woodpecker-c.png",
-   "sourceSha256": "bce44bddb86d553c6e7f4e8f8d66ce86c70c97585975dd2659f61752137cde80",
-   "sha256": "6b99df4e6810090b8300c22ad11991a521fef9e4c0bbdeca2ca4fd6b2bff5e95",
-   "bytes": 115804
+   "file": "pictures/giraffe-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/giraffe-c.webp",
+   "sourceSha256": "147c2703f12ff9c3071c421e084f00e1b7ab553ae90428a50936a901f321876d",
+   "sha256": "f9fce646c83620d59bbbb6cb3e71319702eec3e87fff46544762b949fef1758a",
+   "bytes": 58844
   },
   {
-   "file": "pictures/mantis-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/mantis-a.png",
-   "sourceSha256": "878ebe0b13e771d0d5a1fa9ff556b53b85c0c6931cc79530a1fd1e1e163bb6b5",
-   "sha256": "8e17fb74a5a9b12213f7386e1b9eac5dc7444f644380e3a25f231c77b331be0a",
-   "bytes": 114682
+   "file": "pictures/crocodile-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/crocodile-a.webp",
+   "sourceSha256": "c583089323988c03573f70ecbf05ce2dcd2f2a10fbaf531711bba8cb4d75a4e1",
+   "sha256": "54391cb18db9d225e530d41a5a541122ddc44ffe8732e6e004e9c41bfd00dbc8",
+   "bytes": 81660
   },
   {
-   "file": "pictures/mantis-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/mantis-b-final.png",
-   "sourceSha256": "a1290668d179e46ec406cee5022c8b53089534d18c1c207aa621f152b9ff94e1",
-   "sha256": "c1a664a1143bfc080cef4ca1cb398bb7b68eacb354788e4274a54a70d629027c",
-   "bytes": 100698
+   "file": "pictures/crocodile-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/crocodile-b.webp",
+   "sourceSha256": "526558db0668b613f27acd68fd6900f6db35d9738a69910dd80ad96405e2636b",
+   "sha256": "1216a3aa4a7331d2150221c89ce737fac91bbb1c00a64ea7ff8c1d0242202d4b",
+   "bytes": 95770
   },
   {
-   "file": "pictures/mantis-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/mantis-c-final.png",
-   "sourceSha256": "4f24e96f138e4400d8363aa58c35e68ecf0c66e0ee766d286e6f94e69e303597",
-   "sha256": "f5e77f318cca4750a902b85eefb0873e0342831afe14eac717d5d4745c341b43",
-   "bytes": 85300
+   "file": "pictures/crocodile-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/crocodile-c.webp",
+   "sourceSha256": "811827819593892d871be3ef8ff8fb5dd27de70d95fcdcdac9af8d062db733ac",
+   "sha256": "cfb51688475f509fc7af568d1a886385a4866802fb166a690d3f77f565b82a56",
+   "bytes": 77588
   },
   {
-   "file": "pictures/cicada-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/cicada-a.png",
-   "sourceSha256": "ac77a9ddb2b08e62c3ab9c9b8125ce72c5d54eaedbbaaf186964148fe3255044",
-   "sha256": "fa49d89602be1a41f0e151d658e6c0307efe7752f64971d63a3249d3edd8c398",
-   "bytes": 160390
+   "file": "pictures/komodo-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/komodo-a.webp",
+   "sourceSha256": "26e2301821f445083c6750a3672a667e625e12b0ac4d33d906176fe5da919103",
+   "sha256": "313c67826fb2e33e8945aa828444b6b0969d549530d3d754520eeedf3ea0e4b8",
+   "bytes": 94146
   },
   {
-   "file": "pictures/cicada-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/cicada-b.png",
-   "sourceSha256": "548e8ade7ece96bfe381c0d14cf22b7137780ebcf786215c0925d01927066698",
-   "sha256": "9a1d92946655e54316810826cb4bfe7ddebbb0663fc2e8e9c90e5f18b19356cd",
-   "bytes": 158154
+   "file": "pictures/komodo-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/komodo-b.webp",
+   "sourceSha256": "2de80da36ae3cc524e1ee565ab06b59f3a371ce4955813db6993a1f49116454a",
+   "sha256": "238961ac7c148dae382c1dabceda65215563b6d6cafad953660641e9d7988473",
+   "bytes": 109278
   },
   {
-   "file": "pictures/cicada-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/cicada-c.png",
-   "sourceSha256": "162f7b101c9f192a730ba2c19c5d8c7e01c3b51a302041bb00535a5fa4bdce29",
-   "sha256": "78efab542fb6c8d54cb27e031f8575d3ee12978a6869db27b49caa531525f4a2",
-   "bytes": 131482
+   "file": "pictures/komodo-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/komodo-c.webp",
+   "sourceSha256": "891ebaff5cec2488152f18cf53139bb3ca3a7a03766fb9ed30e30857b0b91e44",
+   "sha256": "aa7a366b0ebbc5c5c2437e345e18be1a58639401874bac64499f8af229353a20",
+   "bytes": 98480
   },
   {
-   "file": "pictures/dugong-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/dugong-a.png",
-   "sourceSha256": "1de67a4ee07e941b61576c4617c5fb76e77dd1e82a8312a203db77ad5e4269d2",
-   "sha256": "87a4bec0793b86d2605cd941657f4d4c1b9613f85f6d5f2e8c5eb36ee926f99e",
-   "bytes": 120076
+   "file": "pictures/meerkat-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/meerkat-a.webp",
+   "sourceSha256": "ed31ed8edf9355fb9b62c77366c5df3ad74b83132c96a013b7f34e528110a141",
+   "sha256": "5f7f77b48013cae14b82adaefd51c88e1bc3d8914664d2e6c133a50b370b5ee5",
+   "bytes": 64846
   },
   {
-   "file": "pictures/dugong-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/dugong-b.png",
-   "sourceSha256": "3c5688fc69ab4eaa2b5bea0d0842a2242f0ec90bd47ba4e437a81b55c5548262",
-   "sha256": "eb2bc0b7dd96051bafca0153c83f131edce6090b2a1509185f7657e82c1bffe3",
-   "bytes": 130152
+   "file": "pictures/meerkat-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/meerkat-b.webp",
+   "sourceSha256": "2ed66636cc214cd9f4b0caff6ae4038b06c49fc5fca19acb6f97029cebf157a9",
+   "sha256": "02686a82a022504df610d82f443900975c1694517a1a13c7ad69afb3394907f1",
+   "bytes": 91782
   },
   {
-   "file": "pictures/dugong-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/dugong-c.png",
-   "sourceSha256": "811f00228b67c3486d7bb84e41b6863a4ad4575167d2dfd1066b6f8ccda0bc9a",
-   "sha256": "b889279fc9d663957711edeffdee7af539932fcdf16553ccfa5135ad72f28d97",
-   "bytes": 108908
+   "file": "pictures/meerkat-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/meerkat-c.webp",
+   "sourceSha256": "267099ad15505492a625559a8a2118bdfc77382975651ab29c71e31673afb4f5",
+   "sha256": "924c2605055a2625f191af635929df63a7d8f24677b4009ed9afca51f0cb2928",
+   "bytes": 67030
   },
   {
-   "file": "pictures/hammerhead-shark-a.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/hammerhead-shark-a.png",
-   "sourceSha256": "10f88314c1e26eaac48e77e9bd2732d0838c920e470e10acbed9c53bb1d0ea19",
-   "sha256": "0678c8cf52fb26f3dacba70dac6625cf45d0d82b74f1e7d48132b510642bae3b",
-   "bytes": 111012
+   "file": "pictures/kangaroo-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/kangaroo-a.webp",
+   "sourceSha256": "3cc4101fdcf117973a69d9c9791e82fc4a3c9ac10356c074407a51b64d9d35c8",
+   "sha256": "3ce22eb4e9b023790c1ccc612a5f9170d67ff3979a5176246e718710ab4a028f",
+   "bytes": 83218
   },
   {
-   "file": "pictures/hammerhead-shark-b.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/hammerhead-shark-b.png",
-   "sourceSha256": "10094948c44b60300a5f296fcfe8320416d689303d08add55eccd15d163c5b09",
-   "sha256": "7cf481134901c3a2e994a1895d9021ece29cbf00b2e42618e682c1cbf03330d8",
-   "bytes": 132140
+   "file": "pictures/kangaroo-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/kangaroo-b.webp",
+   "sourceSha256": "ffd14709ca49af7f452216c314b62872181dbcc1e0f936b135088b8bcb4d972c",
+   "sha256": "aec84b86ce08a2d4dc31387f00884be4c53ada4bc8f147816d03ab1ca9e2b37b",
+   "bytes": 118428
   },
   {
-   "file": "pictures/hammerhead-shark-c.webp",
-   "source": "concepts/ten-creatures-batch3-20261121:assets/creature-expansion-batch3-20261121/hammerhead-shark-c.png",
-   "sourceSha256": "a7151388225b7fa5af72a1d7ad60df1d242b5c7c4d59c2de7cab8cdebe7d8096",
-   "sha256": "8a6641cd0d8fc69d80dc3fa5353646c1f72d7b2464f9a86e811a5bfc75292edd",
-   "bytes": 107904
+   "file": "pictures/kangaroo-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/kangaroo-c.webp",
+   "sourceSha256": "26fbb5e7415b1422f0ef2f28fa260b7e8daeb25f05b78d640b36f3523bbc9c80",
+   "sha256": "26f97b8d4e38548bdbdef5e5de00dd121e5e3930ff18624c6419deee671171f4",
+   "bytes": 73232
   },
   {
-   "file": "pictures/dolphin-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/dolphin-a.png",
-   "sourceSha256": "55e413f40fbd91f44f573dd22fcbc3e05c8caec59e481425f1cfceb6dba824c3",
-   "sha256": "67ebbf78e23b774921121dda8c2681df3a834b57d6bed4b9150240e3770fbb4c",
-   "bytes": 134646
+   "file": "pictures/koala-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/koala-a.webp",
+   "sourceSha256": "e83878191a48a7a898aa5a53f8f6d23a73b379d128e35b1c275ab01ae0c2409b",
+   "sha256": "68656c8a2751672f6a8c5b82782061dc45d1e8303ca635e3e916f0297db04662",
+   "bytes": 132384
   },
   {
-   "file": "pictures/dolphin-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/dolphin-b.png",
-   "sourceSha256": "96c962dec357def8d39f7e6aba459761783418850e60699aef3d5a24c8af7b35",
-   "sha256": "ccb800cc18736de574c474c74547743d7c467e85b8f5dfd3db4327e6f81388e6",
-   "bytes": 124066
+   "file": "pictures/koala-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/koala-b.webp",
+   "sourceSha256": "7e2617b9b1fc60e755cd96fccc926ddf8f1fa0216fca0f1de9fcde9a41d46fa4",
+   "sha256": "f706c1894748c2c91856f1a50643fc22fd4e773acf7b0b37a89417a2f1c6a44e",
+   "bytes": 113072
   },
   {
-   "file": "pictures/dolphin-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/dolphin-c.png",
-   "sourceSha256": "b37f9ab414e4590fe6574ce9482ab90518ca8e6fc5fb08b146367ae69f72cc0a",
-   "sha256": "4ff585b01f17c5918cb2ecb76332f61c4b1792b4cc2f132c34ff09e8980b059b",
-   "bytes": 110908
+   "file": "pictures/koala-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/koala-c.webp",
+   "sourceSha256": "c3b7ecf51eebb667b129ab768a2412d0c3fd1cc5dde24a6958455185cd8cd18f",
+   "sha256": "be3224ce0f66bf4515aa36c622ace8021f149b6939c7a18147b98bd7f4109494",
+   "bytes": 115750
   },
   {
-   "file": "pictures/swordfish-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/swordfish-a.png",
-   "sourceSha256": "b31d138715d9f5f2aed2862bf347a7b42d24f614d25ae52616a35e967036183b",
-   "sha256": "b1005322c3c6180fa7e4ab5b9ad6b55794187414c9ade3ab7eac840b74585981",
-   "bytes": 107224
+   "file": "pictures/platypus-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/platypus-a.webp",
+   "sourceSha256": "bdc02130782125d9df8a73c577cd1a16b233ef57b5116ae4ab8b67eb0080ce54",
+   "sha256": "6646a49d5a83f2ef4b9bb8fec0c29c4c6cbe6c777cdfdac5a32ef2da4c1e9e13",
+   "bytes": 82516
   },
   {
-   "file": "pictures/swordfish-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/swordfish-b.png",
-   "sourceSha256": "4056ff7a005acf08e9ed589bb4a793057a2a5bfb48fc2dab9ec755cab535013d",
-   "sha256": "9b3db0a4c58e2389bc9204a08b5c659f7458e694489e666cdaa5ba6aa6238539",
-   "bytes": 117192
+   "file": "pictures/platypus-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/platypus-b.webp",
+   "sourceSha256": "ccbfaae18e85a1b8f71ca52863c4660a852cade83a36e259c43d61d743efd268",
+   "sha256": "5b8a53a47abbab0b4882e3c2fb5915034bfaae83ccebf601eebeffc34a2c4b02",
+   "bytes": 114544
   },
   {
-   "file": "pictures/swordfish-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/swordfish-c.png",
-   "sourceSha256": "a14172ee2b0a2441c776a7686562fb6c0e515cc117d9397d350f5caabc8607b5",
-   "sha256": "f34ba47669d2b19158849a05a983f0da0b5c807c6bf0929d7c066c9889a05e13",
-   "bytes": 107692
+   "file": "pictures/platypus-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/platypus-c.webp",
+   "sourceSha256": "23f8e656df863fad4c82fd615f553add4b3270adba3cbe8dd64da4fb95ac665a",
+   "sha256": "961a1a688de6e019c81ffb085e3e50794de14f4b9f494db10cc131c83c695bf9",
+   "bytes": 82862
   },
   {
-   "file": "pictures/sea-slug-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/sea-slug-a.png",
-   "sourceSha256": "a83950f645926b8f21c7e6a4d6bd62341f844436452e03cba5326abf71b8dfd1",
-   "sha256": "864784ded349827e957f3e804ae742759c7f7e8c4d1d630660a73f3390f98840",
-   "bytes": 107152
+   "file": "pictures/red-panda-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/red-panda-a.webp",
+   "sourceSha256": "23b2bf056fa0e245698bd6d7363437023056c0973b3496510985b77e92d5c4b9",
+   "sha256": "7aa4dfc7dcadcfbd6cf06ff6e70641ee556fce298270445e4228adda1e9d1013",
+   "bytes": 98600
   },
   {
-   "file": "pictures/sea-slug-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/sea-slug-b.png",
-   "sourceSha256": "871608ed8da9ec955b1450385e1c738842a9cc1eb84c462f25f295d7c3450782",
-   "sha256": "3e1758ecd088f128b5ebc917dd0f240a7507f8653ffa185f737ffcf7f3c772df",
-   "bytes": 147072
+   "file": "pictures/red-panda-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/red-panda-b.webp",
+   "sourceSha256": "0a03afddf5c5ccf403328799fa183760916eeee19548b135d808b0f51f3f1fe9",
+   "sha256": "ca5d273240f85bd8ae69e9486a60052ddd363b1b753dbdd20050895777bea336",
+   "bytes": 122026
   },
   {
-   "file": "pictures/sea-slug-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/sea-slug-c.png",
-   "sourceSha256": "fd1cd6910869d01a25f8b3ec56451378eafca567025d158d35525715f3415a70",
-   "sha256": "45bd67880e9bc4be3a0de7d2530e27203ad03359cbbb95848a5fdb0faeb2040a",
-   "bytes": 136110
+   "file": "pictures/red-panda-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/red-panda-c.webp",
+   "sourceSha256": "254dd0704a7d4fb5a05efe0e59bb6d2e9e072c0addad7c10da9cfc3d9766803a",
+   "sha256": "7b18a1da9660c51f3a522d26ce0bf44ab6dcce7a8f0d586de8cc67111fb3f44b",
+   "bytes": 104594
   },
   {
-   "file": "pictures/starfish-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/starfish-a.png",
-   "sourceSha256": "f8323e92e08d9133580d60116d45b451a47249ba234c7180fd8469a058cd4bc6",
-   "sha256": "6d5ff835b9cf33e511a967808f604484aa383d7aa6e891f77c5e5fb66794059f",
-   "bytes": 145948
+   "file": "pictures/sloth-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/sloth-a.webp",
+   "sourceSha256": "9e64c5bb19c41daff17d1a3a19fb82a9356b660854513a2b834ce815efd48a8a",
+   "sha256": "edfac09d4643e0c0c82036d3f9f356d4c7cb4263c03765f4c6d5eb82fb2a08c1",
+   "bytes": 99334
   },
   {
-   "file": "pictures/starfish-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/starfish-b.png",
-   "sourceSha256": "a480b2d8841890b0590e2196d8226dc7ab0eea4e8a61f641775cbadc72088b96",
-   "sha256": "437a245311e7516b1e2cc0519634d65425e71d925e31d39ed2e3d8e4a582a36f",
-   "bytes": 145648
+   "file": "pictures/sloth-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/sloth-b.webp",
+   "sourceSha256": "2b7595a8da1c7ce531fb5f4a6d55acc20946473d955802998c98624c15a8d328",
+   "sha256": "b0c2e1c67c7a0c1790528e18f4fe7ffbbae7aff084996c60bb2ae9e099d316f7",
+   "bytes": 129126
   },
   {
-   "file": "pictures/starfish-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/starfish-c.png",
-   "sourceSha256": "1ad8953a6d741cf5bb8ce87dc85325901ddee9b1053a1ed4ebd9d16a79c28e45",
-   "sha256": "023f05d92523f3b64e24d9feb169e207b7874fbbaa8eb0106a9ed86b808ab238",
-   "bytes": 138926
+   "file": "pictures/sloth-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/sloth-c.webp",
+   "sourceSha256": "1b5775fab2e5627fb1bd0bb60a8d666b735afb59fcc9d31ecba7c1372fcc4610",
+   "sha256": "3a542a7383e9bc4c7c2f66507c535d3e8094c5666ee03036182d465b1733cacf",
+   "bytes": 120826
   },
   {
-   "file": "pictures/puffin-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/puffin-a.png",
-   "sourceSha256": "fd4859a3dbbda23cdfb6cab4b0d7525628ad1ae7f6f587fa76a398c366dc5f15",
-   "sha256": "f9de6df96a1d765fe46707baf5f63f9cb98ac4ae49b5ad2fe3bb643c37bc3c36",
-   "bytes": 135732
+   "file": "pictures/tarsier-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/tarsier-a.webp",
+   "sourceSha256": "68b98fec5d641866d9c81043d8bd1b6c1b49f2d75913df597215f57bc904589e",
+   "sha256": "22689aee8edcdd877a71e2df22c0b891e0a8bf519a67f71bbf53bef27d6b5b5b",
+   "bytes": 77170
   },
   {
-   "file": "pictures/puffin-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/puffin-b.png",
-   "sourceSha256": "f468b507e2943ae4ae86bbe37297b366a8900da64eaf6f48dbca9321670eb5b6",
-   "sha256": "4335c366b33be360373d637542e0b10ba46b0a2a936f4eba35f9eeda504aab89",
-   "bytes": 136750
+   "file": "pictures/tarsier-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/tarsier-b.webp",
+   "sourceSha256": "c71dffe34dd97d8ea7e0c74ede1bac1c5322ac405941db9ccc6765a5ac80e93a",
+   "sha256": "b2f05f68d9ecaec3e13ef69e817eaf8d80ef81a75bab88d3b3d9e38c4ac08471",
+   "bytes": 115296
   },
   {
-   "file": "pictures/puffin-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/puffin-c.png",
-   "sourceSha256": "a98b7686131521bd4ad9e112f8c4f4c9dacb97dc18de957b90cba68283de3b96",
-   "sha256": "6ffa8dc30b1e81cc555bbcfb2a46abc036142e367981e7c707005662f80287c3",
-   "bytes": 129324
+   "file": "pictures/tarsier-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/tarsier-c.webp",
+   "sourceSha256": "de7c81c25c94d0609ba43314adda3e0ef91b32d69cc146f76c3ca0f8a21ad849",
+   "sha256": "38741abb3fdb20892916415e9037f4316625544281680d7160ea126310af9f1d",
+   "bytes": 97998
   },
   {
-   "file": "pictures/cockatoo-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/cockatoo-a.png",
-   "sourceSha256": "9fd51d7d3ba64e6b6ff8a3b47978aad6f34adcb9140c99584462a1712a9f1a80",
-   "sha256": "0e8b53a9c80e3764b1e237d668af83e23f47fdc28567c63b6ec34e0cb95d0c11",
-   "bytes": 106402
+   "file": "pictures/toucan-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/toucan-a.webp",
+   "sourceSha256": "c5e6a339e3d8ab62171bc54383e2f5e914d26a92a359661f56291d71b000d441",
+   "sha256": "82b0f8d5beb1b1c244aaf0640efb2cc3f0ae775c75ad0b0758fc32b453b6dc8a",
+   "bytes": 93490
   },
   {
-   "file": "pictures/cockatoo-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/cockatoo-b.png",
-   "sourceSha256": "c02ae9319cc658d1fe1911749a7bffa33573977a9f725c8b5d8f2d4cd0ff8947",
-   "sha256": "cb68d659b533752f22284b7ca532c52f99fd352a2c6e1f4813a530fb12e63028",
-   "bytes": 148596
+   "file": "pictures/toucan-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/toucan-b.webp",
+   "sourceSha256": "818670a60f06e5ce45759ea4fe4507e780f04e5741c9e9e9f1c4abd0073fde95",
+   "sha256": "c15df9f4cc3c949432edcf94ee2baebca3bc2dfb1a32856bbb444946bac42e04",
+   "bytes": 102942
   },
   {
-   "file": "pictures/cockatoo-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/cockatoo-c.png",
-   "sourceSha256": "07143dce8ae3c6a660aabf88f363b54292aef1d5d667ad7795129356ddce9e7b",
-   "sha256": "830686785fbe98fd439696fa0f37fe10c07e20dd28ea951b9c582b591ca373a1",
-   "bytes": 99580
+   "file": "pictures/toucan-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/toucan-c.webp",
+   "sourceSha256": "8285179b6536447203f144600e4dcd6517233a91b7f43001473979afe87b3a74",
+   "sha256": "e5ee0f2f0c9a8fd7b30d7f895d5e5fe1200f6a3d98df753974fe1fc74eba2f15",
+   "bytes": 76044
   },
   {
-   "file": "pictures/jerboa-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/jerboa-a.png",
-   "sourceSha256": "97f6a589112f361675ea1d2ff3e673f237966eca9251afe31aa78f73c504be50",
-   "sha256": "7369bd9c089fb78d56e9f0944562106a5298e2c97456aa6e572ebcd8422285da",
-   "bytes": 106440
+   "file": "pictures/flamingo-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/flamingo-a.webp",
+   "sourceSha256": "855119a74ef0fa6116b1f55441fcbf5060cb2b97bae0c793795d08fa39d5f50f",
+   "sha256": "ce4a26499041da004e1959577ad948fead49674c1b4febe121116109cbab68ca",
+   "bytes": 52866
   },
   {
-   "file": "pictures/jerboa-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/jerboa-b.png",
-   "sourceSha256": "27224f019835dcfc6348f392773418529d7f6c08414634ab77776b39b5b45e76",
-   "sha256": "0d3d5db60ca04f5847c378b754cc7fca0dc6b5900b41ec1377003adb1e38af59",
-   "bytes": 126766
+   "file": "pictures/flamingo-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/flamingo-b.webp",
+   "sourceSha256": "4e77d9ee5397b80b9615bbff48e29009558057125b3d1e0a6df01730789a4650",
+   "sha256": "f404e431078b41783bf934aceeb3d5ad28d7d2e6bf96c2bb18ac014e50a1ffc7",
+   "bytes": 81284
   },
   {
-   "file": "pictures/jerboa-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/jerboa-c.png",
-   "sourceSha256": "5b8776b44d6fd07e658fe37a7018a65be414c107232374ad0f921cc7506fe99c",
-   "sha256": "ac828fb2622a62d01083445d3bd1c05469888d740b67e8e7804a2fa02299a696",
-   "bytes": 128866
+   "file": "pictures/flamingo-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/flamingo-c.webp",
+   "sourceSha256": "4c27f1cc5fa08d467e8b215f3d1f8c75ea7feef3ffb3a66dae014bcab72b9d23",
+   "sha256": "37d4680b9ef7f6d6a33586d1d8b1e7116172194334521acf7bb8546ad7d87276",
+   "bytes": 59900
   },
   {
-   "file": "pictures/skunk-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/skunk-a.png",
-   "sourceSha256": "f03eb4281198475b4b8b788a119a3328fd2af62778c80c8f75fd46814b627bfb",
-   "sha256": "cbcb500d32f29283acab3c89c78a72acf74bf4c1511af079c37697e99f0c3a6e",
-   "bytes": 140384
+   "file": "pictures/hummingbird-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hummingbird-a.webp",
+   "sourceSha256": "df025e7f31bda63f7b361fb2249af3c85f3cdb79b79aad0a30a1ec1eb5483f18",
+   "sha256": "7f03e7c41636966c1e520c95ee347869c7e4e7f194a67ed772c7d43d5fa4f2ae",
+   "bytes": 77680
   },
   {
-   "file": "pictures/skunk-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/skunk-b.png",
-   "sourceSha256": "32319f76a773850853b1d67dcf71bdfb163b373c27fb27efc038c579dcacf12a",
-   "sha256": "6a748d8323e813e563156b0eaaa5ab5e52f3340c2cddbd5086fd55f4bc7b106a",
-   "bytes": 136826
+   "file": "pictures/hummingbird-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hummingbird-b.webp",
+   "sourceSha256": "624d9537d7df2eb808eddf1be35f9df1bdec9648a2fb4ca175e48cd96db42dae",
+   "sha256": "387dcd231be91f517f30d2c8f5bccdc46b061de2fb42f05eddc54711b715c162",
+   "bytes": 94492
   },
   {
-   "file": "pictures/skunk-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/skunk-c.png",
-   "sourceSha256": "252323a31cb24269ddfa77ac94ae613724ff5f60162afe7e3151d2478e136792",
-   "sha256": "155914355112b338d8f5cfc77b4b74b45cfb27d4888101dc18585d3437e4cf6c",
-   "bytes": 156502
+   "file": "pictures/hummingbird-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/hummingbird-c.webp",
+   "sourceSha256": "0715073fe590d6143f0666c30761f108a2e46a3ac5afa04c8499912e70c486c2",
+   "sha256": "e19b150fa74799e8e28ba55b4171f57eaaf78acf70bd74a737d37f6993a4ff91",
+   "bytes": 72058
   },
   {
-   "file": "pictures/hyena-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/hyena-a.png",
-   "sourceSha256": "e026635bfaedd04de03f7c43aca932a8d7cd68b647eb4b6d856c5ad57fc9b95c",
-   "sha256": "45ea5a7fa403a771a86b70cf429d5d1f57322994c176faff5bcd4316dd97c72c",
-   "bytes": 140646
+   "file": "pictures/penguin-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/penguin-a.webp",
+   "sourceSha256": "2830075555afbbe64b38162ef81411b75b918050726fad6fa7145ca2552fc1b5",
+   "sha256": "767a37cb9ed39e3407d1894cec48a6d6d5e8f2baeb66b91e52a151987b1343e0",
+   "bytes": 88248
   },
   {
-   "file": "pictures/hyena-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/hyena-b.png",
-   "sourceSha256": "9dff5aa14b28d97804c7165484d97df4f546afafb6b22d77f9a203845b1af56c",
-   "sha256": "3e2d3e274fd5118c1ceadd93266b67d6961d208e70a93632f086b83b9299083f",
-   "bytes": 162776
+   "file": "pictures/penguin-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/penguin-b.webp",
+   "sourceSha256": "f2730dc41a7934cdaeea4126f80f27417a9648588196ec5e106fa11a21602258",
+   "sha256": "c28230c260e7b268710bf36e6b080520931b436664ec98b38752a4df4c572833",
+   "bytes": 120498
   },
   {
-   "file": "pictures/hyena-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/hyena-c.png",
-   "sourceSha256": "4ed3b66443da774e43bfe3dca0dd9fb6646ad82027c3780a2f3512f009199518",
-   "sha256": "71da2c35569e7d50c57e49223c9904e3c43991074bc3566a1dbbe2c7aa332e01",
-   "bytes": 117544
+   "file": "pictures/penguin-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/penguin-c.webp",
+   "sourceSha256": "f31cf82ffe64af0d698c84c0b9e7905fb936ea42f8ac40d6d8d17a10ac43d368",
+   "sha256": "15980cfe4fd196f8846a2e57388bfc9087dd7ba612e941be9a1b2c3a9c499efb",
+   "bytes": 88506
   },
   {
-   "file": "pictures/stegosaurus-a.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/stegosaurus-a.png",
-   "sourceSha256": "16e2b06b590abfae10968293b0533b90010c40d4147708ea25670d1e5ef5b815",
-   "sha256": "66501ee1637c9532188a6fc0cefca05fd55e30feba142953b36f0a51612f4b02",
-   "bytes": 123022
+   "file": "pictures/walrus-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/walrus-a.webp",
+   "sourceSha256": "9f6720cda0b03df5d8e66dbb95b5512b0dd1ec21a2de4c55c8bf68c0a5f2b4ed",
+   "sha256": "79d057a05f6c8d31d1a8739bde292523b44ddaad9db5f971986d1a454472df3a",
+   "bytes": 97626
   },
   {
-   "file": "pictures/stegosaurus-b.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/stegosaurus-b.png",
-   "sourceSha256": "23f3e21d05edde9ccf5d824c74815c86d511ff56766237b5ab1ba7fb28af9a67",
-   "sha256": "04587f7fef341238e83f0ca01b9e40c9ae029011256984a1ede280845f656be8",
-   "bytes": 126624
+   "file": "pictures/walrus-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/walrus-b.webp",
+   "sourceSha256": "3a00b2c14b25ec00fc99d98ddc9921d2ac96ad776ab26ff96d858739bee5813d",
+   "sha256": "a2c7eb89cb4b26424182b4dabdd41b0c5205cf737824f80ce33b9a24f5e54654",
+   "bytes": 137010
   },
   {
-   "file": "pictures/stegosaurus-c.webp",
-   "source": "concepts/next-ten-creatures-20261120:assets/creature-expansion-batch2-20261120/stegosaurus-c.png",
-   "sourceSha256": "47f0bc70d9ce315a7a03ed97ebcfbc62761256c1bee88646b192285b532b0bc3",
-   "sha256": "61ba26544b953226a9323cbbfdead788f5e4c86dac9808e30b180ce424ac679a",
-   "bytes": 141674
+   "file": "pictures/walrus-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/walrus-c.webp",
+   "sourceSha256": "45efb9c4d55786bd78db03b6b5860305573e6e3bd04c330482456365aed1ec3b",
+   "sha256": "8638f21445f311e058559bc6f889796e9e2b85b7fc5602a39a04feb66e66ad3e",
+   "bytes": 117108
+  },
+  {
+   "file": "pictures/mammoth-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/mammoth-a.webp",
+   "sourceSha256": "b2eae9a207dfba717cdc81dfcfffd98c5f883ebc6a27fd9a6b5dc1e0382a3b70",
+   "sha256": "388f27a19a901718d1300ad1d636382427c2e91b19526455bb81e1ae7639f92e",
+   "bytes": 117768
+  },
+  {
+   "file": "pictures/mammoth-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/mammoth-b.webp",
+   "sourceSha256": "438c63f1b0a86a6946a6754a0454bd0595c611d61faf9e565cb39da3de780c2f",
+   "sha256": "9ae6bbaf86154f1abf0b9819443b85acb25013305b84918ea6afc72093bebd27",
+   "bytes": 151022
+  },
+  {
+   "file": "pictures/mammoth-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/mammoth-c.webp",
+   "sourceSha256": "727c3960f1623ea47ae6afbb5fb0f66a8695bdebf73efcab26a9e7e4e4be0d7e",
+   "sha256": "49a98c0120a33a0739742811662cfe9eb9644d2802d92baaac7264670385b67f",
+   "bytes": 113298
+  },
+  {
+   "file": "pictures/narwhal-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/narwhal-a.webp",
+   "sourceSha256": "78144283fd7a7ef127b1ce19f4343835bb345c7a332d709cc953573a2bf6d13e",
+   "sha256": "c4b52b4455c6a4f397a9457aa467a96bc6c9668c1a1cdee1dd0842163a06eb98",
+   "bytes": 88056
+  },
+  {
+   "file": "pictures/narwhal-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/narwhal-b.webp",
+   "sourceSha256": "7f91551d6fc8f16a9f8bce714e3991627dceb4047cf72c36dded8ebe467514e2",
+   "sha256": "e929f8752b8c43c4718ef6c78fa0bd8254ef270e83985442a950c2b94ccfc5e9",
+   "bytes": 87280
+  },
+  {
+   "file": "pictures/narwhal-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/narwhal-c.webp",
+   "sourceSha256": "0fb2d9c9b5f24ce95e0b2fd7fb2cbe4e1f0e588772ea35be10e323dfafc729df",
+   "sha256": "97c24817f37d190af26528d299907072ae910b1f5a17436744f926f4a5db449d",
+   "bytes": 88340
+  },
+  {
+   "file": "pictures/orca-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orca-a.webp",
+   "sourceSha256": "f497b8cd70b9438ad43301941cb7daa6cac51d55d28723354459328d57a5bd7e",
+   "sha256": "4f63fcbef1a9b259cb40abacd2ce069b41d2601c5fcfc981aefd543b075d4cce",
+   "bytes": 81016
+  },
+  {
+   "file": "pictures/orca-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orca-b.webp",
+   "sourceSha256": "910a03d4864612253cd7d54ee9ffa827bfae1a81083f0d9273080b71e3461f8f",
+   "sha256": "a1a08750e6d3f25c7b62714b303cd9fde9991db781149f04fd19ffd587d42470",
+   "bytes": 126688
+  },
+  {
+   "file": "pictures/orca-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/orca-c.webp",
+   "sourceSha256": "ac13108ac7001da2cab487d80d1ce81700510bcf2dab2a0932ef062319ee1bd3",
+   "sha256": "a71da164a8f12d1a2b8687b50bfadd341778914c513ab086b67ed3c0b0d9e1d3",
+   "bytes": 87258
+  },
+  {
+   "file": "pictures/manta-ray-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/manta-ray-a.webp",
+   "sourceSha256": "2a7c420bf017ab1483c16fc439ed611a3603d2501f3b0f9bbe33386444268a09",
+   "sha256": "e715f8718384ba6872c4a0f551c17efe0c05aaecd193fca8b77cbb65e22ee125",
+   "bytes": 88888
+  },
+  {
+   "file": "pictures/manta-ray-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/manta-ray-b.webp",
+   "sourceSha256": "d8d86ca0a454133ad948b4146a61a968c142e67c137fc98fce038fdeb55bbf1f",
+   "sha256": "1e471efc37480262e29422ffd237bc9b2bf96e97aa6d62c9647137b561477815",
+   "bytes": 109098
+  },
+  {
+   "file": "pictures/manta-ray-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/manta-ray-c.webp",
+   "sourceSha256": "0d220f52224dd52ac8f5f7a111c89ff95d6a660fe91e7ad24e6865e7a4f8b8f2",
+   "sha256": "566319f433187c49d0fec979cf7a8dde0de1ec5a5d5a40efbfc45d6dd1756562",
+   "bytes": 69668
+  },
+  {
+   "file": "pictures/seahorse-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/seahorse-a.webp",
+   "sourceSha256": "064bd20fb704c98342312474eed93b952bfe4805cd8244990aeee27c9df61f24",
+   "sha256": "c5e1b2b8bebb42c962567f82533a5c61e02292395af0a72983e688beac9bb73a",
+   "bytes": 71206
+  },
+  {
+   "file": "pictures/seahorse-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/seahorse-b.webp",
+   "sourceSha256": "31aed3e4ae3122a6237f7a11fe31ee6ead073c31ab63a9f51363e22ce7674062",
+   "sha256": "27fa9bbf10ba069919d16e5074872d140d23c3d68bbee4b7b68a9ff1083166cc",
+   "bytes": 102198
+  },
+  {
+   "file": "pictures/seahorse-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/seahorse-c.webp",
+   "sourceSha256": "c9916973ebe7ebb7f410d0a1ee738ee77d3235a3caba60f06a12cde3dd16dd1c",
+   "sha256": "b72ffd66f856acca050558e7e936609f01540cf471755078bd206fdfc21db006",
+   "bytes": 71098
+  },
+  {
+   "file": "pictures/jellyfish-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/jellyfish-a.webp",
+   "sourceSha256": "cb579e50ba8fce7906dd03a93ddf80313d429cda36fea3182299f185469073d8",
+   "sha256": "8a71d1abd5453ced94abfd7ac2d13710b61d9a82f8bcd185d3b9de0cf2750d62",
+   "bytes": 89676
+  },
+  {
+   "file": "pictures/jellyfish-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/jellyfish-b.webp",
+   "sourceSha256": "af58693e72a3da894dabb93bb6d467ddc666d071b14d9ff7a7f2766382c56698",
+   "sha256": "8efd98cda4550f51412523648b3b9f0d911c13a60bcfb945c5d59c30d1bfb16a",
+   "bytes": 129186
+  },
+  {
+   "file": "pictures/jellyfish-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/jellyfish-c.webp",
+   "sourceSha256": "27ad3a8d048d1eb1dab1d091ceb51a2c8b7615aa8da74643540ff8e37585671f",
+   "sha256": "2f4dcb78f83e6950984d748a6c80234e551e62eab83a36c2a8d036b6ccbc39b3",
+   "bytes": 98954
+  },
+  {
+   "file": "pictures/anglerfish-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/anglerfish-a.webp",
+   "sourceSha256": "c431142369729d0f6a140e39a840e87778742f1fb1ded30ad8f0df5ddeb082bc",
+   "sha256": "19110418abb97b068f81da510b48c719a5023b9a2e4e565d52745ad58576bfeb",
+   "bytes": 120002
+  },
+  {
+   "file": "pictures/anglerfish-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/anglerfish-b.webp",
+   "sourceSha256": "952cdd82d11ef653359434612156a89658423f51648a662c0104dc371fe2df3d",
+   "sha256": "c78a19482ca519f19e545545f3fe0c3e70ed5ab2d61470ae74d8bac2b9245664",
+   "bytes": 137172
+  },
+  {
+   "file": "pictures/anglerfish-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/anglerfish-c.webp",
+   "sourceSha256": "4059d32b538677ae6c00168ffe675651eb8d64e68e25d219706e7b25c8ebbee4",
+   "sha256": "7bb9aecda4b52df634b0ec9e64b63e082173da8bff8736bb89c575185e694eb1",
+   "bytes": 121470
+  },
+  {
+   "file": "pictures/pterodactyl-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/pterodactyl-a.webp",
+   "sourceSha256": "18708765ed02f324d40b84caf38af8a7c95c48d87444dc66226f3eba835ca952",
+   "sha256": "fe5c8c18ba299f30b3c20c38bbc9e9012ad059d5154c78dae4c6d8a95f657e29",
+   "bytes": 95214
+  },
+  {
+   "file": "pictures/pterodactyl-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/pterodactyl-b.webp",
+   "sourceSha256": "cc854ff5ff49010ab6d906bbaaa271d0f210c63fffd31dfb0ddfe0cda8983b2f",
+   "sha256": "0a7eb0b78295eda261c6161908708d6606c2597996b488488e693507e359b7ce",
+   "bytes": 127536
+  },
+  {
+   "file": "pictures/pterodactyl-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/pterodactyl-c.webp",
+   "sourceSha256": "bddb2077f350cf76f40c114bd052caeeeeb1193106b3f0b3782171870bc943c2",
+   "sha256": "e89d2d5320d78e5e4e3025f6d0538ffc26308dd80c8955f58924633c23da7d6b",
+   "bytes": 105012
+  },
+  {
+   "file": "pictures/ankylosaurus-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/ankylosaurus-a.webp",
+   "sourceSha256": "8e2f7e09b448f41e982a451af151dfd77c9ebcad93b26bf31bf813a93daac327",
+   "sha256": "70ca4a8540cd136cf2c6e0f8ecf9c076fa785cde2bae5b473fc50d994595b924",
+   "bytes": 114414
+  },
+  {
+   "file": "pictures/ankylosaurus-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/ankylosaurus-b.webp",
+   "sourceSha256": "203287bcf007edc30bc4a1534691ccbee3bfd7b260f0648854212e13a7902432",
+   "sha256": "cb88950ec32467212dc3fdd5b70976fd5045047654bad6ecf5ea0cc34414751c",
+   "bytes": 121230
+  },
+  {
+   "file": "pictures/ankylosaurus-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/ankylosaurus-c.webp",
+   "sourceSha256": "e5fee081cec6c1dcdd7462a7a2adeef5aebc12ed773d53c65502baaad61e3314",
+   "sha256": "3c0f9cfc6bd02ff917897813273621c92160066b6ac652526cc387b3df46226b",
+   "bytes": 107572
+  },
+  {
+   "file": "pictures/t-rex-a.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/t-rex-a.webp",
+   "sourceSha256": "eedb093ccc14e4fb51995d925a878c7fbcc52d0a40b2e62558dfd2bd9bc7346b",
+   "sha256": "d914d12c6ce1a0bebc8c914bfd8d229040840d794596f958b4f33e1d8018677a",
+   "bytes": 114218
+  },
+  {
+   "file": "pictures/t-rex-b.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/t-rex-b.webp",
+   "sourceSha256": "c0e813f3e08beb71099040941c9947ab67465dc25ab4c1eee46e893946717868",
+   "sha256": "ae0bcf8b926d0cf087051a391df23c7cbf61c629f6c46a503d57004dcc528f30",
+   "bytes": 117052
+  },
+  {
+   "file": "pictures/t-rex-c.webp",
+   "source": "art/creatures-batch4:assets/creature-expansion-batch4-20261207/t-rex-c.webp",
+   "sourceSha256": "c58edfa80190f2bd8408dd57ddcea9f2842a8cc3d308fb2a7be041c3ba3be646",
+   "sha256": "20a229aff2126fda673b88d29522d969002a8d5f7126fcba98e8ee743714a945",
+   "bytes": 101766
   }
  ]
 }
