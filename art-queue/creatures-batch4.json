@@ -779,9 +779,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2ed66636cc214cd9f4b0caff6ae4038b06c49fc5fca19acb6f97029cebf157a9",
+      "generatedAt": "2026-12-09T23:52:09+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "meerkat-c",
