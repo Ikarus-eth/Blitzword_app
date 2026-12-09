@@ -1019,9 +1019,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "bdc02130782125d9df8a73c577cd1a16b233ef57b5116ae4ab8b67eb0080ce54",
+      "generatedAt": "2026-12-10T00:01:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "platypus-b",
