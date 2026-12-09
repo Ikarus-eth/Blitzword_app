@@ -1829,9 +1829,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "b2eae9a207dfba717cdc81dfcfffd98c5f883ebc6a27fd9a6b5dc1e0382a3b70",
+      "generatedAt": "2026-12-10T00:32:53+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mammoth-b",
