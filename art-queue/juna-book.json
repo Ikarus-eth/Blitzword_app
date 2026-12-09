@@ -119,9 +119,16 @@
         "shadowy shape with black-and-white wings in the dark"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "6e3420fe8d5ea6e3100a8cf05e9b2ea2a6dd833dc3cbc46564e6ed1822350065",
+      "generatedAt": "2026-12-10T04:28:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch08",
