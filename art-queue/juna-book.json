@@ -167,9 +167,16 @@
         "Rohn and Jet giggling at the door"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "ce893bbc337baabebda25c016b32d1462f0811a7b1aaf4816f1754401d31a3ce",
+      "generatedAt": "2026-12-10T04:32:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch10",
