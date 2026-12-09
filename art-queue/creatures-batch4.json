@@ -509,9 +509,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "79b4a8b71e60da12b4dce0a773be7ecc2a51c251601bef827cbd392eebbeb66e",
+      "generatedAt": "2026-12-09T23:39:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "giraffe-c",
