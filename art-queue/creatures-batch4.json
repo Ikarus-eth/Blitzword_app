@@ -1289,9 +1289,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "68b98fec5d641866d9c81043d8bd1b6c1b49f2d75913df597215f57bc904589e",
+      "generatedAt": "2026-12-10T00:13:05+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tarsier-b",
