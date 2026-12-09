@@ -287,9 +287,16 @@
         "Plum, Twinkle and Inky"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "1097f4075f666d8b240a692eeb8d91b5879539a658503b73787d7bac6f09506f",
+      "generatedAt": "2026-12-10T04:43:05+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch15",
