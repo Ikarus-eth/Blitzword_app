@@ -2549,9 +2549,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "8e2f7e09b448f41e982a451af151dfd77c9ebcad93b26bf31bf813a93daac327",
+      "generatedAt": "2026-12-10T03:51:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ankylosaurus-b",
