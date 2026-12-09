@@ -629,9 +629,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "811827819593892d871be3ef8ff8fb5dd27de70d95fcdcdac9af8d062db733ac",
+      "generatedAt": "2026-12-09T23:44:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "komodo-a",
