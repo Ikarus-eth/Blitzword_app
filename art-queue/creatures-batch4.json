@@ -1739,9 +1739,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "9f6720cda0b03df5d8e66dbb95b5512b0dd1ec21a2de4c55c8bf68c0a5f2b4ed",
+      "generatedAt": "2026-12-10T00:29:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "walrus-b",
