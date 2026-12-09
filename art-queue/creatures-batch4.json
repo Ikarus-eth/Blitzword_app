@@ -2159,9 +2159,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "0d220f52224dd52ac8f5f7a111c89ff95d6a660fe91e7ad24e6865e7a4f8b8f2",
+      "generatedAt": "2026-12-10T03:20:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "seahorse-a",
