@@ -1,0 +1,24 @@
+name: Verify live creature vote batch 4
+on:
+  push:
+    branches: [claude/creature-vote-batch4-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 56ec4e980720e6ca436debfc9557aa7cc3c165b1
+      - name: Compare live vote page files with merge 56ec4e9
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app/assets/new-creatures-vote
+          D=assets/new-creatures-vote
+          bad=0; n=0
+          for f in index.html review.js review.css selection.js catalog.json artwork-manifest.json $(cd $D && ls pictures/*); do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$D/$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
