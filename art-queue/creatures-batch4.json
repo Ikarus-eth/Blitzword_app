@@ -1589,9 +1589,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "624d9537d7df2eb808eddf1be35f9df1bdec9648a2fb4ca175e48cd96db42dae",
+      "generatedAt": "2026-12-10T00:24:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "hummingbird-c",
