@@ -1979,9 +1979,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "0fb2d9c9b5f24ce95e0b2fd7fb2cbe4e1f0e588772ea35be10e323dfafc729df",
+      "generatedAt": "2026-12-10T03:13:06+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "orca-a",
