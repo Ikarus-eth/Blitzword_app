@@ -356,9 +356,16 @@
       "mustNotShow": [
         "the grey Tufty with the red coat"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "96340e9768fc40d09da2cc2be5fccf8ed8cf128b49014de9b8b799b6fb98a5ec",
+      "generatedAt": "2026-12-10T04:48:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch18",
