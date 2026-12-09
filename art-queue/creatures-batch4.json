@@ -809,9 +809,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "267099ad15505492a625559a8a2118bdfc77382975651ab29c71e31673afb4f5",
+      "generatedAt": "2026-12-09T23:53:14+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "kangaroo-a",
