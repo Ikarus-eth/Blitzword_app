@@ -2639,9 +2639,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "eedb093ccc14e4fb51995d925a878c7fbcc52d0a40b2e62558dfd2bd9bc7346b",
+      "generatedAt": "2026-12-10T03:59:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "t-rex-b",
