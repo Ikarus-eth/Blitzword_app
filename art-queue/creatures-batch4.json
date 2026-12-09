@@ -1889,9 +1889,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "727c3960f1623ea47ae6afbb5fb0f66a8695bdebf73efcab26a9e7e4e4be0d7e",
+      "generatedAt": "2026-12-10T03:09:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "narwhal-a",
