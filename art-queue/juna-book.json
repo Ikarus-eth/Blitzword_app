@@ -189,9 +189,16 @@
         "Twinkle and Inky"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "0c8dbb1d417ee97da51b43dfe6afb3146f59a8e44f2e10944314320dd3d5b302",
+      "generatedAt": "2026-12-10T04:34:05+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch11",
