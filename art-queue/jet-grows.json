@@ -117,9 +117,16 @@
         "readable words",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7b8b7daddd8b2a7ed5beee629a63291218177de5e9c5059f5d9dbeda1593fcc5",
+      "generatedAt": "2026-12-09T23:21:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-saddle-b",
