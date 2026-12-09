@@ -143,9 +143,16 @@
       "mustNotShow": [
         "school capes"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "ddad7f935413318ea6899974e38cbe67efc5ed757a1ea4ec21bdd5923eae6198",
+      "generatedAt": "2026-12-10T04:31:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch09",
