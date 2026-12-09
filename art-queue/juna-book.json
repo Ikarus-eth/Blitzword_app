@@ -95,9 +95,16 @@
         "Vix and two Bobbys looking angry"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1534
+      ],
+      "sha256": "f738b0cc68d22a0b08ea92b80765cb61bd4716398b9d2217533cafd61bd793d1",
+      "generatedAt": "2026-12-10T04:26:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch07",
