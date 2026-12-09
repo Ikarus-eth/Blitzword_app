@@ -2429,9 +2429,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "4059d32b538677ae6c00168ffe675651eb8d64e68e25d219706e7b25c8ebbee4",
+      "generatedAt": "2026-12-10T03:46:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "pterodactyl-a",
