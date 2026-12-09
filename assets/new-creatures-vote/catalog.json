@@ -1,6 +1,6 @@
 {
  "version": 1,
- "reviewId": "new-creatures-20261121",
+ "reviewId": "new-creatures-20261207",
  "names": [
   "Artus",
   "Juna"
@@ -13,15 +13,15 @@
  "entities": [
   {
    "id": "01",
-   "key": "zebra",
-   "name": "Zebra",
+   "key": "lion",
+   "name": "Lion",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/zebra-a.webp?v=20261121",
+     "src": "pictures/lion-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -35,7 +35,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/zebra-b.webp?v=20261121",
+     "src": "pictures/lion-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -49,7 +49,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/zebra-c.webp?v=20261121",
+     "src": "pictures/lion-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -63,15 +63,15 @@
   },
   {
    "id": "02",
-   "key": "saiga",
-   "name": "Saiga",
+   "key": "gorilla",
+   "name": "Gorilla",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/saiga-a.webp?v=20261121",
+     "src": "pictures/gorilla-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -85,7 +85,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/saiga-b.webp?v=20261121",
+     "src": "pictures/gorilla-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -99,7 +99,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/saiga-c.webp?v=20261121",
+     "src": "pictures/gorilla-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -113,15 +113,15 @@
   },
   {
    "id": "03",
-   "key": "echidna",
-   "name": "Echidna",
+   "key": "orangutan",
+   "name": "Orangutan",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/echidna-a.webp?v=20261121",
+     "src": "pictures/orangutan-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -135,7 +135,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/echidna-b.webp?v=20261121",
+     "src": "pictures/orangutan-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -149,7 +149,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/echidna-c.webp?v=20261121",
+     "src": "pictures/orangutan-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -163,15 +163,15 @@
   },
   {
    "id": "04",
-   "key": "swan",
-   "name": "Swan",
+   "key": "rhino",
+   "name": "Rhino",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/swan-a.webp?v=20261121",
+     "src": "pictures/rhino-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -185,7 +185,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/swan-b.webp?v=20261121",
+     "src": "pictures/rhino-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -199,7 +199,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/swan-c.webp?v=20261121",
+     "src": "pictures/rhino-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -213,15 +213,15 @@
   },
   {
    "id": "05",
-   "key": "kiwi",
-   "name": "Kiwi",
+   "key": "hippo",
+   "name": "Hippo",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/kiwi-a.webp?v=20261121",
+     "src": "pictures/hippo-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -235,7 +235,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/kiwi-b.webp?v=20261121",
+     "src": "pictures/hippo-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -249,7 +249,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/kiwi-c.webp?v=20261121",
+     "src": "pictures/hippo-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -263,15 +263,15 @@
   },
   {
    "id": "06",
-   "key": "woodpecker",
-   "name": "Woodpecker",
+   "key": "giraffe",
+   "name": "Giraffe",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/woodpecker-a.webp?v=20261121",
+     "src": "pictures/giraffe-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -285,7 +285,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/woodpecker-b.webp?v=20261121",
+     "src": "pictures/giraffe-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -299,7 +299,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/woodpecker-c.webp?v=20261121",
+     "src": "pictures/giraffe-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -313,15 +313,15 @@
   },
   {
    "id": "07",
-   "key": "mantis",
-   "name": "Mantis",
+   "key": "crocodile",
+   "name": "Crocodile",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/mantis-a.webp?v=20261121",
+     "src": "pictures/crocodile-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -335,7 +335,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/mantis-b.webp?v=20261121",
+     "src": "pictures/crocodile-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -349,7 +349,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/mantis-c.webp?v=20261121",
+     "src": "pictures/crocodile-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -363,15 +363,15 @@
   },
   {
    "id": "08",
-   "key": "cicada",
-   "name": "Cicada",
+   "key": "komodo",
+   "name": "Komodo Dragon",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/cicada-a.webp?v=20261121",
+     "src": "pictures/komodo-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -385,7 +385,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/cicada-b.webp?v=20261121",
+     "src": "pictures/komodo-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -399,7 +399,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/cicada-c.webp?v=20261121",
+     "src": "pictures/komodo-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -413,15 +413,15 @@
   },
   {
    "id": "09",
-   "key": "dugong",
-   "name": "Dugong",
+   "key": "meerkat",
+   "name": "Meerkat",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/dugong-a.webp?v=20261121",
+     "src": "pictures/meerkat-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -435,7 +435,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/dugong-b.webp?v=20261121",
+     "src": "pictures/meerkat-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -449,7 +449,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/dugong-c.webp?v=20261121",
+     "src": "pictures/meerkat-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -463,15 +463,15 @@
   },
   {
    "id": "10",
-   "key": "hammerhead-shark",
-   "name": "Hammerhead Shark",
+   "key": "kangaroo",
+   "name": "Kangaroo",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/hammerhead-shark-a.webp?v=20261121",
+     "src": "pictures/kangaroo-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -485,7 +485,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/hammerhead-shark-b.webp?v=20261121",
+     "src": "pictures/kangaroo-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -499,7 +499,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/hammerhead-shark-c.webp?v=20261121",
+     "src": "pictures/kangaroo-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -513,15 +513,15 @@
   },
   {
    "id": "11",
-   "key": "dolphin",
-   "name": "Dolphin",
+   "key": "koala",
+   "name": "Koala",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/dolphin-a.webp?v=20261121",
+     "src": "pictures/koala-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -535,7 +535,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/dolphin-b.webp?v=20261121",
+     "src": "pictures/koala-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -549,7 +549,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/dolphin-c.webp?v=20261121",
+     "src": "pictures/koala-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -563,15 +563,15 @@
   },
   {
    "id": "12",
-   "key": "swordfish",
-   "name": "Swordfish",
+   "key": "platypus",
+   "name": "Platypus",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/swordfish-a.webp?v=20261121",
+     "src": "pictures/platypus-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -585,7 +585,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/swordfish-b.webp?v=20261121",
+     "src": "pictures/platypus-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -599,7 +599,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/swordfish-c.webp?v=20261121",
+     "src": "pictures/platypus-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -613,15 +613,15 @@
   },
   {
    "id": "13",
-   "key": "sea-slug",
-   "name": "Sea Slug",
+   "key": "red-panda",
+   "name": "Red Panda",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/sea-slug-a.webp?v=20261121",
+     "src": "pictures/red-panda-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -635,7 +635,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/sea-slug-b.webp?v=20261121",
+     "src": "pictures/red-panda-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -649,7 +649,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/sea-slug-c.webp?v=20261121",
+     "src": "pictures/red-panda-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -663,15 +663,15 @@
   },
   {
    "id": "14",
-   "key": "starfish",
-   "name": "Starfish",
+   "key": "sloth",
+   "name": "Sloth",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/starfish-a.webp?v=20261121",
+     "src": "pictures/sloth-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -685,7 +685,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/starfish-b.webp?v=20261121",
+     "src": "pictures/sloth-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -699,7 +699,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/starfish-c.webp?v=20261121",
+     "src": "pictures/sloth-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -713,15 +713,15 @@
   },
   {
    "id": "15",
-   "key": "puffin",
-   "name": "Puffin",
+   "key": "tarsier",
+   "name": "Tarsier",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/puffin-a.webp?v=20261121",
+     "src": "pictures/tarsier-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -735,7 +735,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/puffin-b.webp?v=20261121",
+     "src": "pictures/tarsier-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -749,7 +749,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/puffin-c.webp?v=20261121",
+     "src": "pictures/tarsier-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -763,15 +763,15 @@
   },
   {
    "id": "16",
-   "key": "cockatoo",
-   "name": "Cockatoo",
+   "key": "toucan",
+   "name": "Toucan",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/cockatoo-a.webp?v=20261121",
+     "src": "pictures/toucan-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -785,7 +785,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/cockatoo-b.webp?v=20261121",
+     "src": "pictures/toucan-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -799,7 +799,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/cockatoo-c.webp?v=20261121",
+     "src": "pictures/toucan-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -813,15 +813,15 @@
   },
   {
    "id": "17",
-   "key": "jerboa",
-   "name": "Jerboa",
+   "key": "flamingo",
+   "name": "Flamingo",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/jerboa-a.webp?v=20261121",
+     "src": "pictures/flamingo-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -835,7 +835,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/jerboa-b.webp?v=20261121",
+     "src": "pictures/flamingo-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -849,7 +849,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/jerboa-c.webp?v=20261121",
+     "src": "pictures/flamingo-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -863,15 +863,15 @@
   },
   {
    "id": "18",
-   "key": "skunk",
-   "name": "Skunk",
+   "key": "hummingbird",
+   "name": "Hummingbird",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/skunk-a.webp?v=20261121",
+     "src": "pictures/hummingbird-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -885,7 +885,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/skunk-b.webp?v=20261121",
+     "src": "pictures/hummingbird-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -899,7 +899,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/skunk-c.webp?v=20261121",
+     "src": "pictures/hummingbird-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -913,15 +913,15 @@
   },
   {
    "id": "19",
-   "key": "hyena",
-   "name": "Hyena",
+   "key": "penguin",
+   "name": "Penguin",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/hyena-a.webp?v=20261121",
+     "src": "pictures/penguin-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -935,7 +935,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/hyena-b.webp?v=20261121",
+     "src": "pictures/penguin-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -949,7 +949,7 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/hyena-c.webp?v=20261121",
+     "src": "pictures/penguin-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -963,15 +963,15 @@
   },
   {
    "id": "20",
-   "key": "stegosaurus",
-   "name": "Stegosaurus",
+   "key": "walrus",
+   "name": "Walrus",
    "habitat": "",
    "options": [
     {
      "id": "a",
      "title": "Storybook",
      "description": "",
-     "src": "pictures/stegosaurus-a.webp?v=20261121",
+     "src": "pictures/walrus-a.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -985,7 +985,7 @@
      "id": "b",
      "title": "Elemental",
      "description": "",
-     "src": "pictures/stegosaurus-b.webp?v=20261121",
+     "src": "pictures/walrus-b.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [
@@ -999,7 +999,507 @@
      "id": "c",
      "title": "Champion",
      "description": "",
-     "src": "pictures/stegosaurus-c.webp?v=20261121",
+     "src": "pictures/walrus-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "key": "mammoth",
+   "name": "Mammoth",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/mammoth-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/mammoth-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/mammoth-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "key": "narwhal",
+   "name": "Narwhal",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/narwhal-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/narwhal-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/narwhal-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "key": "orca",
+   "name": "Orca",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/orca-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/orca-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/orca-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "key": "manta-ray",
+   "name": "Manta Ray",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/manta-ray-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/manta-ray-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/manta-ray-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "key": "seahorse",
+   "name": "Seahorse",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/seahorse-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/seahorse-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/seahorse-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "key": "jellyfish",
+   "name": "Jellyfish",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/jellyfish-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/jellyfish-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/jellyfish-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "key": "anglerfish",
+   "name": "Anglerfish",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/anglerfish-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/anglerfish-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/anglerfish-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "key": "pterodactyl",
+   "name": "Pterodactyl",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/pterodactyl-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/pterodactyl-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/pterodactyl-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "key": "ankylosaurus",
+   "name": "Ankylosaurus",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/ankylosaurus-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/ankylosaurus-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/ankylosaurus-c.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "key": "t-rex",
+   "name": "T-Rex",
+   "habitat": "",
+   "options": [
+    {
+     "id": "a",
+     "title": "Storybook",
+     "description": "",
+     "src": "pictures/t-rex-a.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "b",
+     "title": "Elemental",
+     "description": "",
+     "src": "pictures/t-rex-b.webp?v=20261207",
+     "width": 900,
+     "height": 900,
+     "crop": [
+      0,
+      0,
+      900,
+      900
+     ]
+    },
+    {
+     "id": "c",
+     "title": "Champion",
+     "description": "",
+     "src": "pictures/t-rex-c.webp?v=20261207",
      "width": 900,
      "height": 900,
      "crop": [

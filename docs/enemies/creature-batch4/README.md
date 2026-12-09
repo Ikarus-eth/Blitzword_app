@@ -26,4 +26,4 @@ None is among the 96 families in the game or the rejected Stick Insect, Nautilus
 3. Rebuild the vote page with review id `new-creatures-20261207` (the builder must accept the WebP originals and write the method line for this batch), set `KEY` in `assets/new-creatures-vote/review.js` to `blitzword-new-creatures-20261207-v1` and `REVIEW_ID` in `selection.js` to match, so the 29 November votes (already recorded in `docs/enemies/creature-votes/`) do not carry over.
 4. Update `tests/new-creatures-vote.test.js` (30 creatures, keys), run `npm ci --ignore-scripts` and `npm test`, PR, deploy with the existing Pages workflow, verify the live page.
 
-Status: queue written and checked (`scripts/art-queue.py check`: 90 pictures, OK). No pictures yet; nothing deployed.
+Status (9 December 2026): all 90 pictures done by Codex and checked by Claude, none redone. Vote page rebuilt on `claude/creature-vote-batch4` (steps 2–4); see docs/CURRENT_STATUS.md for deployment.

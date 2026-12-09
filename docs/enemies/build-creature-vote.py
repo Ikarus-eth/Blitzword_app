@@ -1,10 +1,11 @@
 """Rebuild the creature vote page (assets/new-creatures-vote) from ChatGPT ImageGen concept pictures.
 
 Usage: python3 docs/enemies/build-creature-vote.py REVIEW_ID SOURCE_DIR ORIGIN KEY:Name[:a,b,c files] ...
-SOURCE_DIR holds the PNGs (KEY-a.png, KEY-b.png, KEY-c.png unless files are given);
+SOURCE_DIR holds the originals (KEY-a.png/.webp, KEY-b, KEY-c unless files are given; PNG preferred, WebP accepted);
+set VOTE_METHOD to override the manifest's method line;
 ORIGIN is "branch:folder" for the manifest. Pictures become 900 px WebP and are shown whole.
 """
-import hashlib, json, shutil, sys
+import hashlib, json, os, shutil, sys
 from pathlib import Path
 from PIL import Image
 
@@ -16,7 +17,7 @@ shutil.rmtree(DEST / 'pictures', ignore_errors=True)
 entities, manifest = [], []
 for i, spec in enumerate(specs, 1):
     key, name, *files = spec.split(':')
-    files = files[0].split(',') if files else [f'{key}-{s}.png' for s in 'abc']
+    files = files[0].split(',') if files else [f'{key}-{s}.png' if (SRC / f'{key}-{s}.png').exists() else f'{key}-{s}.webp' for s in 'abc']
     options = []
     for s, fname in zip('abc', files):
         src, out = SRC / fname, DEST / 'pictures' / f'{key}-{s}.webp'
@@ -29,6 +30,6 @@ for i, spec in enumerate(specs, 1):
     entities.append({'id': '%02d' % i, 'key': key, 'name': name, 'habitat': '', 'options': options})
 (DEST / 'catalog.json').write_text(json.dumps({'version': 1, 'reviewId': review_id, 'names': ['Artus', 'Juna'], 'styles': TITLES,
                                                'entities': entities}, indent=1, ensure_ascii=False) + '\n')
-(DEST / 'artwork-manifest.json').write_text(json.dumps({'method': 'Built-in ImageGen (ChatGPT) 1254 px PNG originals on the concept branch; 900 px WebP q84 copies for the vote page',
+(DEST / 'artwork-manifest.json').write_text(json.dumps({'method': os.environ.get('VOTE_METHOD', 'Built-in ImageGen (ChatGPT) 1254 px PNG originals on the concept branch; 900 px WebP q84 copies for the vote page'),
                                                         'pictures': manifest}, indent=1) + '\n')
 print(len(entities), 'creatures,', sum(m['bytes'] for m in manifest) // 1024, 'KB')

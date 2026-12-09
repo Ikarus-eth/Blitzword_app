@@ -32,26 +32,16 @@ test('new creature vote: restore validates and copies', () => {
   assert.throws(() => Core.validate({ version: 1, reviewId: 'enemy-finals-20261010', rounds: {} }, ids));
 });
 
-test('new creature vote: a save from the 10-creature page keeps its votes when batch 2 is added', () => {
-  const ids = catalog.entities.map(e => e.id), first = ids.slice(0, 10), old = Core.empty(first);
-  old.rounds['03'] = round([5, 2, 1]);
-  const restored = Core.validate(JSON.parse(JSON.stringify(old)), ids);
-  assert.deepEqual(restored.rounds['03'].ratings.Artus, [5, 2, 1]);
-  assert.deepEqual(restored.rounds['15'], Core.emptyRound());
-  assert.deepEqual(Object.keys(restored.rounds).sort(), [...ids].sort());
-});
-
-test('new creature vote: ChatGPT-painted creatures (batches 3 and 2), three pictures each, none already in the game', () => {
-  assert.equal(catalog.entities.length, 20);
-  assert.deepEqual(catalog.entities.slice(0, 10).map(e => e.key), ['zebra', 'saiga', 'echidna', 'swan', 'kiwi', 'woodpecker', 'mantis', 'cicada', 'dugong', 'hammerhead-shark']);
+test('new creature vote: batch 4 (7 December), 30 ChatGPT-painted creatures, three pictures each, none already in the game', () => {
+  assert.equal(catalog.entities.length, 30);
+  assert.equal(catalog.reviewId, 'new-creatures-20261207');
   assert.equal(catalog.reviewId, Core.REVIEW_ID);
-  // The winners joined the game on 30 November 2026 (approved-20261129 roster); compare with the creatures before them.
-  const winners = new Set(require('../assets/enemies/approved-20261129/roster.js').late.map(e => e.id));
-  const existing = Object.keys(Missions.lore).filter(id => !winners.has(id)).map(id => id.split('-').pop());
+  assert.match(fs.readFileSync(path.join(__dirname, '../assets/new-creatures-vote/review.js'), 'utf8'), /blitzword-new-creatures-20261207-v1/);
+  assert.deepEqual(catalog.entities.map(e => e.key), ['lion', 'gorilla', 'orangutan', 'rhino', 'hippo', 'giraffe', 'crocodile', 'komodo', 'meerkat', 'kangaroo', 'koala', 'platypus', 'red-panda', 'sloth', 'tarsier', 'toucan', 'flamingo', 'hummingbird', 'penguin', 'walrus', 'mammoth', 'narwhal', 'orca', 'manta-ray', 'seahorse', 'jellyfish', 'anglerfish', 'pterodactyl', 'ankylosaurus', 't-rex']);
+  const existing = new Set(Object.keys(Missions.lore).map(id => id.split('-').pop()));
   const files = new Set();
   for (const entity of catalog.entities) {
-    const species = entity.name.toLowerCase().split(' ').pop();
-    assert.ok(!existing.includes(species), entity.name + ' repeats an existing species');
+    assert.ok(!existing.has(entity.key.split('-').pop()), entity.name + ' repeats an existing species');
     assert.deepEqual(entity.options.map(o => o.id), Core.OPTIONS);
     for (const option of entity.options) {
       const file = option.src.split('?')[0];
@@ -60,7 +50,8 @@ test('new creature vote: ChatGPT-painted creatures (batches 3 and 2), three pict
       assert.ok(fs.existsSync(path.join(__dirname, '../assets/new-creatures-vote', file)));
     }
   }
-  assert.equal(files.size, 60);
+  assert.equal(files.size, 90);
   const manifest = require('../assets/new-creatures-vote/artwork-manifest.json');
-  assert.equal(manifest.pictures.length, 60);
+  assert.equal(manifest.pictures.length, 90);
+  assert.equal(fs.readdirSync(path.join(__dirname, '../assets/new-creatures-vote/pictures')).length, 90);
 });
