@@ -26,9 +26,16 @@
         "Rohn, Jet and Mina at a carriage window"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "ea9a074a7d797e5ca7663a56e737fab677294953b24d072041ff4c06cc498eff",
+      "generatedAt": "2026-12-10T04:16:51+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch04",
