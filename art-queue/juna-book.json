@@ -256,14 +256,15 @@
       "id": "ch17",
       "out": "assets/juna-book/ch17.webp",
       "references": [],
-      "prompt": "Chapter 17, Into the Dark. A huge cave deep inside the mountain with water drops and shining wet stones. A trail of silver dust leads in. The giant old Tufty sleeps curled up in the cave, and a soft silver light glows inside its round belly. Rohn, Jet and Mina tiptoe in, small in front of it; Inky glows white and lights the way.",
+      "prompt": "Chapter 17, Into the Dark. A huge cave deep inside the mountain with water drops, little lakes and long white stones hanging from the roof like ice. A trail of silver dust leads in. In the middle sleeps a giant Tufty as big as a house: round, BLACK AND WHITE, with green grass hair on top; this is NOT the old grey carriage Tufty and it wears no coat. Deep inside it glows a soft round silver light. Rohn, Jet and Mina (school capes) peek in, small in front of it; everything looks blue and silver because they can see in the dark.",
       "mustShow": [
-        "big cave",
-        "giant Tufty asleep with silver light glowing in its belly",
-        "Rohn, Jet and Mina tiptoeing",
-        "glowing white Inky"
+        "big cave with water",
+        "giant black-and-white Tufty asleep with a silver light glowing inside",
+        "Rohn, Jet and Mina peeking in"
       ],
-      "mustNotShow": [],
+      "mustNotShow": [
+        "the grey Tufty with the red coat"
+      ],
       "status": "pending",
       "attempts": 0,
       "notes": ""
@@ -272,13 +273,16 @@
       "id": "ch18",
       "out": "assets/juna-book/ch18.webp",
       "references": [],
-      "prompt": "Chapter 18, Big and Tall, Now Be Small. In the cave, the giant Tufty gives an enormous sneeze, and a small, warm, glowing moon flies out of its mouth in a burst of grass and sparkles. Rohn, Jet and Mina are blown back with wide eyes and open mouths; Mina holds up her wand. Funny and exciting.",
+      "prompt": "Chapter 18, Big and Tall, Now Be Small. In the cave, the giant BLACK AND WHITE Tufty (as big as a house, green grass hair, no coat; not the grey carriage Tufty) gives an enormous sneeze, and a small, round, glowing silver moon flies out of its mouth in a burst of sparkles. A little green puff cloud floats behind Rohn and Jet. Rohn, Jet and Mina are blown back with wide eyes and open mouths; Mina holds up her wand. Funny and exciting, not scary.",
       "mustShow": [
-        "giant Tufty sneezing",
+        "giant black-and-white Tufty sneezing",
         "small glowing moon flying out of its mouth",
-        "Rohn, Jet and Mina blown back"
+        "Rohn, Jet and Mina blown back",
+        "small green puff cloud"
       ],
-      "mustNotShow": [],
+      "mustNotShow": [
+        "the grey Tufty with the red coat"
+      ],
       "status": "pending",
       "attempts": 0,
       "notes": ""
