@@ -404,9 +404,16 @@
         "Mr. T smiling"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "17a1e21707eb2bb67e21f078c7b1e15e6caa4272c0203a319aa4316e13e8913e",
+      "generatedAt": "2026-12-10T04:54:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch20",
