@@ -175,9 +175,16 @@
         "Sunny",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "56a932270a23235637a8e178326e123f92b32699b849a7cf80f55f490fa5c50f",
+      "generatedAt": "2026-12-09T23:25:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-lost-b",
