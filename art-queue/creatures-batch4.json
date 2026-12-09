@@ -929,9 +929,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "e83878191a48a7a898aa5a53f8f6d23a73b379d128e35b1c275ab01ae0c2409b",
+      "generatedAt": "2026-12-09T23:57:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "koala-b",
