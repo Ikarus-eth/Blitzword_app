@@ -73,9 +73,16 @@
         "Mina looking cross"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "90c76d50326bd6e992afd12f7d2bbf29c4690121bb4c0f4013f7ffa80028a670",
+      "generatedAt": "2026-12-10T04:23:11+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch06",
