@@ -145,9 +145,16 @@
         "a girl",
         "readable words"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e608a58345fbc580f4e01d9fcdc00866e58ee73df18e3377bfc0c429f54fced9",
+      "generatedAt": "2026-12-09T23:23:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-lost-a",
