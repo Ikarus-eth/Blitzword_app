@@ -458,9 +458,16 @@
       "mustNotShow": [
         "any text"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "754d36a67b58d5ea93a561bd2388941ce2f1156b03aba73caa5b8b62539b216a",
+      "generatedAt": "2026-12-10T05:12:44+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "back",
