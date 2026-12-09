@@ -240,9 +240,16 @@
         "blood",
         "injuries"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "99c53a8ffffc6b89c91963bd6cccfeb9b57e29e84601f2c7f5272e95fdf18002",
+      "generatedAt": "2026-12-10T04:38:51+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch13",
