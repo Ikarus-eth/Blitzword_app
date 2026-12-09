@@ -321,9 +321,16 @@
         "Pip",
         "rain"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "04545b01818ece100e146a597bd77e0c208a85770a37b6ef5e47be388eed975f",
+      "generatedAt": "2026-12-09T23:32:51+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
