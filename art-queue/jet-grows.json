@@ -292,9 +292,16 @@
         "saddle on Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "39f24fdc607a35508d0d97ad68e5d3365ffa55e154abc3807ebde550f990555c",
+      "generatedAt": "2026-12-09T23:31:17+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jr-hop-b",
