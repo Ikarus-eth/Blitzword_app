@@ -569,9 +569,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "c583089323988c03573f70ecbf05ce2dcd2f2a10fbaf531711bba8cb4d75a4e1",
+      "generatedAt": "2026-12-09T23:42:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "crocodile-b",
