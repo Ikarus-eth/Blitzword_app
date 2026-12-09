@@ -1139,9 +1139,16 @@
         "weapons",
         "human body or human hands"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "0a03afddf5c5ccf403328799fa183760916eeee19548b135d808b0f51f3f1fe9",
+      "generatedAt": "2026-12-10T00:06:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "red-panda-c",
