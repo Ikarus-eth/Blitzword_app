@@ -1,0 +1,354 @@
+{
+  "batch": "juna-book",
+  "for": "claude/juna-book",
+  "note": "Juna's printed book for Artus (not game art). One picture per chapter; chapters 1 and 2 were approved by Juna in ChatGPT and are references only. Never merge into main.",
+  "output": {
+    "width": 1024,
+    "height": 1536,
+    "quality": 92
+  },
+  "style": "Painting style: exactly the style of the two approved chapter pictures (reference images 2 and 3): a bright, cheerful, richly detailed painted children's picture book for a seven-year-old, soft watercolour texture, warm light, colourful with lots of soft blue and green, gentle happy faces. Reference image 1 is the character sheet; reference images 2 and 3 are approved book pictures. Copy the characters' looks from them, never their poses or compositions. Character looks (keep exactly): Rohn = small orange dragon boy, cream belly, curved cream horns, orange spiky mane, blue-grey wings with a yellow flame pattern; Jet = his twin, a small red dragon boy with cream belly, cream horns and green wings. The twins stand and walk upright on two legs like on the sheet, are 7 years old, cheeky and funny. At school the twins and Mina wear their Moon Nest capes (red with yellow edges, as on the sheet); at home nobody wears a school cape. Wands are simple plain wooden sticks with no stars. Dad = a round, friendly black-and-white skunk with a big bushy tail, a small brown hat with a green band, round glasses, green scarf and brown vest. Mum = a red, orange and yellow phoenix bird with long fire-coloured feathers. Mina = a small orange squirrel girl, 6 years old, with a red bow and often a big book. Mr. T = the headmaster, a very old calm turtle in a long green robe with a wooden walking stick, no beard. Mrs. Kind = a big friendly brown bear in a pink dress with a white apron full of pencils. Mrs. Mean = a tall strict black bird with a grey shawl. Mr. Funny = a black-and-white bird (a magpie) with a black waistcoat with silver buttons. Vix = a mean but stylish orange fox girl with a black bow and a black-and-grey cape. The two Bobbys = two grey girl rats with pink bows and mean grins. Tufties = small round fluffy balls with a tuft of green grass on top, small gentle eyes, no legs: Twinkle (Rohn's) is silver and gold, Inky (Jet's) is black, Plum (Mina's) is pink and purple, Pepper (Mr. Funny's) is black and white. The giant 1,000-year-old Tufty is a huge soft grey fluffy ball with a big tuft of green grass, small gentle eyes and a red coat with two big red wings (as in reference image 3). Owls only carry post. Only the characters named in the scene appear, plus unnamed young animal classmates where the scene says so.",
+  "globalReferences": [
+    "docs/juna-book/refs/character-sheet.jpg",
+    "docs/juna-book/refs/approved-chapter-01.jpg",
+    "docs/juna-book/refs/approved-chapter-02.jpg"
+  ],
+  "items": [
+    {
+      "id": "ch03",
+      "out": "assets/juna-book/ch03.webp",
+      "references": [],
+      "prompt": "Chapter 3, The Moon Nest. Evening. Cloud Rock School of Magic: a big yellow castle that looks as if it is made of cheese, with round holes, on a mountain high above the clouds. Around it stand four giant mushrooms with little round windows and doors. The giant Tufty in its red winged coat pulls the flying wooden carriage down to land in front of the castle. Rohn, Jet and Mina look out of the carriage window with big happy eyes. Magical and dreamy.",
+      "mustShow": [
+        "yellow cheese castle with round holes above the clouds",
+        "four giant mushrooms",
+        "giant grey Tufty with red winged coat pulling a flying carriage",
+        "Rohn, Jet and Mina at a carriage window"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch04",
+      "out": "assets/juna-book/ch04.webp",
+      "references": [],
+      "prompt": "Chapter 4, Four Teachers. A sunny classroom inside the cheese castle with round windows. In front of the class stand the four teachers side by side: Mr. T the old turtle, Mrs. Kind the big brown bear, Mrs. Mean the strict black bird (frowning) and Mr. Funny the black-and-white bird. Rohn, Jet and Mina sit at a desk in the first row in their capes; Jet laughs, Mina sits very straight with her book. Other young animal students sit behind them.",
+      "mustShow": [
+        "Mr. T",
+        "Mrs. Kind",
+        "Mrs. Mean",
+        "Mr. Funny",
+        "Rohn, Jet and Mina in capes at a desk"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch05",
+      "out": "assets/juna-book/ch05.webp",
+      "references": [],
+      "prompt": "Chapter 5, Run, Food, Run! The big school dining hall with long wooden tables and nuts in bowls. The food has come alive and runs away on little legs: a cake runs up the wall, a cheese runs out of the door, bread rolls jump off the table. Everyone runs after the food. Rohn and Jet laugh with their wands up; Mina looks cross. Funny and wild, but not too full.",
+      "mustShow": [
+        "food with little legs running away",
+        "cake on the wall",
+        "Rohn and Jet laughing with wands",
+        "Mina looking cross"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch06",
+      "out": "assets/juna-book/ch06.webp",
+      "references": [],
+      "prompt": "Chapter 6, Tufty Ball. Evening on the school meadow, the sky dark blue. A high golden ring stands on a pole. Inky, Jet's little black Tufty, now glows bright white in the dark and flies with a small ball through the golden ring. Rohn, Jet and Mina in their capes cheer below with other students; Vix and the two Bobbys look angry at the side.",
+      "mustShow": [
+        "glowing white Inky flying through a golden ring with a ball",
+        "Rohn, Jet and Mina cheering",
+        "Vix and two Bobbys looking angry"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch07",
+      "out": "assets/juna-book/ch07.webp",
+      "references": [],
+      "prompt": "Chapter 7, The Moon Door. Night, full moon. In a high stone hall of the castle stands a big silver door with a moon on it. The real full moon, with a kind face and two long silver arms, reaches down through a high round window and opens the door. Inky glows in all the colours of the rainbow. Rohn, Jet and Mina peek from behind a pillar in their capes, amazed. Far back in the dark, only a shadowy shape with black-and-white wings can be seen, no face.",
+      "mustShow": [
+        "big silver door with a moon on it",
+        "full moon with a kind face and silver arms",
+        "rainbow-coloured Inky",
+        "Rohn, Jet and Mina peeking",
+        "shadowy shape with black-and-white wings in the dark"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch08",
+      "out": "assets/juna-book/ch08.webp",
+      "references": [],
+      "prompt": "Chapter 8, A Puff in a Bottle. Night in a guest room at school. Dad the skunk sits up in bed with a funny scared face, his hat jumping. Jet stands in front of him under a white sheet as a silly ghost. Dad lets out a big green puff cloud, and Rohn catches the green cloud in a glass bottle with a cork, grinning. Moonlight through the window.",
+      "mustShow": [
+        "Dad in bed, surprised",
+        "Jet under a white sheet as a ghost",
+        "Rohn catching a green cloud in a glass bottle"
+      ],
+      "mustNotShow": [
+        "school capes"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch09",
+      "out": "assets/juna-book/ch09.webp",
+      "references": [],
+      "prompt": "Chapter 9, The First of April. The teachers' room in the morning, full of thick green smoke from the opened bottle. Mrs. Kind and Mrs. Mean hold their noses, Mr. Funny flies out of the window flapping, and old Mr. T sits calmly at the table and eats his breakfast as if nothing happened. Rohn and Jet look in through the door and giggle.",
+      "mustShow": [
+        "green smoke in a room",
+        "Mrs. Kind and Mrs. Mean holding their noses",
+        "Mr. Funny flying out of the window",
+        "Mr. T calmly eating breakfast",
+        "Rohn and Jet giggling at the door"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch10",
+      "out": "assets/juna-book/ch10.webp",
+      "references": [],
+      "prompt": "Chapter 10, Five Days of Beans. The dining hall. Rohn and Jet sit at a table in front of two huge bowls full of beans, with long faces. Mr. T, the old turtle, stands beside them and looks stern but fair. Twinkle and Inky sit on the table and look at the beans. A few students in the background grin.",
+      "mustShow": [
+        "Rohn and Jet with huge bowls of beans",
+        "Mr. T looking stern",
+        "Twinkle and Inky"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch11",
+      "out": "assets/juna-book/ch11.webp",
+      "references": [],
+      "prompt": "Chapter 11, A Smelly Letter. Rohn and Jet in their capes sit on a triple bunk bed of soft moss in the round Moon Nest bedroom, with cloud pillows and blankets of green vines. They hold open a letter from Dad. A funny little green smelly cloud rises from the letter and they hold their noses and laugh. On the letter is a simple drawing of a big round button. The brown owl sits on the window sill.",
+      "mustShow": [
+        "Rohn and Jet with an open letter",
+        "little green cloud rising from the letter",
+        "drawing of a round button on the letter",
+        "moss beds and cloud pillows",
+        "owl on the window sill"
+      ],
+      "mustNotShow": [
+        "words or letters written on the paper"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch12",
+      "out": "assets/juna-book/ch12.webp",
+      "references": [],
+      "prompt": "Chapter 12, Mina Says Yes. A memory picture with a soft golden glow around the edges. Long ago: Mina as a tiny two-year-old squirrel stands bravely holding her mum's big wand, and a bright beam of magic light comes out of it. Before her, Baron Gloomtooth, an iron-grey crocodile standing on two legs, with a crown of black thorns and gold teeth, stumbles back. Exciting but not scary for a seven-year-old.",
+      "mustShow": [
+        "tiny two-year-old Mina with a big wand",
+        "beam of magic light",
+        "Baron Gloomtooth: iron-grey crocodile on two legs with black thorn crown and gold teeth"
+      ],
+      "mustNotShow": [
+        "blood",
+        "injuries"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch13",
+      "out": "assets/juna-book/ch13.webp",
+      "references": [],
+      "prompt": "Chapter 13, Who Took the Moon? Night on the castle stairs in front of the big silver Moon Door, lit by a small lamp. Cloudy, a big soft cushion bear as white and fluffy as a cloud, sleeps snoring on the stairs. Silver dust lies on the floor in front of the door. Rohn holds up a long black feather that he has found; Jet and Mina look at it with big eyes. No moon in the sky window.",
+      "mustShow": [
+        "Rohn holding a long black feather",
+        "silver dust in front of the silver door",
+        "fluffy cloud-white bear asleep on the stairs",
+        "Jet and Mina"
+      ],
+      "mustNotShow": [
+        "moon in the sky"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch14",
+      "out": "assets/juna-book/ch14.webp",
+      "references": [],
+      "prompt": "Chapter 14, Vix Tells. The round Moon Nest bedroom at night with triple moss beds, cloud pillows and vine blankets. Mina sits on her moss bed and cries a little, holding her book. Rohn and Jet sit next to her and comfort her; Jet puts an arm around her, Rohn offers her a nut. Plum, Twinkle and Inky snuggle close. Warm, kind and calm.",
+      "mustShow": [
+        "Mina crying a little on a moss bed",
+        "Rohn and Jet comforting her",
+        "Plum, Twinkle and Inky"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch15",
+      "out": "assets/juna-book/ch15.webp",
+      "references": [],
+      "prompt": "Chapter 15, The School Goes Down. Inside the castle hall the floor shakes and tilts; books, cups and students tumble over. Through a big round window we see that the cheese castle is sinking out of the clouds and the blue sea is far below. Rohn, Jet and Mina in capes hold on to each other with surprised faces. Exciting, a bit funny, not scary.",
+      "mustShow": [
+        "tilting floor with things falling",
+        "sea far below through a window",
+        "Rohn, Jet and Mina holding on"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch16",
+      "out": "assets/juna-book/ch16.webp",
+      "references": [],
+      "prompt": "Chapter 16, Black and White. Mrs. Mean's room full of shelves with colourful magic-drink bottles. Mrs. Mean, the tall black bird, laughs for the very first time, kindly. She gives Mina a small glowing bottle. Rohn holds up the long black feather; now we can see that its tip is white. Jet grins.",
+      "mustShow": [
+        "Mrs. Mean laughing kindly",
+        "shelves of colourful bottles",
+        "Mina receiving a small glowing bottle",
+        "black feather with a white tip"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch17",
+      "out": "assets/juna-book/ch17.webp",
+      "references": [],
+      "prompt": "Chapter 17, Into the Dark. A huge cave deep inside the mountain with water drops and shining wet stones. A trail of silver dust leads in. The giant old Tufty sleeps curled up in the cave, and a soft silver light glows inside its round belly. Rohn, Jet and Mina tiptoe in, small in front of it; Inky glows white and lights the way.",
+      "mustShow": [
+        "big cave",
+        "giant Tufty asleep with silver light glowing in its belly",
+        "Rohn, Jet and Mina tiptoeing",
+        "glowing white Inky"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch18",
+      "out": "assets/juna-book/ch18.webp",
+      "references": [],
+      "prompt": "Chapter 18, Big and Tall, Now Be Small. In the cave, the giant Tufty gives an enormous sneeze, and a small, warm, glowing moon flies out of its mouth in a burst of grass and sparkles. Rohn, Jet and Mina are blown back with wide eyes and open mouths; Mina holds up her wand. Funny and exciting.",
+      "mustShow": [
+        "giant Tufty sneezing",
+        "small glowing moon flying out of its mouth",
+        "Rohn, Jet and Mina blown back"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch19",
+      "out": "assets/juna-book/ch19.webp",
+      "references": [],
+      "prompt": "Chapter 19, Full Moon. Night. The moon has become big and full again, with its kind face and long silver arms, and presses a big round button behind the open silver Moon Door. Through the windows we see the cheese castle rising up into the clouds again. Rohn, Jet and Mina cheer and jump; Mr. T stands behind them and smiles.",
+      "mustShow": [
+        "full moon with silver arms pressing a big round button",
+        "castle rising into the clouds",
+        "Rohn, Jet and Mina cheering",
+        "Mr. T smiling"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ch20",
+      "out": "assets/juna-book/ch20.webp",
+      "references": [],
+      "prompt": "Chapter 20, A Letter for Mina. The cosy tree house kitchen in the morning (like reference image 2). Everyone jumps for joy: Dad the skunk (a small green puff cloud behind him, his hat jumping), Mum the phoenix, Rohn and Jet without capes, and Mina laughing with an open letter. In a little glowing picture on the letter, or held by Mum, is baby Finn: a tiny glowing star squirrel with his own tiny Tufty in the same colour. The brown owl sits on the window. Happy ending.",
+      "mustShow": [
+        "Dad with a small green puff cloud",
+        "Mum",
+        "Rohn and Jet without capes",
+        "Mina laughing with a letter",
+        "baby Finn, a tiny glowing star squirrel with a tiny Tufty"
+      ],
+      "mustNotShow": [
+        "school capes",
+        "words on the letter"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "cover",
+      "out": "assets/juna-book/cover.webp",
+      "references": [],
+      "prompt": "Front cover of the book. In front of the family's huge, sturdy, crooked tree house with round windows and a big pool, stand Rohn and Jet in the middle, cheeky and happy, with Mum the phoenix and Dad the skunk behind them and Mina the squirrel with her book beside them. Twinkle, Inky and Plum sit on their shoulders. Magical evening light with a big full moon. Keep the top third of the picture calm sky with soft clouds, because the title will be written there later.",
+      "mustShow": [
+        "Rohn and Jet in the middle",
+        "Mum and Dad",
+        "Mina",
+        "Twinkle, Inky and Plum",
+        "tree house",
+        "calm sky in the top third"
+      ],
+      "mustNotShow": [
+        "any text"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "back",
+      "out": "assets/juna-book/back.webp",
+      "references": [],
+      "prompt": "Back cover. Eight characters stand in a row and smile at the reader, each a little apart: Mr. T, Mum, Dad, Rohn, Jet, Mina, and Mina's famous parents Luna Star and Leo Star (two elegant grown-up squirrels with starry blue wizard capes). Plain light watercolour background with lots of empty space above their heads for speech bubbles.",
+      "mustShow": [
+        "eight characters in a row",
+        "Luna and Leo Star in starry blue capes",
+        "empty space above their heads"
+      ],
+      "mustNotShow": [
+        "speech bubbles",
+        "any text"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}
