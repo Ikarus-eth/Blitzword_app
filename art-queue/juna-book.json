@@ -309,9 +309,16 @@
         "Rohn, Jet and Mina holding on"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1025,
+        1535
+      ],
+      "sha256": "f384d82bff698dd4b4ed941a5d266a12f4c1f3c6cdf365e0aa1ed34b927390f7",
+      "generatedAt": "2026-12-10T04:45:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ch16",
