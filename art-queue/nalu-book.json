@@ -469,15 +469,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). The cream-coloured building with the red gate and the flame sign at the left edge is the fire station and must disappear, because the playground is in another part of the town. Put green bushes and one or two ordinary small family houses with red roofs there instead. The fire engine stays parked where it is.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "9c000afeae02aea63c628dac95433aac124b197455ed5e027ecccc812b8e9206",
-      "generatedAt": "2026-12-10T17:02:57+08:00",
+      "sha256": "a7ec1069528e17ac359961b10a0947a7143cf80a7d256eed9a5ae53d1af31765",
+      "generatedAt": "2026-12-10T20:52:36+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
