@@ -547,9 +547,16 @@
         "other characters",
         "body"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "Narrator icon (added 10 Dec)."
+      "status": "done",
+      "attempts": 1,
+      "notes": "Narrator icon (added 10 Dec).",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "5d545e3c4214bfa086135e102dadc88fd18e1de3cba6de08b35fa14f1d34e180",
+      "generatedAt": "2026-12-10T16:26:17+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
