@@ -37,6 +37,14 @@
 // last page of the book says fire that is taken goes out and fire that is given grows; Sunny gives Jet her fire, the last piece of
 // the ring breaks, Vorn leaves, Oren takes Max to his tower. Targets: 8 per quest from curriculum words Artus had never met
 // (report of 6 December 2026, 08:24 UTC); stretch lists computed from the same report, earlier quest targets counted as met.
+// Chapters 15 and 16 (10 December 2026): A Week with Max, and The Song of the Whale. The parent asked for Max and Oren, with new
+// creatures from the creature vote. Chapter 15 is one week, Monday to Sunday: Max lives in Oren's tower, Artus and Jet help him tidy,
+// wash and dress, a lonely zoo gorilla, a pink cake, the playground, a bike for Artus; on Sunday the red panda stays, Oren says Max was
+// like a son to him, and Oren falls. Chapter 16: Oren's magic is going out; an old nurse from Oren's school; Max's grandma's fairy story
+// of the old whale who sings back what is lost; penguins and a walrus on the ice, seahorses, jellyfish, an anglerfish, a manta ray, a
+// narwhal and an orca; Max gives all his magic, his hand is clean again, Oren wakes. Only 61 curriculum words were never met (report of
+// 10 December 2026, 07:43 UTC); 53 are this arc's targets (1-6 per quest). Not used as targets: let's, that's, there's, he's, she's, I'll,
+// we'll, we're, because the reader's word key would match let, that, there, he, she, ill, well, were. Stretch lists from the same report.
 module.exports = {
  names: [
   "artus",
@@ -120,7 +128,23 @@ module.exports = {
   "glove",
   "scale",
   "woof",
-  "detective"
+  "detective",
+  "panda",
+  "sloth",
+  "meerkat",
+  "toucan",
+  "gorilla",
+  "platypus",
+  "hummingbird",
+  "penguin",
+  "walrus",
+  "seahorse",
+  "jellyfish",
+  "anglerfish",
+  "narwhal",
+  "orca",
+  "manta",
+  "ray"
  ],
  quests: [
   {
@@ -4828,6 +4852,1087 @@ module.exports = {
      "staff",
      "tower",
      "turtle"
+    ]
+   }
+  },
+  {
+   id: "mx-mon",
+   chapter: 15,
+   targets: [
+    "monday",
+    "tidy",
+    "bedroom",
+    "isn't",
+    "squirrel"
+   ],
+   mid: {
+    title: "The Man in the Tower",
+    pages: [
+     [
+      "On Monday morning, Oren came to Grandma’s house. Monday is the first day of the week, the day when school begins again.",
+      "Oren looked tired. He sat down by the fire for a long time before he said anything."
+     ],
+     [
+      "“It is Max,” he said at last. “He lives in my tower now, in the room at the top. He does not eat. He does not talk. He just sits by the window with his old toys, day and night.”",
+      "“What can we do?” asked Artus.",
+      "“Come and see him,” said Oren. “Maybe he will talk to you. You were his friend in the ring, when nobody else was.”"
+     ],
+     [
+      "So Artus and Jet went with Oren to the tower. It was a tall stone tower on a hill, with a big old tree next to it.",
+      "A red squirrel sat in the tree. A squirrel is a small animal with a long soft tail, and it lives in trees.",
+      "On a high branch, next to the squirrel, there was another animal. It was red too, with a long tail and a white face, like a little bear and a fox together. “That is a red panda,” said Oren. “It came here in the spring. It likes the tree.”"
+     ],
+     [
+      "They went up the stairs, round and round, to the top of the tower. Oren opened a door. “This is Max’s bedroom,” he said. A bedroom is the room where you sleep.",
+      "But Artus could not see a bed. There were toys everywhere, on the floor, on the table, on the bed. There were pieces of wood and old cups and papers. It was very messy.",
+      "“Max,” said Oren. “Artus is here.”"
+     ],
+     [
+      "Max sat by the window. He had a grey coat with holes in it, just like the coat he had as a boy. He did not look up.",
+      "In his black hand there was a little dragon made of wood, and he turned it again and again.",
+      "“Go away,” he said. “This isn’t a place for children. And it isn’t a place for dragons.”"
+     ]
+    ],
+    stretch: [
+     "panda",
+     "ring",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Tidy Room",
+    pages: [
+     [
+      "Artus did not go away. He sat down on the floor, next to the toys. “Can I help you tidy your room?” he asked. To tidy is to put everything in its place, so a room is not messy.",
+      "“No,” said Max. “It isn’t your room. And I like it like this.”"
+     ],
+     [
+      "“I don’t think you do,” said Artus. He took a toy boat and put it on the table. Then a toy train. Then a little doll with a red hat.",
+      "Max looked at him. But he did not say no again."
+     ],
+     [
+      "Jet began to tidy too. He took the papers in his mouth and put them in a box. He took the old cups to the door.",
+      "But Jet was too big for the room. His tail hit a box of toy wheels, and the wheels went all over the floor, round and round and round.",
+      "For a moment, there was something new on Max’s face. It was almost a smile."
+     ],
+     [
+      "By the afternoon, the bedroom was tidy. The floor was clean, and the bed was ready for sleep.",
+      "The toys stood in lines on the table, all of them, big and small. There were toy cows and toy pigs, toy owls and toy foxes. And there were dragons, more than Artus could count."
+     ],
+     [
+      "“You made all these?” said Artus.",
+      "“Yes,” said Max. “In the shop. Every day, for years and years. I made toys for children who never came.”",
+      "He looked out of the window. “Animals don’t like me,” he said. “They never did, after the ring. Look.”"
+     ],
+     [
+      "Outside, the red panda sat on the branch next to the window. Max put out his hand to it, very slowly.",
+      "The red panda looked at the black hand. Then it ran up the tree, as fast as it could, and the squirrel ran after it.",
+      "“You see?” said Max. “They can still see the ring in me.”",
+      "“It isn’t in you,” said Artus. “The ring is gone.” But Max just looked at the empty branch, and he did not say anything more that Monday."
+     ]
+    ],
+    stretch: [
+     "lines",
+     "panda",
+     "ring"
+    ]
+   }
+  },
+  {
+   id: "mx-tue",
+   chapter: 15,
+   targets: [
+    "tuesday",
+    "bathroom",
+    "toilet",
+    "wash",
+    "soap",
+    "shower"
+   ],
+   mid: {
+    title: "Soap and Water",
+    pages: [
+     [
+      "On Tuesday, Artus and Jet came to the tower again. Tuesday is the day after Monday. Grandma came too, with a big bag.",
+      "“What is in the bag?” asked Jet.",
+      "“You will see,” said Grandma. She had a look on her face that Artus knew very well. It was her look for when there will be no more talking."
+     ],
+     [
+      "Max sat by the window again. His bedroom was still tidy. That was good. But Max was not.",
+      "His hair was long and wild. His hands were dirty, and so was his face. When Jet came near him, Jet put his nose up in the air.",
+      "“Max,” said Jet, “I am sorry, but you have a smell.”",
+      "Jet was right. Max had a smell like an old cave, or like Gus’s goats after a week of rain."
+     ],
+     [
+      "Max looked at him. “I know,” he said. “I don’t wash. Why should I wash? Nobody sees me.” To wash is to make something clean with water.",
+      "“We see you,” said Artus."
+     ],
+     [
+      "Grandma opened her bag. In it was a big piece of white soap and a towel. Soap is what you put on your hands with water, so they get clean.",
+      "“The bathroom is down the stairs,” said Oren. A bathroom is the room where you wash."
+     ],
+     [
+      "They all went down to the bathroom. It was small and cold, and it was not very clean.",
+      "There was a toilet next to the door. A toilet is the big white thing in the bathroom that you sit on, with water in it. And this toilet was full of toy wheels!",
+      "Jet laughed so much that he fell over."
+     ]
+    ],
+    stretch: [
+     "smell",
+     "sorry",
+     "tower"
+    ]
+   },
+   end: {
+    title: "Max Sings",
+    pages: [
+     [
+      "“Wheels?” said Grandma. “In the toilet?”",
+      "“I had no room for them,” said Max.",
+      "Grandma took all the wheels out of the toilet, one by one, and she put them in a box. She did not say a word, but her face said a lot."
+     ],
+     [
+      "Then she looked at the shower. A shower is a thing that rains water on you from above, so you can wash all of you at once.",
+      "But the shower was old, and the water was as cold as ice.",
+      "“Cold water!” said Max. “No. Never.”"
+     ],
+     [
+      "“I can help,” said Jet. He put his nose near the shower, and a little green fire came out. Not too much. Just a little.",
+      "Soon the water in the shower was warm."
+     ],
+     [
+      "Max looked at the shower for a long time. Then he looked at the soap. “Out,” he said. “All of you. Out of my bathroom.”",
+      "They went out, and Max closed the door. For a long time they heard nothing. Then they heard the water. And then, a little later, they heard something new. Max began to sing."
+     ],
+     [
+      "It was an old song, a song about the sea and a little boat. His voice was not good, but it was happy.",
+      "“I know that song,” said Oren in a quiet voice. “The children at my school knew it, long ago.”"
+     ],
+     [
+      "When Max came out of the bathroom, he looked different. His face was clean, and his hair was wet and smooth. He was not a monster or a dark wizard now. Just an old man with a clean face.",
+      "His hands were clean too. All but one. The black hand was still black. No soap could wash that.",
+      "“It will never wash off,” said Max, and he put his glove on again. But that Tuesday he ate some bread and soup with Grandma. It was the first time he ate in three days."
+     ]
+    ],
+    stretch: [
+     "glove"
+    ]
+   }
+  },
+  {
+   id: "mx-wed",
+   chapter: 15,
+   targets: [
+    "wednesday",
+    "brush",
+    "shirt",
+    "trousers",
+    "sock",
+    "doesn't"
+   ],
+   mid: {
+    title: "The Old Grey Coat",
+    pages: [
+     [
+      "On Wednesday, Artus came to the tower early. Wednesday is in the middle of the week.",
+      "Max was awake. He sat by the window in his old grey coat. Outside, the red panda was in its tree again. It looked at Max, but it did not come near."
+     ],
+     [
+      "“Today we can brush your hair,” said Artus. He had a brush from Grandma. A brush is a thing with lots of hard little hairs on it, and you use it to make your hair smooth.",
+      "Max did not say no. Artus had to brush and brush, because Max’s hair was so long and wild.",
+      "When it was done, Max looked at himself in the window. His hair was still long, but it was smooth now, and it was white, like snow on a mountain."
+     ],
+     [
+      "Then Grandma came, with new things for Max to wear. There was a white shirt. A shirt is what you wear on the top of your body, under a coat.",
+      "There were brown trousers. Trousers are what you wear on your legs. And there were two warm socks. A sock is what you wear on your foot, inside your shoe."
+     ],
+     [
+      "“Put them on,” said Grandma. “And then give me that coat. It doesn’t keep you warm. It is all holes.”",
+      "Max held his coat. “No,” he said."
+     ],
+     [
+      "“Why not?” asked Artus. “It doesn’t look good on you. And it is much too small.”",
+      "“My grandma made it,” said Max. “Long ago, before the storm. It is the last thing I have from her.”",
+      "He held the coat close to him, the way a child holds a teddy."
+     ]
+    ],
+    stretch: [
+     "panda",
+     "storm",
+     "tower"
+    ]
+   },
+   end: {
+    title: "What Grandma Made",
+    pages: [
+     [
+      "Nobody said anything for a moment. Then Grandma sat down next to Max. “Can I see it?” she asked.",
+      "Max gave her the coat, very slowly, like it was made of glass."
+     ],
+     [
+      "Grandma looked at the coat for a long time. She looked at every hole.",
+      "“Your grandma was good with her hands,” she said. “Look at this. Every piece is so small and so smooth.”",
+      "“Can you make it new again?” asked Max. His voice was small, like the voice of a boy.",
+      "“No,” said Grandma. “But I can make it into something new. Something you can keep with you.”"
+     ],
+     [
+      "So Max put on the new shirt and the new trousers and the warm socks. The shirt was white and clean. The trousers were a little long.",
+      "And the socks were so warm that Max did not say a word. He just looked down at his feet in them, for a long time."
+     ],
+     [
+      "All afternoon Grandma sat by the fire with the old coat, and her hands went fast. Max sat at the window and looked at her hands. He did not say anything, but he did not look away once.",
+      "Artus took the brush to Jet’s back too. A dragon doesn’t have hair, but Jet was very happy with the brush on his back."
+     ],
+     [
+      "In the evening, Grandma gave Max a small grey bag. It was made of the old coat. It had a pocket, and on the pocket was his name: MAX.",
+      "“It doesn’t have any holes,” said Max.",
+      "“No,” said Grandma. “Not any more.”"
+     ],
+     [
+      "Max put his little dragon of wood in the bag. Then he put the bag on, over his new white shirt.",
+      "He said nothing. But that Wednesday night, for the first time in a long time, Max slept in his bed, and not by the window."
+     ]
+    ],
+    stretch: []
+   }
+  },
+  {
+   id: "mx-thu",
+   chapter: 15,
+   targets: [
+    "thursday",
+    "bought",
+    "jacket",
+    "boot",
+    "aren't"
+   ],
+   mid: {
+    title: "Boots for Max",
+    pages: [
+     [
+      "On Thursday, they took the train to the city: Artus, Jet, Oren and Max. Thursday is the day after Wednesday.",
+      "Jet was not a dog this time. He sat on the roof of the train, in the wind, with his wings open, and he was very happy.",
+      "The train went through the fields and the woods, and the people on the train looked up at the roof with their mouths open."
+     ],
+     [
+      "Max had his new shirt and his new trousers. But he had no coat now, and his shoes were very old.",
+      "“You need a jacket,” said Oren. A jacket is a short coat. “And boots for the winter.” A boot is a big strong shoe that goes up over your foot."
+     ],
+     [
+      "So they went to a shop in a long street. There were jackets of every kind: red ones, blue ones, green ones and black ones.",
+      "Max wanted a black one.",
+      "“Not black,” said Artus. “You aren’t a dark wizard now.”",
+      "“Then what am I?” said Max. Artus did not know what to say."
+     ],
+     [
+      "In the end, Oren bought Max a brown jacket. To buy is to give money for a thing, and bought is what you say when you did it before now.",
+      "The jacket was warm, with a pocket on each side. Oren bought him a pair of brown boots too."
+     ],
+     [
+      "Max put on the jacket and the boots. He looked at himself in the shop window. An old man in a brown jacket looked back at him. A kind old man, maybe a grandpa.",
+      "“Who is that?” said Max in a quiet voice. “I don’t know him.”"
+     ]
+    ],
+    stretch: []
+   },
+   end: {
+    title: "The Gorilla",
+    pages: [
+     [
+      "After the shop, they went to the zoo. It was the same zoo where an elephant hid Sunny, not long ago. But when they came in, the animals saw Max, and they ran.",
+      "The meerkats ran into their holes. A meerkat is a small brown animal that stands up on its back legs to look around."
+     ],
+     [
+      "The lions went to the back of their rocks. Even the sloth went up its tree, and a sloth is an animal that does everything very slowly.",
+      "“You see?” said Max. “Even in new boots, they know.”",
+      "“They aren’t afraid of you,” said Artus. “They are afraid of the ring. They don’t know it is gone.”"
+     ],
+     [
+      "Then they came to a big glass wall. Behind the glass, on the grass, sat a gorilla. A gorilla is a very big, very strong animal, like a giant monkey with black hair.",
+      "He sat alone. There were no other gorillas with him. He had an old ball in his hands, and he turned it again and again."
+     ],
+     [
+      "Max stopped. The gorilla stopped. They looked at each other for a long time, the old man and the big animal, with the glass between them.",
+      "And the gorilla did not run. He came to the glass, very slowly, and he sat down right next to the glass, near Max."
+     ],
+     [
+      "“Why is he alone?” Max asked a man from the zoo.",
+      "“His family aren’t in this zoo,” said the man. “They are a long way away. He came here as a baby, and he never had anyone. He doesn’t play with anything but that old ball.”"
+     ],
+     [
+      "Max took off his glove, and he put his black hand on the glass. On the other side, the gorilla put his big black hand on the glass too, right where Max’s hand was.",
+      "Nobody said anything. Then Max smiled. It was a small smile, but it was real.",
+      "On the train home that Thursday, Max did not look out of the window. He looked at his hand. And in his new boots, his feet were warm."
+     ]
+    ],
+    stretch: [
+     "glove",
+     "gorilla",
+     "gorillas",
+     "meerkat",
+     "meerkats",
+     "ring",
+     "sloth"
+    ]
+   }
+  },
+  {
+   id: "mx-fri",
+   chapter: 15,
+   targets: [
+    "friday",
+    "bake",
+    "pink",
+    "fork",
+    "fewer"
+   ],
+   mid: {
+    title: "Cake Day",
+    pages: [
+     [
+      "On Friday it was rainy, so they were all at Grandma’s house. Friday is the last day of the school week.",
+      "Grandma said a rainy Friday is the best day to bake. To bake is to cook a cake or bread in a very hot place."
+     ],
+     [
+      "“What kind of cake?” asked Artus.",
+      "“Max can choose,” said Grandma.",
+      "Max thought for a long time. “Pink,” he said. “My grandma made pink cakes. With fruit in them.” Pink is a light red, like the inside of a shell."
+     ],
+     [
+      "So they made a pink cake. Grandma had the eggs and the sugar and the butter. Artus had the fruit, and he cut it into small pieces. Jet ate one piece for every piece that Artus cut. Jet had the fire too, but Grandma said there would be no fire today, thank you.",
+      "Max had a fork. A fork is a thing that you eat with, and it has three or four long thin teeth. He put the eggs in a bowl and turned them round and round with the fork, very fast, like he did it every day."
+     ],
+     [
+      "“You know how to bake,” said Grandma.",
+      "“I did, once,” said Max. “With my grandma. Every Friday. Friday was cake day.”"
+     ],
+     [
+      "Then there was a sound at the window. A black bird with a huge orange nose sat outside in the rain, and it looked in at the fruit.",
+      "“That is a toucan,” said Grandma. “A toucan is a bird with a very big, bright nose. That one comes every time I bake.”"
+     ]
+    ],
+    stretch: [
+     "toucan"
+    ]
+   },
+   end: {
+    title: "Fewer Pieces",
+    pages: [
+     [
+      "The cake was ready in the afternoon. It was big and pink and warm, and the whole kitchen had a sweet smell.",
+      "Grandma cut the cake. “One piece for Artus, one for Jet, one for Oren, one for Max, one for me,” she said. “Five pieces.”"
+     ],
+     [
+      "But then the toucan came in through the window, very fast, and it took one piece away in its big nose.",
+      "“Now we have fewer pieces than people,” said Artus. Fewer is what you say when there are not so many things to count.",
+      "“Four pieces for five people,” said Jet. “Who has no cake?”"
+     ],
+     [
+      "Max looked at his piece. Then he looked at Artus and at Jet, and at Grandma and Oren.",
+      "Then he cut his piece in two with his fork, and he gave one half to Jet. “There,” said Max. “Fewer pieces. But everybody has some.”"
+     ],
+     [
+      "Oren looked at Max for a long time. “That was a kind thing to do,” he said.",
+      "“It was half a piece of cake,” said Max. But his ears went pink."
+     ],
+     [
+      "After the cake, they sat by the fire, and Max told them about his grandma. She had a small house by the sea, and a garden full of pink flowers. She told him stories at night, about the sea and all the animals in it.",
+      "“After the storm, she went to her family in the mountains,” said Max, and his voice went very small. “I never went to see her. Not once. And then it was too late.”"
+     ],
+     [
+      "Nobody said anything. The rain was soft on the window. Outside, the toucan sat on the roof, very happy, with pink cake all over its nose.",
+      "“Fewer pieces,” said Jet, “but more friends.”",
+      "That Friday, Max ate dinner with them, and he ate all of it."
+     ]
+    ],
+    stretch: [
+     "smell",
+     "storm",
+     "toucan"
+    ]
+   }
+  },
+  {
+   id: "mx-sat",
+   chapter: 15,
+   targets: [
+    "saturday",
+    "weekend",
+    "park",
+    "playground",
+    "swing",
+    "slide"
+   ],
+   mid: {
+    title: "A Boy Who Never Played",
+    pages: [
+     [
+      "On Saturday, the sun came out. Saturday is the first day of the weekend. The weekend is Saturday and Sunday, when there is no school.",
+      "“It is the weekend,” said Artus. “Let’s go to the park!” A park is a big garden in a town, where everybody can walk and play."
+     ],
+     [
+      "Max did not want to go. “What will I do in a park?” he said. “I am old.”",
+      "“You can walk,” said Oren. “You can sit in the sun. You don’t have to play.”",
+      "So Max came, in his brown jacket and his new boots."
+     ],
+     [
+      "The park was full of children. In the middle of the park there was a playground. A playground is a place where children can play, with things to climb on.",
+      "There were ropes to climb. There was a swing. A swing is a thing you sit on, with two long ropes, and it goes up high and back again.",
+      "And there was a slide. A slide is a long smooth thing that you sit on at the top, and then you go down it very fast."
+     ],
+     [
+      "Max stood by the playground and looked at it for a long time.",
+      "“Did you have a playground at your school?” asked Artus.",
+      "“Yes,” said Max. “But I never went on the swing. Or the slide. The big boys were always there. I just read my books.”"
+     ],
+     [
+      "Near the playground there was a pond. Something swam in it. It had brown fur and a big nose, like the nose of a duck.",
+      "“What is that?” asked Jet.",
+      "“A platypus,” said Oren. “It is a very funny animal. It has fur, but it lays eggs, like a bird.” The platypus looked at Max. Then it went under the water and did not come back up."
+     ]
+    ],
+    stretch: [
+     "platypus",
+     "sunday"
+    ]
+   },
+   end: {
+    title: "Up High, Max!",
+    pages: [
+     [
+      "On the swing sat a little girl. She went up, but not very high. “Push me!” she shouted. “My dad is at work. Nobody can push me!”",
+      "Artus went to her, but the girl was not looking at Artus. She was looking at Max.",
+      "“You,” she said. “Old man. Can you push me on the swing?”"
+     ],
+     [
+      "Max looked at his black hand. He put it in his pocket. “I can’t,” he said.",
+      "“Why not?” said the girl. “You have two hands.”",
+      "So Max went to the swing, and he pushed it with one hand. Not very hard. The girl went up, and back, and up again."
+     ],
+     [
+      "“Up! Up!” she shouted. So Max pushed with both hands now, the black one too. The girl went up and up, almost to the sky, and she laughed and laughed."
+     ],
+     [
+      "Then she ran to the slide. “Look at me!” she shouted, and down she went. Then she ran back to the top and went down again. And again.",
+      "“Now you!” she said to Max.",
+      "“Me?” said Max. “On the slide?”",
+      "“Everybody can go on the slide,” said the girl. “That is what a playground is for.”"
+     ],
+     [
+      "So Max went up the stairs to the top of the slide. He was much too big for it. He sat at the top with his legs in the air, and he looked down. Then he went.",
+      "He went down very fast, and his jacket went up over his head, and he came down in the sand at the end. All the children laughed. And Max laughed too."
+     ],
+     [
+      "It was the first time Artus ever heard Max laugh. It was a big, happy laugh, like a boy’s.",
+      "Max went down the slide nine times. Then he went on the swing, and the girl pushed him.",
+      "That Saturday, Max came home with sand in his boots and in his hair. And on the way home, a little brown bird flew down, sat on his hand for a moment, and flew away again."
+     ]
+    ],
+    stretch: []
+   }
+  },
+  {
+   id: "mx-sun",
+   chapter: 15,
+   targets: [
+    "sunday",
+    "bike",
+    "football",
+    "son",
+    "haven't"
+   ],
+   mid: {
+    title: "A Bike for Artus",
+    pages: [
+     [
+      "On Sunday, Max did something new. He came down the stairs of the tower by himself, with a bike. Sunday is the last day of the week, the day before Monday.",
+      "A bike is a thing with two wheels that you sit on, and you move your feet to make it go."
+     ],
+     [
+      "It was an old bike. It came from the back of the tower, from under a lot of boxes. But Max made it new. All night he was with it, with his hands and a little magic.",
+      "“It is for you,” he said to Artus. “For all the days you came. I haven’t any money for a present. But I can still make things.”"
+     ],
+     [
+      "The bike was red, with silver wheels. On the bike there was a little dragon made of wood. It looked just like Jet.",
+      "Jet looked at it. “That is me!” he said. “I am on a bike!”"
+     ],
+     [
+      "Artus could not ride a bike very well. He went a little way, and he fell. He went a little way more, and he fell again.",
+      "“Again,” said Max. “Don’t look at your feet. Look where you want to go.”",
+      "Artus got up, and he looked at the end of the path. And this time he did not fall."
+     ],
+     [
+      "In the afternoon, the children from the park came up the hill to the tower. The little girl from the swing had a football with her. A football is a big round ball that you kick with your foot.",
+      "“Can the old man play football with us?” she said."
+     ]
+    ],
+    stretch: [
+     "tower"
+    ]
+   },
+   end: {
+    title: "Like a Son",
+    pages: [
+     [
+      "Max could not play football at all. He ran the other way. His foot sent the football into the tree. Then it sent the football into Oren.",
+      "But nobody was angry. They played all afternoon, until the sun was low and red."
+     ],
+     [
+      "When the children went home, Max sat down under the big tree, very tired and very happy. And then, very slowly, something came down the tree.",
+      "It was the red panda. It looked at Max. It looked at his hands, his old black hand too. And then it sat down next to him, right there in the grass."
+     ],
+     [
+      "Max did not move. He did not say a word. He just put out his hand, very slowly, and the red panda let him touch its soft red fur.",
+      "“It stays,” said Max in a small voice. “It isn’t running away.”"
+     ],
+     [
+      "Oren sat down next to them. “You were the best child in my school,” he said. “Do you remember? I said you could be a great wizard.”",
+      "“I remember,” said Max. “I haven’t been a great wizard. I have been a bad one.”"
+     ],
+     [
+      "“I don’t care about that now,” said Oren. “You were like a son to me, Max. A son is a boy in a family, the child of his mother and father. I should have come for you after the storm. I should have asked. I am sorry.”",
+      "“A son,” said Max. He looked at Oren for a long time. His eyes were wet. “I haven’t ever said sorry to you,” he said. “I am sorry too. For all of it.”"
+     ],
+     [
+      "Oren smiled and stood up. “Good,” he said. “Now we can begin again. Tomorrow is Monday, and…”",
+      "Then he stopped. His staff fell from his hand. His face went grey, as grey as stone, and Oren fell down in the grass and did not move.",
+      "“Oren!” shouted Max. The red panda ran up the tree. And that Sunday, the sun went down on a very long night."
+     ]
+    ],
+    stretch: [
+     "panda",
+     "sorry",
+     "staff",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "wh-ill",
+   chapter: 16,
+   targets: [
+    "hospital",
+    "drive",
+    "they're"
+   ],
+   mid: {
+    title: "The Long Night",
+    pages: [
+     [
+      "Max held Oren close. Oren was very cold, and his face was as grey as the stones of his tower.",
+      "“Oren!” said Max. “Oren, wake up!” But Oren did not wake up."
+     ],
+     [
+      "Jet flew to Grandma’s house as fast as he could. Soon Grandma came up the hill, and Pip, and Gus with his truck.",
+      "“He has to go to the hospital,” said Grandma. A hospital is a big house where doctors help people who are ill.",
+      "“I can drive,” said Gus. To drive is to make a car or a truck go where you want."
+     ],
+     [
+      "So Gus put Oren in the back of his truck, on a soft bed of grass, and Max sat next to him. Gus did not drive fast. He did not want the truck to jump on the stones of the road.",
+      "Artus sat next to Gus. Pip and Jet flew over them, in the dark, all the way to the town."
+     ],
+     [
+      "“Is it because he is so old?” asked Artus.",
+      "“No,” said Max. He did not look up. “It is the fight in the den. Oren gave all his magic against Vorn’s wind, to keep us safe. And Oren is old. His magic can’t come back on its own now.”"
+     ],
+     [
+      "The hospital was big and white, with lights in every window. Gus stopped the truck at the door.",
+      "People in white coats came out and took Oren inside. Max went with them. He did not let go of Oren’s hand, not for one moment."
+     ]
+    ],
+    stretch: [
+     "tower"
+    ]
+   },
+   end: {
+    title: "At the Hospital",
+    pages: [
+     [
+      "Inside the hospital, everything was white and clean, and there was a smell of soap. Oren lay in a white bed in a little room, and a doctor looked at him for a long time.",
+      "Then she looked at Max. “Are you his son?” she asked.",
+      "Max did not know what to say. “Yes,” he said at last. “Something like that.”"
+     ],
+     [
+      "The doctor looked at Oren’s eyes and his hands. For a long time she was listening to his body.",
+      "“His eyes are good,” she said. “His hands are good. They’re cold, but they’re good. Nothing is broken. Nothing is ill. I don’t understand it.”"
+     ],
+     [
+      "“You can’t see it,” said Max. “It isn’t something in his body. It is his magic. It is going out, like a fire with no more wood.”",
+      "The doctor looked at Max for a long time. She did not believe in magic. But she did not say that."
+     ],
+     [
+      "Outside the window of Oren’s room there was a little garden. In the garden there were red flowers, and over the flowers there was a hummingbird.",
+      "A hummingbird is a very, very small bird, as small as a bee. It moves its wings so fast that you can’t see them, and it can stay in one place in the air, like magic."
+     ],
+     [
+      "Max looked at the hummingbird. It flew to the window, and it was there in the air, right next to Max’s face. It did not fly away.",
+      "“They’re not afraid of me now,” said Max in a quiet voice. “The animals. Not now. Not after Sunday.”",
+      "“Because you are not the same,” said Artus."
+     ],
+     [
+      "All night they sat with Oren. Gus went home to his farm. Pip and Jet slept on the roof of the hospital, and in the morning the people in the street looked up and could not believe their eyes.",
+      "But Oren did not wake up."
+     ]
+    ],
+    stretch: [
+     "hummingbird",
+     "smell"
+    ]
+   }
+  },
+  {
+   id: "wh-nurse",
+   chapter: 16,
+   targets: [
+    "nurse",
+    "fairy",
+    "whale",
+    "hadn't"
+   ],
+   mid: {
+    title: "The Old Nurse",
+    pages: [
+     [
+      "In the morning a nurse came into the room. A nurse is a person who helps doctors, and looks after people in a hospital.",
+      "She was very old, with white hair and a kind face. She looked at Oren for a long time, and then she looked at Max’s black hand. Max put his hand in his pocket, but it was too late."
+     ],
+     [
+      "“I hadn’t seen a hand like that for fifty years,” she said. “Not from the time I was a girl.”",
+      "“You know about magic?” said Artus.",
+      "“I was a child at a school for magic, long ago,” said the nurse. “A school by the sea. Later I was the nurse there. I know why Oren is ill. His magic is going out.”"
+     ],
+     [
+      "“Can you help him?” asked Max.",
+      "The nurse looked at the floor. “No nurse can help him,” she said. “No doctor. Not with all the things in this hospital. Only something very old can help him. Something as old as the sea.”"
+     ],
+     [
+      "Max stood up. His face went white. “As old as the sea,” he said. “I know that. My grandma said that. In a story.”",
+      "The nurse looked at him. “What kind of story?”",
+      "“A fairy story,” said Max. A fairy story is an old story with magic in it, a story for children."
+     ],
+     [
+      "“Tell us,” said Artus.",
+      "So Max sat down on Oren’s bed. He closed his eyes, and he began. And his voice was not the voice of an old man now. It was the voice of a little boy, in a little house by the sea, at night."
+     ]
+    ],
+    stretch: []
+   },
+   end: {
+    title: "Grandma’s Fairy Story",
+    pages: [
+     [
+      "“At the end of the sea, where the ice begins,” said Max, “under the ice, in the deep, deep water, lives an old whale.",
+      "“A whale is the biggest animal in the world. Bigger than a house. Bigger than a ship. And no whale is as old as she is. She is as old as the sea.”"
+     ],
+     [
+      "“The old whale sings. She sings all the time, day and night, very low, and her song goes all over the sea.",
+      "“And if you lose something, and you go to the old whale, she sings it back. Anything at all. A boat. A friend. A home.”"
+     ],
+     [
+      "Max opened his eyes. “That was the end of the story,” he said. “I always asked my grandma, could the whale sing back my mum and dad? And she always said: maybe. But you must give her something too. A song for a song.”",
+      "Nobody said anything for a moment."
+     ],
+     [
+      "“It is only a fairy story,” said Max. “I hadn’t thought about it for seventy years. I was a little boy. I could believe anything.”",
+      "“My grandma never told me a fairy story that wasn’t true,” said Artus. “Did yours?”"
+     ],
+     [
+      "Max looked at him. Then he looked at the old nurse. She smiled at him.",
+      "“I hadn’t heard that story for a long, long time,” she said. “Every child at Oren’s school knew it. We all wanted to find the whale. Nobody ever did.”",
+      "“Because nobody ever went,” said Max. And he stood up."
+     ],
+     [
+      "Pip and Jet were ready on the roof of the hospital. Pip put his head down so that Artus and Max could climb on his back.",
+      "“Look after him,” Max said to the nurse. She held Oren’s cold hand.",
+      "“Find the whale,” she said. “And come back.” And the two dragons flew up into the morning, over the town, towards the sea."
+     ]
+    ],
+    stretch: []
+   }
+  },
+  {
+   id: "wh-ice",
+   chapter: 16,
+   targets: [
+    "plane",
+    "you've"
+   ],
+   mid: {
+    title: "Over the Sea",
+    pages: [
+     [
+      "They flew all day over the sea. Pip was very strong, and he flew fast. Jet flew next to him. He was not as big, but he did not want to be last.",
+      "Below them, the sea was blue and then grey, and the wind was more and more cold."
+     ],
+     [
+      "In the afternoon, a plane came across the sky. A plane is like a big bus with wings that can fly in the sky, high up in the clouds.",
+      "The plane was much bigger than Pip. It made a lot of sound, and Jet flew right up to it to look in the windows.",
+      "Inside the plane, the people looked out at Jet, and Jet looked in at the people. A little boy put up his hand to him. Jet put up his tail."
+     ],
+     [
+      "“Jet!” shouted Artus. “Come back! The plane is too fast!”",
+      "But Jet came back with a big smile. “I was as fast as a plane!” he said. “For one moment, I was as fast as a plane!”"
+     ],
+     [
+      "Max sat behind Artus on Pip’s back. He did not talk much. He looked down at the sea all the time.",
+      "“You don’t like the sea,” said Artus.",
+      "“The sea took my home,” said Max. “I haven’t been near it from that night to this one. Not once.”"
+     ],
+     [
+      "In the evening, they saw something white at the end of the sea. It was ice. Ice everywhere they could look, white and blue under the evening sun.",
+      "“The end of the sea,” said Max, “where the ice begins.”"
+     ]
+    ],
+    stretch: []
+   },
+   end: {
+    title: "The Walrus Knows",
+    pages: [
+     [
+      "Pip came down on the ice. It was very cold. Jet made a little fire, and they all sat near it.",
+      "Then something came across the ice. Lots of little animals, black and white, walking like little men in coats. They were penguins.",
+      "A penguin is a bird that can’t fly. It swims in the cold sea, and on the ice it walks like it is a little late."
+     ],
+     [
+      "The penguins came right up to the fire. One of them stood next to Max and looked up at him. Then it sat down on his boot, to keep warm.",
+      "“Well,” said Max. He did not move. “Look at that.”"
+     ],
+     [
+      "Then there was a big sound from the water. A huge brown animal came up out of the sea, up on the ice. It had two long white teeth and a face full of hair. It was a walrus.",
+      "A walrus is a very big, very heavy animal that lives in the cold sea, and its two long teeth help it to climb out on the ice."
+     ],
+     [
+      "The walrus looked at them for a long time. “You’ve come a long way,” it said, in a big, deep voice. “Dragons. A boy. And an old man. Why?”",
+      "“We are looking for the old whale,” said Artus."
+     ],
+     [
+      "The walrus did not say anything for a long time. “You’ve heard the fairy story,” it said at last. “Well, it is true. The old whale is down there, under the ice. In the deep, deep water. In the dark.”",
+      "It looked at Max’s black hand. “But you can’t go down in the deep sea, old man. Not with a hand like that. Not with magic that is so small.”"
+     ],
+     [
+      "“You’ve seen my hand,” said Max. “Now look at this.” He took off his glove, and he held his black hand out over the sea.",
+      "For a moment there was nothing. Then a little light came out of his hand, a little round light, like a ball of glass, and it went down on the water.",
+      "“It is small,” said Max. “But it is all I have. And it is enough.”"
+     ]
+    ],
+    stretch: [
+     "glove",
+     "penguin",
+     "penguins",
+     "walrus"
+    ]
+   }
+  },
+  {
+   id: "wh-water",
+   chapter: 16,
+   targets: [
+    "weren't",
+    "i've"
+   ],
+   mid: {
+    title: "Into the Sea",
+    pages: [
+     [
+      "The ball of light got bigger and bigger. Soon it was as big as a room, and it sat on the water like a big round glass house.",
+      "“Inside,” said Max. “All of you. Pip too. It is a ball of air. In there, we can go down into the sea.”"
+     ],
+     [
+      "They climbed into the ball of air: Artus, Jet, Pip and Max. Inside it was warm and dry. Then, very slowly, the ball went down under the water.",
+      "The walrus looked at them until they were gone. The penguins weren’t afraid. They swam around the ball, very fast, like little black and white fish."
+     ],
+     [
+      "Max held out his black hand, and the ball of air followed it down. His face was white. His hand was not still.",
+      "“Are you all right?” asked Artus.",
+      "“No,” said Max. “I’ve never been in the sea. Never, after the storm. Every night for seventy years, I’ve had the same dream. The sea comes into my house, and nobody hears me.”"
+     ],
+     [
+      "Artus took his other hand, the one that was not black. “I can hear you,” he said. “We all can.”",
+      "Max held Artus’s hand very hard. But the ball of air did not stop. It went down and down.",
+      "Pip put his big warm head next to Max. Jet sat on his other side. Nobody said anything. They did not have to."
+     ],
+     [
+      "The water was blue, then green, then blue again. Little fish swam by the ball of air. They weren’t afraid of it.",
+      "“Look!” said Jet. “Look at those!”"
+     ]
+    ],
+    stretch: [
+     "penguins",
+     "storm",
+     "walrus"
+    ]
+   },
+   end: {
+    title: "The Seahorses",
+    pages: [
+     [
+      "Outside the ball, there were lots of little animals. They were very small, and they stood up in the water like little horses, with long tails that went round and round.",
+      "“Seahorses,” said Max. “My grandma told me about them. A seahorse is a little fish with a head like a horse.”"
+     ],
+     [
+      "The seahorses swam around the ball of air. One of them came right up to the glass next to Max. Then it turned and swam away, down into the water. Then it came back again.",
+      "“It wants us to follow it,” said Artus."
+     ],
+     [
+      "So the ball of air followed the seahorses down. The water was more and more dark. And then, all around them, there were lights. Pink lights, blue lights, white lights, going up and down in the water.",
+      "“Jellyfish,” said Max. A jellyfish is a soft sea animal, like a little soft hat, and some of them can make their own light."
+     ],
+     [
+      "The jellyfish were beautiful. They weren’t like fish at all. They had long thin legs that went down below them, and they went through the water like music.",
+      "“Don’t touch them,” said Max. “Some of them can hurt you.”",
+      "But the jellyfish weren’t there to hurt anyone. They made a path of light down into the dark, and the seahorses swam along it."
+     ],
+     [
+      "“I’ve never seen anything like this,” said Max. His voice was different now. “I’ve had my home by the sea all my life, and I never knew it was like this.”",
+      "“You never looked,” said Pip.",
+      "“No,” said Max. “I was always too angry to look.”"
+     ],
+     [
+      "Then the seahorses stopped. Below them, the path of light went into the dark, and the dark was very deep and very black. The seahorses weren’t going on.",
+      "“This is where they stop,” said Max. “Now we go alone.”"
+     ]
+    ],
+    stretch: [
+     "jellyfish",
+     "seahorse",
+     "seahorses"
+    ]
+   }
+  },
+  {
+   id: "wh-deep",
+   chapter: 16,
+   targets: [
+    "we've"
+   ],
+   mid: {
+    title: "The Deep Dark",
+    pages: [
+     [
+      "The ball of air went down into the dark. Now there was no light at all, only the little light of the ball, and the water all around them was as black as night.",
+      "Jet made a little green fire on his nose, so they could see. It was not much light, but it was something.",
+      "It was very quiet. There were no fish now, no seahorses and no jellyfish. Only the dark, and the cold, and the little ball of air going down."
+     ],
+     [
+      "“We’ve come a long way,” said Jet. “How much more?”",
+      "“I don’t know,” said Max. “Nobody knows. Nobody ever came this deep.”",
+      "His face was wet. The ball of air was not as big as before."
+     ],
+     [
+      "“Max,” said Artus. “The ball. It is not as big now.”",
+      "“I know,” said Max. “My magic is not strong. It isn’t enough to go down for ever.” He held up his black hand, and the ball got a little bigger again. But Max looked very tired."
+     ],
+     [
+      "Then, in the dark, there was a little light. It came towards them, up and down, up and down, like a torch in the hand of somebody walking.",
+      "Under the light there was a mouth. A big mouth, with lots of long thin teeth."
+     ],
+     [
+      "“What is that?” said Jet. He went behind Pip.",
+      "“An anglerfish,” said Max. “It lives in the deep dark. It has a light on its head, and other fish follow the light, and then it eats them.”",
+      "“And we followed the light,” said Pip.",
+      "Jet put his little fire out at once. Now there was only the light of the anglerfish, going up and down in the dark, more and more near."
+     ]
+    ],
+    stretch: [
+     "anglerfish",
+     "jellyfish",
+     "seahorses"
+    ]
+   },
+   end: {
+    title: "A Light in the Dark",
+    pages: [
+     [
+      "The anglerfish swam around the ball of air. It looked in at them with its little eyes. It opened its big mouth.",
+      "Then it closed its mouth again. It was not a very big fish. The ball of air was too big for it to eat, and it knew that."
+     ],
+     [
+      "“We’ve met worse,” said Pip. “We’ve met Grax.”",
+      "Max laughed, a small tired laugh. “That is true,” he said. “You’ve met the worst. Me.”"
+     ],
+     [
+      "The anglerfish swam away into the dark, with its little light. And then something else came. Something very big and very thin, like a huge black coat with wings.",
+      "It swam under the ball of air, and then, very slowly, it began to carry the ball down, down, down.",
+      "“A manta ray,” said Max. “A manta ray is a big thin fish that flies through the water like a bird.”"
+     ],
+     [
+      "“Is it a friend?” asked Artus.",
+      "“I think so,” said Max. “It is carrying us. We’ve got help now.”",
+      "The manta ray took them down and down, down to the end of the sea. Max did not have to hold the ball by himself now. He sat down, very tired, with his black hand on his legs."
+     ],
+     [
+      "Then they heard it. Very low, so low that it was almost not a sound. It went through the water, and through the ball of air, and through their bodies.",
+      "It was a song. A very old, very low song.",
+      "“We’ve found her,” said Max. “We’ve found the whale.”"
+     ],
+     [
+      "Artus looked at Max. Max was very tired, and his hand was not still. But his face was not afraid now.",
+      "“We’ve done it,” said Artus. “We are in the deep sea, and we are all right. You did that, Max. Your magic did that.”",
+      "“Our magic,” said Max. “Jet’s light. Pip’s warm head. Your hand. It was never only my magic.”"
+     ]
+    ],
+    stretch: [
+     "anglerfish",
+     "manta",
+     "ray"
+    ]
+   }
+  },
+  {
+   id: "wh-song",
+   chapter: 16,
+   targets: [
+    "you're"
+   ],
+   mid: {
+    title: "The Guards of the Deep",
+    pages: [
+     [
+      "The manta ray swam away. And out of the dark came two more animals.",
+      "The first one was long and grey, with little white stars on its grey back. On its head it had one long white tooth, like a sword. It was a narwhal. A narwhal is a kind of whale with one very long tooth."
+     ],
+     [
+      "The second one was black and white, and very big, with a lot of teeth. It was an orca. An orca is a big black and white whale, very fast and very strong, and other animals are afraid of it.",
+      "The narwhal and the orca swam right up to the ball of air, one on each side. They did not let it go on."
+     ],
+     [
+      "“Who are you?” said the orca. Its voice was cold. “Nobody comes down here.”",
+      "“We are looking for the old whale,” said Artus. “Our friend Oren is ill. His magic is going out.”",
+      "“Lots of people look for the old whale,” said the orca. “Nobody finds her. Go home.”"
+     ],
+     [
+      "The narwhal looked at Max with its little dark eyes. “You,” it said. “I know your face. You’re the one who took the magic of the sea, long ago. With a black ring.”",
+      "“Yes,” said Max. “I took it. That is true.”"
+     ],
+     [
+      "“You’re here to take more,” said the orca.",
+      "“No,” said Max. “I am not here to take. I am here to give.”",
+      "The narwhal and the orca looked at each other for a long time. Then, very slowly, they swam to one side."
+     ]
+    ],
+    stretch: [
+     "manta",
+     "narwhal",
+     "orca",
+     "ray",
+     "ring"
+    ]
+   },
+   end: {
+    title: "A Song for a Song",
+    pages: [
+     [
+      "And then they saw her. The old whale.",
+      "She was bigger than anything Artus had ever seen. Bigger than a house. Bigger than Oren’s tower. Her body went a long way into the dark, and they could not see the end of it. Her body was grey and old, and her eye was as big as a door."
+     ],
+     [
+      "The old whale looked at them with her huge eye. And her song was different. Now it had words in it.",
+      "“Max,” said the whale, in her song. Her voice was so low that it went through the ground. “Little Max. You’re very old now. And you’re very late.”",
+      "“You know me?” said Max."
+     ],
+     [
+      "“I know everybody who ever had a home by the sea,” said the whale. “I know your grandma. She came to the sea every evening, after the storm, and she told me about you. Every evening, for years. Her little boy, who went away.”",
+      "Max could not say anything."
+     ],
+     [
+      "“She always said: one day he will come back,” said the whale. “He is a good boy. He is only sad. One day he will come back.” The whale looked at Max for a long time. “And you’re here.”",
+      "Max cried then. He cried like a little boy, with his face in his hands, the white hand and the black one."
+     ],
+     [
+      "“What do you want, Max?” said the whale.",
+      "“My teacher, Oren,” said Max. “His magic is going out. Sing it back. Please. And you can have my magic. All of it. A song for a song.”",
+      "“All of it?” said the whale. “You will never do magic again.”",
+      "“I know,” said Max. “I want to give it. It is the first thing I ever gave.”"
+     ],
+     [
+      "So the old whale began to sing. And Max held up his black hand. A little light came out of it, and went into the song. Then more light, and more, until all the magic in Max went out of him, into the song of the whale.",
+      "And as it went, the black on his hand went too. Little by little the black went away, until his hand was just a hand. An old man’s hand. White and clean."
+     ]
+    ],
+    stretch: [
+     "storm",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "wh-home",
+   chapter: 16,
+   targets: [
+    "dress",
+    "skirt"
+   ],
+   mid: {
+    title: "Oren Wakes Up",
+    pages: [
+     [
+      "A long way away, in the white hospital, the old nurse sat by Oren’s bed. She had on a white dress, the dress of a nurse, and she held his hand.",
+      "And then the song came. It came through the sea and the land, through the walls of the hospital, very low. Only the nurse heard it. She knew it at once."
+     ],
+     [
+      "Oren opened his eyes.",
+      "His face was not grey now. His hands were warm. He sat up in his bed and looked at the nurse. “Where am I?” he said. “And where is Max?”",
+      "“He went to find the whale,” said the nurse. And she began to cry and laugh at the same time."
+     ],
+     [
+      "In the deep sea, the manta ray took the ball of air up again, all the way to the ice. The walrus and the penguins were there. The penguins jumped all over Max.",
+      "But the ball of air was as big as before. It was not Max’s magic any more. It was the whale’s song that held it."
+     ],
+     [
+      "They flew home all night. Max sat behind Artus on Pip’s back, and he looked down at the sea all the way. But now he was not afraid of it.",
+      "“No more magic,” said Artus. “Are you sad?”",
+      "Max looked at his hand. His white, clean hand. “No,” he said. “I have two hands now. That is a lot of magic for one old man.”"
+     ],
+     [
+      "In the morning, they came down on the roof of the hospital. Oren was at the window. And when he saw Max, he put out his hands.",
+      "“You came,” said Oren. “When I was ill, you came for me.”",
+      "“Yes,” said Max. “Somebody had to.”"
+     ]
+    ],
+    stretch: [
+     "manta",
+     "penguins",
+     "ray",
+     "walrus"
+    ]
+   },
+   end: {
+    title: "Sunday in the Park",
+    pages: [
+     [
+      "The next Sunday, everybody went to the park for a picnic. Grandma came in her best blue skirt. A skirt is what a woman or a girl wears around her legs, from the middle of her body down.",
+      "Gus came with a basket of food. Pip and Jet came, and Rubi, and Sunny, and all the little sky dragons."
+     ],
+     [
+      "The little girl from the swing was there too, in a pink dress. A dress is like a long shirt and a skirt together, all in one piece.",
+      "She ran up to Max. “Old man!” she said. “Your hand! It isn’t black now!”",
+      "“No,” said Max. “I gave the black away.”"
+     ],
+     [
+      "Oren sat in the sun with the old nurse. She had a new dress for the picnic, a green one. They told each other about the school by the sea, and about the children they knew long ago. Some of those children were old now. Some were not here any more."
+     ],
+     [
+      "Max had a big box with him. In the box there were toys, all made of wood, with no magic at all. A gorilla. A red panda. A penguin, a walrus, a seahorse. And a very, very big whale.",
+      "“For the children,” said Max. “In the hospital. They need something to play with.”"
+     ],
+     [
+      "After the picnic, Max went on the swing, and the little girl pushed him. Grandma sat on the slide in her skirt and came down it, very fast, and everybody laughed.",
+      "Jet sat with Artus in the grass. “Do you think Max is good now?” he asked.",
+      "“I think he is Max now,” said Artus. “That is better.”"
+     ],
+     [
+      "That evening, the red panda sat in the big tree by Oren’s tower. Max sat under it, with his new hand on its soft fur.",
+      "But up in the sky, a long way away, a grey cloud went across the stars. Very slowly. Like something that was looking for something."
+     ]
+    ],
+    stretch: [
+     "basket",
+     "gorilla",
+     "panda",
+     "penguin",
+     "seahorse",
+     "tower",
+     "walrus"
     ]
    }
   }

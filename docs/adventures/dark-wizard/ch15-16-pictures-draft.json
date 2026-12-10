@@ -1,0 +1,716 @@
+{
+ "batch": "ch15-16",
+ "for": "claude/ch15-16-story",
+ "source": "docs/adventures/dark-wizard/story-source.js (chapters 15 and 16)",
+ "waitingFor": "The creature vote (new-creatures-20261207). Each item lists its new creatures; scripts fill in the winning look as a reference, then the queue moves to art-queue/ch15-16.json on art/ch15-16.",
+ "output": {
+  "width": 1248,
+  "height": 832,
+  "quality": 84
+ },
+ "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy the letters or labels from the reference sheet. Characters: Artus (C) curly ginger hair, red scarf, armour. Pip (D) big orange dragon with brown saddle; flies with big wings with gold edges. BIG JET: Jet has grown. Use the picture jet-stage-1 as his reference, NOT the small Jet (E) on the sheet: the same red dragon with cream belly, cream horns, leaf-green wings and amber eyes, now about one and a half times as tall as Artus, slim and young, always clearly smaller than Pip; he cannot carry Artus. SUNNY: a tiny gold baby dragon with big eyes, as in sk-hatch-b, small enough to sit in Jet's claws. Grandma (F) old pink dragon with glasses and a yellow scarf, always a dragon. Oren (G) old wizard in a blue starry robe. Gus (H) friendly giant farmer. RUBI the big red dragon in B, queen of the sky dragons. FLINT a young blue dragon, a little smaller than Big Jet, cheeky grin. VORN huge, long, thin storm dragon, dark blue-grey scales, cold silver eyes, torn wing edge, lightning sparks around his horns, a black stone on a chain round his neck; in the city he is a tall old man in a long grey coat with silver eyes.  MAX (chapters 15-16): the old toy maker from the picture toy-maker, very old, thin, kind but tired; his LEFT hand is black like an old fire (until the very last pictures). In chapter 15 parts 1-2 he wears an old grey coat with holes and his white hair is long and wild; from part 3 on he is clean, with smooth white hair, and from part 4 on he wears the outfit in max-new (white shirt, brown trousers, brown jacket, brown boots, small grey bag). THE OLD NURSE: use old-nurse. THE GIRL FROM THE PARK: use park-girl. NEW ANIMALS: use the attached creature picture for each new animal, the same animal painted in this scene's style, not a copy of its pose.",
+ "globalReferences": [
+  "docs/adventures/dark-wizard/references-ch11-12.png"
+ ],
+ "items": [
+  {
+   "id": "max-new",
+   "out": "assets/adventures/dark-wizard/max-new.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp"
+   ],
+   "creatures": [],
+   "prompt": "Old Max, full body, on a plain warm cream background: the toy maker from the picture toy-maker, now clean and calm, with smooth white hair, a white shirt, brown trousers, a warm brown jacket with a pocket on each side, brown boots and a small grey bag on a strap over his shoulder. His left hand is black like an old fire and has no glove. A small shy smile.",
+   "mustShow": [
+    "old Max full body",
+    "black left hand",
+    "brown jacket",
+    "grey bag"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": "",
+   "output": {
+    "width": 832,
+    "height": 1248,
+    "quality": 84
+   }
+  },
+  {
+   "id": "old-nurse",
+   "out": "assets/adventures/dark-wizard/old-nurse.webp",
+   "references": [],
+   "creatures": [],
+   "prompt": "A very old, kind nurse, full body, on a plain warm cream background: a small old woman with white hair tied up, a white nurse dress, soft shoes and a kind, clever face, like a grandma who knows magic.",
+   "mustShow": [
+    "old nurse full body",
+    "white dress"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": "",
+   "output": {
+    "width": 832,
+    "height": 1248,
+    "quality": 84
+   }
+  },
+  {
+   "id": "park-girl",
+   "out": "assets/adventures/dark-wizard/park-girl.webp",
+   "references": [],
+   "creatures": [],
+   "prompt": "A little girl of about six, full body, on a plain warm cream background: short brown hair with a red clip, a pink dress, a big gap-toothed smile, hands on her hips, bossy and brave.",
+   "mustShow": [
+    "little girl full body",
+    "pink dress"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": "",
+   "output": {
+    "width": 832,
+    "height": 1248,
+    "quality": 84
+   }
+  },
+  {
+   "id": "mx-mon-a",
+   "out": "assets/adventures/dark-wizard/mx-mon-a.webp",
+   "references": [
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "red-panda"
+   ],
+   "prompt": "Morning. Oren's tall stone tower on a green hill, a big old tree next to it. On a high branch sit a red squirrel and a red panda. Artus, Big Jet and Oren walk up the path to the tower door.",
+   "mustShow": [
+    "tower",
+    "big old tree",
+    "red squirrel",
+    "red panda",
+    "Artus",
+    "Big Jet",
+    "Oren"
+   ],
+   "mustNotShow": [
+    "Max"
+   ],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-mon-b",
+   "out": "assets/adventures/dark-wizard/mx-mon-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "red-panda"
+   ],
+   "prompt": "The round top room of the tower, now tidy: toys stand in lines on the table (toy cows, pigs, owls, foxes and lots of little toy dragons). Old Max in his old grey coat with holes, long wild white hair, holds his black hand out of the open window towards the red panda on a branch, but the red panda runs up the tree. Artus and Big Jet watch, sad.",
+   "mustShow": [
+    "old Max in grey coat with holes",
+    "toys in lines",
+    "red panda running away",
+    "Artus",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-tue-a",
+   "out": "assets/adventures/dark-wizard/mx-tue-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "A small, old stone bathroom in the tower. A white toilet full of toy wheels. Big Jet lies on his back on the floor, laughing. Grandma holds a big piece of white soap and a towel. Old Max with long wild hair and a dirty face looks at the floor. Artus laughs too.",
+   "mustShow": [
+    "toilet full of toy wheels",
+    "Big Jet laughing on the floor",
+    "Grandma with soap and towel",
+    "old Max",
+    "Artus"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-tue-b",
+   "out": "assets/adventures/dark-wizard/mx-tue-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "The landing outside the bathroom door, a little steam coming out. Old Max steps out clean, with wet smooth white hair and a clean face, pulling a black glove onto his left hand. Grandma, Oren, Artus and Big Jet smile at him.",
+   "mustShow": [
+    "clean old Max with wet white hair",
+    "black glove",
+    "Grandma",
+    "Oren",
+    "Artus",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-wed-a",
+   "out": "assets/adventures/dark-wizard/mx-wed-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp"
+   ],
+   "creatures": [
+    "red-panda"
+   ],
+   "prompt": "Max's tidy room in the morning. Artus stands behind old Max and brushes his long white hair. Grandma holds out a new white shirt, brown trousers and warm socks. Max holds his old grey coat with holes close to him, like a child with a teddy. Outside the window the red panda looks in from its branch.",
+   "mustShow": [
+    "Artus brushing Max's hair",
+    "old grey coat with holes",
+    "white shirt and brown trousers",
+    "Grandma",
+    "red panda outside"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-wed-b",
+   "out": "assets/adventures/dark-wizard/mx-wed-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/toy-maker.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "Evening by the fire in the tower. Grandma gives old Max a small grey bag made from his old coat. Max wears a new white shirt, brown trousers and warm socks, and he looks at the bag with wet eyes. Artus brushes Big Jet's back with a hair brush; Jet looks very happy.",
+   "mustShow": [
+    "grey bag",
+    "Max in white shirt and brown trousers",
+    "Grandma",
+    "Artus brushing Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-thu-a",
+   "out": "assets/adventures/dark-wizard/mx-thu-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "A clothes shop in a long city street. Old Max in his new brown jacket and brown boots looks at himself in the shop window and does not know the kind old man he sees. Oren and Artus stand behind him. Through the window a train goes by with Big Jet sitting on its roof, wings open.",
+   "mustShow": [
+    "Max in brown jacket and boots",
+    "his reflection",
+    "Oren",
+    "Artus",
+    "Big Jet on a train roof"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-thu-b",
+   "out": "assets/adventures/dark-wizard/mx-thu-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "gorilla",
+    "meerkat"
+   ],
+   "prompt": "The city zoo. A big glass wall; behind it, alone on the grass, a gorilla holding an old ball. The gorilla puts his big black hand on the glass, right where old Max puts his black hand on the other side. Max smiles a little. Meerkats peep from their holes behind. Artus and Big Jet watch.",
+   "mustShow": [
+    "gorilla with an old ball",
+    "hands on the glass",
+    "old Max smiling",
+    "meerkats",
+    "Artus",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-fri-a",
+   "out": "assets/adventures/dark-wizard/mx-fri-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "toucan"
+   ],
+   "prompt": "Grandma's warm kitchen on a rainy day. Old Max turns eggs round and round in a bowl with a fork, very fast. Artus cuts fruit; Big Jet eats a piece. Grandma smiles. Outside the rainy window sits a toucan, looking in at the fruit.",
+   "mustShow": [
+    "Max with a fork and bowl",
+    "Artus cutting fruit",
+    "Big Jet",
+    "Grandma",
+    "toucan at the window"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-fri-b",
+   "out": "assets/adventures/dark-wizard/mx-fri-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "toucan"
+   ],
+   "prompt": "A big pink cake on Grandma's table, cut into pieces. The toucan flies out of the window with one piece in its big nose. Old Max cuts his piece in two with his fork and gives one half to Big Jet. Artus, Grandma and Oren watch.",
+   "mustShow": [
+    "pink cake",
+    "toucan with a piece of cake",
+    "Max giving half to Big Jet",
+    "Artus",
+    "Grandma",
+    "Oren"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-sat-a",
+   "out": "assets/adventures/dark-wizard/mx-sat-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "platypus"
+   ],
+   "prompt": "A sunny park full of children. A playground with a swing, a slide and ropes to climb. Old Max in his brown jacket stands by the playground and looks at it. Artus, Big Jet and Oren are with him. In a pond nearby a platypus looks up at Max.",
+   "mustShow": [
+    "playground with swing and slide",
+    "old Max",
+    "Artus",
+    "Big Jet",
+    "Oren",
+    "platypus in a pond"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-sat-b",
+   "out": "assets/adventures/dark-wizard/mx-sat-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/adventures/dark-wizard/park-girl.webp"
+   ],
+   "creatures": [],
+   "prompt": "Old Max comes down the slide very fast, legs in the air, his brown jacket flying up over his head, laughing a big laugh. The little girl from the park and lots of children laugh and clap. Artus laughs too.",
+   "mustShow": [
+    "Max on the slide",
+    "the little girl",
+    "children laughing",
+    "Artus"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-sun-a",
+   "out": "assets/adventures/dark-wizard/mx-sun-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp",
+    "assets/adventures/dark-wizard/park-girl.webp"
+   ],
+   "creatures": [],
+   "prompt": "The path by the tower on a sunny Sunday. Artus rides a red bike with silver wheels and a little wooden dragon on it. Old Max watches, his hands up, smiling. Big Jet runs next to the bike. The little girl comes up the hill with a football.",
+   "mustShow": [
+    "Artus on a red bike",
+    "old Max",
+    "Big Jet",
+    "little girl with a football"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "mx-sun-b",
+   "out": "assets/adventures/dark-wizard/mx-sun-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp"
+   ],
+   "creatures": [
+    "red-panda"
+   ],
+   "prompt": "Evening under the big tree by the tower, the sun low and red. Old Max sits in the grass, tired and happy, and the red panda sits right next to him while he touches its soft fur. Oren sits beside them. A football lies in the grass.",
+   "mustShow": [
+    "old Max",
+    "red panda next to him",
+    "Oren",
+    "football"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-ill-a",
+   "out": "assets/adventures/dark-wizard/wh-ill-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "Night. Gus drives his truck slowly down a road towards the lights of a town. Oren lies in the back on a bed of grass, grey-faced; old Max sits next to him and holds his hand. Artus sits next to Gus. Pip and Big Jet fly above in the dark.",
+   "mustShow": [
+    "Gus's truck",
+    "Oren lying in the back",
+    "Max holding his hand",
+    "Artus",
+    "Pip and Big Jet flying"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-ill-b",
+   "out": "assets/adventures/dark-wizard/wh-ill-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp"
+   ],
+   "creatures": [
+    "hummingbird"
+   ],
+   "prompt": "A clean white hospital room. Oren lies in a white bed with a grey face. A woman doctor in a white coat looks at old Max, who holds Oren's hand. Outside the window, in a little garden with red flowers, a hummingbird stays in the air right next to Max's face. Artus stands by the bed.",
+   "mustShow": [
+    "Oren in a hospital bed",
+    "doctor",
+    "old Max",
+    "hummingbird at the window",
+    "Artus"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-nurse-a",
+   "out": "assets/adventures/dark-wizard/wh-nurse-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/adventures/dark-wizard/old-nurse.webp"
+   ],
+   "creatures": [],
+   "prompt": "The hospital room in the morning. The old nurse looks at old Max's black hand, and Max hides it in his pocket. Oren sleeps in the bed. Artus listens.",
+   "mustShow": [
+    "old nurse",
+    "Max's black hand",
+    "Oren asleep",
+    "Artus"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-nurse-b",
+   "out": "assets/adventures/dark-wizard/wh-nurse-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/adventures/dark-wizard/old-nurse.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "Morning on the hospital roof. Pip bends his head down; Artus and old Max climb onto his back. Big Jet is ready to fly. At a window below, the old nurse holds Oren's hand and looks up at them.",
+   "mustShow": [
+    "Pip with Artus and Max",
+    "Big Jet",
+    "old nurse at the window"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-ice-a",
+   "out": "assets/adventures/dark-wizard/wh-ice-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "High over a grey sea. Pip flies with Artus and old Max on his back. A big plane goes by in the sky; Big Jet flies right next to it, and a little boy in a plane window puts up his hand to him. Far ahead, a line of white ice.",
+   "mustShow": [
+    "Pip with Artus and Max",
+    "plane",
+    "Big Jet next to the plane",
+    "boy in the window",
+    "ice far away"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-ice-b",
+   "out": "assets/adventures/dark-wizard/wh-ice-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "penguin",
+    "walrus"
+   ],
+   "prompt": "Evening on white and blue ice by the sea. A little green fire; penguins stand around it, and one penguin sits on old Max's boot. A huge walrus with two long white teeth has come up on the ice. Old Max holds his black hand out over the water, and a little round light like a ball of glass goes down onto the sea. Artus, Pip and Big Jet watch.",
+   "mustShow": [
+    "penguins",
+    "penguin on Max's boot",
+    "walrus",
+    "light from Max's black hand",
+    "Artus",
+    "Pip",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-water-a",
+   "out": "assets/adventures/dark-wizard/wh-water-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "penguin"
+   ],
+   "prompt": "A huge round ball of air like a glass house going down into the blue-green sea. Inside it: Artus, old Max, Pip and Big Jet. Artus holds Max's other hand; Max's face is white with fear, his black hand held out. Penguins swim around the ball like fish.",
+   "mustShow": [
+    "ball of air under the sea",
+    "Artus holding Max's hand",
+    "Pip",
+    "Big Jet",
+    "penguins swimming"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-water-b",
+   "out": "assets/adventures/dark-wizard/wh-water-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "seahorse",
+    "jellyfish"
+   ],
+   "prompt": "Deeper in the sea: little seahorses lead the ball of air down, and glowing jellyfish, pink, blue and white, make a path of light into the dark. Inside the ball, Artus, old Max, Pip and Big Jet look out in wonder.",
+   "mustShow": [
+    "seahorses",
+    "glowing jellyfish path",
+    "ball of air",
+    "Artus",
+    "Max",
+    "Pip",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-deep-a",
+   "out": "assets/adventures/dark-wizard/wh-deep-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "anglerfish"
+   ],
+   "prompt": "Black deep water. The ball of air is smaller now. Big Jet has a little green fire on his nose. Outside, an anglerfish with a light on its head and lots of long thin teeth comes towards them. Old Max, very tired, holds up his black hand. Artus and Pip look out.",
+   "mustShow": [
+    "dark deep water",
+    "anglerfish with its light",
+    "Big Jet with green fire on his nose",
+    "tired old Max",
+    "Artus",
+    "Pip"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-deep-b",
+   "out": "assets/adventures/dark-wizard/wh-deep-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "manta-ray"
+   ],
+   "prompt": "A huge manta ray swims under the ball of air and carries it down into the dark, like a big black coat with wings. Inside, old Max sits down, very tired, his black hand on his legs; Artus, Pip and Big Jet listen to a very low song.",
+   "mustShow": [
+    "manta ray carrying the ball",
+    "tired old Max",
+    "Artus",
+    "Pip",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-song-a",
+   "out": "assets/adventures/dark-wizard/wh-song-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [
+    "narwhal",
+    "orca"
+   ],
+   "prompt": "Deep dark sea. A narwhal with one long white tooth like a sword and a big orca swim right up to the ball of air, one on each side, and block the way. Inside, old Max faces them calmly; Artus, Pip and Big Jet stand behind him.",
+   "mustShow": [
+    "narwhal",
+    "orca",
+    "ball of air",
+    "old Max",
+    "Artus",
+    "Pip",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-song-b",
+   "out": "assets/adventures/dark-wizard/wh-song-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "The old whale, bigger than a tower, fills the dark; only her huge, gentle, very old eye is near the ball of air. Inside the ball, old Max holds up his hand and warm light pours out of it into the water; the black is going from his hand. Artus, Pip and Big Jet watch.",
+   "mustShow": [
+    "huge old whale's eye",
+    "light pouring from Max's hand",
+    "Artus",
+    "Pip",
+    "Big Jet"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-home-a",
+   "out": "assets/adventures/dark-wizard/wh-home-a.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/adventures/dark-wizard/old-nurse.webp",
+    "assets/evolution/jet-stage-1.webp"
+   ],
+   "creatures": [],
+   "prompt": "The hospital room in the morning sun. Oren sits up in bed, warm and well, holding out his hands to old Max, who has just come in; Max's hands are both clean now. The old nurse cries and laughs. Artus stands at the door; Pip and Big Jet look in through the big window from the roof.",
+   "mustShow": [
+    "Oren awake in bed",
+    "old Max with clean hands",
+    "old nurse",
+    "Artus",
+    "Pip and Big Jet at the window"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  },
+  {
+   "id": "wh-home-b",
+   "out": "assets/adventures/dark-wizard/wh-home-b.webp",
+   "references": [
+    "assets/adventures/dark-wizard/max-new.webp",
+    "assets/adventures/dark-wizard/old-nurse.webp",
+    "assets/adventures/dark-wizard/park-girl.webp",
+    "assets/evolution/jet-stage-1.webp",
+    "assets/adventures/dark-wizard/sk-hatch-b.webp"
+   ],
+   "creatures": [],
+   "prompt": "A sunny picnic in the park. Grandma, in a blue skirt, comes down the slide very fast and everybody laughs. The little girl in her pink dress runs to old Max (both hands clean). Max has a box of wooden toys: a gorilla, a red panda, a penguin, a walrus, a seahorse and a big whale. Oren and the old nurse (in a green dress) sit in the sun. Gus with a basket of food; Pip, Big Jet, Rubi, tiny gold Sunny and little sky dragons play.",
+   "mustShow": [
+    "Grandma on the slide in a blue skirt",
+    "little girl in pink dress",
+    "Max with a box of wooden toys",
+    "Oren and the nurse",
+    "Gus",
+    "Pip",
+    "Big Jet",
+    "Sunny"
+   ],
+   "mustNotShow": [],
+   "status": "pending",
+   "attempts": 0,
+   "notes": ""
+  }
+ ]
+}

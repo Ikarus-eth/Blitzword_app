@@ -1,0 +1,1224 @@
+{
+ "version": "dark-wizard-ch1516-20261210-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1516",
+ "say": {},
+ "slow": [
+  "w:sock",
+  "w:pink",
+  "w:fork",
+  "w:bake",
+  "w:pond",
+  "w:orca",
+  "w:ray",
+  "w:i've",
+  "w:sloth",
+  "w:skirt",
+  "w:shirt",
+  "w:nurse"
+ ],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:tidy",
+   "text": "tidy"
+  },
+  {
+   "id": "m:tidy",
+   "text": "Tidy means that every thing is in its place."
+  },
+  {
+   "id": "w:bedroom",
+   "text": "bedroom"
+  },
+  {
+   "id": "m:bedroom",
+   "text": "A bedroom is the room where you sleep."
+  },
+  {
+   "id": "w:squirrel",
+   "text": "squirrel"
+  },
+  {
+   "id": "m:squirrel",
+   "text": "A squirrel is a small animal with a long soft tail. It lives in trees."
+  },
+  {
+   "id": "w:tuesday",
+   "text": "tuesday"
+  },
+  {
+   "id": "m:tuesday",
+   "text": "Tuesday is the day after Monday."
+  },
+  {
+   "id": "w:bathroom",
+   "text": "bathroom"
+  },
+  {
+   "id": "m:bathroom",
+   "text": "A bathroom is the room where you wash."
+  },
+  {
+   "id": "w:toilet",
+   "text": "toilet"
+  },
+  {
+   "id": "m:toilet",
+   "text": "A toilet is the big white thing in the bathroom that you sit on."
+  },
+  {
+   "id": "w:wash",
+   "text": "wash"
+  },
+  {
+   "id": "m:wash",
+   "text": "To wash is to make something clean with water."
+  },
+  {
+   "id": "w:soap",
+   "text": "soap"
+  },
+  {
+   "id": "m:soap",
+   "text": "Soap is what you put on your hands with water, to get them clean."
+  },
+  {
+   "id": "w:shower",
+   "text": "shower"
+  },
+  {
+   "id": "m:shower",
+   "text": "A shower rains water on you from above, so you can wash."
+  },
+  {
+   "id": "w:wednesday",
+   "text": "wednesday"
+  },
+  {
+   "id": "m:wednesday",
+   "text": "Wednesday is the day in the middle of the week."
+  },
+  {
+   "id": "w:brush",
+   "text": "brush"
+  },
+  {
+   "id": "m:brush",
+   "text": "A brush has lots of little hard hairs. It makes things clean and smooth."
+  },
+  {
+   "id": "w:shirt",
+   "text": "shirt"
+  },
+  {
+   "id": "m:shirt",
+   "text": "A shirt is what you wear on the top of your body."
+  },
+  {
+   "id": "w:trousers",
+   "text": "trousers"
+  },
+  {
+   "id": "m:trousers",
+   "text": "Trousers are what you wear on your legs."
+  },
+  {
+   "id": "w:sock",
+   "text": "sock"
+  },
+  {
+   "id": "m:sock",
+   "text": "A sock is what you wear on your foot, inside your shoe."
+  },
+  {
+   "id": "w:thursday",
+   "text": "thursday"
+  },
+  {
+   "id": "m:thursday",
+   "text": "Thursday is the day after Wednesday."
+  },
+  {
+   "id": "w:jacket",
+   "text": "jacket"
+  },
+  {
+   "id": "m:jacket",
+   "text": "A jacket is a short coat."
+  },
+  {
+   "id": "w:boot",
+   "text": "boot"
+  },
+  {
+   "id": "m:boot",
+   "text": "A boot is a big, strong shoe that goes up over your foot."
+  },
+  {
+   "id": "w:friday",
+   "text": "friday"
+  },
+  {
+   "id": "m:friday",
+   "text": "Friday is the last day of the school week."
+  },
+  {
+   "id": "w:bake",
+   "text": "bake"
+  },
+  {
+   "id": "m:bake",
+   "text": "To bake is to cook a cake or bread in a very hot place."
+  },
+  {
+   "id": "w:pink",
+   "text": "pink"
+  },
+  {
+   "id": "m:pink",
+   "text": "Pink is a light red."
+  },
+  {
+   "id": "w:fork",
+   "text": "fork"
+  },
+  {
+   "id": "m:fork",
+   "text": "A fork is a thing you eat with. It has long thin teeth."
+  },
+  {
+   "id": "w:fewer",
+   "text": "fewer"
+  },
+  {
+   "id": "m:fewer",
+   "text": "Fewer means not so many."
+  },
+  {
+   "id": "w:saturday",
+   "text": "saturday"
+  },
+  {
+   "id": "m:saturday",
+   "text": "Saturday is the first day of the weekend."
+  },
+  {
+   "id": "w:weekend",
+   "text": "weekend"
+  },
+  {
+   "id": "m:weekend",
+   "text": "The weekend is Saturday and Sunday, when there is no school."
+  },
+  {
+   "id": "w:park",
+   "text": "park"
+  },
+  {
+   "id": "m:park",
+   "text": "A park is a big garden in a town, where everybody can walk and play."
+  },
+  {
+   "id": "w:playground",
+   "text": "playground"
+  },
+  {
+   "id": "m:playground",
+   "text": "A playground is a place where children play, with things to climb on."
+  },
+  {
+   "id": "w:swing",
+   "text": "swing"
+  },
+  {
+   "id": "m:swing",
+   "text": "To swing is to move from one side to the other, again and again."
+  },
+  {
+   "id": "w:slide",
+   "text": "slide"
+  },
+  {
+   "id": "m:slide",
+   "text": "To slide is to move fast over something wet or smooth, when you can’t stop."
+  },
+  {
+   "id": "w:football",
+   "text": "football"
+  },
+  {
+   "id": "m:football",
+   "text": "A football is a big ball that you kick with your foot."
+  },
+  {
+   "id": "w:haven't",
+   "text": "haven't"
+  },
+  {
+   "id": "w:hospital",
+   "text": "hospital"
+  },
+  {
+   "id": "m:hospital",
+   "text": "A hospital is a big house where doctors help people who are ill."
+  },
+  {
+   "id": "w:drive",
+   "text": "drive"
+  },
+  {
+   "id": "m:drive",
+   "text": "To drive is to make a car or a truck go where you want."
+  },
+  {
+   "id": "w:they're",
+   "text": "they're"
+  },
+  {
+   "id": "w:nurse",
+   "text": "nurse"
+  },
+  {
+   "id": "m:nurse",
+   "text": "A nurse helps doctors and looks after people in a hospital."
+  },
+  {
+   "id": "w:fairy",
+   "text": "fairy"
+  },
+  {
+   "id": "m:fairy",
+   "text": "A fairy story is an old story with magic in it."
+  },
+  {
+   "id": "w:whale",
+   "text": "whale"
+  },
+  {
+   "id": "m:whale",
+   "text": "A whale is a very big animal that lives in the sea."
+  },
+  {
+   "id": "w:hadn't",
+   "text": "hadn't"
+  },
+  {
+   "id": "w:plane",
+   "text": "plane"
+  },
+  {
+   "id": "m:plane",
+   "text": "A plane is like a big bus with wings that can fly."
+  },
+  {
+   "id": "w:you've",
+   "text": "you've"
+  },
+  {
+   "id": "w:i've",
+   "text": "i've"
+  },
+  {
+   "id": "w:we've",
+   "text": "we've"
+  },
+  {
+   "id": "w:you're",
+   "text": "you're"
+  },
+  {
+   "id": "w:skirt",
+   "text": "skirt"
+  },
+  {
+   "id": "m:skirt",
+   "text": "A skirt is what a woman or a girl wears around her legs."
+  },
+  {
+   "id": "w:sits",
+   "text": "sits"
+  },
+  {
+   "id": "m:sits",
+   "text": "Sits means sit."
+  },
+  {
+   "id": "w:panda",
+   "text": "panda"
+  },
+  {
+   "id": "m:panda",
+   "text": "A red panda is a small red animal with a long tail. It lives in trees."
+  },
+  {
+   "id": "q:mx-mon-m1",
+   "text": "Why did Oren come to Grandma’s house on Monday?"
+  },
+  {
+   "id": "w:woods",
+   "text": "woods"
+  },
+  {
+   "id": "m:woods",
+   "text": "Woods are a lot of trees, like a little forest."
+  },
+  {
+   "id": "q:mx-mon-m2",
+   "text": "What is a squirrel?"
+  },
+  {
+   "id": "q:mx-mon-m3",
+   "text": "What is a bedroom?"
+  },
+  {
+   "id": "w:pigs",
+   "text": "pigs"
+  },
+  {
+   "id": "m:pigs",
+   "text": "Pigs are fat pink farm animals."
+  },
+  {
+   "id": "w:owls",
+   "text": "owls"
+  },
+  {
+   "id": "m:owls",
+   "text": "Owls are birds with big eyes. They fly at night."
+  },
+  {
+   "id": "w:foxes",
+   "text": "foxes"
+  },
+  {
+   "id": "m:foxes",
+   "text": "Foxes is the word for more than one fox."
+  },
+  {
+   "id": "q:mx-mon-q1",
+   "text": "What does it mean to tidy a room?"
+  },
+  {
+   "id": "q:mx-mon-q2",
+   "text": "Why was there almost a smile on Max’s face?"
+  },
+  {
+   "id": "w:jet's",
+   "text": "Jet's"
+  },
+  {
+   "id": "q:mx-mon-q3",
+   "text": "Who did Max make all the toys for?"
+  },
+  {
+   "id": "q:mx-mon-q4",
+   "text": "Why does Max think the red panda ran away?"
+  },
+  {
+   "id": "w:dirty",
+   "text": "dirty"
+  },
+  {
+   "id": "m:dirty",
+   "text": "Dirty means not clean. Pip has dirt on his hands."
+  },
+  {
+   "id": "m:goats",
+   "text": "Goats means more than one goat."
+  },
+  {
+   "id": "w:sees",
+   "text": "sees"
+  },
+  {
+   "id": "m:sees",
+   "text": "Sees means see. Jet sees a hole."
+  },
+  {
+   "id": "q:mx-tue-m1",
+   "text": "What did Jet say to Max, and why?"
+  },
+  {
+   "id": "q:mx-tue-m2",
+   "text": "What is soap for?"
+  },
+  {
+   "id": "q:mx-tue-m3",
+   "text": "What was in the toilet?"
+  },
+  {
+   "id": "w:rains",
+   "text": "rains"
+  },
+  {
+   "id": "m:rains",
+   "text": "Rains means water falls down like rain."
+  },
+  {
+   "id": "q:mx-tue-q1",
+   "text": "What is a shower?"
+  },
+  {
+   "id": "q:mx-tue-q2",
+   "text": "How did Jet help with the shower?"
+  },
+  {
+   "id": "q:mx-tue-q3",
+   "text": "What did they hear from the bathroom, that they did not know Max could do?"
+  },
+  {
+   "id": "q:mx-tue-q4",
+   "text": "Why did Max put his glove on again?"
+  },
+  {
+   "id": "w:hairs",
+   "text": "hairs"
+  },
+  {
+   "id": "m:hairs",
+   "text": "Hairs is the word for more than one hair."
+  },
+  {
+   "id": "w:socks",
+   "text": "socks"
+  },
+  {
+   "id": "m:socks",
+   "text": "Socks is the word for more than one sock."
+  },
+  {
+   "id": "q:mx-wed-m1",
+   "text": "What is a brush for?"
+  },
+  {
+   "id": "q:mx-wed-m2",
+   "text": "Where do you wear trousers?"
+  },
+  {
+   "id": "q:mx-wed-m3",
+   "text": "Why doesn’t Max want to give Grandma his coat?"
+  },
+  {
+   "id": "q:mx-wed-q1",
+   "text": "How did Max give Grandma the coat?"
+  },
+  {
+   "id": "q:mx-wed-q2",
+   "text": "What did Grandma say she could do with the coat?"
+  },
+  {
+   "id": "q:mx-wed-q3",
+   "text": "The bag doesn’t have any holes. What does doesn’t mean?"
+  },
+  {
+   "id": "q:mx-wed-q4",
+   "text": "How do we know the bag made Max feel better?"
+  },
+  {
+   "id": "w:boots",
+   "text": "boots"
+  },
+  {
+   "id": "m:boots",
+   "text": "Boots means more than one boot. A boot is a big, strong shoe."
+  },
+  {
+   "id": "w:jackets",
+   "text": "jackets"
+  },
+  {
+   "id": "m:jackets",
+   "text": "Jackets are short coats."
+  },
+  {
+   "id": "w:grandpa",
+   "text": "grandpa"
+  },
+  {
+   "id": "m:grandpa",
+   "text": "Your grandpa is the father of your mum or dad."
+  },
+  {
+   "id": "q:mx-thu-m1",
+   "text": "What is a boot?"
+  },
+  {
+   "id": "q:mx-thu-m2",
+   "text": "Why did Artus say Max should not have a black jacket?"
+  },
+  {
+   "id": "q:mx-thu-m3",
+   "text": "What did Oren buy, before now? What did he do?"
+  },
+  {
+   "id": "w:meerkats",
+   "text": "meerkats"
+  },
+  {
+   "id": "m:meerkats",
+   "text": "Meerkats is the word for more than one meerkat."
+  },
+  {
+   "id": "w:meerkat",
+   "text": "meerkat"
+  },
+  {
+   "id": "m:meerkat",
+   "text": "A meerkat is a small brown animal that stands up on its back legs to look around."
+  },
+  {
+   "id": "w:stands",
+   "text": "stands"
+  },
+  {
+   "id": "m:stands",
+   "text": "Stands means stand. He gets up on his feet."
+  },
+  {
+   "id": "w:lions",
+   "text": "lions"
+  },
+  {
+   "id": "m:lions",
+   "text": "Lions are big wild cats with gold fur."
+  },
+  {
+   "id": "w:sloth",
+   "text": "sloth"
+  },
+  {
+   "id": "m:sloth",
+   "text": "A sloth is an animal that lives in trees and does everything very slowly."
+  },
+  {
+   "id": "w:gorilla",
+   "text": "gorilla"
+  },
+  {
+   "id": "m:gorilla",
+   "text": "A gorilla is a very big, very strong animal, like a giant monkey."
+  },
+  {
+   "id": "w:gorillas",
+   "text": "gorillas"
+  },
+  {
+   "id": "m:gorillas",
+   "text": "Gorillas is the word for more than one gorilla."
+  },
+  {
+   "id": "q:mx-thu-q1",
+   "text": "What did the meerkats do when they saw Max?"
+  },
+  {
+   "id": "q:mx-thu-q2",
+   "text": "Artus says the animals aren’t afraid of Max. What are they afraid of?"
+  },
+  {
+   "id": "q:mx-thu-q3",
+   "text": "Why is the gorilla alone?"
+  },
+  {
+   "id": "q:mx-thu-q4",
+   "text": "How is the gorilla like Max?"
+  },
+  {
+   "id": "w:rainy",
+   "text": "rainy"
+  },
+  {
+   "id": "m:rainy",
+   "text": "Rainy means with a lot of rain."
+  },
+  {
+   "id": "w:shell",
+   "text": "shell"
+  },
+  {
+   "id": "m:shell",
+   "text": "A shell is the hard house on the back of a turtle or a snail."
+  },
+  {
+   "id": "w:butter",
+   "text": "butter"
+  },
+  {
+   "id": "m:butter",
+   "text": "Butter is soft and yellow. You put it on bread."
+  },
+  {
+   "id": "w:toucan",
+   "text": "toucan"
+  },
+  {
+   "id": "m:toucan",
+   "text": "A toucan is a bird with a very big, bright nose."
+  },
+  {
+   "id": "q:mx-fri-m1",
+   "text": "What does it mean to bake?"
+  },
+  {
+   "id": "q:mx-fri-m2",
+   "text": "Why did Max want a pink cake?"
+  },
+  {
+   "id": "q:mx-fri-m3",
+   "text": "How did Max use the fork?"
+  },
+  {
+   "id": "q:mx-fri-q1",
+   "text": "Why were there fewer pieces than people?"
+  },
+  {
+   "id": "q:mx-fri-q2",
+   "text": "What did Max do with his piece of cake?"
+  },
+  {
+   "id": "q:mx-fri-q3",
+   "text": "Why did Max’s ears go pink?"
+  },
+  {
+   "id": "q:mx-fri-q4",
+   "text": "What is Max sad about at the end?"
+  },
+  {
+   "id": "w:ropes",
+   "text": "ropes"
+  },
+  {
+   "id": "m:ropes",
+   "text": "Ropes are long, strong strings. You can pull with them."
+  },
+  {
+   "id": "w:pond",
+   "text": "pond"
+  },
+  {
+   "id": "m:pond",
+   "text": "A pond is a small lake."
+  },
+  {
+   "id": "w:platypus",
+   "text": "platypus"
+  },
+  {
+   "id": "m:platypus",
+   "text": "A platypus is an animal with fur and a nose like a duck. It lays eggs."
+  },
+  {
+   "id": "w:lays",
+   "text": "lays"
+  },
+  {
+   "id": "m:lays",
+   "text": "Lays an egg means makes an egg come out of its body."
+  },
+  {
+   "id": "q:mx-sat-m1",
+   "text": "What is the weekend?"
+  },
+  {
+   "id": "q:mx-sat-m2",
+   "text": "What is a slide?"
+  },
+  {
+   "id": "w:rope",
+   "text": "rope"
+  },
+  {
+   "id": "m:rope",
+   "text": "A rope is a long, strong string. You can hold on to it."
+  },
+  {
+   "id": "q:mx-sat-m3",
+   "text": "Why did Max never go on the swing at school?"
+  },
+  {
+   "id": "w:dad",
+   "text": "dad"
+  },
+  {
+   "id": "m:dad",
+   "text": "Dad means father."
+  },
+  {
+   "id": "q:mx-sat-q1",
+   "text": "Why did the girl ask Max to push her?"
+  },
+  {
+   "id": "q:mx-sat-q2",
+   "text": "What did Max do with his black hand at first?"
+  },
+  {
+   "id": "q:mx-sat-q3",
+   "text": "What is a playground for, the girl says?"
+  },
+  {
+   "id": "q:mx-sat-q4",
+   "text": "What new thing did Artus hear on Saturday?"
+  },
+  {
+   "id": "w:panda's",
+   "text": "panda's"
+  },
+  {
+   "id": "m:havent",
+   "text": "Haven’t means have not."
+  },
+  {
+   "id": "q:mx-sun-m1",
+   "text": "What is a bike?"
+  },
+  {
+   "id": "q:mx-sun-m2",
+   "text": "Why did Max make the bike for Artus?"
+  },
+  {
+   "id": "q:mx-sun-m3",
+   "text": "What did Max tell Artus, so he did not fall?"
+  },
+  {
+   "id": "m:father",
+   "text": "Your father is your dad."
+  },
+  {
+   "id": "q:mx-sun-q1",
+   "text": "Why was nobody angry when Max’s foot sent the ball the other way?"
+  },
+  {
+   "id": "w:theirs",
+   "text": "theirs"
+  },
+  {
+   "id": "q:mx-sun-q2",
+   "text": "What did the red panda do this time?"
+  },
+  {
+   "id": "q:mx-sun-q3",
+   "text": "Oren says Max was like a son to him. What is a son?"
+  },
+  {
+   "id": "q:mx-sun-q4",
+   "text": "What happened to Oren at the end?"
+  },
+  {
+   "id": "w:doctors",
+   "text": "doctors"
+  },
+  {
+   "id": "m:doctors",
+   "text": "Doctors are people who help you when you are ill."
+  },
+  {
+   "id": "w:vorn's",
+   "text": "Vorn's"
+  },
+  {
+   "id": "w:coats",
+   "text": "coats"
+  },
+  {
+   "id": "m:coats",
+   "text": "Coats is the word for more than one coat."
+  },
+  {
+   "id": "q:wh-ill-m1",
+   "text": "What is a hospital?"
+  },
+  {
+   "id": "q:wh-ill-m2",
+   "text": "Why did Gus not drive fast?"
+  },
+  {
+   "id": "q:wh-ill-m3",
+   "text": "Why is Oren ill, as Max tells it?"
+  },
+  {
+   "id": "m:theyre",
+   "text": "They’re means they are."
+  },
+  {
+   "id": "w:hummingbird",
+   "text": "hummingbird"
+  },
+  {
+   "id": "m:hummingbird",
+   "text": "A hummingbird is a very small bird. It can stay in one place in the air."
+  },
+  {
+   "id": "q:wh-ill-q1",
+   "text": "What did Max say when the doctor asked if he was Oren’s son?"
+  },
+  {
+   "id": "q:wh-ill-q2",
+   "text": "The doctor says, they’re cold, but they’re good. What does they’re mean?"
+  },
+  {
+   "id": "q:wh-ill-q3",
+   "text": "How was the hummingbird different from the animals on Monday?"
+  },
+  {
+   "id": "q:wh-ill-q4",
+   "text": "Where did Pip and Jet sleep that night?"
+  },
+  {
+   "id": "m:hadnt",
+   "text": "Hadn’t means had not."
+  },
+  {
+   "id": "q:wh-nurse-m1",
+   "text": "What does a nurse do?"
+  },
+  {
+   "id": "w:drives",
+   "text": "drives"
+  },
+  {
+   "id": "w:bakes",
+   "text": "bakes"
+  },
+  {
+   "id": "q:wh-nurse-m2",
+   "text": "How does the old nurse know about magic?"
+  },
+  {
+   "id": "q:wh-nurse-m3",
+   "text": "What is a fairy story?"
+  },
+  {
+   "id": "w:news",
+   "text": "news"
+  },
+  {
+   "id": "w:ship",
+   "text": "ship"
+  },
+  {
+   "id": "m:ship",
+   "text": "A ship is a very big boat."
+  },
+  {
+   "id": "w:sings",
+   "text": "sings"
+  },
+  {
+   "id": "m:sings",
+   "text": "Sings means sing. The bird sings a song."
+  },
+  {
+   "id": "w:mum",
+   "text": "mum"
+  },
+  {
+   "id": "m:mum",
+   "text": "Mum means mother."
+  },
+  {
+   "id": "q:wh-nurse-q1",
+   "text": "What does the old whale do, in the story?"
+  },
+  {
+   "id": "q:wh-nurse-q2",
+   "text": "What do you have to give the whale?"
+  },
+  {
+   "id": "q:wh-nurse-q3",
+   "text": "Max hadn’t thought about the story for seventy years. What does hadn’t mean?"
+  },
+  {
+   "id": "q:wh-nurse-q4",
+   "text": "Why did nobody ever find the whale, as Max says?"
+  },
+  {
+   "id": "q:wh-ice-m1",
+   "text": "What is a plane?"
+  },
+  {
+   "id": "q:wh-ice-m2",
+   "text": "Why was Jet so happy about the plane?"
+  },
+  {
+   "id": "q:wh-ice-m3",
+   "text": "Why does Max look down at the sea all the time?"
+  },
+  {
+   "id": "w:penguins",
+   "text": "penguins"
+  },
+  {
+   "id": "m:penguins",
+   "text": "Penguins is the word for more than one penguin."
+  },
+  {
+   "id": "w:penguin",
+   "text": "penguin"
+  },
+  {
+   "id": "m:penguin",
+   "text": "A penguin is a black and white bird that can’t fly. It swims in the cold sea."
+  },
+  {
+   "id": "w:swims",
+   "text": "swims"
+  },
+  {
+   "id": "m:swims",
+   "text": "Swims means swim. She goes through the water."
+  },
+  {
+   "id": "w:walks",
+   "text": "walks"
+  },
+  {
+   "id": "m:walks",
+   "text": "Walks means walk."
+  },
+  {
+   "id": "w:walrus",
+   "text": "walrus"
+  },
+  {
+   "id": "m:walrus",
+   "text": "A walrus is a very big animal of the cold sea, with two long teeth."
+  },
+  {
+   "id": "m:youve",
+   "text": "You’ve means you have."
+  },
+  {
+   "id": "q:wh-ice-q1",
+   "text": "What did the penguin do with Max?"
+  },
+  {
+   "id": "q:wh-ice-q2",
+   "text": "The walrus says, you’ve come a long way. What does you’ve mean?"
+  },
+  {
+   "id": "q:wh-ice-q3",
+   "text": "Why does the walrus think Max can’t go down in the deep sea?"
+  },
+  {
+   "id": "q:wh-ice-q4",
+   "text": "What did Max make with his magic?"
+  },
+  {
+   "id": "m:ive",
+   "text": "I’ve means I have."
+  },
+  {
+   "id": "w:hears",
+   "text": "hears"
+  },
+  {
+   "id": "m:hears",
+   "text": "Hears means can hear."
+  },
+  {
+   "id": "q:wh-water-m1",
+   "text": "What did the ball of light become?"
+  },
+  {
+   "id": "q:wh-water-m2",
+   "text": "Max says, I’ve never been in the sea. What does I’ve mean?"
+  },
+  {
+   "id": "q:wh-water-m3",
+   "text": "How did Artus help Max when he was afraid?"
+  },
+  {
+   "id": "w:horses",
+   "text": "horses"
+  },
+  {
+   "id": "m:horses",
+   "text": "Horses is the word for more than one horse."
+  },
+  {
+   "id": "w:seahorses",
+   "text": "seahorses"
+  },
+  {
+   "id": "m:seahorses",
+   "text": "Seahorses is the word for more than one seahorse."
+  },
+  {
+   "id": "w:seahorse",
+   "text": "seahorse"
+  },
+  {
+   "id": "m:seahorse",
+   "text": "A seahorse is a little fish with a head like a horse."
+  },
+  {
+   "id": "w:jellyfish",
+   "text": "jellyfish"
+  },
+  {
+   "id": "m:jellyfish",
+   "text": "A jellyfish is a soft sea animal. Some of them make their own light."
+  },
+  {
+   "id": "q:wh-water-q1",
+   "text": "What is a seahorse?"
+  },
+  {
+   "id": "q:wh-water-q2",
+   "text": "What did the jellyfish do?"
+  },
+  {
+   "id": "q:wh-water-q3",
+   "text": "The jellyfish weren’t there to hurt anyone. What does weren’t mean?"
+  },
+  {
+   "id": "q:wh-water-q4",
+   "text": "Why did Max never see how the sea was, all his life?"
+  },
+  {
+   "id": "m:weve",
+   "text": "We’ve means we have."
+  },
+  {
+   "id": "w:anglerfish",
+   "text": "anglerfish"
+  },
+  {
+   "id": "m:anglerfish",
+   "text": "An anglerfish lives in the deep dark sea. It has a light on its head."
+  },
+  {
+   "id": "q:wh-deep-m1",
+   "text": "Why did Jet make a little fire on his nose?"
+  },
+  {
+   "id": "q:wh-deep-m2",
+   "text": "Jet says, we’ve come a long way. What does we’ve mean?"
+  },
+  {
+   "id": "q:wh-deep-m3",
+   "text": "Why was the ball of air not as big as before?"
+  },
+  {
+   "id": "w:manta",
+   "text": "manta"
+  },
+  {
+   "id": "m:manta",
+   "text": "A manta ray is a big thin fish that flies through the water like a bird."
+  },
+  {
+   "id": "w:ray",
+   "text": "ray"
+  },
+  {
+   "id": "m:ray",
+   "text": "A manta ray is a big thin fish that flies through the water like a bird."
+  },
+  {
+   "id": "w:bodies",
+   "text": "bodies"
+  },
+  {
+   "id": "m:bodies",
+   "text": "Bodies is the word for more than one body."
+  },
+  {
+   "id": "q:wh-deep-q1",
+   "text": "Why did the anglerfish not eat them?"
+  },
+  {
+   "id": "q:wh-deep-q2",
+   "text": "Pip says, we’ve met worse. Who is the worst they have met, Max says with a laugh?"
+  },
+  {
+   "id": "q:wh-deep-q3",
+   "text": "How did the manta ray help?"
+  },
+  {
+   "id": "q:wh-deep-q4",
+   "text": "Whose magic took them down there, as Max says at the end?"
+  },
+  {
+   "id": "w:whale's",
+   "text": "whale's"
+  },
+  {
+   "id": "w:narwhal",
+   "text": "narwhal"
+  },
+  {
+   "id": "m:narwhal",
+   "text": "A narwhal is a kind of whale with one very long tooth."
+  },
+  {
+   "id": "w:orca",
+   "text": "orca"
+  },
+  {
+   "id": "m:orca",
+   "text": "An orca is a big black and white whale. It is very fast and strong."
+  },
+  {
+   "id": "m:youre",
+   "text": "You’re means you are."
+  },
+  {
+   "id": "q:wh-song-m1",
+   "text": "What is a narwhal?"
+  },
+  {
+   "id": "q:wh-song-m2",
+   "text": "The narwhal says, you’re the one who took the magic. What does you’re mean?"
+  },
+  {
+   "id": "q:wh-song-m3",
+   "text": "Why did the narwhal and the orca let them go on?"
+  },
+  {
+   "id": "q:wh-song-q1",
+   "text": "How big was the old whale?"
+  },
+  {
+   "id": "q:wh-song-q2",
+   "text": "The whale says, you’re very late. Why is Max late?"
+  },
+  {
+   "id": "q:wh-song-q3",
+   "text": "What did Max’s grandma always say about him?"
+  },
+  {
+   "id": "q:wh-song-q4",
+   "text": "What happened to Max’s black hand?"
+  },
+  {
+   "id": "q:wh-home-m1",
+   "text": "Who heard the whale’s song in the hospital?"
+  },
+  {
+   "id": "q:wh-home-m2",
+   "text": "What did the old nurse have on?"
+  },
+  {
+   "id": "q:wh-home-m3",
+   "text": "Is Max sad that he has no more magic?"
+  },
+  {
+   "id": "q:wh-home-q1",
+   "text": "What is a skirt?"
+  },
+  {
+   "id": "q:wh-home-q2",
+   "text": "What is a dress?"
+  },
+  {
+   "id": "q:wh-home-q3",
+   "text": "Who are Max’s new toys for?"
+  },
+  {
+   "id": "q:wh-home-q4",
+   "text": "Artus says Max is Max now. What does he mean?"
+  }
+ ]
+}

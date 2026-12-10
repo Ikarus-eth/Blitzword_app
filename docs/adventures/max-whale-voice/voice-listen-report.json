@@ -1,0 +1,794 @@
+{
+ "model": "whisper small.en",
+ "checked": 104,
+ "matched_in_group": 95,
+ "matched_either": 96,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:sock",
+   "word": "sock",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:they're",
+   "word": "they're",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:skirt",
+   "word": "skirt",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sits",
+   "word": "sits",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:foxes",
+   "word": "foxes",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:walks",
+   "word": "walks",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:orca",
+   "word": "orca",
+   "heard_in_group": "Narwhal, Vorka.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:tidy",
+   "word": "tidy",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:bedroom",
+   "word": "bedroom",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:squirrel",
+   "word": "squirrel",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tuesday",
+   "word": "tuesday",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bathroom",
+   "word": "bathroom",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:toilet",
+   "word": "toilet",
+   "heard_in_group": "tidy, bedroom, squirrel, Tuesday, bathroom, toilet.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wash",
+   "word": "wash",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:soap",
+   "word": "soap",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shower",
+   "word": "shower",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wednesday",
+   "word": "wednesday",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brush",
+   "word": "brush",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shirt",
+   "word": "shirt",
+   "heard_in_group": "Wash, soap, shower, Wednesday, brush, a shirt.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:trousers",
+   "word": "trousers",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sock",
+   "word": "sock",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:thursday",
+   "word": "thursday",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:jacket",
+   "word": "jacket",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:boot",
+   "word": "boot",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:friday",
+   "word": "friday",
+   "heard_in_group": "Trousers, Isak, Thursday, Jacket, Boot, Friday.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bake",
+   "word": "bake",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pink",
+   "word": "pink",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fork",
+   "word": "fork",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fewer",
+   "word": "fewer",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:saturday",
+   "word": "saturday",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:weekend",
+   "word": "weekend",
+   "heard_in_group": "Bake  Pink  Fork  Fewer  Saturday  Weekend",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:park",
+   "word": "park",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:playground",
+   "word": "playground",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:swing",
+   "word": "swing",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:slide",
+   "word": "slide",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:football",
+   "word": "football",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:haven't",
+   "word": "haven't",
+   "heard_in_group": "Park. Playground. Swing. Slide. Football. Haven't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hospital",
+   "word": "hospital",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:drive",
+   "word": "drive",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:they're",
+   "word": "they're",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:nurse",
+   "word": "nurse",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fairy",
+   "word": "fairy",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:whale",
+   "word": "whale",
+   "heard_in_group": "Hospital. Drive. There. Nurse. Fairy. Whale.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hadn't",
+   "word": "hadn't",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:plane",
+   "word": "plane",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:you've",
+   "word": "you've",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:i've",
+   "word": "i've",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:we've",
+   "word": "we've",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:you're",
+   "word": "you're",
+   "heard_in_group": "Hadn't, a plane, you've, I've, we've, you're",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:skirt",
+   "word": "skirt",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sits",
+   "word": "sits",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:panda",
+   "word": "panda",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:woods",
+   "word": "woods",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pigs",
+   "word": "pigs",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:owls",
+   "word": "owls",
+   "heard_in_group": "Isgert, Isitza, Panda, Woods, Pigs, Owls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:foxes",
+   "word": "foxes",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:jet's",
+   "word": "Jet's",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dirty",
+   "word": "dirty",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:rains",
+   "word": "rains",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hairs",
+   "word": "hairs",
+   "heard_in_group": "Voxes, jets, dirty, seas, rains, hares.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:socks",
+   "word": "socks",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:boots",
+   "word": "boots",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:jackets",
+   "word": "jackets",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:grandpa",
+   "word": "grandpa",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:meerkats",
+   "word": "meerkats",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:meerkat",
+   "word": "meerkat",
+   "heard_in_group": "socks, boots, jackets, grandpa, meerkats, meerkat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stands",
+   "word": "stands",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lions",
+   "word": "lions",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sloth",
+   "word": "sloth",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:gorilla",
+   "word": "gorilla",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:gorillas",
+   "word": "gorillas",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rainy",
+   "word": "rainy",
+   "heard_in_group": "Stands, lions, sloth, gorilla, gorillas, rainy",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shell",
+   "word": "shell",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:butter",
+   "word": "butter",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:toucan",
+   "word": "toucan",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:ropes",
+   "word": "ropes",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pond",
+   "word": "pond",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:platypus",
+   "word": "platypus",
+   "heard_in_group": "shell, butter, toucan, ropes, pond, platypus",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lays",
+   "word": "lays",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rope",
+   "word": "rope",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dad",
+   "word": "dad",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:panda's",
+   "word": "panda's",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:theirs",
+   "word": "theirs",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:doctors",
+   "word": "doctors",
+   "heard_in_group": "lays, rope, dad, pandas, theirs, doctors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:coats",
+   "word": "coats",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hummingbird",
+   "word": "hummingbird",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:drives",
+   "word": "drives",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bakes",
+   "word": "bakes",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:news",
+   "word": "news",
+   "heard_in_group": "Vorns. Coats. Hummingbird. Drives. Bakes. News.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ship",
+   "word": "ship",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sings",
+   "word": "sings",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:mum",
+   "word": "mum",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:penguins",
+   "word": "penguins",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:penguin",
+   "word": "penguin",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:swims",
+   "word": "swims",
+   "heard_in_group": "Ship, sings, mum, penguins, penguin, swims",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:walks",
+   "word": "walks",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:walrus",
+   "word": "walrus",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hears",
+   "word": "hears",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:horses",
+   "word": "horses",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seahorses",
+   "word": "seahorses",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:seahorse",
+   "word": "seahorse",
+   "heard_in_group": "Walrus, hears, horses, a seahorses, a seahorse.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:jellyfish",
+   "word": "jellyfish",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:anglerfish",
+   "word": "anglerfish",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:manta",
+   "word": "manta",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ray",
+   "word": "ray",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bodies",
+   "word": "bodies",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:whale's",
+   "word": "whale's",
+   "heard_in_group": "jellyfish, anglerfish, manta, ray, bodies, whales.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:narwhal",
+   "word": "narwhal",
+   "heard_in_group": "Narwhal, Vorka.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:orca",
+   "word": "orca",
+   "heard_in_group": "Narwhal, Vorka.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ]
+}
