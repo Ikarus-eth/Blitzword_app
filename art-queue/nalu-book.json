@@ -700,15 +700,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). Nalu, Mausie and everything else stay exactly as they are; only the panda becomes Anna.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "6549a063fe00977676d3c5fcf676679f37b55c5e3e43f83589b874fd9988b21a",
-      "generatedAt": "2026-12-10T17:12:06+08:00",
+      "sha256": "96559b03034b78e506a6e0bdfb90f7abab20d2ad34c85e0d3cecfe0068d268b6",
+      "generatedAt": "2026-12-10T21:08:43+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
