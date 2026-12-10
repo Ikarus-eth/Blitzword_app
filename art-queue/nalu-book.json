@@ -245,9 +245,9 @@
         1254,
         1254
       ],
-      "sha256": "7e86f185e72d83dd9b5ffda284ffd475cf1a108e4842f189e4b98efdad18f754",
+      "sha256": "6bf29f1c8d2fb42ed0cf3316381c0cdc7acb50edaa87662765e40d183beead6c",
       "generatedAt": "2026-12-11T00:41:21+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "method": "Codex built-in image generation (ChatGPT plan); sleeve edges cleaned up by Claude"
     },
     {
       "id": "bild-06",
