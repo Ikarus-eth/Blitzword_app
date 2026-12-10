@@ -570,23 +570,24 @@
       "references": [
         "assets/nalu-book/figuren.webp",
         "assets/nalu-book/bild-03.webp",
-        "docs/nalu-book/refs/edit/bild-14-v2.webp"
+        "docs/nalu-book/refs/edit/bett-seite-8.webp"
       ],
-      "prompt": "Night in Nalu's room, exactly the same room and the same bed as in bild-03: the natural-wood HIGH BED with safety rail and ladder stands along the plain white wall, NOT at a window; the framed fire-engine picture hangs on the white wall beside the bed. Blanket and pillow are the same as in bild-03: blue with MANY SMALL red fire engines. We look from slightly above, at the height of the mattress. Nalu sleeps happily under the blanket in his light blue pyjamas with the one red fire engine on the chest and plain sleeves. Mausie lies rolled up right beside him, also asleep, white back, brown-black tail. Anna with her helmet and neckerchief is in his arm. His yellow helmet hangs on the bedpost. A small warm lamp; soft moonlight falls in from the side, the window itself is not in the picture. Mama stands below at the open door, a grown-up woman, smiles up at him and has her hand on the light switch. Calm and cosy.",
+      "prompt": "It is night in EXACTLY the room of bild-03 (the second-to-last reference image); the last reference image is an enlarged detail of its bed. Paint the same room again in the evening, seen from the same side and the same eye height, only moved a little to the left and closer so that the whole bed fits into the left two thirds of the picture. THE BED is exactly the one of bild-03: a TALL loft bed of light natural wood, its mattress higher than a grown-up's chest; square posts with rounded tops; a safety rail of two horizontal boards; the wooden ladder leans at the LEFT half of the long front side, with flat wide rungs; open space below with the woven basket full of colourful books. The PILLOW is plain light blue, the blanket is blue with several red and yellow fire engines, the same size as in bild-03. THE ROOM is exactly the same: to the right of the bed, on the white wall, the same framed fire-engine picture in the same wooden frame; further right, away from the bed, the same window with the same blue curtains with white stars and the same plant in the yellow pot on the sill, now with a dark blue night sky and a moon outside; the same wooden floor and the same cream rug with the blue border. No other furniture. Nalu lies in the bed on the mattress, his head on the plain light blue pillow, sleeping happily, turned towards us so that we see his face and the red fire engine on the chest of his light blue pyjamas above the rail. Mausie sleeps rolled up beside him, white back, brown-black tail; Anna with her helmet and neckerchief is in his arm. His yellow helmet hangs on the right bedpost. Mama, a grown-up woman in white T-shirt and jeans, stands on the floor to the right of the bed below the framed picture, her head about as high as the mattress, smiles up at Nalu and has one hand on the light switch on the white wall. The toys are tidied away. Calm, cosy, soft moonlight and warm light.",
       "mustShow": [
-        "the wooden high bed of bild-03 along a plain white wall",
-        "blue blanket and pillow with many small red fire engines",
-        "Nalu asleep",
-        "Mausie asleep beside him",
-        "Anna in his arm",
-        "framed fire-engine picture on the wall",
-        "Mama at the light switch"
+        "the same tall loft bed as in bild-03: two-board safety rail, ladder at the left front, open space below with the book basket",
+        "plain light blue pillow and blue blanket with fire engines as in bild-03",
+        "the same framed picture, window with starry curtains, plant, floor and rug as in bild-03",
+        "Nalu asleep with his face visible, Mausie beside him, Anna in his arm",
+        "Mama standing on the floor, her head about as high as the mattress, hand on the light switch"
       ],
       "mustNotShow": [
-        "a window behind or beside the bed",
-        "one single big fire engine on the blanket",
+        "a low bed",
+        "a different bed, ladder or rail than in bild-03",
+        "a fire-engine pattern on the pillow",
+        "a table lamp, bedside table, blue box with stars or door",
+        "the window directly at the bed",
         "Artus",
-        "toy fire engine on the floor"
+        "toys on the floor"
       ],
       "rules": [
         "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
@@ -594,9 +595,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "The LAST attached reference image is the current version of this very picture. Keep its people, faces, clothes, setting, colours and style, and change only this: 1. The bed does not stand at a window: replace the window, the moon and the curtains behind the bed with plain white wall. 2. Blanket and pillow have many small fire engines exactly as in bild-03, not one big one.",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Juna wants this room and this bed to look exactly like bild-03 (page 8 of the book). Compare the finished picture with bild-03 side by side before you accept it: bed height, rail, ladder position, pillow, blanket, frame, curtains, floor and rug must match. Do not use the older version of bild-14.",
       "sourceSize": [
         1254,
         1254
