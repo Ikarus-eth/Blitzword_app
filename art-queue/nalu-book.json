@@ -275,15 +275,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). No water drops on or near Mama at all, because they look like tears. Mama stands at the side, dry, with a relaxed natural laugh and open eyes, one hand on her hip. The rainbow, the hose, the traffic cone and the boys stay as they are.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "eb76d549c596d4759c40bebf43aa759c14baed9cbc5dc01653ad81a313744db4",
-      "generatedAt": "2026-12-10T16:45:31+08:00",
+      "sha256": "4e926f2349957e3d01db45d2a7e548cfe048752bae364abf3972a949d91957d9",
+      "generatedAt": "2026-12-10T20:37:04+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
