@@ -548,15 +548,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). It is the same wooden table with the same tablecloth, the same chairs and the same kitchen as in bild-01. The round photo of the Taj Mahal on the phone is clearly smaller, about a third of the width of the screen, with empty dark blue screen around it. Mausie is small and slim on Nalu's lap. Mama is slim.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "4104a34bc8114f542b7fc392bd6779e485bd80c0bc676904bfb01bf17a53dee4",
-      "generatedAt": "2026-12-10T17:08:41+08:00",
+      "sha256": "a330f098c3e79470e40d51b0d74a8938e878334ce4f650bd63dcfde94d17e0f4",
+      "generatedAt": "2026-12-10T21:00:29+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
