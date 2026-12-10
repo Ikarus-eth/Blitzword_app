@@ -235,15 +235,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). The greeting must look natural: Nalu stands facing Thomas and gives him his RIGHT hand; Thomas shakes it with his own right hand, one clear simple handshake with correct arms and hands. Nalu's left arm holds Anna against his chest, on the side away from Thomas. Thomas's other hand rests on his knee.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "59fd2de845098d610dec07a9ad7a4c3568f5d1c5d37cd120ec6611e89d518533",
-      "generatedAt": "2026-12-10T16:41:21+08:00",
+      "sha256": "fbdb78a1a6f71b79841f410885256245ca057d713afd62234191bc2065a139fe",
+      "generatedAt": "2026-12-10T20:34:59+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
