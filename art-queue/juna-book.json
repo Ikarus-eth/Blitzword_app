@@ -557,6 +557,24 @@
       "sha256": "5d545e3c4214bfa086135e102dadc88fd18e1de3cba6de08b35fa14f1d34e180",
       "generatedAt": "2026-12-10T16:26:17+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "back2",
+      "out": "assets/juna-book/back2.webp",
+      "references": [],
+      "prompt": "Back cover of the book. Rohn (orange dragon), Jet (red dragon) and Mina (the small orange squirrel girl with the red bow and her book under one arm) stand side by side on the green meadow in front of the yellow cheese castle with the four giant mushrooms, and all three wave goodbye to the reader with big happy smiles. Twinkle, Inky and Plum float next to them and wave too. Warm evening light, soft clouds. They wear their Moon Nest capes. Portrait 2:3, no words.",
+      "mustShow": [
+        "Rohn, Jet and Mina waving",
+        "cheese castle with four giant mushrooms behind them",
+        "Twinkle, Inky and Plum"
+      ],
+      "mustNotShow": [
+        "any text",
+        "other characters"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New back cover requested by Juna, 10 Dec."
     }
   ]
 }
