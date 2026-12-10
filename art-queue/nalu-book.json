@@ -395,15 +395,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "The LAST attached reference image is the old version. Keep only its people, clothes and the idea of climbing in. Its fire engine is wrong: the cab, the door, the steps and the wheel do not fit together. Design the vehicle anew as described, like a real one.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "94b262f20453918978b159a46b20fe16628670b737c43da090f4e5fd048833d8",
-      "generatedAt": "2026-12-10T20:45:05+08:00",
+      "sha256": "3e2f835e38635ae73a939e4f13b0c9a9b70d082f178b6181c233c13fcdcd2746",
+      "generatedAt": "2026-12-11T00:16:05+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
