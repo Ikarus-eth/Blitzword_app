@@ -191,15 +191,15 @@
       "mustNotShow": [
         "Dad the skunk or any skunk with a hat (Dad is at home, not at school)"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Redo 10 Dec: first version showed Dad (skunk with hat) at school.",
       "sourceSize": [
-        1025,
-        1535
+        1024,
+        1536
       ],
-      "sha256": "0c8dbb1d417ee97da51b43dfe6afb3146f59a8e44f2e10944314320dd3d5b302",
-      "generatedAt": "2026-12-10T04:34:05+08:00",
+      "sha256": "6708a8ac14d6e622b97b537c3c0da0450e25d207e96929dd034da85d73914688",
+      "generatedAt": "2026-12-10T15:38:43+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
