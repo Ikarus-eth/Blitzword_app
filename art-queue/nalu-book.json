@@ -78,15 +78,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the name \"Artus\" on Artus's mug, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). Nalu, Artus, the table and the garden stay as they are.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "46c89c1ed7ffdd2ae71fb95ea226f98c98f76750a448771c2aa50b822c336235",
-      "generatedAt": "2026-12-10T16:30:02+08:00",
+      "sha256": "54bdd42e99fa695c9348b6aa6d90e84001eb5d2fd36f19cc673ed0b4f9569095",
+      "generatedAt": "2026-12-10T20:21:06+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
