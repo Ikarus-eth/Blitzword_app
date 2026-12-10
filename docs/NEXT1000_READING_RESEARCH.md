@@ -70,6 +70,15 @@ The batches are in score order, 50 words each, so the most useful words come fir
 - Weights and thresholds are editorial choices. The list is a well-supported selection, not a proven optimum.
 - The YLE and national-curriculum lists were read from the official PDFs ([Movers](https://www.cambridgeenglish.org/Images/351850-a1-movers-word-list-2018.pdf), [Flyers](https://www.cambridgeenglish.org/vn/Images/351851-a2-flyers-word-list-2018.pdf), [national curriculum English, Appendix 1](https://assets.publishing.service.gov.uk/media/5a7de93840f0b62305b7f8ee/PRIMARY_national_curriculum_-_English_220714.pdf)) by a summarising web reader; a few entries could be missing.
 
+## Implementation status (10 December 2026, branch `claude/next1000-words`, not released)
+
+The parent asked for all 1,000 to be made playable, not just a first 100.
+
+- Done and tested: 1,000 authored sentences (`curriculum/next1000-sentences.txt`, checked by `scripts/check-next1000-sentences.cjs`: each sentence contains its word, and other words are among the first 1,000 or up to 100 places ahead in this list). `scripts/build-next1000.cjs` compiles distractors, using the same fairness rules as the 800, and spelling or meaning tips into a NEXT1000 block in `content.js`. The output is reproduced byte for byte (`curriculum/next1000-content.json`, `curriculum/next1000-real-options.json`). The parent word map shows batches 9–18. `tests/next1000.test.js` covers it; the tests that counted 1,000 words now expect 2,000.
+- Open, so not releasable yet:
+  1. **Voice.** Every one of the first 1,000 has a recorded word (fal.ai ElevenLabs, voice `onwK4e9ZLuTAKqWW03F9`). The new words have none and would use the device's backup voice. Recording the 1,000 words in the same voice is about 7,000 characters, roughly $0.70 at the October rate. `tests/word-narration-fal.test.js` fails until they are recorded.
+  2. **Save size.** The 90-day simulation (45 min/day) now introduces all 2,000 words, and its largest daily save is 1,560,452 characters, against the 1,000,000 limit. Per-word records (learning.words 527k, archive.words 470k) carry five ISO timestamps each, and XP evidence that is kept after the XP is claimed. Compacting them is a save-format change that must keep existing saves intact. `tests/compact.test.js` fails until then.
+
 ## Next steps (not done)
 
 1. Parent approves the list or swaps words (runners-up are ready).
