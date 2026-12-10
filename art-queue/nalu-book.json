@@ -251,23 +251,24 @@
       "out": "assets/nalu-book/bild-06.webp",
       "references": [
         "assets/nalu-book/figuren.webp",
-        "docs/nalu-book/refs/edit/bild-06.webp"
+        "docs/nalu-book/refs/edit/bild-06-v2.webp"
       ],
-      "prompt": "In the yard of the fire station. Nalu in fire clothes and helmet holds a fire hose together with Artus, who stands behind him and helps; a strong arc of water shoots out, makes a small rainbow and hits an orange traffic cone. Thomas stands beside them and helps hold the hose. Mama stands at the side, dry, and laughs. Anna with its helmet sits safely on the step of the fire engine and watches.",
+      "prompt": "In the yard of the fire station. Nalu in fire clothes and helmet holds a fire hose together with Artus, who stands behind him and helps; a strong arc of water shoots out and hits an orange traffic cone. Thomas stands beside them and helps hold the hose. Mama stands at the side, dry, and laughs. Anna, the plush panda with her tiny helmet and red flowered neckerchief, stands upright on the grass right beside the boys, close to Nalu's feet, on the dry side away from the water, as if she were helping too. The sky and the air are clear.",
       "mustShow": [
         "Nalu in front and Artus behind him holding the hose",
-        "arc of water",
+        "arc of water hitting the traffic cone",
         "Thomas helping",
-        "Mama laughing",
-        "Anna with helmet and red flowered neckerchief on the step of the fire engine"
+        "Mama dry and laughing",
+        "Anna standing on the grass right beside Nalu and Artus"
       ],
       "mustNotShow": [
-        "fire or flames",
-        "Mausie",
+        "a rainbow or rainbow colours anywhere",
+        "a panda in or on the fire engine",
         "a second panda",
-        "stripes or spots on the cat's back",
         "water drops on Mama",
-        "tears"
+        "tears",
+        "Mausie",
+        "fire or flames"
       ],
       "rules": [
         "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
@@ -275,9 +276,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). No water drops on or near Mama at all, because they look like tears. Mama stands at the side, dry, with a relaxed natural laugh and open eyes, one hand on her hip. The rainbow, the hose, the traffic cone and the boys stay as they are.",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The LAST attached reference image is the current version of this very picture. Keep its people, faces, clothes, setting, colours and style, and change only this: 1. Remove the rainbow completely, with normal grass and water spray there. 2. Anna no longer sits in the fire engine; she stands on the grass right beside Nalu and Artus. The step and the open compartment of the fire engine are empty.",
       "sourceSize": [
         1254,
         1254
@@ -368,21 +369,25 @@
       "out": "assets/nalu-book/bild-09.webp",
       "references": [
         "assets/nalu-book/figuren.webp",
-        "assets/nalu-book/bild-08.webp"
+        "assets/nalu-book/bild-05.webp",
+        "docs/nalu-book/refs/edit/bild-09-v2.webp"
       ],
-      "prompt": "In the garage of the fire station, the big gate stands open to the sunny street. Everybody is climbing into the red fire engine for the mission: the side door of the cabin is wide open; Nalu in fire clothes and helmet stands on the metal step, holds the handrail with one hand and Anna with the other arm, and looks back at us full of excitement. Artus is right behind him, one foot on the step. Mama stands behind the boys and helps Nalu up with her hand on his back. Thomas already sits at the steering wheel and waves them in. The blue lights on the roof are flashing.",
+      "prompt": "In front of the open gate of the fire station. Everybody is climbing into the red fire engine for the mission. The fire engine must look like a REAL modern German municipal fire engine with correct proportions: before painting, look at photos of real German fire engines (a medium-size pumper on a truck chassis) and follow how they are really built: a long boxy vehicle, seen from the side and a little from the front, the whole vehicle inside the picture; a truck cab with a large windscreen and a FRONT door, directly behind it the CREW CABIN with its own REAR side door and window, then the equipment body with silver roller shutters, a ladder lying on the roof, two blue lights on the cab roof, two axles with wheels of the right size standing under the body, and folding steps below the crew cabin door. No maker's badge. Its red, white and yellow colours match the fire engine of the other pictures. The REAR door of the crew cabin is wide open. Nalu in fire clothes and helmet climbs the steps into the crew cabin, holds the handrail with one hand and Anna in his other arm, and looks back at us full of excitement. Artus is right behind him with one foot on the lowest step; his red T-shirt is plain on the back. Mama stands behind the boys and helps Nalu up with her hand on his back. Through the front side window we see Thomas at the steering wheel, waving them in. The blue lights are flashing. People and doors have matching sizes: a grown-up fits through the door.",
       "mustShow": [
-        "Nalu on the step of the fire engine with Anna",
-        "Artus climbing in behind him",
+        "a realistic complete fire engine with cab, crew cabin, roller shutters, ladder on the roof and two axles",
+        "open rear door of the crew cabin with steps",
+        "Nalu climbing in with Anna",
+        "Artus behind him",
         "Mama helping",
         "Thomas at the steering wheel",
-        "open side door",
         "flashing blue lights"
       ],
       "mustNotShow": [
+        "a toy-like, squashed or bent fire engine",
+        "steps or a door in an impossible place",
+        "a print on the back of Artus's T-shirt",
         "Mausie",
-        "people sitting in the back behind big windows",
-        "a tree inside the garage"
+        "a tree inside the building"
       ],
       "rules": [
         "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
@@ -390,9 +395,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The LAST attached reference image is the old version. Keep only its people, clothes and the idea of climbing in. Its fire engine is wrong: the cab, the door, the steps and the wheel do not fit together. Design the vehicle anew as described, like a real one.",
       "sourceSize": [
         1254,
         1254
@@ -564,24 +569,24 @@
       "out": "assets/nalu-book/bild-14.webp",
       "references": [
         "assets/nalu-book/figuren.webp",
-        "assets/nalu-book/bild-01.webp",
         "assets/nalu-book/bild-03.webp",
-        "docs/nalu-book/refs/edit/bild-14.webp"
+        "docs/nalu-book/refs/edit/bild-14-v2.webp"
       ],
-      "prompt": "Night in Nalu's room, the same room as in bild-03: white walls, the framed fire-engine picture, the natural-wood HIGH BED with safety rail and ladder. We look from slightly above, at the height of the mattress, so that we see Nalu clearly. He sleeps happily under his fire-engine blanket in his light blue pyjamas; the red fire engine is in the middle of his chest, the sleeves are plain. Mausie lies rolled up right beside him, also asleep, her white back towards us, her brown-black tail around her. Anna with her helmet and neckerchief is in his arm. His yellow helmet hangs on the bedpost. Moonlight through the window and a small warm lamp. Mama stands below at the door, a grown-up woman, smiles up at him and has her hand on the light switch. Calm and cosy. The LAST reference image shows only the mood and colours of the night; its fire-engine-shaped bed must NOT be used.",
+      "prompt": "Night in Nalu's room, exactly the same room and the same bed as in bild-03: the natural-wood HIGH BED with safety rail and ladder stands along the plain white wall, NOT at a window; the framed fire-engine picture hangs on the white wall beside the bed. Blanket and pillow are the same as in bild-03: blue with MANY SMALL red fire engines. We look from slightly above, at the height of the mattress. Nalu sleeps happily under the blanket in his light blue pyjamas with the one red fire engine on the chest and plain sleeves. Mausie lies rolled up right beside him, also asleep, white back, brown-black tail. Anna with her helmet and neckerchief is in his arm. His yellow helmet hangs on the bedpost. A small warm lamp; soft moonlight falls in from the side, the window itself is not in the picture. Mama stands below at the open door, a grown-up woman, smiles up at him and has her hand on the light switch. Calm and cosy.",
       "mustShow": [
-        "Nalu asleep in the wooden high bed with ladder",
-        "fire-engine blanket",
-        "pyjamas with the fire engine on the chest, plain sleeves",
-        "Mausie asleep with white back and brown-black tail",
-        "Anna with helmet and neckerchief in his arm",
+        "the wooden high bed of bild-03 along a plain white wall",
+        "blue blanket and pillow with many small red fire engines",
+        "Nalu asleep",
+        "Mausie asleep beside him",
+        "Anna in his arm",
+        "framed fire-engine picture on the wall",
         "Mama at the light switch"
       ],
       "mustNotShow": [
-        "a bed shaped like a fire engine",
+        "a window behind or beside the bed",
+        "one single big fire engine on the blanket",
         "Artus",
-        "toy fire engine on the floor",
-        "a fire engine on the sleeve"
+        "toy fire engine on the floor"
       ],
       "rules": [
         "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
@@ -589,9 +594,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The LAST attached reference image is the current version of this very picture. Keep its people, faces, clothes, setting, colours and style, and change only this: 1. The bed does not stand at a window: replace the window, the moon and the curtains behind the bed with plain white wall. 2. Blanket and pillow have many small fire engines exactly as in bild-03, not one big one.",
       "sourceSize": [
         1254,
         1254
