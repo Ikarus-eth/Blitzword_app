@@ -534,21 +534,25 @@
       "references": [
         "assets/nalu-book/figuren.webp",
         "assets/nalu-book/bild-01.webp",
-        "docs/nalu-book/refs/edit/bild-13.webp"
+        "docs/nalu-book/refs/edit/bild-13-v2.webp"
       ],
-      "prompt": "At home in the evening, in the same kitchen as at breakfast, with warm lamp light and a dark blue sky outside; the terrace door is now closed. On the table lies a mobile phone that is ringing; on its screen is only one small round photo of the Taj Mahal, the white palace with domes and towers. Nalu, in his fire clothes without the helmet, leans over the phone and talks excitedly with his arms wide open. Mausie lies on his lap, Anna with its helmet sits next to the phone. Artus and Mama sit beside him in their day clothes and laugh.",
+      "prompt": "At home in the evening, in the same kitchen as at breakfast, with warm lamp light and a dark blue sky outside; the terrace door is closed. On the table lies a mobile phone that is ringing; on its screen is only one small round photo of the Taj Mahal. Nalu, in his fire clothes without the helmet, sits on his chair CLOSE to the table, in the middle, and talks excitedly with his arms wide open. He is a small slim kindergarten boy with a narrow body. He is seen only from the chest up: the straight edge of the table with the tablecloth runs in front of his tummy and completely hides his lap and his legs. Mausie sits on his lap behind the table edge: we see only her head, her chest and her two white front paws, which rest on the tablecloth, while she looks curiously over the edge at the phone. Anna with her helmet and red flowered neckerchief sits next to the phone. Artus and Mama sit beside him in their day clothes and laugh.",
       "mustShow": [
+        "Nalu slim, seen only from the chest up, close behind the table",
+        "straight table edge with tablecloth hiding his lap and legs",
+        "Mausie peeking over the table edge with head and two front paws",
         "phone with one small round photo of the Taj Mahal",
-        "Nalu talking excitedly",
-        "Mausie on his lap",
-        "Anna with helmet and red flowered neckerchief",
-        "Artus and Mama"
+        "Anna with helmet and red flowered neckerchief beside the phone",
+        "Artus and Mama laughing"
       ],
       "mustNotShow": [
+        "Nalu's lap, thighs, knees or trousers",
+        "a wide or thick body",
         "a person on the phone screen",
         "a video call",
         "open terrace door",
         "a second panda",
+        "a second cat",
         "stripes or spots on the cat's back"
       ],
       "rules": [
@@ -557,9 +561,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). It is the same wooden table with the same tablecloth, the same chairs and the same kitchen as in bild-01. The round photo of the Taj Mahal on the phone is clearly smaller, about a third of the width of the screen, with empty dark blue screen around it. Mausie is small and slim on Nalu's lap. Mama is slim.",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The LAST attached reference image is the current version of this very picture and it is good. Keep the setting, Mama, Artus, Anna, the phone with the small round photo, the table, cups, flowers, lamp, faces, colours and style exactly as they are. Change only Nalu's lower body and the cat's pose. The mistake: Nalu's lap and legs are much too thick and wide and stick up above the table. Solution: no lap and no legs are visible at all. The table edge continues in one straight line from Mama's elbow to Artus's arm, in front of Nalu. Nalu's jacket is narrow, about as wide as his shoulders, and disappears behind the table edge. Mausie peeks over the edge from his lap with head, chest and two front paws, small and slim, white with brown-black patches only on top of the head; her back is pure white if it can be seen. Paint the WHOLE picture new in one piece, no pasted patch. Check before accepting: no trousers, knees or thighs of Nalu are visible; his body is slim; he has one left and one right arm, each starting at its own shoulder.",
       "sourceSize": [
         1254,
         1254
