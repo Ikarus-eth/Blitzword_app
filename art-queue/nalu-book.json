@@ -595,15 +595,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Juna wants this room and this bed to look exactly like bild-03 (page 8 of the book). Compare the finished picture with bild-03 side by side before you accept it: bed height, rail, ladder position, pillow, blanket, frame, curtains, floor and rug must match. Do not use the older version of bild-14.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "44e9a06340ff4ce1e9db5886a4767a5da5452ca7f8facbcf3b9ad7c444fb9209",
-      "generatedAt": "2026-12-11T00:17:41+08:00",
+      "sha256": "71e7489661ea98ec53e61d5a98609669a40244dcacd7f3d0360014434f41e70b",
+      "generatedAt": "2026-12-11T00:24:18+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
