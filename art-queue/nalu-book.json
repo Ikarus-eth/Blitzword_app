@@ -239,16 +239,16 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Juna found that Nalu still has two right arms: in the current version (LAST reference image) the arm that reaches to Thomas starts at his RIGHT shoulder beside Anna and crosses his chest. That is the mistake. The second-to-last reference image shows Nalu with correct arms: right arm with Anna on the left, left arm starting at the shoulder on the other side of the zip. Use exactly this body and these shoulders, only with the left arm lowered towards Thomas's hand. Keep from the last reference image: setting, Mama, Artus, Thomas, the fire engine, colours and style. Move Thomas a little to the right if the arm needs more room. Paint the WHOLE picture new in one piece; do not paste a corrected patch into the old picture. Check before accepting: follow each arm of Nalu from the hand back to the shoulder. One must end at the shoulder left of the collar, the other at the shoulder right of the collar. If both start on the same side, reject it and try again.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "6bf29f1c8d2fb42ed0cf3316381c0cdc7acb50edaa87662765e40d183beead6c",
-      "generatedAt": "2026-12-11T00:41:21+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan); sleeve edges cleaned up by Claude"
+      "sha256": "4d32c4773f769631b602b762320e12fa1733dee983e71c3467b669157df2d57c",
+      "generatedAt": "2026-12-11T00:55:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bild-06",
