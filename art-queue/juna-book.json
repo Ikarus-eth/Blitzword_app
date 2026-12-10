@@ -497,6 +497,52 @@
       "sha256": "0153e360c9660d7fbc8cbce435fe87f51e160e848ec1603637ee57334c9cdec0",
       "generatedAt": "2026-12-10T05:15:39+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "icon-rohn",
+      "out": "assets/juna-book/icon-rohn.webp",
+      "references": [],
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 92
+      },
+      "prompt": "Small round portrait icon for the book, used next to the text to show who is telling the story: only the head of Rohn, the small orange dragon boy with cream horns and an orange spiky mane, facing slightly to the side with a cheeky happy smile, inside a simple round orange frame that fills the square. Same face, colours, horns and painting style as in the book pictures. Plain white background outside the circle, no body, no words.",
+      "mustShow": [
+        "only Rohn's head in a round orange frame",
+        "same face as in the book pictures"
+      ],
+      "mustNotShow": [
+        "any text",
+        "other characters",
+        "body"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Narrator icon (added 10 Dec)."
+    },
+    {
+      "id": "icon-jet",
+      "out": "assets/juna-book/icon-jet.webp",
+      "references": [],
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 92
+      },
+      "prompt": "Small round portrait icon for the book, used next to the text to show who is telling the story: only the head of Jet, the small red dragon boy with cream horns and a red spiky mane, facing slightly to the side with a cheeky happy smile, inside a simple round red frame that fills the square. Same face, colours, horns and painting style as in the book pictures. Plain white background outside the circle, no body, no words.",
+      "mustShow": [
+        "only Jet's head in a round red frame",
+        "same face as in the book pictures"
+      ],
+      "mustNotShow": [
+        "any text",
+        "other characters",
+        "body"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Narrator icon (added 10 Dec)."
     }
   ]
 }
