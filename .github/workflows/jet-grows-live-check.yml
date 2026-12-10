@@ -1,0 +1,25 @@
+name: Verify live Jet Grows Up
+on:
+  push:
+    branches: [claude/jet-grows-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: b4bc241b9dcff51c94c55233c970ac8b29468abb
+      - name: Compare live Jet Grows Up files with merge b4bc241
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          bad=0; n=0
+          for f in index.html missions.js adventure-core.js app.js assets/adventures/jet-grows/campaign.js assets/adventures/jet-grows/voice/manifest.js \
+            assets/evolution/jet-stage-2.webp $(git ls-files "assets/adventures/jet-grows/*.webp") \
+            $(git ls-files "assets/adventures/jet-grows/voice/*.mp3" | awk 'NR%60==1'); do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
