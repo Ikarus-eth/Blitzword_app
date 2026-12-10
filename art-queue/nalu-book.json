@@ -561,15 +561,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture and it is good. Keep the setting, Mama, Artus, Anna, the phone with the small round photo, the table, cups, flowers, lamp, faces, colours and style exactly as they are. Change only Nalu's lower body and the cat's pose. The mistake: Nalu's lap and legs are much too thick and wide and stick up above the table. Solution: no lap and no legs are visible at all. The table edge continues in one straight line from Mama's elbow to Artus's arm, in front of Nalu. Nalu's jacket is narrow, about as wide as his shoulders, and disappears behind the table edge. Mausie peeks over the edge from his lap with head, chest and two front paws, small and slim, white with brown-black patches only on top of the head; her back is pure white if it can be seen. Paint the WHOLE picture new in one piece, no pasted patch. Check before accepting: no trousers, knees or thighs of Nalu are visible; his body is slim; he has one left and one right arm, each starting at its own shoulder.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "a330f098c3e79470e40d51b0d74a8938e878334ce4f650bd63dcfde94d17e0f4",
-      "generatedAt": "2026-12-10T21:00:29+08:00",
+      "sha256": "8f5da8e2867aa66344c8578a08cb581f9a656a8e88ad5f8d6256a9f889ca1c4b",
+      "generatedAt": "2026-12-11T03:03:22+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
