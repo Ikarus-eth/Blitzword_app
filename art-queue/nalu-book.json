@@ -213,22 +213,23 @@
       "out": "assets/nalu-book/bild-05.webp",
       "references": [
         "assets/nalu-book/figuren.webp",
-        "docs/nalu-book/refs/edit/bild-05-v2.webp"
+        "docs/nalu-book/refs/edit/nalu-arme-richtig.webp",
+        "docs/nalu-book/refs/edit/bild-05-v3.webp"
       ],
-      "prompt": "In front of the fire station on a sunny day. Thomas kneels and says hello to Nalu. Thomas holds out one open hand, palm up, and Nalu lays his LEFT hand into it. Nalu wears his fire clothes and yellow helmet and beams with excitement; his RIGHT arm, on the left side of the picture, hugs Anna against his chest. Artus and Mama stand behind him in their day clothes, smiling. The big red fire engine stands in the open gate.",
+      "prompt": "In front of the fire station on a sunny day. Thomas kneels on the right and says hello to Nalu with one open hand, palm up. Nalu stands in the middle, his chest turned openly towards US (frontal view of the body, only his face looks to Thomas), exactly the body position of the second reference image. His RIGHT arm is on the LEFT side of the picture and hugs Anna, who covers only the left half of his chest. The front of his jacket with collar, zip and the vertical reflective stripe is fully visible in the middle and NOTHING crosses it. His LEFT arm is on the RIGHT side of the picture: it grows out of his left shoulder, which is to the RIGHT of the collar and the zip, and reaches from there away from the body to the right, slightly down, to Thomas. Between this arm and his body one can see a little bit of background. His left hand lies palm down in Thomas's open hand, thumb on the side nearest to us. Nalu wears his fire clothes and yellow helmet and beams with excitement. Artus and Mama stand behind him on the left in their day clothes, smiling. The big red fire engine stands in the open gate.",
       "mustShow": [
-        "Nalu with one right arm hugging Anna and one LEFT arm reaching to Thomas",
-        "Nalu's left hand lying palm down in Thomas's open palm, thumb on the side nearest to us",
-        "Thomas kneeling with his other hand on his knee",
+        "Nalu's jacket front with zip and collar visible, not crossed by an arm",
+        "Nalu's left arm starting at the shoulder to the right of the collar and reaching to Thomas",
+        "Nalu's right arm on the left side hugging Anna",
+        "Nalu's left hand in Thomas's open palm",
         "Artus and Mama in day clothes",
         "fire station and fire engine"
       ],
       "mustNotShow": [
-        "two right hands",
-        "two left hands",
-        "a third hand or arm",
-        "twisted arms",
-        "interlocked fingers",
+        "an arm crossing Nalu's chest",
+        "both arms starting at the same shoulder",
+        "two right arms",
+        "a third arm or hand",
         "Mausie",
         "a second panda"
       ],
@@ -238,9 +239,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "The LAST attached reference image is the current version of this very picture and it is very good. Keep everything exactly as it is: people, faces, clothes, Anna, positions, background, colours and style. Change ONLY the greeting hands between Nalu and Thomas. The mistake: Nalu has two right hands. Correct anatomy: Nalu faces us, turned a little towards Thomas. The arm on the LEFT side of the picture is his RIGHT arm; it holds Anna and stays exactly as it is. The arm on the RIGHT side of the picture is his LEFT arm; it starts at his left shoulder, reaches towards Thomas and must end in a LEFT hand: the palm faces down, the fingers point to Thomas, and the thumb is on the side nearest to us. This hand lies relaxed in Thomas's big open hand, whose palm faces up. No handshake grip and no interlocked fingers. Thomas's other hand stays on his knee. Before you accept the picture, zoom in and check: Nalu has exactly two arms, one right hand and one left hand, five fingers each.",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Juna found that Nalu still has two right arms: in the current version (LAST reference image) the arm that reaches to Thomas starts at his RIGHT shoulder beside Anna and crosses his chest. That is the mistake. The second-to-last reference image shows Nalu with correct arms: right arm with Anna on the left, left arm starting at the shoulder on the other side of the zip. Use exactly this body and these shoulders, only with the left arm lowered towards Thomas's hand. Keep from the last reference image: setting, Mama, Artus, Thomas, the fire engine, colours and style. Move Thomas a little to the right if the arm needs more room. Paint the WHOLE picture new in one piece; do not paste a corrected patch into the old picture. Check before accepting: follow each arm of Nalu from the hand back to the shoulder. One must end at the shoulder left of the collar, the other at the shoulder right of the collar. If both start on the same side, reject it and try again.",
       "sourceSize": [
         1254,
         1254
