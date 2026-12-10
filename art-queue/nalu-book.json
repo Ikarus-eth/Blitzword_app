@@ -213,21 +213,24 @@
       "out": "assets/nalu-book/bild-05.webp",
       "references": [
         "assets/nalu-book/figuren.webp",
-        "docs/nalu-book/refs/edit/bild-05.webp"
+        "docs/nalu-book/refs/edit/bild-05-v2.webp"
       ],
-      "prompt": "In front of the fire station on a sunny day. Thomas bends down and shakes Nalu's hand to say hello. Nalu wears his fire clothes and yellow helmet, holds Anna in his other arm and beams with excitement. Artus and Mama stand behind him in their day clothes, smiling. The big red fire engine stands in the open gate.",
+      "prompt": "In front of the fire station on a sunny day. Thomas kneels and says hello to Nalu. Thomas holds out one open hand, palm up, and Nalu lays his LEFT hand into it. Nalu wears his fire clothes and yellow helmet and beams with excitement; his RIGHT arm, on the left side of the picture, hugs Anna against his chest. Artus and Mama stand behind him in their day clothes, smiling. The big red fire engine stands in the open gate.",
       "mustShow": [
-        "Thomas greeting Nalu",
-        "Nalu in fire clothes and helmet with Anna",
+        "Nalu with one right arm hugging Anna and one LEFT arm reaching to Thomas",
+        "Nalu's left hand lying palm down in Thomas's open palm, thumb on the side nearest to us",
+        "Thomas kneeling with his other hand on his knee",
         "Artus and Mama in day clothes",
         "fire station and fire engine"
       ],
       "mustNotShow": [
+        "two right hands",
+        "two left hands",
+        "a third hand or arm",
+        "twisted arms",
+        "interlocked fingers",
         "Mausie",
-        "a second panda",
-        "stripes or spots on the cat's back",
-        "a third hand",
-        "twisted arms"
+        "a second panda"
       ],
       "rules": [
         "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
@@ -235,9 +238,9 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). The greeting must look natural: Nalu stands facing Thomas and gives him his RIGHT hand; Thomas shakes it with his own right hand, one clear simple handshake with correct arms and hands. Nalu's left arm holds Anna against his chest, on the side away from Thomas. Thomas's other hand rests on his knee.",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The LAST attached reference image is the current version of this very picture and it is very good. Keep everything exactly as it is: people, faces, clothes, Anna, positions, background, colours and style. Change ONLY the greeting hands between Nalu and Thomas. The mistake: Nalu has two right hands. Correct anatomy: Nalu faces us, turned a little towards Thomas. The arm on the LEFT side of the picture is his RIGHT arm; it holds Anna and stays exactly as it is. The arm on the RIGHT side of the picture is his LEFT arm; it starts at his left shoulder, reaches towards Thomas and must end in a LEFT hand: the palm faces down, the fingers point to Thomas, and the thumb is on the side nearest to us. This hand lies relaxed in Thomas's big open hand, whose palm faces up. No handshake grip and no interlocked fingers. Thomas's other hand stays on his knee. Before you accept the picture, zoom in and check: Nalu has exactly two arms, one right hand and one left hand, five fingers each.",
       "sourceSize": [
         1254,
         1254
