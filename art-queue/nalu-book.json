@@ -159,15 +159,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). The fire-engine bed is gone. Instead there is a simple natural-wood children's HIGH BED (loft bed) with a safety rail and a wooden ladder; on the mattress lies a blanket with fire engines. Artus wears the light blue cat pyjamas exactly as in bild-01, no grey fabric and no paw prints.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "f432c4addff2d0a717d2a4cdd9d2bb677de387806b6a3c286c4d87e88faa0021",
-      "generatedAt": "2026-12-10T16:35:31+08:00",
+      "sha256": "14cd7048501902ffcca253b0a6ff88fae7af64772835e01d84e2cf67a2ef5035",
+      "generatedAt": "2026-12-10T20:29:43+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
