@@ -589,15 +589,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "e08e5116cd252d59f5b08d9cfce7bda2f106db1332114a1ec15eca24e3ab2e4a",
-      "generatedAt": "2026-12-10T17:10:26+08:00",
+      "sha256": "2f113578e33839997575a01499ee69cfd78f7a2e3e42d2ca9625994dc86571b8",
+      "generatedAt": "2026-12-10T21:03:01+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
