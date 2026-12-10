@@ -46,7 +46,8 @@ def rules_for(q, it):
     w, h = o['width'], o['height']
     shape = 'Square.' if w == h else ('Landscape orientation, about %d:%d.' % ((3, 2) if abs(w / h - 1.5) < 0.02 else (w, h)) if w > h
                                       else 'Portrait orientation.')
-    return GLOBAL_RULES + [shape]
+    # A batch or a single picture may replace the standard rules (for example a printed book that needs a name on a badge).
+    return list(it.get('rules') or q.get('rules') or GLOBAL_RULES) + [shape]
 
 
 def outputs(q):

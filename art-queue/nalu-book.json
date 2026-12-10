@@ -1,0 +1,467 @@
+{
+  "batch": "nalu-book",
+  "for": "claude/nalu-book",
+  "note": "Printed picture book, not game art. 14 pictures approved as a plan on 10 December 2026, plus the cover and a character picture (thomas) that is made first. Square. Never merge into main, never deploy. Each item has its own rules because a few pictures need one short word.",
+  "output": {
+    "width": 1254,
+    "height": 1254,
+    "quality": 94
+  },
+  "style": "Painting style: exactly the style of the two reference pictures: a warm, bright German children's picture book for small children, watercolour on paper texture, fine dark ink outlines, friendly round faces with rosy cheeks, light green grass, light blue sky, plenty of light. Copy the characters' looks from the references, never their poses or composition. Characters, always the same: NALU = the small boy of reference image 1: tousled light-blond hair, blue eyes, kindergarten age, the smallest person and the hero of every picture. MAUSIE = the cat of reference image 1: white with grey-black tabby patches on top of the head and on the back, a bushy dark tabby tail, green eyes, pink nose. MAMA = the woman of reference image 2: very long wavy golden-brown hair, blue eyes. ARTUS = the boy of reference image 2: short tousled brown hair, blue eyes, primary-school age, a head taller than Nalu. PANDA = Nalu's small black-and-white plush panda (a soft toy, never alive) that always wears a tiny yellow toy firefighter helmet; Nalu has it with him in every picture. THOMAS = the firefighter: a friendly old man, upright and strong, no walking stick, grey hair, a long grey beard down to his chest, dark blue firefighter uniform with yellow and silver reflective stripes, yellow firefighter helmet. FIRE CLOTHES = Nalu's dark blue firefighter jacket and trousers with yellow reflective stripes, black boots and yellow helmet exactly as in reference image 1. DAY CLOTHES = Artus: plain red T-shirt, dark blue shorts, blue sneakers; Mama: white T-shirt, light blue jeans, white sneakers, as in reference image 2. The fire engine and the fire station look like the ones in the references. Natural hands with five fingers, every person and animal only once.",
+  "globalReferences": [
+    "docs/nalu-book/refs/nalu-and-cat.jpg",
+    "docs/nalu-book/refs/mama-and-artus.jpg"
+  ],
+  "items": [
+    {
+      "id": "thomas",
+      "out": "assets/nalu-book/thomas.webp",
+      "references": [],
+      "prompt": "Character picture, used as the reference for later pictures. Thomas the firefighter stands upright in front of the fire station beside the red fire engine, seen from head to boots, smiling kindly at us. In his arm he holds the Panda with its tiny yellow helmet, clearly visible. On his chest is a small white name badge.",
+      "mustShow": [
+        "Thomas from head to boots, grey hair, long grey beard, helmet, uniform",
+        "name badge \"Thomas\"",
+        "plush panda with tiny yellow helmet"
+      ],
+      "mustNotShow": [
+        "Nalu",
+        "Artus",
+        "Mama",
+        "Mausie",
+        "a walking stick"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-01",
+      "out": "assets/nalu-book/bild-01.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Breakfast in a sunny, cosy kitchen. Nalu sits at the wooden table in light blue pyjamas with a small red fire engine on the chest and eats bread with salami. Mausie sits on his lap and looks at the salami. The Panda with its helmet sits on the table next to his plate. In front of Nalu stands a red mug with a picture of a fire engine, filled with water. Artus sits beside him in pyjamas with a picture of Mausie's cat face on the chest and eats muesli from a bowl; his mug has his name on it and is filled with water. Mama, in plain soft light pyjamas, eats muesli and has a beautiful fine porcelain cup with flowers, filled with tea. Behind them the glass terrace door to the green garden stands open and a yellow butterfly flies outside. The table has a long tablecloth.",
+      "mustShow": [
+        "Nalu in fire-engine pyjamas eating bread with salami",
+        "Mausie on Nalu's lap",
+        "fire-engine mug with water",
+        "Artus in cat pyjamas with muesli and his name mug",
+        "Mama with muesli and a porcelain cup of tea",
+        "Panda with helmet",
+        "open terrace door and butterfly"
+      ],
+      "mustNotShow": [
+        "coffee",
+        "milk glasses",
+        "helmet on Nalu"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the name \"Artus\" on Artus's mug, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-02",
+      "out": "assets/nalu-book/bild-02.webp",
+      "references": [
+        "assets/nalu-book/bild-01.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "The same kitchen a moment later. Mausie is gone and everybody is looking for her, each in a different direction: Mama lifts the long tablecloth with one hand and looks under the table; Artus looks behind a cupboard door; Nalu kneels on the floor, the Panda in his arm, and looks into a big basket. Nobody looks at the open terrace door, where only the tip of Mausie's bushy dark tail is just disappearing outside behind the yellow butterfly: a little secret for the child who looks closely. Same pyjamas, same kitchen and same table as in the breakfast picture.",
+      "mustShow": [
+        "Mama lifting the tablecloth and looking under the table",
+        "Artus and Nalu looking in other directions",
+        "only the tail tip of the cat at the open terrace door",
+        "Panda with helmet in Nalu's arm",
+        "pyjamas as in the breakfast picture"
+      ],
+      "mustNotShow": [
+        "the whole cat",
+        "the face of the cat"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-03",
+      "out": "assets/nalu-book/bild-03.webp",
+      "references": [
+        "assets/nalu-book/bild-01.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Nalu's room: white walls, a framed picture of a red fire engine on the wall, a child's bed shaped like a red fire engine with a fire-engine blanket. Nalu, still in his fire-engine pyjamas, kneels on the floor and pushes a big red toy fire engine forward at full speed, laughing and calling out; the Panda with its helmet rides on top of the toy fire engine. Artus, in his cat pyjamas, jumps aside laughing with a blue toy car in his hand.",
+      "mustShow": [
+        "Nalu pushing a red toy fire engine",
+        "Panda with helmet riding on it",
+        "Artus with a blue toy car moving out of the way",
+        "fire-engine bed and fire-engine blanket",
+        "white walls with one framed fire-engine picture"
+      ],
+      "mustNotShow": [
+        "Mausie",
+        "Mama"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-04",
+      "out": "assets/nalu-book/bild-04.webp",
+      "references": [
+        "assets/nalu-book/bild-01.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "A bright bathroom. Nalu and Artus stand side by side on a step in front of the washbasin and brush their teeth with lots of white foam; Nalu in his fire-engine pyjamas, Artus in his cat pyjamas. We see their funny faces from the front or in the mirror. The Panda with its helmet sits on the edge of the washbasin. On a stool beside Nalu his fire clothes are laid out neatly: dark blue jacket and trousers with yellow reflective stripes, the yellow helmet on top, black boots below.",
+      "mustShow": [
+        "Nalu and Artus brushing teeth with foam",
+        "pyjamas as in the breakfast picture",
+        "Panda with helmet",
+        "fire clothes, yellow helmet and boots ready on a stool"
+      ],
+      "mustNotShow": [
+        "Mausie",
+        "Mama"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-05",
+      "out": "assets/nalu-book/bild-05.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "In front of the fire station on a sunny day. Thomas bends down and shakes Nalu's hand to say hello. Nalu wears his fire clothes and yellow helmet, holds the Panda in his other arm and beams with excitement. Artus and Mama stand behind him in their day clothes, smiling. The big red fire engine stands in the open gate.",
+      "mustShow": [
+        "Thomas greeting Nalu",
+        "Nalu in fire clothes and helmet with Panda",
+        "Artus and Mama in day clothes",
+        "fire station and fire engine"
+      ],
+      "mustNotShow": [
+        "Mausie"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-06",
+      "out": "assets/nalu-book/bild-06.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "In the yard of the fire station. Nalu in fire clothes and helmet holds a fire hose together with Artus, who stands behind him and helps; a strong arc of water shoots out, makes a small rainbow and hits an orange traffic cone. Thomas stands beside them and helps hold the hose. Mama stands at the side and laughs because a few drops hit her. The Panda with its helmet sits safely on the step of the fire engine and watches.",
+      "mustShow": [
+        "Nalu in front and Artus behind him holding the hose",
+        "arc of water",
+        "Thomas helping",
+        "Mama laughing",
+        "Panda with helmet on the step of the fire engine"
+      ],
+      "mustNotShow": [
+        "fire or flames",
+        "Mausie"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-07",
+      "out": "assets/nalu-book/bild-07.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Upstairs in the fire station, the room where the emergency calls come in. At a long desk with several telephones and screens showing simple coloured map shapes sit three firefighters in dark blue uniforms. One of them has just picked up a red telephone, and a red alarm lamp on the wall glows brightly. Thomas points at the lamp. Nalu in fire clothes and helmet holds his Panda tight and stares with big round eyes; Artus and Mama stand beside him, excited. In the corner a shiny fire pole goes down through a round hole in the floor with a low railing.",
+      "mustShow": [
+        "three unnamed firefighters at a desk with several telephones",
+        "one of them on the telephone",
+        "glowing red alarm lamp",
+        "Thomas, Nalu with Panda, Artus and Mama",
+        "fire pole in the corner"
+      ],
+      "mustNotShow": [
+        "Mausie",
+        "letters on the screens"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-08",
+      "out": "assets/nalu-book/bild-08.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp",
+        "assets/nalu-book/bild-07.webp"
+      ],
+      "prompt": "In the garage of the fire station. Nalu in fire clothes and helmet slides down the shiny fire pole, holding on tight with both hands and both legs, laughing; the Panda with its helmet peeks out of the front of his jacket. Thomas already stands at the bottom and stretches out his arms to catch him. Artus looks down from the round hole in the ceiling, waiting for his turn. Mama stands at the bottom beside the red fire engine, whose door is open.",
+      "mustShow": [
+        "Nalu sliding down the pole with both hands",
+        "Panda peeking out of his jacket",
+        "Thomas at the bottom with open arms",
+        "Artus at the hole in the ceiling",
+        "red fire engine"
+      ],
+      "mustNotShow": [
+        "Mausie"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-09",
+      "out": "assets/nalu-book/bild-09.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "The big red fire engine drives through a friendly small town with glowing blue lights, seen a little from the front and the side. Thomas is at the wheel. Through the big side windows we see Nalu in his helmet with the Panda pressed to the glass, Artus beside him and Mama behind, all with seat belts. People on the pavement stop and wave, a cyclist has stopped at the side.",
+      "mustShow": [
+        "red fire engine driving with blue lights",
+        "Thomas driving",
+        "Nalu with Panda, Artus and Mama at the windows",
+        "people waving"
+      ],
+      "mustNotShow": [
+        "Mausie",
+        "fire or smoke"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-10",
+      "out": "assets/nalu-book/bild-10.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "On a playground with a slide, swings and a sandpit stands one tall tree. High up on a branch sits Mausie, small and frightened, clearly recognisable. Below stand Nalu in fire clothes and helmet with his Panda in one arm, pointing up with the other hand, mouth wide open because he has just recognised his own cat; Artus and Mama beside him in day clothes, hands at their cheeks in surprise; Thomas looks up too. The red fire engine is parked at the edge of the playground.",
+      "mustShow": [
+        "Mausie high up on a branch",
+        "Nalu pointing up, astonished, with Panda",
+        "Artus, Mama and Thomas looking up",
+        "playground with slide and swings"
+      ],
+      "mustNotShow": [
+        "a second cat"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-11",
+      "out": "assets/nalu-book/bild-11.webp",
+      "references": [
+        "assets/nalu-book/bild-10.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "The same playground and the same tree. A long ladder leans against the tree. Thomas has climbed almost to the top and carefully stretches out one hand to Mausie, who sits on the branch and sniffs at his fingers. Below, Nalu in fire clothes and helmet holds his Panda tight and looks up full of hope; Artus and Mama hold the ladder steady.",
+      "mustShow": [
+        "Thomas high on the ladder reaching for Mausie",
+        "Mausie on the branch",
+        "Nalu below with Panda looking up",
+        "Artus and Mama holding the ladder"
+      ],
+      "mustNotShow": [
+        "a second cat",
+        "Thomas falling"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-12",
+      "out": "assets/nalu-book/bild-12.webp",
+      "references": [
+        "assets/nalu-book/bild-10.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Close and warm: on the playground under the tree Thomas lays Mausie gently into Nalu's arms. Nalu in fire clothes and helmet hugs Mausie, cheek against her fur, overjoyed, eyes shining; Mausie snuggles against him. Artus stands beside them and holds the Panda with its helmet for Nalu. Mama has her hands on her heart and smiles.",
+      "mustShow": [
+        "Mausie in Nalu's arms",
+        "Thomas beside him",
+        "Artus holding the Panda with helmet",
+        "Mama smiling"
+      ],
+      "mustNotShow": [
+        "a second cat"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-13",
+      "out": "assets/nalu-book/bild-13.webp",
+      "references": [
+        "assets/nalu-book/bild-01.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "At home in the evening, in the same kitchen as at breakfast, with warm lamp light and a dark blue sky outside; the terrace door is now closed. On the table lies a mobile phone that is ringing; on its screen is only one small round photo of the Taj Mahal, the white palace with domes and towers. Nalu, in his fire clothes without the helmet, leans over the phone and talks excitedly with his arms wide open. Mausie lies on his lap, the Panda with its helmet sits next to the phone. Artus and Mama sit beside him in their day clothes and laugh.",
+      "mustShow": [
+        "phone with one small round photo of the Taj Mahal",
+        "Nalu talking excitedly",
+        "Mausie on his lap",
+        "Panda with helmet",
+        "Artus and Mama"
+      ],
+      "mustNotShow": [
+        "a person on the phone screen",
+        "a video call",
+        "open terrace door"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "bild-14",
+      "out": "assets/nalu-book/bild-14.webp",
+      "references": [
+        "assets/nalu-book/bild-03.webp",
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Night in Nalu's room, moonlight through the window and a small warm lamp. Nalu sleeps happily in his fire-engine bed under the fire-engine blanket, in his fire-engine pyjamas. Mausie lies rolled up right beside him, also asleep; the Panda with its helmet is in his arm. On the white wall hangs the framed picture of the fire engine. Mama stands at the door, smiles and puts her hand on the light switch. His yellow helmet hangs on the bedpost. Very calm and cosy.",
+      "mustShow": [
+        "Nalu asleep in the fire-engine bed",
+        "Mausie asleep beside him",
+        "Panda with helmet in his arm",
+        "framed fire-engine picture on the white wall",
+        "Mama at the light switch"
+      ],
+      "mustNotShow": [
+        "Artus",
+        "toy fire engine on the floor"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "cover",
+      "out": "assets/nalu-book/cover.webp",
+      "references": [
+        "assets/nalu-book/thomas.webp"
+      ],
+      "prompt": "Front cover picture. Nalu stands in the grass in front of the fire station in his fire clothes and yellow helmet and hugs Mausie, smiling, as in reference image 1; on the left a tree trunk with leaves and daisies, on the right the red fire engine. The Panda with its tiny helmet sits in the grass at his feet. The upper third of the picture is calm light blue sky with nothing in it, because the title is printed there later.",
+      "mustShow": [
+        "Nalu hugging Mausie",
+        "Panda with helmet at his feet",
+        "fire engine and fire station",
+        "calm empty sky in the upper third"
+      ],
+      "mustNotShow": [
+        "Artus",
+        "Mama",
+        "Thomas",
+        "a title"
+      ],
+      "rules": [
+        "Exactly one single continuous painting that fills the whole frame, edge to edge, without a white border.",
+        "Not a collage, grid, comic strip, split screen, set of panels or several pictures in one image.",
+        "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
+        "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine, spelled exactly like that; no other text, letters or numbers anywhere."
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}
