@@ -117,15 +117,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "No text, letters, numbers, captions, labels or signatures anywhere in the picture."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its composition, setting, poses, colours and style, and repaint it with these changes: Anna, Mausie, Mama and Thomas look exactly like in the character picture 'figuren' (Anna with her red flowered neckerchief and corduroy limbs, Mausie with a pure white back, Mama as a grown-up woman). The tail tip at the terrace door is brown-black.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "15c72e8190c35c31ff874fb5a27503d7558ab5d7d6cc85997ace3fb42b971390",
-      "generatedAt": "2026-12-10T16:31:56+08:00",
+      "sha256": "bb02468c7d4043a1ec8e335ed9dca1dec94628df616d9146974dfa832e09511c",
+      "generatedAt": "2026-12-10T20:25:02+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
