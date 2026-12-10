@@ -188,10 +188,12 @@
         "Mr. T looking stern",
         "Twinkle and Inky"
       ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "mustNotShow": [
+        "Dad the skunk or any skunk with a hat (Dad is at home, not at school)"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Redo 10 Dec: first version showed Dad (skunk with hat) at school.",
       "sourceSize": [
         1025,
         1535
@@ -308,10 +310,12 @@
         "sea far below through a window",
         "Rohn, Jet and Mina holding on"
       ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
+      "mustNotShow": [
+        "Dad the skunk or any skunk with a hat (Dad is at home, not at school)"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Redo 10 Dec: first version showed Dad (skunk with hat) at school.",
       "sourceSize": [
         1025,
         1535
