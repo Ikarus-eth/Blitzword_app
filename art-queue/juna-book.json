@@ -517,9 +517,16 @@
         "other characters",
         "body"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "Narrator icon (added 10 Dec)."
+      "status": "done",
+      "attempts": 1,
+      "notes": "Narrator icon (added 10 Dec).",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "8957281f495a60f79ef8e3d27e806abad127c2597d02d17f4fee72ab96f1e8e1",
+      "generatedAt": "2026-12-10T16:25:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "icon-jet",
