@@ -276,15 +276,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture. Keep its people, faces, clothes, setting, colours and style, and change only this: 1. Remove the rainbow completely, with normal grass and water spray there. 2. Anna no longer sits in the fire engine; she stands on the grass right beside Nalu and Artus. The step and the open compartment of the fire engine are empty.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "4e926f2349957e3d01db45d2a7e548cfe048752bae364abf3972a949d91957d9",
-      "generatedAt": "2026-12-10T20:37:04+08:00",
+      "sha256": "922d08b4a5cf570429c319f307adf2ead1f2204caaa667f422be8336e7bc4227",
+      "generatedAt": "2026-12-11T00:11:28+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
