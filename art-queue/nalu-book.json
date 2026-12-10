@@ -284,9 +284,16 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "ef4bb537c3f8846130a5f04af2a383c15424ef85789ba0f9feb32c08782dfabc",
+      "generatedAt": "2026-12-10T16:49:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bild-08",
