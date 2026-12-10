@@ -238,15 +238,15 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine and the name \"Thomas\" on the small name badge on Thomas's jacket, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The LAST attached reference image is the current version of this very picture and it is very good. Keep everything exactly as it is: people, faces, clothes, Anna, positions, background, colours and style. Change ONLY the greeting hands between Nalu and Thomas. The mistake: Nalu has two right hands. Correct anatomy: Nalu faces us, turned a little towards Thomas. The arm on the LEFT side of the picture is his RIGHT arm; it holds Anna and stays exactly as it is. The arm on the RIGHT side of the picture is his LEFT arm; it starts at his left shoulder, reaches towards Thomas and must end in a LEFT hand: the palm faces down, the fingers point to Thomas, and the thumb is on the side nearest to us. This hand lies relaxed in Thomas's big open hand, whose palm faces up. No handshake grip and no interlocked fingers. Thomas's other hand stays on his knee. Before you accept the picture, zoom in and check: Nalu has exactly two arms, one right hand and one left hand, five fingers each.",
       "sourceSize": [
         1254,
         1254
       ],
-      "sha256": "fbdb78a1a6f71b79841f410885256245ca057d713afd62234191bc2065a139fe",
-      "generatedAt": "2026-12-10T20:34:59+08:00",
+      "sha256": "7e86f185e72d83dd9b5ffda284ffd475cf1a108e4842f189e4b98efdad18f754",
+      "generatedAt": "2026-12-11T00:41:21+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
