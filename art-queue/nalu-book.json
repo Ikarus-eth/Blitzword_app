@@ -353,9 +353,16 @@
         "Every recurring character has the same face, hair, colours and size as in the reference images; the clothes are the ones described for this scene.",
         "The only writing in the whole picture is the word \"FEUERWEHR\" on the fire engine, spelled exactly like that; no other text, letters or numbers anywhere."
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "bd328f6b212d660cc859cee48b991f9994649294a2f82223b2f088e199592af0",
+      "generatedAt": "2026-12-10T16:57:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bild-10",
