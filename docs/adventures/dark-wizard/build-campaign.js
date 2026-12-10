@@ -113,6 +113,37 @@ const meta = {
     intro: 'Stairs go down under the shop. Read part 6.', ending: 'You read part 6! Fire that is given grows.' },
   'tm-end': { name: 'Sunny’s Birthday', place: 'Grandma’s Garden', families: ['lake-swan', 'night-kiwi'], goal: 'Break the last piece of the ring.', item: 'A little wooden dragon', symbol: 'star', finale: true,
     intro: 'Sunny looks at Jet. Read the end of the story.', ending: 'You read the whole story by yourself! The ring is gone. But where is Vorn?' },
+  // Chapters 15 and 16 (10 December 2026): A Week with Max, and The Song of the Whale. Creatures from earlier chapters that fit
+  // each place for now; the new creatures from the vote (red panda, gorilla, toucan, penguin, walrus, whale's guards and more) replace
+  // them once the vote has chosen their looks and their cut-outs are in a roster.
+  'mx-mon': { name: 'The Man in the Tower', place: 'Oren’s Tower', families: ['chestnut-squirrel', 'hollow-owl'], goal: 'Help Max tidy his room.', item: 'A little dragon made of wood', symbol: 'lamp',
+    intro: 'It is Monday, and Max will not eat or talk. Read part 1 of chapter 15.', ending: 'You read part 1! The red panda ran away from Max.' },
+  'mx-tue': { name: 'Soap and Water', place: 'Oren’s Tower', families: ['dam-beaver', 'lily-otter'], goal: 'Help Max wash.', item: 'A piece of white soap', symbol: 'water',
+    intro: 'It is Tuesday, and Max has a smell. Read part 2.', ending: 'You read part 2! Max can sing.' },
+  'mx-wed': { name: 'The Old Grey Coat', place: 'Oren’s Tower', families: ['snow-owl', 'hazel-hare'], goal: 'Find Max some new things to wear.', item: 'A grey bag with a name on it', symbol: 'key',
+    intro: 'It is Wednesday. Max will not give up his old coat. Read part 3.', ending: 'You read part 3! Max slept in his bed.' },
+  'mx-thu': { name: 'Boots for Max', place: 'The City Zoo', families: ['sun-tiger', 'guard-okapi'], goal: 'Buy Max a jacket and boots.', item: 'A pair of brown boots', symbol: 'map',
+    intro: 'It is Thursday. Take the train to the city. Read part 4.', ending: 'You read part 4! The gorilla did not run.' },
+  'mx-fri': { name: 'Cake Day', place: 'Grandma’s Kitchen', families: ['storm-cockatoo', 'hazel-hare'], goal: 'Bake a cake with Max.', item: 'A pink cake', symbol: 'star',
+    intro: 'It is a rainy Friday, the best day to bake. Read part 5.', ending: 'You read part 5! Fewer pieces, but more friends.' },
+  'mx-sat': { name: 'A Boy Who Never Played', place: 'The Park', families: ['lily-otter', 'willow-kingfisher'], goal: 'Take Max to the playground.', item: 'Sand in his boots', symbol: 'leaf',
+    intro: 'It is Saturday, the first day of the weekend. Read part 6.', ending: 'You read part 6! Max went down the slide nine times.' },
+  'mx-sun': { name: 'Like a Son', place: 'Oren’s Tower', families: ['chestnut-squirrel', 'rowan-stag'], goal: 'Have a happy Sunday.', item: 'A red bike', symbol: 'star', chapterFinale: true,
+    intro: 'It is Sunday. Max has a present for Artus. Read the end of chapter 15.', ending: 'You finished chapter 15! The red panda stayed, but Oren fell.' },
+  'wh-ill': { name: 'The Long Night', place: 'The Hospital', families: ['snow-owl', 'hollow-owl'], goal: 'Get Oren to the hospital.', item: 'A ride in Gus’s truck', symbol: 'lamp',
+    intro: 'Oren will not wake up. Read part 1 of chapter 16.', ending: 'You read part 1! The doctor can’t find what is wrong.' },
+  'wh-nurse': { name: 'The Old Nurse', place: 'The Hospital', families: ['lake-swan', 'night-kiwi'], goal: 'Find a way to help Oren.', item: 'A fairy story', symbol: 'book',
+    intro: 'An old nurse knows about magic. Read part 2.', ending: 'You read part 2! Look for the old whale.' },
+  'wh-ice': { name: 'Over the Sea', place: 'The Ice', families: ['cape-puffin', 'frost-lynx'], goal: 'Fly to the end of the sea.', item: 'A ball of light', symbol: 'map',
+    intro: 'Fly all day over the sea. Read part 3.', ending: 'You read part 3! The walrus knows the way.' },
+  'wh-water': { name: 'Into the Sea', place: 'Under the Sea', families: ['surf-dolphin', 'glow-starfish'], goal: 'Go down into the sea.', item: 'A path of light', symbol: 'water',
+    intro: 'Max has to go into the sea. Read part 4.', ending: 'You read part 4! Now they go down alone.' },
+  'wh-deep': { name: 'The Deep Dark', place: 'The Deep Sea', families: ['reef-octopus', 'tide-hammerhead'], goal: 'Go down to the end of the sea.', item: 'A very low song', symbol: 'stone',
+    intro: 'The water is as black as night. Read part 5.', ending: 'You read part 5! They found the whale.' },
+  'wh-song': { name: 'A Song for a Song', place: 'The Old Whale’s Home', families: ['kelp-dugong', 'blue-swordfish'], goal: 'Ask the old whale for help.', item: 'All of Max’s magic', symbol: 'chest',
+    intro: 'Two guards swim out of the dark. Read part 6.', ending: 'You read part 6! Max gave all his magic.' },
+  'wh-home': { name: 'Sunday in the Park', place: 'The Park', families: ['lake-swan', 'cape-puffin'], goal: 'Take Max home to Oren.', item: 'A box of toys', symbol: 'star', finale: true,
+    intro: 'Is Oren awake? Read the end of the story.', ending: 'You read the whole story by yourself! Max is Max again.' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
 const checks = require('./word-checks.js');
@@ -146,7 +177,14 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   ending: 'You finished chapter 13! The babies are free, but Vorn took Sunny.' },
   14: { id: 'toy-maker', name: 'The Toy Maker', shortName: 'Toy Maker', prize: 'Detective of the City', needsStage: 3,
   intro: 'Who took Sunny? Look for clues, take the train to the city and find the toy maker.',
-  ending: 'You read the whole story by yourself! The last piece of the ring is gone. But where is Vorn?' } };
+  ending: 'You read the whole story by yourself! The last piece of the ring is gone. But where is Vorn?'  },
+  // Chapters 15 and 16 (10 December 2026): Max and Oren, with new creatures from the vote. Unreleased until their pictures exist.
+  15: { id: 'max-week', name: 'A Week with Max', shortName: 'Week with Max', prize: 'Friend of an Old Toy Maker', needsStage: 3,
+  intro: 'Max lives in Oren’s tower, and he will not eat or talk. Seven days, seven small steps.',
+  ending: 'You finished chapter 15! The red panda stayed with Max, but Oren fell ill.' },
+  16: { id: 'whale-song', name: 'The Song of the Whale', shortName: 'Song of the Whale', prize: 'Finder of the Old Whale', needsStage: 3,
+  intro: 'Oren’s magic is going out. Only something as old as the sea can help him.',
+  ending: 'You read the whole story by yourself! Oren is awake, and Max is Max again.' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
 // chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures;
@@ -172,7 +210,8 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
 const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnight; black smoke takes Jet.'], 8: ['wf-ring-b', 'Pip’s flame breaks Grax’s staff on a black rock in the storm.'],
   9: ['rm-sleep-b', 'A ghost boy comes out of the black ring in Oren’s tower at night.'], 10: ['hr-ring-b', 'Artus holds out his hand to Max in the secret garden; the black ring breaks.'],
   11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'],
-  13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'] };
+  13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'],
+  15: ['mx-sun-b', 'Old Max sits under the big tree by the tower, and the red panda sits next to him.'], 16: ['wh-song-b', 'The old whale looks at Max in the deep sea, and light goes out of his hand.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
   ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
