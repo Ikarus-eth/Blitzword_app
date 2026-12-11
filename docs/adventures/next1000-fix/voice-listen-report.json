@@ -1,0 +1,52 @@
+{
+ "model": "whisper small.en",
+ "checked": 3,
+ "matched_in_group": 0,
+ "matched_either": 0,
+ "retake": [
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard_in_group": "Yule. A Sheil. Alone.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ]
+}
