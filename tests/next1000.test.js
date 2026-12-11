@@ -23,7 +23,8 @@ test('every new word has its sentence, a spelling or meaning tip, a batch and fa
 test('the sentence file passes its checker and the compiler reproduces content.js exactly',()=>{
  const {execFileSync}=require('node:child_process');
  execFileSync(process.execPath,[path.join(__dirname,'../scripts/check-next1000-sentences.cjs')]);
+ // Check mode writes nothing: other test files read content.js at the same time.
  const before=fs.readFileSync(path.join(__dirname,'../content.js'),'utf8');
- execFileSync(process.execPath,[path.join(__dirname,'../scripts/build-next1000.cjs')]);
+ execFileSync(process.execPath,[path.join(__dirname,'../scripts/build-next1000.cjs')],{env:{...process.env,NEXT1000_CHECK:'1'}});
  assert.equal(fs.readFileSync(path.join(__dirname,'../content.js'),'utf8'),before);
 });

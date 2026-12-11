@@ -3,11 +3,15 @@
 // Output: curriculum/next1000-content.json and a NEXT1000 block in content.js. No network, no paid generation.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.join(__dirname,'..');
-// Compile against the content without an older NEXT1000 block, so reruns are identical.
-const contentPath=path.join(root,'content.js');
-let content=fs.readFileSync(contentPath,'utf8').replace(/  \/\/ BEGIN NEXT1000[\s\S]*?  \/\/ END NEXT1000\n/,'');
-fs.writeFileSync(contentPath,content);delete require.cache[require.resolve('../content')];delete require.cache[require.resolve('../game-core')];
-const C=require('../content'),Core=require('../game-core');
+// Compile against the content without an older NEXT1000 block, so reruns are identical. The stripped copy is read from a
+// temporary file: content.js itself is never half-written, because tests run in parallel and read it (11 December 2026).
+// NEXT1000_CHECK=1 compares the result with the files and writes nothing.
+const CHECK=process.env.NEXT1000_CHECK==='1';
+const contentPath=path.join(root,'content.js'),current=fs.readFileSync(contentPath,'utf8');
+let content=current.replace(/  \/\/ BEGIN NEXT1000[\s\S]*?  \/\/ END NEXT1000\n/,'');
+const strippedPath=path.join(root,'.content-next1000-'+process.pid+'.tmp.js');   // beside content.js for its relative requires
+fs.writeFileSync(strippedPath,content);
+const C=require(strippedPath),Core=require('../game-core');fs.unlinkSync(strippedPath);
 const list=require('../curriculum/NEXT1000_READING.json').words;
 const lessons=new Map(fs.readFileSync(path.join(root,'curriculum/next1000-sentences.txt'),'utf8').trim().split('\n').map(line=>line.split('|')));
 const display=w=>({"i'd":"I'd",christmas:'Christmas',easter:'Easter'})[w]||w;
@@ -105,9 +109,11 @@ const entries=list.map((r,i)=>{
  return entry;
 });
 const usedReal=[...new Set(entries.flatMap(x=>x.pool.filter(w=>!x.madeUp.includes(w))).map(w=>w.toLowerCase()))].sort();
-if(!fs.existsSync(lexiconPath))fs.writeFileSync(lexiconPath,JSON.stringify(usedReal,null,2)+'\n');
-fs.writeFileSync(path.join(root,'curriculum/next1000-content.json'),JSON.stringify(entries,null,2)+'\n');
+const jsonPath=path.join(root,'curriculum/next1000-content.json'),json=JSON.stringify(entries,null,2)+'\n';
+if(!CHECK&&!fs.existsSync(lexiconPath))fs.writeFileSync(lexiconPath,JSON.stringify(usedReal,null,2)+'\n');
+if(!CHECK)fs.writeFileSync(jsonPath,json);
 const block='  // BEGIN NEXT1000 — words 1001-2000, compiled offline by scripts/build-next1000.cjs.\n  words.push(...'+JSON.stringify(entries)+');\n  {const allWords=new Set(words.map(item=>item.w.toLowerCase()));for(const item of words)if(!item.sourceId||!item.sourceId.startsWith(\'next1000-\'))item.madeUp=item.madeUp.filter(w=>!allWords.has(w.toLowerCase()));}\n  // END NEXT1000\n';
 content=content.replace('  const teachingSource=',block+'  const teachingSource=');
+if(CHECK){assert.equal(content,current,'content.js differs from a fresh compile');assert.equal(fs.readFileSync(jsonPath,'utf8'),json,'next1000-content.json differs');console.log('content.js and next1000-content.json match a fresh compile.');return;}
 fs.writeFileSync(contentPath,content);
 console.log('Compiled',entries.length,'words; every pool has at least two fair rotating sets.');
