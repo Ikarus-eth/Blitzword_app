@@ -1,0 +1,27 @@
+{
+ "version": "next1000-fix-20261211-r1",
+ "campaign": "next1000",
+ "voice": "af_heart",
+ "output": "assets/narration/next1000-fix",
+ "note": "The parent marked you'll, she'll and lone for a redo by ear on 11 December 2026 and asked Claude to choose. Chosen: the 'exact sounds' takes (the voice is given the pronunciation). This manifest loads after next1000-words, so these clips replace the first ones.",
+ "say": {
+  "w:youll": "[You'll](/jˈul/).",
+  "w:shell": "[She'll](/ʃˈil/).",
+  "w:lone": "[Lone](/lˈOn/)."
+ },
+ "slow": [],
+ "items": [
+  {
+   "id": "w:youll",
+   "text": "you'll"
+  },
+  {
+   "id": "w:shell",
+   "text": "she'll"
+  },
+  {
+   "id": "w:lone",
+   "text": "lone"
+  }
+ ]
+}
