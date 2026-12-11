@@ -89,7 +89,7 @@ test('the fairness checks match game-core on known sets',()=>{
 });
 
 test('every practice word has five to seven wrong-answer candidates',()=>{
-  assert.equal(Content.words.length,1000);
+  assert.equal(Content.words.length,2000);   // 1,000 plus words 1001-2000 (10 December 2026)
   for(const item of Content.words){
     assert.ok(item.pool.length>=5&&item.pool.length<=7,`${item.w} has ${item.pool.length} candidates`);
     assert.equal(new Set(item.pool).size,item.pool.length,item.w+' repeats a candidate');

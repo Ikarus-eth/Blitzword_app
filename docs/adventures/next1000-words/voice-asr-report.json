@@ -1,0 +1,8276 @@
+{
+ "voice": "af_heart",
+ "checked": 1000,
+ "matched": 819,
+ "mismatches": [
+  {
+   "id": "story:next1000:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.766
+  },
+  {
+   "id": "story:next1000:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.613
+  },
+  {
+   "id": "story:next1000:w:part",
+   "word": "part",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.955
+  },
+  {
+   "id": "story:next1000:w:class",
+   "word": "class",
+   "heard": "A glass.",
+   "match": false,
+   "confidence": -0.801
+  },
+  {
+   "id": "story:next1000:w:riding",
+   "word": "riding",
+   "heard": "A writing.",
+   "match": false,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:next1000:w:grown",
+   "word": "grown",
+   "heard": "The groan.",
+   "match": false,
+   "confidence": -0.678
+  },
+  {
+   "id": "story:next1000:w:check",
+   "word": "check",
+   "heard": "Jack.",
+   "match": false,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:next1000:w:quick",
+   "word": "quick",
+   "heard": "Awake.",
+   "match": false,
+   "confidence": -0.716
+  },
+  {
+   "id": "story:next1000:w:fastest",
+   "word": "fastest",
+   "heard": "Vastest",
+   "match": false,
+   "confidence": -0.349
+  },
+  {
+   "id": "story:next1000:w:seat",
+   "word": "seat",
+   "heard": "I see it.",
+   "match": false,
+   "confidence": -0.778
+  },
+  {
+   "id": "story:next1000:w:beat",
+   "word": "beat",
+   "heard": "be it.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:next1000:w:passed",
+   "word": "passed",
+   "heard": "Past.",
+   "match": false,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:next1000:w:age",
+   "word": "age",
+   "heard": "Hey.",
+   "match": false,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:next1000:w:fair",
+   "word": "fair",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.504
+  },
+  {
+   "id": "story:next1000:w:since",
+   "word": "since",
+   "heard": "It's answer.",
+   "match": false,
+   "confidence": -0.562
+  },
+  {
+   "id": "story:next1000:w:leaving",
+   "word": "leaving",
+   "heard": "believing.",
+   "match": false,
+   "confidence": -0.876
+  },
+  {
+   "id": "story:next1000:w:meant",
+   "word": "meant",
+   "heard": "MENT",
+   "match": false,
+   "confidence": -0.926
+  },
+  {
+   "id": "story:next1000:w:fat",
+   "word": "fat",
+   "heard": "That.",
+   "match": false,
+   "confidence": -0.68
+  },
+  {
+   "id": "story:next1000:w:strange",
+   "word": "strange",
+   "heard": "A strain.",
+   "match": false,
+   "confidence": -0.696
+  },
+  {
+   "id": "story:next1000:w:fit",
+   "word": "fit",
+   "heard": "vid",
+   "match": false,
+   "confidence": -0.815
+  },
+  {
+   "id": "story:next1000:w:feed",
+   "word": "feed",
+   "heard": "Feared.",
+   "match": false,
+   "confidence": -0.893
+  },
+  {
+   "id": "story:next1000:w:waited",
+   "word": "waited",
+   "heard": "Weighted.",
+   "match": false,
+   "confidence": -0.673
+  },
+  {
+   "id": "story:next1000:w:view",
+   "word": "view",
+   "heard": "of you.",
+   "match": false,
+   "confidence": -0.415
+  },
+  {
+   "id": "story:next1000:w:block",
+   "word": "block",
+   "heard": "Black.",
+   "match": false,
+   "confidence": -0.368
+  },
+  {
+   "id": "story:next1000:w:spot",
+   "word": "spot",
+   "heard": "is bought.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:lit",
+   "word": "lit",
+   "heard": "Let.",
+   "match": false,
+   "confidence": -0.783
+  },
+  {
+   "id": "story:next1000:w:pleased",
+   "word": "pleased",
+   "heard": "Please.",
+   "match": false,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:next1000:w:ended",
+   "word": "ended",
+   "heard": "and did.",
+   "match": false,
+   "confidence": -0.583
+  },
+  {
+   "id": "story:next1000:w:placed",
+   "word": "placed",
+   "heard": "replaced.",
+   "match": false,
+   "confidence": -1.147
+  },
+  {
+   "id": "story:next1000:w:spend",
+   "word": "spend",
+   "heard": "It's Bend.",
+   "match": false,
+   "confidence": -0.748
+  },
+  {
+   "id": "story:next1000:w:eaten",
+   "word": "eaten",
+   "heard": "Eat in a...",
+   "match": false,
+   "confidence": -1.047
+  },
+  {
+   "id": "story:next1000:w:teach",
+   "word": "teach",
+   "heard": "with Egypt.",
+   "match": false,
+   "confidence": -1.108
+  },
+  {
+   "id": "story:next1000:w:lasted",
+   "word": "lasted",
+   "heard": "elastid.",
+   "match": false,
+   "confidence": -0.548
+  },
+  {
+   "id": "story:next1000:w:though",
+   "word": "though",
+   "heard": "No.",
+   "match": false,
+   "confidence": -0.842
+  },
+  {
+   "id": "story:next1000:w:force",
+   "word": "force",
+   "heard": "Voice.",
+   "match": false,
+   "confidence": -0.513
+  },
+  {
+   "id": "story:next1000:w:colour",
+   "word": "colour",
+   "heard": "in color.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:next1000:w:asleep",
+   "word": "asleep",
+   "heard": "and sleep.",
+   "match": false,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:next1000:w:lifted",
+   "word": "lifted",
+   "heard": "Ellifted.",
+   "match": false,
+   "confidence": -0.681
+  },
+  {
+   "id": "story:next1000:w:roll",
+   "word": "roll",
+   "heard": "the role.",
+   "match": false,
+   "confidence": -0.816
+  },
+  {
+   "id": "story:next1000:w:east",
+   "word": "east",
+   "heard": "Meast.",
+   "match": false,
+   "confidence": -0.905
+  },
+  {
+   "id": "story:next1000:w:cooked",
+   "word": "cooked",
+   "heard": "Cogged.",
+   "match": false,
+   "confidence": -0.809
+  },
+  {
+   "id": "story:next1000:w:appear",
+   "word": "appear",
+   "heard": "Up here.",
+   "match": false,
+   "confidence": -0.389
+  },
+  {
+   "id": "story:next1000:w:dressed",
+   "word": "dressed",
+   "heard": "addressed.",
+   "match": false,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:dreamed",
+   "word": "dreamed",
+   "heard": "Adreamed.",
+   "match": false,
+   "confidence": -0.883
+  },
+  {
+   "id": "story:next1000:w:raining",
+   "word": "raining",
+   "heard": "Graining.",
+   "match": false,
+   "confidence": -0.652
+  },
+  {
+   "id": "story:next1000:w:tea",
+   "word": "tea",
+   "heard": "I see you.",
+   "match": false,
+   "confidence": -0.294
+  },
+  {
+   "id": "story:next1000:w:famous",
+   "word": "famous",
+   "heard": "Vamos",
+   "match": false,
+   "confidence": -0.984
+  },
+  {
+   "id": "story:next1000:w:ear",
+   "word": "ear",
+   "heard": "Dear.",
+   "match": false,
+   "confidence": -0.835
+  },
+  {
+   "id": "story:next1000:w:thanked",
+   "word": "thanked",
+   "heard": "Thanks.",
+   "match": false,
+   "confidence": -0.438
+  },
+  {
+   "id": "story:next1000:w:sold",
+   "word": "sold",
+   "heard": "So old.",
+   "match": false,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:next1000:w:fix",
+   "word": "fix",
+   "heard": "Vexia.",
+   "match": false,
+   "confidence": -0.876
+  },
+  {
+   "id": "story:next1000:w:parent",
+   "word": "parent",
+   "heard": "My parents",
+   "match": false,
+   "confidence": -1.032
+  },
+  {
+   "id": "story:next1000:w:believing",
+   "word": "believing",
+   "heard": "I believe in",
+   "match": false,
+   "confidence": -0.831
+  },
+  {
+   "id": "story:next1000:w:taught",
+   "word": "taught",
+   "heard": "Tarte.",
+   "match": false,
+   "confidence": -0.999
+  },
+  {
+   "id": "story:next1000:w:begun",
+   "word": "begun",
+   "heard": "to be gone.",
+   "match": false,
+   "confidence": -0.719
+  },
+  {
+   "id": "story:next1000:w:arrive",
+   "word": "arrive",
+   "heard": "Arise.",
+   "match": false,
+   "confidence": -0.456
+  },
+  {
+   "id": "story:next1000:w:prove",
+   "word": "prove",
+   "heard": "Approves.",
+   "match": false,
+   "confidence": -0.35
+  },
+  {
+   "id": "story:next1000:w:tied",
+   "word": "tied",
+   "heard": "Tide.",
+   "match": false,
+   "confidence": -0.805
+  },
+  {
+   "id": "story:next1000:w:sail",
+   "word": "sail",
+   "heard": "A sale.",
+   "match": false,
+   "confidence": -0.951
+  },
+  {
+   "id": "story:next1000:w:quite",
+   "word": "quite",
+   "heard": "A white.",
+   "match": false,
+   "confidence": -1.059
+  },
+  {
+   "id": "story:next1000:w:thick",
+   "word": "thick",
+   "heard": "Zek.",
+   "match": false,
+   "confidence": -1.067
+  },
+  {
+   "id": "story:next1000:w:stopping",
+   "word": "stopping",
+   "heard": "Stoping.",
+   "match": false,
+   "confidence": -0.834
+  },
+  {
+   "id": "story:next1000:w:shall",
+   "word": "shall",
+   "heard": "Michelle.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard": "Yule.",
+   "match": false,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:next1000:w:pool",
+   "word": "pool",
+   "heard": "Cool!",
+   "match": false,
+   "confidence": -0.671
+  },
+  {
+   "id": "story:next1000:w:tie",
+   "word": "tie",
+   "heard": "Ty.",
+   "match": false,
+   "confidence": -0.836
+  },
+  {
+   "id": "story:next1000:w:rained",
+   "word": "rained",
+   "heard": "Brained.",
+   "match": false,
+   "confidence": -0.736
+  },
+  {
+   "id": "story:next1000:w:ahead",
+   "word": "ahead",
+   "heard": "your head.",
+   "match": false,
+   "confidence": -0.598
+  },
+  {
+   "id": "story:next1000:w:mile",
+   "word": "mile",
+   "heard": "Smile.",
+   "match": false,
+   "confidence": -0.733
+  },
+  {
+   "id": "story:next1000:w:laid",
+   "word": "laid",
+   "heard": "delayed.",
+   "match": false,
+   "confidence": -0.814
+  },
+  {
+   "id": "story:next1000:w:fill",
+   "word": "fill",
+   "heard": "Phil.",
+   "match": false,
+   "confidence": -0.335
+  },
+  {
+   "id": "story:next1000:w:spent",
+   "word": "spent",
+   "heard": "It's bent.",
+   "match": false,
+   "confidence": -0.562
+  },
+  {
+   "id": "story:next1000:w:suit",
+   "word": "suit",
+   "heard": "Is it?",
+   "match": false,
+   "confidence": -0.81
+  },
+  {
+   "id": "story:next1000:w:favourite",
+   "word": "favourite",
+   "heard": "favorite",
+   "match": false,
+   "confidence": -0.467
+  },
+  {
+   "id": "story:next1000:w:cage",
+   "word": "cage",
+   "heard": "Okay.",
+   "match": false,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:worn",
+   "word": "worn",
+   "heard": "Warren.",
+   "match": false,
+   "confidence": -0.951
+  },
+  {
+   "id": "story:next1000:w:speech",
+   "word": "speech",
+   "heard": "as Beech.",
+   "match": false,
+   "confidence": -0.85
+  },
+  {
+   "id": "story:next1000:w:wore",
+   "word": "wore",
+   "heard": "War.",
+   "match": false,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:next1000:w:date",
+   "word": "date",
+   "heard": "Day it.",
+   "match": false,
+   "confidence": -0.584
+  },
+  {
+   "id": "story:next1000:w:toe",
+   "word": "toe",
+   "heard": "So...",
+   "match": false,
+   "confidence": -0.753
+  },
+  {
+   "id": "story:next1000:w:fought",
+   "word": "fought",
+   "heard": "But...",
+   "match": false,
+   "confidence": -0.791
+  },
+  {
+   "id": "story:next1000:w:skipped",
+   "word": "skipped",
+   "heard": "is kept.",
+   "match": false,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:next1000:w:circus",
+   "word": "circus",
+   "heard": "Is her guess?",
+   "match": false,
+   "confidence": -0.949
+  },
+  {
+   "id": "story:next1000:w:stretch",
+   "word": "stretch",
+   "heard": "is dredge.",
+   "match": false,
+   "confidence": -0.666
+  },
+  {
+   "id": "story:next1000:w:travelled",
+   "word": "travelled",
+   "heard": "Traveled.",
+   "match": false,
+   "confidence": -0.247
+  },
+  {
+   "id": "story:next1000:w:checked",
+   "word": "checked",
+   "heard": "Inject.",
+   "match": false,
+   "confidence": -0.703
+  },
+  {
+   "id": "story:next1000:w:travelling",
+   "word": "travelling",
+   "heard": "Traveling.",
+   "match": false,
+   "confidence": -0.396
+  },
+  {
+   "id": "story:next1000:w:dressing",
+   "word": "dressing",
+   "heard": "Addressing.",
+   "match": false,
+   "confidence": -0.497
+  },
+  {
+   "id": "story:next1000:w:bow",
+   "word": "bow",
+   "heard": "Bell",
+   "match": false,
+   "confidence": -0.411
+  },
+  {
+   "id": "story:next1000:w:crossed",
+   "word": "crossed",
+   "heard": "across.",
+   "match": false,
+   "confidence": -1.547
+  },
+  {
+   "id": "story:next1000:w:improve",
+   "word": "improve",
+   "heard": "improves.",
+   "match": false,
+   "confidence": -0.816
+  },
+  {
+   "id": "story:next1000:w:knee",
+   "word": "knee",
+   "heard": "And they...",
+   "match": false,
+   "confidence": -0.68
+  },
+  {
+   "id": "story:next1000:w:slip",
+   "word": "slip",
+   "heard": "is lip.",
+   "match": false,
+   "confidence": -0.781
+  },
+  {
+   "id": "story:next1000:w:sauce",
+   "word": "sauce",
+   "heard": "It's us.",
+   "match": false,
+   "confidence": -0.581
+  },
+  {
+   "id": "story:next1000:w:neighbour",
+   "word": "neighbour",
+   "heard": "Neighbor.",
+   "match": false,
+   "confidence": -0.667
+  },
+  {
+   "id": "story:next1000:w:bored",
+   "word": "bored",
+   "heard": "Board.",
+   "match": false,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:searched",
+   "word": "searched",
+   "heard": "Disurged.",
+   "match": false,
+   "confidence": -0.946
+  },
+  {
+   "id": "story:next1000:w:lively",
+   "word": "lively",
+   "heard": "Alively.",
+   "match": false,
+   "confidence": -1.079
+  },
+  {
+   "id": "story:next1000:w:log",
+   "word": "log",
+   "heard": "Vlog.",
+   "match": false,
+   "confidence": -0.652
+  },
+  {
+   "id": "story:next1000:w:stage",
+   "word": "stage",
+   "heard": "Stay here.",
+   "match": false,
+   "confidence": -0.655
+  },
+  {
+   "id": "story:next1000:w:landed",
+   "word": "landed",
+   "heard": "Alanded.",
+   "match": false,
+   "confidence": -0.721
+  },
+  {
+   "id": "story:next1000:w:mixed",
+   "word": "mixed",
+   "heard": "Next.",
+   "match": false,
+   "confidence": -0.685
+  },
+  {
+   "id": "story:next1000:w:dreamt",
+   "word": "dreamt",
+   "heard": "It rammed.",
+   "match": false,
+   "confidence": -0.654
+  },
+  {
+   "id": "story:next1000:w:teaching",
+   "word": "teaching",
+   "heard": "Seaching.",
+   "match": false,
+   "confidence": -0.916
+  },
+  {
+   "id": "story:next1000:w:ordered",
+   "word": "ordered",
+   "heard": "Awarded.",
+   "match": false,
+   "confidence": -0.759
+  },
+  {
+   "id": "story:next1000:w:noon",
+   "word": "noon",
+   "heard": "New one.",
+   "match": false,
+   "confidence": -0.855
+  },
+  {
+   "id": "story:next1000:w:truth",
+   "word": "truth",
+   "heard": "It's Ruth.",
+   "match": false,
+   "confidence": -0.921
+  },
+  {
+   "id": "story:next1000:w:icing",
+   "word": "icing",
+   "heard": "I sing.",
+   "match": false,
+   "confidence": -0.689
+  },
+  {
+   "id": "story:next1000:w:laying",
+   "word": "laying",
+   "heard": "Glaying.",
+   "match": false,
+   "confidence": -0.439
+  },
+  {
+   "id": "story:next1000:w:cereal",
+   "word": "cereal",
+   "heard": "material.",
+   "match": false,
+   "confidence": -1.091
+  },
+  {
+   "id": "story:next1000:w:oclock",
+   "word": "o'clock",
+   "heard": "It clock.",
+   "match": false,
+   "confidence": -0.932
+  },
+  {
+   "id": "story:next1000:w:drawn",
+   "word": "drawn",
+   "heard": "Dron.",
+   "match": false,
+   "confidence": -0.733
+  },
+  {
+   "id": "story:next1000:w:forced",
+   "word": "forced",
+   "heard": "...voiced.",
+   "match": false,
+   "confidence": -1.018
+  },
+  {
+   "id": "story:next1000:w:pie",
+   "word": "pie",
+   "heard": "Bye!",
+   "match": false,
+   "confidence": -0.639
+  },
+  {
+   "id": "story:next1000:w:gym",
+   "word": "gym",
+   "heard": "Jim.",
+   "match": false,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:finest",
+   "word": "finest",
+   "heard": "VINEST",
+   "match": false,
+   "confidence": -0.909
+  },
+  {
+   "id": "story:next1000:w:plain",
+   "word": "plain",
+   "heard": "A plane.",
+   "match": false,
+   "confidence": -0.385
+  },
+  {
+   "id": "story:next1000:w:centre",
+   "word": "centre",
+   "heard": "Center.",
+   "match": false,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:next1000:w:fixed",
+   "word": "fixed",
+   "heard": "VIXED.",
+   "match": false,
+   "confidence": -0.979
+  },
+  {
+   "id": "story:next1000:w:sore",
+   "word": "sore",
+   "heard": "Isor.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:stuff",
+   "word": "stuff",
+   "heard": "is tough.",
+   "match": false,
+   "confidence": -0.737
+  },
+  {
+   "id": "story:next1000:w:thoughtful",
+   "word": "thoughtful",
+   "heard": "Is that full?",
+   "match": false,
+   "confidence": -0.114
+  },
+  {
+   "id": "story:next1000:w:pancake",
+   "word": "pancake",
+   "heard": "Pantake",
+   "match": false,
+   "confidence": -0.634
+  },
+  {
+   "id": "story:next1000:w:lined",
+   "word": "lined",
+   "heard": "Aligned.",
+   "match": false,
+   "confidence": -0.259
+  },
+  {
+   "id": "story:next1000:w:favour",
+   "word": "favour",
+   "heard": "favor",
+   "match": false,
+   "confidence": -0.901
+  },
+  {
+   "id": "story:next1000:w:tyre",
+   "word": "tyre",
+   "heard": "It's higher.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:next1000:w:tool",
+   "word": "tool",
+   "heard": "to you all.",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:next1000:w:glove",
+   "word": "glove",
+   "heard": "The gloves.",
+   "match": false,
+   "confidence": -0.435
+  },
+  {
+   "id": "story:next1000:w:skate",
+   "word": "skate",
+   "heard": "is gate.",
+   "match": false,
+   "confidence": -0.995
+  },
+  {
+   "id": "story:next1000:w:steam",
+   "word": "steam",
+   "heard": "esteem",
+   "match": false,
+   "confidence": -0.917
+  },
+  {
+   "id": "story:next1000:w:bite",
+   "word": "bite",
+   "heard": "Buy it.",
+   "match": false,
+   "confidence": -0.882
+  },
+  {
+   "id": "story:next1000:w:cheap",
+   "word": "cheap",
+   "heard": "and she up.",
+   "match": false,
+   "confidence": -0.954
+  },
+  {
+   "id": "story:next1000:w:pot",
+   "word": "pot",
+   "heard": "But...",
+   "match": false,
+   "confidence": -0.785
+  },
+  {
+   "id": "story:next1000:w:scarf",
+   "word": "scarf",
+   "heard": "Is Garff?",
+   "match": false,
+   "confidence": -0.598
+  },
+  {
+   "id": "story:next1000:w:sprang",
+   "word": "sprang",
+   "heard": "A spring.",
+   "match": false,
+   "confidence": -0.887
+  },
+  {
+   "id": "story:next1000:w:golf",
+   "word": "golf",
+   "heard": "Gulf.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:next1000:w:comb",
+   "word": "comb",
+   "heard": "Come.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:tears",
+   "word": "tears",
+   "heard": "Fears.",
+   "match": false,
+   "confidence": -0.895
+  },
+  {
+   "id": "story:next1000:w:emptied",
+   "word": "emptied",
+   "heard": "Empty it.",
+   "match": false,
+   "confidence": -0.897
+  },
+  {
+   "id": "story:next1000:w:trapped",
+   "word": "trapped",
+   "heard": "It's wrapped.",
+   "match": false,
+   "confidence": -0.693
+  },
+  {
+   "id": "story:next1000:w:slipped",
+   "word": "slipped",
+   "heard": "is flipped.",
+   "match": false,
+   "confidence": -0.609
+  },
+  {
+   "id": "story:next1000:w:alive",
+   "word": "alive",
+   "heard": "It lies.",
+   "match": false,
+   "confidence": -0.427
+  },
+  {
+   "id": "story:next1000:w:parrot",
+   "word": "parrot",
+   "heard": "Marit.",
+   "match": false,
+   "confidence": -1.186
+  },
+  {
+   "id": "story:next1000:w:feather",
+   "word": "feather",
+   "heard": "My father.",
+   "match": false,
+   "confidence": -1.033
+  },
+  {
+   "id": "story:next1000:w:bin",
+   "word": "bin",
+   "heard": "Ben.",
+   "match": false,
+   "confidence": -0.637
+  },
+  {
+   "id": "story:next1000:w:blond",
+   "word": "blond",
+   "heard": "Blind.",
+   "match": false,
+   "confidence": -0.516
+  },
+  {
+   "id": "story:next1000:w:shut",
+   "word": "shut",
+   "heard": "You shot.",
+   "match": false,
+   "confidence": -0.659
+  },
+  {
+   "id": "story:next1000:w:festival",
+   "word": "festival",
+   "heard": "VESTIVAL",
+   "match": false,
+   "confidence": -1.009
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard": "Is she ill?",
+   "match": false,
+   "confidence": -0.585
+  },
+  {
+   "id": "story:next1000:w:whos",
+   "word": "who's",
+   "heard": "Who is...",
+   "match": false,
+   "confidence": -0.59
+  },
+  {
+   "id": "story:next1000:w:scare",
+   "word": "scare",
+   "heard": "I'm scared.",
+   "match": false,
+   "confidence": -0.575
+  },
+  {
+   "id": "story:next1000:w:itll",
+   "word": "it'll",
+   "heard": "It all.",
+   "match": false,
+   "confidence": -0.823
+  },
+  {
+   "id": "story:next1000:w:tongue",
+   "word": "tongue",
+   "heard": "Tung",
+   "match": false,
+   "confidence": -0.645
+  },
+  {
+   "id": "story:next1000:w:lips",
+   "word": "lips",
+   "heard": "Ellipse.",
+   "match": false,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:next1000:w:whats",
+   "word": "what's",
+   "heard": "What?",
+   "match": false,
+   "confidence": -0.301
+  },
+  {
+   "id": "story:next1000:w:swimsuit",
+   "word": "swimsuit",
+   "heard": "I swim suit.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:next1000:w:till",
+   "word": "till",
+   "heard": "Until...",
+   "match": false,
+   "confidence": -0.478
+  },
+  {
+   "id": "story:next1000:w:steak",
+   "word": "steak",
+   "heard": "A stake.",
+   "match": false,
+   "confidence": -0.668
+  },
+  {
+   "id": "story:next1000:w:borrow",
+   "word": "borrow",
+   "heard": "Baro.",
+   "match": false,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:next1000:w:cheer",
+   "word": "cheer",
+   "heard": "It's here.",
+   "match": false,
+   "confidence": -0.57
+  },
+  {
+   "id": "story:next1000:w:pyjamas",
+   "word": "pyjamas",
+   "heard": "pajamas",
+   "match": false,
+   "confidence": -0.332
+  },
+  {
+   "id": "story:next1000:w:coloured",
+   "word": "coloured",
+   "heard": "Colored.",
+   "match": false,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:tune",
+   "word": "tune",
+   "heard": "See you soon.",
+   "match": false,
+   "confidence": -0.644
+  },
+  {
+   "id": "story:next1000:w:colourful",
+   "word": "colourful",
+   "heard": "Colorful.",
+   "match": false,
+   "confidence": -0.284
+  },
+  {
+   "id": "story:next1000:w:organ",
+   "word": "organ",
+   "heard": "A wargan.",
+   "match": false,
+   "confidence": -1.141
+  },
+  {
+   "id": "story:next1000:w:cell",
+   "word": "cell",
+   "heard": "It's L.",
+   "match": false,
+   "confidence": -0.898
+  },
+  {
+   "id": "story:next1000:w:splash",
+   "word": "splash",
+   "heard": "Is Blash.",
+   "match": false,
+   "confidence": -0.769
+  },
+  {
+   "id": "story:next1000:w:wheres",
+   "word": "where's",
+   "heard": "Wares.",
+   "match": false,
+   "confidence": -0.879
+  },
+  {
+   "id": "story:next1000:w:worth",
+   "word": "worth",
+   "heard": "Worse.",
+   "match": false,
+   "confidence": -0.89
+  },
+  {
+   "id": "story:next1000:w:merry",
+   "word": "merry",
+   "heard": "Mary",
+   "match": false,
+   "confidence": -0.363
+  },
+  {
+   "id": "story:next1000:w:furry",
+   "word": "furry",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.645
+  },
+  {
+   "id": "story:next1000:w:goose",
+   "word": "goose",
+   "heard": "GOES!",
+   "match": false,
+   "confidence": -1.117
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard": "alone.",
+   "match": false,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:next1000:w:spin",
+   "word": "spin",
+   "heard": "It's been.",
+   "match": false,
+   "confidence": -0.417
+  },
+  {
+   "id": "story:next1000:w:arrow",
+   "word": "arrow",
+   "heard": "Zero.",
+   "match": false,
+   "confidence": -0.992
+  },
+  {
+   "id": "story:next1000:w:lied",
+   "word": "lied",
+   "heard": "Delight.",
+   "match": false,
+   "confidence": -0.855
+  },
+  {
+   "id": "story:next1000:w:chess",
+   "word": "chess",
+   "heard": "Jess.",
+   "match": false,
+   "confidence": -0.451
+  },
+  {
+   "id": "story:next1000:w:colouring",
+   "word": "colouring",
+   "heard": "Coloring.",
+   "match": false,
+   "confidence": -0.403
+  },
+  {
+   "id": "story:next1000:w:hung",
+   "word": "hung",
+   "heard": "HUANG",
+   "match": false,
+   "confidence": -0.899
+  },
+  {
+   "id": "story:next1000:w:flour",
+   "word": "flour",
+   "heard": "Flower.",
+   "match": false,
+   "confidence": -0.728
+  },
+  {
+   "id": "story:next1000:w:theatre",
+   "word": "theatre",
+   "heard": "Theater.",
+   "match": false,
+   "confidence": -0.84
+  }
+ ],
+ "words": [
+  {
+   "id": "story:next1000:w:left",
+   "word": "left",
+   "heard": "Left.",
+   "match": true,
+   "confidence": -0.442
+  },
+  {
+   "id": "story:next1000:w:being",
+   "word": "being",
+   "heard": "Being.",
+   "match": true,
+   "confidence": -0.697
+  },
+  {
+   "id": "story:next1000:w:might",
+   "word": "might",
+   "heard": "MIGHT",
+   "match": true,
+   "confidence": -0.711
+  },
+  {
+   "id": "story:next1000:w:born",
+   "word": "born",
+   "heard": "Born.",
+   "match": true,
+   "confidence": -0.387
+  },
+  {
+   "id": "story:next1000:w:started",
+   "word": "started",
+   "heard": "Started.",
+   "match": true,
+   "confidence": -0.709
+  },
+  {
+   "id": "story:next1000:w:helped",
+   "word": "helped",
+   "heard": "Helped.",
+   "match": true,
+   "confidence": -0.545
+  },
+  {
+   "id": "story:next1000:w:mean",
+   "word": "mean",
+   "heard": "Man.",
+   "match": false,
+   "confidence": -0.766
+  },
+  {
+   "id": "story:next1000:w:working",
+   "word": "working",
+   "heard": "Working.",
+   "match": true,
+   "confidence": -0.604
+  },
+  {
+   "id": "story:next1000:w:picked",
+   "word": "picked",
+   "heard": "Picked.",
+   "match": true,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:next1000:w:heart",
+   "word": "heart",
+   "heard": "Heart.",
+   "match": true,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:next1000:w:faster",
+   "word": "faster",
+   "heard": "Faster.",
+   "match": true,
+   "confidence": -0.33
+  },
+  {
+   "id": "story:next1000:w:worked",
+   "word": "worked",
+   "heard": "Worked.",
+   "match": true,
+   "confidence": -0.421
+  },
+  {
+   "id": "story:next1000:w:game",
+   "word": "game",
+   "heard": "A game.",
+   "match": true,
+   "confidence": -0.568
+  },
+  {
+   "id": "story:next1000:w:having",
+   "word": "having",
+   "heard": "Having",
+   "match": true,
+   "confidence": -0.573
+  },
+  {
+   "id": "story:next1000:w:used",
+   "word": "used",
+   "heard": "Used.",
+   "match": true,
+   "confidence": -0.411
+  },
+  {
+   "id": "story:next1000:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.613
+  },
+  {
+   "id": "story:next1000:w:wrong",
+   "word": "wrong",
+   "heard": "Wrong.",
+   "match": true,
+   "confidence": -0.202
+  },
+  {
+   "id": "story:next1000:w:moved",
+   "word": "moved",
+   "heard": "Moved.",
+   "match": true,
+   "confidence": -0.273
+  },
+  {
+   "id": "story:next1000:w:miss",
+   "word": "miss",
+   "heard": "Miss.",
+   "match": true,
+   "confidence": -0.508
+  },
+  {
+   "id": "story:next1000:w:holding",
+   "word": "holding",
+   "heard": "Holding.",
+   "match": true,
+   "confidence": -0.274
+  },
+  {
+   "id": "story:next1000:w:helping",
+   "word": "helping",
+   "heard": "Helping.",
+   "match": true,
+   "confidence": -0.369
+  },
+  {
+   "id": "story:next1000:w:special",
+   "word": "special",
+   "heard": "special.",
+   "match": true,
+   "confidence": -0.953
+  },
+  {
+   "id": "story:next1000:w:taking",
+   "word": "taking",
+   "heard": "Taking.",
+   "match": true,
+   "confidence": -0.863
+  },
+  {
+   "id": "story:next1000:w:using",
+   "word": "using",
+   "heard": "using",
+   "match": true,
+   "confidence": -0.725
+  },
+  {
+   "id": "story:next1000:w:job",
+   "word": "job",
+   "heard": "Job.",
+   "match": true,
+   "confidence": -0.555
+  },
+  {
+   "id": "story:next1000:w:building",
+   "word": "building",
+   "heard": "Building.",
+   "match": true,
+   "confidence": -0.606
+  },
+  {
+   "id": "story:next1000:w:giving",
+   "word": "giving",
+   "heard": "Giving.",
+   "match": true,
+   "confidence": -0.624
+  },
+  {
+   "id": "story:next1000:w:myself",
+   "word": "myself",
+   "heard": "Myself.",
+   "match": true,
+   "confidence": -0.377
+  },
+  {
+   "id": "story:next1000:w:part",
+   "word": "part",
+   "heard": "Heart.",
+   "match": false,
+   "confidence": -0.955
+  },
+  {
+   "id": "story:next1000:w:lady",
+   "word": "lady",
+   "heard": "A lady.",
+   "match": true,
+   "confidence": -0.349
+  },
+  {
+   "id": "story:next1000:w:falling",
+   "word": "falling",
+   "heard": "Falling.",
+   "match": true,
+   "confidence": -0.687
+  },
+  {
+   "id": "story:next1000:w:mind",
+   "word": "mind",
+   "heard": "mind",
+   "match": true,
+   "confidence": -0.463
+  },
+  {
+   "id": "story:next1000:w:waiting",
+   "word": "waiting",
+   "heard": "Waiting.",
+   "match": true,
+   "confidence": -0.498
+  },
+  {
+   "id": "story:next1000:w:older",
+   "word": "older",
+   "heard": "Older.",
+   "match": true,
+   "confidence": -0.488
+  },
+  {
+   "id": "story:next1000:w:growing",
+   "word": "growing",
+   "heard": "The growing.",
+   "match": true,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:asking",
+   "word": "asking",
+   "heard": "Asking.",
+   "match": true,
+   "confidence": -0.471
+  },
+  {
+   "id": "story:next1000:w:loved",
+   "word": "loved",
+   "heard": "I loved.",
+   "match": true,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:written",
+   "word": "written",
+   "heard": "written",
+   "match": true,
+   "confidence": -0.694
+  },
+  {
+   "id": "story:next1000:w:front",
+   "word": "front",
+   "heard": "Front.",
+   "match": true,
+   "confidence": -0.596
+  },
+  {
+   "id": "story:next1000:w:dear",
+   "word": "dear",
+   "heard": "Dear.",
+   "match": true,
+   "confidence": -0.579
+  },
+  {
+   "id": "story:next1000:w:carefully",
+   "word": "carefully",
+   "heard": "Carefully.",
+   "match": true,
+   "confidence": -0.41
+  },
+  {
+   "id": "story:next1000:w:free",
+   "word": "free",
+   "heard": "Free.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:next1000:w:mine",
+   "word": "mine",
+   "heard": "Mine.",
+   "match": true,
+   "confidence": -0.246
+  },
+  {
+   "id": "story:next1000:w:saying",
+   "word": "saying",
+   "heard": "is saying.",
+   "match": true,
+   "confidence": -0.655
+  },
+  {
+   "id": "story:next1000:w:class",
+   "word": "class",
+   "heard": "A glass.",
+   "match": false,
+   "confidence": -0.801
+  },
+  {
+   "id": "story:next1000:w:riding",
+   "word": "riding",
+   "heard": "A writing.",
+   "match": false,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:next1000:w:needed",
+   "word": "needed",
+   "heard": "Needed.",
+   "match": true,
+   "confidence": -0.538
+  },
+  {
+   "id": "story:next1000:w:bit",
+   "word": "bit",
+   "heard": "Bit.",
+   "match": true,
+   "confidence": -0.688
+  },
+  {
+   "id": "story:next1000:w:line",
+   "word": "line",
+   "heard": "the line.",
+   "match": true,
+   "confidence": -0.506
+  },
+  {
+   "id": "story:next1000:w:carried",
+   "word": "carried",
+   "heard": "Carried.",
+   "match": true,
+   "confidence": -0.488
+  },
+  {
+   "id": "story:next1000:w:surprised",
+   "word": "surprised",
+   "heard": "Surprised",
+   "match": true,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:next1000:w:dance",
+   "word": "dance",
+   "heard": "Dance.",
+   "match": true,
+   "confidence": -0.302
+  },
+  {
+   "id": "story:next1000:w:grown",
+   "word": "grown",
+   "heard": "The groan.",
+   "match": false,
+   "confidence": -0.678
+  },
+  {
+   "id": "story:next1000:w:important",
+   "word": "important",
+   "heard": "important.",
+   "match": true,
+   "confidence": -0.47
+  },
+  {
+   "id": "story:next1000:w:happened",
+   "word": "happened",
+   "heard": "It happened.",
+   "match": true,
+   "confidence": -0.4
+  },
+  {
+   "id": "story:next1000:w:team",
+   "word": "team",
+   "heard": "Team.",
+   "match": true,
+   "confidence": -0.676
+  },
+  {
+   "id": "story:next1000:w:eating",
+   "word": "eating",
+   "heard": "Eating.",
+   "match": true,
+   "confidence": -0.405
+  },
+  {
+   "id": "story:next1000:w:longer",
+   "word": "longer",
+   "heard": "longer.",
+   "match": true,
+   "confidence": -0.401
+  },
+  {
+   "id": "story:next1000:w:liked",
+   "word": "liked",
+   "heard": "I liked.",
+   "match": true,
+   "confidence": -0.732
+  },
+  {
+   "id": "story:next1000:w:course",
+   "word": "course",
+   "heard": "Course.",
+   "match": true,
+   "confidence": -0.723
+  },
+  {
+   "id": "story:next1000:w:keeping",
+   "word": "keeping",
+   "heard": "Keeping.",
+   "match": true,
+   "confidence": -0.454
+  },
+  {
+   "id": "story:next1000:w:earth",
+   "word": "earth",
+   "heard": "Earth.",
+   "match": true,
+   "confidence": -0.619
+  },
+  {
+   "id": "story:next1000:w:wonderful",
+   "word": "wonderful",
+   "heard": "Be wonderful.",
+   "match": true,
+   "confidence": -0.51
+  },
+  {
+   "id": "story:next1000:w:shopping",
+   "word": "shopping",
+   "heard": "Shopping.",
+   "match": true,
+   "confidence": -0.884
+  },
+  {
+   "id": "story:next1000:w:point",
+   "word": "point",
+   "heard": "A point.",
+   "match": true,
+   "confidence": -0.815
+  },
+  {
+   "id": "story:next1000:w:clothes",
+   "word": "clothes",
+   "heard": "Clothes.",
+   "match": true,
+   "confidence": -0.503
+  },
+  {
+   "id": "story:next1000:w:smell",
+   "word": "smell",
+   "heard": "Smell.",
+   "match": true,
+   "confidence": -0.356
+  },
+  {
+   "id": "story:next1000:w:save",
+   "word": "save",
+   "heard": "Save.",
+   "match": true,
+   "confidence": -0.393
+  },
+  {
+   "id": "story:next1000:w:quietly",
+   "word": "quietly",
+   "heard": "Quietly.",
+   "match": true,
+   "confidence": -0.306
+  },
+  {
+   "id": "story:next1000:w:singing",
+   "word": "singing",
+   "heard": "is singing.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:next1000:w:check",
+   "word": "check",
+   "heard": "Jack.",
+   "match": false,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:next1000:w:loud",
+   "word": "loud",
+   "heard": "Loud.",
+   "match": true,
+   "confidence": -0.85
+  },
+  {
+   "id": "story:next1000:w:uncle",
+   "word": "uncle",
+   "heard": "Uncle.",
+   "match": true,
+   "confidence": -0.648
+  },
+  {
+   "id": "story:next1000:w:trying",
+   "word": "trying",
+   "heard": "Trying.",
+   "match": true,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:bringing",
+   "word": "bringing",
+   "heard": "Bringing.",
+   "match": true,
+   "confidence": -0.747
+  },
+  {
+   "id": "story:next1000:w:joined",
+   "word": "joined",
+   "heard": "Joined.",
+   "match": true,
+   "confidence": -0.709
+  },
+  {
+   "id": "story:next1000:w:poor",
+   "word": "poor",
+   "heard": "The poor.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:next1000:w:wife",
+   "word": "wife",
+   "heard": "WIFE!",
+   "match": true,
+   "confidence": -1.124
+  },
+  {
+   "id": "story:next1000:w:lived",
+   "word": "lived",
+   "heard": "Lived.",
+   "match": true,
+   "confidence": -0.578
+  },
+  {
+   "id": "story:next1000:w:breaking",
+   "word": "breaking",
+   "heard": "Breaking.",
+   "match": true,
+   "confidence": -0.978
+  },
+  {
+   "id": "story:next1000:w:living",
+   "word": "living",
+   "heard": "a living.",
+   "match": true,
+   "confidence": -0.809
+  },
+  {
+   "id": "story:next1000:w:happen",
+   "word": "happen",
+   "heard": "Happen.",
+   "match": true,
+   "confidence": -0.641
+  },
+  {
+   "id": "story:next1000:w:seeing",
+   "word": "seeing",
+   "heard": "A seeing.",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:next1000:w:meeting",
+   "word": "meeting",
+   "heard": "Meeting.",
+   "match": true,
+   "confidence": -0.462
+  },
+  {
+   "id": "story:next1000:w:drop",
+   "word": "drop",
+   "heard": "Drop.",
+   "match": true,
+   "confidence": -0.417
+  },
+  {
+   "id": "story:next1000:w:covered",
+   "word": "covered",
+   "heard": "Covered.",
+   "match": true,
+   "confidence": -0.969
+  },
+  {
+   "id": "story:next1000:w:slow",
+   "word": "slow",
+   "heard": "Slow.",
+   "match": true,
+   "confidence": -0.387
+  },
+  {
+   "id": "story:next1000:w:quick",
+   "word": "quick",
+   "heard": "Awake.",
+   "match": false,
+   "confidence": -0.716
+  },
+  {
+   "id": "story:next1000:w:pulling",
+   "word": "pulling",
+   "heard": "Pulling.",
+   "match": true,
+   "confidence": -0.355
+  },
+  {
+   "id": "story:next1000:w:finding",
+   "word": "finding",
+   "heard": "Finding.",
+   "match": true,
+   "confidence": -0.852
+  },
+  {
+   "id": "story:next1000:w:human",
+   "word": "human",
+   "heard": "Human.",
+   "match": true,
+   "confidence": -0.551
+  },
+  {
+   "id": "story:next1000:w:fastest",
+   "word": "fastest",
+   "heard": "Vastest",
+   "match": false,
+   "confidence": -0.349
+  },
+  {
+   "id": "story:next1000:w:seat",
+   "word": "seat",
+   "heard": "I see it.",
+   "match": false,
+   "confidence": -0.778
+  },
+  {
+   "id": "story:next1000:w:race",
+   "word": "race",
+   "heard": "Race.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:next1000:w:learned",
+   "word": "learned",
+   "heard": "I learned",
+   "match": true,
+   "confidence": -0.983
+  },
+  {
+   "id": "story:next1000:w:forward",
+   "word": "forward",
+   "heard": "Forward.",
+   "match": true,
+   "confidence": -0.458
+  },
+  {
+   "id": "story:next1000:w:starting",
+   "word": "starting",
+   "heard": "starting",
+   "match": true,
+   "confidence": -0.413
+  },
+  {
+   "id": "story:next1000:w:wished",
+   "word": "wished",
+   "heard": "Wished.",
+   "match": true,
+   "confidence": -0.348
+  },
+  {
+   "id": "story:next1000:w:skin",
+   "word": "skin",
+   "heard": "skin.",
+   "match": true,
+   "confidence": -0.686
+  },
+  {
+   "id": "story:next1000:w:noise",
+   "word": "noise",
+   "heard": "Noise.",
+   "match": true,
+   "confidence": -0.672
+  },
+  {
+   "id": "story:next1000:w:spoke",
+   "word": "spoke",
+   "heard": "Spoke.",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:next1000:w:visit",
+   "word": "visit",
+   "heard": "Visit",
+   "match": true,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:next1000:w:size",
+   "word": "size",
+   "heard": "In size.",
+   "match": true,
+   "confidence": -0.956
+  },
+  {
+   "id": "story:next1000:w:blow",
+   "word": "blow",
+   "heard": "Blow.",
+   "match": true,
+   "confidence": -0.611
+  },
+  {
+   "id": "story:next1000:w:upon",
+   "word": "upon",
+   "heard": "Upon.",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:next1000:w:washed",
+   "word": "washed",
+   "heard": "Washed.",
+   "match": true,
+   "confidence": -0.29
+  },
+  {
+   "id": "story:next1000:w:paint",
+   "word": "paint",
+   "heard": "Paint.",
+   "match": true,
+   "confidence": -0.635
+  },
+  {
+   "id": "story:next1000:w:beat",
+   "word": "beat",
+   "heard": "be it.",
+   "match": false,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:next1000:w:straight",
+   "word": "straight",
+   "heard": "is straight.",
+   "match": true,
+   "confidence": -0.791
+  },
+  {
+   "id": "story:next1000:w:hurry",
+   "word": "hurry",
+   "heard": "Hurry.",
+   "match": true,
+   "confidence": -0.403
+  },
+  {
+   "id": "story:next1000:w:wide",
+   "word": "wide",
+   "heard": "Wide.",
+   "match": true,
+   "confidence": -0.362
+  },
+  {
+   "id": "story:next1000:w:captain",
+   "word": "captain",
+   "heard": "Captain",
+   "match": true,
+   "confidence": -0.725
+  },
+  {
+   "id": "story:next1000:w:pass",
+   "word": "pass",
+   "heard": "Pass.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:next1000:w:least",
+   "word": "least",
+   "heard": "At least.",
+   "match": true,
+   "confidence": -0.589
+  },
+  {
+   "id": "story:next1000:w:passed",
+   "word": "passed",
+   "heard": "Past.",
+   "match": false,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:next1000:w:instead",
+   "word": "instead",
+   "heard": "Instead.",
+   "match": true,
+   "confidence": -0.649
+  },
+  {
+   "id": "story:next1000:w:climbing",
+   "word": "climbing",
+   "heard": "Climbing.",
+   "match": true,
+   "confidence": -0.348
+  },
+  {
+   "id": "story:next1000:w:cause",
+   "word": "cause",
+   "heard": "Cause.",
+   "match": true,
+   "confidence": -0.855
+  },
+  {
+   "id": "story:next1000:w:helpful",
+   "word": "helpful",
+   "heard": "helpful.",
+   "match": true,
+   "confidence": -0.638
+  },
+  {
+   "id": "story:next1000:w:except",
+   "word": "except",
+   "heard": "Except...",
+   "match": true,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:age",
+   "word": "age",
+   "heard": "Hey.",
+   "match": false,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:next1000:w:neck",
+   "word": "neck",
+   "heard": "Neck.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:next1000:w:remembered",
+   "word": "remembered",
+   "heard": "remembered",
+   "match": true,
+   "confidence": -0.674
+  },
+  {
+   "id": "story:next1000:w:able",
+   "word": "able",
+   "heard": "Able.",
+   "match": true,
+   "confidence": -0.882
+  },
+  {
+   "id": "story:next1000:w:fair",
+   "word": "fair",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.504
+  },
+  {
+   "id": "story:next1000:w:putting",
+   "word": "putting",
+   "heard": "Putting.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:next1000:w:pushing",
+   "word": "pushing",
+   "heard": "Pushing.",
+   "match": true,
+   "confidence": -0.273
+  },
+  {
+   "id": "story:next1000:w:crying",
+   "word": "crying",
+   "heard": "Crying.",
+   "match": true,
+   "confidence": -0.417
+  },
+  {
+   "id": "story:next1000:w:cross",
+   "word": "cross",
+   "heard": "Cross.",
+   "match": true,
+   "confidence": -0.716
+  },
+  {
+   "id": "story:next1000:w:since",
+   "word": "since",
+   "heard": "It's answer.",
+   "match": false,
+   "confidence": -0.562
+  },
+  {
+   "id": "story:next1000:w:higher",
+   "word": "higher",
+   "heard": "Higher.",
+   "match": true,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:next1000:w:leaving",
+   "word": "leaving",
+   "heard": "believing.",
+   "match": false,
+   "confidence": -0.876
+  },
+  {
+   "id": "story:next1000:w:washing",
+   "word": "washing",
+   "heard": "Washing",
+   "match": true,
+   "confidence": -0.607
+  },
+  {
+   "id": "story:next1000:w:showed",
+   "word": "showed",
+   "heard": "Showed.",
+   "match": true,
+   "confidence": -0.515
+  },
+  {
+   "id": "story:next1000:w:planted",
+   "word": "planted",
+   "heard": "Planted.",
+   "match": true,
+   "confidence": -0.766
+  },
+  {
+   "id": "story:next1000:w:christmas",
+   "word": "Christmas",
+   "heard": "Christmas",
+   "match": true,
+   "confidence": -0.293
+  },
+  {
+   "id": "story:next1000:w:meant",
+   "word": "meant",
+   "heard": "MENT",
+   "match": false,
+   "confidence": -0.926
+  },
+  {
+   "id": "story:next1000:w:ring",
+   "word": "ring",
+   "heard": "Ring.",
+   "match": true,
+   "confidence": -0.419
+  },
+  {
+   "id": "story:next1000:w:imagine",
+   "word": "imagine",
+   "heard": "Imagine.",
+   "match": true,
+   "confidence": -0.532
+  },
+  {
+   "id": "story:next1000:w:art",
+   "word": "art",
+   "heard": "Art.",
+   "match": true,
+   "confidence": -0.427
+  },
+  {
+   "id": "story:next1000:w:fat",
+   "word": "fat",
+   "heard": "That.",
+   "match": false,
+   "confidence": -0.68
+  },
+  {
+   "id": "story:next1000:w:strange",
+   "word": "strange",
+   "heard": "A strain.",
+   "match": false,
+   "confidence": -0.696
+  },
+  {
+   "id": "story:next1000:w:fit",
+   "word": "fit",
+   "heard": "vid",
+   "match": false,
+   "confidence": -0.815
+  },
+  {
+   "id": "story:next1000:w:card",
+   "word": "card",
+   "heard": "Card.",
+   "match": true,
+   "confidence": -0.524
+  },
+  {
+   "id": "story:next1000:w:letting",
+   "word": "letting",
+   "heard": "The letting.",
+   "match": true,
+   "confidence": -0.798
+  },
+  {
+   "id": "story:next1000:w:fine",
+   "word": "fine",
+   "heard": "Fine.",
+   "match": true,
+   "confidence": -0.246
+  },
+  {
+   "id": "story:next1000:w:sight",
+   "word": "sight",
+   "heard": "In sight.",
+   "match": true,
+   "confidence": -0.937
+  },
+  {
+   "id": "story:next1000:w:shown",
+   "word": "shown",
+   "heard": "Shown.",
+   "match": true,
+   "confidence": -0.497
+  },
+  {
+   "id": "story:next1000:w:past",
+   "word": "past",
+   "heard": "Past.",
+   "match": true,
+   "confidence": -0.633
+  },
+  {
+   "id": "story:next1000:w:minute",
+   "word": "minute",
+   "heard": "minute.",
+   "match": true,
+   "confidence": -0.84
+  },
+  {
+   "id": "story:next1000:w:hour",
+   "word": "hour",
+   "heard": "hour.",
+   "match": true,
+   "confidence": -0.609
+  },
+  {
+   "id": "story:next1000:w:matter",
+   "word": "matter",
+   "heard": "Matter.",
+   "match": true,
+   "confidence": -0.466
+  },
+  {
+   "id": "story:next1000:w:feed",
+   "word": "feed",
+   "heard": "Feared.",
+   "match": false,
+   "confidence": -0.893
+  },
+  {
+   "id": "story:next1000:w:kindness",
+   "word": "kindness",
+   "heard": "Kindness.",
+   "match": true,
+   "confidence": -0.345
+  },
+  {
+   "id": "story:next1000:w:waited",
+   "word": "waited",
+   "heard": "Weighted.",
+   "match": false,
+   "confidence": -0.673
+  },
+  {
+   "id": "story:next1000:w:rose",
+   "word": "rose",
+   "heard": "Rose.",
+   "match": true,
+   "confidence": -0.335
+  },
+  {
+   "id": "story:next1000:w:corner",
+   "word": "corner",
+   "heard": "Corner.",
+   "match": true,
+   "confidence": -0.57
+  },
+  {
+   "id": "story:next1000:w:spread",
+   "word": "spread",
+   "heard": "Spread.",
+   "match": true,
+   "confidence": -0.446
+  },
+  {
+   "id": "story:next1000:w:earlier",
+   "word": "earlier",
+   "heard": "Earlier.",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:next1000:w:bottom",
+   "word": "bottom",
+   "heard": "Bottom.",
+   "match": true,
+   "confidence": -0.508
+  },
+  {
+   "id": "story:next1000:w:kindly",
+   "word": "kindly",
+   "heard": "Kindly.",
+   "match": true,
+   "confidence": -0.135
+  },
+  {
+   "id": "story:next1000:w:speaking",
+   "word": "speaking",
+   "heard": "Speaking.",
+   "match": true,
+   "confidence": -0.592
+  },
+  {
+   "id": "story:next1000:w:stayed",
+   "word": "stayed",
+   "heard": "Stayed.",
+   "match": true,
+   "confidence": -0.281
+  },
+  {
+   "id": "story:next1000:w:view",
+   "word": "view",
+   "heard": "of you.",
+   "match": false,
+   "confidence": -0.415
+  },
+  {
+   "id": "story:next1000:w:surely",
+   "word": "surely",
+   "heard": "Surely.",
+   "match": true,
+   "confidence": -0.553
+  },
+  {
+   "id": "story:next1000:w:busy",
+   "word": "busy",
+   "heard": "Busy.",
+   "match": true,
+   "confidence": -0.338
+  },
+  {
+   "id": "story:next1000:w:believed",
+   "word": "believed",
+   "heard": "believed.",
+   "match": true,
+   "confidence": -0.666
+  },
+  {
+   "id": "story:next1000:w:circle",
+   "word": "circle",
+   "heard": "Circle.",
+   "match": true,
+   "confidence": -0.731
+  },
+  {
+   "id": "story:next1000:w:oldest",
+   "word": "oldest",
+   "heard": "Oldest.",
+   "match": true,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:next1000:w:sang",
+   "word": "sang",
+   "heard": "Sang.",
+   "match": true,
+   "confidence": -1.108
+  },
+  {
+   "id": "story:next1000:w:south",
+   "word": "south",
+   "heard": "is south.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:next1000:w:finger",
+   "word": "finger",
+   "heard": "finger",
+   "match": true,
+   "confidence": -0.601
+  },
+  {
+   "id": "story:next1000:w:laughing",
+   "word": "laughing",
+   "heard": "The laughing.",
+   "match": true,
+   "confidence": -0.757
+  },
+  {
+   "id": "story:next1000:w:block",
+   "word": "block",
+   "heard": "Black.",
+   "match": false,
+   "confidence": -0.368
+  },
+  {
+   "id": "story:next1000:w:missing",
+   "word": "missing",
+   "heard": "Missing.",
+   "match": true,
+   "confidence": -0.508
+  },
+  {
+   "id": "story:next1000:w:add",
+   "word": "add",
+   "heard": "Add.",
+   "match": true,
+   "confidence": -0.295
+  },
+  {
+   "id": "story:next1000:w:board",
+   "word": "board",
+   "heard": "Board.",
+   "match": true,
+   "confidence": -0.466
+  },
+  {
+   "id": "story:next1000:w:calling",
+   "word": "calling",
+   "heard": "Calling.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:next1000:w:stuck",
+   "word": "stuck",
+   "heard": "is stuck.",
+   "match": true,
+   "confidence": -0.532
+  },
+  {
+   "id": "story:next1000:w:dropped",
+   "word": "dropped",
+   "heard": "He dropped.",
+   "match": true,
+   "confidence": -0.563
+  },
+  {
+   "id": "story:next1000:w:named",
+   "word": "named",
+   "heard": "named.",
+   "match": true,
+   "confidence": -0.777
+  },
+  {
+   "id": "story:next1000:w:smaller",
+   "word": "smaller",
+   "heard": "Smaller.",
+   "match": true,
+   "confidence": -0.369
+  },
+  {
+   "id": "story:next1000:w:dancing",
+   "word": "dancing",
+   "heard": "Dancing.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:next1000:w:drinking",
+   "word": "drinking",
+   "heard": "drinking",
+   "match": true,
+   "confidence": -0.429
+  },
+  {
+   "id": "story:next1000:w:sooner",
+   "word": "sooner",
+   "heard": "is sooner.",
+   "match": true,
+   "confidence": -0.738
+  },
+  {
+   "id": "story:next1000:w:greatest",
+   "word": "greatest",
+   "heard": "greatest",
+   "match": true,
+   "confidence": -0.661
+  },
+  {
+   "id": "story:next1000:w:spot",
+   "word": "spot",
+   "heard": "is bought.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:wishing",
+   "word": "wishing",
+   "heard": "Wishing.",
+   "match": true,
+   "confidence": -0.351
+  },
+  {
+   "id": "story:next1000:w:badly",
+   "word": "badly",
+   "heard": "Badly.",
+   "match": true,
+   "confidence": -0.382
+  },
+  {
+   "id": "story:next1000:w:lit",
+   "word": "lit",
+   "heard": "Let.",
+   "match": false,
+   "confidence": -0.783
+  },
+  {
+   "id": "story:next1000:w:history",
+   "word": "history",
+   "heard": "history.",
+   "match": true,
+   "confidence": -0.707
+  },
+  {
+   "id": "story:next1000:w:pleased",
+   "word": "pleased",
+   "heard": "Please.",
+   "match": false,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:next1000:w:driving",
+   "word": "driving",
+   "heard": "driving",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:next1000:w:band",
+   "word": "band",
+   "heard": "Band.",
+   "match": true,
+   "confidence": -0.451
+  },
+  {
+   "id": "story:next1000:w:corn",
+   "word": "corn",
+   "heard": "corn",
+   "match": true,
+   "confidence": -0.756
+  },
+  {
+   "id": "story:next1000:w:ended",
+   "word": "ended",
+   "heard": "and did.",
+   "match": false,
+   "confidence": -0.583
+  },
+  {
+   "id": "story:next1000:w:watching",
+   "word": "watching",
+   "heard": "watching",
+   "match": true,
+   "confidence": -0.551
+  },
+  {
+   "id": "story:next1000:w:turning",
+   "word": "turning",
+   "heard": "Turning.",
+   "match": true,
+   "confidence": -0.528
+  },
+  {
+   "id": "story:next1000:w:library",
+   "word": "library",
+   "heard": "The library.",
+   "match": true,
+   "confidence": -0.676
+  },
+  {
+   "id": "story:next1000:w:knowing",
+   "word": "knowing",
+   "heard": "Knowing.",
+   "match": true,
+   "confidence": -0.707
+  },
+  {
+   "id": "story:next1000:w:either",
+   "word": "either",
+   "heard": "Either.",
+   "match": true,
+   "confidence": -0.619
+  },
+  {
+   "id": "story:next1000:w:placed",
+   "word": "placed",
+   "heard": "replaced.",
+   "match": false,
+   "confidence": -1.147
+  },
+  {
+   "id": "story:next1000:w:following",
+   "word": "following",
+   "heard": "following",
+   "match": true,
+   "confidence": -0.387
+  },
+  {
+   "id": "story:next1000:w:mostly",
+   "word": "mostly",
+   "heard": "Mostly.",
+   "match": true,
+   "confidence": -0.379
+  },
+  {
+   "id": "story:next1000:w:spend",
+   "word": "spend",
+   "heard": "It's Bend.",
+   "match": false,
+   "confidence": -0.748
+  },
+  {
+   "id": "story:next1000:w:shoulder",
+   "word": "shoulder",
+   "heard": "shoulder.",
+   "match": true,
+   "confidence": -0.38
+  },
+  {
+   "id": "story:next1000:w:eaten",
+   "word": "eaten",
+   "heard": "Eat in a...",
+   "match": false,
+   "confidence": -1.047
+  },
+  {
+   "id": "story:next1000:w:speed",
+   "word": "speed",
+   "heard": "A speed.",
+   "match": true,
+   "confidence": -0.739
+  },
+  {
+   "id": "story:next1000:w:lift",
+   "word": "lift",
+   "heard": "The lift.",
+   "match": true,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:next1000:w:picking",
+   "word": "picking",
+   "heard": "Picking.",
+   "match": true,
+   "confidence": -0.538
+  },
+  {
+   "id": "story:next1000:w:teach",
+   "word": "teach",
+   "heard": "with Egypt.",
+   "match": false,
+   "confidence": -1.108
+  },
+  {
+   "id": "story:next1000:w:lasted",
+   "word": "lasted",
+   "heard": "elastid.",
+   "match": false,
+   "confidence": -0.548
+  },
+  {
+   "id": "story:next1000:w:changed",
+   "word": "changed",
+   "heard": "I changed.",
+   "match": true,
+   "confidence": -0.576
+  },
+  {
+   "id": "story:next1000:w:colder",
+   "word": "colder",
+   "heard": "Colder.",
+   "match": true,
+   "confidence": -0.292
+  },
+  {
+   "id": "story:next1000:w:winning",
+   "word": "winning",
+   "heard": "Winning.",
+   "match": true,
+   "confidence": -0.366
+  },
+  {
+   "id": "story:next1000:w:though",
+   "word": "though",
+   "heard": "No.",
+   "match": false,
+   "confidence": -0.842
+  },
+  {
+   "id": "story:next1000:w:staying",
+   "word": "staying",
+   "heard": "Staying.",
+   "match": true,
+   "confidence": -0.293
+  },
+  {
+   "id": "story:next1000:w:west",
+   "word": "west",
+   "heard": "West.",
+   "match": true,
+   "confidence": -0.468
+  },
+  {
+   "id": "story:next1000:w:rich",
+   "word": "rich",
+   "heard": "Rich.",
+   "match": true,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:next1000:w:harder",
+   "word": "harder",
+   "heard": "Harder",
+   "match": true,
+   "confidence": -0.766
+  },
+  {
+   "id": "story:next1000:w:stronger",
+   "word": "stronger",
+   "heard": "Stronger.",
+   "match": true,
+   "confidence": -0.346
+  },
+  {
+   "id": "story:next1000:w:burn",
+   "word": "burn",
+   "heard": "Burn.",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:next1000:w:planting",
+   "word": "planting",
+   "heard": "Planting",
+   "match": true,
+   "confidence": -0.591
+  },
+  {
+   "id": "story:next1000:w:travel",
+   "word": "travel",
+   "heard": "Travel.",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:next1000:w:hoping",
+   "word": "hoping",
+   "heard": "Hoping.",
+   "match": true,
+   "confidence": -0.293
+  },
+  {
+   "id": "story:next1000:w:cutting",
+   "word": "cutting",
+   "heard": "Cutting.",
+   "match": true,
+   "confidence": -0.383
+  },
+  {
+   "id": "story:next1000:w:edge",
+   "word": "edge",
+   "heard": "Edge.",
+   "match": true,
+   "confidence": -0.275
+  },
+  {
+   "id": "story:next1000:w:force",
+   "word": "force",
+   "heard": "Voice.",
+   "match": false,
+   "confidence": -0.513
+  },
+  {
+   "id": "story:next1000:w:chance",
+   "word": "chance",
+   "heard": "the chance.",
+   "match": true,
+   "confidence": -0.561
+  },
+  {
+   "id": "story:next1000:w:rather",
+   "word": "rather",
+   "heard": "Rather...",
+   "match": true,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:next1000:w:storm",
+   "word": "storm",
+   "heard": "a storm",
+   "match": true,
+   "confidence": -0.895
+  },
+  {
+   "id": "story:next1000:w:stepped",
+   "word": "stepped",
+   "heard": "is stepped.",
+   "match": true,
+   "confidence": -0.662
+  },
+  {
+   "id": "story:next1000:w:notice",
+   "word": "notice",
+   "heard": "Notice.",
+   "match": true,
+   "confidence": -0.321
+  },
+  {
+   "id": "story:next1000:w:machine",
+   "word": "machine",
+   "heard": "a machine",
+   "match": true,
+   "confidence": -0.722
+  },
+  {
+   "id": "story:next1000:w:match",
+   "word": "match",
+   "heard": "Match.",
+   "match": true,
+   "confidence": -0.687
+  },
+  {
+   "id": "story:next1000:w:string",
+   "word": "string",
+   "heard": "A string.",
+   "match": true,
+   "confidence": -0.399
+  },
+  {
+   "id": "story:next1000:w:difficult",
+   "word": "difficult",
+   "heard": "Difficult.",
+   "match": true,
+   "confidence": -0.316
+  },
+  {
+   "id": "story:next1000:w:useful",
+   "word": "useful",
+   "heard": "useful.",
+   "match": true,
+   "confidence": -0.673
+  },
+  {
+   "id": "story:next1000:w:watched",
+   "word": "watched",
+   "heard": "Watched.",
+   "match": true,
+   "confidence": -0.418
+  },
+  {
+   "id": "story:next1000:w:fishing",
+   "word": "fishing",
+   "heard": "Fishing.",
+   "match": true,
+   "confidence": -0.57
+  },
+  {
+   "id": "story:next1000:w:north",
+   "word": "north",
+   "heard": "North.",
+   "match": true,
+   "confidence": -0.43
+  },
+  {
+   "id": "story:next1000:w:unhappy",
+   "word": "unhappy",
+   "heard": "Unhappy.",
+   "match": true,
+   "confidence": -0.45
+  },
+  {
+   "id": "story:next1000:w:cleaning",
+   "word": "cleaning",
+   "heard": "Cleaning.",
+   "match": true,
+   "confidence": -0.309
+  },
+  {
+   "id": "story:next1000:w:opening",
+   "word": "opening",
+   "heard": "Opening.",
+   "match": true,
+   "confidence": -0.248
+  },
+  {
+   "id": "story:next1000:w:heat",
+   "word": "heat",
+   "heard": "A heat.",
+   "match": true,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:next1000:w:practice",
+   "word": "practice",
+   "heard": "Practice.",
+   "match": true,
+   "confidence": -0.759
+  },
+  {
+   "id": "story:next1000:w:chair",
+   "word": "chair",
+   "heard": "The chair.",
+   "match": true,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:danger",
+   "word": "danger",
+   "heard": "Danger.",
+   "match": true,
+   "confidence": -0.653
+  },
+  {
+   "id": "story:next1000:w:moving",
+   "word": "moving",
+   "heard": "moving",
+   "match": true,
+   "confidence": -0.989
+  },
+  {
+   "id": "story:next1000:w:planet",
+   "word": "planet",
+   "heard": "A planet.",
+   "match": true,
+   "confidence": -0.515
+  },
+  {
+   "id": "story:next1000:w:answered",
+   "word": "answered",
+   "heard": "answered.",
+   "match": true,
+   "confidence": -0.589
+  },
+  {
+   "id": "story:next1000:w:sharp",
+   "word": "sharp",
+   "heard": "Sharp.",
+   "match": true,
+   "confidence": -0.704
+  },
+  {
+   "id": "story:next1000:w:reached",
+   "word": "reached",
+   "heard": "reached",
+   "match": true,
+   "confidence": -0.523
+  },
+  {
+   "id": "story:next1000:w:medicine",
+   "word": "medicine",
+   "heard": "Medicine.",
+   "match": true,
+   "confidence": -0.535
+  },
+  {
+   "id": "story:next1000:w:arrived",
+   "word": "arrived",
+   "heard": "Arrived.",
+   "match": true,
+   "confidence": -0.314
+  },
+  {
+   "id": "story:next1000:w:interesting",
+   "word": "interesting",
+   "heard": "Interesting.",
+   "match": true,
+   "confidence": -0.278
+  },
+  {
+   "id": "story:next1000:w:died",
+   "word": "died",
+   "heard": "died.",
+   "match": true,
+   "confidence": -0.551
+  },
+  {
+   "id": "story:next1000:w:further",
+   "word": "further",
+   "heard": "Further.",
+   "match": true,
+   "confidence": -0.614
+  },
+  {
+   "id": "story:next1000:w:littlest",
+   "word": "littlest",
+   "heard": "Littlest",
+   "match": true,
+   "confidence": -0.651
+  },
+  {
+   "id": "story:next1000:w:colour",
+   "word": "colour",
+   "heard": "in color.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:next1000:w:cooking",
+   "word": "cooking",
+   "heard": "Cooking.",
+   "match": true,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:next1000:w:asleep",
+   "word": "asleep",
+   "heard": "and sleep.",
+   "match": false,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:next1000:w:dreaming",
+   "word": "dreaming",
+   "heard": "Dreaming.",
+   "match": true,
+   "confidence": -0.486
+  },
+  {
+   "id": "story:next1000:w:study",
+   "word": "study",
+   "heard": "Study.",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:next1000:w:lifted",
+   "word": "lifted",
+   "heard": "Ellifted.",
+   "match": false,
+   "confidence": -0.681
+  },
+  {
+   "id": "story:next1000:w:appeared",
+   "word": "appeared",
+   "heard": "appeared.",
+   "match": true,
+   "confidence": -0.572
+  },
+  {
+   "id": "story:next1000:w:fear",
+   "word": "fear",
+   "heard": "Fear.",
+   "match": true,
+   "confidence": -0.5
+  },
+  {
+   "id": "story:next1000:w:talked",
+   "word": "talked",
+   "heard": "Talked.",
+   "match": true,
+   "confidence": -0.621
+  },
+  {
+   "id": "story:next1000:w:warming",
+   "word": "warming",
+   "heard": "Warming.",
+   "match": true,
+   "confidence": -0.775
+  },
+  {
+   "id": "story:next1000:w:mix",
+   "word": "mix",
+   "heard": "Mix.",
+   "match": true,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:warmer",
+   "word": "warmer",
+   "heard": "warmer.",
+   "match": true,
+   "confidence": -0.874
+  },
+  {
+   "id": "story:next1000:w:roll",
+   "word": "roll",
+   "heard": "the role.",
+   "match": false,
+   "confidence": -0.816
+  },
+  {
+   "id": "story:next1000:w:loving",
+   "word": "loving",
+   "heard": "Loving.",
+   "match": true,
+   "confidence": -0.831
+  },
+  {
+   "id": "story:next1000:w:cleaned",
+   "word": "cleaned",
+   "heard": "I cleaned.",
+   "match": true,
+   "confidence": -0.574
+  },
+  {
+   "id": "story:next1000:w:sounded",
+   "word": "sounded",
+   "heard": "Sounded.",
+   "match": true,
+   "confidence": -0.661
+  },
+  {
+   "id": "story:next1000:w:east",
+   "word": "east",
+   "heard": "Meast.",
+   "match": false,
+   "confidence": -0.905
+  },
+  {
+   "id": "story:next1000:w:cooked",
+   "word": "cooked",
+   "heard": "Cogged.",
+   "match": false,
+   "confidence": -0.809
+  },
+  {
+   "id": "story:next1000:w:reach",
+   "word": "reach",
+   "heard": "Reach.",
+   "match": true,
+   "confidence": -0.146
+  },
+  {
+   "id": "story:next1000:w:list",
+   "word": "list",
+   "heard": "List.",
+   "match": true,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:appear",
+   "word": "appear",
+   "heard": "Up here.",
+   "match": false,
+   "confidence": -0.389
+  },
+  {
+   "id": "story:next1000:w:complete",
+   "word": "complete",
+   "heard": "Complete.",
+   "match": true,
+   "confidence": -0.344
+  },
+  {
+   "id": "story:next1000:w:agree",
+   "word": "agree",
+   "heard": "Agree.",
+   "match": true,
+   "confidence": -0.437
+  },
+  {
+   "id": "story:next1000:w:dressed",
+   "word": "dressed",
+   "heard": "addressed.",
+   "match": false,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:glad",
+   "word": "glad",
+   "heard": "Glad.",
+   "match": true,
+   "confidence": -0.485
+  },
+  {
+   "id": "story:next1000:w:safely",
+   "word": "safely",
+   "heard": "Safely.",
+   "match": true,
+   "confidence": -0.263
+  },
+  {
+   "id": "story:next1000:w:explain",
+   "word": "explain",
+   "heard": "Explain.",
+   "match": true,
+   "confidence": -0.491
+  },
+  {
+   "id": "story:next1000:w:language",
+   "word": "language",
+   "heard": "language",
+   "match": true,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:next1000:w:hoped",
+   "word": "hoped",
+   "heard": "I hoped.",
+   "match": true,
+   "confidence": -0.314
+  },
+  {
+   "id": "story:next1000:w:sending",
+   "word": "sending",
+   "heard": "Sending.",
+   "match": true,
+   "confidence": -0.466
+  },
+  {
+   "id": "story:next1000:w:headed",
+   "word": "headed",
+   "heard": "Headed.",
+   "match": true,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:next1000:w:difference",
+   "word": "difference",
+   "heard": "difference",
+   "match": true,
+   "confidence": -0.444
+  },
+  {
+   "id": "story:next1000:w:address",
+   "word": "address",
+   "heard": "address.",
+   "match": true,
+   "confidence": -0.51
+  },
+  {
+   "id": "story:next1000:w:saved",
+   "word": "saved",
+   "heard": "Saved.",
+   "match": true,
+   "confidence": -0.274
+  },
+  {
+   "id": "story:next1000:w:learning",
+   "word": "learning",
+   "heard": "Learning.",
+   "match": true,
+   "confidence": -0.794
+  },
+  {
+   "id": "story:next1000:w:dreamed",
+   "word": "dreamed",
+   "heard": "Adreamed.",
+   "match": false,
+   "confidence": -0.883
+  },
+  {
+   "id": "story:next1000:w:terrible",
+   "word": "terrible",
+   "heard": "Terrible.",
+   "match": true,
+   "confidence": -0.247
+  },
+  {
+   "id": "story:next1000:w:dead",
+   "word": "dead",
+   "heard": "Dead.",
+   "match": true,
+   "confidence": -0.367
+  },
+  {
+   "id": "story:next1000:w:shape",
+   "word": "shape",
+   "heard": "A shape.",
+   "match": true,
+   "confidence": -0.42
+  },
+  {
+   "id": "story:next1000:w:watered",
+   "word": "watered",
+   "heard": "Watered.",
+   "match": true,
+   "confidence": -0.799
+  },
+  {
+   "id": "story:next1000:w:goodness",
+   "word": "goodness",
+   "heard": "Goodness.",
+   "match": true,
+   "confidence": -0.205
+  },
+  {
+   "id": "story:next1000:w:score",
+   "word": "score",
+   "heard": "A score.",
+   "match": true,
+   "confidence": -0.933
+  },
+  {
+   "id": "story:next1000:w:decide",
+   "word": "decide",
+   "heard": "Decide.",
+   "match": true,
+   "confidence": -0.272
+  },
+  {
+   "id": "story:next1000:w:darkness",
+   "word": "darkness",
+   "heard": "Darkness.",
+   "match": true,
+   "confidence": -0.897
+  },
+  {
+   "id": "story:next1000:w:yourself",
+   "word": "yourself",
+   "heard": "yourself.",
+   "match": true,
+   "confidence": -0.349
+  },
+  {
+   "id": "story:next1000:w:raining",
+   "word": "raining",
+   "heard": "Graining.",
+   "match": false,
+   "confidence": -0.652
+  },
+  {
+   "id": "story:next1000:w:tea",
+   "word": "tea",
+   "heard": "I see you.",
+   "match": false,
+   "confidence": -0.294
+  },
+  {
+   "id": "story:next1000:w:famous",
+   "word": "famous",
+   "heard": "Vamos",
+   "match": false,
+   "confidence": -0.984
+  },
+  {
+   "id": "story:next1000:w:thankful",
+   "word": "thankful",
+   "heard": "Thankful.",
+   "match": true,
+   "confidence": -0.53
+  },
+  {
+   "id": "story:next1000:w:ear",
+   "word": "ear",
+   "heard": "Dear.",
+   "match": false,
+   "confidence": -0.835
+  },
+  {
+   "id": "story:next1000:w:enter",
+   "word": "enter",
+   "heard": "Enter.",
+   "match": true,
+   "confidence": -0.472
+  },
+  {
+   "id": "story:next1000:w:collect",
+   "word": "collect",
+   "heard": "Collect.",
+   "match": true,
+   "confidence": -0.541
+  },
+  {
+   "id": "story:next1000:w:naughty",
+   "word": "naughty",
+   "heard": "Naughty.",
+   "match": true,
+   "confidence": -0.388
+  },
+  {
+   "id": "story:next1000:w:waved",
+   "word": "waved",
+   "heard": "Waved.",
+   "match": true,
+   "confidence": -0.606
+  },
+  {
+   "id": "story:next1000:w:thanked",
+   "word": "thanked",
+   "heard": "Thanks.",
+   "match": false,
+   "confidence": -0.438
+  },
+  {
+   "id": "story:next1000:w:standing",
+   "word": "standing",
+   "heard": "Standing.",
+   "match": true,
+   "confidence": -0.878
+  },
+  {
+   "id": "story:next1000:w:actually",
+   "word": "actually",
+   "heard": "Actually...",
+   "match": true,
+   "confidence": -0.8
+  },
+  {
+   "id": "story:next1000:w:arm",
+   "word": "arm",
+   "heard": "Arm.",
+   "match": true,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:next1000:w:exactly",
+   "word": "exactly",
+   "heard": "Exactly.",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:next1000:w:disappear",
+   "word": "disappear",
+   "heard": "Disappear.",
+   "match": true,
+   "confidence": -0.382
+  },
+  {
+   "id": "story:next1000:w:market",
+   "word": "market",
+   "heard": "market.",
+   "match": true,
+   "confidence": -1.016
+  },
+  {
+   "id": "story:next1000:w:silent",
+   "word": "silent",
+   "heard": "is silent.",
+   "match": true,
+   "confidence": -0.476
+  },
+  {
+   "id": "story:next1000:w:simple",
+   "word": "simple",
+   "heard": "Simple.",
+   "match": true,
+   "confidence": -0.628
+  },
+  {
+   "id": "story:next1000:w:row",
+   "word": "row",
+   "heard": "Row.",
+   "match": true,
+   "confidence": -0.644
+  },
+  {
+   "id": "story:next1000:w:sold",
+   "word": "sold",
+   "heard": "So old.",
+   "match": false,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:next1000:w:fix",
+   "word": "fix",
+   "heard": "Vexia.",
+   "match": false,
+   "confidence": -0.876
+  },
+  {
+   "id": "story:next1000:w:parent",
+   "word": "parent",
+   "heard": "My parents",
+   "match": false,
+   "confidence": -1.032
+  },
+  {
+   "id": "story:next1000:w:weight",
+   "word": "weight",
+   "heard": "Wait.",
+   "match": true,
+   "confidence": -0.385
+  },
+  {
+   "id": "story:next1000:w:repeat",
+   "word": "repeat",
+   "heard": "Repeat.",
+   "match": true,
+   "confidence": -0.237
+  },
+  {
+   "id": "story:next1000:w:several",
+   "word": "several",
+   "heard": "Several.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:next1000:w:highest",
+   "word": "highest",
+   "heard": "highest",
+   "match": true,
+   "confidence": -0.531
+  },
+  {
+   "id": "story:next1000:w:movie",
+   "word": "movie",
+   "heard": "movie",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:next1000:w:stranger",
+   "word": "stranger",
+   "heard": "Stranger.",
+   "match": true,
+   "confidence": -0.674
+  },
+  {
+   "id": "story:next1000:w:believing",
+   "word": "believing",
+   "heard": "I believe in",
+   "match": false,
+   "confidence": -0.831
+  },
+  {
+   "id": "story:next1000:w:softly",
+   "word": "softly",
+   "heard": "Softly.",
+   "match": true,
+   "confidence": -0.384
+  },
+  {
+   "id": "story:next1000:w:taught",
+   "word": "taught",
+   "heard": "Tarte.",
+   "match": false,
+   "confidence": -0.999
+  },
+  {
+   "id": "story:next1000:w:fighting",
+   "word": "fighting",
+   "heard": "Fighting.",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:next1000:w:flat",
+   "word": "flat",
+   "heard": "Flat.",
+   "match": true,
+   "confidence": -0.577
+  },
+  {
+   "id": "story:next1000:w:amazing",
+   "word": "amazing",
+   "heard": "Amazing.",
+   "match": true,
+   "confidence": -0.374
+  },
+  {
+   "id": "story:next1000:w:showing",
+   "word": "showing",
+   "heard": "Showing.",
+   "match": true,
+   "confidence": -0.663
+  },
+  {
+   "id": "story:next1000:w:begun",
+   "word": "begun",
+   "heard": "to be gone.",
+   "match": false,
+   "confidence": -0.719
+  },
+  {
+   "id": "story:next1000:w:leg",
+   "word": "leg",
+   "heard": "A leg.",
+   "match": true,
+   "confidence": -0.617
+  },
+  {
+   "id": "story:next1000:w:exciting",
+   "word": "exciting",
+   "heard": "Exciting.",
+   "match": true,
+   "confidence": -0.365
+  },
+  {
+   "id": "story:next1000:w:owned",
+   "word": "owned",
+   "heard": "owned.",
+   "match": true,
+   "confidence": -0.888
+  },
+  {
+   "id": "story:next1000:w:daughter",
+   "word": "daughter",
+   "heard": "Daughter.",
+   "match": true,
+   "confidence": -0.904
+  },
+  {
+   "id": "story:next1000:w:rise",
+   "word": "rise",
+   "heard": "Rise.",
+   "match": true,
+   "confidence": -0.313
+  },
+  {
+   "id": "story:next1000:w:possible",
+   "word": "possible",
+   "heard": "Possible.",
+   "match": true,
+   "confidence": -0.749
+  },
+  {
+   "id": "story:next1000:w:loudly",
+   "word": "loudly",
+   "heard": "loudly",
+   "match": true,
+   "confidence": -0.594
+  },
+  {
+   "id": "story:next1000:w:nice",
+   "word": "nice",
+   "heard": "Nice.",
+   "match": true,
+   "confidence": -0.249
+  },
+  {
+   "id": "story:next1000:w:danced",
+   "word": "danced",
+   "heard": "Danced.",
+   "match": true,
+   "confidence": -0.56
+  },
+  {
+   "id": "story:next1000:w:entered",
+   "word": "entered",
+   "heard": "entered",
+   "match": true,
+   "confidence": -0.721
+  },
+  {
+   "id": "story:next1000:w:racing",
+   "word": "racing",
+   "heard": "Racing.",
+   "match": true,
+   "confidence": -0.571
+  },
+  {
+   "id": "story:next1000:w:waving",
+   "word": "waving",
+   "heard": "Waving.",
+   "match": true,
+   "confidence": -0.401
+  },
+  {
+   "id": "story:next1000:w:smiling",
+   "word": "smiling",
+   "heard": "Smiling.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:next1000:w:arrive",
+   "word": "arrive",
+   "heard": "Arise.",
+   "match": false,
+   "confidence": -0.456
+  },
+  {
+   "id": "story:next1000:w:serve",
+   "word": "serve",
+   "heard": "to serve.",
+   "match": true,
+   "confidence": -0.979
+  },
+  {
+   "id": "story:next1000:w:closer",
+   "word": "closer",
+   "heard": "Closer.",
+   "match": true,
+   "confidence": -0.329
+  },
+  {
+   "id": "story:next1000:w:prove",
+   "word": "prove",
+   "heard": "Approves.",
+   "match": false,
+   "confidence": -0.35
+  },
+  {
+   "id": "story:next1000:w:paid",
+   "word": "paid",
+   "heard": "Paid.",
+   "match": true,
+   "confidence": -0.795
+  },
+  {
+   "id": "story:next1000:w:taller",
+   "word": "taller",
+   "heard": "Taller",
+   "match": true,
+   "confidence": -0.874
+  },
+  {
+   "id": "story:next1000:w:guide",
+   "word": "guide",
+   "heard": "Guide.",
+   "match": true,
+   "confidence": -0.604
+  },
+  {
+   "id": "story:next1000:w:lucky",
+   "word": "lucky",
+   "heard": "Lucky.",
+   "match": true,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:next1000:w:rolled",
+   "word": "rolled",
+   "heard": "Rolled.",
+   "match": true,
+   "confidence": -0.736
+  },
+  {
+   "id": "story:next1000:w:tripped",
+   "word": "tripped",
+   "heard": "You tripped.",
+   "match": true,
+   "confidence": -0.606
+  },
+  {
+   "id": "story:next1000:w:tied",
+   "word": "tied",
+   "heard": "Tide.",
+   "match": false,
+   "confidence": -0.805
+  },
+  {
+   "id": "story:next1000:w:sail",
+   "word": "sail",
+   "heard": "A sale.",
+   "match": false,
+   "confidence": -0.951
+  },
+  {
+   "id": "story:next1000:w:taste",
+   "word": "taste",
+   "heard": "Taste.",
+   "match": true,
+   "confidence": -0.569
+  },
+  {
+   "id": "story:next1000:w:deeply",
+   "word": "deeply",
+   "heard": "Deeply.",
+   "match": true,
+   "confidence": -0.471
+  },
+  {
+   "id": "story:next1000:w:remembering",
+   "word": "remembering",
+   "heard": "Remembering.",
+   "match": true,
+   "confidence": -0.357
+  },
+  {
+   "id": "story:next1000:w:science",
+   "word": "science",
+   "heard": "Is science",
+   "match": true,
+   "confidence": -0.945
+  },
+  {
+   "id": "story:next1000:w:noticed",
+   "word": "noticed",
+   "heard": "noticed",
+   "match": true,
+   "confidence": -0.597
+  },
+  {
+   "id": "story:next1000:w:rocking",
+   "word": "rocking",
+   "heard": "rocking",
+   "match": true,
+   "confidence": -0.775
+  },
+  {
+   "id": "story:next1000:w:kicked",
+   "word": "kicked",
+   "heard": "Kicked.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:next1000:w:coffee",
+   "word": "coffee",
+   "heard": "Coffee.",
+   "match": true,
+   "confidence": -0.436
+  },
+  {
+   "id": "story:next1000:w:quite",
+   "word": "quite",
+   "heard": "A white.",
+   "match": false,
+   "confidence": -1.059
+  },
+  {
+   "id": "story:next1000:w:soil",
+   "word": "soil",
+   "heard": "Soil.",
+   "match": true,
+   "confidence": -0.94
+  },
+  {
+   "id": "story:next1000:w:coast",
+   "word": "coast",
+   "heard": "Coast.",
+   "match": true,
+   "confidence": -0.762
+  },
+  {
+   "id": "story:next1000:w:handed",
+   "word": "handed",
+   "heard": "Handed.",
+   "match": true,
+   "confidence": -0.295
+  },
+  {
+   "id": "story:next1000:w:deeper",
+   "word": "deeper",
+   "heard": "Deeper.",
+   "match": true,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:next1000:w:thick",
+   "word": "thick",
+   "heard": "Zek.",
+   "match": false,
+   "confidence": -1.067
+  },
+  {
+   "id": "story:next1000:w:rocked",
+   "word": "rocked",
+   "heard": "Rocked.",
+   "match": true,
+   "confidence": -0.698
+  },
+  {
+   "id": "story:next1000:w:signed",
+   "word": "signed",
+   "heard": "Signed.",
+   "match": true,
+   "confidence": -0.872
+  },
+  {
+   "id": "story:next1000:w:clock",
+   "word": "clock",
+   "heard": "A clock.",
+   "match": true,
+   "confidence": -0.795
+  },
+  {
+   "id": "story:next1000:w:stopping",
+   "word": "stopping",
+   "heard": "Stoping.",
+   "match": false,
+   "confidence": -0.834
+  },
+  {
+   "id": "story:next1000:w:chose",
+   "word": "chose",
+   "heard": "Chose.",
+   "match": true,
+   "confidence": -0.702
+  },
+  {
+   "id": "story:next1000:w:shall",
+   "word": "shall",
+   "heard": "Michelle.",
+   "match": false,
+   "confidence": -0.755
+  },
+  {
+   "id": "story:next1000:w:telling",
+   "word": "telling",
+   "heard": "Telling",
+   "match": true,
+   "confidence": -0.383
+  },
+  {
+   "id": "story:next1000:w:counting",
+   "word": "counting",
+   "heard": "Counting",
+   "match": true,
+   "confidence": -0.692
+  },
+  {
+   "id": "story:next1000:w:beauty",
+   "word": "beauty",
+   "heard": "beauty",
+   "match": true,
+   "confidence": -0.508
+  },
+  {
+   "id": "story:next1000:w:hearing",
+   "word": "hearing",
+   "heard": "Hearing.",
+   "match": true,
+   "confidence": -0.688
+  },
+  {
+   "id": "story:next1000:w:cannot",
+   "word": "cannot",
+   "heard": "Cannot.",
+   "match": true,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:next1000:w:die",
+   "word": "die",
+   "heard": "Die.",
+   "match": true,
+   "confidence": -0.397
+  },
+  {
+   "id": "story:next1000:w:joining",
+   "word": "joining",
+   "heard": "Joining.",
+   "match": true,
+   "confidence": -0.433
+  },
+  {
+   "id": "story:next1000:w:shouting",
+   "word": "shouting",
+   "heard": "Shouting.",
+   "match": true,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:next1000:w:farther",
+   "word": "farther",
+   "heard": "farther",
+   "match": true,
+   "confidence": -0.653
+  },
+  {
+   "id": "story:next1000:w:catching",
+   "word": "catching",
+   "heard": "Catching.",
+   "match": true,
+   "confidence": -0.851
+  },
+  {
+   "id": "story:next1000:w:sharing",
+   "word": "sharing",
+   "heard": "sharing",
+   "match": true,
+   "confidence": -0.516
+  },
+  {
+   "id": "story:next1000:w:continue",
+   "word": "continue",
+   "heard": "Continue.",
+   "match": true,
+   "confidence": -0.331
+  },
+  {
+   "id": "story:next1000:w:dropping",
+   "word": "dropping",
+   "heard": "Dropping.",
+   "match": true,
+   "confidence": -0.722
+  },
+  {
+   "id": "story:next1000:w:larger",
+   "word": "larger",
+   "heard": "Larger.",
+   "match": true,
+   "confidence": -0.777
+  },
+  {
+   "id": "story:next1000:w:backed",
+   "word": "backed",
+   "heard": "Backed.",
+   "match": true,
+   "confidence": -0.351
+  },
+  {
+   "id": "story:next1000:w:easily",
+   "word": "easily",
+   "heard": "Easily.",
+   "match": true,
+   "confidence": -0.369
+  },
+  {
+   "id": "story:next1000:w:prepare",
+   "word": "prepare",
+   "heard": "Prepare.",
+   "match": true,
+   "confidence": -0.416
+  },
+  {
+   "id": "story:next1000:w:lying",
+   "word": "lying",
+   "heard": "Lying.",
+   "match": true,
+   "confidence": -0.667
+  },
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard": "Yule.",
+   "match": false,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:next1000:w:changing",
+   "word": "changing",
+   "heard": "Changing.",
+   "match": true,
+   "confidence": -0.567
+  },
+  {
+   "id": "story:next1000:w:hate",
+   "word": "hate",
+   "heard": "Hate.",
+   "match": true,
+   "confidence": -0.339
+  },
+  {
+   "id": "story:next1000:w:popular",
+   "word": "popular",
+   "heard": "Popular.",
+   "match": true,
+   "confidence": -0.707
+  },
+  {
+   "id": "story:next1000:w:strongest",
+   "word": "strongest",
+   "heard": "the strongest.",
+   "match": true,
+   "confidence": -0.401
+  },
+  {
+   "id": "story:next1000:w:hardest",
+   "word": "hardest",
+   "heard": "A hardest.",
+   "match": true,
+   "confidence": -0.864
+  },
+  {
+   "id": "story:next1000:w:pool",
+   "word": "pool",
+   "heard": "Cool!",
+   "match": false,
+   "confidence": -0.671
+  },
+  {
+   "id": "story:next1000:w:tie",
+   "word": "tie",
+   "heard": "Ty.",
+   "match": false,
+   "confidence": -0.836
+  },
+  {
+   "id": "story:next1000:w:blew",
+   "word": "blew",
+   "heard": "Blue.",
+   "match": true,
+   "confidence": -0.485
+  },
+  {
+   "id": "story:next1000:w:rained",
+   "word": "rained",
+   "heard": "Brained.",
+   "match": false,
+   "confidence": -0.736
+  },
+  {
+   "id": "story:next1000:w:joy",
+   "word": "joy",
+   "heard": "Joy.",
+   "match": true,
+   "confidence": -0.948
+  },
+  {
+   "id": "story:next1000:w:throwing",
+   "word": "throwing",
+   "heard": "Throwing.",
+   "match": true,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:next1000:w:hardly",
+   "word": "hardly",
+   "heard": "Hardly.",
+   "match": true,
+   "confidence": -0.252
+  },
+  {
+   "id": "story:next1000:w:ahead",
+   "word": "ahead",
+   "heard": "your head.",
+   "match": false,
+   "confidence": -0.598
+  },
+  {
+   "id": "story:next1000:w:listened",
+   "word": "listened",
+   "heard": "A listened.",
+   "match": true,
+   "confidence": -0.803
+  },
+  {
+   "id": "story:next1000:w:mile",
+   "word": "mile",
+   "heard": "Smile.",
+   "match": false,
+   "confidence": -0.733
+  },
+  {
+   "id": "story:next1000:w:valley",
+   "word": "valley",
+   "heard": "Valley.",
+   "match": true,
+   "confidence": -0.396
+  },
+  {
+   "id": "story:next1000:w:interested",
+   "word": "interested",
+   "heard": "Interested.",
+   "match": true,
+   "confidence": -0.282
+  },
+  {
+   "id": "story:next1000:w:laid",
+   "word": "laid",
+   "heard": "delayed.",
+   "match": false,
+   "confidence": -0.814
+  },
+  {
+   "id": "story:next1000:w:blanket",
+   "word": "blanket",
+   "heard": "A blanket.",
+   "match": true,
+   "confidence": -0.362
+  },
+  {
+   "id": "story:next1000:w:fill",
+   "word": "fill",
+   "heard": "Phil.",
+   "match": false,
+   "confidence": -0.335
+  },
+  {
+   "id": "story:next1000:w:grand",
+   "word": "grand",
+   "heard": "A grand.",
+   "match": true,
+   "confidence": -0.438
+  },
+  {
+   "id": "story:next1000:w:saving",
+   "word": "saving",
+   "heard": "Saving.",
+   "match": true,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:next1000:w:counted",
+   "word": "counted",
+   "heard": "counted",
+   "match": true,
+   "confidence": -0.876
+  },
+  {
+   "id": "story:next1000:w:missed",
+   "word": "missed",
+   "heard": "Missed.",
+   "match": true,
+   "confidence": -0.326
+  },
+  {
+   "id": "story:next1000:w:differently",
+   "word": "differently",
+   "heard": "Differently.",
+   "match": true,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:continued",
+   "word": "continued",
+   "heard": "Continued.",
+   "match": true,
+   "confidence": -0.83
+  },
+  {
+   "id": "story:next1000:w:exercise",
+   "word": "exercise",
+   "heard": "Exercise.",
+   "match": true,
+   "confidence": -0.265
+  },
+  {
+   "id": "story:next1000:w:spent",
+   "word": "spent",
+   "heard": "It's bent.",
+   "match": false,
+   "confidence": -0.562
+  },
+  {
+   "id": "story:next1000:w:happily",
+   "word": "happily",
+   "heard": "Happily.",
+   "match": true,
+   "confidence": -0.426
+  },
+  {
+   "id": "story:next1000:w:louder",
+   "word": "louder",
+   "heard": "Louder.",
+   "match": true,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:promise",
+   "word": "promise",
+   "heard": "Promise.",
+   "match": true,
+   "confidence": -0.586
+  },
+  {
+   "id": "story:next1000:w:boring",
+   "word": "boring",
+   "heard": "Boring.",
+   "match": true,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:happiness",
+   "word": "happiness",
+   "heard": "Happiness.",
+   "match": true,
+   "confidence": -0.84
+  },
+  {
+   "id": "story:next1000:w:raised",
+   "word": "raised",
+   "heard": "Raised.",
+   "match": true,
+   "confidence": -0.276
+  },
+  {
+   "id": "story:next1000:w:decided",
+   "word": "decided",
+   "heard": "Decided.",
+   "match": true,
+   "confidence": -0.215
+  },
+  {
+   "id": "story:next1000:w:unkind",
+   "word": "unkind",
+   "heard": "Unkind.",
+   "match": true,
+   "confidence": -0.403
+  },
+  {
+   "id": "story:next1000:w:suit",
+   "word": "suit",
+   "heard": "Is it?",
+   "match": false,
+   "confidence": -0.81
+  },
+  {
+   "id": "story:next1000:w:added",
+   "word": "added",
+   "heard": "Added.",
+   "match": true,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:next1000:w:dried",
+   "word": "dried",
+   "heard": "Dried.",
+   "match": true,
+   "confidence": -0.381
+  },
+  {
+   "id": "story:next1000:w:protect",
+   "word": "protect",
+   "heard": "Protect.",
+   "match": true,
+   "confidence": -0.487
+  },
+  {
+   "id": "story:next1000:w:clearly",
+   "word": "clearly",
+   "heard": "Clearly.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:next1000:w:breath",
+   "word": "breath",
+   "heard": "Breath.",
+   "match": true,
+   "confidence": -0.718
+  },
+  {
+   "id": "story:next1000:w:id",
+   "word": "I'd",
+   "heard": "I'd.",
+   "match": true,
+   "confidence": -0.471
+  },
+  {
+   "id": "story:next1000:w:copy",
+   "word": "copy",
+   "heard": "Copy.",
+   "match": true,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:next1000:w:younger",
+   "word": "younger",
+   "heard": "Younger.",
+   "match": true,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:next1000:w:married",
+   "word": "married",
+   "heard": "Married.",
+   "match": true,
+   "confidence": -0.805
+  },
+  {
+   "id": "story:next1000:w:trained",
+   "word": "trained",
+   "heard": "Trained.",
+   "match": true,
+   "confidence": -0.408
+  },
+  {
+   "id": "story:next1000:w:pizza",
+   "word": "pizza",
+   "heard": "Pizza.",
+   "match": true,
+   "confidence": -0.764
+  },
+  {
+   "id": "story:next1000:w:measure",
+   "word": "measure",
+   "heard": "Measure.",
+   "match": true,
+   "confidence": -0.578
+  },
+  {
+   "id": "story:next1000:w:lighting",
+   "word": "lighting",
+   "heard": "Lighting.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:next1000:w:dangerous",
+   "word": "dangerous",
+   "heard": "Dangerous.",
+   "match": true,
+   "confidence": -0.612
+  },
+  {
+   "id": "story:next1000:w:planned",
+   "word": "planned",
+   "heard": "planned.",
+   "match": true,
+   "confidence": -0.648
+  },
+  {
+   "id": "story:next1000:w:track",
+   "word": "track",
+   "heard": "Track.",
+   "match": true,
+   "confidence": -0.916
+  },
+  {
+   "id": "story:next1000:w:favourite",
+   "word": "favourite",
+   "heard": "favorite",
+   "match": false,
+   "confidence": -0.467
+  },
+  {
+   "id": "story:next1000:w:repeated",
+   "word": "repeated",
+   "heard": "repeated.",
+   "match": true,
+   "confidence": -0.857
+  },
+  {
+   "id": "story:next1000:w:snowing",
+   "word": "snowing",
+   "heard": "Snowing.",
+   "match": true,
+   "confidence": -0.633
+  },
+  {
+   "id": "story:next1000:w:wondered",
+   "word": "wondered",
+   "heard": "wondered.",
+   "match": true,
+   "confidence": -0.677
+  },
+  {
+   "id": "story:next1000:w:interest",
+   "word": "interest",
+   "heard": "interest.",
+   "match": true,
+   "confidence": -0.458
+  },
+  {
+   "id": "story:next1000:w:heading",
+   "word": "heading",
+   "heard": "Heading.",
+   "match": true,
+   "confidence": -0.327
+  },
+  {
+   "id": "story:next1000:w:breathe",
+   "word": "breathe",
+   "heard": "Breathe.",
+   "match": true,
+   "confidence": -0.57
+  },
+  {
+   "id": "story:next1000:w:sorry",
+   "word": "sorry",
+   "heard": "Sorry.",
+   "match": true,
+   "confidence": -0.295
+  },
+  {
+   "id": "story:next1000:w:expect",
+   "word": "expect",
+   "heard": "Expect.",
+   "match": true,
+   "confidence": -0.684
+  },
+  {
+   "id": "story:next1000:w:camping",
+   "word": "camping",
+   "heard": "Camping.",
+   "match": true,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:next1000:w:wouldnt",
+   "word": "wouldn't",
+   "heard": "Wouldn't.",
+   "match": true,
+   "confidence": -0.45
+  },
+  {
+   "id": "story:next1000:w:anger",
+   "word": "anger",
+   "heard": "Anger.",
+   "match": true,
+   "confidence": -0.411
+  },
+  {
+   "id": "story:next1000:w:tallest",
+   "word": "tallest",
+   "heard": "Tallest.",
+   "match": true,
+   "confidence": -0.871
+  },
+  {
+   "id": "story:next1000:w:shine",
+   "word": "shine",
+   "heard": "Shine.",
+   "match": true,
+   "confidence": -0.427
+  },
+  {
+   "id": "story:next1000:w:insect",
+   "word": "insect",
+   "heard": "Insect.",
+   "match": true,
+   "confidence": -0.886
+  },
+  {
+   "id": "story:next1000:w:jungle",
+   "word": "jungle",
+   "heard": "jungle",
+   "match": true,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:next1000:w:darkest",
+   "word": "darkest",
+   "heard": "Darkest",
+   "match": true,
+   "confidence": -0.398
+  },
+  {
+   "id": "story:next1000:w:sticking",
+   "word": "sticking",
+   "heard": "Sticking.",
+   "match": true,
+   "confidence": -0.527
+  },
+  {
+   "id": "story:next1000:w:describe",
+   "word": "describe",
+   "heard": "Describe",
+   "match": true,
+   "confidence": -0.691
+  },
+  {
+   "id": "story:next1000:w:finishing",
+   "word": "finishing",
+   "heard": "Finishing.",
+   "match": true,
+   "confidence": -0.36
+  },
+  {
+   "id": "story:next1000:w:rang",
+   "word": "rang",
+   "heard": "Rang.",
+   "match": true,
+   "confidence": -0.872
+  },
+  {
+   "id": "story:next1000:w:completely",
+   "word": "completely",
+   "heard": "Completely.",
+   "match": true,
+   "confidence": -0.23
+  },
+  {
+   "id": "story:next1000:w:natural",
+   "word": "natural",
+   "heard": "Natural.",
+   "match": true,
+   "confidence": -0.534
+  },
+  {
+   "id": "story:next1000:w:return",
+   "word": "return",
+   "heard": "Return.",
+   "match": true,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:next1000:w:scored",
+   "word": "scored",
+   "heard": "is scored.",
+   "match": true,
+   "confidence": -0.956
+  },
+  {
+   "id": "story:next1000:w:touched",
+   "word": "touched",
+   "heard": "Touched.",
+   "match": true,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:wondering",
+   "word": "wondering",
+   "heard": "Wondering.",
+   "match": true,
+   "confidence": -0.453
+  },
+  {
+   "id": "story:next1000:w:cage",
+   "word": "cage",
+   "heard": "Okay.",
+   "match": false,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:happier",
+   "word": "happier",
+   "heard": "Happier.",
+   "match": true,
+   "confidence": -0.64
+  },
+  {
+   "id": "story:next1000:w:calendar",
+   "word": "calendar",
+   "heard": "calendar",
+   "match": true,
+   "confidence": -0.388
+  },
+  {
+   "id": "story:next1000:w:thrown",
+   "word": "thrown",
+   "heard": "It's thrown.",
+   "match": true,
+   "confidence": -0.309
+  },
+  {
+   "id": "story:next1000:w:probably",
+   "word": "probably",
+   "heard": "Probably.",
+   "match": true,
+   "confidence": -0.369
+  },
+  {
+   "id": "story:next1000:w:club",
+   "word": "club",
+   "heard": "A club.",
+   "match": true,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:next1000:w:closing",
+   "word": "closing",
+   "heard": "Closing.",
+   "match": true,
+   "confidence": -0.544
+  },
+  {
+   "id": "story:next1000:w:hunt",
+   "word": "hunt",
+   "heard": "Hunt.",
+   "match": true,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:next1000:w:visiting",
+   "word": "visiting",
+   "heard": "Visiting.",
+   "match": true,
+   "confidence": -0.358
+  },
+  {
+   "id": "story:next1000:w:player",
+   "word": "player",
+   "heard": "Player.",
+   "match": true,
+   "confidence": -0.694
+  },
+  {
+   "id": "story:next1000:w:passing",
+   "word": "passing",
+   "heard": "Passing.",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:next1000:w:century",
+   "word": "century",
+   "heard": "a century.",
+   "match": true,
+   "confidence": -1.086
+  },
+  {
+   "id": "story:next1000:w:prize",
+   "word": "prize",
+   "heard": "Prize.",
+   "match": true,
+   "confidence": -0.886
+  },
+  {
+   "id": "story:next1000:w:worn",
+   "word": "worn",
+   "heard": "Warren.",
+   "match": false,
+   "confidence": -0.951
+  },
+  {
+   "id": "story:next1000:w:meal",
+   "word": "meal",
+   "heard": "Meal.",
+   "match": true,
+   "confidence": -0.962
+  },
+  {
+   "id": "story:next1000:w:wearing",
+   "word": "wearing",
+   "heard": "Wearing",
+   "match": true,
+   "confidence": -0.677
+  },
+  {
+   "id": "story:next1000:w:temperature",
+   "word": "temperature",
+   "heard": "temperature",
+   "match": true,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:next1000:w:filled",
+   "word": "filled",
+   "heard": "Filled",
+   "match": true,
+   "confidence": -0.678
+  },
+  {
+   "id": "story:next1000:w:kicking",
+   "word": "kicking",
+   "heard": "Kicking.",
+   "match": true,
+   "confidence": -0.589
+  },
+  {
+   "id": "story:next1000:w:husband",
+   "word": "husband",
+   "heard": "A husband.",
+   "match": true,
+   "confidence": -0.67
+  },
+  {
+   "id": "story:next1000:w:speech",
+   "word": "speech",
+   "heard": "as Beech.",
+   "match": false,
+   "confidence": -0.85
+  },
+  {
+   "id": "story:next1000:w:wore",
+   "word": "wore",
+   "heard": "War.",
+   "match": false,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:next1000:w:visited",
+   "word": "visited",
+   "heard": "Visited.",
+   "match": true,
+   "confidence": -0.449
+  },
+  {
+   "id": "story:next1000:w:horrible",
+   "word": "horrible",
+   "heard": "Horrible.",
+   "match": true,
+   "confidence": -0.326
+  },
+  {
+   "id": "story:next1000:w:daddy",
+   "word": "daddy",
+   "heard": "Daddy.",
+   "match": true,
+   "confidence": -0.594
+  },
+  {
+   "id": "story:next1000:w:date",
+   "word": "date",
+   "heard": "Day it.",
+   "match": false,
+   "confidence": -0.584
+  },
+  {
+   "id": "story:next1000:w:easier",
+   "word": "easier",
+   "heard": "Easier.",
+   "match": true,
+   "confidence": -0.296
+  },
+  {
+   "id": "story:next1000:w:snowed",
+   "word": "snowed",
+   "heard": "Snowed.",
+   "match": true,
+   "confidence": -0.624
+  },
+  {
+   "id": "story:next1000:w:agreed",
+   "word": "agreed",
+   "heard": "Agreed.",
+   "match": true,
+   "confidence": -0.281
+  },
+  {
+   "id": "story:next1000:w:correct",
+   "word": "correct",
+   "heard": "Correct.",
+   "match": true,
+   "confidence": -0.614
+  },
+  {
+   "id": "story:next1000:w:winner",
+   "word": "winner",
+   "heard": "Winner.",
+   "match": true,
+   "confidence": -0.678
+  },
+  {
+   "id": "story:next1000:w:truly",
+   "word": "truly",
+   "heard": "Truly.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:next1000:w:length",
+   "word": "length",
+   "heard": "The length.",
+   "match": true,
+   "confidence": -0.556
+  },
+  {
+   "id": "story:next1000:w:dinosaur",
+   "word": "dinosaur",
+   "heard": "Dinosaur.",
+   "match": true,
+   "confidence": -0.628
+  },
+  {
+   "id": "story:next1000:w:final",
+   "word": "final",
+   "heard": "Final.",
+   "match": true,
+   "confidence": -0.815
+  },
+  {
+   "id": "story:next1000:w:circled",
+   "word": "circled",
+   "heard": "circled",
+   "match": true,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:next1000:w:experience",
+   "word": "experience",
+   "heard": "experience",
+   "match": true,
+   "confidence": -0.506
+  },
+  {
+   "id": "story:next1000:w:forgotten",
+   "word": "forgotten",
+   "heard": "forgotten",
+   "match": true,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:next1000:w:toe",
+   "word": "toe",
+   "heard": "So...",
+   "match": false,
+   "confidence": -0.753
+  },
+  {
+   "id": "story:next1000:w:landing",
+   "word": "landing",
+   "heard": "a landing",
+   "match": true,
+   "confidence": -0.799
+  },
+  {
+   "id": "story:next1000:w:painting",
+   "word": "painting",
+   "heard": "painting.",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:next1000:w:cared",
+   "word": "cared",
+   "heard": "Cared.",
+   "match": true,
+   "confidence": -0.308
+  },
+  {
+   "id": "story:next1000:w:shadow",
+   "word": "shadow",
+   "heard": "Shadow.",
+   "match": true,
+   "confidence": -0.866
+  },
+  {
+   "id": "story:next1000:w:flag",
+   "word": "flag",
+   "heard": "Flag.",
+   "match": true,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:next1000:w:painted",
+   "word": "painted",
+   "heard": "Painted.",
+   "match": true,
+   "confidence": -0.35
+  },
+  {
+   "id": "story:next1000:w:design",
+   "word": "design",
+   "heard": "Design.",
+   "match": true,
+   "confidence": -0.398
+  },
+  {
+   "id": "story:next1000:w:fought",
+   "word": "fought",
+   "heard": "But...",
+   "match": false,
+   "confidence": -0.791
+  },
+  {
+   "id": "story:next1000:w:skipped",
+   "word": "skipped",
+   "heard": "is kept.",
+   "match": false,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:next1000:w:ringing",
+   "word": "ringing",
+   "heard": "Ringing.",
+   "match": true,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:next1000:w:fed",
+   "word": "fed",
+   "heard": "Fed.",
+   "match": true,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:next1000:w:circus",
+   "word": "circus",
+   "heard": "Is her guess?",
+   "match": false,
+   "confidence": -0.949
+  },
+  {
+   "id": "story:next1000:w:unfair",
+   "word": "unfair",
+   "heard": "Unfair.",
+   "match": true,
+   "confidence": -0.344
+  },
+  {
+   "id": "story:next1000:w:gather",
+   "word": "gather",
+   "heard": "Gather.",
+   "match": true,
+   "confidence": -0.33
+  },
+  {
+   "id": "story:next1000:w:shaped",
+   "word": "shaped",
+   "heard": "It's shaped.",
+   "match": true,
+   "confidence": -0.47
+  },
+  {
+   "id": "story:next1000:w:blowing",
+   "word": "blowing",
+   "heard": "Blowing.",
+   "match": true,
+   "confidence": -0.409
+  },
+  {
+   "id": "story:next1000:w:disappeared",
+   "word": "disappeared",
+   "heard": "Disappeared.",
+   "match": true,
+   "confidence": -0.258
+  },
+  {
+   "id": "story:next1000:w:clown",
+   "word": "clown",
+   "heard": "A clown.",
+   "match": true,
+   "confidence": -0.728
+  },
+  {
+   "id": "story:next1000:w:shorter",
+   "word": "shorter",
+   "heard": "is shorter.",
+   "match": true,
+   "confidence": -0.493
+  },
+  {
+   "id": "story:next1000:w:chest",
+   "word": "chest",
+   "heard": "Chest.",
+   "match": true,
+   "confidence": -0.828
+  },
+  {
+   "id": "story:next1000:w:offer",
+   "word": "offer",
+   "heard": "Offer.",
+   "match": true,
+   "confidence": -0.537
+  },
+  {
+   "id": "story:next1000:w:pumpkin",
+   "word": "pumpkin",
+   "heard": "Pumpkin",
+   "match": true,
+   "confidence": -0.444
+  },
+  {
+   "id": "story:next1000:w:downstairs",
+   "word": "downstairs",
+   "heard": "Downstairs.",
+   "match": true,
+   "confidence": -0.275
+  },
+  {
+   "id": "story:next1000:w:happening",
+   "word": "happening",
+   "heard": "Happening.",
+   "match": true,
+   "confidence": -0.522
+  },
+  {
+   "id": "story:next1000:w:model",
+   "word": "model",
+   "heard": "model.",
+   "match": true,
+   "confidence": -0.459
+  },
+  {
+   "id": "story:next1000:w:salad",
+   "word": "salad",
+   "heard": "Salad.",
+   "match": true,
+   "confidence": -0.959
+  },
+  {
+   "id": "story:next1000:w:raise",
+   "word": "raise",
+   "heard": "Raise.",
+   "match": true,
+   "confidence": -0.658
+  },
+  {
+   "id": "story:next1000:w:losing",
+   "word": "losing",
+   "heard": "Losing.",
+   "match": true,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:next1000:w:stretch",
+   "word": "stretch",
+   "heard": "is dredge.",
+   "match": false,
+   "confidence": -0.666
+  },
+  {
+   "id": "story:next1000:w:opposite",
+   "word": "opposite",
+   "heard": "opposite",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:next1000:w:travelled",
+   "word": "travelled",
+   "heard": "Traveled.",
+   "match": false,
+   "confidence": -0.247
+  },
+  {
+   "id": "story:next1000:w:perfect",
+   "word": "perfect",
+   "heard": "Perfect.",
+   "match": true,
+   "confidence": -0.346
+  },
+  {
+   "id": "story:next1000:w:upstairs",
+   "word": "upstairs",
+   "heard": "Upstairs.",
+   "match": true,
+   "confidence": -0.235
+  },
+  {
+   "id": "story:next1000:w:glue",
+   "word": "glue",
+   "heard": "A glue.",
+   "match": true,
+   "confidence": -0.692
+  },
+  {
+   "id": "story:next1000:w:planning",
+   "word": "planning",
+   "heard": "Planning.",
+   "match": true,
+   "confidence": -0.601
+  },
+  {
+   "id": "story:next1000:w:training",
+   "word": "training",
+   "heard": "Training.",
+   "match": true,
+   "confidence": -0.551
+  },
+  {
+   "id": "story:next1000:w:desert",
+   "word": "desert",
+   "heard": "Desert.",
+   "match": true,
+   "confidence": -0.616
+  },
+  {
+   "id": "story:next1000:w:checked",
+   "word": "checked",
+   "heard": "Inject.",
+   "match": false,
+   "confidence": -0.703
+  },
+  {
+   "id": "story:next1000:w:spotted",
+   "word": "spotted",
+   "heard": "Spotted.",
+   "match": true,
+   "confidence": -0.497
+  },
+  {
+   "id": "story:next1000:w:raced",
+   "word": "raced",
+   "heard": "Raced.",
+   "match": true,
+   "confidence": -0.751
+  },
+  {
+   "id": "story:next1000:w:wanting",
+   "word": "wanting",
+   "heard": "Wanting.",
+   "match": true,
+   "confidence": -0.959
+  },
+  {
+   "id": "story:next1000:w:rocket",
+   "word": "rocket",
+   "heard": "Rocket.",
+   "match": true,
+   "confidence": -0.552
+  },
+  {
+   "id": "story:next1000:w:sudden",
+   "word": "sudden",
+   "heard": "Sudden.",
+   "match": true,
+   "confidence": -0.688
+  },
+  {
+   "id": "story:next1000:w:melody",
+   "word": "melody",
+   "heard": "Melody.",
+   "match": true,
+   "confidence": -0.577
+  },
+  {
+   "id": "story:next1000:w:flow",
+   "word": "flow",
+   "heard": "Flow.",
+   "match": true,
+   "confidence": -0.339
+  },
+  {
+   "id": "story:next1000:w:brushed",
+   "word": "brushed",
+   "heard": "Brushed",
+   "match": true,
+   "confidence": -0.685
+  },
+  {
+   "id": "story:next1000:w:kid",
+   "word": "kid",
+   "heard": "Kid.",
+   "match": true,
+   "confidence": -0.403
+  },
+  {
+   "id": "story:next1000:w:stomach",
+   "word": "stomach",
+   "heard": "is stomach.",
+   "match": true,
+   "confidence": -0.734
+  },
+  {
+   "id": "story:next1000:w:travelling",
+   "word": "travelling",
+   "heard": "Traveling.",
+   "match": false,
+   "confidence": -0.396
+  },
+  {
+   "id": "story:next1000:w:sailing",
+   "word": "sailing",
+   "heard": "Sailing.",
+   "match": true,
+   "confidence": -0.414
+  },
+  {
+   "id": "story:next1000:w:drum",
+   "word": "drum",
+   "heard": "drum",
+   "match": true,
+   "confidence": -0.404
+  },
+  {
+   "id": "story:next1000:w:master",
+   "word": "master",
+   "heard": "Master",
+   "match": true,
+   "confidence": -0.353
+  },
+  {
+   "id": "story:next1000:w:explained",
+   "word": "explained",
+   "heard": "Explained.",
+   "match": true,
+   "confidence": -0.321
+  },
+  {
+   "id": "story:next1000:w:frightened",
+   "word": "frightened",
+   "heard": "Frightened.",
+   "match": true,
+   "confidence": -0.224
+  },
+  {
+   "id": "story:next1000:w:caring",
+   "word": "caring",
+   "heard": "Caring.",
+   "match": true,
+   "confidence": -0.399
+  },
+  {
+   "id": "story:next1000:w:resting",
+   "word": "resting",
+   "heard": "Resting.",
+   "match": true,
+   "confidence": -0.485
+  },
+  {
+   "id": "story:next1000:w:film",
+   "word": "film",
+   "heard": "Film.",
+   "match": true,
+   "confidence": -0.658
+  },
+  {
+   "id": "story:next1000:w:bone",
+   "word": "bone",
+   "heard": "Bone.",
+   "match": true,
+   "confidence": -0.815
+  },
+  {
+   "id": "story:next1000:w:happiest",
+   "word": "happiest",
+   "heard": "happiest",
+   "match": true,
+   "confidence": -0.955
+  },
+  {
+   "id": "story:next1000:w:strength",
+   "word": "strength",
+   "heard": "is strength.",
+   "match": true,
+   "confidence": -0.727
+  },
+  {
+   "id": "story:next1000:w:dressing",
+   "word": "dressing",
+   "heard": "Addressing.",
+   "match": false,
+   "confidence": -0.497
+  },
+  {
+   "id": "story:next1000:w:powerful",
+   "word": "powerful",
+   "heard": "Powerful.",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:next1000:w:sheet",
+   "word": "sheet",
+   "heard": "A sheet.",
+   "match": true,
+   "confidence": -0.357
+  },
+  {
+   "id": "story:next1000:w:bow",
+   "word": "bow",
+   "heard": "Bell",
+   "match": false,
+   "confidence": -0.411
+  },
+  {
+   "id": "story:next1000:w:crossed",
+   "word": "crossed",
+   "heard": "across.",
+   "match": false,
+   "confidence": -1.547
+  },
+  {
+   "id": "story:next1000:w:burned",
+   "word": "burned",
+   "heard": "Burned.",
+   "match": true,
+   "confidence": -0.589
+  },
+  {
+   "id": "story:next1000:w:improve",
+   "word": "improve",
+   "heard": "improves.",
+   "match": false,
+   "confidence": -0.816
+  },
+  {
+   "id": "story:next1000:w:penguin",
+   "word": "penguin",
+   "heard": "Penguin",
+   "match": true,
+   "confidence": -0.277
+  },
+  {
+   "id": "story:next1000:w:feeding",
+   "word": "feeding",
+   "heard": "Feeding.",
+   "match": true,
+   "confidence": -0.302
+  },
+  {
+   "id": "story:next1000:w:hopping",
+   "word": "hopping",
+   "heard": "Hopping.",
+   "match": true,
+   "confidence": -0.304
+  },
+  {
+   "id": "story:next1000:w:smelled",
+   "word": "smelled",
+   "heard": "Smelled.",
+   "match": true,
+   "confidence": -0.302
+  },
+  {
+   "id": "story:next1000:w:hotel",
+   "word": "hotel",
+   "heard": "a hotel",
+   "match": true,
+   "confidence": -0.579
+  },
+  {
+   "id": "story:next1000:w:future",
+   "word": "future",
+   "heard": "future",
+   "match": true,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:knee",
+   "word": "knee",
+   "heard": "And they...",
+   "match": false,
+   "confidence": -0.68
+  },
+  {
+   "id": "story:next1000:w:slip",
+   "word": "slip",
+   "heard": "is lip.",
+   "match": false,
+   "confidence": -0.781
+  },
+  {
+   "id": "story:next1000:w:sauce",
+   "word": "sauce",
+   "heard": "It's us.",
+   "match": false,
+   "confidence": -0.581
+  },
+  {
+   "id": "story:next1000:w:excellent",
+   "word": "excellent",
+   "heard": "Excellent.",
+   "match": true,
+   "confidence": -0.143
+  },
+  {
+   "id": "story:next1000:w:hunting",
+   "word": "hunting",
+   "heard": "Hunting.",
+   "match": true,
+   "confidence": -0.605
+  },
+  {
+   "id": "story:next1000:w:neighbour",
+   "word": "neighbour",
+   "heard": "Neighbor.",
+   "match": false,
+   "confidence": -0.667
+  },
+  {
+   "id": "story:next1000:w:youngest",
+   "word": "youngest",
+   "heard": "Youngest.",
+   "match": true,
+   "confidence": -0.752
+  },
+  {
+   "id": "story:next1000:w:bored",
+   "word": "bored",
+   "heard": "Board.",
+   "match": false,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:waking",
+   "word": "waking",
+   "heard": "Waking.",
+   "match": true,
+   "confidence": -0.487
+  },
+  {
+   "id": "story:next1000:w:snowman",
+   "word": "snowman",
+   "heard": "Snowman",
+   "match": true,
+   "confidence": -0.299
+  },
+  {
+   "id": "story:next1000:w:accident",
+   "word": "accident",
+   "heard": "Accident.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:next1000:w:searched",
+   "word": "searched",
+   "heard": "Disurged.",
+   "match": false,
+   "confidence": -0.946
+  },
+  {
+   "id": "story:next1000:w:twice",
+   "word": "twice",
+   "heard": "Twice.",
+   "match": true,
+   "confidence": -0.488
+  },
+  {
+   "id": "story:next1000:w:instrument",
+   "word": "instrument",
+   "heard": "instrument",
+   "match": true,
+   "confidence": -0.55
+  },
+  {
+   "id": "story:next1000:w:lively",
+   "word": "lively",
+   "heard": "Alively.",
+   "match": false,
+   "confidence": -1.079
+  },
+  {
+   "id": "story:next1000:w:clearing",
+   "word": "clearing",
+   "heard": "Clearing.",
+   "match": true,
+   "confidence": -0.294
+  },
+  {
+   "id": "story:next1000:w:enjoyed",
+   "word": "enjoyed",
+   "heard": "Enjoyed.",
+   "match": true,
+   "confidence": -0.216
+  },
+  {
+   "id": "story:next1000:w:log",
+   "word": "log",
+   "heard": "Vlog.",
+   "match": false,
+   "confidence": -0.652
+  },
+  {
+   "id": "story:next1000:w:pointing",
+   "word": "pointing",
+   "heard": "Pointing.",
+   "match": true,
+   "confidence": -0.665
+  },
+  {
+   "id": "story:next1000:w:stage",
+   "word": "stage",
+   "heard": "Stay here.",
+   "match": false,
+   "confidence": -0.655
+  },
+  {
+   "id": "story:next1000:w:sailed",
+   "word": "sailed",
+   "heard": "Sailed.",
+   "match": true,
+   "confidence": -0.37
+  },
+  {
+   "id": "story:next1000:w:forgetting",
+   "word": "forgetting",
+   "heard": "Forgetting.",
+   "match": true,
+   "confidence": -0.425
+  },
+  {
+   "id": "story:next1000:w:pointed",
+   "word": "pointed",
+   "heard": "pointed.",
+   "match": true,
+   "confidence": -0.817
+  },
+  {
+   "id": "story:next1000:w:costume",
+   "word": "costume",
+   "heard": "costume",
+   "match": true,
+   "confidence": -0.464
+  },
+  {
+   "id": "story:next1000:w:vegetable",
+   "word": "vegetable",
+   "heard": "vegetable",
+   "match": true,
+   "confidence": -0.499
+  },
+  {
+   "id": "story:next1000:w:belt",
+   "word": "belt",
+   "heard": "Belt.",
+   "match": true,
+   "confidence": -0.675
+  },
+  {
+   "id": "story:next1000:w:landed",
+   "word": "landed",
+   "heard": "Alanded.",
+   "match": false,
+   "confidence": -0.721
+  },
+  {
+   "id": "story:next1000:w:strawberry",
+   "word": "strawberry",
+   "heard": "Strawberry",
+   "match": true,
+   "confidence": -0.444
+  },
+  {
+   "id": "story:next1000:w:sweater",
+   "word": "sweater",
+   "heard": "Sweater.",
+   "match": true,
+   "confidence": -0.781
+  },
+  {
+   "id": "story:next1000:w:delicious",
+   "word": "delicious",
+   "heard": "Delicious.",
+   "match": true,
+   "confidence": -0.429
+  },
+  {
+   "id": "story:next1000:w:beard",
+   "word": "beard",
+   "heard": "Beard.",
+   "match": true,
+   "confidence": -0.617
+  },
+  {
+   "id": "story:next1000:w:cost",
+   "word": "cost",
+   "heard": "Cost.",
+   "match": true,
+   "confidence": -0.789
+  },
+  {
+   "id": "story:next1000:w:solve",
+   "word": "solve",
+   "heard": "to solve.",
+   "match": true,
+   "confidence": -0.854
+  },
+  {
+   "id": "story:next1000:w:turkey",
+   "word": "turkey",
+   "heard": "Turkey.",
+   "match": true,
+   "confidence": -0.584
+  },
+  {
+   "id": "story:next1000:w:mixed",
+   "word": "mixed",
+   "heard": "Next.",
+   "match": false,
+   "confidence": -0.685
+  },
+  {
+   "id": "story:next1000:w:kiss",
+   "word": "kiss",
+   "heard": "Kiss.",
+   "match": true,
+   "confidence": -0.352
+  },
+  {
+   "id": "story:next1000:w:prepared",
+   "word": "prepared",
+   "heard": "Prepared.",
+   "match": true,
+   "confidence": -0.259
+  },
+  {
+   "id": "story:next1000:w:handful",
+   "word": "handful",
+   "heard": "Handful.",
+   "match": true,
+   "confidence": -0.32
+  },
+  {
+   "id": "story:next1000:w:mad",
+   "word": "mad",
+   "heard": "Mad.",
+   "match": true,
+   "confidence": -0.432
+  },
+  {
+   "id": "story:next1000:w:hopped",
+   "word": "hopped",
+   "heard": "It hopped.",
+   "match": true,
+   "confidence": -0.822
+  },
+  {
+   "id": "story:next1000:w:dreamt",
+   "word": "dreamt",
+   "heard": "It rammed.",
+   "match": false,
+   "confidence": -0.654
+  },
+  {
+   "id": "story:next1000:w:teaching",
+   "word": "teaching",
+   "heard": "Seaching.",
+   "match": false,
+   "confidence": -0.916
+  },
+  {
+   "id": "story:next1000:w:easter",
+   "word": "Easter",
+   "heard": "Easter.",
+   "match": true,
+   "confidence": -0.315
+  },
+  {
+   "id": "story:next1000:w:ordered",
+   "word": "ordered",
+   "heard": "Awarded.",
+   "match": false,
+   "confidence": -0.759
+  },
+  {
+   "id": "story:next1000:w:spending",
+   "word": "spending",
+   "heard": "Spending",
+   "match": true,
+   "confidence": -0.631
+  },
+  {
+   "id": "story:next1000:w:burning",
+   "word": "burning",
+   "heard": "burning",
+   "match": true,
+   "confidence": -0.253
+  },
+  {
+   "id": "story:next1000:w:traffic",
+   "word": "traffic",
+   "heard": "Traffic.",
+   "match": true,
+   "confidence": -0.672
+  },
+  {
+   "id": "story:next1000:w:newspaper",
+   "word": "newspaper",
+   "heard": "News paper.",
+   "match": true,
+   "confidence": -0.963
+  },
+  {
+   "id": "story:next1000:w:sweetest",
+   "word": "sweetest",
+   "heard": "sweetest.",
+   "match": true,
+   "confidence": -1.012
+  },
+  {
+   "id": "story:next1000:w:clever",
+   "word": "clever",
+   "heard": "A clever.",
+   "match": true,
+   "confidence": -0.698
+  },
+  {
+   "id": "story:next1000:w:noon",
+   "word": "noon",
+   "heard": "New one.",
+   "match": false,
+   "confidence": -0.855
+  },
+  {
+   "id": "story:next1000:w:action",
+   "word": "action",
+   "heard": "Action.",
+   "match": true,
+   "confidence": -0.933
+  },
+  {
+   "id": "story:next1000:w:caused",
+   "word": "caused",
+   "heard": "Caused.",
+   "match": true,
+   "confidence": -0.3
+  },
+  {
+   "id": "story:next1000:w:dentist",
+   "word": "dentist",
+   "heard": "Dentist",
+   "match": true,
+   "confidence": -0.498
+  },
+  {
+   "id": "story:next1000:w:oven",
+   "word": "oven",
+   "heard": "Oven",
+   "match": true,
+   "confidence": -0.906
+  },
+  {
+   "id": "story:next1000:w:cute",
+   "word": "cute",
+   "heard": "Cute.",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:next1000:w:guard",
+   "word": "guard",
+   "heard": "Guard.",
+   "match": true,
+   "confidence": -0.462
+  },
+  {
+   "id": "story:next1000:w:restaurant",
+   "word": "restaurant",
+   "heard": "restaurant",
+   "match": true,
+   "confidence": -0.517
+  },
+  {
+   "id": "story:next1000:w:possibly",
+   "word": "possibly",
+   "heard": "Possibly.",
+   "match": true,
+   "confidence": -0.3
+  },
+  {
+   "id": "story:next1000:w:trail",
+   "word": "trail",
+   "heard": "Trail.",
+   "match": true,
+   "confidence": -0.789
+  },
+  {
+   "id": "story:next1000:w:umbrella",
+   "word": "umbrella",
+   "heard": "Umbrella.",
+   "match": true,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:invite",
+   "word": "invite",
+   "heard": "Invite.",
+   "match": true,
+   "confidence": -0.402
+  },
+  {
+   "id": "story:next1000:w:nowhere",
+   "word": "nowhere",
+   "heard": "Nowhere.",
+   "match": true,
+   "confidence": -0.517
+  },
+  {
+   "id": "story:next1000:w:served",
+   "word": "served",
+   "heard": "Served.",
+   "match": true,
+   "confidence": -0.653
+  },
+  {
+   "id": "story:next1000:w:experiment",
+   "word": "experiment",
+   "heard": "Experiment.",
+   "match": true,
+   "confidence": -0.81
+  },
+  {
+   "id": "story:next1000:w:goal",
+   "word": "goal",
+   "heard": "The goal.",
+   "match": true,
+   "confidence": -0.627
+  },
+  {
+   "id": "story:next1000:w:truth",
+   "word": "truth",
+   "heard": "It's Ruth.",
+   "match": false,
+   "confidence": -0.921
+  },
+  {
+   "id": "story:next1000:w:icing",
+   "word": "icing",
+   "heard": "I sing.",
+   "match": false,
+   "confidence": -0.689
+  },
+  {
+   "id": "story:next1000:w:invent",
+   "word": "invent",
+   "heard": "Invent.",
+   "match": true,
+   "confidence": -0.374
+  },
+  {
+   "id": "story:next1000:w:laying",
+   "word": "laying",
+   "heard": "Glaying.",
+   "match": false,
+   "confidence": -0.439
+  },
+  {
+   "id": "story:next1000:w:forever",
+   "word": "forever",
+   "heard": "Forever.",
+   "match": true,
+   "confidence": -0.481
+  },
+  {
+   "id": "story:next1000:w:crossing",
+   "word": "crossing",
+   "heard": "Crossing.",
+   "match": true,
+   "confidence": -0.698
+  },
+  {
+   "id": "story:next1000:w:cereal",
+   "word": "cereal",
+   "heard": "material.",
+   "match": false,
+   "confidence": -1.091
+  },
+  {
+   "id": "story:next1000:w:simply",
+   "word": "simply",
+   "heard": "Simply...",
+   "match": true,
+   "confidence": -0.822
+  },
+  {
+   "id": "story:next1000:w:oclock",
+   "word": "o'clock",
+   "heard": "It clock.",
+   "match": false,
+   "confidence": -0.932
+  },
+  {
+   "id": "story:next1000:w:bunny",
+   "word": "bunny",
+   "heard": "Bunny.",
+   "match": true,
+   "confidence": -0.577
+  },
+  {
+   "id": "story:next1000:w:swinging",
+   "word": "swinging",
+   "heard": "Swinging.",
+   "match": true,
+   "confidence": -0.525
+  },
+  {
+   "id": "story:next1000:w:checking",
+   "word": "checking",
+   "heard": "the checking.",
+   "match": true,
+   "confidence": -1.001
+  },
+  {
+   "id": "story:next1000:w:drawn",
+   "word": "drawn",
+   "heard": "Dron.",
+   "match": false,
+   "confidence": -0.733
+  },
+  {
+   "id": "story:next1000:w:cleared",
+   "word": "cleared",
+   "heard": "cleared",
+   "match": true,
+   "confidence": -0.532
+  },
+  {
+   "id": "story:next1000:w:mess",
+   "word": "mess",
+   "heard": "Mess.",
+   "match": true,
+   "confidence": -0.547
+  },
+  {
+   "id": "story:next1000:w:gift",
+   "word": "gift",
+   "heard": "Gift.",
+   "match": true,
+   "confidence": -0.663
+  },
+  {
+   "id": "story:next1000:w:helmet",
+   "word": "helmet",
+   "heard": "Helmet.",
+   "match": true,
+   "confidence": -0.557
+  },
+  {
+   "id": "story:next1000:w:hell",
+   "word": "he'll",
+   "heard": "He'll...",
+   "match": true,
+   "confidence": -0.982
+  },
+  {
+   "id": "story:next1000:w:hug",
+   "word": "hug",
+   "heard": "Hug.",
+   "match": true,
+   "confidence": -0.63
+  },
+  {
+   "id": "story:next1000:w:panda",
+   "word": "panda",
+   "heard": "Panda",
+   "match": true,
+   "confidence": -0.327
+  },
+  {
+   "id": "story:next1000:w:forced",
+   "word": "forced",
+   "heard": "...voiced.",
+   "match": false,
+   "confidence": -1.018
+  },
+  {
+   "id": "story:next1000:w:pie",
+   "word": "pie",
+   "heard": "Bye!",
+   "match": false,
+   "confidence": -0.639
+  },
+  {
+   "id": "story:next1000:w:police",
+   "word": "police",
+   "heard": "Police.",
+   "match": true,
+   "confidence": -0.679
+  },
+  {
+   "id": "story:next1000:w:whistle",
+   "word": "whistle",
+   "heard": "Whistle.",
+   "match": true,
+   "confidence": -0.493
+  },
+  {
+   "id": "story:next1000:w:artist",
+   "word": "artist",
+   "heard": "Artist.",
+   "match": true,
+   "confidence": -0.947
+  },
+  {
+   "id": "story:next1000:w:dictionary",
+   "word": "dictionary",
+   "heard": "Dictionary",
+   "match": true,
+   "confidence": -0.966
+  },
+  {
+   "id": "story:next1000:w:horn",
+   "word": "horn",
+   "heard": "Horn.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:next1000:w:promised",
+   "word": "promised",
+   "heard": "I promised.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:next1000:w:secretly",
+   "word": "secretly",
+   "heard": "Secretly.",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:next1000:w:cough",
+   "word": "cough",
+   "heard": "Cough.",
+   "match": true,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:next1000:w:gym",
+   "word": "gym",
+   "heard": "Jim.",
+   "match": false,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:luck",
+   "word": "luck",
+   "heard": "Good luck.",
+   "match": true,
+   "confidence": -0.285
+  },
+  {
+   "id": "story:next1000:w:pepper",
+   "word": "pepper",
+   "heard": "Pepper.",
+   "match": true,
+   "confidence": -0.948
+  },
+  {
+   "id": "story:next1000:w:singer",
+   "word": "singer",
+   "heard": "A singer.",
+   "match": true,
+   "confidence": -0.694
+  },
+  {
+   "id": "story:next1000:w:beating",
+   "word": "beating",
+   "heard": "Beating.",
+   "match": true,
+   "confidence": -0.42
+  },
+  {
+   "id": "story:next1000:w:finest",
+   "word": "finest",
+   "heard": "VINEST",
+   "match": false,
+   "confidence": -0.909
+  },
+  {
+   "id": "story:next1000:w:invited",
+   "word": "invited",
+   "heard": "Invited.",
+   "match": true,
+   "confidence": -0.257
+  },
+  {
+   "id": "story:next1000:w:scissors",
+   "word": "scissors",
+   "heard": "It's scissors.",
+   "match": true,
+   "confidence": -0.615
+  },
+  {
+   "id": "story:next1000:w:breathing",
+   "word": "breathing",
+   "heard": "Breathing.",
+   "match": true,
+   "confidence": -0.27
+  },
+  {
+   "id": "story:next1000:w:height",
+   "word": "height",
+   "heard": "height.",
+   "match": true,
+   "confidence": -0.84
+  },
+  {
+   "id": "story:next1000:w:pirate",
+   "word": "pirate",
+   "heard": "Pirate.",
+   "match": true,
+   "confidence": -0.971
+  },
+  {
+   "id": "story:next1000:w:brushing",
+   "word": "brushing",
+   "heard": "Brushing.",
+   "match": true,
+   "confidence": -0.685
+  },
+  {
+   "id": "story:next1000:w:hurried",
+   "word": "hurried",
+   "heard": "Hurried.",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:next1000:w:crowded",
+   "word": "crowded",
+   "heard": "Crowded.",
+   "match": true,
+   "confidence": -0.286
+  },
+  {
+   "id": "story:next1000:w:plain",
+   "word": "plain",
+   "heard": "A plane.",
+   "match": false,
+   "confidence": -0.385
+  },
+  {
+   "id": "story:next1000:w:setting",
+   "word": "setting",
+   "heard": "is setting.",
+   "match": true,
+   "confidence": -0.869
+  },
+  {
+   "id": "story:next1000:w:centre",
+   "word": "centre",
+   "heard": "Center.",
+   "match": false,
+   "confidence": -0.602
+  },
+  {
+   "id": "story:next1000:w:fixed",
+   "word": "fixed",
+   "heard": "VIXED.",
+   "match": false,
+   "confidence": -0.979
+  },
+  {
+   "id": "story:next1000:w:distance",
+   "word": "distance",
+   "heard": "Distance.",
+   "match": true,
+   "confidence": -0.682
+  },
+  {
+   "id": "story:next1000:w:enormous",
+   "word": "enormous",
+   "heard": "enormous.",
+   "match": true,
+   "confidence": -0.681
+  },
+  {
+   "id": "story:next1000:w:returned",
+   "word": "returned",
+   "heard": "Returned.",
+   "match": true,
+   "confidence": -0.501
+  },
+  {
+   "id": "story:next1000:w:sore",
+   "word": "sore",
+   "heard": "Isor.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:hiding",
+   "word": "hiding",
+   "heard": "Hiding.",
+   "match": true,
+   "confidence": -0.265
+  },
+  {
+   "id": "story:next1000:w:stuff",
+   "word": "stuff",
+   "heard": "is tough.",
+   "match": false,
+   "confidence": -0.737
+  },
+  {
+   "id": "story:next1000:w:brighter",
+   "word": "brighter",
+   "heard": "Brighter.",
+   "match": true,
+   "confidence": -0.357
+  },
+  {
+   "id": "story:next1000:w:thoughtful",
+   "word": "thoughtful",
+   "heard": "Is that full?",
+   "match": false,
+   "confidence": -0.114
+  },
+  {
+   "id": "story:next1000:w:pilot",
+   "word": "pilot",
+   "heard": "Pilot.",
+   "match": true,
+   "confidence": -0.803
+  },
+  {
+   "id": "story:next1000:w:pound",
+   "word": "pound",
+   "heard": "Pound.",
+   "match": true,
+   "confidence": -0.49
+  },
+  {
+   "id": "story:next1000:w:slowed",
+   "word": "slowed",
+   "heard": "Slowed.",
+   "match": true,
+   "confidence": -0.629
+  },
+  {
+   "id": "story:next1000:w:belong",
+   "word": "belong",
+   "heard": "Belong.",
+   "match": true,
+   "confidence": -0.098
+  },
+  {
+   "id": "story:next1000:w:airport",
+   "word": "airport",
+   "heard": "airport",
+   "match": true,
+   "confidence": -0.562
+  },
+  {
+   "id": "story:next1000:w:blocked",
+   "word": "blocked",
+   "heard": "Blocked",
+   "match": true,
+   "confidence": -0.868
+  },
+  {
+   "id": "story:next1000:w:pancake",
+   "word": "pancake",
+   "heard": "Pantake",
+   "match": false,
+   "confidence": -0.634
+  },
+  {
+   "id": "story:next1000:w:awoke",
+   "word": "awoke",
+   "heard": "A Woke.",
+   "match": true,
+   "confidence": -0.669
+  },
+  {
+   "id": "story:next1000:w:smart",
+   "word": "smart",
+   "heard": "Smart.",
+   "match": true,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:lazy",
+   "word": "lazy",
+   "heard": "Lazy.",
+   "match": true,
+   "confidence": -0.656
+  },
+  {
+   "id": "story:next1000:w:explore",
+   "word": "explore",
+   "heard": "Explore.",
+   "match": true,
+   "confidence": -0.289
+  },
+  {
+   "id": "story:next1000:w:noodles",
+   "word": "noodles",
+   "heard": "Noodles.",
+   "match": true,
+   "confidence": -0.24
+  },
+  {
+   "id": "story:next1000:w:swung",
+   "word": "swung",
+   "heard": "Swung.",
+   "match": true,
+   "confidence": -0.663
+  },
+  {
+   "id": "story:next1000:w:scary",
+   "word": "scary",
+   "heard": "Scary.",
+   "match": true,
+   "confidence": -0.695
+  },
+  {
+   "id": "story:next1000:w:jam",
+   "word": "jam",
+   "heard": "Jam.",
+   "match": true,
+   "confidence": -0.42
+  },
+  {
+   "id": "story:next1000:w:theyll",
+   "word": "they'll",
+   "heard": "They'll...",
+   "match": true,
+   "confidence": -0.712
+  },
+  {
+   "id": "story:next1000:w:lined",
+   "word": "lined",
+   "heard": "Aligned.",
+   "match": false,
+   "confidence": -0.259
+  },
+  {
+   "id": "story:next1000:w:tractor",
+   "word": "tractor",
+   "heard": "Tractor",
+   "match": true,
+   "confidence": -0.488
+  },
+  {
+   "id": "story:next1000:w:adding",
+   "word": "adding",
+   "heard": "Adding.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:next1000:w:favour",
+   "word": "favour",
+   "heard": "favor",
+   "match": false,
+   "confidence": -0.901
+  },
+  {
+   "id": "story:next1000:w:enjoying",
+   "word": "enjoying",
+   "heard": "Enjoying.",
+   "match": true,
+   "confidence": -0.253
+  },
+  {
+   "id": "story:next1000:w:angel",
+   "word": "angel",
+   "heard": "Angel.",
+   "match": true,
+   "confidence": -0.459
+  },
+  {
+   "id": "story:next1000:w:tyre",
+   "word": "tyre",
+   "heard": "It's higher.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:next1000:w:tool",
+   "word": "tool",
+   "heard": "to you all.",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:next1000:w:toothpaste",
+   "word": "toothpaste",
+   "heard": "Toothpaste.",
+   "match": true,
+   "confidence": -0.527
+  },
+  {
+   "id": "story:next1000:w:studied",
+   "word": "studied",
+   "heard": "Studied.",
+   "match": true,
+   "confidence": -0.627
+  },
+  {
+   "id": "story:next1000:w:imagined",
+   "word": "imagined",
+   "heard": "imagined.",
+   "match": true,
+   "confidence": -0.718
+  },
+  {
+   "id": "story:next1000:w:toothbrush",
+   "word": "toothbrush",
+   "heard": "Toothbrush.",
+   "match": true,
+   "confidence": -0.496
+  },
+  {
+   "id": "story:next1000:w:marks",
+   "word": "marks",
+   "heard": "Marks.",
+   "match": true,
+   "confidence": -0.676
+  },
+  {
+   "id": "story:next1000:w:gathered",
+   "word": "gathered",
+   "heard": "Gathered",
+   "match": true,
+   "confidence": -0.607
+  },
+  {
+   "id": "story:next1000:w:eagle",
+   "word": "eagle",
+   "heard": "Eagle.",
+   "match": true,
+   "confidence": -0.411
+  },
+  {
+   "id": "story:next1000:w:swallowed",
+   "word": "swallowed",
+   "heard": "Swallowed.",
+   "match": true,
+   "confidence": -0.287
+  },
+  {
+   "id": "story:next1000:w:brain",
+   "word": "brain",
+   "heard": "brain.",
+   "match": true,
+   "confidence": -0.639
+  },
+  {
+   "id": "story:next1000:w:anyway",
+   "word": "anyway",
+   "heard": "Anyway...",
+   "match": true,
+   "confidence": -0.513
+  },
+  {
+   "id": "story:next1000:w:comic",
+   "word": "comic",
+   "heard": "in comic.",
+   "match": true,
+   "confidence": -0.844
+  },
+  {
+   "id": "story:next1000:w:envelope",
+   "word": "envelope",
+   "heard": "envelope",
+   "match": true,
+   "confidence": -0.448
+  },
+  {
+   "id": "story:next1000:w:glove",
+   "word": "glove",
+   "heard": "The gloves.",
+   "match": false,
+   "confidence": -0.435
+  },
+  {
+   "id": "story:next1000:w:whispering",
+   "word": "whispering",
+   "heard": "Whispering.",
+   "match": true,
+   "confidence": -0.421
+  },
+  {
+   "id": "story:next1000:w:cartoon",
+   "word": "cartoon",
+   "heard": "cartoon",
+   "match": true,
+   "confidence": -0.579
+  },
+  {
+   "id": "story:next1000:w:rub",
+   "word": "rub",
+   "heard": "Rub.",
+   "match": true,
+   "confidence": -0.632
+  },
+  {
+   "id": "story:next1000:w:skate",
+   "word": "skate",
+   "heard": "is gate.",
+   "match": false,
+   "confidence": -0.995
+  },
+  {
+   "id": "story:next1000:w:totally",
+   "word": "totally",
+   "heard": "Totally.",
+   "match": true,
+   "confidence": -0.48
+  },
+  {
+   "id": "story:next1000:w:knock",
+   "word": "knock",
+   "heard": "Knock.",
+   "match": true,
+   "confidence": -0.246
+  },
+  {
+   "id": "story:next1000:w:steam",
+   "word": "steam",
+   "heard": "esteem",
+   "match": false,
+   "confidence": -0.917
+  },
+  {
+   "id": "story:next1000:w:grandson",
+   "word": "grandson",
+   "heard": "The grandson.",
+   "match": true,
+   "confidence": -0.628
+  },
+  {
+   "id": "story:next1000:w:bite",
+   "word": "bite",
+   "heard": "Buy it.",
+   "match": false,
+   "confidence": -0.882
+  },
+  {
+   "id": "story:next1000:w:leading",
+   "word": "leading",
+   "heard": "Leading.",
+   "match": true,
+   "confidence": -0.945
+  },
+  {
+   "id": "story:next1000:w:cheap",
+   "word": "cheap",
+   "heard": "and she up.",
+   "match": false,
+   "confidence": -0.954
+  },
+  {
+   "id": "story:next1000:w:causing",
+   "word": "causing",
+   "heard": "Causing.",
+   "match": true,
+   "confidence": -0.444
+  },
+  {
+   "id": "story:next1000:w:cream",
+   "word": "cream",
+   "heard": "Cream.",
+   "match": true,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:next1000:w:pot",
+   "word": "pot",
+   "heard": "But...",
+   "match": false,
+   "confidence": -0.785
+  },
+  {
+   "id": "story:next1000:w:spreading",
+   "word": "spreading",
+   "heard": "Spreading.",
+   "match": true,
+   "confidence": -0.865
+  },
+  {
+   "id": "story:next1000:w:scarf",
+   "word": "scarf",
+   "heard": "Is Garff?",
+   "match": false,
+   "confidence": -0.598
+  },
+  {
+   "id": "story:next1000:w:couple",
+   "word": "couple",
+   "heard": "couple",
+   "match": true,
+   "confidence": -0.331
+  },
+  {
+   "id": "story:next1000:w:suggested",
+   "word": "suggested",
+   "heard": "I suggested.",
+   "match": true,
+   "confidence": -0.47
+  },
+  {
+   "id": "story:next1000:w:worry",
+   "word": "worry",
+   "heard": "Worry.",
+   "match": true,
+   "confidence": -0.336
+  },
+  {
+   "id": "story:next1000:w:entrance",
+   "word": "entrance",
+   "heard": "Entrance.",
+   "match": true,
+   "confidence": -0.643
+  },
+  {
+   "id": "story:next1000:w:themselves",
+   "word": "themselves",
+   "heard": "themselves.",
+   "match": true,
+   "confidence": -0.192
+  },
+  {
+   "id": "story:next1000:w:escaped",
+   "word": "escaped",
+   "heard": "escaped.",
+   "match": true,
+   "confidence": -0.669
+  },
+  {
+   "id": "story:next1000:w:gently",
+   "word": "gently",
+   "heard": "Gently.",
+   "match": true,
+   "confidence": -0.412
+  },
+  {
+   "id": "story:next1000:w:hall",
+   "word": "hall",
+   "heard": "Hall.",
+   "match": true,
+   "confidence": -1.326
+  },
+  {
+   "id": "story:next1000:w:none",
+   "word": "none",
+   "heard": "None.",
+   "match": true,
+   "confidence": -0.228
+  },
+  {
+   "id": "story:next1000:w:basement",
+   "word": "basement",
+   "heard": "basement",
+   "match": true,
+   "confidence": -0.424
+  },
+  {
+   "id": "story:next1000:w:brightly",
+   "word": "brightly",
+   "heard": "Brightly.",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:next1000:w:grandfather",
+   "word": "grandfather",
+   "heard": "Grandfather",
+   "match": true,
+   "confidence": -0.705
+  },
+  {
+   "id": "story:next1000:w:necklace",
+   "word": "necklace",
+   "heard": "Necklace.",
+   "match": true,
+   "confidence": -0.555
+  },
+  {
+   "id": "story:next1000:w:reaching",
+   "word": "reaching",
+   "heard": "Reaching.",
+   "match": true,
+   "confidence": -0.761
+  },
+  {
+   "id": "story:next1000:w:actor",
+   "word": "actor",
+   "heard": "Actor.",
+   "match": true,
+   "confidence": -0.864
+  },
+  {
+   "id": "story:next1000:w:sprang",
+   "word": "sprang",
+   "heard": "A spring.",
+   "match": false,
+   "confidence": -0.887
+  },
+  {
+   "id": "story:next1000:w:golf",
+   "word": "golf",
+   "heard": "Gulf.",
+   "match": false,
+   "confidence": -0.554
+  },
+  {
+   "id": "story:next1000:w:comb",
+   "word": "comb",
+   "heard": "Come.",
+   "match": false,
+   "confidence": -0.843
+  },
+  {
+   "id": "story:next1000:w:pain",
+   "word": "pain",
+   "heard": "Pain.",
+   "match": true,
+   "confidence": -0.474
+  },
+  {
+   "id": "story:next1000:w:sir",
+   "word": "sir",
+   "heard": "Sir.",
+   "match": true,
+   "confidence": -0.586
+  },
+  {
+   "id": "story:next1000:w:plastic",
+   "word": "plastic",
+   "heard": "Plastic.",
+   "match": true,
+   "confidence": -0.713
+  },
+  {
+   "id": "story:next1000:w:bug",
+   "word": "bug",
+   "heard": "Bug.",
+   "match": true,
+   "confidence": -0.475
+  },
+  {
+   "id": "story:next1000:w:spaceship",
+   "word": "spaceship",
+   "heard": "and spaceship.",
+   "match": true,
+   "confidence": -0.673
+  },
+  {
+   "id": "story:next1000:w:usual",
+   "word": "usual",
+   "heard": "Usual.",
+   "match": true,
+   "confidence": -0.676
+  },
+  {
+   "id": "story:next1000:w:tears",
+   "word": "tears",
+   "heard": "Fears.",
+   "match": false,
+   "confidence": -0.895
+  },
+  {
+   "id": "story:next1000:w:emptied",
+   "word": "emptied",
+   "heard": "Empty it.",
+   "match": false,
+   "confidence": -0.897
+  },
+  {
+   "id": "story:next1000:w:tough",
+   "word": "tough",
+   "heard": "Tough.",
+   "match": true,
+   "confidence": -0.879
+  },
+  {
+   "id": "story:next1000:w:trapped",
+   "word": "trapped",
+   "heard": "It's wrapped.",
+   "match": false,
+   "confidence": -0.693
+  },
+  {
+   "id": "story:next1000:w:offered",
+   "word": "offered",
+   "heard": "Offered.",
+   "match": true,
+   "confidence": -0.343
+  },
+  {
+   "id": "story:next1000:w:soldier",
+   "word": "soldier",
+   "heard": "Soldier.",
+   "match": true,
+   "confidence": -0.932
+  },
+  {
+   "id": "story:next1000:w:triangle",
+   "word": "triangle",
+   "heard": "triangle.",
+   "match": true,
+   "confidence": -0.503
+  },
+  {
+   "id": "story:next1000:w:elbow",
+   "word": "elbow",
+   "heard": "Elbow.",
+   "match": true,
+   "confidence": -0.585
+  },
+  {
+   "id": "story:next1000:w:upset",
+   "word": "upset",
+   "heard": "Upset.",
+   "match": true,
+   "confidence": -0.338
+  },
+  {
+   "id": "story:next1000:w:woken",
+   "word": "woken",
+   "heard": "Woken.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:next1000:w:factory",
+   "word": "factory",
+   "heard": "factory",
+   "match": true,
+   "confidence": -0.77
+  },
+  {
+   "id": "story:next1000:w:clothing",
+   "word": "clothing",
+   "heard": "clothing",
+   "match": true,
+   "confidence": -0.429
+  },
+  {
+   "id": "story:next1000:w:herself",
+   "word": "herself",
+   "heard": "herself.",
+   "match": true,
+   "confidence": -0.334
+  },
+  {
+   "id": "story:next1000:w:snowball",
+   "word": "snowball",
+   "heard": "Snowball.",
+   "match": true,
+   "confidence": -0.296
+  },
+  {
+   "id": "story:next1000:w:underwear",
+   "word": "underwear",
+   "heard": "Underwear.",
+   "match": true,
+   "confidence": -0.436
+  },
+  {
+   "id": "story:next1000:w:slipped",
+   "word": "slipped",
+   "heard": "is flipped.",
+   "match": false,
+   "confidence": -0.609
+  },
+  {
+   "id": "story:next1000:w:alive",
+   "word": "alive",
+   "heard": "It lies.",
+   "match": false,
+   "confidence": -0.427
+  },
+  {
+   "id": "story:next1000:w:turtle",
+   "word": "turtle",
+   "heard": "Turtle.",
+   "match": true,
+   "confidence": -1.179
+  },
+  {
+   "id": "story:next1000:w:ugly",
+   "word": "ugly",
+   "heard": "Ugly.",
+   "match": true,
+   "confidence": -0.264
+  },
+  {
+   "id": "story:next1000:w:magazine",
+   "word": "magazine",
+   "heard": "Magazine",
+   "match": true,
+   "confidence": -0.535
+  },
+  {
+   "id": "story:next1000:w:backpack",
+   "word": "backpack",
+   "heard": "Backpack.",
+   "match": true,
+   "confidence": -0.52
+  },
+  {
+   "id": "story:next1000:w:shelf",
+   "word": "shelf",
+   "heard": "your shelf.",
+   "match": true,
+   "confidence": -0.524
+  },
+  {
+   "id": "story:next1000:w:belly",
+   "word": "belly",
+   "heard": "Belly.",
+   "match": true,
+   "confidence": -0.587
+  },
+  {
+   "id": "story:next1000:w:parrot",
+   "word": "parrot",
+   "heard": "Marit.",
+   "match": false,
+   "confidence": -1.186
+  },
+  {
+   "id": "story:next1000:w:cooler",
+   "word": "cooler",
+   "heard": "Cooler.",
+   "match": true,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:next1000:w:button",
+   "word": "button",
+   "heard": "Button.",
+   "match": true,
+   "confidence": -0.736
+  },
+  {
+   "id": "story:next1000:w:brightest",
+   "word": "brightest",
+   "heard": "Brightest.",
+   "match": true,
+   "confidence": -0.37
+  },
+  {
+   "id": "story:next1000:w:exit",
+   "word": "exit",
+   "heard": "Exit.",
+   "match": true,
+   "confidence": -0.503
+  },
+  {
+   "id": "story:next1000:w:scale",
+   "word": "scale",
+   "heard": "Scale.",
+   "match": true,
+   "confidence": -0.659
+  },
+  {
+   "id": "story:next1000:w:supermarket",
+   "word": "supermarket",
+   "heard": "supermarket.",
+   "match": true,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:next1000:w:treat",
+   "word": "treat",
+   "heard": "A treat.",
+   "match": true,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:crazy",
+   "word": "crazy",
+   "heard": "Crazy.",
+   "match": true,
+   "confidence": -0.373
+  },
+  {
+   "id": "story:next1000:w:grandmother",
+   "word": "grandmother",
+   "heard": "Grandmother.",
+   "match": true,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:next1000:w:dig",
+   "word": "dig",
+   "heard": "Dig.",
+   "match": true,
+   "confidence": -0.465
+  },
+  {
+   "id": "story:next1000:w:feather",
+   "word": "feather",
+   "heard": "My father.",
+   "match": false,
+   "confidence": -1.033
+  },
+  {
+   "id": "story:next1000:w:grab",
+   "word": "grab",
+   "heard": "Grab.",
+   "match": true,
+   "confidence": -0.365
+  },
+  {
+   "id": "story:next1000:w:cloudy",
+   "word": "cloudy",
+   "heard": "Cloudy.",
+   "match": true,
+   "confidence": -0.297
+  },
+  {
+   "id": "story:next1000:w:kangaroo",
+   "word": "kangaroo",
+   "heard": "kangaroo",
+   "match": true,
+   "confidence": -0.31
+  },
+  {
+   "id": "story:next1000:w:bin",
+   "word": "bin",
+   "heard": "Ben.",
+   "match": false,
+   "confidence": -0.637
+  },
+  {
+   "id": "story:next1000:w:tour",
+   "word": "tour",
+   "heard": "tour",
+   "match": true,
+   "confidence": -1.087
+  },
+  {
+   "id": "story:next1000:w:blond",
+   "word": "blond",
+   "heard": "Blind.",
+   "match": false,
+   "confidence": -0.516
+  },
+  {
+   "id": "story:next1000:w:hang",
+   "word": "hang",
+   "heard": "Hang.",
+   "match": true,
+   "confidence": -0.288
+  },
+  {
+   "id": "story:next1000:w:mirror",
+   "word": "mirror",
+   "heard": "Mirror.",
+   "match": true,
+   "confidence": -0.628
+  },
+  {
+   "id": "story:next1000:w:camel",
+   "word": "camel",
+   "heard": "Camel.",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:next1000:w:shut",
+   "word": "shut",
+   "heard": "You shot.",
+   "match": false,
+   "confidence": -0.659
+  },
+  {
+   "id": "story:next1000:w:chase",
+   "word": "chase",
+   "heard": "Chase.",
+   "match": true,
+   "confidence": -0.55
+  },
+  {
+   "id": "story:next1000:w:understood",
+   "word": "understood",
+   "heard": "Understood.",
+   "match": true,
+   "confidence": -0.448
+  },
+  {
+   "id": "story:next1000:w:shining",
+   "word": "shining",
+   "heard": "Shining.",
+   "match": true,
+   "confidence": -0.559
+  },
+  {
+   "id": "story:next1000:w:rat",
+   "word": "rat",
+   "heard": "RAT",
+   "match": true,
+   "confidence": -0.99
+  },
+  {
+   "id": "story:next1000:w:bravely",
+   "word": "bravely",
+   "heard": "Bravely.",
+   "match": true,
+   "confidence": -0.368
+  },
+  {
+   "id": "story:next1000:w:festival",
+   "word": "festival",
+   "heard": "VESTIVAL",
+   "match": false,
+   "confidence": -1.009
+  },
+  {
+   "id": "story:next1000:w:peace",
+   "word": "peace",
+   "heard": "Peace!",
+   "match": true,
+   "confidence": -0.297
+  },
+  {
+   "id": "story:next1000:w:reply",
+   "word": "reply",
+   "heard": "A reply.",
+   "match": true,
+   "confidence": -0.74
+  },
+  {
+   "id": "story:next1000:w:tower",
+   "word": "tower",
+   "heard": "Tower.",
+   "match": true,
+   "confidence": -0.569
+  },
+  {
+   "id": "story:next1000:w:whatever",
+   "word": "whatever",
+   "heard": "Whatever.",
+   "match": true,
+   "confidence": -0.338
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard": "Is she ill?",
+   "match": false,
+   "confidence": -0.585
+  },
+  {
+   "id": "story:next1000:w:bracelet",
+   "word": "bracelet",
+   "heard": "Bracelet",
+   "match": true,
+   "confidence": -0.331
+  },
+  {
+   "id": "story:next1000:w:ordinary",
+   "word": "ordinary",
+   "heard": "Ordinary.",
+   "match": true,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:invented",
+   "word": "invented",
+   "heard": "Invented.",
+   "match": true,
+   "confidence": -0.269
+  },
+  {
+   "id": "story:next1000:w:granddaughter",
+   "word": "granddaughter",
+   "heard": "granddaughter.",
+   "match": true,
+   "confidence": -0.516
+  },
+  {
+   "id": "story:next1000:w:whos",
+   "word": "who's",
+   "heard": "Who is...",
+   "match": false,
+   "confidence": -0.59
+  },
+  {
+   "id": "story:next1000:w:welcome",
+   "word": "welcome",
+   "heard": "Welcome.",
+   "match": true,
+   "confidence": -0.462
+  },
+  {
+   "id": "story:next1000:w:unusual",
+   "word": "unusual",
+   "heard": "Unusual.",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:next1000:w:expensive",
+   "word": "expensive",
+   "heard": "Expensive.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:next1000:w:normal",
+   "word": "normal",
+   "heard": "Normal.",
+   "match": true,
+   "confidence": -0.45
+  },
+  {
+   "id": "story:next1000:w:skill",
+   "word": "skill",
+   "heard": "skill",
+   "match": true,
+   "confidence": -0.437
+  },
+  {
+   "id": "story:next1000:w:uniform",
+   "word": "uniform",
+   "heard": "Uniform.",
+   "match": true,
+   "confidence": -0.579
+  },
+  {
+   "id": "story:next1000:w:trust",
+   "word": "trust",
+   "heard": "You trust.",
+   "match": true,
+   "confidence": -0.427
+  },
+  {
+   "id": "story:next1000:w:scare",
+   "word": "scare",
+   "heard": "I'm scared.",
+   "match": false,
+   "confidence": -0.575
+  },
+  {
+   "id": "story:next1000:w:instant",
+   "word": "instant",
+   "heard": "Instant.",
+   "match": true,
+   "confidence": -0.63
+  },
+  {
+   "id": "story:next1000:w:berries",
+   "word": "berries",
+   "heard": "Berries.",
+   "match": true,
+   "confidence": -0.669
+  },
+  {
+   "id": "story:next1000:w:tight",
+   "word": "tight",
+   "heard": "Tight.",
+   "match": true,
+   "confidence": -0.207
+  },
+  {
+   "id": "story:next1000:w:astronaut",
+   "word": "astronaut",
+   "heard": "astronaut",
+   "match": true,
+   "confidence": -0.306
+  },
+  {
+   "id": "story:next1000:w:hated",
+   "word": "hated",
+   "heard": "I hated.",
+   "match": true,
+   "confidence": -0.294
+  },
+  {
+   "id": "story:next1000:w:itll",
+   "word": "it'll",
+   "heard": "It all.",
+   "match": false,
+   "confidence": -0.823
+  },
+  {
+   "id": "story:next1000:w:boom",
+   "word": "boom",
+   "heard": "Boom!",
+   "match": true,
+   "confidence": -0.469
+  },
+  {
+   "id": "story:next1000:w:stretched",
+   "word": "stretched",
+   "heard": "is stretched.",
+   "match": true,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:next1000:w:bump",
+   "word": "bump",
+   "heard": "Bump.",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:next1000:w:tongue",
+   "word": "tongue",
+   "heard": "Tung",
+   "match": false,
+   "confidence": -0.645
+  },
+  {
+   "id": "story:next1000:w:nuts",
+   "word": "nuts",
+   "heard": "Nuts.",
+   "match": true,
+   "confidence": -0.466
+  },
+  {
+   "id": "story:next1000:w:bunch",
+   "word": "bunch",
+   "heard": "Bunch.",
+   "match": true,
+   "confidence": -0.373
+  },
+  {
+   "id": "story:next1000:w:shampoo",
+   "word": "shampoo",
+   "heard": "shampoo",
+   "match": true,
+   "confidence": -0.202
+  },
+  {
+   "id": "story:next1000:w:grabbed",
+   "word": "grabbed",
+   "heard": "Grabbed.",
+   "match": true,
+   "confidence": -0.932
+  },
+  {
+   "id": "story:next1000:w:joke",
+   "word": "joke",
+   "heard": "Joke.",
+   "match": true,
+   "confidence": -0.471
+  },
+  {
+   "id": "story:next1000:w:stamp",
+   "word": "stamp",
+   "heard": "A stamp.",
+   "match": true,
+   "confidence": -0.827
+  },
+  {
+   "id": "story:next1000:w:headache",
+   "word": "headache",
+   "heard": "Headache.",
+   "match": true,
+   "confidence": -0.574
+  },
+  {
+   "id": "story:next1000:w:lips",
+   "word": "lips",
+   "heard": "Ellipse.",
+   "match": false,
+   "confidence": -0.514
+  },
+  {
+   "id": "story:next1000:w:whats",
+   "word": "what's",
+   "heard": "What?",
+   "match": false,
+   "confidence": -0.301
+  },
+  {
+   "id": "story:next1000:w:couch",
+   "word": "couch",
+   "heard": "Couch.",
+   "match": true,
+   "confidence": -0.789
+  },
+  {
+   "id": "story:next1000:w:discovered",
+   "word": "discovered",
+   "heard": "Discovered.",
+   "match": true,
+   "confidence": -0.609
+  },
+  {
+   "id": "story:next1000:w:swimsuit",
+   "word": "swimsuit",
+   "heard": "I swim suit.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:next1000:w:museum",
+   "word": "museum",
+   "heard": "Museum.",
+   "match": true,
+   "confidence": -0.597
+  },
+  {
+   "id": "story:next1000:w:suggest",
+   "word": "suggest",
+   "heard": "I suggest.",
+   "match": true,
+   "confidence": -0.546
+  },
+  {
+   "id": "story:next1000:w:beetle",
+   "word": "beetle",
+   "heard": "The Beetle.",
+   "match": true,
+   "confidence": -0.938
+  },
+  {
+   "id": "story:next1000:w:onto",
+   "word": "onto",
+   "heard": "on to.",
+   "match": true,
+   "confidence": -0.584
+  },
+  {
+   "id": "story:next1000:w:celebrate",
+   "word": "celebrate",
+   "heard": "to celebrate.",
+   "match": true,
+   "confidence": -0.563
+  },
+  {
+   "id": "story:next1000:w:till",
+   "word": "till",
+   "heard": "Until...",
+   "match": false,
+   "confidence": -0.478
+  },
+  {
+   "id": "story:next1000:w:steak",
+   "word": "steak",
+   "heard": "A stake.",
+   "match": false,
+   "confidence": -0.668
+  },
+  {
+   "id": "story:next1000:w:borrow",
+   "word": "borrow",
+   "heard": "Baro.",
+   "match": false,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:next1000:w:knocked",
+   "word": "knocked",
+   "heard": "Knocked.",
+   "match": true,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:next1000:w:expected",
+   "word": "expected",
+   "heard": "Expected.",
+   "match": true,
+   "confidence": -0.49
+  },
+  {
+   "id": "story:next1000:w:dust",
+   "word": "dust",
+   "heard": "Dust.",
+   "match": true,
+   "confidence": -0.432
+  },
+  {
+   "id": "story:next1000:w:basket",
+   "word": "basket",
+   "heard": "Basket.",
+   "match": true,
+   "confidence": -0.473
+  },
+  {
+   "id": "story:next1000:w:cheer",
+   "word": "cheer",
+   "heard": "It's here.",
+   "match": false,
+   "confidence": -0.57
+  },
+  {
+   "id": "story:next1000:w:proper",
+   "word": "proper",
+   "heard": "proper",
+   "match": true,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:next1000:w:pyjamas",
+   "word": "pyjamas",
+   "heard": "pajamas",
+   "match": false,
+   "confidence": -0.332
+  },
+  {
+   "id": "story:next1000:w:tortoise",
+   "word": "tortoise",
+   "heard": "Tortoise",
+   "match": true,
+   "confidence": -0.449
+  },
+  {
+   "id": "story:next1000:w:information",
+   "word": "information",
+   "heard": "information.",
+   "match": true,
+   "confidence": -0.503
+  },
+  {
+   "id": "story:next1000:w:shake",
+   "word": "shake",
+   "heard": "A shake.",
+   "match": true,
+   "confidence": -0.441
+  },
+  {
+   "id": "story:next1000:w:boss",
+   "word": "boss",
+   "heard": "BOSS",
+   "match": true,
+   "confidence": -0.837
+  },
+  {
+   "id": "story:next1000:w:coloured",
+   "word": "coloured",
+   "heard": "Colored.",
+   "match": false,
+   "confidence": -0.526
+  },
+  {
+   "id": "story:next1000:w:tune",
+   "word": "tune",
+   "heard": "See you soon.",
+   "match": false,
+   "confidence": -0.644
+  },
+  {
+   "id": "story:next1000:w:purpose",
+   "word": "purpose",
+   "heard": "purpose",
+   "match": true,
+   "confidence": -0.567
+  },
+  {
+   "id": "story:next1000:w:choice",
+   "word": "choice",
+   "heard": "A choice.",
+   "match": true,
+   "confidence": -0.56
+  },
+  {
+   "id": "story:next1000:w:direction",
+   "word": "direction",
+   "heard": "direction.",
+   "match": true,
+   "confidence": -0.608
+  },
+  {
+   "id": "story:next1000:w:safety",
+   "word": "safety",
+   "heard": "Safety.",
+   "match": true,
+   "confidence": -0.631
+  },
+  {
+   "id": "story:next1000:w:exact",
+   "word": "exact",
+   "heard": "Exact.",
+   "match": true,
+   "confidence": -0.611
+  },
+  {
+   "id": "story:next1000:w:octopus",
+   "word": "octopus",
+   "heard": "Octopus",
+   "match": true,
+   "confidence": -0.395
+  },
+  {
+   "id": "story:next1000:w:fluffy",
+   "word": "fluffy",
+   "heard": "Fluffy.",
+   "match": true,
+   "confidence": -0.679
+  },
+  {
+   "id": "story:next1000:w:extra",
+   "word": "extra",
+   "heard": "Extra.",
+   "match": true,
+   "confidence": -0.818
+  },
+  {
+   "id": "story:next1000:w:milkshake",
+   "word": "milkshake",
+   "heard": "milkshake",
+   "match": true,
+   "confidence": -0.37
+  },
+  {
+   "id": "story:next1000:w:matching",
+   "word": "matching",
+   "heard": "Matching.",
+   "match": true,
+   "confidence": -0.668
+  },
+  {
+   "id": "story:next1000:w:fan",
+   "word": "fan",
+   "heard": "Fan.",
+   "match": true,
+   "confidence": -0.445
+  },
+  {
+   "id": "story:next1000:w:heaven",
+   "word": "heaven",
+   "heard": "Heaven.",
+   "match": true,
+   "confidence": -0.512
+  },
+  {
+   "id": "story:next1000:w:colourful",
+   "word": "colourful",
+   "heard": "Colorful.",
+   "match": false,
+   "confidence": -0.284
+  },
+  {
+   "id": "story:next1000:w:organ",
+   "word": "organ",
+   "heard": "A wargan.",
+   "match": false,
+   "confidence": -1.141
+  },
+  {
+   "id": "story:next1000:w:original",
+   "word": "original",
+   "heard": "Original",
+   "match": true,
+   "confidence": -0.535
+  },
+  {
+   "id": "story:next1000:w:desk",
+   "word": "desk",
+   "heard": "Desk.",
+   "match": true,
+   "confidence": -0.712
+  },
+  {
+   "id": "story:next1000:w:fixing",
+   "word": "fixing",
+   "heard": "Fixing.",
+   "match": true,
+   "confidence": -0.674
+  },
+  {
+   "id": "story:next1000:w:conversation",
+   "word": "conversation",
+   "heard": "conversation.",
+   "match": true,
+   "confidence": -0.637
+  },
+  {
+   "id": "story:next1000:w:repair",
+   "word": "repair",
+   "heard": "repair",
+   "match": true,
+   "confidence": -0.679
+  },
+  {
+   "id": "story:next1000:w:mount",
+   "word": "mount",
+   "heard": "Mount.",
+   "match": true,
+   "confidence": -0.505
+  },
+  {
+   "id": "story:next1000:w:chart",
+   "word": "chart",
+   "heard": "the chart.",
+   "match": true,
+   "confidence": -0.869
+  },
+  {
+   "id": "story:next1000:w:bars",
+   "word": "bars",
+   "heard": "Bars.",
+   "match": true,
+   "confidence": -0.49
+  },
+  {
+   "id": "story:next1000:w:cell",
+   "word": "cell",
+   "heard": "It's L.",
+   "match": false,
+   "confidence": -0.898
+  },
+  {
+   "id": "story:next1000:w:column",
+   "word": "column",
+   "heard": "column.",
+   "match": true,
+   "confidence": -0.716
+  },
+  {
+   "id": "story:next1000:w:tasted",
+   "word": "tasted",
+   "heard": "Tasted.",
+   "match": true,
+   "confidence": -0.271
+  },
+  {
+   "id": "story:next1000:w:splash",
+   "word": "splash",
+   "heard": "Is Blash.",
+   "match": false,
+   "confidence": -0.769
+  },
+  {
+   "id": "story:next1000:w:unfriendly",
+   "word": "unfriendly",
+   "heard": "Unfriendly.",
+   "match": true,
+   "confidence": -0.327
+  },
+  {
+   "id": "story:next1000:w:sunshine",
+   "word": "sunshine",
+   "heard": "Sunshine.",
+   "match": true,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:next1000:w:luckily",
+   "word": "luckily",
+   "heard": "Luckily.",
+   "match": true,
+   "confidence": -0.76
+  },
+  {
+   "id": "story:next1000:w:jelly",
+   "word": "jelly",
+   "heard": "Jelly.",
+   "match": true,
+   "confidence": -0.623
+  },
+  {
+   "id": "story:next1000:w:wheres",
+   "word": "where's",
+   "heard": "Wares.",
+   "match": false,
+   "confidence": -0.879
+  },
+  {
+   "id": "story:next1000:w:penny",
+   "word": "penny",
+   "heard": "Penny.",
+   "match": true,
+   "confidence": -0.519
+  },
+  {
+   "id": "story:next1000:w:worth",
+   "word": "worth",
+   "heard": "Worse.",
+   "match": false,
+   "confidence": -0.89
+  },
+  {
+   "id": "story:next1000:w:ambulance",
+   "word": "ambulance",
+   "heard": "Ambulance.",
+   "match": true,
+   "confidence": -0.339
+  },
+  {
+   "id": "story:next1000:w:crash",
+   "word": "crash",
+   "heard": "Crash.",
+   "match": true,
+   "confidence": -0.617
+  },
+  {
+   "id": "story:next1000:w:beyond",
+   "word": "beyond",
+   "heard": "Beyond.",
+   "match": true,
+   "confidence": -0.549
+  },
+  {
+   "id": "story:next1000:w:chat",
+   "word": "chat",
+   "heard": "the chat.",
+   "match": true,
+   "confidence": -0.836
+  },
+  {
+   "id": "story:next1000:w:merry",
+   "word": "merry",
+   "heard": "Mary",
+   "match": false,
+   "confidence": -0.363
+  },
+  {
+   "id": "story:next1000:w:unit",
+   "word": "unit",
+   "heard": "unit.",
+   "match": true,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:next1000:w:sports",
+   "word": "sports",
+   "heard": "is sports.",
+   "match": true,
+   "confidence": -1.193
+  },
+  {
+   "id": "story:next1000:w:parade",
+   "word": "parade",
+   "heard": "Parade.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:next1000:w:puzzled",
+   "word": "puzzled",
+   "heard": "Puzzled",
+   "match": true,
+   "confidence": -0.688
+  },
+  {
+   "id": "story:next1000:w:regular",
+   "word": "regular",
+   "heard": "Regular.",
+   "match": true,
+   "confidence": -0.915
+  },
+  {
+   "id": "story:next1000:w:yummy",
+   "word": "yummy",
+   "heard": "Yummy.",
+   "match": true,
+   "confidence": -0.245
+  },
+  {
+   "id": "story:next1000:w:bubbles",
+   "word": "bubbles",
+   "heard": "Bubbles",
+   "match": true,
+   "confidence": -0.312
+  },
+  {
+   "id": "story:next1000:w:furry",
+   "word": "furry",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.645
+  },
+  {
+   "id": "story:next1000:w:replied",
+   "word": "replied",
+   "heard": "It replied.",
+   "match": true,
+   "confidence": -0.295
+  },
+  {
+   "id": "story:next1000:w:goose",
+   "word": "goose",
+   "heard": "GOES!",
+   "match": false,
+   "confidence": -1.117
+  },
+  {
+   "id": "story:next1000:w:southern",
+   "word": "southern",
+   "heard": "Southern.",
+   "match": true,
+   "confidence": -0.616
+  },
+  {
+   "id": "story:next1000:w:scream",
+   "word": "scream",
+   "heard": "A scream.",
+   "match": true,
+   "confidence": -0.657
+  },
+  {
+   "id": "story:next1000:w:frightening",
+   "word": "frightening",
+   "heard": "Frightening.",
+   "match": true,
+   "confidence": -0.282
+  },
+  {
+   "id": "story:next1000:w:battle",
+   "word": "battle",
+   "heard": "Battle.",
+   "match": true,
+   "confidence": -0.653
+  },
+  {
+   "id": "story:next1000:w:basic",
+   "word": "basic",
+   "heard": "Basic.",
+   "match": true,
+   "confidence": -0.575
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard": "alone.",
+   "match": false,
+   "confidence": -0.6
+  },
+  {
+   "id": "story:next1000:w:mask",
+   "word": "mask",
+   "heard": "Mask.",
+   "match": true,
+   "confidence": -0.346
+  },
+  {
+   "id": "story:next1000:w:golden",
+   "word": "golden",
+   "heard": "Golden.",
+   "match": true,
+   "confidence": -0.655
+  },
+  {
+   "id": "story:next1000:w:mummy",
+   "word": "mummy",
+   "heard": "Mummy.",
+   "match": true,
+   "confidence": -0.302
+  },
+  {
+   "id": "story:next1000:w:tape",
+   "word": "tape",
+   "heard": "tape.",
+   "match": true,
+   "confidence": -0.909
+  },
+  {
+   "id": "story:next1000:w:hanging",
+   "word": "hanging",
+   "heard": "Hanging.",
+   "match": true,
+   "confidence": -0.328
+  },
+  {
+   "id": "story:next1000:w:engineer",
+   "word": "engineer",
+   "heard": "Engineer.",
+   "match": true,
+   "confidence": -0.716
+  },
+  {
+   "id": "story:next1000:w:reindeer",
+   "word": "reindeer",
+   "heard": "A reindeer.",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:next1000:w:spin",
+   "word": "spin",
+   "heard": "It's been.",
+   "match": false,
+   "confidence": -0.417
+  },
+  {
+   "id": "story:next1000:w:arrow",
+   "word": "arrow",
+   "heard": "Zero.",
+   "match": false,
+   "confidence": -0.992
+  },
+  {
+   "id": "story:next1000:w:terribly",
+   "word": "terribly",
+   "heard": "Terribly.",
+   "match": true,
+   "confidence": -0.408
+  },
+  {
+   "id": "story:next1000:w:cattle",
+   "word": "cattle",
+   "heard": "Cattle.",
+   "match": true,
+   "confidence": -0.479
+  },
+  {
+   "id": "story:next1000:w:kissed",
+   "word": "kissed",
+   "heard": "Kissed.",
+   "match": true,
+   "confidence": -0.444
+  },
+  {
+   "id": "story:next1000:w:striped",
+   "word": "striped",
+   "heard": "is striped.",
+   "match": true,
+   "confidence": -0.546
+  },
+  {
+   "id": "story:next1000:w:lied",
+   "word": "lied",
+   "heard": "Delight.",
+   "match": false,
+   "confidence": -0.855
+  },
+  {
+   "id": "story:next1000:w:meadow",
+   "word": "meadow",
+   "heard": "Meadow.",
+   "match": true,
+   "confidence": -0.64
+  },
+  {
+   "id": "story:next1000:w:excuse",
+   "word": "excuse",
+   "heard": "Excuse.",
+   "match": true,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:next1000:w:youd",
+   "word": "you'd",
+   "heard": "You'd.",
+   "match": true,
+   "confidence": -0.538
+  },
+  {
+   "id": "story:next1000:w:claw",
+   "word": "claw",
+   "heard": "A claw!",
+   "match": true,
+   "confidence": -1.152
+  },
+  {
+   "id": "story:next1000:w:chess",
+   "word": "chess",
+   "heard": "Jess.",
+   "match": false,
+   "confidence": -0.451
+  },
+  {
+   "id": "story:next1000:w:searching",
+   "word": "searching",
+   "heard": "Searching.",
+   "match": true,
+   "confidence": -0.44
+  },
+  {
+   "id": "story:next1000:w:sticky",
+   "word": "sticky",
+   "heard": "A sticky.",
+   "match": true,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:next1000:w:wise",
+   "word": "wise",
+   "heard": "Wise.",
+   "match": true,
+   "confidence": -0.376
+  },
+  {
+   "id": "story:next1000:w:leader",
+   "word": "leader",
+   "heard": "The leader.",
+   "match": true,
+   "confidence": -0.637
+  },
+  {
+   "id": "story:next1000:w:mention",
+   "word": "mention",
+   "heard": "Mention",
+   "match": true,
+   "confidence": -0.556
+  },
+  {
+   "id": "story:next1000:w:actual",
+   "word": "actual",
+   "heard": "actual",
+   "match": true,
+   "confidence": -0.491
+  },
+  {
+   "id": "story:next1000:w:protecting",
+   "word": "protecting",
+   "heard": "Protecting.",
+   "match": true,
+   "confidence": -0.607
+  },
+  {
+   "id": "story:next1000:w:invitation",
+   "word": "invitation",
+   "heard": "Invitation.",
+   "match": true,
+   "confidence": -0.39
+  },
+  {
+   "id": "story:next1000:w:perfectly",
+   "word": "perfectly",
+   "heard": "Perfectly.",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:next1000:w:closely",
+   "word": "closely",
+   "heard": "Closely.",
+   "match": true,
+   "confidence": -0.455
+  },
+  {
+   "id": "story:next1000:w:colouring",
+   "word": "colouring",
+   "heard": "Coloring.",
+   "match": false,
+   "confidence": -0.403
+  },
+  {
+   "id": "story:next1000:w:hung",
+   "word": "hung",
+   "heard": "HUANG",
+   "match": false,
+   "confidence": -0.899
+  },
+  {
+   "id": "story:next1000:w:flour",
+   "word": "flour",
+   "heard": "Flower.",
+   "match": false,
+   "confidence": -0.728
+  },
+  {
+   "id": "story:next1000:w:officer",
+   "word": "officer",
+   "heard": "Officer.",
+   "match": true,
+   "confidence": -0.646
+  },
+  {
+   "id": "story:next1000:w:knowledge",
+   "word": "knowledge",
+   "heard": "Knowledge.",
+   "match": true,
+   "confidence": -0.65
+  },
+  {
+   "id": "story:next1000:w:pile",
+   "word": "pile",
+   "heard": "Pile",
+   "match": true,
+   "confidence": -0.78
+  },
+  {
+   "id": "story:next1000:w:evil",
+   "word": "evil",
+   "heard": "Evil.",
+   "match": true,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:next1000:w:readers",
+   "word": "readers",
+   "heard": "Readers.",
+   "match": true,
+   "confidence": -0.935
+  },
+  {
+   "id": "story:next1000:w:theatre",
+   "word": "theatre",
+   "heard": "Theater.",
+   "match": false,
+   "confidence": -0.84
+  },
+  {
+   "id": "story:next1000:w:passenger",
+   "word": "passenger",
+   "heard": "passenger",
+   "match": true,
+   "confidence": -0.372
+  }
+ ]
+}

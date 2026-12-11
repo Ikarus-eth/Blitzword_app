@@ -1,0 +1,3516 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 79,
+ "fixed": 60,
+ "listen_by_ear": [
+  "riding",
+  "passed",
+  "colour",
+  "you'll",
+  "favourite",
+  "wore",
+  "travelled",
+  "travelling",
+  "neighbour",
+  "centre",
+  "sore",
+  "tyre",
+  "blond",
+  "she'll",
+  "coloured",
+  "colourful",
+  "merry",
+  "lone",
+  "colouring"
+ ],
+ "words": [
+  {
+   "id": "story:next1000:w:mean",
+   "word": "mean",
+   "fixed": true,
+   "kept": "mean (from \"The word is mean\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Man."
+    },
+    {
+     "say": "mean.",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "mean!",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "Mean.",
+     "speed": 0.9,
+     "heard": "Man."
+    },
+    {
+     "say": "mean.",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "mean!",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "Mean!",
+     "speed": 0.8,
+     "heard": "I mean..."
+    },
+    {
+     "say": "mean (from \"The word is mean\")",
+     "speed": 0.9,
+     "heard": "mean."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:part",
+   "word": "part",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Part."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:riding",
+   "word": "riding",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Writing"
+    },
+    {
+     "say": "riding.",
+     "speed": 0.9,
+     "heard": "Writing"
+    },
+    {
+     "say": "riding!",
+     "speed": 0.9,
+     "heard": "Writing"
+    },
+    {
+     "say": "Riding.",
+     "speed": 0.9,
+     "heard": "Writing"
+    },
+    {
+     "say": "riding.",
+     "speed": 0.8,
+     "heard": "writing."
+    },
+    {
+     "say": "riding!",
+     "speed": 0.8,
+     "heard": "or writing."
+    },
+    {
+     "say": "Riding!",
+     "speed": 0.8,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"The word is riding\")",
+     "speed": 0.9,
+     "heard": "writing."
+    },
+    {
+     "say": "riding (from \"The word is riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"Now, riding\")",
+     "speed": 0.9,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"Now, riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"And then, riding\")",
+     "speed": 0.9,
+     "heard": "writing."
+    },
+    {
+     "say": "riding (from \"And then, riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fastest",
+   "word": "fastest",
+   "fixed": true,
+   "kept": "fastest (from \"The word is fastest\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vastest."
+    },
+    {
+     "say": "fastest.",
+     "speed": 0.9,
+     "heard": "Vastest."
+    },
+    {
+     "say": "fastest!",
+     "speed": 0.9,
+     "heard": "VASTEST"
+    },
+    {
+     "say": "Fastest.",
+     "speed": 0.9,
+     "heard": "Vastest."
+    },
+    {
+     "say": "fastest.",
+     "speed": 0.8,
+     "heard": "VASTEST"
+    },
+    {
+     "say": "fastest!",
+     "speed": 0.8,
+     "heard": "VASTEST"
+    },
+    {
+     "say": "Fastest!",
+     "speed": 0.8,
+     "heard": "Vastest."
+    },
+    {
+     "say": "fastest (from \"The word is fastest\")",
+     "speed": 0.9,
+     "heard": "fastest."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:passed",
+   "word": "passed",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Past."
+    },
+    {
+     "say": "passed.",
+     "speed": 0.9,
+     "heard": "Past."
+    },
+    {
+     "say": "passed!",
+     "speed": 0.9,
+     "heard": "Past."
+    },
+    {
+     "say": "Passed.",
+     "speed": 0.9,
+     "heard": "Past."
+    },
+    {
+     "say": "passed.",
+     "speed": 0.8,
+     "heard": "Past."
+    },
+    {
+     "say": "passed!",
+     "speed": 0.8,
+     "heard": "Past."
+    },
+    {
+     "say": "Passed!",
+     "speed": 0.8,
+     "heard": "Past."
+    },
+    {
+     "say": "passed (from \"The word is passed\")",
+     "speed": 0.9,
+     "heard": "Past."
+    },
+    {
+     "say": "passed (from \"The word is passed\")",
+     "speed": 0.8,
+     "heard": "Past."
+    },
+    {
+     "say": "passed (from \"Now, passed\")",
+     "speed": 0.9,
+     "heard": "Past."
+    },
+    {
+     "say": "passed (from \"Now, passed\")",
+     "speed": 0.8,
+     "heard": "Past."
+    },
+    {
+     "say": "passed (from \"And then, passed\")",
+     "speed": 0.9,
+     "heard": "past."
+    },
+    {
+     "say": "passed (from \"And then, passed\")",
+     "speed": 0.8,
+     "heard": "Past."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:age",
+   "word": "age",
+   "fixed": true,
+   "kept": "age (from \"The word is age\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Hey."
+    },
+    {
+     "say": "age.",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "age!",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "Age.",
+     "speed": 0.9,
+     "heard": "Hey."
+    },
+    {
+     "say": "age.",
+     "speed": 0.8,
+     "heard": "Lays."
+    },
+    {
+     "say": "age!",
+     "speed": 0.8,
+     "heard": "Laves."
+    },
+    {
+     "say": "Age!",
+     "speed": 0.8,
+     "heard": "Lays."
+    },
+    {
+     "say": "age (from \"The word is age\")",
+     "speed": 0.9,
+     "heard": "age."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:since",
+   "word": "since",
+   "fixed": true,
+   "kept": "since (from \"Now, since\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A sensor."
+    },
+    {
+     "say": "since.",
+     "speed": 0.9,
+     "heard": "A sensor."
+    },
+    {
+     "say": "since!",
+     "speed": 0.9,
+     "heard": "I sense a..."
+    },
+    {
+     "say": "Since.",
+     "speed": 0.9,
+     "heard": "A sensor."
+    },
+    {
+     "say": "since.",
+     "speed": 0.8,
+     "heard": "It ends."
+    },
+    {
+     "say": "since!",
+     "speed": 0.8,
+     "heard": "It ends."
+    },
+    {
+     "say": "Since!",
+     "speed": 0.8,
+     "heard": "Essence."
+    },
+    {
+     "say": "since (from \"The word is since\")",
+     "speed": 0.9,
+     "heard": "sense."
+    },
+    {
+     "say": "since (from \"The word is since\")",
+     "speed": 0.8,
+     "heard": "sense."
+    },
+    {
+     "say": "since (from \"Now, since\")",
+     "speed": 0.9,
+     "heard": "sense."
+    },
+    {
+     "say": "since (from \"Now, since\")",
+     "speed": 0.8,
+     "heard": "since."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:meant",
+   "word": "meant",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "meant."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fat",
+   "word": "fat",
+   "fixed": true,
+   "kept": "fat (from \"Now, fat\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vat"
+    },
+    {
+     "say": "fat.",
+     "speed": 0.9,
+     "heard": "Vat"
+    },
+    {
+     "say": "fat!",
+     "speed": 0.9,
+     "heard": "Vat"
+    },
+    {
+     "say": "Fat.",
+     "speed": 0.9,
+     "heard": "Vat"
+    },
+    {
+     "say": "fat.",
+     "speed": 0.8,
+     "heard": "UFAT"
+    },
+    {
+     "say": "fat!",
+     "speed": 0.8,
+     "heard": "Yvat."
+    },
+    {
+     "say": "Fat!",
+     "speed": 0.8,
+     "heard": "Vat."
+    },
+    {
+     "say": "fat (from \"The word is fat\")",
+     "speed": 0.9,
+     "heard": "is fat."
+    },
+    {
+     "say": "fat (from \"The word is fat\")",
+     "speed": 0.8,
+     "heard": "It's fat"
+    },
+    {
+     "say": "fat (from \"Now, fat\")",
+     "speed": 0.9,
+     "heard": "Fat."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:strange",
+   "word": "strange",
+   "fixed": true,
+   "kept": "strange (from \"The word is strange\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange!",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "Strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "Strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange (from \"The word is strange\")",
+     "speed": 0.9,
+     "heard": "Strange."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fit",
+   "word": "fit",
+   "fixed": true,
+   "kept": "fit (from \"The word is fit\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "VET"
+    },
+    {
+     "say": "fit.",
+     "speed": 0.9,
+     "heard": "vid"
+    },
+    {
+     "say": "fit!",
+     "speed": 0.9,
+     "heard": "VET"
+    },
+    {
+     "say": "Fit.",
+     "speed": 0.9,
+     "heard": "VET"
+    },
+    {
+     "say": "fit.",
+     "speed": 0.8,
+     "heard": "VET"
+    },
+    {
+     "say": "fit!",
+     "speed": 0.8,
+     "heard": "VET"
+    },
+    {
+     "say": "Fit!",
+     "speed": 0.8,
+     "heard": "Vet."
+    },
+    {
+     "say": "fit (from \"The word is fit\")",
+     "speed": 0.9,
+     "heard": "Fit."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:waited",
+   "word": "waited",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Waited."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:view",
+   "word": "view",
+   "fixed": true,
+   "kept": "view (from \"The word is view\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "of you."
+    },
+    {
+     "say": "view.",
+     "speed": 0.9,
+     "heard": "of you."
+    },
+    {
+     "say": "view!",
+     "speed": 0.9,
+     "heard": "of you."
+    },
+    {
+     "say": "View.",
+     "speed": 0.9,
+     "heard": "of you."
+    },
+    {
+     "say": "view.",
+     "speed": 0.8,
+     "heard": "of you."
+    },
+    {
+     "say": "view!",
+     "speed": 0.8,
+     "heard": "of you."
+    },
+    {
+     "say": "View!",
+     "speed": 0.8,
+     "heard": "A view."
+    },
+    {
+     "say": "view (from \"The word is view\")",
+     "speed": 0.9,
+     "heard": "view."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:force",
+   "word": "force",
+   "fixed": true,
+   "kept": "force (from \"The word is force\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "VORCE"
+    },
+    {
+     "say": "force.",
+     "speed": 0.9,
+     "heard": "Vorce"
+    },
+    {
+     "say": "force!",
+     "speed": 0.9,
+     "heard": "VORCE"
+    },
+    {
+     "say": "Force.",
+     "speed": 0.9,
+     "heard": "VORCE"
+    },
+    {
+     "say": "force.",
+     "speed": 0.8,
+     "heard": "Evorce"
+    },
+    {
+     "say": "force!",
+     "speed": 0.8,
+     "heard": "Evorce"
+    },
+    {
+     "say": "Force!",
+     "speed": 0.8,
+     "heard": "Evorce."
+    },
+    {
+     "say": "force (from \"The word is force\")",
+     "speed": 0.9,
+     "heard": "Force."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:colour",
+   "word": "colour",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Color."
+    },
+    {
+     "say": "colour.",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour!",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "Colour.",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour.",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "colour!",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "Colour!",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "colour (from \"The word is colour\")",
+     "speed": 0.9,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"The word is colour\")",
+     "speed": 0.8,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"Now, colour\")",
+     "speed": 0.9,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"Now, colour\")",
+     "speed": 0.8,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"And then, colour\")",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour (from \"And then, colour\")",
+     "speed": 0.8,
+     "heard": "Color"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:roll",
+   "word": "roll",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Roll."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:east",
+   "word": "east",
+   "fixed": true,
+   "kept": "east (from \"The word is east\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "least."
+    },
+    {
+     "say": "east.",
+     "speed": 0.9,
+     "heard": "Beast."
+    },
+    {
+     "say": "east!",
+     "speed": 0.9,
+     "heard": "Beast."
+    },
+    {
+     "say": "East.",
+     "speed": 0.9,
+     "heard": "least."
+    },
+    {
+     "say": "east.",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "east!",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "East!",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "east (from \"The word is east\")",
+     "speed": 0.9,
+     "heard": "East."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:tea",
+   "word": "tea",
+   "fixed": true,
+   "kept": "tea (from \"The word is tea\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "I see."
+    },
+    {
+     "say": "tea.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "tea!",
+     "speed": 0.9,
+     "heard": "See you"
+    },
+    {
+     "say": "Tea.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "tea.",
+     "speed": 0.8,
+     "heard": "At ease."
+    },
+    {
+     "say": "tea!",
+     "speed": 0.8,
+     "heard": "A tea."
+    },
+    {
+     "say": "Tea!",
+     "speed": 0.8,
+     "heard": "At ease."
+    },
+    {
+     "say": "tea (from \"The word is tea\")",
+     "speed": 0.9,
+     "heard": "tea."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:ear",
+   "word": "ear",
+   "fixed": true,
+   "kept": "ear (from \"The word is ear\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Here."
+    },
+    {
+     "say": "ear.",
+     "speed": 0.9,
+     "heard": "Here."
+    },
+    {
+     "say": "ear!",
+     "speed": 0.9,
+     "heard": "Dear."
+    },
+    {
+     "say": "Ear.",
+     "speed": 0.9,
+     "heard": "Here."
+    },
+    {
+     "say": "ear.",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "ear!",
+     "speed": 0.8,
+     "heard": "Dear."
+    },
+    {
+     "say": "Ear!",
+     "speed": 0.8,
+     "heard": "Dear."
+    },
+    {
+     "say": "ear (from \"The word is ear\")",
+     "speed": 0.9,
+     "heard": "ear."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fix",
+   "word": "fix",
+   "fixed": true,
+   "kept": "fix (from \"The word is fix\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vexx"
+    },
+    {
+     "say": "fix.",
+     "speed": 0.9,
+     "heard": "Vexx"
+    },
+    {
+     "say": "fix!",
+     "speed": 0.9,
+     "heard": "Vexx"
+    },
+    {
+     "say": "Fix.",
+     "speed": 0.9,
+     "heard": "Vexx"
+    },
+    {
+     "say": "fix.",
+     "speed": 0.8,
+     "heard": "Vexor"
+    },
+    {
+     "say": "fix!",
+     "speed": 0.8,
+     "heard": "Vex"
+    },
+    {
+     "say": "Fix!",
+     "speed": 0.8,
+     "heard": "Vex"
+    },
+    {
+     "say": "fix (from \"The word is fix\")",
+     "speed": 0.9,
+     "heard": "Fix."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:prove",
+   "word": "prove",
+   "fixed": true,
+   "kept": "prove!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Approved."
+    },
+    {
+     "say": "prove.",
+     "speed": 0.9,
+     "heard": "Approves."
+    },
+    {
+     "say": "prove!",
+     "speed": 0.9,
+     "heard": "Improves."
+    },
+    {
+     "say": "Prove.",
+     "speed": 0.9,
+     "heard": "Approved."
+    },
+    {
+     "say": "prove.",
+     "speed": 0.8,
+     "heard": "Approves."
+    },
+    {
+     "say": "prove!",
+     "speed": 0.8,
+     "heard": "Proves."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:quite",
+   "word": "quite",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Quite."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:shall",
+   "word": "shall",
+   "fixed": true,
+   "kept": "shall!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "I shall."
+    },
+    {
+     "say": "shall.",
+     "speed": 0.9,
+     "heard": "I shall."
+    },
+    {
+     "say": "shall!",
+     "speed": 0.9,
+     "heard": "Shall."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Yule"
+    },
+    {
+     "say": "you'll.",
+     "speed": 0.9,
+     "heard": "Yule"
+    },
+    {
+     "say": "you'll!",
+     "speed": 0.9,
+     "heard": "Yule"
+    },
+    {
+     "say": "You'll.",
+     "speed": 0.9,
+     "heard": "You all."
+    },
+    {
+     "say": "you'll.",
+     "speed": 0.8,
+     "heard": "Yule"
+    },
+    {
+     "say": "you'll!",
+     "speed": 0.8,
+     "heard": "Yule."
+    },
+    {
+     "say": "You'll!",
+     "speed": 0.8,
+     "heard": "You all."
+    },
+    {
+     "say": "you'll (from \"The word is you'll\")",
+     "speed": 0.9,
+     "heard": "Dior."
+    },
+    {
+     "say": "you'll (from \"The word is you'll\")",
+     "speed": 0.8,
+     "heard": "Deal."
+    },
+    {
+     "say": "you'll (from \"Now, you'll\")",
+     "speed": 0.9,
+     "heard": "YOL"
+    },
+    {
+     "say": "you'll (from \"Now, you'll\")",
+     "speed": 0.8,
+     "heard": "Yule."
+    },
+    {
+     "say": "you'll (from \"And then, you'll\")",
+     "speed": 0.9,
+     "heard": "Deal."
+    },
+    {
+     "say": "you'll (from \"And then, you'll\")",
+     "speed": 0.8,
+     "heard": "Yule."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:rained",
+   "word": "rained",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Rained."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:laid",
+   "word": "laid",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Laid."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:suit",
+   "word": "suit",
+   "fixed": true,
+   "kept": "suit (from \"The word is suit\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A suit."
+    },
+    {
+     "say": "suit.",
+     "speed": 0.9,
+     "heard": "A suit."
+    },
+    {
+     "say": "suit!",
+     "speed": 0.9,
+     "heard": "A suit."
+    },
+    {
+     "say": "Suit.",
+     "speed": 0.9,
+     "heard": "A suit."
+    },
+    {
+     "say": "suit.",
+     "speed": 0.8,
+     "heard": "A suit."
+    },
+    {
+     "say": "suit!",
+     "speed": 0.8,
+     "heard": "A suit."
+    },
+    {
+     "say": "Suit!",
+     "speed": 0.8,
+     "heard": "A suit."
+    },
+    {
+     "say": "suit (from \"The word is suit\")",
+     "speed": 0.9,
+     "heard": "Suit."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:favourite",
+   "word": "favourite",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "My favorite."
+    },
+    {
+     "say": "favourite.",
+     "speed": 0.9,
+     "heard": "Favorite."
+    },
+    {
+     "say": "favourite!",
+     "speed": 0.9,
+     "heard": "Favorite."
+    },
+    {
+     "say": "Favourite.",
+     "speed": 0.9,
+     "heard": "Favorite."
+    },
+    {
+     "say": "favourite.",
+     "speed": 0.8,
+     "heard": "Favorite"
+    },
+    {
+     "say": "favourite!",
+     "speed": 0.8,
+     "heard": "Favorite."
+    },
+    {
+     "say": "Favourite!",
+     "speed": 0.8,
+     "heard": "Favorite"
+    },
+    {
+     "say": "favourite (from \"The word is favourite\")",
+     "speed": 0.9,
+     "heard": "favorite."
+    },
+    {
+     "say": "favourite (from \"The word is favourite\")",
+     "speed": 0.8,
+     "heard": "favorite."
+    },
+    {
+     "say": "favourite (from \"Now, favourite\")",
+     "speed": 0.9,
+     "heard": "Favorite."
+    },
+    {
+     "say": "favourite (from \"Now, favourite\")",
+     "speed": 0.8,
+     "heard": "Favorite."
+    },
+    {
+     "say": "favourite (from \"And then, favourite\")",
+     "speed": 0.9,
+     "heard": "Favorite."
+    },
+    {
+     "say": "favourite (from \"And then, favourite\")",
+     "speed": 0.8,
+     "heard": "Favorite"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:cage",
+   "word": "cage",
+   "fixed": true,
+   "kept": "cage (from \"The word is cage\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Cave."
+    },
+    {
+     "say": "cage.",
+     "speed": 0.9,
+     "heard": "Okay."
+    },
+    {
+     "say": "cage!",
+     "speed": 0.9,
+     "heard": "Can't."
+    },
+    {
+     "say": "Cage.",
+     "speed": 0.9,
+     "heard": "Cave."
+    },
+    {
+     "say": "cage.",
+     "speed": 0.8,
+     "heard": "Kade."
+    },
+    {
+     "say": "cage!",
+     "speed": 0.8,
+     "heard": "Okay."
+    },
+    {
+     "say": "Cage!",
+     "speed": 0.8,
+     "heard": "Okay."
+    },
+    {
+     "say": "cage (from \"The word is cage\")",
+     "speed": 0.9,
+     "heard": "cage."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:worn",
+   "word": "worn",
+   "fixed": true,
+   "kept": "worn (from \"Now, worn\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Warn."
+    },
+    {
+     "say": "worn.",
+     "speed": 0.9,
+     "heard": "Warn."
+    },
+    {
+     "say": "worn!",
+     "speed": 0.9,
+     "heard": "Warn."
+    },
+    {
+     "say": "Worn.",
+     "speed": 0.9,
+     "heard": "Warn."
+    },
+    {
+     "say": "worn.",
+     "speed": 0.8,
+     "heard": "We warn."
+    },
+    {
+     "say": "worn!",
+     "speed": 0.8,
+     "heard": "We warn."
+    },
+    {
+     "say": "Worn!",
+     "speed": 0.8,
+     "heard": "We warn."
+    },
+    {
+     "say": "worn (from \"The word is worn\")",
+     "speed": 0.9,
+     "heard": "It's worn."
+    },
+    {
+     "say": "worn (from \"The word is worn\")",
+     "speed": 0.8,
+     "heard": "DORN."
+    },
+    {
+     "say": "worn (from \"Now, worn\")",
+     "speed": 0.9,
+     "heard": "Warn."
+    },
+    {
+     "say": "worn (from \"Now, worn\")",
+     "speed": 0.8,
+     "heard": "Worn"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:speech",
+   "word": "speech",
+   "fixed": true,
+   "kept": "speech (from \"The word is speech\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "a speech."
+    },
+    {
+     "say": "speech.",
+     "speed": 0.9,
+     "heard": "a speech."
+    },
+    {
+     "say": "speech!",
+     "speed": 0.9,
+     "heard": "as beach."
+    },
+    {
+     "say": "Speech.",
+     "speed": 0.9,
+     "heard": "a speech."
+    },
+    {
+     "say": "speech.",
+     "speed": 0.8,
+     "heard": "and speech."
+    },
+    {
+     "say": "speech!",
+     "speed": 0.8,
+     "heard": "and speech."
+    },
+    {
+     "say": "Speech!",
+     "speed": 0.8,
+     "heard": "As Beach."
+    },
+    {
+     "say": "speech (from \"The word is speech\")",
+     "speed": 0.9,
+     "heard": "Speech."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:wore",
+   "word": "wore",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "War."
+    },
+    {
+     "say": "wore.",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "wore!",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "Wore.",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "wore.",
+     "speed": 0.8,
+     "heard": "war."
+    },
+    {
+     "say": "wore!",
+     "speed": 0.8,
+     "heard": "You are."
+    },
+    {
+     "say": "Wore!",
+     "speed": 0.8,
+     "heard": "You are."
+    },
+    {
+     "say": "wore (from \"The word is wore\")",
+     "speed": 0.9,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"The word is wore\")",
+     "speed": 0.8,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"Now, wore\")",
+     "speed": 0.9,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"Now, wore\")",
+     "speed": 0.8,
+     "heard": "War."
+    },
+    {
+     "say": "wore (from \"And then, wore\")",
+     "speed": 0.9,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"And then, wore\")",
+     "speed": 0.8,
+     "heard": "War."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fought",
+   "word": "fought",
+   "fixed": true,
+   "kept": "fought (from \"The word is fought\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vought"
+    },
+    {
+     "say": "fought.",
+     "speed": 0.9,
+     "heard": "Vought"
+    },
+    {
+     "say": "fought!",
+     "speed": 0.9,
+     "heard": "Vought"
+    },
+    {
+     "say": "Fought.",
+     "speed": 0.9,
+     "heard": "Vought"
+    },
+    {
+     "say": "fought.",
+     "speed": 0.8,
+     "heard": "Vought"
+    },
+    {
+     "say": "fought!",
+     "speed": 0.8,
+     "heard": "Uvat"
+    },
+    {
+     "say": "Fought!",
+     "speed": 0.8,
+     "heard": "If art."
+    },
+    {
+     "say": "fought (from \"The word is fought\")",
+     "speed": 0.9,
+     "heard": "fought."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:travelled",
+   "word": "travelled",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Traveled"
+    },
+    {
+     "say": "travelled.",
+     "speed": 0.9,
+     "heard": "traveled"
+    },
+    {
+     "say": "travelled!",
+     "speed": 0.9,
+     "heard": "traveled,"
+    },
+    {
+     "say": "Travelled.",
+     "speed": 0.9,
+     "heard": "traveled"
+    },
+    {
+     "say": "travelled.",
+     "speed": 0.8,
+     "heard": "It traveled."
+    },
+    {
+     "say": "travelled!",
+     "speed": 0.8,
+     "heard": "traveled."
+    },
+    {
+     "say": "Travelled!",
+     "speed": 0.8,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"The word is travelled\")",
+     "speed": 0.9,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"The word is travelled\")",
+     "speed": 0.8,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"Now, travelled\")",
+     "speed": 0.9,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"Now, travelled\")",
+     "speed": 0.8,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"And then, travelled\")",
+     "speed": 0.9,
+     "heard": "traveled."
+    },
+    {
+     "say": "travelled (from \"And then, travelled\")",
+     "speed": 0.8,
+     "heard": "traveled."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:travelling",
+   "word": "travelling",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Traveling"
+    },
+    {
+     "say": "travelling.",
+     "speed": 0.9,
+     "heard": "Traveling"
+    },
+    {
+     "say": "travelling!",
+     "speed": 0.9,
+     "heard": "Traveling"
+    },
+    {
+     "say": "Travelling.",
+     "speed": 0.9,
+     "heard": "Traveling"
+    },
+    {
+     "say": "travelling.",
+     "speed": 0.8,
+     "heard": "Traveling"
+    },
+    {
+     "say": "travelling!",
+     "speed": 0.8,
+     "heard": "Traveling"
+    },
+    {
+     "say": "Travelling!",
+     "speed": 0.8,
+     "heard": "Traveling"
+    },
+    {
+     "say": "travelling (from \"The word is travelling\")",
+     "speed": 0.9,
+     "heard": "is traveling."
+    },
+    {
+     "say": "travelling (from \"The word is travelling\")",
+     "speed": 0.8,
+     "heard": "It's traveling."
+    },
+    {
+     "say": "travelling (from \"Now, travelling\")",
+     "speed": 0.9,
+     "heard": "Traveling."
+    },
+    {
+     "say": "travelling (from \"Now, travelling\")",
+     "speed": 0.8,
+     "heard": "Traveling."
+    },
+    {
+     "say": "travelling (from \"And then, travelling\")",
+     "speed": 0.9,
+     "heard": "Traveling."
+    },
+    {
+     "say": "travelling (from \"And then, travelling\")",
+     "speed": 0.8,
+     "heard": "Traveling."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:knee",
+   "word": "knee",
+   "fixed": true,
+   "kept": "knee (from \"Now, knee\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Nay."
+    },
+    {
+     "say": "knee.",
+     "speed": 0.9,
+     "heard": "Nay."
+    },
+    {
+     "say": "knee!",
+     "speed": 0.9,
+     "heard": "And me."
+    },
+    {
+     "say": "Knee.",
+     "speed": 0.9,
+     "heard": "Nay."
+    },
+    {
+     "say": "knee.",
+     "speed": 0.8,
+     "heard": "An A."
+    },
+    {
+     "say": "knee!",
+     "speed": 0.8,
+     "heard": "A knee."
+    },
+    {
+     "say": "Knee!",
+     "speed": 0.8,
+     "heard": "A knee."
+    },
+    {
+     "say": "knee (from \"The word is knee\")",
+     "speed": 0.9,
+     "heard": "Snee."
+    },
+    {
+     "say": "knee (from \"The word is knee\")",
+     "speed": 0.8,
+     "heard": "Snee."
+    },
+    {
+     "say": "knee (from \"Now, knee\")",
+     "speed": 0.9,
+     "heard": "Tony."
+    },
+    {
+     "say": "knee (from \"Now, knee\")",
+     "speed": 0.8,
+     "heard": "knee."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:slip",
+   "word": "slip",
+   "fixed": true,
+   "kept": "slip!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "ZLIP"
+    },
+    {
+     "say": "slip.",
+     "speed": 0.9,
+     "heard": "ZLIP"
+    },
+    {
+     "say": "slip!",
+     "speed": 0.9,
+     "heard": "Slip."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:sauce",
+   "word": "sauce",
+   "fixed": true,
+   "kept": "sauce (from \"The word is sauce\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is ours."
+    },
+    {
+     "say": "sauce.",
+     "speed": 0.9,
+     "heard": "...is ours."
+    },
+    {
+     "say": "sauce!",
+     "speed": 0.9,
+     "heard": "...is us."
+    },
+    {
+     "say": "Sauce.",
+     "speed": 0.9,
+     "heard": "is ours."
+    },
+    {
+     "say": "sauce.",
+     "speed": 0.8,
+     "heard": "Isn't us?"
+    },
+    {
+     "say": "sauce!",
+     "speed": 0.8,
+     "heard": "isn't us."
+    },
+    {
+     "say": "Sauce!",
+     "speed": 0.8,
+     "heard": "Isn't us."
+    },
+    {
+     "say": "sauce (from \"The word is sauce\")",
+     "speed": 0.9,
+     "heard": "Sauce."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:neighbour",
+   "word": "neighbour",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Neighbor"
+    },
+    {
+     "say": "neighbour.",
+     "speed": 0.9,
+     "heard": "Neighbor."
+    },
+    {
+     "say": "neighbour!",
+     "speed": 0.9,
+     "heard": "Neighbor."
+    },
+    {
+     "say": "Neighbour.",
+     "speed": 0.9,
+     "heard": "Neighbor"
+    },
+    {
+     "say": "neighbour.",
+     "speed": 0.8,
+     "heard": "The neighbor."
+    },
+    {
+     "say": "neighbour!",
+     "speed": 0.8,
+     "heard": "a neighbor."
+    },
+    {
+     "say": "Neighbour!",
+     "speed": 0.8,
+     "heard": "a neighbor."
+    },
+    {
+     "say": "neighbour (from \"The word is neighbour\")",
+     "speed": 0.9,
+     "heard": "his neighbor."
+    },
+    {
+     "say": "neighbour (from \"The word is neighbour\")",
+     "speed": 0.8,
+     "heard": "Neighbor."
+    },
+    {
+     "say": "neighbour (from \"Now, neighbour\")",
+     "speed": 0.9,
+     "heard": "neighbor."
+    },
+    {
+     "say": "neighbour (from \"Now, neighbour\")",
+     "speed": 0.8,
+     "heard": "neighbor."
+    },
+    {
+     "say": "neighbour (from \"And then, neighbour\")",
+     "speed": 0.9,
+     "heard": "Neighbor."
+    },
+    {
+     "say": "neighbour (from \"And then, neighbour\")",
+     "speed": 0.8,
+     "heard": "Neighbor."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:bored",
+   "word": "bored",
+   "fixed": true,
+   "kept": "bored!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Board"
+    },
+    {
+     "say": "bored.",
+     "speed": 0.9,
+     "heard": "Board"
+    },
+    {
+     "say": "bored!",
+     "speed": 0.9,
+     "heard": "Board."
+    },
+    {
+     "say": "Bored.",
+     "speed": 0.9,
+     "heard": "Board"
+    },
+    {
+     "say": "bored.",
+     "speed": 0.8,
+     "heard": "Board."
+    },
+    {
+     "say": "bored!",
+     "speed": 0.8,
+     "heard": "Bored"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:log",
+   "word": "log",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Log"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:stage",
+   "word": "stage",
+   "fixed": true,
+   "kept": "stage (from \"The word is stage\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Stay."
+    },
+    {
+     "say": "stage.",
+     "speed": 0.9,
+     "heard": "Stay."
+    },
+    {
+     "say": "stage!",
+     "speed": 0.9,
+     "heard": "Stay."
+    },
+    {
+     "say": "Stage.",
+     "speed": 0.9,
+     "heard": "Stay."
+    },
+    {
+     "say": "stage.",
+     "speed": 0.8,
+     "heard": "Stay"
+    },
+    {
+     "say": "stage!",
+     "speed": 0.8,
+     "heard": "Stay"
+    },
+    {
+     "say": "Stage!",
+     "speed": 0.8,
+     "heard": "Stay"
+    },
+    {
+     "say": "stage (from \"The word is stage\")",
+     "speed": 0.9,
+     "heard": "stage."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:dreamt",
+   "word": "dreamt",
+   "fixed": true,
+   "kept": "dreamt (from \"The word is dreamt\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "I dreamt."
+    },
+    {
+     "say": "dreamt.",
+     "speed": 0.9,
+     "heard": "I dreamt."
+    },
+    {
+     "say": "dreamt!",
+     "speed": 0.9,
+     "heard": "Dremt"
+    },
+    {
+     "say": "Dreamt.",
+     "speed": 0.9,
+     "heard": "I dreamt."
+    },
+    {
+     "say": "dreamt.",
+     "speed": 0.8,
+     "heard": "I dreamt."
+    },
+    {
+     "say": "dreamt!",
+     "speed": 0.8,
+     "heard": "I dreamt."
+    },
+    {
+     "say": "Dreamt!",
+     "speed": 0.8,
+     "heard": "I dreamt."
+    },
+    {
+     "say": "dreamt (from \"The word is dreamt\")",
+     "speed": 0.9,
+     "heard": "dreamt."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:teaching",
+   "word": "teaching",
+   "fixed": true,
+   "kept": "teaching!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Seaching"
+    },
+    {
+     "say": "teaching.",
+     "speed": 0.9,
+     "heard": "Seaching"
+    },
+    {
+     "say": "teaching!",
+     "speed": 0.9,
+     "heard": "Teaching"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:ordered",
+   "word": "ordered",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Ordered"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:noon",
+   "word": "noon",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "noon."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:oclock",
+   "word": "o'clock",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "o'clock"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:finest",
+   "word": "finest",
+   "fixed": true,
+   "kept": "finest!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vinest."
+    },
+    {
+     "say": "finest.",
+     "speed": 0.9,
+     "heard": "Vinest."
+    },
+    {
+     "say": "finest!",
+     "speed": 0.9,
+     "heard": "Vinest"
+    },
+    {
+     "say": "Finest.",
+     "speed": 0.9,
+     "heard": "Vinest."
+    },
+    {
+     "say": "finest.",
+     "speed": 0.8,
+     "heard": "Vinest"
+    },
+    {
+     "say": "finest!",
+     "speed": 0.8,
+     "heard": "Finest."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:plain",
+   "word": "plain",
+   "fixed": true,
+   "kept": "plain (from \"And then, plain\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A plane."
+    },
+    {
+     "say": "plain.",
+     "speed": 0.9,
+     "heard": "A plane."
+    },
+    {
+     "say": "plain!",
+     "speed": 0.9,
+     "heard": "A plane."
+    },
+    {
+     "say": "Plain.",
+     "speed": 0.9,
+     "heard": "A plane."
+    },
+    {
+     "say": "plain.",
+     "speed": 0.8,
+     "heard": "A plane."
+    },
+    {
+     "say": "plain!",
+     "speed": 0.8,
+     "heard": "A plane."
+    },
+    {
+     "say": "Plain!",
+     "speed": 0.8,
+     "heard": "A plane."
+    },
+    {
+     "say": "plain (from \"The word is plain\")",
+     "speed": 0.9,
+     "heard": "It's plain"
+    },
+    {
+     "say": "plain (from \"The word is plain\")",
+     "speed": 0.8,
+     "heard": "It's plain"
+    },
+    {
+     "say": "plain (from \"Now, plain\")",
+     "speed": 0.9,
+     "heard": "plane."
+    },
+    {
+     "say": "plain (from \"Now, plain\")",
+     "speed": 0.8,
+     "heard": "plane."
+    },
+    {
+     "say": "plain (from \"And then, plain\")",
+     "speed": 0.9,
+     "heard": "plane."
+    },
+    {
+     "say": "plain (from \"And then, plain\")",
+     "speed": 0.8,
+     "heard": "Plain."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:centre",
+   "word": "centre",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Center."
+    },
+    {
+     "say": "centre.",
+     "speed": 0.9,
+     "heard": "Center"
+    },
+    {
+     "say": "centre!",
+     "speed": 0.9,
+     "heard": "Center"
+    },
+    {
+     "say": "Centre.",
+     "speed": 0.9,
+     "heard": "Center."
+    },
+    {
+     "say": "centre.",
+     "speed": 0.8,
+     "heard": "A center."
+    },
+    {
+     "say": "centre!",
+     "speed": 0.8,
+     "heard": "Center"
+    },
+    {
+     "say": "Centre!",
+     "speed": 0.8,
+     "heard": "Center"
+    },
+    {
+     "say": "centre (from \"The word is centre\")",
+     "speed": 0.9,
+     "heard": "Center."
+    },
+    {
+     "say": "centre (from \"The word is centre\")",
+     "speed": 0.8,
+     "heard": "Center."
+    },
+    {
+     "say": "centre (from \"Now, centre\")",
+     "speed": 0.9,
+     "heard": "Center."
+    },
+    {
+     "say": "centre (from \"Now, centre\")",
+     "speed": 0.8,
+     "heard": "Center."
+    },
+    {
+     "say": "centre (from \"And then, centre\")",
+     "speed": 0.9,
+     "heard": "Center"
+    },
+    {
+     "say": "centre (from \"And then, centre\")",
+     "speed": 0.8,
+     "heard": "Center."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:fixed",
+   "word": "fixed",
+   "fixed": true,
+   "kept": "fixed (from \"The word is fixed\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vexed"
+    },
+    {
+     "say": "fixed.",
+     "speed": 0.9,
+     "heard": "Vexed"
+    },
+    {
+     "say": "fixed!",
+     "speed": 0.9,
+     "heard": "Vexed"
+    },
+    {
+     "say": "Fixed.",
+     "speed": 0.9,
+     "heard": "Vexed"
+    },
+    {
+     "say": "fixed.",
+     "speed": 0.8,
+     "heard": "Vexed"
+    },
+    {
+     "say": "fixed!",
+     "speed": 0.8,
+     "heard": "Vixed."
+    },
+    {
+     "say": "Fixed!",
+     "speed": 0.8,
+     "heard": "Vixed."
+    },
+    {
+     "say": "fixed (from \"The word is fixed\")",
+     "speed": 0.9,
+     "heard": "is fixed."
+    },
+    {
+     "say": "fixed (from \"The word is fixed\")",
+     "speed": 0.8,
+     "heard": "Fixed."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:sore",
+   "word": "sore",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Soar."
+    },
+    {
+     "say": "sore.",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore!",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "Sore.",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore.",
+     "speed": 0.8,
+     "heard": "I soar."
+    },
+    {
+     "say": "sore!",
+     "speed": 0.8,
+     "heard": "is sore."
+    },
+    {
+     "say": "Sore!",
+     "speed": 0.8,
+     "heard": "Isoar"
+    },
+    {
+     "say": "sore (from \"The word is sore\")",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore (from \"The word is sore\")",
+     "speed": 0.8,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore (from \"Now, sore\")",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore (from \"Now, sore\")",
+     "speed": 0.8,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore (from \"And then, sore\")",
+     "speed": 0.9,
+     "heard": "Soar."
+    },
+    {
+     "say": "sore (from \"And then, sore\")",
+     "speed": 0.8,
+     "heard": "Soar."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:pancake",
+   "word": "pancake",
+   "fixed": true,
+   "kept": "pancake (from \"The word is pancake\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Pantake"
+    },
+    {
+     "say": "pancake.",
+     "speed": 0.9,
+     "heard": "Pantake"
+    },
+    {
+     "say": "pancake!",
+     "speed": 0.9,
+     "heard": "Handtake."
+    },
+    {
+     "say": "Pancake.",
+     "speed": 0.9,
+     "heard": "Pantake"
+    },
+    {
+     "say": "pancake.",
+     "speed": 0.8,
+     "heard": "Pantake"
+    },
+    {
+     "say": "pancake!",
+     "speed": 0.8,
+     "heard": "Pantake"
+    },
+    {
+     "say": "Pancake!",
+     "speed": 0.8,
+     "heard": "Pantake"
+    },
+    {
+     "say": "pancake (from \"The word is pancake\")",
+     "speed": 0.9,
+     "heard": "Pancake."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:lined",
+   "word": "lined",
+   "fixed": true,
+   "kept": "lined (from \"The word is lined\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Aligned."
+    },
+    {
+     "say": "lined.",
+     "speed": 0.9,
+     "heard": "Aligned."
+    },
+    {
+     "say": "lined!",
+     "speed": 0.9,
+     "heard": "aligned."
+    },
+    {
+     "say": "Lined.",
+     "speed": 0.9,
+     "heard": "Aligned."
+    },
+    {
+     "say": "lined.",
+     "speed": 0.8,
+     "heard": "Aligned."
+    },
+    {
+     "say": "lined!",
+     "speed": 0.8,
+     "heard": "Aligned."
+    },
+    {
+     "say": "Lined!",
+     "speed": 0.8,
+     "heard": "Aligned."
+    },
+    {
+     "say": "lined (from \"The word is lined\")",
+     "speed": 0.9,
+     "heard": "Lined."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:favour",
+   "word": "favour",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Favour"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:tyre",
+   "word": "tyre",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Tire."
+    },
+    {
+     "say": "tyre.",
+     "speed": 0.9,
+     "heard": "Tire."
+    },
+    {
+     "say": "tyre!",
+     "speed": 0.9,
+     "heard": "Tire."
+    },
+    {
+     "say": "Tyre.",
+     "speed": 0.9,
+     "heard": "Tire."
+    },
+    {
+     "say": "tyre.",
+     "speed": 0.8,
+     "heard": "is higher."
+    },
+    {
+     "say": "tyre!",
+     "speed": 0.8,
+     "heard": "is higher."
+    },
+    {
+     "say": "Tyre!",
+     "speed": 0.8,
+     "heard": "is higher."
+    },
+    {
+     "say": "tyre (from \"The word is tyre\")",
+     "speed": 0.9,
+     "heard": "higher."
+    },
+    {
+     "say": "tyre (from \"The word is tyre\")",
+     "speed": 0.8,
+     "heard": "tire."
+    },
+    {
+     "say": "tyre (from \"Now, tyre\")",
+     "speed": 0.9,
+     "heard": "Tire."
+    },
+    {
+     "say": "tyre (from \"Now, tyre\")",
+     "speed": 0.8,
+     "heard": "Tire."
+    },
+    {
+     "say": "tyre (from \"And then, tyre\")",
+     "speed": 0.9,
+     "heard": "tire."
+    },
+    {
+     "say": "tyre (from \"And then, tyre\")",
+     "speed": 0.8,
+     "heard": "Tire."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:skate",
+   "word": "skate",
+   "fixed": true,
+   "kept": "skate (from \"The word is skate\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Escape"
+    },
+    {
+     "say": "skate.",
+     "speed": 0.9,
+     "heard": "Escape"
+    },
+    {
+     "say": "skate!",
+     "speed": 0.9,
+     "heard": "Escape"
+    },
+    {
+     "say": "Skate.",
+     "speed": 0.9,
+     "heard": "Escape"
+    },
+    {
+     "say": "skate.",
+     "speed": 0.8,
+     "heard": "S-gate"
+    },
+    {
+     "say": "skate!",
+     "speed": 0.8,
+     "heard": "S-gate"
+    },
+    {
+     "say": "Skate!",
+     "speed": 0.8,
+     "heard": "S-gate"
+    },
+    {
+     "say": "skate (from \"The word is skate\")",
+     "speed": 0.9,
+     "heard": "Skate"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:steam",
+   "word": "steam",
+   "fixed": true,
+   "kept": "steam (from \"The word is steam\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Esteem"
+    },
+    {
+     "say": "steam.",
+     "speed": 0.9,
+     "heard": "Esteem"
+    },
+    {
+     "say": "steam!",
+     "speed": 0.9,
+     "heard": "Esteem"
+    },
+    {
+     "say": "Steam.",
+     "speed": 0.9,
+     "heard": "Esteem"
+    },
+    {
+     "say": "steam.",
+     "speed": 0.8,
+     "heard": "Esteem"
+    },
+    {
+     "say": "steam!",
+     "speed": 0.8,
+     "heard": "Esteem"
+    },
+    {
+     "say": "Steam!",
+     "speed": 0.8,
+     "heard": "Esteem"
+    },
+    {
+     "say": "steam (from \"The word is steam\")",
+     "speed": 0.9,
+     "heard": "Steam"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:sprang",
+   "word": "sprang",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Sprang"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:slipped",
+   "word": "slipped",
+   "fixed": true,
+   "kept": "slipped (from \"The word is slipped\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is lipped"
+    },
+    {
+     "say": "slipped.",
+     "speed": 0.9,
+     "heard": "is lipped"
+    },
+    {
+     "say": "slipped!",
+     "speed": 0.9,
+     "heard": "is lipped."
+    },
+    {
+     "say": "Slipped.",
+     "speed": 0.9,
+     "heard": "is lipped"
+    },
+    {
+     "say": "slipped.",
+     "speed": 0.8,
+     "heard": "is lipped."
+    },
+    {
+     "say": "slipped!",
+     "speed": 0.8,
+     "heard": "is lipped."
+    },
+    {
+     "say": "Slipped!",
+     "speed": 0.8,
+     "heard": "is lipped."
+    },
+    {
+     "say": "slipped (from \"The word is slipped\")",
+     "speed": 0.9,
+     "heard": "slipped."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:blond",
+   "word": "blond",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Blonde"
+    },
+    {
+     "say": "blond.",
+     "speed": 0.9,
+     "heard": "Blonde"
+    },
+    {
+     "say": "blond!",
+     "speed": 0.9,
+     "heard": "Blonde"
+    },
+    {
+     "say": "Blond.",
+     "speed": 0.9,
+     "heard": "Blonde"
+    },
+    {
+     "say": "blond.",
+     "speed": 0.8,
+     "heard": "A blonde."
+    },
+    {
+     "say": "blond!",
+     "speed": 0.8,
+     "heard": "A blonde."
+    },
+    {
+     "say": "Blond!",
+     "speed": 0.8,
+     "heard": "A blonde."
+    },
+    {
+     "say": "blond (from \"The word is blond\")",
+     "speed": 0.9,
+     "heard": "It's blonde."
+    },
+    {
+     "say": "blond (from \"The word is blond\")",
+     "speed": 0.8,
+     "heard": "Blonde."
+    },
+    {
+     "say": "blond (from \"Now, blond\")",
+     "speed": 0.9,
+     "heard": "Blunt."
+    },
+    {
+     "say": "blond (from \"Now, blond\")",
+     "speed": 0.8,
+     "heard": "Blonde"
+    },
+    {
+     "say": "blond (from \"And then, blond\")",
+     "speed": 0.9,
+     "heard": "Blonde"
+    },
+    {
+     "say": "blond (from \"And then, blond\")",
+     "speed": 0.8,
+     "heard": "Blonde."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:shut",
+   "word": "shut",
+   "fixed": true,
+   "kept": "shut.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "You shot."
+    },
+    {
+     "say": "shut.",
+     "speed": 0.9,
+     "heard": "Shut."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Eshile."
+    },
+    {
+     "say": "she'll.",
+     "speed": 0.9,
+     "heard": "Eshile."
+    },
+    {
+     "say": "she'll!",
+     "speed": 0.9,
+     "heard": "Ashil."
+    },
+    {
+     "say": "She'll.",
+     "speed": 0.9,
+     "heard": "Isil."
+    },
+    {
+     "say": "she'll.",
+     "speed": 0.8,
+     "heard": "Eshiel"
+    },
+    {
+     "say": "she'll!",
+     "speed": 0.8,
+     "heard": "Eshiel"
+    },
+    {
+     "say": "She'll!",
+     "speed": 0.8,
+     "heard": "Isil."
+    },
+    {
+     "say": "she'll (from \"The word is she'll\")",
+     "speed": 0.9,
+     "heard": "Sheol."
+    },
+    {
+     "say": "she'll (from \"The word is she'll\")",
+     "speed": 0.8,
+     "heard": "Sheol."
+    },
+    {
+     "say": "she'll (from \"Now, she'll\")",
+     "speed": 0.9,
+     "heard": "Sheol."
+    },
+    {
+     "say": "she'll (from \"Now, she'll\")",
+     "speed": 0.8,
+     "heard": "Sheol."
+    },
+    {
+     "say": "she'll (from \"And then, she'll\")",
+     "speed": 0.9,
+     "heard": "Sheol."
+    },
+    {
+     "say": "she'll (from \"And then, she'll\")",
+     "speed": 0.8,
+     "heard": "SHIELD"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:whos",
+   "word": "who's",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Who's?"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:itll",
+   "word": "it'll",
+   "fixed": true,
+   "kept": "it'll (from \"The word is it'll\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Get all."
+    },
+    {
+     "say": "it'll.",
+     "speed": 0.9,
+     "heard": "Get all."
+    },
+    {
+     "say": "it'll!",
+     "speed": 0.9,
+     "heard": "It all."
+    },
+    {
+     "say": "It'll.",
+     "speed": 0.9,
+     "heard": "Get all."
+    },
+    {
+     "say": "it'll.",
+     "speed": 0.8,
+     "heard": "Little."
+    },
+    {
+     "say": "it'll!",
+     "speed": 0.8,
+     "heard": "Little."
+    },
+    {
+     "say": "It'll!",
+     "speed": 0.8,
+     "heard": "a little"
+    },
+    {
+     "say": "it'll (from \"The word is it'll\")",
+     "speed": 0.9,
+     "heard": "It all."
+    },
+    {
+     "say": "it'll (from \"The word is it'll\")",
+     "speed": 0.8,
+     "heard": "It'll."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:lips",
+   "word": "lips",
+   "fixed": true,
+   "kept": "lips (from \"The word is lips\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Ellipse"
+    },
+    {
+     "say": "lips.",
+     "speed": 0.9,
+     "heard": "Ellipse"
+    },
+    {
+     "say": "lips!",
+     "speed": 0.9,
+     "heard": "Ellipse"
+    },
+    {
+     "say": "Lips.",
+     "speed": 0.9,
+     "heard": "Ellipse"
+    },
+    {
+     "say": "lips.",
+     "speed": 0.8,
+     "heard": "ellipse"
+    },
+    {
+     "say": "lips!",
+     "speed": 0.8,
+     "heard": "ellipse"
+    },
+    {
+     "say": "Lips!",
+     "speed": 0.8,
+     "heard": "ellipse"
+    },
+    {
+     "say": "lips (from \"The word is lips\")",
+     "speed": 0.9,
+     "heard": "Lips."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:borrow",
+   "word": "borrow",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Borrow."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:pyjamas",
+   "word": "pyjamas",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Pyjamas"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:coloured",
+   "word": "coloured",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Colored."
+    },
+    {
+     "say": "coloured.",
+     "speed": 0.9,
+     "heard": "Colored."
+    },
+    {
+     "say": "coloured!",
+     "speed": 0.9,
+     "heard": "Colored."
+    },
+    {
+     "say": "Coloured.",
+     "speed": 0.9,
+     "heard": "Colored."
+    },
+    {
+     "say": "coloured.",
+     "speed": 0.8,
+     "heard": "Colored."
+    },
+    {
+     "say": "coloured!",
+     "speed": 0.8,
+     "heard": "Colored."
+    },
+    {
+     "say": "Coloured!",
+     "speed": 0.8,
+     "heard": "Colored."
+    },
+    {
+     "say": "coloured (from \"The word is coloured\")",
+     "speed": 0.9,
+     "heard": "colored."
+    },
+    {
+     "say": "coloured (from \"The word is coloured\")",
+     "speed": 0.8,
+     "heard": "It's colored."
+    },
+    {
+     "say": "coloured (from \"Now, coloured\")",
+     "speed": 0.9,
+     "heard": "colored."
+    },
+    {
+     "say": "coloured (from \"Now, coloured\")",
+     "speed": 0.8,
+     "heard": "colored."
+    },
+    {
+     "say": "coloured (from \"And then, coloured\")",
+     "speed": 0.9,
+     "heard": "colored."
+    },
+    {
+     "say": "coloured (from \"And then, coloured\")",
+     "speed": 0.8,
+     "heard": "colored."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:colourful",
+   "word": "colourful",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful.",
+     "speed": 0.9,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful!",
+     "speed": 0.9,
+     "heard": "Colorful."
+    },
+    {
+     "say": "Colourful.",
+     "speed": 0.9,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful.",
+     "speed": 0.8,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful!",
+     "speed": 0.8,
+     "heard": "Colorful."
+    },
+    {
+     "say": "Colourful!",
+     "speed": 0.8,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful (from \"The word is colourful\")",
+     "speed": 0.9,
+     "heard": "It's colorful."
+    },
+    {
+     "say": "colourful (from \"The word is colourful\")",
+     "speed": 0.8,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful (from \"Now, colourful\")",
+     "speed": 0.9,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful (from \"Now, colourful\")",
+     "speed": 0.8,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful (from \"And then, colourful\")",
+     "speed": 0.9,
+     "heard": "Colorful."
+    },
+    {
+     "say": "colourful (from \"And then, colourful\")",
+     "speed": 0.8,
+     "heard": "Colorful."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:splash",
+   "word": "splash",
+   "fixed": true,
+   "kept": "splash (from \"The word is splash\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is Splash."
+    },
+    {
+     "say": "splash.",
+     "speed": 0.9,
+     "heard": "is Splash."
+    },
+    {
+     "say": "splash!",
+     "speed": 0.9,
+     "heard": "is Splash."
+    },
+    {
+     "say": "Splash.",
+     "speed": 0.9,
+     "heard": "is Splash."
+    },
+    {
+     "say": "splash.",
+     "speed": 0.8,
+     "heard": "is Splash."
+    },
+    {
+     "say": "splash!",
+     "speed": 0.8,
+     "heard": "is Blash"
+    },
+    {
+     "say": "Splash!",
+     "speed": 0.8,
+     "heard": "is Splash."
+    },
+    {
+     "say": "splash (from \"The word is splash\")",
+     "speed": 0.9,
+     "heard": "Splash."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:wheres",
+   "word": "where's",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Where's?"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:merry",
+   "word": "merry",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Mary."
+    },
+    {
+     "say": "merry.",
+     "speed": 0.9,
+     "heard": "Mary."
+    },
+    {
+     "say": "merry!",
+     "speed": 0.9,
+     "heard": "Mary."
+    },
+    {
+     "say": "Merry.",
+     "speed": 0.9,
+     "heard": "Mary."
+    },
+    {
+     "say": "merry.",
+     "speed": 0.8,
+     "heard": "Mary."
+    },
+    {
+     "say": "merry!",
+     "speed": 0.8,
+     "heard": "Mary."
+    },
+    {
+     "say": "Merry!",
+     "speed": 0.8,
+     "heard": "Mary"
+    },
+    {
+     "say": "merry (from \"The word is merry\")",
+     "speed": 0.9,
+     "heard": "It's Mary."
+    },
+    {
+     "say": "merry (from \"The word is merry\")",
+     "speed": 0.8,
+     "heard": "It's Mary."
+    },
+    {
+     "say": "merry (from \"Now, merry\")",
+     "speed": 0.9,
+     "heard": "Mary."
+    },
+    {
+     "say": "merry (from \"Now, merry\")",
+     "speed": 0.8,
+     "heard": "Mary."
+    },
+    {
+     "say": "merry (from \"And then, merry\")",
+     "speed": 0.9,
+     "heard": "Mary's"
+    },
+    {
+     "say": "merry (from \"And then, merry\")",
+     "speed": 0.8,
+     "heard": "Mary's."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:goose",
+   "word": "goose",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Goose."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Alone."
+    },
+    {
+     "say": "lone.",
+     "speed": 0.9,
+     "heard": "Alone."
+    },
+    {
+     "say": "lone!",
+     "speed": 0.9,
+     "heard": "Alone."
+    },
+    {
+     "say": "Lone.",
+     "speed": 0.9,
+     "heard": "Alone."
+    },
+    {
+     "say": "lone.",
+     "speed": 0.8,
+     "heard": "alone."
+    },
+    {
+     "say": "lone!",
+     "speed": 0.8,
+     "heard": "alone."
+    },
+    {
+     "say": "Lone!",
+     "speed": 0.8,
+     "heard": "alone."
+    },
+    {
+     "say": "lone (from \"The word is lone\")",
+     "speed": 0.9,
+     "heard": "Sloan."
+    },
+    {
+     "say": "lone (from \"The word is lone\")",
+     "speed": 0.8,
+     "heard": "Sloan."
+    },
+    {
+     "say": "lone (from \"Now, lone\")",
+     "speed": 0.9,
+     "heard": "alone."
+    },
+    {
+     "say": "lone (from \"Now, lone\")",
+     "speed": 0.8,
+     "heard": "alone."
+    },
+    {
+     "say": "lone (from \"And then, lone\")",
+     "speed": 0.9,
+     "heard": "loaned."
+    },
+    {
+     "say": "lone (from \"And then, lone\")",
+     "speed": 0.8,
+     "heard": "Sloan."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:chess",
+   "word": "chess",
+   "fixed": true,
+   "kept": "chess!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Jess."
+    },
+    {
+     "say": "chess.",
+     "speed": 0.9,
+     "heard": "Jess."
+    },
+    {
+     "say": "chess!",
+     "speed": 0.9,
+     "heard": "Chess."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:colouring",
+   "word": "colouring",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring.",
+     "speed": 0.9,
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring!",
+     "speed": 0.9,
+     "heard": "Coloring"
+    },
+    {
+     "say": "Colouring.",
+     "speed": 0.9,
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring.",
+     "speed": 0.8,
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring!",
+     "speed": 0.8,
+     "heard": "Coloring"
+    },
+    {
+     "say": "Colouring!",
+     "speed": 0.8,
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring (from \"The word is colouring\")",
+     "speed": 0.9,
+     "heard": "It's coloring."
+    },
+    {
+     "say": "colouring (from \"The word is colouring\")",
+     "speed": 0.8,
+     "heard": "coloring."
+    },
+    {
+     "say": "colouring (from \"Now, colouring\")",
+     "speed": 0.9,
+     "heard": "Coloring."
+    },
+    {
+     "say": "colouring (from \"Now, colouring\")",
+     "speed": 0.8,
+     "heard": "Coloring."
+    },
+    {
+     "say": "colouring (from \"And then, colouring\")",
+     "speed": 0.9,
+     "heard": "Coloring"
+    },
+    {
+     "say": "colouring (from \"And then, colouring\")",
+     "speed": 0.8,
+     "heard": "Coloring"
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:flour",
+   "word": "flour",
+   "fixed": true,
+   "kept": "flour (from \"The word is flour\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Flower."
+    },
+    {
+     "say": "flour.",
+     "speed": 0.9,
+     "heard": "Flower."
+    },
+    {
+     "say": "flour!",
+     "speed": 0.9,
+     "heard": "Flower."
+    },
+    {
+     "say": "Flour.",
+     "speed": 0.9,
+     "heard": "Flower."
+    },
+    {
+     "say": "flour.",
+     "speed": 0.8,
+     "heard": "Flower."
+    },
+    {
+     "say": "flour!",
+     "speed": 0.8,
+     "heard": "Flower"
+    },
+    {
+     "say": "Flour!",
+     "speed": 0.8,
+     "heard": "Flower"
+    },
+    {
+     "say": "flour (from \"The word is flour\")",
+     "speed": 0.9,
+     "heard": "Flour."
+    }
+   ]
+  },
+  {
+   "id": "story:next1000:w:theatre",
+   "word": "theatre",
+   "fixed": true,
+   "kept": "theatre (from \"The word is theatre\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Theater."
+    },
+    {
+     "say": "theatre.",
+     "speed": 0.9,
+     "heard": "Theater."
+    },
+    {
+     "say": "theatre!",
+     "speed": 0.9,
+     "heard": "Theater."
+    },
+    {
+     "say": "Theatre.",
+     "speed": 0.9,
+     "heard": "Theater."
+    },
+    {
+     "say": "theatre.",
+     "speed": 0.8,
+     "heard": "Theater."
+    },
+    {
+     "say": "theatre!",
+     "speed": 0.8,
+     "heard": "Theater"
+    },
+    {
+     "say": "Theatre!",
+     "speed": 0.8,
+     "heard": "Theater"
+    },
+    {
+     "say": "theatre (from \"The word is theatre\")",
+     "speed": 0.9,
+     "heard": "Theatre."
+    }
+   ]
+  }
+ ]
+}
