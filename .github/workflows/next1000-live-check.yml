@@ -1,0 +1,28 @@
+name: Verify live words 1001-2000
+on:
+  push:
+    branches: [claude/next1000-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: b81751f5b861c164315fcad19ec8709af3481828
+      - name: Compare live files with merge b81751f
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          bad=0; n=0
+          for f in index.html content.js game-core.js app.js assets/narration/next1000-voice.js \
+            assets/narration/next1000-words/manifest.js assets/narration/next1000-sentences/manifest.js assets/narration/next1000-fix/manifest.js \
+            $(git ls-files assets/narration/next1000-fix/*.mp3) \
+            $(git ls-files 'assets/narration/next1000-words/*.mp3' | awk 'NR%40==1') \
+            $(git ls-files 'assets/narration/next1000-sentences/*.mp3' | awk 'NR%40==1'); do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="next1000-20261211-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
