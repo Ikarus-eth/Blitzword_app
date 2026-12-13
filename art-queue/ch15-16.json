@@ -269,9 +269,16 @@
         "Big Jet on a train roof"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e02a42339d09fdf239e464825e78c82b81f712075c57628851d14d697aed9602",
+      "generatedAt": "2026-12-13T15:57:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-thu-b",
