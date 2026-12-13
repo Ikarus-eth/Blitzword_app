@@ -1,0 +1,51 @@
+{
+ "model": "whisper small.en",
+ "checked": 6,
+ "matched_in_group": 6,
+ "matched_either": 6,
+ "retake": [],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:orangutan",
+   "word": "orangutan",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:arms",
+   "word": "arms",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:orangutans",
+   "word": "orangutans",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:neck",
+   "word": "neck",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:longer",
+   "word": "longer",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wide",
+   "word": "wide",
+   "heard_in_group": "orangutan, arms, orangutans, neck, longer, wide.",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}
