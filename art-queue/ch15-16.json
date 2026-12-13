@@ -520,9 +520,16 @@
         "Artus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "422d38c1ed250c236a4cf76d7656d03f7ee143814862c884541e2264811275b8",
+      "generatedAt": "2026-12-13T16:14:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-nurse-a",
