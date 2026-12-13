@@ -38,7 +38,9 @@ test('new creature vote: batch 4 (7 December), 30 ChatGPT-painted creatures, thr
   assert.equal(catalog.reviewId, Core.REVIEW_ID);
   assert.match(fs.readFileSync(path.join(__dirname, '../assets/new-creatures-vote/review.js'), 'utf8'), /blitzword-new-creatures-20261207-v1/);
   assert.deepEqual(catalog.entities.map(e => e.key), ['lion', 'gorilla', 'orangutan', 'rhino', 'hippo', 'giraffe', 'crocodile', 'komodo', 'meerkat', 'kangaroo', 'koala', 'platypus', 'red-panda', 'sloth', 'tarsier', 'toucan', 'flamingo', 'hummingbird', 'penguin', 'walrus', 'mammoth', 'narwhal', 'orca', 'manta-ray', 'seahorse', 'jellyfish', 'anglerfish', 'pterodactyl', 'ankylosaurus', 't-rex']);
-  const existing = new Set(Object.keys(Missions.lore).map(id => id.split('-').pop()));
+  // Batch 4 winners joined the game on 13 December 2026 (approved-20261213); the check is against creatures from before the vote.
+  const december = new Set(require('../assets/enemies/approved-20261213/roster.js').december.map(e => e.id));
+  const existing = new Set(Object.keys(Missions.lore).filter(id => !december.has(id)).map(id => id.split('-').pop()));
   const files = new Set();
   for (const entity of catalog.entities) {
     assert.ok(!existing.has(entity.key.split('-').pop()), entity.name + ' repeats an existing species');
