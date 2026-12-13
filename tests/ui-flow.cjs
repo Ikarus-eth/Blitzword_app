@@ -13,6 +13,7 @@ function boot(saved,options={}){
  window.BlitzEnemyArt=require(root+'enemy-art');
  window.BlitzApprovedEnemies=require(root+'assets/enemies/approved-20261129/roster');
  if(options.storyVoice)window.BlitzStoryVoice={clips:options.storyVoice};
+ if(options.storyRecorder)window.BlitzStoryRecorder=options.storyRecorder;
  window.matchMedia=()=>({matches:!!options.reducedMotion,addEventListener(){},removeEventListener(){}});
  if(options.geometry)window.HTMLElement.prototype.getBoundingClientRect=function(){const r=this.id==='battleHeroImg'?[30,230,270,410]:this.id==='enemyFace'?[680,330,290,290]:this.classList.contains('battlePip')?[280,420,180,190]:[0,0,1024,768];return {left:r[0],top:r[1],width:r[2],height:r[3],right:r[0]+r[2],bottom:r[1]+r[3]};};
  Object.defineProperty(window.HTMLSelectElement.prototype,'value',{configurable:true,get(){return this.querySelector('option[selected]')?.value||this.firstElementChild?.value||''},set(value){for(const option of this.querySelectorAll('option'))option.removeAttribute('selected');[...this.querySelectorAll('option')].find(option=>option.value===value)?.setAttribute('selected','');}});
@@ -1728,3 +1729,24 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
  assert.ok(missionButton(ui,'Look at page '+q.page));
  console.log('PASS reading safeguards: three rushed pages show Slow down and lengthen the wait; after a miss the answers stay locked until a look-back');
 }
+// Story read-aloud (13 December 2026): the reader offers "Read aloud and record" on story pages, hands each page's text to the
+// recorder, passes word taps on as help, and stops recording at the questions.
+(async()=>{
+ const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
+ const calls=[];let on=null;
+ const recorder={supported:()=>true,active:info=>!!on&&(!info||info.missionId===on.missionId&&info.storyId===on.storyId),start:async info=>{calls.push(['start',info.page,info.text,info.pages]);on=info;return true;},page:info=>{calls.push(['page',info.page]);return true;},stop:()=>{if(on)calls.push(['stop']);on=null;},tap:w=>calls.push(['tap',w])};
+ const ui=boot(s,{adventures:true,heldNarration:true,storyRecorder:recorder});ui.click(ui.get('missionResume'));ui.click(ui.get('growthStartQuest'));ui.click(missionButton(ui,'Read the story'));
+ const st=A.currentStory(ui.state()),mic=()=>ui.get('mission').querySelector('.storyMic');
+ assert.equal(mic().textContent,'🎤 Read aloud and record');
+ ui.click(mic());await new Promise(r=>setTimeout(r,0));
+ assert.equal(calls[0][0],'start');assert.equal(calls[0][1],0);assert.equal(calls[0][2],st.pages[0].join('\n'));assert.equal(calls[0][3],st.pages.length);
+ assert.equal(mic().textContent,'● Recording · tap to stop');assert.ok(mic().classList.contains('recording'));
+ ui.click(ui.get('mission').querySelector('.storyText .storyWord'));assert.equal(calls.filter(c=>c[0]==='tap').length,1,'a word tap is noted as help');
+ for(let p=0;p<st.pages.length-1;p++){ui.elapse(A.storyPageWait(st,p)+5000);ui.click(missionButton(ui,'Next page →'));assert.deepEqual(calls.at(-1),['page',p+1]);}
+ ui.elapse(A.storyPageWait(st,st.pages.length-1)+5000);ui.click(missionButton(ui,'I read it! Answer 3 questions'));
+ assert.deepEqual(calls.at(-1),['stop'],'recording stops at the questions');assert.equal(ui.get('mission').querySelector('.storyMic'),null);
+ console.log('PASS story read-aloud: record button on story pages, page text and page turns go to the recorder, word taps noted, stops at the questions');
+})().catch(e=>{console.error(e);process.exit(1);});
+

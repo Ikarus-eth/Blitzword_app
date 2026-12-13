@@ -296,7 +296,7 @@
     function tappableText(text,cls='storyParagraph'){
       const row=el('p',cls),stretch=stretchWords(),fresh=newWords();ctx.dragonText(text).split(/(\s+)/).forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){row.append(document.createTextNode(token));return;}
         if(!/[A-Za-z]/.test(token)){row.append(document.createTextNode(token));return;}
-        const key=storyKey(token),isNew=fresh.has(key),b=button(token,isNew?'storyWord newWord':stretch.has(key)?'storyWord stretchWord':'storyWord',()=>openStoryWord(token));b.setAttribute('aria-label',(isNew?'New word. Hear ':'Hear ')+token.replace(/[^A-Za-z’']/g,''));row.append(b);});
+        const key=storyKey(token),isNew=fresh.has(key),b=button(token,isNew?'storyWord newWord':stretch.has(key)?'storyWord stretchWord':'storyWord',()=>{window.BlitzStoryRecorder?.tap(token);openStoryWord(token);});b.setAttribute('aria-label',(isNew?'New word. Hear ':'Hear ')+token.replace(/[^A-Za-z’']/g,''));row.append(b);});
       return row;
     }
     function previewClip(m,w){const key='story:'+(m.voiceSet||m.campaign)+':w:'+w.toLowerCase();return window.BlitzStoryVoice?.clips?.[key]?key:null;}
@@ -349,7 +349,21 @@
             setTimeout(()=>{if(!forward.isConnected)return;forward.disabled=false;forward.classList.remove('storyWait');},left);}
         }
         panel.append(nav);
+        // Story read-aloud (13 December 2026): while recording, every page he reads aloud is saved as one clip on this device.
+        const R=window.BlitzStoryRecorder;
+        if(R?.supported?.()&&r.stage==='read'){
+          const info={missionId:m.id,storyId:st.id||String(r.which),title:st.title,campaign:m.campaign,page:r.page,pages:st.pages.length,text:st.pages[r.page].map(p=>ctx.dragonText(p)).join('\n'),replay:!!c.replay};
+          const on=R.active(info);if(on)R.page(info,panel);else if(R.active())R.stop();
+          const mic=button(on?'● Recording · tap to stop':'🎤 Read aloud and record','storyMic'+(on?' recording':''),async()=>{
+            if(!mic.isConnected||!ctx.active())return;if(R.active(info)){R.stop();renderMission();return;}
+            mic.disabled=true;const ok=await R.start(info,panel);
+            if(!ok&&ctx.active())window.BlitzFeedback.show({kind:'retry',title:'The microphone is off',message:'Ask a grown-up to allow the microphone for BlitzWord, then try again.',actions:[{label:'OK'}]});
+            if(!panel.isConnected){R.stop();return;}if(ctx.active())renderMission();});
+          mic.setAttribute('aria-pressed',String(on));panel.append(mic);
+          if(on)panel.append(el('p','storyTip storyMicTip','Read the page out loud. Turning the page saves it. The recording stops at the questions.'));
+        }else window.BlitzStoryRecorder?.stop?.();
       }else{
+        window.BlitzStoryRecorder?.stop?.();
         const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,'What happened?'));
         panel.append(tappableText(q.prompt,'storyQuestion'));
         if(!A.isGrowth(m.id)&&!c.replay)panel.append(el('p','storyTip',r.wrong?'Look at the page again, then try again.':'Right the first time gives the most XP. All right the first time: a bonus!'));

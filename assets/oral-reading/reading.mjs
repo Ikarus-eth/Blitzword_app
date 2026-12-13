@@ -67,7 +67,7 @@ function recognize(file,meta,auth){return new Promise((resolve,reject)=>{const s
  });}
 async function savePending(){if(!pending||active)return;const m=pairing();if(pending.deviceId!==m.deviceId)throw new Error('This pending result belongs to a different connection.');active=true;$('#retry').disabled=true;try{const ack=await request('report',{id:pending.meta.id,phrases:pending.phrases});if(!ack.saved||ack.id!==pending.meta.id)throw new Error('The saved result was not confirmed.');show(analyze(pending.meta,pending.phrases),true);savedId=pending.meta.id;localStorage.removeItem(PENDING);pending=null;autoWanted=false;draftStage='saved';await clearDraft();$('#retry').hidden=true;say(sky?'Your message is saved! You can go back to the adventure.':'Saved. This recording is now available with his shared progress for assessment.');}catch(e){say(e.message+' Results are waiting to sync; retry saving without paying for another assessment.');$('#retry').hidden=false;}finally{active=false;$('#retry').disabled=false;await refresh();}}
 $('#recording').onchange=()=>{if(pending){$('#recording').value='';say('The previous result is waiting to sync. Retry saving it before choosing another recording.');return;}selectAudio($('#recording').files[0]||null);void queueAudio();};
-async function submitReading(){if(savedId){void syncContext();return;}if(active||pending||micBusy)return;autoWanted=false;active=true;$('#fields').disabled=true;try{const m=pairing();if(tokenize($('#passage').value).length>500)throw new Error('Use a passage of at most 500 words.');say('Preparing the recording…');const audio=await prepareAudio(recordedFile||$('#recording').files[0]);const meta=metadata({id:crypto.randomUUID(),title:$('#title').value,passage:$('#passage').value,recordedOn:$('#recordedOn').value,locale:$('#locale').value,...contextValues(),duration:audio.duration,audioHash:audio.audioHash});if(sky){try{localStorage.setItem('blitzword_sky_read_'+sky.id,'1');}catch{}}say('Analysing with Azure. Keep this page open…');draftStage='assessing';try{await persistDraft();}catch{}const auth=await request('token',meta),phrases=await recognize(audio.file,meta,auth);const result=analyze(meta,phrases);pending={deviceId:m.deviceId,meta,phrases};try{localStorage.setItem(PENDING,JSON.stringify(pending));}catch{say('Results could not be queued on this device. Keep this page open and download a backup.');}show(result);$('#retry').hidden=false;}catch(e){say(e.message||'Assessment could not finish. No successful result has been saved.');}finally{active=false;$('#fields').disabled=false;if(pending)await savePending();else await refresh();}}
+async function submitReading(){if(savedId){void syncContext();return;}if(active||pending||micBusy||storyBusy)return;autoWanted=false;active=true;$('#fields').disabled=true;try{const m=pairing();if(tokenize($('#passage').value).length>500)throw new Error('Use a passage of at most 500 words.');say('Preparing the recording…');const audio=await prepareAudio(recordedFile||$('#recording').files[0]);const meta=metadata({id:crypto.randomUUID(),title:$('#title').value,passage:$('#passage').value,recordedOn:$('#recordedOn').value,locale:$('#locale').value,...contextValues(),duration:audio.duration,audioHash:audio.audioHash});if(sky){try{localStorage.setItem('blitzword_sky_read_'+sky.id,'1');}catch{}}say('Analysing with Azure. Keep this page open…');draftStage='assessing';try{await persistDraft();}catch{}const auth=await request('token',meta),phrases=await recognize(audio.file,meta,auth);const result=analyze(meta,phrases);pending={deviceId:m.deviceId,meta,phrases};try{localStorage.setItem(PENDING,JSON.stringify(pending));}catch{say('Results could not be queued on this device. Keep this page open and download a backup.');}show(result);$('#retry').hidden=false;}catch(e){say(e.message||'Assessment could not finish. No successful result has been saved.');}finally{active=false;$('#fields').disabled=false;if(pending)await savePending();else await refresh();}}
 $('#readingForm').onsubmit=event=>{event.preventDefault();void submitReading();};
 $('#retry').onclick=()=>void savePending().catch(e=>say(e.message));$('#download').onclick=()=>{if(!lastResult)return;const url=URL.createObjectURL(new Blob([JSON.stringify(lastResult,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='blitzword-reading-'+lastResult.recordedOn+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 window.addEventListener('online',()=>{if(pending)void savePending().catch(e=>say(e.message));else {autoWanted=!!recordedFile&&!savedId&&draftStage==='queued';void refresh();}});window.addEventListener('beforeunload',event=>{if(active||micBusy||(recordedFile&&!savedId)){event.preventDefault();event.returnValue='';}});
@@ -88,3 +88,86 @@ const fragmentCode=new URLSearchParams(location.hash.slice(1)).get('sync');if(fr
 window.addEventListener('online',()=>void syncContext());
 
 async function finishPairing(){for(let i=0;i<60;i++){if(readerSync.status().paired){await refresh();return;}await new Promise(resolve=>setTimeout(resolve,250));}say(readerSync.status().message||'Connection has not finished. Retry connecting; your recording is kept here.');}
+
+// Story read-alouds (13 December 2026): page recordings made in the game's story reader (story-recorder.js), kept in this
+// browser. A parent listens and chooses "Check with Azure"; consecutive pages are joined into pieces that fit the service
+// limits (1–180 s, 3–500 words) and each piece is assessed and saved like any other reading sample.
+const SR=window.BlitzStoryRecorder;let storyBusy=false,storyURLs=[];
+const sayStory=text=>{$('#storyStatus').textContent=text;};
+const clock=sec=>Math.floor(sec/60)+':'+String(Math.round(sec%60)).padStart(2,'0');
+const localDay=iso=>{const d=new Date(iso);return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);};
+const pageRange=clips=>{const a=clips[0].page+1,b=clips.at(-1).page+1;return a===b?'page '+a:'pages '+a+'–'+b;};
+const hex=buffer=>Array.from(new Uint8Array(buffer)).map(x=>x.toString(16).padStart(2,'0')).join('');
+function brief(result){const s=result.summary;return {wpm:s.estimatedCorrectWpm,match:s.wordMatchPercent,pronunciation:s.pronunciationFlags,pauses:s.longPauses,flags:result.alignment.filter(a=>a.type!=='match').slice(0,12).map(a=>a.type==='omission'?'missing “'+a.expected+'”':a.type==='insertion'?'extra “'+a.heard+'”':'“'+a.expected+'” heard as “'+a.heard+'”')};}
+function resultText(a){const s=a.summary,range=a.pages[0]===a.pages[1]?'Page '+(a.pages[0]+1):'Pages '+(a.pages[0]+1)+'–'+(a.pages[1]+1);
+  return range+': about '+s.wpm+' correct words a minute, '+s.match+'% of words matched'+(s.flags.length?'. To listen to: '+s.flags.join(', '):'. No word differences found')+(s.pronunciation?'. '+s.pronunciation+' pronunciation '+(s.pronunciation===1?'flag':'flags'):'')+(a.state==='pending'?' (waiting to sync)':'')+'.';}
+function storyControls(disabled){for(const b of document.querySelectorAll('#storyList button'))b.disabled=disabled;}
+async function renderStories(){
+  if(sky||!SR||!window.indexedDB)return;let clips=[];try{clips=await SR.list();}catch{return;}
+  storyURLs.forEach(u=>URL.revokeObjectURL(u));storyURLs=[];
+  const box=$('#storyList');box.replaceChildren();$('#storyReadings').hidden=!clips.length;if(!clips.length)return;
+  const runs=new Map();for(const c of clips){if(!runs.has(c.session))runs.set(c.session,[]);runs.get(c.session).push(c);}
+  for(const [session,list] of [...runs].reverse()){
+    list.sort((a,b)=>a.page-b.page);const first=list[0],run=document.createElement('div'),h=document.createElement('h3'),info=document.createElement('p');run.className='storyRun';
+    h.textContent=first.title;info.className='small';
+    info.textContent=new Date(first.startedAt).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})+' · '+list.length+(list.length===1?' page':' pages')+' of '+first.pages+' · '+clock(list.reduce((t,c)=>t+c.seconds,0))+(first.replay?' · reread':' · first read');
+    run.append(h,info);
+    const shown=new Set();for(const c of list){const a=c.assessment;if(!a||shown.has(a.chunkId))continue;shown.add(a.chunkId);const p=document.createElement('p');p.className='storyResult';p.textContent=resultText(a);run.append(p);}
+    const pages=document.createElement('details'),summary=document.createElement('summary');summary.textContent='Listen page by page';pages.append(summary);
+    for(const c of list){
+      const row=document.createElement('div'),label=document.createElement('p'),text=document.createElement('p'),audio=document.createElement('audio'),keep=document.createElement('a'),url=URL.createObjectURL(c.blob);storyURLs.push(url);
+      row.className='storyPage';label.textContent='Page '+(c.page+1)+' · '+clock(c.seconds)+(c.capped?' · stopped at 3 minutes':'')+(c.taps.length?' · tapped to hear: '+c.taps.join(', '):'');
+      text.className='small';text.textContent=c.text;audio.controls=true;audio.preload='none';audio.src=url;keep.href=url;keep.download=('story-'+localDay(c.startedAt)+'-'+c.missionId+'-page-'+(c.page+1)+(c.mime.includes('mp4')?'.m4a':'.webm')).replace(/[^A-Za-z0-9._-]/g,'-');keep.textContent='Save this recording';
+      row.append(label,text,audio,keep);pages.append(row);}
+    run.append(pages);
+    const actions=document.createElement('div');actions.className='storyActions';
+    if(list.some(c=>!c.assessment)){const b=document.createElement('button');b.type='button';b.textContent='Check with Azure';b.onclick=()=>void checkStory(session);actions.append(b);}
+    if(list.some(c=>c.assessment?.state==='pending')){const b=document.createElement('button');b.type='button';b.textContent='Retry saving results';b.onclick=()=>void checkStory(session,true);actions.append(b);}
+    const del=document.createElement('button');del.type='button';del.className='quiet';del.textContent='Delete from this device';
+    del.onclick=async()=>{if(storyBusy||!confirm('Delete these page recordings from this device? Saved results stay in his shared progress.'))return;await SR.removeSession(session);sayStory('Deleted.');await renderStories();};
+    actions.append(del);run.append(actions);box.append(run);
+  }
+  storyControls(storyBusy);
+}
+async function decodeClips(clips){
+  const context=new (window.AudioContext||window.webkitAudioContext)(),out=[];
+  try{for(const c of clips){let audio;try{audio=await context.decodeAudioData(await c.blob.arrayBuffer());}catch{continue;}
+    const offline=new OfflineAudioContext(1,Math.max(1,Math.ceil(audio.duration*16000)),16000),source=offline.createBufferSource();source.buffer=audio;source.connect(offline.destination);source.start();
+    out.push({clip:c,page:c.page,text:c.text,duration:audio.duration,samples:(await offline.startRendering()).getChannelData(0)});}
+  }finally{await context.close();}
+  return out;
+}
+async function saveStoryPiece(chunkId){
+  const clips=(await SR.list()).filter(c=>c.assessment?.chunkId===chunkId&&c.assessment.state==='pending');if(!clips.length)return;
+  const {meta,phrases,pages,summary}=clips[0].assessment,ack=await request('report',{id:meta.id,phrases});
+  if(!ack.saved||ack.id!==meta.id)throw new Error('The saved result was not confirmed.');
+  for(const c of clips)await SR.put({...c,assessment:{chunkId,state:'saved',reportId:meta.id,pages,summary}});
+}
+async function checkStory(session,retryOnly=false){
+  if(storyBusy||active||micBusy)return;storyBusy=true;storyControls(true);
+  try{
+    pairing();
+    const all=(await SR.list()).filter(c=>c.session===session);
+    for(const id of new Set(all.filter(c=>c.assessment?.state==='pending').map(c=>c.assessment.chunkId))){
+      try{await saveStoryPiece(id);}catch(e){throw new Error(e.message+' Results are waiting to sync; retrying does not need another Azure check.');}}
+    if(retryOnly){sayStory('Saved with his shared progress.');return;}
+    const todo=all.filter(c=>!c.assessment).sort((a,b)=>a.page-b.page);if(!todo.length){sayStory('Every page of this reading is checked.');return;}
+    sayStory('Preparing the recordings…');
+    const {pieces,skipped}=SR.chunks(await decodeClips(todo));if(!pieces.length)throw new Error('These recordings could not be opened, or are too short to check.');
+    for(const [n,piece] of pieces.entries()){
+      const gap=new Float32Array(Math.round(16000*0.4)),parts=piece.clips.flatMap((c,i)=>i?[gap,c.samples]:[c.samples]),samples=new Float32Array(parts.reduce((t,p)=>t+p.length,0));
+      let at=0;for(const p of parts){samples.set(p,at);at+=p.length;}
+      const wav=wav16(samples),clips=piece.clips.map(c=>c.clip),first=clips[0],taps=[...new Set(clips.flatMap(c=>c.taps.map(t=>t.toLowerCase())))];
+      const meta=metadata({id:crypto.randomUUID(),title:(first.title+' · '+pageRange(clips)).slice(0,100),passage:clips.map(c=>c.text).join('\n'),recordedOn:localDay(first.startedAt),locale:$('#locale').value,duration:samples.length/16000,audioHash:hex(await crypto.subtle.digest('SHA-256',wav)),assisted:taps.length>0,reread:!!first.replay,
+        notes:('Story read-aloud in the game: '+first.missionId+', '+pageRange(clips)+' of '+first.pages+'. '+(taps.length?'Words he tapped to hear (counted as help): '+taps.join(', ')+'.':'He tapped no words.')).slice(0,1000)});
+      sayStory('Checking '+pageRange(clips)+' with Azure ('+(n+1)+' of '+pieces.length+'). Keep this page open…');
+      const auth=await request('token',meta),phrases=await recognize(new File([wav],'story-reading.wav',{type:'audio/wav'}),meta,auth),result=analyze(meta,phrases);
+      const assessment={chunkId:meta.id,state:'pending',pages:[first.page,clips.at(-1).page],meta,phrases,summary:brief(result)};
+      for(const c of clips)await SR.put({...c,assessment});
+      try{await saveStoryPiece(meta.id);}catch(e){throw new Error(e.message+' Results are waiting to sync; retrying does not need another Azure check.');}
+    }
+    sayStory('Checked and saved with his shared progress.'+(skipped.length?' '+skipped.length+(skipped.length===1?' page was':' pages were')+' too short or too long to check.':''));
+  }catch(e){sayStory(e.message||'The check could not finish.');}
+  finally{storyBusy=false;await renderStories();void refresh();}
+}
+void renderStories();
