@@ -13988,12 +13988,12 @@
     "watched"
    ],
    "art": [
-    "assets/adventures/dark-wizard/mx-mon-a.webp",
-    "assets/adventures/dark-wizard/mx-mon-a.webp",
-    "assets/adventures/dark-wizard/mx-mon-a.webp",
-    "assets/adventures/dark-wizard/mx-mon-a.webp",
-    "assets/adventures/dark-wizard/mx-mon-a.webp",
-    "assets/adventures/dark-wizard/mx-mon-a.webp"
+    "assets/adventures/dark-wizard/mx-mon-b.webp",
+    "assets/adventures/dark-wizard/mx-mon-b.webp",
+    "assets/adventures/dark-wizard/mx-mon-b.webp",
+    "assets/adventures/dark-wizard/mx-mon-b.webp",
+    "assets/adventures/dark-wizard/mx-mon-b.webp",
+    "assets/adventures/dark-wizard/mx-mon-b.webp"
    ],
    "questions": [
     {
