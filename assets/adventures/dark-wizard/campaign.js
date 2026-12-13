@@ -13817,7 +13817,7 @@
   "place": "Oren’s Tower",
   "families": [
    "chestnut-squirrel",
-   "hollow-owl"
+   "leaf-red-panda"
   ],
   "goal": "Help Max tidy his room.",
   "item": "A little dragon made of wood",
@@ -14632,8 +14632,8 @@
   "name": "Boots for Max",
   "place": "The City Zoo",
   "families": [
-   "sun-tiger",
-   "guard-okapi"
+   "vine-orangutan",
+   "sand-meerkat"
   ],
   "goal": "Buy Max a jacket and boots.",
   "item": "A pair of brown boots",
@@ -14898,7 +14898,7 @@
   "name": "Cake Day",
   "place": "Grandma’s Kitchen",
   "families": [
-   "storm-cockatoo",
+   "rainbow-toucan",
    "hazel-hare"
   ],
   "goal": "Bake a cake with Max.",
@@ -15162,7 +15162,7 @@
   "place": "The Park",
   "families": [
    "lily-otter",
-   "willow-kingfisher"
+   "river-platypus"
   ],
   "goal": "Take Max to the playground.",
   "item": "Sand in his boots",
@@ -15691,7 +15691,7 @@
   "place": "The Hospital",
   "families": [
    "snow-owl",
-   "hollow-owl"
+   "ruby-hummingbird"
   ],
   "goal": "Get Oren to the hospital.",
   "item": "A ride in Gus’s truck",
@@ -16207,7 +16207,7 @@
   "name": "Over the Sea",
   "place": "The Ice",
   "families": [
-   "cape-puffin",
+   "snow-penguin",
    "frost-lynx"
   ],
   "goal": "Fly to the end of the sea.",
@@ -16472,8 +16472,8 @@
   "name": "Into the Sea",
   "place": "Under the Sea",
   "families": [
-   "surf-dolphin",
-   "glow-starfish"
+   "coral-seahorse",
+   "glow-jellyfish"
   ],
   "goal": "Go down into the sea.",
   "item": "A path of light",
@@ -16735,7 +16735,7 @@
   "place": "The Deep Sea",
   "families": [
    "reef-octopus",
-   "tide-hammerhead"
+   "star-manta"
   ],
   "goal": "Go down to the end of the sea.",
   "item": "A very low song",
@@ -16997,8 +16997,8 @@
   "name": "A Song for a Song",
   "place": "The Old Whale’s Home",
   "families": [
-   "kelp-dugong",
-   "blue-swordfish"
+   "pearl-narwhal",
+   "deep-orca"
   ],
   "goal": "Ask the old whale for help.",
   "item": "All of Max’s magic",

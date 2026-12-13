@@ -2,7 +2,7 @@
  "status": "complete",
  "model": "fal-ai/elevenlabs/tts/multilingual-v2",
  "voice": "JBFqnCBsd6RMkjVDRZzb",
- "characters": 4512,
+ "characters": 6222,
  "clips": {
   "Sun Tiger": {
    "file": "assets/narration/november-creatures/sun-tiger-name.mp3",
@@ -747,6 +747,294 @@
    "offset": 0,
    "duration": 2.40325,
    "sha256": "9b4c12c66eec23ab8f50d4d565ae6a059083d0eee5d84e9b1ecf7fea7b0a177d"
+  },
+  "Leaf Red Panda": {
+   "file": "assets/narration/november-creatures/leaf-red-panda-name.mp3",
+   "offset": 0,
+   "duration": 1.515063,
+   "sha256": "bb9b214284663460523def6347c827002696bf6317916c18aad05a8ea3b42719"
+  },
+  "It sleeps high up in a tree, with its long tail around it.": {
+   "file": "assets/narration/november-creatures/leaf-red-panda-lore.mp3",
+   "offset": 0,
+   "duration": 3.944438,
+   "sha256": "03e5196c4b05b6b16bcbc93b273dc1c217324795162acce1d94fa0ee4466019d"
+  },
+  "A Leaf Red Panda is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/leaf-red-panda-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.761625,
+   "sha256": "e7fe190386f44a8b2148500f3c7751a099c98dd9ec2c32fe257e440a4738ace3"
+  },
+  "Leaf Red Panda is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/leaf-red-panda-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.768938,
+   "sha256": "be36e08f2e559759614e7828db00ca26d71e8c7e3f37f8d4c3d852c95f3bc87a"
+  },
+  "Sand Meerkat": {
+   "file": "assets/narration/november-creatures/sand-meerkat-name.mp3",
+   "offset": 0,
+   "duration": 1.332188,
+   "sha256": "c61ace602fcc18ead85f6a95d67e9b51c144a83299ffb34bc564b8eeb22ebfdb"
+  },
+  "It stands up on its back legs to watch for danger.": {
+   "file": "assets/narration/november-creatures/sand-meerkat-lore.mp3",
+   "offset": 0,
+   "duration": 3.291375,
+   "sha256": "e30e75d4d4c3b06f48e856dbe839c3f9175309adf2b452d945034ced65326dc6"
+  },
+  "A Sand Meerkat is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/sand-meerkat-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.239125,
+   "sha256": "cf84d72de0e18c865793b597b33685a09e7b827b6f074220a34515c0c8523cb8"
+  },
+  "Sand Meerkat is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/sand-meerkat-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.821188,
+   "sha256": "36d4ab250bf94004ad2593ebc914aeb119dc790fb783b6382620645fa48e9fc3"
+  },
+  "Vine Orangutan": {
+   "file": "assets/narration/november-creatures/vine-orangutan-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "10c3e266edfc9e481e1d9274e918abe9a0776e29bc4f050525e7186d0dda4ba1"
+  },
+  "It is very strong, but it is also very kind.": {
+   "file": "assets/narration/november-creatures/vine-orangutan-lore.mp3",
+   "offset": 0,
+   "duration": 3.343625,
+   "sha256": "33e5dfdb7575eb3a837cb6525e28003857007aaa9598ce5929bfef5feb33e192"
+  },
+  "A Vine Orangutan is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/vine-orangutan-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "b608dcc599821fb135d34393c15b29129eb44224483771a3bc02daa399228553"
+  },
+  "Vine Orangutan is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/vine-orangutan-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.925688,
+   "sha256": "e1de67a3c1433c057cab95c17118e062d49d7fb398460639007cb3f337ea998b"
+  },
+  "Rainbow Toucan": {
+   "file": "assets/narration/november-creatures/rainbow-toucan-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "65049dbda1d4829763e80bc9b4e802cf7eb20496ef144a75912bda8707bf3e14"
+  },
+  "It loves cake, and it never asks first.": {
+   "file": "assets/narration/november-creatures/rainbow-toucan-lore.mp3",
+   "offset": 0,
+   "duration": 2.821188,
+   "sha256": "206cc6b0e7add4166b344199216b31e8c6af6fcb68442efeaf503a99b1b28cf9"
+  },
+  "A Rainbow Toucan is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/rainbow-toucan-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "cbc88f5a3f0866c8767ed24af26cdef652bef0d9775d1155ae7a65c9e3a937a6"
+  },
+  "Rainbow Toucan is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/rainbow-toucan-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.742813,
+   "sha256": "f9aebcc4759d4e080f1252cac801b442ab04f74d952fb893872f93286f50076a"
+  },
+  "River Platypus": {
+   "file": "assets/narration/november-creatures/river-platypus-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "8dc3b9fd0dda44e644391152763337c7a988b3073e0bdd326faf1bca94e6277c"
+  },
+  "It has fur and a nose like a duck, and it lays eggs.": {
+   "file": "assets/narration/november-creatures/river-platypus-lore.mp3",
+   "offset": 0,
+   "duration": 3.57875,
+   "sha256": "a1b5ff839ec73443aa767ce27ea298020e3441c3f7aa0f86e8b7b15182448121"
+  },
+  "A River Platypus is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/river-platypus-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.657125,
+   "sha256": "aafb00b2090ae604b658a43201df1ea65bfe835bdfbccbf2c3bbc72322d2e4da"
+  },
+  "River Platypus is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/river-platypus-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.768938,
+   "sha256": "eace65040c1d420c01b2c8b8b4b00c0c10b9aa672b0e984306a77c70f340e302"
+  },
+  "Ruby Hummingbird": {
+   "file": "assets/narration/november-creatures/ruby-hummingbird-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "b03aa816589e9f1bf48b9321ece49b44f73df17fde334df4912d832c7268c7f3"
+  },
+  "Its wings go so fast that you can not see them.": {
+   "file": "assets/narration/november-creatures/ruby-hummingbird-lore.mp3",
+   "offset": 0,
+   "duration": 2.873438,
+   "sha256": "0cbc6f9669b0229bfa8f923edffe109b2683d7bfab9313a9a667e460fe4c78cb"
+  },
+  "A Ruby Hummingbird is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/ruby-hummingbird-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.57875,
+   "sha256": "c7b087ac2e6d8baed9f27b5f53db031cf2f10391fc24e0c56e64aefc2e85d5f8"
+  },
+  "Ruby Hummingbird is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/ruby-hummingbird-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.821188,
+   "sha256": "e231a7419922715e5258f97ec515e121447b05d81c2e0a98d1d5bf6fddffc23a"
+  },
+  "Snow Penguin": {
+   "file": "assets/narration/november-creatures/snow-penguin-name.mp3",
+   "offset": 0,
+   "duration": 1.332188,
+   "sha256": "6fec85849170f0b39921423824aabae2d60cacd124f053dba50f8008e50496fa"
+  },
+  "It can not fly, but it swims like a fish.": {
+   "file": "assets/narration/november-creatures/snow-penguin-lore.mp3",
+   "offset": 0,
+   "duration": 2.873438,
+   "sha256": "e0ae2a9aade00b0287a9d39553ab8def1b8c38c282fb1728b22d5d87c18f7af4"
+  },
+  "A Snow Penguin is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/snow-penguin-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "06db2d7a093d9521ac166750927d87eb571554fa7516f94d0fce1725b7271dd5"
+  },
+  "Snow Penguin is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/snow-penguin-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.533875,
+   "sha256": "18e523ed8a34fed265b4a4026109d42cd56b3b8fc6155ed960d625a95a559f9f"
+  },
+  "Coral Seahorse": {
+   "file": "assets/narration/november-creatures/coral-seahorse-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "e475caec72778d953ae2d70df13438463f622dae494ebf9e6feee5436f728f55"
+  },
+  "It holds on to the sea grass with its tail.": {
+   "file": "assets/narration/november-creatures/coral-seahorse-lore.mp3",
+   "offset": 0,
+   "duration": 2.821188,
+   "sha256": "5dc99af14226f84686a9e869f910104e7be9098cff51c860b7b9684dca3212f6"
+  },
+  "A Coral Seahorse is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/coral-seahorse-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.422,
+   "sha256": "6c2df4192c43c96349dcee681d2a33b4ffd5a5d994cc619d0517efa2d08364e9"
+  },
+  "Coral Seahorse is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/coral-seahorse-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.768938,
+   "sha256": "f4e28a6a4b82a1d4e00729a36d49d5e8ac6ae8d870dae182d52197f57a8d7498"
+  },
+  "Glow Jellyfish": {
+   "file": "assets/narration/november-creatures/glow-jellyfish-name.mp3",
+   "offset": 0,
+   "duration": 1.384438,
+   "sha256": "07d036af9137a5c903f7b9460745ade41910f25aa1b9306df4099f8f9140c7fc"
+  },
+  "It makes its own light in the dark sea.": {
+   "file": "assets/narration/november-creatures/glow-jellyfish-lore.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "c093662faf85244cd5e183ca9523a14a3dec393d96b6a0a374def091e6090cc6"
+  },
+  "A Glow Jellyfish is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/glow-jellyfish-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.47425,
+   "sha256": "028b3c0c2a64681a3b93057f78fd625f9cb534cfd1ea6bc1c28eac19ab85d7b8"
+  },
+  "Glow Jellyfish is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/glow-jellyfish-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.690563,
+   "sha256": "51522fb4e0ed59062e1551dd39320d0a62da1a95d8e388a6ef5bbdd96cca2f88"
+  },
+  "Star Manta Ray": {
+   "file": "assets/narration/november-creatures/star-manta-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "959ed7d6cfdd2a59e1e0ef5b6605a80d07ad84984752f434a092d82d8f102d45"
+  },
+  "It flies through the water like a bird.": {
+   "file": "assets/narration/november-creatures/star-manta-lore.mp3",
+   "offset": 0,
+   "duration": 2.50775,
+   "sha256": "2f42877047007b4f882559814c15f28a920a2a51e5a8acd0d2b8125008d5148e"
+  },
+  "A Star Manta Ray is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/star-manta-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.761625,
+   "sha256": "63d9f45f7b9a8c15e3c587c7ffd17bb50a92c2ca21d7c0650854559a49aeb384"
+  },
+  "Star Manta Ray is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/star-manta-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.873438,
+   "sha256": "968c09835181b5e29d1c0538411360b2c697b89a09d1a774cf17b0ed60cd3df9"
+  },
+  "Pearl Narwhal": {
+   "file": "assets/narration/november-creatures/pearl-narwhal-name.mp3",
+   "offset": 0,
+   "duration": 1.436688,
+   "sha256": "182932c34e0268e8f9333f292a0f0cd9a2a1515e390e2eb3b99465404b5fa940"
+  },
+  "It has one long white tooth, like a sword.": {
+   "file": "assets/narration/november-creatures/pearl-narwhal-lore.mp3",
+   "offset": 0,
+   "duration": 2.873438,
+   "sha256": "cb08b017ae3a44f68a75c99ea5610ab95c9a31d39b7824d092a15244d6855229"
+  },
+  "A Pearl Narwhal is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/pearl-narwhal-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.47425,
+   "sha256": "f638ce9363778bc6ed77a2e884e8d5b02534e626e2d47dca829fb3791ac4329d"
+  },
+  "Pearl Narwhal is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/pearl-narwhal-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.742813,
+   "sha256": "5b81453073f9a1ac0ab068d6d956d8a719f50da52af55ed882d8c96ae9032dc4"
+  },
+  "Deep Orca": {
+   "file": "assets/narration/november-creatures/deep-orca-name.mp3",
+   "offset": 0,
+   "duration": 1.253875,
+   "sha256": "6d4377183e96c8ead4ab125445958f33c2cf95cb8553c237c945a87941d9b83c"
+  },
+  "It is fast and strong, and it swims with its family.": {
+   "file": "assets/narration/november-creatures/deep-orca-lore.mp3",
+   "offset": 0,
+   "duration": 3.709375,
+   "sha256": "307fee891cc98b83415f9d09d1d0e1eb51d5173bb7a36ed5926ba244433fc6ea"
+  },
+  "A Deep Orca is on the path. Ready to battle?": {
+   "file": "assets/narration/november-creatures/deep-orca-trail-encounter.mp3",
+   "offset": 0,
+   "duration": 3.239125,
+   "sha256": "4f4cd262a63ef3ec308bc11c677b882432dd4ca5f54e1a76a6739d43943d18fc"
+  },
+  "Deep Orca is ready. Let’s play.": {
+   "file": "assets/narration/november-creatures/deep-orca-mission-encounter.mp3",
+   "offset": 0,
+   "duration": 2.4555,
+   "sha256": "d80b0efb9bc091a14b5c744df289510ab84b7ea1ab24a1a7069137d8528d94d9"
   }
  }
 }

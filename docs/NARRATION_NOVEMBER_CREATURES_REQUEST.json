@@ -9,9 +9,9 @@
   "style": 0,
   "speed": 0.9
  },
- "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026. 30 November 2026: names, lore and encounter lines for the twenty creatures Artus chose on 29 November (chapters 9-10) added; the earlier lines are already recorded and are not sent again.",
- "maxCharacters": 4512,
- "characters": 4512,
+ "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026. 30 November 2026: names, lore and encounter lines for the twenty creatures Artus chose on 29 November (chapters 9-10) added; the earlier lines are already recorded and are not sent again. 13 December 2026: the twelve batch 4 creatures placed in chapters 15-16 (assets/enemies/approved-20261213) added; earlier lines are not sent again.",
+ "maxCharacters": 6222,
+ "characters": 6222,
  "items": [
   {
    "id": "sun-tiger-name",
@@ -880,6 +880,342 @@
    "text": "Lake Swan is ready. Let’s play.",
    "kind": "mission-encounter",
    "family": "lake-swan"
+  },
+  {
+   "id": "leaf-red-panda-name",
+   "key": "Leaf Red Panda",
+   "text": "Leaf Red Panda",
+   "kind": "name",
+   "family": "leaf-red-panda"
+  },
+  {
+   "id": "leaf-red-panda-lore",
+   "key": "It sleeps high up in a tree, with its long tail around it.",
+   "text": "It sleeps high up in a tree, with its long tail around it.",
+   "kind": "lore",
+   "family": "leaf-red-panda"
+  },
+  {
+   "id": "leaf-red-panda-trail-encounter",
+   "key": "A Leaf Red Panda is on the path. Ready to battle?",
+   "text": "A Leaf Red Panda is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "leaf-red-panda"
+  },
+  {
+   "id": "leaf-red-panda-mission-encounter",
+   "key": "Leaf Red Panda is ready. Let’s play.",
+   "text": "Leaf Red Panda is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "leaf-red-panda"
+  },
+  {
+   "id": "sand-meerkat-name",
+   "key": "Sand Meerkat",
+   "text": "Sand Meerkat",
+   "kind": "name",
+   "family": "sand-meerkat"
+  },
+  {
+   "id": "sand-meerkat-lore",
+   "key": "It stands up on its back legs to watch for danger.",
+   "text": "It stands up on its back legs to watch for danger.",
+   "kind": "lore",
+   "family": "sand-meerkat"
+  },
+  {
+   "id": "sand-meerkat-trail-encounter",
+   "key": "A Sand Meerkat is on the path. Ready to battle?",
+   "text": "A Sand Meerkat is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "sand-meerkat"
+  },
+  {
+   "id": "sand-meerkat-mission-encounter",
+   "key": "Sand Meerkat is ready. Let’s play.",
+   "text": "Sand Meerkat is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "sand-meerkat"
+  },
+  {
+   "id": "vine-orangutan-name",
+   "key": "Vine Orangutan",
+   "text": "Vine Orangutan",
+   "kind": "name",
+   "family": "vine-orangutan"
+  },
+  {
+   "id": "vine-orangutan-lore",
+   "key": "It is very strong, but it is also very kind.",
+   "text": "It is very strong, but it is also very kind.",
+   "kind": "lore",
+   "family": "vine-orangutan"
+  },
+  {
+   "id": "vine-orangutan-trail-encounter",
+   "key": "A Vine Orangutan is on the path. Ready to battle?",
+   "text": "A Vine Orangutan is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "vine-orangutan"
+  },
+  {
+   "id": "vine-orangutan-mission-encounter",
+   "key": "Vine Orangutan is ready. Let’s play.",
+   "text": "Vine Orangutan is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "vine-orangutan"
+  },
+  {
+   "id": "rainbow-toucan-name",
+   "key": "Rainbow Toucan",
+   "text": "Rainbow Toucan",
+   "kind": "name",
+   "family": "rainbow-toucan"
+  },
+  {
+   "id": "rainbow-toucan-lore",
+   "key": "It loves cake, and it never asks first.",
+   "text": "It loves cake, and it never asks first.",
+   "kind": "lore",
+   "family": "rainbow-toucan"
+  },
+  {
+   "id": "rainbow-toucan-trail-encounter",
+   "key": "A Rainbow Toucan is on the path. Ready to battle?",
+   "text": "A Rainbow Toucan is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "rainbow-toucan"
+  },
+  {
+   "id": "rainbow-toucan-mission-encounter",
+   "key": "Rainbow Toucan is ready. Let’s play.",
+   "text": "Rainbow Toucan is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "rainbow-toucan"
+  },
+  {
+   "id": "river-platypus-name",
+   "key": "River Platypus",
+   "text": "River Platypus",
+   "kind": "name",
+   "family": "river-platypus"
+  },
+  {
+   "id": "river-platypus-lore",
+   "key": "It has fur and a nose like a duck, and it lays eggs.",
+   "text": "It has fur and a nose like a duck, and it lays eggs.",
+   "kind": "lore",
+   "family": "river-platypus"
+  },
+  {
+   "id": "river-platypus-trail-encounter",
+   "key": "A River Platypus is on the path. Ready to battle?",
+   "text": "A River Platypus is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "river-platypus"
+  },
+  {
+   "id": "river-platypus-mission-encounter",
+   "key": "River Platypus is ready. Let’s play.",
+   "text": "River Platypus is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "river-platypus"
+  },
+  {
+   "id": "ruby-hummingbird-name",
+   "key": "Ruby Hummingbird",
+   "text": "Ruby Hummingbird",
+   "kind": "name",
+   "family": "ruby-hummingbird"
+  },
+  {
+   "id": "ruby-hummingbird-lore",
+   "key": "Its wings go so fast that you can not see them.",
+   "text": "Its wings go so fast that you can not see them.",
+   "kind": "lore",
+   "family": "ruby-hummingbird"
+  },
+  {
+   "id": "ruby-hummingbird-trail-encounter",
+   "key": "A Ruby Hummingbird is on the path. Ready to battle?",
+   "text": "A Ruby Hummingbird is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "ruby-hummingbird"
+  },
+  {
+   "id": "ruby-hummingbird-mission-encounter",
+   "key": "Ruby Hummingbird is ready. Let’s play.",
+   "text": "Ruby Hummingbird is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "ruby-hummingbird"
+  },
+  {
+   "id": "snow-penguin-name",
+   "key": "Snow Penguin",
+   "text": "Snow Penguin",
+   "kind": "name",
+   "family": "snow-penguin"
+  },
+  {
+   "id": "snow-penguin-lore",
+   "key": "It can not fly, but it swims like a fish.",
+   "text": "It can not fly, but it swims like a fish.",
+   "kind": "lore",
+   "family": "snow-penguin"
+  },
+  {
+   "id": "snow-penguin-trail-encounter",
+   "key": "A Snow Penguin is on the path. Ready to battle?",
+   "text": "A Snow Penguin is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "snow-penguin"
+  },
+  {
+   "id": "snow-penguin-mission-encounter",
+   "key": "Snow Penguin is ready. Let’s play.",
+   "text": "Snow Penguin is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "snow-penguin"
+  },
+  {
+   "id": "coral-seahorse-name",
+   "key": "Coral Seahorse",
+   "text": "Coral Seahorse",
+   "kind": "name",
+   "family": "coral-seahorse"
+  },
+  {
+   "id": "coral-seahorse-lore",
+   "key": "It holds on to the sea grass with its tail.",
+   "text": "It holds on to the sea grass with its tail.",
+   "kind": "lore",
+   "family": "coral-seahorse"
+  },
+  {
+   "id": "coral-seahorse-trail-encounter",
+   "key": "A Coral Seahorse is on the path. Ready to battle?",
+   "text": "A Coral Seahorse is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "coral-seahorse"
+  },
+  {
+   "id": "coral-seahorse-mission-encounter",
+   "key": "Coral Seahorse is ready. Let’s play.",
+   "text": "Coral Seahorse is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "coral-seahorse"
+  },
+  {
+   "id": "glow-jellyfish-name",
+   "key": "Glow Jellyfish",
+   "text": "Glow Jellyfish",
+   "kind": "name",
+   "family": "glow-jellyfish"
+  },
+  {
+   "id": "glow-jellyfish-lore",
+   "key": "It makes its own light in the dark sea.",
+   "text": "It makes its own light in the dark sea.",
+   "kind": "lore",
+   "family": "glow-jellyfish"
+  },
+  {
+   "id": "glow-jellyfish-trail-encounter",
+   "key": "A Glow Jellyfish is on the path. Ready to battle?",
+   "text": "A Glow Jellyfish is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "glow-jellyfish"
+  },
+  {
+   "id": "glow-jellyfish-mission-encounter",
+   "key": "Glow Jellyfish is ready. Let’s play.",
+   "text": "Glow Jellyfish is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "glow-jellyfish"
+  },
+  {
+   "id": "star-manta-name",
+   "key": "Star Manta Ray",
+   "text": "Star Manta Ray",
+   "kind": "name",
+   "family": "star-manta"
+  },
+  {
+   "id": "star-manta-lore",
+   "key": "It flies through the water like a bird.",
+   "text": "It flies through the water like a bird.",
+   "kind": "lore",
+   "family": "star-manta"
+  },
+  {
+   "id": "star-manta-trail-encounter",
+   "key": "A Star Manta Ray is on the path. Ready to battle?",
+   "text": "A Star Manta Ray is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "star-manta"
+  },
+  {
+   "id": "star-manta-mission-encounter",
+   "key": "Star Manta Ray is ready. Let’s play.",
+   "text": "Star Manta Ray is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "star-manta"
+  },
+  {
+   "id": "pearl-narwhal-name",
+   "key": "Pearl Narwhal",
+   "text": "Pearl Narwhal",
+   "kind": "name",
+   "family": "pearl-narwhal"
+  },
+  {
+   "id": "pearl-narwhal-lore",
+   "key": "It has one long white tooth, like a sword.",
+   "text": "It has one long white tooth, like a sword.",
+   "kind": "lore",
+   "family": "pearl-narwhal"
+  },
+  {
+   "id": "pearl-narwhal-trail-encounter",
+   "key": "A Pearl Narwhal is on the path. Ready to battle?",
+   "text": "A Pearl Narwhal is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "pearl-narwhal"
+  },
+  {
+   "id": "pearl-narwhal-mission-encounter",
+   "key": "Pearl Narwhal is ready. Let’s play.",
+   "text": "Pearl Narwhal is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "pearl-narwhal"
+  },
+  {
+   "id": "deep-orca-name",
+   "key": "Deep Orca",
+   "text": "Deep Orca",
+   "kind": "name",
+   "family": "deep-orca"
+  },
+  {
+   "id": "deep-orca-lore",
+   "key": "It is fast and strong, and it swims with its family.",
+   "text": "It is fast and strong, and it swims with its family.",
+   "kind": "lore",
+   "family": "deep-orca"
+  },
+  {
+   "id": "deep-orca-trail-encounter",
+   "key": "A Deep Orca is on the path. Ready to battle?",
+   "text": "A Deep Orca is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "deep-orca"
+  },
+  {
+   "id": "deep-orca-mission-encounter",
+   "key": "Deep Orca is ready. Let’s play.",
+   "text": "Deep Orca is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "deep-orca"
   }
  ]
 }
