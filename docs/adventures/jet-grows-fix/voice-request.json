@@ -1,0 +1,15 @@
+{
+ "version": "jet-grows-fix-20261213-r1",
+ "campaign": "jet-grows",
+ "voice": "af_heart",
+ "output": "assets/adventures/jet-grows/voice-fix",
+ "note": "13 December 2026: Jet Grows Up is rebuilt from its reviewed source (Grandma is the dragon Bramble rode on), so the question jr-saddle-q3 now reads 'Who was Bramble?'. This manifest loads after the Jet Grows Up voice and replaces that one clip.",
+ "say": {},
+ "slow": [],
+ "items": [
+  {
+   "id": "q:jr-saddle-q3",
+   "text": "Who was Bramble?"
+  }
+ ]
+}

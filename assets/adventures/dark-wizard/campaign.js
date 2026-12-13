@@ -11922,7 +11922,7 @@
      "It was the afternoon now. At the station there were a lot of people with bags. Yesterday the station was empty. But today was Monday, and on Monday everybody goes to the city."
     ],
     [
-     "Then Artus saw something on the ground by the door. It was a little gold scale, like a very small, bright stone. A scale is one of the small, hard pieces on a fish or a dragon.",
+     "Then Artus saw something on the ground by the door. It was a little gold scale, like a very small, bright stone. Artus held it up to the light. It was still warm.",
      "“It’s from Sunny,” said Jet. He took it in his claw. “She was here. Vorn took her through this station.”",
      "“Then we are on the right way,” said Artus."
     ],
@@ -12072,33 +12072,32 @@
    "title": "A Dog on the Train",
    "pages": [
     [
-     "The train was long and blue, and at the head of it there was a big black engine. An engine is the thing that makes a train or a car go. It made white smoke and a great sound.",
-     "The driver looked out of the window and put up his hand to them. A driver is the person who makes a train, a car or a bus go where it must go."
+     "The train was long and blue, and at the head of it there was a big black engine. It made white smoke and a great sound. Jet looked at the engine as if it was another dragon, and not a friendly one.",
+     "The driver looked out of the window and put up his hand to them. Artus put up his hand too. Jet only put his ears down."
     ],
     [
      "They got in and sat down. Jet sat on the floor between their feet, because dogs don’t sit up with people. He didn’t look very happy about it.",
-     "A little girl next to them looked at him. “What a big dog!” she said. “Is he your pet?” A pet is an animal that lives in your house with you, like a cat or a dog.",
+     "A little girl next to them looked at him. “What a big dog!” she said. “Is he your pet?” Jet did not look up. Nobody had ever called him a pet before.",
      "“Yes,” said Artus. “He is my pet. His name is Jet.”"
     ],
     [
      "“Can I give him a biscuit?” said the girl.",
      "Jet looked at Artus. Artus looked at Jet. “Yes,” said Artus. “He likes biscuits.”",
-     "The girl gave Jet a biscuit, and Jet ate it. Then she put her hand on his head. “Good dog,” she said. “Good puppy.” A puppy is a very young dog.",
+     "The girl gave Jet a biscuit, and Jet ate it. Then she put her hand on his head. “Good dog,” she said. “Good puppy.” Jet closed his eyes. A puppy. Him!",
      "“He is not a puppy,” said Artus. “He is bigger than he looks.”"
     ],
     [
-     "The girl had a kitten in a basket. A kitten is a very young cat. It was small and white, and it looked at Jet with big blue eyes.",
+     "The girl had a kitten in a basket. It was small and white, and it looked at Jet with big blue eyes. It did not look afraid of dogs at all.",
      "Jet looked at the kitten. The kitten looked at Jet. Then the kitten made a small, angry sound, and Jet jumped back under Oren’s coat.",
      "Oren laughed. “The great dragon,” he said in a soft voice, “and the little kitten.”"
     ],
     [
      "The train drove on through the rain. Outside the glass of the window, the fields and farms went by, and the rivers, and the hills.",
-     "Glass is hard, and you can see through it. Artus put his face on the cold glass and looked out. Somewhere at the end of these lines was the city. And somewhere in the city was Sunny."
+     "Under the seat, Jet put his head on Artus’s foot. Artus put his face on the cold glass and looked out. Somewhere at the end of these lines was the city. And somewhere in the city was Sunny."
     ]
    ],
    "stretch": [
     "basket",
-    "bus",
     "lines"
    ],
    "art": [
@@ -12353,17 +12352,17 @@
    "title": "The Big City",
    "pages": [
     [
-     "Artus had never seen so many people. There were men and women everywhere, and children too, all going somewhere very quickly. Women is the word for more than one woman.",
+     "Artus had never seen so many people. There were men and women everywhere, and children too, all going somewhere very quickly. Artus held on to Oren’s coat, so that he did not get lost.",
      "Everyone had a bag or a box, and nobody looked at the others.",
-     "“In the country it is not like this,” said Oren. The country is the land a long way from the city, with fields and farms. “In the country, people say good morning.”"
+     "“In the country it is not like this,” said Oren. He looked tired and a little lost, like a tree that was far from home. “In the country, people say good morning.”"
     ],
     [
-     "They went out of the station, into the street. A street is a road in a town or a city, with houses or shops on each side.",
-     "The street was full of things that made a lot of sound. A big red bus went by, full of people. A bus is like a long car that carries a lot of people.",
-     "Then a truck went by, so close that the water from the road went all over them. A truck is a big car that carries heavy things."
+     "They went out of the station, into the street. Nobody stopped, and nobody smiled.",
+     "The street was full of things that made a lot of sound. A big red bus went by, full of people. The people in its windows did not even look up.",
+     "Then a truck went by, so close that the water from the road went all over them. Jet was a dog, so he did what dogs do. Now Oren was wet too."
     ],
     [
-     "A boy went by on a bicycle. A bicycle has two wheels, and you make it go with your feet. Another word for a bicycle is a bike.",
+     "A boy went by on a bicycle. Artus had a bicycle at home, but he never went as fast as that.",
      "The boy on the bike looked at Jet. “Look at that big dog!” he shouted. And then he nearly went into a bus.",
      "Jet put his ears down. He didn’t like the city at all."
     ],
@@ -12470,7 +12469,7 @@
    ],
    "pages": [
     [
-     "They stood across the street from the shop, next to a bus stop, and looked at it. Artus didn’t want to go in yet. A detective is somebody who finds out who did something bad. And a good detective looks first.",
+     "They stood across the street from the shop, next to a bus stop, and looked at it. Artus didn’t want to go in yet. “A good detective looks first,” he whispered. Jet did not like it. He wanted to run in and find Sunny at once.",
      "In the window there were red dragons and blue dragons and green dragons, made of wood. They were very good. Every one of them looked like a real sky dragon."
     ],
     [
@@ -12491,7 +12490,7 @@
     ],
     [
      "Then a bus came and stopped next to them. When the bus went away, the toy maker was in his window.",
-     "He was an old man, thin and white, in a brown coat. He had a kind face and a big smile. On one hand, he had a black glove. A glove is a coat for your hand.",
+     "He was an old man, thin and white, in a brown coat. He had a kind face and a big smile. On one hand, he had a black glove. Why would a man wear one glove inside his own warm shop?",
      "He put the little gold dragon on a table. Then he looked out of the window, across the street, right at Artus. And he smiled."
     ],
     [
@@ -12633,12 +12632,12 @@
    "pages": [
     [
      "A little bell made a sound when they opened the door. Inside, the shop was warm and had the smell of wood.",
-     "There were toys everywhere. A toy is a thing that children play with. There were boats and trains, and boxes with hundreds of small pieces in them. There was a doll in a blue dress. A doll is a toy that looks like a little person."
+     "There were toys everywhere. Artus had never seen so many in one place. There were boats and trains, and boxes with hundreds of small pieces in them. There was a doll in a blue dress. The doll’s glass eyes looked at them all the way across the room."
     ],
     [
-     "There was a teddy on a box. A teddy is a soft toy bear. One of its ears was up and one was down, and it looked a little sad.",
-     "On the table there was a puzzle of a castle in the clouds. A puzzle is a picture in lots of pieces that you put together. One piece was not in it. Just one, in the middle.",
-     "Balloons were up high, at the top of the shop, red and yellow and blue. A balloon is a thin round bag full of air. Children hold them on a long line."
+     "There was a teddy on a box. One of its ears was up and one was down, and it looked a little sad.",
+     "On the table there was a puzzle of a castle in the clouds. Somebody had nearly finished it. One piece was not in it. Just one, in the middle.",
+     "Balloons were up high, at the top of the shop, red and yellow and blue. They went this way and that, very slowly, but there was no wind in the shop."
     ],
     [
      "“Good afternoon,” said the toy maker. He came out from behind a long table. “What can I do for you?”",
@@ -12646,23 +12645,21 @@
      "Jet knew it too. His fur went up again. He did not make a sound."
     ],
     [
-     "“My friend wants to buy a toy,” said Oren. To buy is to give money and take a thing for it. “For his little sister.”",
-     "Artus didn’t have a sister. But he said: “Yes. The little gold dragon in the window. What is the price?” The price is how much money you have to pay for something.",
+     "“My friend wants to buy a toy,” said Oren. He gave Artus a look. “For his little sister.”",
+     "Artus didn’t have a sister. But he said: “Yes. The little gold dragon in the window. What is the price?” His voice was not as strong as he wanted.",
      "“Ah,” said the toy maker. “That one is not for you to buy. Look at the other dragons, my boy.”"
     ],
     [
-     "“Can I pay you a lot for it?” said Artus. To pay is to give the money. “I really want it.”",
+     "“Can I pay you a lot for it?” said Artus. “I really want it.” He had no money to pay with at all, but the toy maker didn’t know that.",
      "“No price is enough,” said the toy maker. He smiled at Artus with his kind face. But his eyes did not smile. “Not for that one. Not for any money in the world.”",
      "Then he took off his glove and put it on the table. And Artus saw that under the glove, the man’s hand was black. Black, like an old fire."
     ]
    ],
    "stretch": [
     "ah",
-    "bear",
     "chain",
     "dress",
     "glove",
-    "line",
     "maker",
     "smell"
    ],
@@ -12922,21 +12919,20 @@
     [
      "The red door opened, and a tall man in a long grey coat ran out into the street. Vorn. He looked up at the zoo with his silver eyes. Then he ran to the green gate.",
      "“She got out,” said Artus. “She broke her glass box! She went into the zoo!”",
-     "A zoo is a place where people keep animals from all over the world, so that you can go and see them."
+     "Artus looked at the high green gate. Somewhere in there, in the dark, was a very small and very scared dragon."
     ],
     [
      "Jet was over the gate before Artus could say anything. Artus and Oren went after him.",
-     "Inside, the zoo was very dark. They went by big houses with animals inside. A deer looked up at them with big brown eyes. A deer is a fast animal with long legs, and the boy deer have horns.",
-     "Then a frog jumped out of the grass. A frog is small and green, and it can jump a long way. It looked at them, said nothing, and jumped back into the water."
+     "Inside, the zoo was very dark. They went by big houses with animals inside. A deer looked up at them with big brown eyes. The deer did not run. It only looked at them, very still.",
+     "Then a frog jumped out of the grass. Artus nearly jumped as high as the frog. It looked at them, said nothing, and jumped back into the water."
     ],
     [
-     "In the next house there was a big brown rabbit. A rabbit is a small animal with long ears and a short, soft tail. It looked up at Artus and its nose began to move.",
+     "In the next house there was a big brown rabbit. It was awake too. It looked up at Artus and its nose began to move.",
      "“Did you see a little gold dragon?” whispered Artus.",
      "The rabbit’s nose went again. Then it put its ears up, and turned its head to one side. Every animal in the zoo was awake, and they were all looking the same way."
     ]
    ],
    "stretch": [
-    "horns",
     "maker"
    ],
    "art": [
@@ -13025,11 +13021,11 @@
    ],
    "pages": [
     [
-     "They went that way, by the trees. And there, in a big field, was an elephant. An elephant is the biggest animal on land. It is grey, with very big ears and a very long nose.",
+     "They went that way, by the trees. And there, in a big field, was an elephant. It was as big as a house, grey and very still, and its great ears went slowly out and back, out and back.",
      "This elephant was old. It had two long white teeth that came out of its mouth and went up. They were as long as Artus."
     ],
     [
-     "High in the tree next to the elephant, there was a monkey. A monkey is an animal with long legs and a long tail. It can climb up a tree very quickly.",
+     "High in the tree next to the elephant, there was a monkey. It held on with only its tail, and it looked very happy.",
      "The monkey looked down at them. Then it laughed and looked at the elephant’s big ears.",
      "Artus looked. Behind one of the elephant’s ears there was a little gold light."
     ],
@@ -13040,7 +13036,7 @@
      "Jet held her so close that she gave a little cough."
     ],
     [
-     "A little grey mouse ran down the elephant’s back and sat on its head. A mouse is a very small animal with a long tail. “The elephant saw her come over the wall,” said the mouse. “She was so scared. So the elephant hid her. Elephants never forget a baby that needs help.”",
+     "A little grey mouse ran down the elephant’s back and sat on its head. It was so small that Artus nearly did not see it. “The elephant saw her come over the wall,” said the mouse. “She was so scared. So the elephant hid her. Elephants never forget a baby that needs help.”",
      "The old elephant’s big ears went up and down, and it made a long, soft sound.",
      "“Thank you,” said Artus. “Thank you all.”"
     ],
@@ -13190,12 +13186,12 @@
      "In the back of the shop there were stairs, going down under the ground."
     ],
     [
-     "At the end of the stairs was a den. A den is a secret room where somebody hides, like the home of a wild animal under the ground.",
-     "The den was very messy. Messy is when things are all over the place. There were toys and books and pieces of wood all over the floor. There were boxes of glass, and old cups, and papers everywhere."
+     "At the end of the stairs was a den. It was cold and dark down there, and very quiet.",
+     "The den was very messy. Artus’s room at home was messy, but this was much worse. There were toys and books and pieces of wood all over the floor. There were boxes of glass, and old cups, and papers everywhere."
     ],
     [
-     "On every wall there was a drawing. A drawing is a picture that somebody makes with a pencil. Every drawing was of the black ring.",
-     "Big rings, small rings, rings with fire in them. Somebody drew the ring again and again, a hundred times. Drew is what you say when somebody made a drawing before now.",
+     "On every wall there was a drawing. Every drawing was of the black ring.",
+     "Big rings, small rings, rings with fire in them. Somebody drew the ring again and again, a hundred times. He drew some of them so long ago that the paper was yellow.",
      "“He can’t stop thinking about it,” said Oren in a small voice. “Even now. Max.”"
     ],
     [
@@ -13204,7 +13200,7 @@
      "And next to Jet stood Vorn, as a tall man in a grey coat. And the toy maker."
     ],
     [
-     "“So, you are here,” said the toy maker. “I am sorry my den is so messy. Some people say I am a bad old witch.” He laughed. “But a witch is a woman who does magic, and I am a wizard. Or I was.”",
+     "“So, you are here,” said the toy maker. “I am sorry my den is so messy. Some people say I am a bad old witch.” He laughed. “But I am not a witch. I was a wizard once. The best of them all.”",
      "He held up his black hand. On it was the black stone from Vorn’s chain. Little by little, it began to give out a dark light."
     ]
    ],
@@ -13303,18 +13299,18 @@
    ],
    "pages": [
     [
-     "“Now,” said the toy maker. “Let me show you something, Oren.” He took a very old piece of paper from the table. The writing on it was small and brown. Writing is words that somebody put on paper.",
+     "“Now,” said the toy maker. “Let me show you something, Oren.” He took a very old piece of paper from the table. The writing on it was small and brown. Oren made a small sound, as if something hurt him.",
      "Artus knew that writing at once. It was the same as in the Book of the Sky.",
      "“The last page,” he whispered. “The ending of the chapter. You took it.”"
     ],
     [
-     "“I took it when I was ten,” said the toy maker. “I read it, and I never forgot it. Do you want to know what it says? It says how to take the fire from a baby dragon. How to draw it out.” To draw something out is to pull it out, slowly.",
+     "“I took it when I was ten,” said the toy maker. “I read it, and I never forgot it. Do you want to know what it says? It says how to take the fire from a baby dragon. How to draw it out.” He said it the way other people talk about the rain. “Draw it out slowly,” he said again, “and it is yours.”",
      "He put his black hand on the glass box. The stone began to give out its dark light. And Sunny began to cry."
     ],
     [
      "“STOP!” shouted Artus. He ran at the table. But Vorn put out one hand, and a cold wind threw Artus back into the boxes.",
      "Oren held up his staff. A white light came out of it, but Vorn’s wind took it away like smoke.",
-     "“I would sell everything I have for this,” said the toy maker. To sell is to give a thing for money. “My shop. My toys. All of it. One new ring, that is all I want.”"
+     "“I would sell everything I have for this,” said the toy maker. He did not look like a kind old man now. He looked hungry. “I would sell it all. My shop. My toys. All of it. One new ring, that is all I want.”"
     ],
     [
      "Artus was on the floor, in the papers. And there, right next to his face, was a drawing that was not like the others.",
@@ -13482,7 +13478,7 @@
     [
      "Outside, the rain stopped. For the first time in many days, the clouds went away. And over the city, the stars came out.",
      "Jet opened the glass box, and Sunny jumped into his claws. Her voice was very small. “No more fire,” she said.",
-     "“It will come back,” said Jet. “Maybe in a month. A month is about four weeks. Fire that is given grows. And I will keep yours safe for you until it does.”"
+     "“It will come back,” said Jet. “Maybe in a month. Maybe before. Fire that is given grows. And I will keep yours safe for you until it does.”"
     ]
    ],
    "stretch": [
@@ -13580,18 +13576,18 @@
      "Oren took the old toy maker home to his tower. “He is not Grax any more,” said Oren. “I don’t know who he is now. Maybe it is not too late for Max.”"
     ],
     [
-     "A week later, it was Sunny’s birthday. Your birthday is the day you came out of your egg, or the day you came into the world. Sunny was only one week old, but Grandma said a week was enough for a party.",
+     "A week later, it was Sunny’s birthday. Sunny was only one week old, but Grandma said a week was enough for a party. Sunny had never had a birthday before, and she was so happy that she could not sit still.",
      "“When you are one month old, we can have another one,” said Grandma.",
      "“Every month a birthday!” said Sunny. Her fire was back, a little, and she made the birthday cake very hot."
     ],
     [
      "Everybody came to the party. Rubi came with the ninety nine babies, and they played all over Grandma’s garden. Flint and Pip played catch with a red ball.",
-     "Gus made a big picnic on the grass. A picnic is when you eat outside, on the ground. There was bread and meat and apples and lemon juice, and lots of biscuits, and no salt at all."
+     "Gus made a big picnic on the grass. Pip ate half of the picnic before the others sat down. There was bread and meat and apples and lemon juice, and lots of biscuits, and no salt at all."
     ],
     [
      "The spider came, and the bees. The old turtle came from his island, very slowly, and he was only a week late. The ants took bread away all day.",
-     "There was music, too. Music is the sound of songs, or of people playing on things that make a song. Oren was playing music with his staff, a little magic song, and the babies began to jump to it.",
-     "Artus gave Sunny a present. A present is a thing you give to someone on their birthday. It was a little dragon, made of wood. Gold."
+     "There was music, too. Gus was playing too, on an old box, with his big hands. Oren was playing music with his staff, a little magic song, and the babies began to jump to it.",
+     "Artus gave Sunny a present. He had kept it a secret all week. It was a little dragon, made of wood. Gold."
     ],
     [
      "“Where did it come from?” asked Jet.",
@@ -13600,7 +13596,7 @@
     ],
     [
      "That night, after the party, Artus and Jet lay on Grandma’s roof and looked at the stars. The old dragons were there, flying across the sky.",
-     "“What a big adventure,” said Artus. An adventure is a journey full of new and big things that you never did before.",
+     "“What a big adventure,” said Artus. He was tired from his head to his feet, but it was a good kind of tired. It was the best adventure ever.",
      "“The biggest,” said Jet. Then he looked at the sky, to the end of it, where it was dark. “Where do you think Vorn is now?”",
      "“I don’t know,” said Artus. “But I think we will see him again.” And in the stars, a long grey cloud went by, very slowly, and was gone."
     ]

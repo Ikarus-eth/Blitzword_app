@@ -282,3 +282,5 @@
 
 /* Jet's growth (7 December 2026): Jet's section on top of the growth card, Pip's below. */
 .jetGrowth{border-bottom:1px solid #c8ab77;padding-bottom:12px;margin-bottom:14px}.jetGrowth #jetGrowthNote{margin:9px 0 4px;font-size:20px}
+/* Tappable story titles (13 December 2026): title words are buttons like the story text, keeping the heading look. */
+.storyTitle .storyWord{font-weight:inherit;padding:0 2px}.adventureHeading p.adventureIntro .storyWord{padding:0}
