@@ -631,9 +631,16 @@
       "mustNotShow": [
         "walrus"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0b15892ad26543a2651817b7248465e616f14b05d315204744bcc8727c9971b9",
+      "generatedAt": "2026-12-13T16:22:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-water-a",
