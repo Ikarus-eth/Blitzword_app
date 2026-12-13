@@ -4870,7 +4870,7 @@ module.exports = {
     title: "The Man in the Tower",
     pages: [
      [
-      "On Monday morning, Oren came to Grandma’s house. Monday is the first day of the week, the day when school begins again.",
+      "On Monday morning, Oren came to Grandma’s house. He came on foot, in the rain, and he did not even take off his hat.",
       "Oren looked tired and old, older than Artus had ever seen him. He sat down by the fire and held his hands out to it, and for a while he did not say anything at all."
      ],
      [
@@ -4880,11 +4880,11 @@ module.exports = {
      ],
      [
       "So Artus and Jet went with Oren to the tower. It was a tall stone tower on a hill, with a big old tree next to it.",
-      "A red squirrel sat in the tree. A squirrel is a small animal with a long soft tail, and it lives in trees.",
+      "A red squirrel sat in the tree. It looked down at them with its bright black eyes.",
       "On a high branch, next to the squirrel, there was another animal. It was red too, with a long tail and a white face, like a little bear and a fox together. “That is a red panda,” said Oren. “It came here in the spring, and it stayed. It likes the tree.”"
      ],
      [
-      "They went up the stairs, round and round, to the top of the tower. Oren opened a door. “This is Max’s bedroom,” he said. A bedroom is the room where you sleep.",
+      "They went up the stairs, round and round, to the top of the tower. Oren opened a door. “This is Max’s bedroom,” he said. But he did not go in first.",
       "But Artus could not even see the bed. There were toys everywhere: on the floor, on the table, on the bed. There were pieces of wood and old cups and papers, and a bowl of cold soup that nobody wanted. It was very, very messy.",
       "“Max,” said Oren softly. “Artus is here.”"
      ],
@@ -4907,7 +4907,7 @@ module.exports = {
     title: "A Tidy Room",
     pages: [
      [
-      "Artus did not go away. He sat down on the floor, next to the toys. “Can I help you tidy your room?” he asked. To tidy is to put everything in its place, so a room is not messy.",
+      "Artus did not go away. He sat down on the floor, next to the toys. “Can I help you tidy your room?” he asked. Max did not even turn his head.",
       "“No,” said Max. “It isn’t your room. And I like it like this.”"
      ],
      [
@@ -4960,7 +4960,7 @@ module.exports = {
     title: "Soap and Water",
     pages: [
      [
-      "On Tuesday, Artus and Jet came to the tower again. Tuesday is the day after Monday. Grandma came too, with a big bag.",
+      "On Tuesday, Artus and Jet came to the tower again. The sky was grey, and the tree by the tower was empty. Grandma came too, with a big bag.",
       "“What is in the bag?” asked Jet.",
       "“You will see,” said Grandma. She had a look on her face that Artus knew very well. It was her look for when the talking is over."
      ],
@@ -4971,17 +4971,17 @@ module.exports = {
       "Jet was right. Max had a smell like an old cave, or like Gus’s goats after a week of rain."
      ],
      [
-      "Max did not even look at him. “I know,” he said. “I don’t wash. Why should I wash? Nobody sees me.” To wash is to make something clean with water.",
+      "Max did not even look at him. “I know,” he said. “I don’t wash. Why should I wash? Nobody sees me.” He said it as if it was nothing.",
       "“We see you,” said Artus.",
       "Max turned his head. It was the first time he had looked at Artus all morning."
      ],
      [
-      "Grandma opened her bag. In it was a big piece of white soap and a towel. Soap is what you put on your hands with water, so they get clean.",
-      "“The bathroom is down the stairs,” said Oren. A bathroom is the room where you wash."
+      "Grandma opened her bag. In it was a big piece of white soap and a towel. Max looked at the soap for a long time, and he did not touch it.",
+      "“The bathroom is down the stairs,” said Oren. He did not look at Max when he said it."
      ],
      [
       "They all went down to the bathroom. It was small and cold, and it was not very clean.",
-      "There was a toilet next to the door. A toilet is the big white thing in the bathroom that you sit on, with water in it. And this toilet was full of toy wheels!",
+      "There was a toilet next to the door. Artus looked inside it, and his mouth fell open. This toilet was full of toy wheels!",
       "Jet laughed so much that he fell over and hit his head on the door. Then he laughed even more."
      ]
     ],
@@ -5000,7 +5000,7 @@ module.exports = {
       "Grandma took all the wheels out of the toilet, one by one. She washed them and put them in a box. She did not say a word, but her face said a lot."
      ],
      [
-      "Then she looked at the shower. A shower is a thing that rains water on you from above, so you can wash all of you at once.",
+      "Then she looked at the shower. She turned it on and put her hand in the water.",
       "But the shower was old, and the water that came out of it was as cold as ice.",
       "“Cold water!” said Max. “No. Never.”"
      ],
@@ -5048,17 +5048,17 @@ module.exports = {
     title: "The Old Grey Coat",
     pages: [
      [
-      "On Wednesday, Artus came to the tower early. Wednesday is in the middle of the week.",
+      "On Wednesday, Artus came to the tower early. The sun was not up yet, and the grass was white with cold.",
       "Max was awake. He sat by the window in his old grey coat. Outside, the red panda was in its tree again. It looked at Max, but it did not come near."
      ],
      [
-      "“Today we can brush your hair,” said Artus. He had a brush from Grandma. A brush is a thing with lots of hard little hairs on it, and you use it to make your hair smooth.",
+      "“Today we can brush your hair,” said Artus. He had a brush from Grandma. Max did not look happy about it.",
       "Max did not say no. Artus had to brush and brush, because Max’s hair was so long and wild. Twice the brush got stuck, and Max cried out like a little boy.",
       "When it was done, Max looked at himself in the window. His hair was still long, but it was smooth now, and it was white, like snow on a mountain."
      ],
      [
-      "Then Grandma came, with new things for Max to wear. There was a white shirt. A shirt is what you wear on the top of your body, under a coat.",
-      "There were brown trousers. Trousers are what you wear on your legs. And there were two warm socks. A sock is what you wear on your foot, inside your shoe."
+      "Then Grandma came, with new things for Max to wear. There was a white shirt. It was soft and warm from Grandma’s fire.",
+      "There were brown trousers. And there were two warm socks. Grandma made them by hand."
      ],
      [
       "“Put them on,” said Grandma. “And then give me that coat. It doesn’t keep you warm. It is all holes.”",
@@ -5132,13 +5132,13 @@ module.exports = {
     title: "Boots for Max",
     pages: [
      [
-      "On Thursday, they took the train to the city: Artus, Jet, Oren and Max. Thursday is the day after Wednesday.",
+      "On Thursday, they took the train to the city: Artus, Jet, Oren and Max. Max had not been on a train for years, and he held his new bag very close.",
       "Jet was not a dog this time. He sat on the roof of the train, in the wind, with his wings open, and he was very happy.",
       "The train went through the fields and the woods, and the people on the train looked up at the roof with their mouths open."
      ],
      [
       "Max had his new shirt and his new trousers. But he had no coat now, and his shoes were very old.",
-      "“You need a jacket,” said Oren. A jacket is a short coat. “And boots for the winter.” A boot is a big strong shoe that goes up over your foot."
+      "“You need a jacket,” said Oren. “And boots for the winter.” Max looked down at his shoes as if he had never seen them before."
      ],
      [
       "So they went to a shop in a long street. There were jackets of every kind: red ones, blue ones, green ones and black ones.",
@@ -5147,7 +5147,7 @@ module.exports = {
       "“Then what am I?” said Max. Artus opened his mouth, but he did not know what to say."
      ],
      [
-      "In the end, Oren bought Max a brown jacket. To buy is to give money for a thing, and bought is what you say when you did it before now.",
+      "In the end, Oren bought Max a brown jacket. It was not the one Max wanted. It was the one Artus said was best.",
       "The jacket was warm, with a pocket on each side. Oren bought him a pair of brown boots too."
      ],
      [
@@ -5162,15 +5162,15 @@ module.exports = {
     pages: [
      [
       "After the shop, they went to the zoo. It was the same zoo where they had found Sunny, not long ago. But when they came in, the animals saw Max, and they ran.",
-      "The meerkats ran into their holes. A meerkat is a small brown animal that stands up on its back legs to look around."
+      "The meerkats ran into their holes. One meerkat looked out again, saw Max, and went down even faster."
      ],
      [
-      "The lions went to the back of their rocks. Even the sloth went up its tree, and a sloth is an animal that does everything very slowly.",
+      "The lions went to the back of their rocks. Even the sloth went up its tree, faster than any sloth had ever gone before.",
       "“You see?” said Max. “Even in new boots, they know.”",
       "“They aren’t afraid of you,” said Artus. “They are afraid of the ring. They don’t know it is gone.”"
      ],
      [
-      "Then they came to a big glass wall. Behind the glass, high in a tree, sat an orangutan. An orangutan is a big animal like a monkey, with long orange hair and very long arms, and it lives in the trees.",
+      "Then they came to a big glass wall. Behind the glass, high in a tree, sat an orangutan. He was big and orange, with long arms that went almost to the ground, and an old, sad face.",
       "He sat alone. There were no other orangutans with him. He had an old ball in his hands, and he turned it again and again."
      ],
      [
@@ -5213,17 +5213,17 @@ module.exports = {
     title: "Cake Day",
     pages: [
      [
-      "On Friday it was rainy, so they were all at Grandma’s house. Friday is the last day of the school week.",
-      "Grandma said a rainy Friday is the best day to bake. To bake is to cook a cake or bread in a very hot place."
+      "On Friday it was rainy, so they were all at Grandma’s house. The rain came down so hard that even Jet did not want to go out.",
+      "Grandma said a rainy Friday is the best day to bake. Jet’s eyes went big. Grandma’s cakes were the best thing in the world."
      ],
      [
       "“What kind of cake?” asked Artus.",
       "“Max can choose,” said Grandma.",
-      "Max thought about it. “Pink,” he said at last. “My grandma made pink cakes. With fruit in them.” Pink is a light red, like the inside of a shell."
+      "Max thought about it. “Pink,” he said at last. “My grandma made pink cakes. With fruit in them.” Nobody had ever heard Max talk about his grandma before."
      ],
      [
       "So they made a pink cake. Grandma had the eggs and the sugar and the butter. Artus had the fruit, and he cut it into small pieces. Jet ate one piece for every piece that Artus cut. Jet had the fire too, but Grandma said there would be no fire today, thank you.",
-      "Max had a fork. A fork is a thing that you eat with, and it has three or four long thin teeth. He put the eggs in a bowl and turned them round and round with the fork, very fast, as if he did it every day."
+      "Max had a fork. It was the first time Artus had seen him hold anything but his little dragon of wood. He put the eggs in a bowl and turned them round and round with the fork, very fast, as if he did it every day."
      ],
      [
       "“You know how to bake,” said Grandma, surprised.",
@@ -5231,7 +5231,7 @@ module.exports = {
      ],
      [
       "Then there was a sound at the window. A black bird with a huge nose, red and yellow and green, sat outside in the rain, and it looked in at the fruit.",
-      "“That is a toucan,” said Grandma. “A toucan is a bird with a very big, bright nose. That one comes every time I bake.”"
+      "“That is a toucan,” said Grandma. “That one comes every time I bake, and she never asks first.”"
      ]
     ],
     stretch: [
@@ -5248,7 +5248,7 @@ module.exports = {
      ],
      [
       "But then the toucan came in through the window, very fast, and it took one piece away in its big nose.",
-      "“Now we have fewer pieces than people,” said Artus. Fewer is what you say when there are not so many things to count.",
+      "“Now we have fewer pieces than people,” said Artus. Jet looked at the window as if he wanted to go after that bird.",
       "“Four pieces for five people,” said Jet. “Who has no cake?”"
      ],
      [
@@ -5291,8 +5291,8 @@ module.exports = {
     title: "A Boy Who Never Played",
     pages: [
      [
-      "On Saturday, the sun came out. Saturday is the first day of the weekend. The weekend is Saturday and Sunday, when there is no school.",
-      "“It is the weekend,” said Artus. “Let’s go to the park!” A park is a big garden in a town, where everybody can walk and play."
+      "On Saturday, the sun came out. It was the first day of the weekend, and the grass was still wet.",
+      "“It is the weekend,” said Artus. “Let’s go to the park!” Jet was already at the door."
      ],
      [
       "Max did not want to go. “What will I do in a park?” he said. “I am old.”",
@@ -5300,9 +5300,9 @@ module.exports = {
       "So Max came, in his brown jacket and his new boots."
      ],
      [
-      "The park was full of children. In the middle of the park there was a playground. A playground is a place where children can play, with things to climb on.",
-      "There were ropes to climb. There was a swing. A swing is a thing you sit on, with two long ropes, and it goes up high and back again.",
-      "And there was a slide. A slide is a long smooth thing that you sit on at the top, and then you go down it very fast."
+      "The park was full of children. In the middle of the park there was a playground. Children ran everywhere, and shouted, and laughed.",
+      "There were ropes to climb. There was a swing. It went up and back with nobody on it, as if it wanted someone.",
+      "And there was a slide. It was so tall and so fast that Jet wanted to go down it at once, but he was much too big."
      ],
      [
       "Max stood by the playground and looked at it, and he did not move.",
@@ -5369,8 +5369,8 @@ module.exports = {
     title: "A Bike for Artus",
     pages: [
      [
-      "On Sunday, Max did something new. He came down the stairs of the tower by himself, and he carried a bike. Sunday is the last day of the week, the day before Monday.",
-      "A bike is a thing with two wheels that you sit on, and you move your feet to make it go."
+      "On Sunday, Max did something new. He came down the stairs of the tower by himself, and he carried a bike. Nobody had seen him outside the tower for years.",
+      "Max put the bike down in front of Artus and stood back, a little shy, like a boy."
      ],
      [
       "It was an old bike. It came from the back of the tower, from under a lot of boxes. But Max made it new. All night he worked on it, with his hands and a little magic.",
@@ -5386,7 +5386,7 @@ module.exports = {
       "Artus got up, and he looked at the end of the path. And this time he did not fall."
      ],
      [
-      "In the afternoon, the children from the park came up the hill to the tower. The little girl from the swing had a football with her. A football is a big round ball that you kick with your foot.",
+      "In the afternoon, the children from the park came up the hill to the tower. The little girl from the swing had a football with her. She held it close, as if it was the best thing she had.",
       "“Can the old man play football with us?” she said."
      ]
     ],
@@ -5417,7 +5417,7 @@ module.exports = {
       "“I remember,” said Max. “I haven’t been a great wizard. I have been a bad one.”"
      ],
      [
-      "“I don’t care about that now,” said Oren. “You were like a son to me, Max. A son is a boy in a family, the child of his mother and father. I should have come for you after the storm. I should have asked. I am sorry.”",
+      "“I don’t care about that now,” said Oren. “You were like a son to me, Max. I was afraid of you, and that was wrong. I should have come for you after the storm. I should have asked. I am sorry.”",
       "“A son,” said Max. He looked at Oren, and his eyes were wet. “I haven’t ever said sorry to you,” he said. “I am sorry too. For all of it.”"
      ],
      [
@@ -5452,8 +5452,8 @@ module.exports = {
      ],
      [
       "Jet flew to Grandma’s house as fast as he could. Soon Grandma came up the hill, and Pip, and Gus with his truck.",
-      "“He has to go to the hospital,” said Grandma. A hospital is a big house where doctors help people who are ill.",
-      "“I can drive,” said Gus. To drive is to make a car or a truck go where you want."
+      "“He has to go to the hospital,” said Grandma. Her voice was quiet, but her eyes were afraid.",
+      "“I can drive,” said Gus. He was already running to his truck."
      ],
      [
       "So Gus put Oren in the back of his truck, on a soft bed of grass, and Max sat next to him. Gus did not drive fast. He did not want the truck to jump on the stones of the road.",
@@ -5491,7 +5491,7 @@ module.exports = {
      ],
      [
       "Outside the window of Oren’s room there was a little garden. In the garden there were red flowers, and over the flowers there was a hummingbird.",
-      "A hummingbird is a very, very small bird, as small as a bee. It moves its wings so fast that you can’t see them, and it can stay in one place in the air, like magic."
+      "It was no bigger than a bee, and its wings went so fast that Artus could not see them. It stayed in one place in the air, like a little piece of magic."
      ],
      [
       "Max looked at the hummingbird. It flew to the window, and it stayed there in the air, right next to Max’s face. It did not fly away.",
@@ -5526,7 +5526,7 @@ module.exports = {
     title: "The Old Nurse",
     pages: [
      [
-      "In the morning a nurse came into the room. A nurse is a person who helps doctors, and looks after people in a hospital.",
+      "In the morning a nurse came into the room. Her shoes made no sound on the floor.",
       "She was very old, with white hair and a kind face. She looked at Oren, and then she looked at Max’s black hand. Max put his hand in his pocket, but it was too late. She had seen it."
      ],
      [
@@ -5541,7 +5541,7 @@ module.exports = {
      [
       "Max stood up. His face went white. “As old as the sea,” he said. “I know that. My grandma said that. In a story.”",
       "The nurse looked at him. “What kind of story?”",
-      "“A fairy story,” said Max. A fairy story is an old story with magic in it, a story for children."
+      "“A fairy story,” said Max. He looked surprised, as if the words came out on their own."
      ],
      [
       "“Tell us,” said Artus.",
@@ -5555,7 +5555,7 @@ module.exports = {
     pages: [
      [
       "“At the end of the sea, where the ice begins,” said Max, “under the ice, in the deep, deep water, lives an old whale.",
-      "“A whale is the biggest animal in the world. Bigger than a house. Bigger than a ship. And no whale is as old as she is. She is as old as the sea.”"
+      "“She is bigger than a house. Bigger than a ship. And no whale is as old as she is. She is as old as the sea.”"
      ],
      [
       "“The old whale sings. She sings all the time, day and night, very low, and her song goes all over the sea.",
@@ -5563,7 +5563,7 @@ module.exports = {
      ],
      [
       "Max opened his eyes. “That was the end of the story,” he said. “I always asked my grandma, could the whale sing back my mum and dad? And she always said: maybe. But you must give her something too. A song for a song.”",
-      "Nobody said anything for a moment."
+      "Nobody said anything for a moment. Even Jet was quiet."
      ],
      [
       "“It is only a fairy story,” said Max. He hadn’t thought about it for seventy years. “I was a little boy. I could believe anything.”",
@@ -5598,7 +5598,7 @@ module.exports = {
       "Below them, the sea was blue and then grey, and the wind got colder and colder."
      ],
      [
-      "In the afternoon, a plane came across the sky. A plane is like a big bus with wings that can fly in the sky, high up in the clouds.",
+      "In the afternoon, a plane came across the sky. Jet had never seen one so close. Its wings did not move at all, and Jet did not understand how it could fly.",
       "The plane was much bigger than Pip. It was very loud, and Jet flew right up to it to look in the windows.",
       "Inside the plane, the people looked out at Jet, and Jet looked in at the people. A little boy put up his hand to him. Jet put up his tail."
      ],
@@ -5627,7 +5627,7 @@ module.exports = {
      [
       "Pip came down on the ice. It was very cold. Jet made a little fire, and they all sat near it.",
       "Then something came across the ice. Lots of little animals, black and white, walking like little men in coats. They were penguins.",
-      "A penguin is a bird that can’t fly. It swims in the cold sea, and on the ice it walks as if it is a little late."
+      "They could not fly, but they did not care. They walked across the ice as if they were all a little late for something."
      ],
      [
       "The penguins came right up to the fire. One of them stood next to Max and looked up at him. Then it sat down on his boot, to keep warm.",
@@ -5709,7 +5709,7 @@ module.exports = {
     pages: [
      [
       "Outside the ball, there were lots of little animals. They were very small, and they stood up in the water like little horses, with long tails that went round and round.",
-      "“Seahorses,” said Max. “My grandma told me about them. A seahorse is a little fish with a head like a horse.”"
+      "“Seahorses,” said Max. “My grandma told me about them. I never thought I would see a real seahorse.”"
      ],
      [
       "The seahorses swam around the ball of air. One of them came right up to the glass next to Max. Then it turned and swam away, down into the water. Then it came back again.",
@@ -5717,7 +5717,7 @@ module.exports = {
      ],
      [
       "So the ball of air followed the seahorses down. The water was more and more dark. And then, all around them, there were lights. Pink lights, blue lights, white lights, going up and down in the water.",
-      "“Jellyfish,” said Max. A jellyfish is a soft sea animal, like a little soft hat, and some of them can make their own light."
+      "“Jellyfish,” said Max, and for once he did not sound afraid. Jet put his nose on the glass, and Pip had to pull him back."
      ],
      [
       "The jellyfish were beautiful. They weren’t like fish at all. They had long thin legs that went down below them, and they moved through the water like music.",
@@ -5795,7 +5795,7 @@ module.exports = {
       "Max laughed, a small tired laugh. “That is true,” he said. “You’ve met the worst. Me.”"
      ],
      [
-      "“A manta ray,” said Max. “A manta ray is a big thin fish that flies through the water like a bird. It isn’t a monster at all.”",
+      "“A manta ray,” said Max, and he almost laughed. “Look at it, Jet. It isn’t a monster at all. It is flying.”",
       "The manta ray went under the ball of air again, and then, very slowly, it began to carry the ball down, down, down."
      ],
      [
@@ -5832,10 +5832,10 @@ module.exports = {
     pages: [
      [
       "The manta ray swam away. And out of the dark came two more animals.",
-      "The first one was long and grey, with little white stars on its grey back. On its head it had one long white tooth, like a sword. It was a narwhal. A narwhal is a kind of whale with one very long tooth."
+      "The first one was long and grey, with little white stars on its grey back. On its head it had one long white tooth, like a sword. It was a narwhal. It did not look friendly. Its long white tooth was turned right at Artus."
      ],
      [
-      "The second one was black and white, and very big, with a lot of teeth. It was an orca. An orca is a big black and white whale, very fast and very strong, and other animals are afraid of it.",
+      "The second one was black and white, and very big, with a lot of teeth. It was an orca. Even Pip moved back a little when it opened its mouth. Jet went behind Pip again, and this time Pip did not laugh.",
       "The narwhal and the orca swam right up to the ball of air, one on each side. They did not let it go on."
      ],
      [
@@ -5945,11 +5945,11 @@ module.exports = {
     title: "Sunday in the Park",
     pages: [
      [
-      "The next Sunday, everybody went to the park for a picnic. Grandma came in her best blue skirt. A skirt is what a woman or a girl wears around her legs, from the middle of her body down.",
+      "The next Sunday, everybody went to the park for a picnic. Grandma came in her best blue skirt. Gus said she looked very young, and Grandma told him to be quiet, but she smiled.",
       "Gus came with a basket of food. Pip and Jet came, and Rubi, and Sunny, and all the little sky dragons."
      ],
      [
-      "The little girl from the swing was there too, in a pink dress. A dress is like a long shirt and a skirt together, all in one piece.",
+      "The little girl from the swing was there too, in a pink dress. She had a big smile and no front teeth.",
       "She ran up to Max. “Old man!” she said. “Your hand! It isn’t black now!”",
       "“No,” said Max. “I gave the black away.”"
      ],

@@ -1,0 +1,111 @@
+{
+ "version": "dark-wizard-ch1516-20261213-r4",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1516-r4",
+ "say": {},
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "q:mx-mon-m2",
+   "text": "Where was the red squirrel?"
+  },
+  {
+   "id": "q:mx-mon-m3",
+   "text": "Why could Artus not even see the bed in Max’s bedroom?"
+  },
+  {
+   "id": "q:mx-mon-q1",
+   "text": "Artus wanted to help Max tidy his room. What did Max say?"
+  },
+  {
+   "id": "q:mx-tue-m2",
+   "text": "What did Grandma have in her bag?"
+  },
+  {
+   "id": "q:mx-wed-m2",
+   "text": "What did Grandma bring for Max to wear?"
+  },
+  {
+   "id": "q:mx-thu-m1",
+   "text": "Why did Max need new boots?"
+  },
+  {
+   "id": "w:faster",
+   "text": "faster"
+  },
+  {
+   "id": "m:faster",
+   "text": "Faster means more fast."
+  },
+  {
+   "id": "q:mx-fri-m1",
+   "text": "Why was it a good day to bake, as Grandma says?"
+  },
+  {
+   "id": "q:mx-sat-m1",
+   "text": "What did Artus want to do on the weekend?"
+  },
+  {
+   "id": "q:mx-sat-m2",
+   "text": "Why could Jet not go down the slide?"
+  },
+  {
+   "id": "w:shy",
+   "text": "shy"
+  },
+  {
+   "id": "m:shy",
+   "text": "Shy means a little afraid to talk to people."
+  },
+  {
+   "id": "q:mx-sun-m1",
+   "text": "What was new about Max on Sunday?"
+  },
+  {
+   "id": "q:mx-sun-q3",
+   "text": "Oren says Max was like a son to him. What does that tell you?"
+  },
+  {
+   "id": "w:feels",
+   "text": "feels"
+  },
+  {
+   "id": "q:wh-ill-m1",
+   "text": "How did Grandma feel when she said Oren must go to the hospital?"
+  },
+  {
+   "id": "q:wh-nurse-m1",
+   "text": "What did the old nurse see that Max wanted to hide?"
+  },
+  {
+   "id": "q:wh-nurse-m3",
+   "text": "Where did Max hear the words “as old as the sea”?"
+  },
+  {
+   "id": "q:wh-ice-m1",
+   "text": "What did Jet do when he saw the plane?"
+  },
+  {
+   "id": "w:friendly",
+   "text": "friendly"
+  },
+  {
+   "id": "m:friendly",
+   "text": "Friendly means kind, like a good friend."
+  },
+  {
+   "id": "q:wh-song-m1",
+   "text": "What did the narwhal have on its head?"
+  },
+  {
+   "id": "q:wh-home-q1",
+   "text": "Why did Grandma tell Gus to be quiet?"
+  },
+  {
+   "id": "q:wh-home-q2",
+   "text": "Who came to the picnic in a pink dress?"
+  }
+ ]
+}
