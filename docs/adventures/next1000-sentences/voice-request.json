@@ -1,0 +1,4010 @@
+{
+ "version": "next1000-sentences-20261211-r1",
+ "campaign": "next1000",
+ "voice": "af_heart",
+ "output": "assets/narration/next1000-sentences",
+ "say": {},
+ "slow": [],
+ "items": [
+  {
+   "id": "s:left",
+   "text": "The cat left the room."
+  },
+  {
+   "id": "s:being",
+   "text": "Thank you for being kind."
+  },
+  {
+   "id": "s:might",
+   "text": "It might rain today."
+  },
+  {
+   "id": "s:born",
+   "text": "The baby was born in the spring."
+  },
+  {
+   "id": "s:started",
+   "text": "The rain started in the night."
+  },
+  {
+   "id": "s:helped",
+   "text": "My friend helped me carry the box."
+  },
+  {
+   "id": "s:mean",
+   "text": "What does this word mean?"
+  },
+  {
+   "id": "s:working",
+   "text": "Dad is working in the garden."
+  },
+  {
+   "id": "s:picked",
+   "text": "I picked a red apple from the tree."
+  },
+  {
+   "id": "s:heart",
+   "text": "I drew a red heart on my picture."
+  },
+  {
+   "id": "s:faster",
+   "text": "The horse can run faster than the dog."
+  },
+  {
+   "id": "s:worked",
+   "text": "We worked hard to build the den."
+  },
+  {
+   "id": "s:game",
+   "text": "Let us play a game."
+  },
+  {
+   "id": "s:having",
+   "text": "We are having fish for dinner."
+  },
+  {
+   "id": "s:used",
+   "text": "I used a big spoon for the soup."
+  },
+  {
+   "id": "s:far",
+   "text": "The moon is very far away."
+  },
+  {
+   "id": "s:wrong",
+   "text": "I took the wrong bus."
+  },
+  {
+   "id": "s:moved",
+   "text": "The cat moved to a warm spot."
+  },
+  {
+   "id": "s:miss",
+   "text": "I miss my friend when she is away."
+  },
+  {
+   "id": "s:holding",
+   "text": "The girl is holding a balloon."
+  },
+  {
+   "id": "s:helping",
+   "text": "Thank you for helping me."
+  },
+  {
+   "id": "s:special",
+   "text": "Today is a special day."
+  },
+  {
+   "id": "s:taking",
+   "text": "We are taking the dog for a walk."
+  },
+  {
+   "id": "s:using",
+   "text": "I am using a pencil to draw."
+  },
+  {
+   "id": "s:job",
+   "text": "My job is to give the cat its food."
+  },
+  {
+   "id": "s:building",
+   "text": "We are building a castle of sand."
+  },
+  {
+   "id": "s:giving",
+   "text": "She is giving me a present."
+  },
+  {
+   "id": "s:myself",
+   "text": "I can do it myself."
+  },
+  {
+   "id": "s:part",
+   "text": "This is the best part of the story."
+  },
+  {
+   "id": "s:lady",
+   "text": "The lady has a big hat."
+  },
+  {
+   "id": "s:falling",
+   "text": "The leaves are falling from the tree."
+  },
+  {
+   "id": "s:mind",
+   "text": "Do you mind if I sit here?"
+  },
+  {
+   "id": "s:waiting",
+   "text": "We are waiting for the bus."
+  },
+  {
+   "id": "s:older",
+   "text": "My brother is older than me."
+  },
+  {
+   "id": "s:growing",
+   "text": "The little plant is growing tall."
+  },
+  {
+   "id": "s:asking",
+   "text": "He is asking for more milk."
+  },
+  {
+   "id": "s:loved",
+   "text": "She loved her old teddy."
+  },
+  {
+   "id": "s:written",
+   "text": "The letter was written in red pen."
+  },
+  {
+   "id": "s:front",
+   "text": "I sit at the front of the bus."
+  },
+  {
+   "id": "s:dear",
+   "text": "Dear Grandma, thank you for the book."
+  },
+  {
+   "id": "s:carefully",
+   "text": "Carry the eggs carefully."
+  },
+  {
+   "id": "s:free",
+   "text": "The bird is free to fly away."
+  },
+  {
+   "id": "s:mine",
+   "text": "That book is mine."
+  },
+  {
+   "id": "s:saying",
+   "text": "What is the little bird saying?"
+  },
+  {
+   "id": "s:class",
+   "text": "Our class went to the zoo."
+  },
+  {
+   "id": "s:riding",
+   "text": "I am riding my horse in the field."
+  },
+  {
+   "id": "s:needed",
+   "text": "The plant needed water."
+  },
+  {
+   "id": "s:bit",
+   "text": "I ate a bit of cake."
+  },
+  {
+   "id": "s:line",
+   "text": "Draw a line under your name."
+  },
+  {
+   "id": "s:carried",
+   "text": "Dad carried me up the hill."
+  },
+  {
+   "id": "s:surprised",
+   "text": "I was surprised to see a fox."
+  },
+  {
+   "id": "s:dance",
+   "text": "Let us dance to the music."
+  },
+  {
+   "id": "s:grown",
+   "text": "The puppy has grown so big."
+  },
+  {
+   "id": "s:important",
+   "text": "It is important to wash your hands."
+  },
+  {
+   "id": "s:happened",
+   "text": "What happened to your hand?"
+  },
+  {
+   "id": "s:team",
+   "text": "Our team won the game."
+  },
+  {
+   "id": "s:eating",
+   "text": "The bear is eating honey."
+  },
+  {
+   "id": "s:longer",
+   "text": "This rope is longer than that one."
+  },
+  {
+   "id": "s:liked",
+   "text": "I liked the story very much."
+  },
+  {
+   "id": "s:course",
+   "text": "Of course you can come with us."
+  },
+  {
+   "id": "s:keeping",
+   "text": "We are keeping the puppy warm."
+  },
+  {
+   "id": "s:earth",
+   "text": "The Earth goes around the sun."
+  },
+  {
+   "id": "s:wonderful",
+   "text": "We had a wonderful day at the beach."
+  },
+  {
+   "id": "s:shopping",
+   "text": "Mum is shopping for food."
+  },
+  {
+   "id": "s:point",
+   "text": "Do not point at people."
+  },
+  {
+   "id": "s:clothes",
+   "text": "I put my clothes on in the morning."
+  },
+  {
+   "id": "s:smell",
+   "text": "I can smell the cake."
+  },
+  {
+   "id": "s:save",
+   "text": "We save our money in a box."
+  },
+  {
+   "id": "s:quietly",
+   "text": "The cat walked quietly by the dog."
+  },
+  {
+   "id": "s:singing",
+   "text": "The birds are singing in the tree."
+  },
+  {
+   "id": "s:check",
+   "text": "Check your bag before you go."
+  },
+  {
+   "id": "s:loud",
+   "text": "The thunder was very loud."
+  },
+  {
+   "id": "s:uncle",
+   "text": "My uncle has a red car."
+  },
+  {
+   "id": "s:trying",
+   "text": "I am trying to climb the tree."
+  },
+  {
+   "id": "s:bringing",
+   "text": "She is bringing a cake to the party."
+  },
+  {
+   "id": "s:joined",
+   "text": "A new girl joined our class."
+  },
+  {
+   "id": "s:poor",
+   "text": "The poor dog was wet and cold."
+  },
+  {
+   "id": "s:wife",
+   "text": "The farmer and his wife have ten cows."
+  },
+  {
+   "id": "s:lived",
+   "text": "An old king lived in the castle."
+  },
+  {
+   "id": "s:breaking",
+   "text": "The ice is breaking on the lake."
+  },
+  {
+   "id": "s:living",
+   "text": "Fish are living in the pond."
+  },
+  {
+   "id": "s:happen",
+   "text": "What will happen next?"
+  },
+  {
+   "id": "s:seeing",
+   "text": "I am seeing my cousin today."
+  },
+  {
+   "id": "s:meeting",
+   "text": "We are meeting at the park."
+  },
+  {
+   "id": "s:drop",
+   "text": "Do not drop the eggs."
+  },
+  {
+   "id": "s:covered",
+   "text": "The ground was covered in snow."
+  },
+  {
+   "id": "s:slow",
+   "text": "The snail is very slow."
+  },
+  {
+   "id": "s:quick",
+   "text": "Be quick, the bus is here."
+  },
+  {
+   "id": "s:pulling",
+   "text": "The horse is pulling the boat."
+  },
+  {
+   "id": "s:finding",
+   "text": "We are finding shells on the beach."
+  },
+  {
+   "id": "s:human",
+   "text": "A human has two legs and two hands."
+  },
+  {
+   "id": "s:fastest",
+   "text": "Who can run the fastest?"
+  },
+  {
+   "id": "s:seat",
+   "text": "Please sit in your seat."
+  },
+  {
+   "id": "s:race",
+   "text": "Let us have a race to the tree."
+  },
+  {
+   "id": "s:learned",
+   "text": "I learned to swim this summer."
+  },
+  {
+   "id": "s:forward",
+   "text": "Take one step forward."
+  },
+  {
+   "id": "s:starting",
+   "text": "The show is starting now."
+  },
+  {
+   "id": "s:wished",
+   "text": "I wished for a puppy."
+  },
+  {
+   "id": "s:skin",
+   "text": "The sun is hot on my skin."
+  },
+  {
+   "id": "s:noise",
+   "text": "What is that funny noise?"
+  },
+  {
+   "id": "s:spoke",
+   "text": "The king spoke to the people."
+  },
+  {
+   "id": "s:visit",
+   "text": "We visit Grandma on Sunday."
+  },
+  {
+   "id": "s:size",
+   "text": "What size are your shoes?"
+  },
+  {
+   "id": "s:blow",
+   "text": "Blow out the candles on the cake."
+  },
+  {
+   "id": "s:upon",
+   "text": "Once upon a time, there was a dragon."
+  },
+  {
+   "id": "s:washed",
+   "text": "I washed my hands with soap."
+  },
+  {
+   "id": "s:paint",
+   "text": "We paint a picture of the sea."
+  },
+  {
+   "id": "s:beat",
+   "text": "I beat my brother in the race."
+  },
+  {
+   "id": "s:straight",
+   "text": "Draw a straight line."
+  },
+  {
+   "id": "s:hurry",
+   "text": "Hurry up, we are late."
+  },
+  {
+   "id": "s:wide",
+   "text": "The river is very wide."
+  },
+  {
+   "id": "s:captain",
+   "text": "The captain stood on the ship."
+  },
+  {
+   "id": "s:pass",
+   "text": "Please pass me the salt."
+  },
+  {
+   "id": "s:least",
+   "text": "This box has the least sweets."
+  },
+  {
+   "id": "s:passed",
+   "text": "The bus passed our house."
+  },
+  {
+   "id": "s:instead",
+   "text": "Can I have milk instead of juice?"
+  },
+  {
+   "id": "s:climbing",
+   "text": "The cat is climbing the tree."
+  },
+  {
+   "id": "s:cause",
+   "text": "Too much sun can cause a red nose."
+  },
+  {
+   "id": "s:helpful",
+   "text": "You are very helpful today."
+  },
+  {
+   "id": "s:except",
+   "text": "Everyone came except Tom."
+  },
+  {
+   "id": "s:age",
+   "text": "What age is your sister?"
+  },
+  {
+   "id": "s:neck",
+   "text": "My coat keeps my neck warm."
+  },
+  {
+   "id": "s:remembered",
+   "text": "I remembered to bring my hat."
+  },
+  {
+   "id": "s:able",
+   "text": "The baby bird is able to fly now."
+  },
+  {
+   "id": "s:fair",
+   "text": "It is not fair, I want a turn."
+  },
+  {
+   "id": "s:putting",
+   "text": "She is putting the toys away."
+  },
+  {
+   "id": "s:pushing",
+   "text": "He is pushing the door open."
+  },
+  {
+   "id": "s:crying",
+   "text": "The baby is crying."
+  },
+  {
+   "id": "s:cross",
+   "text": "Look both ways before you cross the road."
+  },
+  {
+   "id": "s:since",
+   "text": "I have known her since I was little."
+  },
+  {
+   "id": "s:higher",
+   "text": "The bird flew higher and higher."
+  },
+  {
+   "id": "s:leaving",
+   "text": "The train is leaving now."
+  },
+  {
+   "id": "s:washing",
+   "text": "Mum is washing the plates."
+  },
+  {
+   "id": "s:showed",
+   "text": "I showed my picture to the class."
+  },
+  {
+   "id": "s:planted",
+   "text": "We planted seeds in the garden."
+  },
+  {
+   "id": "s:christmas",
+   "text": "We sing songs at Christmas."
+  },
+  {
+   "id": "s:meant",
+   "text": "I meant to call you."
+  },
+  {
+   "id": "s:ring",
+   "text": "The queen has a gold ring."
+  },
+  {
+   "id": "s:imagine",
+   "text": "Imagine you can fly."
+  },
+  {
+   "id": "s:art",
+   "text": "We paint pictures in art class."
+  },
+  {
+   "id": "s:fat",
+   "text": "The fat cat sleeps all day."
+  },
+  {
+   "id": "s:strange",
+   "text": "We heard a strange sound in the night."
+  },
+  {
+   "id": "s:fit",
+   "text": "My old shoes do not fit me now."
+  },
+  {
+   "id": "s:card",
+   "text": "I made a card for Mum."
+  },
+  {
+   "id": "s:letting",
+   "text": "Thank you for letting me play."
+  },
+  {
+   "id": "s:fine",
+   "text": "I am fine, thank you."
+  },
+  {
+   "id": "s:sight",
+   "text": "The ship came into sight."
+  },
+  {
+   "id": "s:shown",
+   "text": "We were shown the way to the castle."
+  },
+  {
+   "id": "s:past",
+   "text": "We walked past the shop."
+  },
+  {
+   "id": "s:minute",
+   "text": "Wait a minute, please."
+  },
+  {
+   "id": "s:hour",
+   "text": "We played for an hour."
+  },
+  {
+   "id": "s:matter",
+   "text": "What is the matter?"
+  },
+  {
+   "id": "s:feed",
+   "text": "We feed the ducks at the pond."
+  },
+  {
+   "id": "s:kindness",
+   "text": "Thank you for your kindness."
+  },
+  {
+   "id": "s:waited",
+   "text": "We waited for the rain to stop."
+  },
+  {
+   "id": "s:rose",
+   "text": "A red rose grew in the garden."
+  },
+  {
+   "id": "s:corner",
+   "text": "The shop is on the corner."
+  },
+  {
+   "id": "s:spread",
+   "text": "Spread the butter on the bread."
+  },
+  {
+   "id": "s:earlier",
+   "text": "I woke up earlier than Dad."
+  },
+  {
+   "id": "s:bottom",
+   "text": "The stone fell to the bottom of the pond."
+  },
+  {
+   "id": "s:kindly",
+   "text": "The old man smiled kindly."
+  },
+  {
+   "id": "s:speaking",
+   "text": "Who is speaking, please?"
+  },
+  {
+   "id": "s:stayed",
+   "text": "We stayed at home in the rain."
+  },
+  {
+   "id": "s:view",
+   "text": "What a lovely view from the hill!"
+  },
+  {
+   "id": "s:surely",
+   "text": "Surely you are not hungry again!"
+  },
+  {
+   "id": "s:busy",
+   "text": "The bees are busy in the flowers."
+  },
+  {
+   "id": "s:believed",
+   "text": "Nobody believed his story."
+  },
+  {
+   "id": "s:circle",
+   "text": "We sat in a circle on the floor."
+  },
+  {
+   "id": "s:oldest",
+   "text": "This is the oldest tree in the park."
+  },
+  {
+   "id": "s:sang",
+   "text": "We sang a song for Grandma."
+  },
+  {
+   "id": "s:south",
+   "text": "The birds fly south in the winter."
+  },
+  {
+   "id": "s:finger",
+   "text": "I hurt my finger."
+  },
+  {
+   "id": "s:laughing",
+   "text": "Everybody was laughing at the funny dog."
+  },
+  {
+   "id": "s:block",
+   "text": "Put the red block on the top."
+  },
+  {
+   "id": "s:missing",
+   "text": "One sock is missing."
+  },
+  {
+   "id": "s:add",
+   "text": "Add two and two."
+  },
+  {
+   "id": "s:board",
+   "text": "The teacher writes on the board."
+  },
+  {
+   "id": "s:calling",
+   "text": "Mum is calling us for dinner."
+  },
+  {
+   "id": "s:stuck",
+   "text": "The cat is stuck up the tree."
+  },
+  {
+   "id": "s:dropped",
+   "text": "I dropped my cup on the floor."
+  },
+  {
+   "id": "s:named",
+   "text": "We named the puppy Spot."
+  },
+  {
+   "id": "s:smaller",
+   "text": "The mouse is smaller than the cat."
+  },
+  {
+   "id": "s:dancing",
+   "text": "The children are dancing in a ring."
+  },
+  {
+   "id": "s:drinking",
+   "text": "The cow is drinking water."
+  },
+  {
+   "id": "s:sooner",
+   "text": "The sooner we go, the sooner we get there."
+  },
+  {
+   "id": "s:greatest",
+   "text": "He is the greatest king of all."
+  },
+  {
+   "id": "s:spot",
+   "text": "The dog has a black spot on its back."
+  },
+  {
+   "id": "s:wishing",
+   "text": "I am wishing on a star."
+  },
+  {
+   "id": "s:badly",
+   "text": "He hurt his hand badly."
+  },
+  {
+   "id": "s:lit",
+   "text": "Dad lit the candles."
+  },
+  {
+   "id": "s:history",
+   "text": "We learn about castles in history."
+  },
+  {
+   "id": "s:pleased",
+   "text": "Mum was pleased with my picture."
+  },
+  {
+   "id": "s:driving",
+   "text": "Dad is driving the car."
+  },
+  {
+   "id": "s:band",
+   "text": "The band played loud music."
+  },
+  {
+   "id": "s:corn",
+   "text": "The hens eat corn."
+  },
+  {
+   "id": "s:ended",
+   "text": "The story ended with a party."
+  },
+  {
+   "id": "s:watching",
+   "text": "We are watching the birds."
+  },
+  {
+   "id": "s:turning",
+   "text": "The wheels are turning."
+  },
+  {
+   "id": "s:library",
+   "text": "We get books from the library."
+  },
+  {
+   "id": "s:knowing",
+   "text": "Knowing the way, she went first."
+  },
+  {
+   "id": "s:either",
+   "text": "You can have either the red one or the blue one."
+  },
+  {
+   "id": "s:placed",
+   "text": "She placed the cup on the table."
+  },
+  {
+   "id": "s:following",
+   "text": "The ducks are following their mother."
+  },
+  {
+   "id": "s:mostly",
+   "text": "The sky is mostly blue today."
+  },
+  {
+   "id": "s:spend",
+   "text": "We spend the summer by the sea."
+  },
+  {
+   "id": "s:shoulder",
+   "text": "The bird sat on my shoulder."
+  },
+  {
+   "id": "s:eaten",
+   "text": "The dog has eaten all its food."
+  },
+  {
+   "id": "s:speed",
+   "text": "The car went at a great speed."
+  },
+  {
+   "id": "s:lift",
+   "text": "Can you lift this heavy box?"
+  },
+  {
+   "id": "s:picking",
+   "text": "We are picking flowers in the field."
+  },
+  {
+   "id": "s:teach",
+   "text": "Can you teach me to swim?"
+  },
+  {
+   "id": "s:lasted",
+   "text": "The storm lasted all night."
+  },
+  {
+   "id": "s:changed",
+   "text": "The leaves changed from green to red."
+  },
+  {
+   "id": "s:colder",
+   "text": "It is colder today than yesterday."
+  },
+  {
+   "id": "s:winning",
+   "text": "Our team is winning the game."
+  },
+  {
+   "id": "s:though",
+   "text": "It was cold, though the sun was out."
+  },
+  {
+   "id": "s:staying",
+   "text": "We are staying with Grandma."
+  },
+  {
+   "id": "s:west",
+   "text": "The sun goes down in the west."
+  },
+  {
+   "id": "s:rich",
+   "text": "The rich king had lots of gold."
+  },
+  {
+   "id": "s:harder",
+   "text": "This puzzle is harder than that one."
+  },
+  {
+   "id": "s:stronger",
+   "text": "Dad is stronger than me."
+  },
+  {
+   "id": "s:burn",
+   "text": "Do not burn your hand on the hot pan."
+  },
+  {
+   "id": "s:planting",
+   "text": "We are planting a tree."
+  },
+  {
+   "id": "s:travel",
+   "text": "We travel to school by bus."
+  },
+  {
+   "id": "s:hoping",
+   "text": "I am hoping for snow."
+  },
+  {
+   "id": "s:cutting",
+   "text": "Mum is cutting the bread."
+  },
+  {
+   "id": "s:edge",
+   "text": "Do not stand near the edge."
+  },
+  {
+   "id": "s:force",
+   "text": "The wind hit the house with great force."
+  },
+  {
+   "id": "s:chance",
+   "text": "Give me a chance to try."
+  },
+  {
+   "id": "s:rather",
+   "text": "I would rather have juice than milk."
+  },
+  {
+   "id": "s:storm",
+   "text": "A storm is coming, with wind and rain."
+  },
+  {
+   "id": "s:stepped",
+   "text": "I stepped in the wet mud."
+  },
+  {
+   "id": "s:notice",
+   "text": "Did you notice the new sign?"
+  },
+  {
+   "id": "s:machine",
+   "text": "This machine makes ice."
+  },
+  {
+   "id": "s:match",
+   "text": "Find the socks that match."
+  },
+  {
+   "id": "s:string",
+   "text": "Put a string on the box."
+  },
+  {
+   "id": "s:difficult",
+   "text": "This puzzle is difficult."
+  },
+  {
+   "id": "s:useful",
+   "text": "A torch is useful in the dark."
+  },
+  {
+   "id": "s:watched",
+   "text": "We watched the sun go down."
+  },
+  {
+   "id": "s:fishing",
+   "text": "Grandpa is fishing in the river."
+  },
+  {
+   "id": "s:north",
+   "text": "It is very cold in the far north."
+  },
+  {
+   "id": "s:unhappy",
+   "text": "The little dog looked unhappy."
+  },
+  {
+   "id": "s:cleaning",
+   "text": "We are cleaning our room."
+  },
+  {
+   "id": "s:opening",
+   "text": "She is opening her present."
+  },
+  {
+   "id": "s:heat",
+   "text": "The heat of the sun made us tired."
+  },
+  {
+   "id": "s:practice",
+   "text": "Reading every day is good practice."
+  },
+  {
+   "id": "s:chair",
+   "text": "Sit on the chair, please."
+  },
+  {
+   "id": "s:danger",
+   "text": "The sign says danger."
+  },
+  {
+   "id": "s:moving",
+   "text": "The train is moving slowly."
+  },
+  {
+   "id": "s:planet",
+   "text": "We live on the planet Earth."
+  },
+  {
+   "id": "s:answered",
+   "text": "She answered the question."
+  },
+  {
+   "id": "s:sharp",
+   "text": "The knife is very sharp."
+  },
+  {
+   "id": "s:reached",
+   "text": "We reached the top of the hill."
+  },
+  {
+   "id": "s:medicine",
+   "text": "The doctor gave me some medicine."
+  },
+  {
+   "id": "s:arrived",
+   "text": "The letter arrived today."
+  },
+  {
+   "id": "s:interesting",
+   "text": "This is an interesting book."
+  },
+  {
+   "id": "s:died",
+   "text": "The old plant died in the winter."
+  },
+  {
+   "id": "s:further",
+   "text": "We walked further into the woods."
+  },
+  {
+   "id": "s:littlest",
+   "text": "The littlest pig built a house of stone."
+  },
+  {
+   "id": "s:colour",
+   "text": "What colour is your coat?"
+  },
+  {
+   "id": "s:cooking",
+   "text": "Dad is cooking soup."
+  },
+  {
+   "id": "s:asleep",
+   "text": "The baby is fast asleep."
+  },
+  {
+   "id": "s:dreaming",
+   "text": "The cat is dreaming of fish."
+  },
+  {
+   "id": "s:study",
+   "text": "I study my new words."
+  },
+  {
+   "id": "s:lifted",
+   "text": "He lifted the baby up high."
+  },
+  {
+   "id": "s:appeared",
+   "text": "A rainbow appeared in the sky."
+  },
+  {
+   "id": "s:fear",
+   "text": "The mouse ran away in fear."
+  },
+  {
+   "id": "s:talked",
+   "text": "We talked about our holiday."
+  },
+  {
+   "id": "s:warming",
+   "text": "The sun is warming the sand."
+  },
+  {
+   "id": "s:mix",
+   "text": "Mix the sugar and the eggs."
+  },
+  {
+   "id": "s:warmer",
+   "text": "It is warmer inside the house."
+  },
+  {
+   "id": "s:roll",
+   "text": "Roll the ball to me."
+  },
+  {
+   "id": "s:loving",
+   "text": "She gave her mum a loving smile."
+  },
+  {
+   "id": "s:cleaned",
+   "text": "I cleaned my shoes."
+  },
+  {
+   "id": "s:sounded",
+   "text": "The bell sounded at the end of school."
+  },
+  {
+   "id": "s:east",
+   "text": "The sun comes up in the east."
+  },
+  {
+   "id": "s:cooked",
+   "text": "Grandma cooked a big dinner."
+  },
+  {
+   "id": "s:reach",
+   "text": "I can't reach the top of the box."
+  },
+  {
+   "id": "s:list",
+   "text": "Make a list of things to buy."
+  },
+  {
+   "id": "s:appear",
+   "text": "Stars appear in the sky at night."
+  },
+  {
+   "id": "s:complete",
+   "text": "The puzzle is complete."
+  },
+  {
+   "id": "s:agree",
+   "text": "I agree with you."
+  },
+  {
+   "id": "s:dressed",
+   "text": "I got dressed for school."
+  },
+  {
+   "id": "s:glad",
+   "text": "I am glad you came."
+  },
+  {
+   "id": "s:safely",
+   "text": "We got across the road safely."
+  },
+  {
+   "id": "s:explain",
+   "text": "Can you explain the game to me?"
+  },
+  {
+   "id": "s:language",
+   "text": "We speak a language at home."
+  },
+  {
+   "id": "s:hoped",
+   "text": "We hoped the rain would stop."
+  },
+  {
+   "id": "s:sending",
+   "text": "I am sending a letter to my friend."
+  },
+  {
+   "id": "s:headed",
+   "text": "We headed home after the party."
+  },
+  {
+   "id": "s:difference",
+   "text": "Can you see the difference between the two pictures?"
+  },
+  {
+   "id": "s:address",
+   "text": "Write your address on the letter."
+  },
+  {
+   "id": "s:saved",
+   "text": "The dog saved the boy from the river."
+  },
+  {
+   "id": "s:learning",
+   "text": "I am learning to read."
+  },
+  {
+   "id": "s:dreamed",
+   "text": "Last night I dreamed of dragons."
+  },
+  {
+   "id": "s:terrible",
+   "text": "The storm was terrible."
+  },
+  {
+   "id": "s:dead",
+   "text": "The dead leaves fell from the tree."
+  },
+  {
+   "id": "s:shape",
+   "text": "A ball has a round shape."
+  },
+  {
+   "id": "s:watered",
+   "text": "I watered the flowers."
+  },
+  {
+   "id": "s:goodness",
+   "text": "My goodness, what a big cake!"
+  },
+  {
+   "id": "s:score",
+   "text": "What is the score?"
+  },
+  {
+   "id": "s:decide",
+   "text": "You can decide what we play."
+  },
+  {
+   "id": "s:darkness",
+   "text": "The owl flew into the darkness."
+  },
+  {
+   "id": "s:yourself",
+   "text": "Did you make this yourself?"
+  },
+  {
+   "id": "s:raining",
+   "text": "It is raining outside."
+  },
+  {
+   "id": "s:tea",
+   "text": "Grandma likes a cup of tea."
+  },
+  {
+   "id": "s:famous",
+   "text": "The king is famous in every town."
+  },
+  {
+   "id": "s:thankful",
+   "text": "I am thankful for my friends."
+  },
+  {
+   "id": "s:ear",
+   "text": "The dog has one black ear."
+  },
+  {
+   "id": "s:enter",
+   "text": "Enter the room quietly."
+  },
+  {
+   "id": "s:collect",
+   "text": "I collect shells on the beach."
+  },
+  {
+   "id": "s:naughty",
+   "text": "The naughty puppy took my sock."
+  },
+  {
+   "id": "s:waved",
+   "text": "I waved to Grandpa from the car."
+  },
+  {
+   "id": "s:thanked",
+   "text": "We thanked the driver."
+  },
+  {
+   "id": "s:standing",
+   "text": "The horse is standing in the field."
+  },
+  {
+   "id": "s:actually",
+   "text": "It is actually very easy."
+  },
+  {
+   "id": "s:arm",
+   "text": "I broke my arm."
+  },
+  {
+   "id": "s:exactly",
+   "text": "You are exactly right."
+  },
+  {
+   "id": "s:disappear",
+   "text": "The sun will disappear behind the hill."
+  },
+  {
+   "id": "s:market",
+   "text": "We buy fruit at the market."
+  },
+  {
+   "id": "s:silent",
+   "text": "The house was silent at night."
+  },
+  {
+   "id": "s:simple",
+   "text": "This game is very simple."
+  },
+  {
+   "id": "s:row",
+   "text": "We sat in a row."
+  },
+  {
+   "id": "s:sold",
+   "text": "The shop sold all its bread."
+  },
+  {
+   "id": "s:fix",
+   "text": "Dad can fix my bike."
+  },
+  {
+   "id": "s:parent",
+   "text": "Ask a parent to help you."
+  },
+  {
+   "id": "s:weight",
+   "text": "The weight of the box was too much for me."
+  },
+  {
+   "id": "s:repeat",
+   "text": "Please repeat the question."
+  },
+  {
+   "id": "s:several",
+   "text": "I have several pencils."
+  },
+  {
+   "id": "s:highest",
+   "text": "This is the highest mountain."
+  },
+  {
+   "id": "s:movie",
+   "text": "We watched a movie at home."
+  },
+  {
+   "id": "s:stranger",
+   "text": "Do not talk to a stranger."
+  },
+  {
+   "id": "s:believing",
+   "text": "Seeing is believing."
+  },
+  {
+   "id": "s:softly",
+   "text": "The snow fell softly."
+  },
+  {
+   "id": "s:taught",
+   "text": "My sister taught me to ride a bike."
+  },
+  {
+   "id": "s:fighting",
+   "text": "The two cats are fighting."
+  },
+  {
+   "id": "s:flat",
+   "text": "The top of the table is flat."
+  },
+  {
+   "id": "s:amazing",
+   "text": "The castle was amazing."
+  },
+  {
+   "id": "s:showing",
+   "text": "She is showing me her new shoes."
+  },
+  {
+   "id": "s:begun",
+   "text": "The party has begun."
+  },
+  {
+   "id": "s:leg",
+   "text": "The dog hurt its leg."
+  },
+  {
+   "id": "s:exciting",
+   "text": "The ride was very exciting."
+  },
+  {
+   "id": "s:owned",
+   "text": "The old man owned a little shop."
+  },
+  {
+   "id": "s:daughter",
+   "text": "The king had a daughter."
+  },
+  {
+   "id": "s:rise",
+   "text": "The sun will rise in the morning."
+  },
+  {
+   "id": "s:possible",
+   "text": "Is it possible to fly?"
+  },
+  {
+   "id": "s:loudly",
+   "text": "The dog called loudly for its food."
+  },
+  {
+   "id": "s:nice",
+   "text": "Have a nice day."
+  },
+  {
+   "id": "s:danced",
+   "text": "We danced at the party."
+  },
+  {
+   "id": "s:entered",
+   "text": "The children entered the classroom."
+  },
+  {
+   "id": "s:racing",
+   "text": "The boys are racing to the gate."
+  },
+  {
+   "id": "s:waving",
+   "text": "She is waving at me."
+  },
+  {
+   "id": "s:smiling",
+   "text": "The baby is smiling."
+  },
+  {
+   "id": "s:arrive",
+   "text": "What time will the train arrive?"
+  },
+  {
+   "id": "s:serve",
+   "text": "Grandma will serve the cake."
+  },
+  {
+   "id": "s:closer",
+   "text": "Come closer so I can see."
+  },
+  {
+   "id": "s:prove",
+   "text": "Can you prove it?"
+  },
+  {
+   "id": "s:paid",
+   "text": "Mum paid for the shoes."
+  },
+  {
+   "id": "s:taller",
+   "text": "My brother is taller than me."
+  },
+  {
+   "id": "s:guide",
+   "text": "The guide showed us the way."
+  },
+  {
+   "id": "s:lucky",
+   "text": "I found a lucky stone."
+  },
+  {
+   "id": "s:rolled",
+   "text": "The ball rolled down the hill."
+  },
+  {
+   "id": "s:tripped",
+   "text": "I tripped over a stone."
+  },
+  {
+   "id": "s:tied",
+   "text": "I tied my shoes."
+  },
+  {
+   "id": "s:sail",
+   "text": "We sail the boat across the lake."
+  },
+  {
+   "id": "s:taste",
+   "text": "Taste this soup."
+  },
+  {
+   "id": "s:deeply",
+   "text": "The baby slept deeply."
+  },
+  {
+   "id": "s:remembering",
+   "text": "I am remembering our holiday."
+  },
+  {
+   "id": "s:science",
+   "text": "We do science at school."
+  },
+  {
+   "id": "s:noticed",
+   "text": "I noticed a frog in the grass."
+  },
+  {
+   "id": "s:rocking",
+   "text": "Grandma is rocking the baby to sleep."
+  },
+  {
+   "id": "s:kicked",
+   "text": "He kicked the ball into the net."
+  },
+  {
+   "id": "s:coffee",
+   "text": "Dad drinks coffee in the morning."
+  },
+  {
+   "id": "s:quite",
+   "text": "The water is quite cold."
+  },
+  {
+   "id": "s:soil",
+   "text": "Plant the seed in the soil."
+  },
+  {
+   "id": "s:coast",
+   "text": "We drove along the coast."
+  },
+  {
+   "id": "s:handed",
+   "text": "She handed me a cup of milk."
+  },
+  {
+   "id": "s:deeper",
+   "text": "The water gets deeper and deeper."
+  },
+  {
+   "id": "s:thick",
+   "text": "The castle has thick walls."
+  },
+  {
+   "id": "s:rocked",
+   "text": "The boat rocked on the waves."
+  },
+  {
+   "id": "s:signed",
+   "text": "I signed my name on the card."
+  },
+  {
+   "id": "s:clock",
+   "text": "The clock on the wall says three."
+  },
+  {
+   "id": "s:stopping",
+   "text": "The bus is stopping here."
+  },
+  {
+   "id": "s:chose",
+   "text": "I chose the red one."
+  },
+  {
+   "id": "s:shall",
+   "text": "Shall we go to the park?"
+  },
+  {
+   "id": "s:telling",
+   "text": "Grandpa is telling us a story."
+  },
+  {
+   "id": "s:counting",
+   "text": "I am counting the stars."
+  },
+  {
+   "id": "s:beauty",
+   "text": "The beauty of the garden made us smile."
+  },
+  {
+   "id": "s:hearing",
+   "text": "Dogs have very good hearing."
+  },
+  {
+   "id": "s:cannot",
+   "text": "I cannot find my shoe."
+  },
+  {
+   "id": "s:die",
+   "text": "Plants die without water."
+  },
+  {
+   "id": "s:joining",
+   "text": "Are you joining us for lunch?"
+  },
+  {
+   "id": "s:shouting",
+   "text": "Please stop shouting."
+  },
+  {
+   "id": "s:farther",
+   "text": "The boat went farther out to sea."
+  },
+  {
+   "id": "s:catching",
+   "text": "We are catching fish."
+  },
+  {
+   "id": "s:sharing",
+   "text": "Thank you for sharing your toys."
+  },
+  {
+   "id": "s:continue",
+   "text": "Let us continue the story."
+  },
+  {
+   "id": "s:dropping",
+   "text": "The apples are dropping from the tree."
+  },
+  {
+   "id": "s:larger",
+   "text": "An elephant is larger than a horse."
+  },
+  {
+   "id": "s:backed",
+   "text": "The car backed out of the gate."
+  },
+  {
+   "id": "s:easily",
+   "text": "She can easily jump over the wall."
+  },
+  {
+   "id": "s:prepare",
+   "text": "We prepare the food for the picnic."
+  },
+  {
+   "id": "s:lying",
+   "text": "The dog is lying in the sun."
+  },
+  {
+   "id": "s:youll",
+   "text": "You'll love this book."
+  },
+  {
+   "id": "s:changing",
+   "text": "The weather is changing."
+  },
+  {
+   "id": "s:hate",
+   "text": "I hate getting wet."
+  },
+  {
+   "id": "s:popular",
+   "text": "This game is very popular."
+  },
+  {
+   "id": "s:strongest",
+   "text": "Who is the strongest in the class?"
+  },
+  {
+   "id": "s:hardest",
+   "text": "This is the hardest puzzle of all."
+  },
+  {
+   "id": "s:pool",
+   "text": "We swim in the pool."
+  },
+  {
+   "id": "s:tie",
+   "text": "Can you tie your shoes?"
+  },
+  {
+   "id": "s:blew",
+   "text": "The wind blew my hat away."
+  },
+  {
+   "id": "s:rained",
+   "text": "It rained all day."
+  },
+  {
+   "id": "s:joy",
+   "text": "The children jumped for joy."
+  },
+  {
+   "id": "s:throwing",
+   "text": "He is throwing the ball to the dog."
+  },
+  {
+   "id": "s:hardly",
+   "text": "I could hardly see in the fog."
+  },
+  {
+   "id": "s:ahead",
+   "text": "Look straight ahead."
+  },
+  {
+   "id": "s:listened",
+   "text": "We listened to the story."
+  },
+  {
+   "id": "s:mile",
+   "text": "We walked a mile to the beach."
+  },
+  {
+   "id": "s:valley",
+   "text": "The river runs through the valley."
+  },
+  {
+   "id": "s:interested",
+   "text": "I am interested in dinosaurs."
+  },
+  {
+   "id": "s:laid",
+   "text": "The hen laid an egg."
+  },
+  {
+   "id": "s:blanket",
+   "text": "I sleep under a warm blanket."
+  },
+  {
+   "id": "s:fill",
+   "text": "Fill the cup with water."
+  },
+  {
+   "id": "s:grand",
+   "text": "The king lives in a grand castle."
+  },
+  {
+   "id": "s:saving",
+   "text": "I am saving my money for a bike."
+  },
+  {
+   "id": "s:counted",
+   "text": "We counted ten ducks."
+  },
+  {
+   "id": "s:missed",
+   "text": "We missed the bus."
+  },
+  {
+   "id": "s:differently",
+   "text": "We each draw the cat differently."
+  },
+  {
+   "id": "s:continued",
+   "text": "The rain continued all day."
+  },
+  {
+   "id": "s:exercise",
+   "text": "Running is good exercise."
+  },
+  {
+   "id": "s:spent",
+   "text": "I spent my money on a book."
+  },
+  {
+   "id": "s:happily",
+   "text": "The children played happily."
+  },
+  {
+   "id": "s:louder",
+   "text": "Can you sing a bit louder?"
+  },
+  {
+   "id": "s:promise",
+   "text": "I promise to be good."
+  },
+  {
+   "id": "s:boring",
+   "text": "The long wait was boring."
+  },
+  {
+   "id": "s:happiness",
+   "text": "Her face was full of happiness."
+  },
+  {
+   "id": "s:raised",
+   "text": "She raised her hand to ask."
+  },
+  {
+   "id": "s:decided",
+   "text": "We decided to go to the beach."
+  },
+  {
+   "id": "s:unkind",
+   "text": "It is unkind to laugh at people."
+  },
+  {
+   "id": "s:suit",
+   "text": "Dad wears a suit to work."
+  },
+  {
+   "id": "s:added",
+   "text": "I added sugar to my tea."
+  },
+  {
+   "id": "s:dried",
+   "text": "We dried the plates with a towel."
+  },
+  {
+   "id": "s:protect",
+   "text": "A hat will protect your head from the sun."
+  },
+  {
+   "id": "s:clearly",
+   "text": "Please speak clearly."
+  },
+  {
+   "id": "s:breath",
+   "text": "Take a deep breath."
+  },
+  {
+   "id": "s:id",
+   "text": "I'd like some cake, please."
+  },
+  {
+   "id": "s:copy",
+   "text": "Copy the words from the board."
+  },
+  {
+   "id": "s:younger",
+   "text": "My sister is younger than me."
+  },
+  {
+   "id": "s:married",
+   "text": "The prince and the princess married in the spring."
+  },
+  {
+   "id": "s:trained",
+   "text": "The dog is trained to sit."
+  },
+  {
+   "id": "s:pizza",
+   "text": "We had pizza for dinner."
+  },
+  {
+   "id": "s:measure",
+   "text": "Measure the table with a ruler."
+  },
+  {
+   "id": "s:lighting",
+   "text": "Dad is lighting the fire."
+  },
+  {
+   "id": "s:dangerous",
+   "text": "The deep river is dangerous."
+  },
+  {
+   "id": "s:planned",
+   "text": "We planned a trip to the zoo."
+  },
+  {
+   "id": "s:track",
+   "text": "The train runs on a track."
+  },
+  {
+   "id": "s:favourite",
+   "text": "Blue is my favourite colour."
+  },
+  {
+   "id": "s:repeated",
+   "text": "The little bird repeated my song."
+  },
+  {
+   "id": "s:snowing",
+   "text": "It is snowing outside."
+  },
+  {
+   "id": "s:wondered",
+   "text": "I wondered where my cat was."
+  },
+  {
+   "id": "s:interest",
+   "text": "She has an interest in birds."
+  },
+  {
+   "id": "s:heading",
+   "text": "We are heading home now."
+  },
+  {
+   "id": "s:breathe",
+   "text": "Fish breathe under water."
+  },
+  {
+   "id": "s:sorry",
+   "text": "I am sorry I broke your toy."
+  },
+  {
+   "id": "s:expect",
+   "text": "I expect it will rain today."
+  },
+  {
+   "id": "s:camping",
+   "text": "We went camping in the woods."
+  },
+  {
+   "id": "s:wouldnt",
+   "text": "The door wouldn't open."
+  },
+  {
+   "id": "s:anger",
+   "text": "His face went red with anger."
+  },
+  {
+   "id": "s:tallest",
+   "text": "This is the tallest tree in the forest."
+  },
+  {
+   "id": "s:shine",
+   "text": "The stars shine at night."
+  },
+  {
+   "id": "s:insect",
+   "text": "An ant is an insect."
+  },
+  {
+   "id": "s:jungle",
+   "text": "Monkeys live in the jungle."
+  },
+  {
+   "id": "s:darkest",
+   "text": "The darkest night had no moon."
+  },
+  {
+   "id": "s:sticking",
+   "text": "The honey is sticking to my finger."
+  },
+  {
+   "id": "s:describe",
+   "text": "Describe your best friend."
+  },
+  {
+   "id": "s:finishing",
+   "text": "I am finishing my picture."
+  },
+  {
+   "id": "s:rang",
+   "text": "The bell rang for lunch."
+  },
+  {
+   "id": "s:completely",
+   "text": "The cake was completely gone."
+  },
+  {
+   "id": "s:natural",
+   "text": "The pond is a natural home for frogs."
+  },
+  {
+   "id": "s:return",
+   "text": "Please return the book to the library."
+  },
+  {
+   "id": "s:scored",
+   "text": "She scored a point for our team."
+  },
+  {
+   "id": "s:touched",
+   "text": "I touched the soft fur."
+  },
+  {
+   "id": "s:wondering",
+   "text": "I was wondering what to draw."
+  },
+  {
+   "id": "s:cage",
+   "text": "The bird sat in its cage."
+  },
+  {
+   "id": "s:happier",
+   "text": "The puppy looks happier now."
+  },
+  {
+   "id": "s:calendar",
+   "text": "Look at the date on the calendar."
+  },
+  {
+   "id": "s:thrown",
+   "text": "The ball was thrown over the wall."
+  },
+  {
+   "id": "s:probably",
+   "text": "It will probably rain tomorrow."
+  },
+  {
+   "id": "s:club",
+   "text": "I go to a swimming club."
+  },
+  {
+   "id": "s:closing",
+   "text": "The shop is closing now."
+  },
+  {
+   "id": "s:hunt",
+   "text": "The owl will hunt at night."
+  },
+  {
+   "id": "s:visiting",
+   "text": "We are visiting our cousins."
+  },
+  {
+   "id": "s:player",
+   "text": "Each player gets one card."
+  },
+  {
+   "id": "s:passing",
+   "text": "A plane is passing over the house."
+  },
+  {
+   "id": "s:century",
+   "text": "The castle is a century old."
+  },
+  {
+   "id": "s:prize",
+   "text": "I won a prize at the fair."
+  },
+  {
+   "id": "s:worn",
+   "text": "My shoes are worn out."
+  },
+  {
+   "id": "s:meal",
+   "text": "Breakfast is the first meal of the day."
+  },
+  {
+   "id": "s:wearing",
+   "text": "She is wearing a red dress."
+  },
+  {
+   "id": "s:temperature",
+   "text": "The temperature is very low today."
+  },
+  {
+   "id": "s:filled",
+   "text": "The bath filled with water."
+  },
+  {
+   "id": "s:kicking",
+   "text": "The baby is kicking its legs."
+  },
+  {
+   "id": "s:husband",
+   "text": "The old woman and her husband live by the sea."
+  },
+  {
+   "id": "s:speech",
+   "text": "The king gave a speech."
+  },
+  {
+   "id": "s:wore",
+   "text": "I wore my new boots."
+  },
+  {
+   "id": "s:visited",
+   "text": "We visited the castle."
+  },
+  {
+   "id": "s:horrible",
+   "text": "The medicine was horrible."
+  },
+  {
+   "id": "s:daddy",
+   "text": "Daddy reads me a story."
+  },
+  {
+   "id": "s:date",
+   "text": "What is the date today?"
+  },
+  {
+   "id": "s:easier",
+   "text": "This puzzle is easier than that one."
+  },
+  {
+   "id": "s:snowed",
+   "text": "It snowed all night."
+  },
+  {
+   "id": "s:agreed",
+   "text": "We agreed to share the toys."
+  },
+  {
+   "id": "s:correct",
+   "text": "Your answer is correct."
+  },
+  {
+   "id": "s:winner",
+   "text": "She was the winner of the race."
+  },
+  {
+   "id": "s:truly",
+   "text": "I am truly sorry."
+  },
+  {
+   "id": "s:length",
+   "text": "Measure the length of the rope."
+  },
+  {
+   "id": "s:dinosaur",
+   "text": "The dinosaur had big teeth."
+  },
+  {
+   "id": "s:final",
+   "text": "This is the final page."
+  },
+  {
+   "id": "s:circled",
+   "text": "The bird circled over the field."
+  },
+  {
+   "id": "s:experience",
+   "text": "The trip was a great experience."
+  },
+  {
+   "id": "s:forgotten",
+   "text": "I have forgotten my bag."
+  },
+  {
+   "id": "s:toe",
+   "text": "I hurt my toe."
+  },
+  {
+   "id": "s:landing",
+   "text": "The plane is landing."
+  },
+  {
+   "id": "s:painting",
+   "text": "She is painting a picture."
+  },
+  {
+   "id": "s:cared",
+   "text": "Grandma cared for the sick bird."
+  },
+  {
+   "id": "s:shadow",
+   "text": "My shadow is long in the evening."
+  },
+  {
+   "id": "s:flag",
+   "text": "The flag is red and white."
+  },
+  {
+   "id": "s:painted",
+   "text": "We painted the fence green."
+  },
+  {
+   "id": "s:design",
+   "text": "Design your own hat."
+  },
+  {
+   "id": "s:fought",
+   "text": "The knight fought the dragon."
+  },
+  {
+   "id": "s:skipped",
+   "text": "The girl skipped down the road."
+  },
+  {
+   "id": "s:ringing",
+   "text": "The bell is ringing."
+  },
+  {
+   "id": "s:fed",
+   "text": "We fed the ducks."
+  },
+  {
+   "id": "s:circus",
+   "text": "We saw a clown at the circus."
+  },
+  {
+   "id": "s:unfair",
+   "text": "It is unfair to take all the sweets."
+  },
+  {
+   "id": "s:gather",
+   "text": "Gather the eggs from the hens."
+  },
+  {
+   "id": "s:shaped",
+   "text": "The cake is shaped like a star."
+  },
+  {
+   "id": "s:blowing",
+   "text": "The wind is blowing hard."
+  },
+  {
+   "id": "s:disappeared",
+   "text": "The rabbit disappeared down a hole."
+  },
+  {
+   "id": "s:clown",
+   "text": "The clown has a red nose."
+  },
+  {
+   "id": "s:shorter",
+   "text": "My hair is shorter now."
+  },
+  {
+   "id": "s:chest",
+   "text": "The king found a chest of gold."
+  },
+  {
+   "id": "s:offer",
+   "text": "Can I offer you some cake?"
+  },
+  {
+   "id": "s:pumpkin",
+   "text": "We made soup from a pumpkin."
+  },
+  {
+   "id": "s:downstairs",
+   "text": "Breakfast is downstairs."
+  },
+  {
+   "id": "s:happening",
+   "text": "What is happening outside?"
+  },
+  {
+   "id": "s:model",
+   "text": "I made a model of a ship."
+  },
+  {
+   "id": "s:salad",
+   "text": "We had salad for lunch."
+  },
+  {
+   "id": "s:raise",
+   "text": "Raise your hand if you know."
+  },
+  {
+   "id": "s:losing",
+   "text": "I hate losing my socks."
+  },
+  {
+   "id": "s:stretch",
+   "text": "Stretch your arms up high."
+  },
+  {
+   "id": "s:opposite",
+   "text": "Hot is the opposite of cold."
+  },
+  {
+   "id": "s:travelled",
+   "text": "We travelled by train."
+  },
+  {
+   "id": "s:perfect",
+   "text": "The cake looks perfect."
+  },
+  {
+   "id": "s:upstairs",
+   "text": "My bedroom is upstairs."
+  },
+  {
+   "id": "s:glue",
+   "text": "Glue the paper to the card."
+  },
+  {
+   "id": "s:planning",
+   "text": "We are planning a party."
+  },
+  {
+   "id": "s:training",
+   "text": "The puppy is in training."
+  },
+  {
+   "id": "s:desert",
+   "text": "It is very hot in the desert."
+  },
+  {
+   "id": "s:checked",
+   "text": "I checked my answers."
+  },
+  {
+   "id": "s:spotted",
+   "text": "I spotted a deer in the woods."
+  },
+  {
+   "id": "s:raced",
+   "text": "The dog raced across the field."
+  },
+  {
+   "id": "s:wanting",
+   "text": "The cat sat by the door, wanting to go out."
+  },
+  {
+   "id": "s:rocket",
+   "text": "The rocket flew to the moon."
+  },
+  {
+   "id": "s:sudden",
+   "text": "There was a sudden noise."
+  },
+  {
+   "id": "s:melody",
+   "text": "The bird sang a sweet melody."
+  },
+  {
+   "id": "s:flow",
+   "text": "Rivers flow to the sea."
+  },
+  {
+   "id": "s:brushed",
+   "text": "I brushed my teeth."
+  },
+  {
+   "id": "s:kid",
+   "text": "The kid is playing in the park."
+  },
+  {
+   "id": "s:stomach",
+   "text": "My stomach hurts."
+  },
+  {
+   "id": "s:travelling",
+   "text": "We are travelling to the city."
+  },
+  {
+   "id": "s:sailing",
+   "text": "We went sailing on the lake."
+  },
+  {
+   "id": "s:drum",
+   "text": "He plays the drum in the band."
+  },
+  {
+   "id": "s:master",
+   "text": "The dog ran to its master."
+  },
+  {
+   "id": "s:explained",
+   "text": "The teacher explained the game."
+  },
+  {
+   "id": "s:frightened",
+   "text": "The little mouse was frightened."
+  },
+  {
+   "id": "s:caring",
+   "text": "She is a caring friend."
+  },
+  {
+   "id": "s:resting",
+   "text": "The cat is resting on the bed."
+  },
+  {
+   "id": "s:film",
+   "text": "We watched a film about whales."
+  },
+  {
+   "id": "s:bone",
+   "text": "The dog has a big bone."
+  },
+  {
+   "id": "s:happiest",
+   "text": "This is the happiest day of my life."
+  },
+  {
+   "id": "s:strength",
+   "text": "You need strength to lift that."
+  },
+  {
+   "id": "s:dressing",
+   "text": "I am dressing for the party."
+  },
+  {
+   "id": "s:powerful",
+   "text": "The wind was very powerful."
+  },
+  {
+   "id": "s:sheet",
+   "text": "Take a sheet of paper."
+  },
+  {
+   "id": "s:bow",
+   "text": "She has a pink bow in her hair."
+  },
+  {
+   "id": "s:crossed",
+   "text": "We crossed the bridge."
+  },
+  {
+   "id": "s:burned",
+   "text": "The bread burned in the fire."
+  },
+  {
+   "id": "s:improve",
+   "text": "I want to improve my reading."
+  },
+  {
+   "id": "s:penguin",
+   "text": "A penguin cannot fly."
+  },
+  {
+   "id": "s:feeding",
+   "text": "We are feeding the chickens."
+  },
+  {
+   "id": "s:hopping",
+   "text": "The rabbit is hopping across the grass."
+  },
+  {
+   "id": "s:smelled",
+   "text": "The flowers smelled sweet."
+  },
+  {
+   "id": "s:hotel",
+   "text": "We stayed in a hotel by the sea."
+  },
+  {
+   "id": "s:future",
+   "text": "What will you be in the future?"
+  },
+  {
+   "id": "s:knee",
+   "text": "I fell and hurt my knee."
+  },
+  {
+   "id": "s:slip",
+   "text": "Do not slip on the ice."
+  },
+  {
+   "id": "s:sauce",
+   "text": "I like red sauce on my rice."
+  },
+  {
+   "id": "s:excellent",
+   "text": "Your picture is excellent."
+  },
+  {
+   "id": "s:hunting",
+   "text": "The fox is hunting for food."
+  },
+  {
+   "id": "s:neighbour",
+   "text": "Our neighbour has a big dog."
+  },
+  {
+   "id": "s:youngest",
+   "text": "I am the youngest in my family."
+  },
+  {
+   "id": "s:bored",
+   "text": "I am bored, let us play a game."
+  },
+  {
+   "id": "s:waking",
+   "text": "The baby is waking up."
+  },
+  {
+   "id": "s:snowman",
+   "text": "We made a snowman in the garden."
+  },
+  {
+   "id": "s:accident",
+   "text": "I broke the cup by accident."
+  },
+  {
+   "id": "s:searched",
+   "text": "We searched for the lost cat."
+  },
+  {
+   "id": "s:twice",
+   "text": "I read the book twice."
+  },
+  {
+   "id": "s:instrument",
+   "text": "The drum is my favourite instrument."
+  },
+  {
+   "id": "s:lively",
+   "text": "The puppy is very lively."
+  },
+  {
+   "id": "s:clearing",
+   "text": "The deer stood in a clearing in the woods."
+  },
+  {
+   "id": "s:enjoyed",
+   "text": "We enjoyed the picnic."
+  },
+  {
+   "id": "s:log",
+   "text": "A frog sat on a log."
+  },
+  {
+   "id": "s:pointing",
+   "text": "She is pointing at the moon."
+  },
+  {
+   "id": "s:stage",
+   "text": "The children sang on the stage."
+  },
+  {
+   "id": "s:sailed",
+   "text": "The ship sailed across the sea."
+  },
+  {
+   "id": "s:forgetting",
+   "text": "Stop forgetting your hat!"
+  },
+  {
+   "id": "s:pointed",
+   "text": "He pointed to the door."
+  },
+  {
+   "id": "s:costume",
+   "text": "I wore a dragon costume."
+  },
+  {
+   "id": "s:vegetable",
+   "text": "A carrot is a vegetable."
+  },
+  {
+   "id": "s:belt",
+   "text": "Dad has a brown belt."
+  },
+  {
+   "id": "s:landed",
+   "text": "The bird landed on the roof."
+  },
+  {
+   "id": "s:strawberry",
+   "text": "I ate a big red strawberry."
+  },
+  {
+   "id": "s:sweater",
+   "text": "I wear a warm sweater in winter."
+  },
+  {
+   "id": "s:delicious",
+   "text": "The soup is delicious."
+  },
+  {
+   "id": "s:beard",
+   "text": "The old wizard has a long beard."
+  },
+  {
+   "id": "s:cost",
+   "text": "How much does the toy cost?"
+  },
+  {
+   "id": "s:solve",
+   "text": "Can you solve the puzzle?"
+  },
+  {
+   "id": "s:turkey",
+   "text": "A turkey is a big bird on a farm."
+  },
+  {
+   "id": "s:mixed",
+   "text": "We mixed blue and yellow to make green."
+  },
+  {
+   "id": "s:kiss",
+   "text": "Mum gave me a kiss."
+  },
+  {
+   "id": "s:prepared",
+   "text": "We prepared a picnic."
+  },
+  {
+   "id": "s:handful",
+   "text": "He ate a handful of sweets."
+  },
+  {
+   "id": "s:mad",
+   "text": "The bear was mad and ran at the fence."
+  },
+  {
+   "id": "s:hopped",
+   "text": "The frog hopped into the pond."
+  },
+  {
+   "id": "s:dreamt",
+   "text": "I dreamt about the sea."
+  },
+  {
+   "id": "s:teaching",
+   "text": "My aunt is teaching me to swim."
+  },
+  {
+   "id": "s:easter",
+   "text": "We look for eggs at Easter."
+  },
+  {
+   "id": "s:ordered",
+   "text": "We ordered pizza."
+  },
+  {
+   "id": "s:spending",
+   "text": "We are spending the day at the beach."
+  },
+  {
+   "id": "s:burning",
+   "text": "The fire is burning in the dark."
+  },
+  {
+   "id": "s:traffic",
+   "text": "There is a lot of traffic in the city."
+  },
+  {
+   "id": "s:newspaper",
+   "text": "Grandpa reads the newspaper."
+  },
+  {
+   "id": "s:sweetest",
+   "text": "This is the sweetest apple."
+  },
+  {
+   "id": "s:clever",
+   "text": "The clever fox found a way out."
+  },
+  {
+   "id": "s:noon",
+   "text": "We eat lunch at noon."
+  },
+  {
+   "id": "s:action",
+   "text": "The film was full of action."
+  },
+  {
+   "id": "s:caused",
+   "text": "The storm caused a lot of trouble."
+  },
+  {
+   "id": "s:dentist",
+   "text": "The dentist looked at my teeth."
+  },
+  {
+   "id": "s:oven",
+   "text": "The cake is in the oven."
+  },
+  {
+   "id": "s:cute",
+   "text": "What a cute puppy!"
+  },
+  {
+   "id": "s:guard",
+   "text": "A dog will guard the house."
+  },
+  {
+   "id": "s:restaurant",
+   "text": "We ate at a restaurant."
+  },
+  {
+   "id": "s:possibly",
+   "text": "Could you possibly help me?"
+  },
+  {
+   "id": "s:trail",
+   "text": "We walked along the trail."
+  },
+  {
+   "id": "s:umbrella",
+   "text": "Take an umbrella, it is raining."
+  },
+  {
+   "id": "s:invite",
+   "text": "I will invite my friends to my party."
+  },
+  {
+   "id": "s:nowhere",
+   "text": "The cat was nowhere to be found."
+  },
+  {
+   "id": "s:served",
+   "text": "Dinner is served."
+  },
+  {
+   "id": "s:experiment",
+   "text": "We did an experiment with water."
+  },
+  {
+   "id": "s:goal",
+   "text": "He kicked the ball into the goal."
+  },
+  {
+   "id": "s:truth",
+   "text": "Always tell the truth."
+  },
+  {
+   "id": "s:icing",
+   "text": "The cake has pink icing."
+  },
+  {
+   "id": "s:invent",
+   "text": "I want to invent a flying car."
+  },
+  {
+   "id": "s:laying",
+   "text": "The hen is laying an egg."
+  },
+  {
+   "id": "s:forever",
+   "text": "I will love you forever."
+  },
+  {
+   "id": "s:crossing",
+   "text": "The ducks are crossing the road."
+  },
+  {
+   "id": "s:cereal",
+   "text": "I eat cereal for breakfast."
+  },
+  {
+   "id": "s:simply",
+   "text": "The answer is simply yes."
+  },
+  {
+   "id": "s:oclock",
+   "text": "School starts at nine o'clock."
+  },
+  {
+   "id": "s:bunny",
+   "text": "The bunny has long ears."
+  },
+  {
+   "id": "s:swinging",
+   "text": "The monkey is swinging from the tree."
+  },
+  {
+   "id": "s:checking",
+   "text": "I am checking my bag."
+  },
+  {
+   "id": "s:drawn",
+   "text": "She has drawn a horse."
+  },
+  {
+   "id": "s:cleared",
+   "text": "The sky cleared after the rain."
+  },
+  {
+   "id": "s:mess",
+   "text": "What a mess in the kitchen!"
+  },
+  {
+   "id": "s:gift",
+   "text": "This gift is for you."
+  },
+  {
+   "id": "s:helmet",
+   "text": "Wear a helmet when you ride your bike."
+  },
+  {
+   "id": "s:hell",
+   "text": "He'll be here soon."
+  },
+  {
+   "id": "s:hug",
+   "text": "Give me a big hug."
+  },
+  {
+   "id": "s:panda",
+   "text": "The panda eats green plants."
+  },
+  {
+   "id": "s:forced",
+   "text": "The rain forced us to go inside."
+  },
+  {
+   "id": "s:pie",
+   "text": "Grandma made an apple pie."
+  },
+  {
+   "id": "s:police",
+   "text": "The police helped us find the dog."
+  },
+  {
+   "id": "s:whistle",
+   "text": "Blow the whistle to start the game."
+  },
+  {
+   "id": "s:artist",
+   "text": "The artist painted the sea."
+  },
+  {
+   "id": "s:dictionary",
+   "text": "Look up the word in the dictionary."
+  },
+  {
+   "id": "s:horn",
+   "text": "The car blew its horn."
+  },
+  {
+   "id": "s:promised",
+   "text": "I promised to help."
+  },
+  {
+   "id": "s:secretly",
+   "text": "She secretly made a card for Mum."
+  },
+  {
+   "id": "s:cough",
+   "text": "I have a cough."
+  },
+  {
+   "id": "s:gym",
+   "text": "We run and jump in the gym."
+  },
+  {
+   "id": "s:luck",
+   "text": "Good luck in the race!"
+  },
+  {
+   "id": "s:pepper",
+   "text": "Add some salt and pepper."
+  },
+  {
+   "id": "s:singer",
+   "text": "The singer has a lovely voice."
+  },
+  {
+   "id": "s:beating",
+   "text": "The rain is beating on the window."
+  },
+  {
+   "id": "s:finest",
+   "text": "This is the finest cake in town."
+  },
+  {
+   "id": "s:invited",
+   "text": "I invited Grandma to tea."
+  },
+  {
+   "id": "s:scissors",
+   "text": "Cut the paper with scissors."
+  },
+  {
+   "id": "s:breathing",
+   "text": "The baby is breathing softly."
+  },
+  {
+   "id": "s:height",
+   "text": "Measure your height."
+  },
+  {
+   "id": "s:pirate",
+   "text": "The pirate has a big ship."
+  },
+  {
+   "id": "s:brushing",
+   "text": "I am brushing my hair."
+  },
+  {
+   "id": "s:hurried",
+   "text": "We hurried to catch the bus."
+  },
+  {
+   "id": "s:crowded",
+   "text": "The beach was crowded."
+  },
+  {
+   "id": "s:plain",
+   "text": "I like plain bread."
+  },
+  {
+   "id": "s:setting",
+   "text": "The sun is setting."
+  },
+  {
+   "id": "s:centre",
+   "text": "The tree is in the centre of the town."
+  },
+  {
+   "id": "s:fixed",
+   "text": "Dad fixed my bike."
+  },
+  {
+   "id": "s:distance",
+   "text": "We saw a castle in the distance."
+  },
+  {
+   "id": "s:enormous",
+   "text": "The whale is enormous."
+  },
+  {
+   "id": "s:returned",
+   "text": "The bird returned to its nest."
+  },
+  {
+   "id": "s:sore",
+   "text": "My leg is sore."
+  },
+  {
+   "id": "s:hiding",
+   "text": "The cat is hiding under the bed."
+  },
+  {
+   "id": "s:stuff",
+   "text": "Put your stuff in your bag."
+  },
+  {
+   "id": "s:brighter",
+   "text": "The sun is brighter today."
+  },
+  {
+   "id": "s:thoughtful",
+   "text": "It was thoughtful of you to bring flowers."
+  },
+  {
+   "id": "s:pilot",
+   "text": "The pilot flies the plane."
+  },
+  {
+   "id": "s:pound",
+   "text": "This apple costs one pound."
+  },
+  {
+   "id": "s:slowed",
+   "text": "The car slowed down."
+  },
+  {
+   "id": "s:belong",
+   "text": "These shoes belong to me."
+  },
+  {
+   "id": "s:airport",
+   "text": "We went to the airport to catch a plane."
+  },
+  {
+   "id": "s:blocked",
+   "text": "A tree blocked the road."
+  },
+  {
+   "id": "s:pancake",
+   "text": "I ate a pancake with honey."
+  },
+  {
+   "id": "s:awoke",
+   "text": "I awoke early this morning."
+  },
+  {
+   "id": "s:smart",
+   "text": "The dog is very smart."
+  },
+  {
+   "id": "s:lazy",
+   "text": "The lazy cat sleeps all day."
+  },
+  {
+   "id": "s:explore",
+   "text": "Let us explore the cave."
+  },
+  {
+   "id": "s:noodles",
+   "text": "We had noodles for dinner."
+  },
+  {
+   "id": "s:swung",
+   "text": "The monkey swung from branch to branch."
+  },
+  {
+   "id": "s:scary",
+   "text": "The story was a bit scary."
+  },
+  {
+   "id": "s:jam",
+   "text": "I like jam on my bread."
+  },
+  {
+   "id": "s:theyll",
+   "text": "They'll be here at noon."
+  },
+  {
+   "id": "s:lined",
+   "text": "The children lined up at the door."
+  },
+  {
+   "id": "s:tractor",
+   "text": "The farmer drives a tractor."
+  },
+  {
+   "id": "s:adding",
+   "text": "We are adding the numbers."
+  },
+  {
+   "id": "s:favour",
+   "text": "Can you do me a favour?"
+  },
+  {
+   "id": "s:enjoying",
+   "text": "Are you enjoying the party?"
+  },
+  {
+   "id": "s:angel",
+   "text": "There is an angel on top of the tree."
+  },
+  {
+   "id": "s:tyre",
+   "text": "The bike has a flat tyre."
+  },
+  {
+   "id": "s:tool",
+   "text": "A brush is a tool for painting."
+  },
+  {
+   "id": "s:toothpaste",
+   "text": "Put toothpaste on your brush."
+  },
+  {
+   "id": "s:studied",
+   "text": "I studied the map."
+  },
+  {
+   "id": "s:imagined",
+   "text": "I imagined I was a bird."
+  },
+  {
+   "id": "s:toothbrush",
+   "text": "I have a new toothbrush."
+  },
+  {
+   "id": "s:marks",
+   "text": "There are dirty marks on the wall."
+  },
+  {
+   "id": "s:gathered",
+   "text": "We gathered around the fire."
+  },
+  {
+   "id": "s:eagle",
+   "text": "The eagle flew high in the sky."
+  },
+  {
+   "id": "s:swallowed",
+   "text": "The fish swallowed the worm."
+  },
+  {
+   "id": "s:brain",
+   "text": "Your brain helps you think."
+  },
+  {
+   "id": "s:anyway",
+   "text": "It rained, but we went out anyway."
+  },
+  {
+   "id": "s:comic",
+   "text": "I read a funny comic."
+  },
+  {
+   "id": "s:envelope",
+   "text": "Put the letter in the envelope."
+  },
+  {
+   "id": "s:glove",
+   "text": "I lost one glove."
+  },
+  {
+   "id": "s:whispering",
+   "text": "They are whispering a secret."
+  },
+  {
+   "id": "s:cartoon",
+   "text": "We watched a cartoon."
+  },
+  {
+   "id": "s:rub",
+   "text": "Rub your hands to keep them warm."
+  },
+  {
+   "id": "s:skate",
+   "text": "I can skate on the ice."
+  },
+  {
+   "id": "s:totally",
+   "text": "The bread is totally gone."
+  },
+  {
+   "id": "s:knock",
+   "text": "Knock on the door."
+  },
+  {
+   "id": "s:steam",
+   "text": "Steam came out of the hot soup."
+  },
+  {
+   "id": "s:grandson",
+   "text": "Grandma took her grandson to the park."
+  },
+  {
+   "id": "s:bite",
+   "text": "The dog will not bite."
+  },
+  {
+   "id": "s:leading",
+   "text": "The duck is leading her babies to the pond."
+  },
+  {
+   "id": "s:cheap",
+   "text": "The toy was cheap."
+  },
+  {
+   "id": "s:causing",
+   "text": "The wind is causing big waves."
+  },
+  {
+   "id": "s:cream",
+   "text": "I like cream on my cake."
+  },
+  {
+   "id": "s:pot",
+   "text": "The soup is in the pot."
+  },
+  {
+   "id": "s:spreading",
+   "text": "The fire is spreading fast."
+  },
+  {
+   "id": "s:scarf",
+   "text": "I wear a scarf in winter."
+  },
+  {
+   "id": "s:couple",
+   "text": "I need a couple of eggs."
+  },
+  {
+   "id": "s:suggested",
+   "text": "My friend suggested a game."
+  },
+  {
+   "id": "s:worry",
+   "text": "Do not worry."
+  },
+  {
+   "id": "s:entrance",
+   "text": "Wait at the entrance to the zoo."
+  },
+  {
+   "id": "s:themselves",
+   "text": "The children made lunch themselves."
+  },
+  {
+   "id": "s:escaped",
+   "text": "The bird escaped from its cage."
+  },
+  {
+   "id": "s:gently",
+   "text": "Hold the baby gently."
+  },
+  {
+   "id": "s:hall",
+   "text": "We sang in the school hall."
+  },
+  {
+   "id": "s:none",
+   "text": "There is none left."
+  },
+  {
+   "id": "s:basement",
+   "text": "The old boxes are in the basement."
+  },
+  {
+   "id": "s:brightly",
+   "text": "The sun is shining brightly."
+  },
+  {
+   "id": "s:grandfather",
+   "text": "My grandfather is very old."
+  },
+  {
+   "id": "s:necklace",
+   "text": "She wears a gold necklace."
+  },
+  {
+   "id": "s:reaching",
+   "text": "The tree is reaching up to the sky."
+  },
+  {
+   "id": "s:actor",
+   "text": "The actor plays a king."
+  },
+  {
+   "id": "s:sprang",
+   "text": "The cat sprang up on the wall."
+  },
+  {
+   "id": "s:golf",
+   "text": "Grandpa plays golf."
+  },
+  {
+   "id": "s:comb",
+   "text": "Comb your hair."
+  },
+  {
+   "id": "s:pain",
+   "text": "I have a pain in my foot."
+  },
+  {
+   "id": "s:sir",
+   "text": "Thank you, sir."
+  },
+  {
+   "id": "s:plastic",
+   "text": "The cup is made of plastic."
+  },
+  {
+   "id": "s:bug",
+   "text": "There is a bug on the leaf."
+  },
+  {
+   "id": "s:spaceship",
+   "text": "The spaceship landed on the moon."
+  },
+  {
+   "id": "s:usual",
+   "text": "We went to bed at the usual time."
+  },
+  {
+   "id": "s:tears",
+   "text": "Tears ran down her face."
+  },
+  {
+   "id": "s:emptied",
+   "text": "I emptied my bag."
+  },
+  {
+   "id": "s:tough",
+   "text": "The meat is tough."
+  },
+  {
+   "id": "s:trapped",
+   "text": "The mouse was trapped in the box."
+  },
+  {
+   "id": "s:offered",
+   "text": "She offered me a sweet."
+  },
+  {
+   "id": "s:soldier",
+   "text": "The soldier stood by the gate."
+  },
+  {
+   "id": "s:triangle",
+   "text": "A triangle has three sides."
+  },
+  {
+   "id": "s:elbow",
+   "text": "I hit my elbow on the door."
+  },
+  {
+   "id": "s:upset",
+   "text": "She was upset when her toy broke."
+  },
+  {
+   "id": "s:woken",
+   "text": "The baby has woken up."
+  },
+  {
+   "id": "s:factory",
+   "text": "The factory makes toys."
+  },
+  {
+   "id": "s:clothing",
+   "text": "Take warm clothing for the trip."
+  },
+  {
+   "id": "s:herself",
+   "text": "She made the cake herself."
+  },
+  {
+   "id": "s:snowball",
+   "text": "He threw a snowball at me."
+  },
+  {
+   "id": "s:underwear",
+   "text": "Put clean underwear in your bag."
+  },
+  {
+   "id": "s:slipped",
+   "text": "I slipped on the ice."
+  },
+  {
+   "id": "s:alive",
+   "text": "The fish is still alive."
+  },
+  {
+   "id": "s:turtle",
+   "text": "The turtle swims in the sea."
+  },
+  {
+   "id": "s:ugly",
+   "text": "The witch had an ugly hat."
+  },
+  {
+   "id": "s:magazine",
+   "text": "Mum reads a magazine."
+  },
+  {
+   "id": "s:backpack",
+   "text": "I carry my books in a backpack."
+  },
+  {
+   "id": "s:shelf",
+   "text": "Put the book back on the shelf."
+  },
+  {
+   "id": "s:belly",
+   "text": "The dog likes a rub on its belly."
+  },
+  {
+   "id": "s:parrot",
+   "text": "The parrot can talk."
+  },
+  {
+   "id": "s:cooler",
+   "text": "It is cooler under the tree."
+  },
+  {
+   "id": "s:button",
+   "text": "Push the red button."
+  },
+  {
+   "id": "s:brightest",
+   "text": "That is the brightest star."
+  },
+  {
+   "id": "s:exit",
+   "text": "The exit is by the door."
+  },
+  {
+   "id": "s:scale",
+   "text": "A fish has a scale on its skin."
+  },
+  {
+   "id": "s:supermarket",
+   "text": "We buy food at the supermarket."
+  },
+  {
+   "id": "s:treat",
+   "text": "We had ice cream as a treat."
+  },
+  {
+   "id": "s:crazy",
+   "text": "The puppy ran around like crazy."
+  },
+  {
+   "id": "s:grandmother",
+   "text": "My grandmother lives by the sea."
+  },
+  {
+   "id": "s:dig",
+   "text": "Dogs like to dig in the sand."
+  },
+  {
+   "id": "s:feather",
+   "text": "I found a white feather."
+  },
+  {
+   "id": "s:grab",
+   "text": "Grab your coat, we are going out."
+  },
+  {
+   "id": "s:cloudy",
+   "text": "It is cloudy today."
+  },
+  {
+   "id": "s:kangaroo",
+   "text": "A kangaroo can jump very far."
+  },
+  {
+   "id": "s:bin",
+   "text": "Put the paper in the bin."
+  },
+  {
+   "id": "s:tour",
+   "text": "We went on a tour of the castle."
+  },
+  {
+   "id": "s:blond",
+   "text": "My cousin has blond hair."
+  },
+  {
+   "id": "s:hang",
+   "text": "Hang your coat by the door."
+  },
+  {
+   "id": "s:mirror",
+   "text": "I looked in the mirror."
+  },
+  {
+   "id": "s:camel",
+   "text": "A camel can walk in the hot desert."
+  },
+  {
+   "id": "s:shut",
+   "text": "Shut the door, please."
+  },
+  {
+   "id": "s:chase",
+   "text": "Dogs like to chase cats."
+  },
+  {
+   "id": "s:understood",
+   "text": "I understood the story."
+  },
+  {
+   "id": "s:shining",
+   "text": "The sun is shining."
+  },
+  {
+   "id": "s:rat",
+   "text": "A rat ran across the barn."
+  },
+  {
+   "id": "s:bravely",
+   "text": "The knight fought bravely."
+  },
+  {
+   "id": "s:festival",
+   "text": "We went to a music festival."
+  },
+  {
+   "id": "s:peace",
+   "text": "The king wanted peace in the land."
+  },
+  {
+   "id": "s:reply",
+   "text": "Please reply to my letter."
+  },
+  {
+   "id": "s:tower",
+   "text": "The princess lived in a tall tower."
+  },
+  {
+   "id": "s:whatever",
+   "text": "You can eat whatever you like."
+  },
+  {
+   "id": "s:shell",
+   "text": "She'll come to the party."
+  },
+  {
+   "id": "s:bracelet",
+   "text": "She has a silver bracelet."
+  },
+  {
+   "id": "s:ordinary",
+   "text": "It was an ordinary day."
+  },
+  {
+   "id": "s:invented",
+   "text": "Who invented the bike?"
+  },
+  {
+   "id": "s:granddaughter",
+   "text": "Grandpa took his granddaughter to the zoo."
+  },
+  {
+   "id": "s:whos",
+   "text": "Who's at the door?"
+  },
+  {
+   "id": "s:welcome",
+   "text": "You are welcome to come in."
+  },
+  {
+   "id": "s:unusual",
+   "text": "We saw an unusual bird."
+  },
+  {
+   "id": "s:expensive",
+   "text": "The bike was very expensive."
+  },
+  {
+   "id": "s:normal",
+   "text": "It is normal to feel tired after a long walk."
+  },
+  {
+   "id": "s:skill",
+   "text": "Reading is a useful skill."
+  },
+  {
+   "id": "s:uniform",
+   "text": "I wear a uniform to school."
+  },
+  {
+   "id": "s:trust",
+   "text": "I trust my best friend."
+  },
+  {
+   "id": "s:scare",
+   "text": "Did the noise scare you?"
+  },
+  {
+   "id": "s:instant",
+   "text": "In an instant, the cat was gone."
+  },
+  {
+   "id": "s:berries",
+   "text": "We picked berries in the woods."
+  },
+  {
+   "id": "s:tight",
+   "text": "My shoes are too tight."
+  },
+  {
+   "id": "s:astronaut",
+   "text": "An astronaut flew to the moon."
+  },
+  {
+   "id": "s:hated",
+   "text": "The cat hated the rain."
+  },
+  {
+   "id": "s:itll",
+   "text": "It'll be sunny tomorrow."
+  },
+  {
+   "id": "s:boom",
+   "text": "The thunder went boom."
+  },
+  {
+   "id": "s:stretched",
+   "text": "The cat stretched in the sun."
+  },
+  {
+   "id": "s:bump",
+   "text": "I have a bump on my head."
+  },
+  {
+   "id": "s:tongue",
+   "text": "The dog put out its tongue."
+  },
+  {
+   "id": "s:nuts",
+   "text": "Squirrels eat nuts."
+  },
+  {
+   "id": "s:bunch",
+   "text": "I picked a bunch of flowers."
+  },
+  {
+   "id": "s:shampoo",
+   "text": "I wash my hair with shampoo."
+  },
+  {
+   "id": "s:grabbed",
+   "text": "He grabbed the ball."
+  },
+  {
+   "id": "s:joke",
+   "text": "Tell me a funny joke."
+  },
+  {
+   "id": "s:stamp",
+   "text": "Put a stamp on the letter."
+  },
+  {
+   "id": "s:headache",
+   "text": "I have a headache."
+  },
+  {
+   "id": "s:lips",
+   "text": "She has red lips."
+  },
+  {
+   "id": "s:whats",
+   "text": "What's your name?"
+  },
+  {
+   "id": "s:couch",
+   "text": "Dad sat on the couch."
+  },
+  {
+   "id": "s:discovered",
+   "text": "We discovered a cave."
+  },
+  {
+   "id": "s:swimsuit",
+   "text": "Take your swimsuit to the beach."
+  },
+  {
+   "id": "s:museum",
+   "text": "We saw a dinosaur at the museum."
+  },
+  {
+   "id": "s:suggest",
+   "text": "I suggest we go home now."
+  },
+  {
+   "id": "s:beetle",
+   "text": "A black beetle sat on the leaf."
+  },
+  {
+   "id": "s:onto",
+   "text": "The cat jumped onto the table."
+  },
+  {
+   "id": "s:celebrate",
+   "text": "We celebrate my birthday with a cake."
+  },
+  {
+   "id": "s:till",
+   "text": "Wait till I come back."
+  },
+  {
+   "id": "s:steak",
+   "text": "Dad cooked steak for dinner."
+  },
+  {
+   "id": "s:borrow",
+   "text": "Can I borrow your pencil?"
+  },
+  {
+   "id": "s:knocked",
+   "text": "Someone knocked on the door."
+  },
+  {
+   "id": "s:expected",
+   "text": "We expected rain, but it was sunny."
+  },
+  {
+   "id": "s:dust",
+   "text": "There is dust on the old books."
+  },
+  {
+   "id": "s:basket",
+   "text": "Put the apples in the basket."
+  },
+  {
+   "id": "s:cheer",
+   "text": "We cheer for our team."
+  },
+  {
+   "id": "s:proper",
+   "text": "Eat a proper breakfast."
+  },
+  {
+   "id": "s:pyjamas",
+   "text": "I put on my pyjamas for bed."
+  },
+  {
+   "id": "s:tortoise",
+   "text": "The tortoise is very slow."
+  },
+  {
+   "id": "s:information",
+   "text": "The sign gives us information."
+  },
+  {
+   "id": "s:shake",
+   "text": "Shake the bottle before you drink."
+  },
+  {
+   "id": "s:boss",
+   "text": "The boss of the shop is kind."
+  },
+  {
+   "id": "s:coloured",
+   "text": "I have coloured pencils."
+  },
+  {
+   "id": "s:tune",
+   "text": "Sing a happy tune."
+  },
+  {
+   "id": "s:purpose",
+   "text": "What is the purpose of this button?"
+  },
+  {
+   "id": "s:choice",
+   "text": "You have a choice of red or blue."
+  },
+  {
+   "id": "s:direction",
+   "text": "Which direction is the sea?"
+  },
+  {
+   "id": "s:safety",
+   "text": "Wear a helmet for safety."
+  },
+  {
+   "id": "s:exact",
+   "text": "What is the exact time?"
+  },
+  {
+   "id": "s:octopus",
+   "text": "An octopus has eight arms."
+  },
+  {
+   "id": "s:fluffy",
+   "text": "The chick is soft and fluffy."
+  },
+  {
+   "id": "s:extra",
+   "text": "Can I have an extra cake?"
+  },
+  {
+   "id": "s:milkshake",
+   "text": "I had a banana milkshake."
+  },
+  {
+   "id": "s:matching",
+   "text": "We have matching hats."
+  },
+  {
+   "id": "s:fan",
+   "text": "The fan keeps the room cool."
+  },
+  {
+   "id": "s:heaven",
+   "text": "The cake tasted like heaven."
+  },
+  {
+   "id": "s:colourful",
+   "text": "The parrot is very colourful."
+  },
+  {
+   "id": "s:organ",
+   "text": "Grandma plays the organ."
+  },
+  {
+   "id": "s:original",
+   "text": "This is the original picture, not a copy."
+  },
+  {
+   "id": "s:desk",
+   "text": "I sit at my desk to write."
+  },
+  {
+   "id": "s:fixing",
+   "text": "Dad is fixing the roof."
+  },
+  {
+   "id": "s:conversation",
+   "text": "We had a long conversation."
+  },
+  {
+   "id": "s:repair",
+   "text": "Can you repair my bike?"
+  },
+  {
+   "id": "s:mount",
+   "text": "The knight will mount his horse."
+  },
+  {
+   "id": "s:chart",
+   "text": "Put a star on the chart."
+  },
+  {
+   "id": "s:bars",
+   "text": "The lion is behind bars."
+  },
+  {
+   "id": "s:cell",
+   "text": "The bad man sat in his cell."
+  },
+  {
+   "id": "s:column",
+   "text": "Write the numbers in a column."
+  },
+  {
+   "id": "s:tasted",
+   "text": "The soup tasted good."
+  },
+  {
+   "id": "s:splash",
+   "text": "The ducks splash in the pond."
+  },
+  {
+   "id": "s:unfriendly",
+   "text": "The big dog looked unfriendly."
+  },
+  {
+   "id": "s:sunshine",
+   "text": "We played in the sunshine."
+  },
+  {
+   "id": "s:luckily",
+   "text": "Luckily, it did not rain."
+  },
+  {
+   "id": "s:jelly",
+   "text": "We had jelly at the party."
+  },
+  {
+   "id": "s:wheres",
+   "text": "Where's my hat?"
+  },
+  {
+   "id": "s:penny",
+   "text": "I found a penny on the floor."
+  },
+  {
+   "id": "s:worth",
+   "text": "The ring is worth a lot of money."
+  },
+  {
+   "id": "s:ambulance",
+   "text": "The ambulance came quickly."
+  },
+  {
+   "id": "s:crash",
+   "text": "The plates fell with a crash."
+  },
+  {
+   "id": "s:beyond",
+   "text": "The sea is beyond the hills."
+  },
+  {
+   "id": "s:chat",
+   "text": "I like to chat with my friends."
+  },
+  {
+   "id": "s:merry",
+   "text": "We wish you a merry Christmas."
+  },
+  {
+   "id": "s:unit",
+   "text": "An hour is a unit of time."
+  },
+  {
+   "id": "s:sports",
+   "text": "We play sports at school."
+  },
+  {
+   "id": "s:parade",
+   "text": "We watched the parade in the street."
+  },
+  {
+   "id": "s:puzzled",
+   "text": "He looked puzzled by the question."
+  },
+  {
+   "id": "s:regular",
+   "text": "I go to bed at a regular time."
+  },
+  {
+   "id": "s:yummy",
+   "text": "This cake is yummy."
+  },
+  {
+   "id": "s:bubbles",
+   "text": "I blow bubbles in the garden."
+  },
+  {
+   "id": "s:furry",
+   "text": "The kitten is soft and furry."
+  },
+  {
+   "id": "s:replied",
+   "text": "\"Yes,\" she replied."
+  },
+  {
+   "id": "s:goose",
+   "text": "The goose ran after me on the farm."
+  },
+  {
+   "id": "s:southern",
+   "text": "Penguins live in the southern part of the world."
+  },
+  {
+   "id": "s:scream",
+   "text": "I heard a scream in the night."
+  },
+  {
+   "id": "s:frightening",
+   "text": "The storm was frightening."
+  },
+  {
+   "id": "s:battle",
+   "text": "The knights fought a long battle."
+  },
+  {
+   "id": "s:basic",
+   "text": "We learned the basic way to play."
+  },
+  {
+   "id": "s:lone",
+   "text": "A lone wolf sat on the hill."
+  },
+  {
+   "id": "s:mask",
+   "text": "I wore a lion mask."
+  },
+  {
+   "id": "s:golden",
+   "text": "The princess has golden hair."
+  },
+  {
+   "id": "s:mummy",
+   "text": "Mummy gave me a kiss."
+  },
+  {
+   "id": "s:tape",
+   "text": "Stick the picture up with tape."
+  },
+  {
+   "id": "s:hanging",
+   "text": "The coats are hanging by the door."
+  },
+  {
+   "id": "s:engineer",
+   "text": "An engineer built the bridge."
+  },
+  {
+   "id": "s:reindeer",
+   "text": "The reindeer ran in the snow."
+  },
+  {
+   "id": "s:spin",
+   "text": "Watch the top spin."
+  },
+  {
+   "id": "s:arrow",
+   "text": "Follow the arrow on the sign."
+  },
+  {
+   "id": "s:terribly",
+   "text": "I am terribly sorry."
+  },
+  {
+   "id": "s:cattle",
+   "text": "The farmer has fifty cattle."
+  },
+  {
+   "id": "s:kissed",
+   "text": "She kissed her baby brother."
+  },
+  {
+   "id": "s:striped",
+   "text": "The tiger has a striped coat."
+  },
+  {
+   "id": "s:lied",
+   "text": "He lied about the broken cup."
+  },
+  {
+   "id": "s:meadow",
+   "text": "Cows eat grass in the meadow."
+  },
+  {
+   "id": "s:excuse",
+   "text": "Excuse me, can I come by?"
+  },
+  {
+   "id": "s:youd",
+   "text": "You'd like this book."
+  },
+  {
+   "id": "s:claw",
+   "text": "The bird has a sharp claw."
+  },
+  {
+   "id": "s:chess",
+   "text": "Grandpa taught me to play chess."
+  },
+  {
+   "id": "s:searching",
+   "text": "We are searching for treasure."
+  },
+  {
+   "id": "s:sticky",
+   "text": "My hands are sticky from the honey."
+  },
+  {
+   "id": "s:wise",
+   "text": "The wise old owl knew the answer."
+  },
+  {
+   "id": "s:leader",
+   "text": "The leader of the team is Sam."
+  },
+  {
+   "id": "s:mention",
+   "text": "Did you mention my name?"
+  },
+  {
+   "id": "s:actual",
+   "text": "The actual castle is bigger than the picture."
+  },
+  {
+   "id": "s:protecting",
+   "text": "The mother bird is protecting her eggs."
+  },
+  {
+   "id": "s:invitation",
+   "text": "I got an invitation to the party."
+  },
+  {
+   "id": "s:perfectly",
+   "text": "The hat fits perfectly."
+  },
+  {
+   "id": "s:closely",
+   "text": "Look closely at the picture."
+  },
+  {
+   "id": "s:colouring",
+   "text": "I like colouring in my book."
+  },
+  {
+   "id": "s:hung",
+   "text": "We hung the picture on the wall."
+  },
+  {
+   "id": "s:flour",
+   "text": "You need flour to make bread."
+  },
+  {
+   "id": "s:officer",
+   "text": "The police officer helped us."
+  },
+  {
+   "id": "s:knowledge",
+   "text": "Books give us knowledge."
+  },
+  {
+   "id": "s:pile",
+   "text": "There is a pile of leaves."
+  },
+  {
+   "id": "s:evil",
+   "text": "The evil witch had a black cat."
+  },
+  {
+   "id": "s:readers",
+   "text": "Good readers read every day."
+  },
+  {
+   "id": "s:theatre",
+   "text": "We saw a play at the theatre."
+  },
+  {
+   "id": "s:passenger",
+   "text": "The passenger sat by the window."
+  }
+ ]
+}

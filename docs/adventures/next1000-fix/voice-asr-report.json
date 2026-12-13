@@ -1,0 +1,51 @@
+{
+ "voice": "af_heart",
+ "checked": 3,
+ "matched": 0,
+ "mismatches": [
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard": "You all.",
+   "match": false,
+   "confidence": -0.594
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard": "Is she ill?",
+   "match": false,
+   "confidence": -0.576
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard": "alone.",
+   "match": false,
+   "confidence": -0.445
+  }
+ ],
+ "words": [
+  {
+   "id": "story:next1000:w:youll",
+   "word": "you'll",
+   "heard": "You all.",
+   "match": false,
+   "confidence": -0.594
+  },
+  {
+   "id": "story:next1000:w:shell",
+   "word": "she'll",
+   "heard": "Is she ill?",
+   "match": false,
+   "confidence": -0.576
+  },
+  {
+   "id": "story:next1000:w:lone",
+   "word": "lone",
+   "heard": "alone.",
+   "match": false,
+   "confidence": -0.445
+  }
+ ]
+}

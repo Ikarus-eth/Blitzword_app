@@ -24,7 +24,7 @@ jobs:
   record:
     if: ${{ github.ref_name != 'main' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150   # 11 December 2026: 1,000-word requests for words 1001-2000
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

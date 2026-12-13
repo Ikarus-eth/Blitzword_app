@@ -392,7 +392,8 @@ function renderParentWordMap(){
   $('#parentWordCount').textContent=words.length+' / '+Content.words.length+' words shown. Tap a word for its history.';
   const map=$('#parentWordMap');map.replaceChildren();
   const groups=Content.chapters.map((c,i)=>({...c,label:'Campaign '+(i+1)+' · '+dragonText(c.name)}));
-  for(let batch=1;batch<=8;batch++)groups.push({label:'More words · '+batch,words:Content.words.filter(w=>w.batch===batch).map(w=>w.w)});
+  const lastBatch=Math.max(...Content.words.map(w=>w.batch||0));   // 1-8: words 201-1000; 9-18: words 1001-2000 (10 December 2026)
+  for(let batch=1;batch<=lastBatch;batch++)groups.push({label:'More words · '+batch,words:Content.words.filter(w=>w.batch===batch).map(w=>w.w)});
   for(const chapter of groups){
     const groupWords=words.filter(w=>chapter.words.includes(w.word));if(!groupWords.length)continue;
     const group=document.createElement('section'),heading=document.createElement('h3'),grid=document.createElement('div');group.className='wordMapGroup';grid.className='wordMapGrid';heading.textContent=chapter.label;

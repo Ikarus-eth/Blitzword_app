@@ -19,14 +19,15 @@ function completedCore(){const s=fresh();s.profile.name='Existing reader';s.asse
  for(const item of C.coreWords)Object.assign(s.learning.words[item.w],{introducedAt:new Date(NOW-Core.DAY).toISOString(),practiceSuccesses:2,independentCorrect:4,reviewStage:1,dueAt:NOW+Core.DAY,securedAt:new Date(NOW-Core.DAY).toISOString(),wordXPClaimed:true});
  s.story.completedChapters=C.chapters.map(x=>x.id);s.story.clearedAreas=C.areas.map(x=>x.id);s.story.chapterComplete=true;return s;}
 test('approved 800 are appended exactly once; core and story allocation stay fixed',()=>{
- assert.equal(C.words.length,1000);assert.equal(C.coreWords.length,200);
- assert.equal(new Set(C.words.map(x=>x.w.toLowerCase())).size,1000);
- assert.deepEqual(C.words.slice(200),compiled);
+ assert.equal(C.words.length,2000);assert.equal(C.coreWords.length,200);   // words 1001-2000 follow (tests/next1000.test.js)
+ assert.equal(new Set(C.words.map(x=>x.w.toLowerCase())).size,2000);
+ const curriculum=new Set(C.words.map(x=>x.w.toLowerCase()));   // words 1001-2000 are real words now, so no longer 'made up'
+ assert.deepEqual(C.words.slice(200,1000),compiled.map(x=>({...x,madeUp:x.madeUp.filter(w=>!curriculum.has(w.toLowerCase()))})));
  assert.deepEqual(new Set(compiled.map(x=>x.w)),new Set(proposal.words.map(x=>x.word)));
  assert.deepEqual(C.areas.flatMap(x=>x.words),C.coreWords.map(x=>x.w));
  assert.deepEqual(C.chapters.map(x=>x.words.length),[30,30,30,30,30,30,20]);
  assert.deepEqual(C.words.slice(200,205).map(x=>x.w),['has','been','does','us','its']);
- for(const item of compiled){assert.deepEqual(Core.byWord[item.w],item);assert.match(item.sentence,new RegExp('\\b'+item.w+'\\b','i'));assert.ok(item.teaching.tip.length>8,item.w);assert.ok(item.teaching.pattern);assert.ok(item.batch>=1&&item.batch<=8);}
+ for(const item of compiled){assert.deepEqual(Core.byWord[item.w],{...item,madeUp:item.madeUp.filter(w=>!curriculum.has(w.toLowerCase()))});assert.match(item.sentence,new RegExp('\\b'+item.w+'\\b','i'));assert.ok(item.teaching.tip.length>8,item.w);assert.ok(item.teaching.pattern);assert.ok(item.batch>=1&&item.batch<=8);}
 });
 test('number words, ordinals, contractions and ambiguous pronunciations have teaching support',()=>{
  const numbers='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand first second third fourth fifth sixth seventh eighth ninth tenth'.split(' ');

@@ -1,0 +1,75 @@
+{
+ "version": "next1000-takes-20261211-r1",
+ "campaign": "takes",
+ "voice": "af_heart",
+ "output": "assets/narration/next1000-takes",
+ "note": "Candidate takes for the four clips the parent marked Redo on 11 December 2026 (you'll, she'll, lone, sees). The parent picks one per word; the pick becomes a w: clip. x: ids are never loaded by the game.",
+ "say": {},
+ "slow": [],
+ "items": [
+  {
+   "id": "x:youll-a",
+   "text": "You'll."
+  },
+  {
+   "id": "x:youll-b",
+   "text": "[You'll](/jˈul/)."
+  },
+  {
+   "id": "x:youll-c",
+   "text": "Yool."
+  },
+  {
+   "id": "x:youll-d",
+   "text": "you'll."
+  },
+  {
+   "id": "x:shell-a",
+   "text": "She'll."
+  },
+  {
+   "id": "x:shell-b",
+   "text": "[She'll](/ʃˈil/)."
+  },
+  {
+   "id": "x:shell-c",
+   "text": "Sheel."
+  },
+  {
+   "id": "x:shell-d",
+   "text": "she'll."
+  },
+  {
+   "id": "x:lone-a",
+   "text": "Lone."
+  },
+  {
+   "id": "x:lone-b",
+   "text": "[Lone](/lˈOn/)."
+  },
+  {
+   "id": "x:lone-c",
+   "text": "Loan."
+  },
+  {
+   "id": "x:lone-d",
+   "text": "lone."
+  },
+  {
+   "id": "x:sees-a",
+   "text": "Sees."
+  },
+  {
+   "id": "x:sees-b",
+   "text": "[Sees](/sˈiz/)."
+  },
+  {
+   "id": "x:sees-c",
+   "text": "Seez."
+  },
+  {
+   "id": "x:sees-d",
+   "text": "sees."
+  }
+ ]
+}

@@ -27,6 +27,50 @@
       settings:{storiesEnabled:false,legacyEnabled:false,storyFights:false,selfPaced:false,speed:null,soundscape:true}, activity:'route', screen:'setup', battle:null,
       teaching:null, handoff:null, result:null, session:null, sessions:[], demoComplete:false, archive:archiveBase()};
   }
+  // Word tables version 2 (11 December 2026, for 2,000 words): row values are also written compactly, losslessly.
+  // ISO times become "~" + seconds (or "!" + ms) in base 36, "battle-N" becomes "@" + N, and an XP evidence pair
+  // {sequence, battleId} becomes "%" + sequence + "." + battle number, a day "2026-03-22" becomes "=" + days, the error-position
+  // counts {start,middle,end,vowel,consonant} become "&" + five numbers, and retention counts {"1":[a,b],...} become "$" + triples.
+  // A large {word: 0 or 1} map (weekly parent evidence) becomes "*" + the words joined by | + "|" + their digits.
+  // A real string starting with one of ~!@%^=&$* gets "^".
+  const ISO=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/,DAYS=/^\d{4}-\d{2}-\d{2}$/,BATTLE=/^battle-(0|[1-9]\d{0,14})$/,B36=/^[0-9a-z]+$/,TAGS=/^[~!@%^=&$*]/;
+  const POSITIONS=['start','middle','end','vowel','consonant'],count=n=>Number.isSafeInteger(n)&&n>=0,b36=n=>n.toString(36);
+  const VALUE_PATHS=[['archive','duels'],['archive','parentEvidence'],['math','records']];
+  function encodeValue(v){
+    if(typeof v==='string'){
+      if(ISO.test(v)){const ms=Date.parse(v);if(Number.isSafeInteger(ms)&&ms>=0&&new Date(ms).toISOString()===v)return ms%1000===0?'~'+(ms/1000).toString(36):'!'+ms.toString(36);}
+      if(DAYS.test(v)){const ms=Date.parse(v+'T00:00:00.000Z');if(Number.isSafeInteger(ms)&&ms>=0&&ms%86400000===0&&new Date(ms).toISOString().slice(0,10)===v)return '='+b36(ms/86400000);}
+      const b=BATTLE.exec(v);if(b&&Number.isSafeInteger(Number(b[1])))return '@'+Number(b[1]).toString(36);
+      return TAGS.test(v)?'^'+v:v;
+    }
+    if(Array.isArray(v))return v.map(encodeValue);
+    if(v&&typeof v==='object'){
+      const keys=Object.keys(v),b=keys.length===2&&keys[0]==='sequence'&&keys[1]==='battleId'&&typeof v.battleId==='string'&&BATTLE.exec(v.battleId);
+      if(b&&Number.isSafeInteger(v.sequence)&&v.sequence>=0&&Number.isSafeInteger(Number(b[1])))return '%'+v.sequence.toString(36)+'.'+Number(b[1]).toString(36);
+      if(keys.length===5&&keys.every((k,i)=>k===POSITIONS[i]&&count(v[k])))return '&'+keys.map(k=>b36(v[k])).join('.');
+      if(keys.length>=8&&keys.every(k=>k&&!k.includes('|')&&!['__proto__','constructor','prototype'].includes(k)&&(v[k]===0||v[k]===1)))return '*'+keys.join('|')+'|'+keys.map(k=>v[k]).join('');
+      if(keys.length&&keys.every(k=>/^(0|[1-9]\d{0,8})$/.test(k)&&Array.isArray(v[k])&&v[k].length===2&&count(v[k][0])&&count(v[k][1])))return '$'+keys.map(k=>[Number(k),...v[k]].map(b36).join('.')).join(';');
+      const out={};for(const k of keys)Object.defineProperty(out,k,{value:encodeValue(v[k]),enumerable:true,writable:true,configurable:true});return out;
+    }
+    return v;
+  }
+  function decodeValue(v){
+    if(typeof v==='string'&&TAGS.test(v)){
+      const tag=v[0],rest=v.slice(1),num=x=>{if(!B36.test(x))throw new Error('Invalid packed value');const n=parseInt(x,36);if(!Number.isSafeInteger(n))throw new Error('Invalid packed value');return n;};
+      if(tag==='^')return rest;
+      if(tag==='~')return new Date(num(rest)*1000).toISOString();
+      if(tag==='!')return new Date(num(rest)).toISOString();
+      if(tag==='@')return 'battle-'+num(rest);
+      if(tag==='=')return new Date(num(rest)*86400000).toISOString().slice(0,10);
+      if(tag==='&'){const n=rest.split('.');if(n.length!==5)throw new Error('Invalid packed value');return Object.fromEntries(POSITIONS.map((k,i)=>[k,num(n[i])]));}
+      if(tag==='*'){const parts=rest.split('|'),bits=parts.pop()||'',out={};if(parts.length!==bits.length||!/^[01]+$/.test(bits))throw new Error('Invalid packed value');parts.forEach((k,i)=>{if(!k||['__proto__','constructor','prototype'].includes(k))throw new Error('Invalid packed value');out[k]=Number(bits[i]);});return out;}
+      if(tag==='$'){const out={};for(const triple of rest.split(';')){const n=triple.split('.');if(n.length!==3)throw new Error('Invalid packed value');out[num(n[0])]=[num(n[1]),num(n[2])];}return out;}
+      const parts=rest.split('.');if(parts.length!==2)throw new Error('Invalid packed value');return {sequence:num(parts[0]),battleId:'battle-'+num(parts[1])};
+    }
+    if(Array.isArray(v))return v.map(decodeValue);
+    if(v&&typeof v==='object'){const out={};for(const k of Object.keys(v))Object.defineProperty(out,k,{value:decodeValue(v[k]),enumerable:true,writable:true,configurable:true});return out;}
+    return v;
+  }
   // Lossless row tables store repeated per-word field names once. In-memory
   // state and exported backups remain ordinary schema-2 objects.
   function packSave(state){
@@ -37,35 +81,42 @@
       for(const [word,record] of Object.entries(container[key])){
         const keys=Object.keys(record),signature=JSON.stringify(keys);
         if(!schemaIds.has(signature)){schemaIds.set(signature,schemas.length);schemas.push(keys);}
-        rows[word]=[schemaIds.get(signature),...keys.map(k=>record[k])];
+        rows[word]=[schemaIds.get(signature),...keys.map(k=>encodeValue(record[k]))];
       }
       container[key]=rows;
     }
     const arrays=[];
     for(const [parent,key] of [['campaign','battleRecords'],['learning','teaching'],['learning','supportExposures']]){
       const records=result[parent]?.[key];if(!Array.isArray(records)||!records.every(r=>r&&typeof r==='object'&&!Array.isArray(r)))continue;
-      result[parent][key]=records.map(record=>{const keys=Object.keys(record),signature=JSON.stringify(keys);if(!schemaIds.has(signature)){schemaIds.set(signature,schemas.length);schemas.push(keys);}return [schemaIds.get(signature),...keys.map(k=>record[k])];});arrays.push([parent,key]);
+      result[parent][key]=records.map(record=>{const keys=Object.keys(record),signature=JSON.stringify(keys);if(!schemaIds.has(signature)){schemaIds.set(signature,schemas.length);schemas.push(keys);}return [schemaIds.get(signature),...keys.map(k=>encodeValue(record[k]))];});arrays.push([parent,key]);
     }
-    result.schemaVersion=3;result.wordTables={version:1,schemas,arrays};return result;
+    // Version 2 also packs these whole areas with the same lossless value rules.
+    const values=[];
+    for(const [parent,key] of VALUE_PATHS){if(result[parent]?.[key]!==undefined){result[parent][key]=encodeValue(result[parent][key]);values.push([parent,key]);}}
+    result.schemaVersion=3;result.wordTables={version:2,schemas,arrays,values};return result;
   }
   function unpackSave(saved){
     if(!saved?.wordTables){if(saved?.schemaVersion>2)throw new Error('Unsupported save version');return saved;}
-    if(saved.schemaVersion!==3||saved.wordTables.version!==1||!Array.isArray(saved.wordTables.schemas))throw new Error('Unsupported word tables');
-    const result=copy(saved),schemas=result.wordTables.schemas;
+    if(saved.schemaVersion!==3||![1,2].includes(saved.wordTables.version)||!Array.isArray(saved.wordTables.schemas))throw new Error('Unsupported word tables');
+    const result=copy(saved),schemas=result.wordTables.schemas,value=result.wordTables.version===2?decodeValue:v=>v;   // version 1 saves have plain values
     for(const [container,key] of [[result.learning,'words'],[result.learning,'dailyPractice'],[result.archive,'words']]){
       if(!container?.[key])continue;
       const words={};
       for(const [word,row] of Object.entries(container[key])){
         const keys=Array.isArray(row)&&schemas[row[0]];
         if(!Array.isArray(keys)||row.length!==keys.length+1||keys.some(k=>typeof k!=='string'||['__proto__','constructor','prototype'].includes(k)))throw new Error('Invalid word table');
-        Object.defineProperty(words,word,{value:Object.fromEntries(keys.map((k,i)=>[k,row[i+1]])),enumerable:true,writable:true,configurable:true});
+        Object.defineProperty(words,word,{value:Object.fromEntries(keys.map((k,i)=>[k,value(row[i+1])])),enumerable:true,writable:true,configurable:true});
       }
       container[key]=words;
     }
     for(const path of result.wordTables.arrays||[]){
       if(!Array.isArray(path)||path.length!==2||!['campaign.battleRecords','learning.teaching','learning.supportExposures'].includes(path.join('.')))throw new Error('Invalid event table');
       const [parent,key]=path;if(!Array.isArray(result[parent]?.[key]))throw new Error('Invalid event table');
-      result[parent][key]=result[parent][key].map(row=>{const keys=Array.isArray(row)&&schemas[row[0]];if(!Array.isArray(keys)||row.length!==keys.length+1||keys.some(k=>typeof k!=='string'||['__proto__','constructor','prototype'].includes(k)))throw new Error('Invalid event row');return Object.fromEntries(keys.map((k,i)=>[k,row[i+1]]));});
+      result[parent][key]=result[parent][key].map(row=>{const keys=Array.isArray(row)&&schemas[row[0]];if(!Array.isArray(keys)||row.length!==keys.length+1||keys.some(k=>typeof k!=='string'||['__proto__','constructor','prototype'].includes(k)))throw new Error('Invalid event row');return Object.fromEntries(keys.map((k,i)=>[k,value(row[i+1])]));});
+    }
+    for(const path of result.wordTables.version===2?result.wordTables.values||[]:[]){
+      if(!Array.isArray(path)||path.length!==2||!VALUE_PATHS.some(p=>p[0]===path[0]&&p[1]===path[1]))throw new Error('Invalid value table');
+      const [parent,key]=path;if(result[parent]?.[key]===undefined)throw new Error('Invalid value table');result[parent][key]=decodeValue(result[parent][key]);
     }
     delete result.wordTables;result.schemaVersion=2;return result;
   }

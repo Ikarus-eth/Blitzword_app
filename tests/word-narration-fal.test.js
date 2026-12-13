@@ -2,12 +2,27 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const C=require('../content'),N=require('../narration'),A=require('../audio'),P=require('../docs/NARRATION_WORDS_FAL_REQUEST.json');
 const G=require('../docs/NARRATION_WORDS_FAL_GENERATION.json');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-test('all 1000 curriculum words and their six context-sensitive pronunciations have actual recordings',()=>{
- assert.equal(C.words.length,1000);assert.equal(C.words.filter(w=>w.spoken).length,6);
+// Words 1001-2000 use the free story voice (parent's choice, 11 December 2026): their Kokoro clips are found by plain text
+// through assets/narration/next1000-voice.js, exactly as the game merges them.
+function gameClips(){
+ const root={BlitzNarration:N,BlitzStoryVoice:{clips:{}}};
+ for(const f of ['next1000-words','next1000-sentences','next1000-fix'])Object.assign(root.BlitzStoryVoice.clips,require('../assets/narration/'+f+'/manifest.js').clips);
+ const src=fs.readFileSync(path.join(__dirname,'../assets/narration/next1000-voice.js'),'utf8');
+ new Function('globalThis',src.replace(/typeof globalThis!=='undefined'\?globalThis:this/,'globalThis'))(root);
+ return {...N.clips,...root.BlitzStoryVoice.clips};
+}
+test('all 2000 curriculum words and their context-sensitive pronunciations have actual recordings',()=>{
+ assert.equal(C.words.length,2000);assert.equal(C.words.filter(w=>w.spoken).length,10);
+ const clips=gameClips();
  for(const w of C.words)for(const text of new Set([w.w,w.spoken||w.w])){
-  const parts=A.recordedParts(text,N.clips);assert.ok(parts,text);
-  for(const part of parts)assert.ok(fs.existsSync(path.join(__dirname,'..',N.clips[part].file)),text);
+  const parts=A.recordedParts(text,clips);assert.ok(parts,text);
+  for(const part of parts)assert.ok(fs.existsSync(path.join(__dirname,'..',clips[part].file)),text);
  }
+ for(const w of C.words.slice(0,1000))assert.ok(A.recordedParts(w.spoken||w.w,N.clips),'first 1,000 keep their own recordings: '+w.w);
+ // The parent's redos (11 December) replace the first Kokoro clips. 49 new words (lone among them) already had a
+ // recording in the game's own voice, which is kept.
+ for(const w of ["you'll","she'll"])assert.match(clips[w].file,/next1000-fix/,w);
+ assert.ok(!/next1000/.test(clips.lone.file),'lone keeps its earlier recording');
  assert.deepEqual(N.clips["I'll"],N.clips["i'll"]);
 });
 test('fal batch is restricted to missing target words and required contexts',()=>{
