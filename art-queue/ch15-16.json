@@ -659,9 +659,16 @@
         "penguins swimming"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bf67564e57f3eb2ca249c67accb50315ca572ac933d0c0125e7322afc67f7c73",
+      "generatedAt": "2026-12-13T16:23:53+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-water-b",
