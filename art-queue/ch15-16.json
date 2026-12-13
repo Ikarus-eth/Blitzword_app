@@ -141,9 +141,16 @@
         "Big Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "Show Max's bare left hand, black like coal, reaching out of the window; no glove on either hand. Big Jet (red, green wings, like jet-stage-1) next to Artus, not Pip."
+      "status": "done",
+      "attempts": 2,
+      "notes": "Show Max's bare left hand, black like coal, reaching out of the window; no glove on either hand. Big Jet (red, green wings, like jet-stage-1) next to Artus, not Pip.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6f3792cf4f38053cd2d13ed60702a84ce6deb537dd45b93b48eea719e124f625",
+      "generatedAt": "2026-12-14T02:45:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-tue-a",
