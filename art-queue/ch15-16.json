@@ -836,9 +836,16 @@
         "Pip and Big Jet at the window"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1ea82d006e76a4ad2e764690f06b858b7b36d319a9716b88f31794670156183d",
+      "generatedAt": "2026-12-13T16:38:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-home-b",
