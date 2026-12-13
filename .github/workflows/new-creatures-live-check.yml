@@ -11,16 +11,16 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 8614401014388879fc241d3a38b144aa09412144
-      - name: Compare live files with merge 8614401
+          ref: eeff3878f39792966f25da549994946ba614102d
+      - name: Compare live files with merge eeff387
         run: |
           B=https://ikarus-eth.github.io/Blitzword_app
           bad=0; n=0
-          for f in index.html content.js missions.js enemy-art.js narration.js assets/battle-motion/runtime.js assets/adventures/dark-wizard/campaign.js \
+          for f in assets/adventures/dark-wizard/mx-mon-b.webp index.html content.js missions.js enemy-art.js narration.js assets/battle-motion/runtime.js assets/adventures/dark-wizard/campaign.js \
             $(git ls-files 'assets/enemies/approved-20261213/*') \
             $(git ls-files 'assets/narration/november-creatures/*.mp3' | grep -E 'red-panda|meerkat|orangutan|toucan|platypus|hummingbird|penguin|seahorse|jellyfish|manta|narwhal|orca'); do
             n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
             if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
           done
-          grep -q 'content="new-creatures-20261213-r1"' index.html
+          grep -q 'content="mx-mon-b-20261213-r1"' index.html
           echo "checked=$n mismatched=$bad"; test $bad -eq 0
