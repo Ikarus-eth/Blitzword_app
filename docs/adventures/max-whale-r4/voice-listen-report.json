@@ -1,0 +1,37 @@
+{
+ "model": "whisper small.en",
+ "checked": 4,
+ "matched_in_group": 4,
+ "matched_either": 4,
+ "retake": [],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:faster",
+   "word": "faster",
+   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shy",
+   "word": "shy",
+   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:feels",
+   "word": "feels",
+   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:friendly",
+   "word": "friendly",
+   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}
