@@ -872,9 +872,16 @@
         "gorilla",
         "walrus"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "07c975bce0a6a04960cb34d4a1731d5f35aa695af25d3e4a85b6603830c0ce6b",
+      "generatedAt": "2026-12-13T16:43:17+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
