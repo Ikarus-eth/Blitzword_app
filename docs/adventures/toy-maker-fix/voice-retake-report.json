@@ -1,0 +1,25 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 1,
+ "fixed": 1,
+ "listen_by_ear": [],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:far",
+   "word": "far",
+   "fixed": true,
+   "kept": "far.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Thar."
+    },
+    {
+     "say": "far.",
+     "speed": 0.9,
+     "heard": "far."
+    }
+   ]
+  }
+ ]
+}

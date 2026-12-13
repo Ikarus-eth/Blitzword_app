@@ -1575,7 +1575,10 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui=boot(t,{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));
  const screen=ui.get('mission');assert.match(screen.textContent,/Story 2 of 2/);
  assert.match(screen.textContent,/Page 1 of 3/);assert.match(screen.querySelector('.storyText').textContent,/Ron sat by the fire/);
- const words=[...screen.querySelectorAll('.storyWord')];assert.equal(words.length,A.current(ui.state()).story.pages[0].join(' ').split(/\s+/).length);
+ const words=[...screen.querySelectorAll('.storyText .storyWord')];assert.equal(words.length,A.current(ui.state()).story.pages[0].join(' ').split(/\s+/).length);
+ // Titles are tappable too (13 December 2026).
+ const titleWords=[...screen.querySelectorAll('.adventureHeading h1 .storyWord')];assert.deepEqual(titleWords.map(b=>b.textContent),A.current(ui.state()).story.title.split(/\s+/));
+ ui.click(titleWords.at(-1));assert.equal(ui.speechTexts.at(-1),titleWords.at(-1).textContent.replace(/[^A-Za-z’']/g,''));ui.finishSpeech();ui.click(ui.document.querySelector('.questDialogButton'));
  ui.click(words.find(b=>b.textContent==='worried.'));assert.equal(ui.speechTexts.at(-1),'worried');ui.finishSpeech();
  assert.equal(ui.get('questDialogTitle').textContent,'worried');const letters=[...ui.document.querySelectorAll('.storyChunk')].map(e=>e.textContent);assert.deepEqual(letters,['wor','ried']);
  assert.equal([...ui.document.querySelectorAll('.storyLetter.tricky')].map(e=>e.textContent).join(''),'or');
@@ -1595,7 +1598,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  ui.click(missionButton(ui,'Back to the question'));
  for(let i=0;i<3;i++){q=A.storyQuestion(ui.state());ui.click(ui.get('mission').querySelector('[data-story-choice="0"]'));ui.click(missionButton(ui,'Check my answer'));assert.match(ui.get('questDialogTitle').textContent,i<2?/That’s right/:/You finished the story part/);ui.click(ui.document.querySelector('.questDialogButton'));}
  assert.equal(ui.state().expedition.current.phase,'complete');const summary=ui.get('mission').querySelector('.storySummary').textContent;
- assert.match(summary,/You read two stories, 238 words, by yourself!/);assert.match(summary,/You tapped 3 words/);assert.match(summary,/4 of 5 questions right the first time/);
+ assert.match(summary,/You read two stories, 238 words, by yourself!/);assert.match(summary,/You tapped 4 words/);// three story words and one title wordassert.match(summary,/4 of 5 questions right the first time/);
  console.log('PASS story quest reader: hub tab, word preview, mid story then next fight, cover during questions, tappable words with chunks and meanings, page turns, reload, look-back and summary');
 }
 {

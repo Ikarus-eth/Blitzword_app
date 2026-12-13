@@ -42,7 +42,7 @@
     function stopTiming(){stamp=null;}
     function act(fn){if(!ctx.active())return;timeTap();fn();if(ctx.save()){if(ctx.state().activity==='result')ctx.enter();else renderMission();}}
     function missionArt(m){return m.art||Content.chapterBackgrounds[m.area].src;}
-    function heading(kicker,title,detail){const h=el('header','adventureHeading');h.append(el('p','adventureEyebrow',kicker),el('h1','',title));if(detail)h.append(el('p','adventureIntro',detail));return h;}
+    function heading(kicker,title,detail){const h=el('header','adventureHeading');let t=title;if(title&&title.nodeType){t=el('h1','storyTitle');t.append(title);}else t=el('h1','',title);h.append(el('p','adventureEyebrow',kicker),t);if(detail)h.append(detail.nodeType?detail:el('p','adventureIntro',detail));return h;}
     function renderProgress(element,compact=false){
       const s=ctx.state(),p=A.progress(s),m=A.current(s);element.replaceChildren();
       element.classList.add('questProgress');element.classList.toggle('compactQuest',compact);
@@ -126,7 +126,8 @@
       const second=!!(c.midRead||c.step>=2),st=second?m.story:m.mid||m.story,campaign=D.campaigns.find(x=>x.id===m.campaign),part=campaign.missions.indexOf(m.id)+1;
       const body=el('div','missionBody'),scene=el('figure','missionScene'),image=el('img');image.src=st?.art?.[0]||missionArt(m);image.alt=m.artAlt||m.place;image.decoding='async';image.onerror=()=>{image.onerror=null;image.src=missionArt(m);};scene.append(image);scene.append(el('figcaption','','Your goal: '+m.goal));
       const panel=el('div','missionReading parchment');
-      panel.append(heading(campaign.name+' · Part '+part+' of '+campaign.missions.length,second?st.title:m.name,ctx.dragonText(second?'Read the next story. Then your treasure is ready.':fightless(m.intro)||'Read the story by yourself.')));
+      // Titles and the intro are tappable like the story text (13 December 2026): he can hear any word he cannot read.
+      panel.append(heading(campaign.name+' · Part '+part+' of '+campaign.missions.length,tappableText(second?st.title:m.name,'storyTitleWords','span'),tappableText(second?'Read the next story. Then your treasure is ready.':fightless(m.intro)||'Read the story by yourself.','adventureIntro')));
       panel.append(storyWordPreview(m,'New words in this quest. They glow gold in the story:',true));
       panel.append(el('p','storyTip','No fights. Read the story, then answer the questions. Tap any word to hear it.'));
       panel.append(button(second?'Read story 2 of 2':c.read?.which===0?'Go on with the story':'Read the story','greenButton',()=>act(()=>A.skipToStory(s,Date.now()))),button('Back to camp','textButton',ctx.home));
@@ -293,8 +294,8 @@
     function stretchWords(){try{return new Set(A.currentStory(ctx.state())?.stretch||[]);}catch(e){return new Set();}}
     // With fights off the quest's own new words are introduced in the story itself: a gold glow and a word card with the meaning.
     function newWords(){try{const s=ctx.state(),m=A.current(s);return A.fightsSkipped(s,m)?new Set((m.targets||[]).map(storyKey)):new Set();}catch(e){return new Set();}}
-    function tappableText(text,cls='storyParagraph'){
-      const row=el('p',cls),stretch=stretchWords(),fresh=newWords();ctx.dragonText(text).split(/(\s+)/).forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){row.append(document.createTextNode(token));return;}
+    function tappableText(text,cls='storyParagraph',tag='p'){
+      const row=el(tag,cls),stretch=stretchWords(),fresh=newWords();ctx.dragonText(text).split(/(\s+)/).forEach(token=>{if(!token)return;if(/^\s+$/.test(token)){row.append(document.createTextNode(token));return;}
         if(!/[A-Za-z]/.test(token)){row.append(document.createTextNode(token));return;}
         const key=storyKey(token),isNew=fresh.has(key),b=button(token,isNew?'storyWord newWord':stretch.has(key)?'storyWord stretchWord':'storyWord',()=>{window.BlitzStoryRecorder?.tap(token);openStoryWord(token);});b.setAttribute('aria-label',(isNew?'New word. Hear ':'Hear ')+token.replace(/[^A-Za-z’']/g,''));row.append(b);});
       return row;
@@ -329,7 +330,7 @@
       const panel=el('section','missionReading parchment storyPanel');
       if(!quiz){
         if(r.stage==='lookback'){const q=A.storyQuestion(s),hint=el('div','storyLookback');hint.append(el('strong','','Find the answer:'),tappableText(q.prompt,'storyLookbackQuestion'));panel.append(hint);}
-        panel.append(heading(label+' · Page '+(r.page+1)+' of '+st.pages.length,st.title));
+        panel.append(heading(label+' · Page '+(r.page+1)+' of '+st.pages.length,tappableText(st.title,'storyTitleWords','span')));
         const text=el('div','storyText');st.pages[r.page].forEach(p=>text.append(tappableText(p)));panel.append(text);
         panel.append(el('p','storyTip',(newWords().size?'Tap any word to hear it. Gold words are new words for this quest: tap them to learn them.':'Tap any word to hear it.')+(st.stretch?.length?' Words with dots under them are new and tricky.':'')));
         const nav=el('div','storyNav');let forward=null;
@@ -364,7 +365,7 @@
         }else window.BlitzStoryRecorder?.stop?.();
       }else{
         window.BlitzStoryRecorder?.stop?.();
-        const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,'What happened?'));
+        const q=A.storyQuestion(s);panel.append(heading('Question '+(r.index+1)+' of '+st.questions.length,tappableText('What happened?','storyTitleWords','span')));
         panel.append(tappableText(q.prompt,'storyQuestion'));
         if(!A.isGrowth(m.id)&&!c.replay)panel.append(el('p','storyTip',r.wrong?'Look at the page again, then try again.':'Right the first time gives the most XP. All right the first time: a bonus!'));
         const choices=el('div','storyAnswers');choices.setAttribute('role','group');choices.setAttribute('aria-label',q.prompt);

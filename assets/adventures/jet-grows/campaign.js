@@ -45,9 +45,9 @@
      "“Hold on!” he said."
     ],
     [
-     "They landed in the mud by the river, and they began to slide. To slide is to move fast over something wet or smooth, when you can’t stop.",
+     "They landed in the mud by the river, and they began to slide. Artus tried to stop, and so did Jet, but the mud would not let them.",
      "They went into the river with a big SPLASH.",
-     "Artus stood up. The water came up to his legs. He had lost one boot. A boot is a big, strong shoe that goes up over your foot. His boot was going down the river, all alone."
+     "Artus stood up. The water came up to his legs. He had lost one boot. His foot was wet, and his sock was full of river. His boot was going down the river, all alone."
     ],
     [
      "Jet sat in the mud. He did not laugh.",
@@ -149,7 +149,7 @@
      "page": 5
     }
    ],
-   "words": 324
+   "words": 322
   },
   "art": "assets/adventures/jet-grows/jr-small-a.webp",
   "artAlt": "Jet Grows Up, part 1: Not Big Enough.",
@@ -193,28 +193,28 @@
     [
      "When they came home, Grandma gave Artus a towel and Jet a big cup of hot milk.",
      "“You need a new boot,” she said. “There is an old pair in the barn. Go and look.”",
-     "The barn was not tidy. Tidy means that every thing is in its place. In Grandma’s barn, nothing was in its place. There were boxes on boxes, old tables, old bikes, and a lot of spiders."
+     "The barn was not tidy. Grandma kept her kitchen very tidy. Her barn was another story. In Grandma’s barn, nothing was in its place. There were boxes on boxes, old tables, old bikes, and a lot of spiders."
     ],
     [
      "Artus found the boots. But under the boots, in the dark, he found something else.",
      "It was an old brown seat, with long ropes on each side.",
      "“What is it?” asked Jet.",
-     "“It is a saddle,” said Grandma at the door. “A saddle is a seat you put on an animal’s back, so you can ride. That one is for a dragon.”"
+     "“It is a saddle,” said Grandma at the door. Her voice was soft and strange. “A dragon saddle.”"
     ],
     [
-     "“A dragon?” said Artus. “Whose dragon?”",
+     "“Whose saddle is it?” asked Artus.",
      "Grandma sat down on an old box. She did not say anything for a long time.",
-     "“It was for my dragon,” she said at last. “When I was a girl, I had a dragon. His name was Bramble.”",
-     "Artus and Jet looked at each other. Grandma had a dragon?"
+     "“It was mine,” she said at last. “When I was a young dragon, a girl rode on my back. Her name was Bramble.”",
+     "Artus and Jet looked at each other. Somebody rode on Grandma?"
     ],
     [
-     "“Bramble was green and brown,” said Grandma. “When he slept in the garden, he looked like a big bush. A bush is like a little tree, low and full of leaves. People walked by him every day and never saw him.”",
-     "“Where is he now?” asked Jet.",
-     "“He was very old,” said Grandma softly. “One night, he flew up to the old dragons in the stars. I see him there sometimes.”"
+     "“Bramble had wild brown hair, like a bush,” said Grandma. “Every morning I had to get the leaves out of it. She was little, and she was afraid of nothing. We went everywhere together.”",
+     "“Where is she now?” asked Jet.",
+     "“People get old before dragons do,” said Grandma softly. “She was very old when she went. When I look at the stars, I think of her.”"
     ],
     [
      "Jet looked at the saddle. It was too small for Pip. But it was too big for Jet.",
-     "“How did Bramble get big enough to carry you?” asked Jet.",
+     "“How did you get big enough to carry her?” asked Jet.",
      "Grandma smiled. “That is what I asked my grandma,” she said. “She told me: a dragon does not grow when he wants to. A dragon grows when somebody needs him.”",
      "Jet did not understand. But he did not forget."
     ]
@@ -274,23 +274,23 @@
     },
     {
      "id": "jr-saddle-q3",
-     "prompt": "Why did people walk by Bramble and never see him?",
+     "prompt": "Who was Bramble?",
      "options": [
       {
        "id": "0",
-       "label": "When he was sleeping, he looked like a big bush"
+       "label": "A girl who rode on Grandma’s back long ago"
       },
       {
        "id": "1",
-       "label": "He could make himself small"
+       "label": "Grandma’s old dragon"
       },
       {
        "id": "2",
-       "label": "He only came out at night"
+       "label": "A bush in Grandma’s garden"
       }
      ],
      "answer": "0",
-     "page": 4
+     "page": 3
     },
     {
      "id": "jr-saddle-q4",
@@ -313,7 +313,7 @@
      "page": 5
     }
    ],
-   "words": 327
+   "words": 313
   },
   "art": "assets/adventures/jet-grows/jr-saddle-a.webp",
   "artAlt": "Jet Grows Up, part 2: Grandma’s Old Saddle.",
@@ -366,13 +366,13 @@
      "“The hills?” said Grandma. “In this rain? The river comes down from the hills. It will be very high tonight.”"
     ],
     [
-     "Artus put on his new old boots and his jacket. A jacket is a short coat. Grandma gave him a light.",
+     "Artus put on his new old boots and his jacket. It was still wet from the morning. Grandma gave him a light.",
      "“Pip is far away,” said Grandma. “I am too old for hills in the rain. Jet, you must go. But be careful.”",
      "“I will carry Artus,” said Jet. “As far as I can.”"
     ],
     [
      "Jet carried Artus to the end of Gus’s farm. Then he had to stop and rest. So they walked.",
-     "They walked by the goats. A goat is an animal with horns and a little beard, and it can climb almost anything. The goats were in their shed, out of the rain. One old goat looked at them, then looked up at the hills.",
+     "They walked by the goats. The goats were in their shed, out of the rain, and they looked at Artus and Jet as if only very silly people would go out tonight. One old goat looked at them, then looked up at the hills.",
      "“Did she go that way?” asked Artus. The goat said, “Meh.” It sounded like yes."
     ],
     [
@@ -476,7 +476,7 @@
      "page": 5
     }
    ],
-   "words": 316
+   "words": 317
   },
   "art": "assets/adventures/jet-grows/jr-lost-a.webp",
   "artAlt": "Jet Grows Up, part 3: Where Is Sunny?.",
@@ -535,7 +535,7 @@
      "“Then we get wet,” said Artus. “Sunny needs us.”"
     ],
     [
-     "Artus got on Jet’s back. There was a tree on the side of the river, and the wind made its long branches swing. To swing is to move from one side to the other, again and again.",
+     "Artus got on Jet’s back. There was a tree on the side of the river, and the wind made its long branches swing. Artus watched it swing, out and back, out and back. He had an idea.",
      "“On the third swing,” said Artus. “One, two, three!”",
      "Jet jumped into the air. The rain hit them. The wind pushed them down to the water. Jet’s wings went up and down, up and down."
     ],
@@ -663,7 +663,7 @@
   "place": "The Sky over the River",
   "families": [],
   "goal": "Help Jet grow.",
-  "item": "Bramble’s saddle",
+  "item": "Grandma’s old saddle",
   "symbol": "sun",
   "intro": "Somebody needs Jet. Read the last part. Then Jet can grow!",
   "ending": "Jet grew! Now Artus can ride on Jet.",
@@ -698,12 +698,12 @@
      "Sunny was sleeping in his claws. Grandma took her in to her warm bed by the fire."
     ],
     [
-     "The next morning, the sun came out. Artus gave Jet a wash with the garden water. To wash is to make something clean with water. The mud came off, and his green scales were bright in the sun.",
-     "Then Artus gave him a brush. A brush has lots of little hard hairs, and it makes things clean and smooth. Jet liked the brush very much. He made a sound like a big cat."
+     "The next morning, the sun came out. Artus gave Jet a wash with the garden water. Jet said he didn’t like it. He did. The mud came off, and his red scales were bright in the sun.",
+     "Then Artus gave him a brush. He began at the tail and went all the way up to the nose. Jet liked the brush very much. He made a sound like a big cat."
     ],
     [
      "Grandma came out with the old saddle. She put it on Jet’s back. It was just right.",
-     "“Bramble would like you,” said Grandma. Then she looked at the plants in her garden. A plant is anything green that grows, like grass, flowers or trees. “Things grow when it is time,” she said. “Not before. Not after.”",
+     "“Bramble would like you,” said Grandma. Then she looked at the plants in her garden. Some were tall now, and some were still very small. “Things grow when it is time,” she said. “Not before. Not after.”",
      "Jet put his head down by Artus. “Hop on,” he said. And Artus got on his back, and they went up into the blue sky, as far as they wanted to go."
     ]
    ],
@@ -801,7 +801,7 @@
      "page": 5
     }
    ],
-   "words": 340
+   "words": 336
   },
   "art": "assets/adventures/jet-grows/jr-hop-a.webp",
   "artAlt": "Jet Grows Up, part 5: Hop On.",
