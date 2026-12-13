@@ -572,9 +572,16 @@
         "any text",
         "other characters"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "New back cover requested by Juna, 10 Dec."
+      "status": "done",
+      "attempts": 1,
+      "notes": "New back cover requested by Juna, 10 Dec.",
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "540ea8a7020fd03756fef4c1a56676fd56284984c24667b1abd4af1928d8d14e",
+      "generatedAt": "2026-12-13T16:47:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
