@@ -572,9 +572,16 @@
         "old nurse at the window"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "360633af40b924842b271fbe973c07c7b3cb7d2712eb90f32d55433b82a523e6",
+      "generatedAt": "2026-12-13T16:18:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-ice-a",
