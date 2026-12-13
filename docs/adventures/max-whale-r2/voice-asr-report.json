@@ -1,0 +1,261 @@
+{
+ "voice": "af_heart",
+ "checked": 30,
+ "matched": 24,
+ "mismatches": [
+  {
+   "id": "story:dark-wizard:w:eaten",
+   "word": "eaten",
+   "heard": "Eat in a...",
+   "match": false,
+   "confidence": -0.949
+  },
+  {
+   "id": "story:dark-wizard:w:wore",
+   "word": "wore",
+   "heard": "War.",
+   "match": false,
+   "confidence": -0.463
+  },
+  {
+   "id": "story:dark-wizard:w:loud",
+   "word": "loud",
+   "heard": "Allowed.",
+   "match": false,
+   "confidence": -0.64
+  },
+  {
+   "id": "story:dark-wizard:w:teaches",
+   "word": "teaches",
+   "heard": "Teachers.",
+   "match": false,
+   "confidence": -0.826
+  },
+  {
+   "id": "story:dark-wizard:w:ray's",
+   "word": "ray's",
+   "heard": "Raise.",
+   "match": false,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:dark-wizard:w:waited",
+   "word": "waited",
+   "heard": "Weighted.",
+   "match": false,
+   "confidence": -0.725
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:older",
+   "word": "older",
+   "heard": "Older.",
+   "match": true,
+   "confidence": -0.365
+  },
+  {
+   "id": "story:dark-wizard:w:stayed",
+   "word": "stayed",
+   "heard": "Stayed.",
+   "match": true,
+   "confidence": -0.285
+  },
+  {
+   "id": "story:dark-wizard:w:watched",
+   "word": "watched",
+   "heard": "Watched.",
+   "match": true,
+   "confidence": -0.413
+  },
+  {
+   "id": "story:dark-wizard:w:carefully",
+   "word": "carefully",
+   "heard": "Carefully.",
+   "match": true,
+   "confidence": -0.341
+  },
+  {
+   "id": "story:dark-wizard:w:washed",
+   "word": "washed",
+   "heard": "Washed.",
+   "match": true,
+   "confidence": -0.306
+  },
+  {
+   "id": "story:dark-wizard:w:started",
+   "word": "started",
+   "heard": "Started.",
+   "match": true,
+   "confidence": -0.563
+  },
+  {
+   "id": "story:dark-wizard:w:quietly",
+   "word": "quietly",
+   "heard": "Quietly.",
+   "match": true,
+   "confidence": -0.248
+  },
+  {
+   "id": "story:dark-wizard:w:eaten",
+   "word": "eaten",
+   "heard": "Eat in a...",
+   "match": false,
+   "confidence": -0.949
+  },
+  {
+   "id": "story:dark-wizard:w:twice",
+   "word": "twice",
+   "heard": "Twice.",
+   "match": true,
+   "confidence": -0.46
+  },
+  {
+   "id": "story:dark-wizard:w:stuck",
+   "word": "stuck",
+   "heard": "is stuck.",
+   "match": true,
+   "confidence": -0.501
+  },
+  {
+   "id": "story:dark-wizard:w:gently",
+   "word": "gently",
+   "heard": "Gently.",
+   "match": true,
+   "confidence": -0.318
+  },
+  {
+   "id": "story:dark-wizard:w:moved",
+   "word": "moved",
+   "heard": "Moved.",
+   "match": true,
+   "confidence": -0.244
+  },
+  {
+   "id": "story:dark-wizard:w:badly",
+   "word": "badly",
+   "heard": "Badly.",
+   "match": true,
+   "confidence": -0.34
+  },
+  {
+   "id": "story:dark-wizard:w:important",
+   "word": "important",
+   "heard": "important.",
+   "match": true,
+   "confidence": -0.406
+  },
+  {
+   "id": "story:dark-wizard:w:wore",
+   "word": "wore",
+   "heard": "War.",
+   "match": false,
+   "confidence": -0.463
+  },
+  {
+   "id": "story:dark-wizard:w:loud",
+   "word": "loud",
+   "heard": "Allowed.",
+   "match": false,
+   "confidence": -0.64
+  },
+  {
+   "id": "story:dark-wizard:w:surprised",
+   "word": "surprised",
+   "heard": "Surprised",
+   "match": true,
+   "confidence": -0.665
+  },
+  {
+   "id": "story:dark-wizard:w:flat",
+   "word": "flat",
+   "heard": "Flat.",
+   "match": true,
+   "confidence": -0.517
+  },
+  {
+   "id": "story:dark-wizard:w:louder",
+   "word": "louder",
+   "heard": "Louder.",
+   "match": true,
+   "confidence": -0.454
+  },
+  {
+   "id": "story:dark-wizard:w:worked",
+   "word": "worked",
+   "heard": "Worked.",
+   "match": true,
+   "confidence": -0.409
+  },
+  {
+   "id": "story:dark-wizard:w:front",
+   "word": "front",
+   "heard": "Front.",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:listened",
+   "word": "listened",
+   "heard": "A listened.",
+   "match": true,
+   "confidence": -0.697
+  },
+  {
+   "id": "story:dark-wizard:w:teaches",
+   "word": "teaches",
+   "heard": "Teachers.",
+   "match": false,
+   "confidence": -0.826
+  },
+  {
+   "id": "story:dark-wizard:w:colder",
+   "word": "colder",
+   "heard": "Colder.",
+   "match": true,
+   "confidence": -0.239
+  },
+  {
+   "id": "story:dark-wizard:w:onto",
+   "word": "onto",
+   "heard": "On to.",
+   "match": true,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:lived",
+   "word": "lived",
+   "heard": "Lived.",
+   "match": true,
+   "confidence": -0.531
+  },
+  {
+   "id": "story:dark-wizard:w:closer",
+   "word": "closer",
+   "heard": "Closer.",
+   "match": true,
+   "confidence": -0.261
+  },
+  {
+   "id": "story:dark-wizard:w:ray's",
+   "word": "ray's",
+   "heard": "Raise.",
+   "match": false,
+   "confidence": -0.593
+  },
+  {
+   "id": "story:dark-wizard:w:waited",
+   "word": "waited",
+   "heard": "Weighted.",
+   "match": false,
+   "confidence": -0.725
+  },
+  {
+   "id": "story:dark-wizard:w:guards",
+   "word": "guards",
+   "heard": "Guards.",
+   "match": true,
+   "confidence": -0.655
+  }
+ ]
+}

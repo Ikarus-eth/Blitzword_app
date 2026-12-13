@@ -1,0 +1,2282 @@
+{
+  "version": 1,
+  "reviewId": "new-creatures-20261207",
+  "rounds": {
+    "10": {
+      "ratings": {
+        "Artus": [
+          5,
+          3,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "11": {
+      "ratings": {
+        "Artus": [
+          5,
+          3,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "12": {
+      "ratings": {
+        "Artus": [
+          2,
+          4,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "13": {
+      "ratings": {
+        "Artus": [
+          5,
+          3,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "14": {
+      "ratings": {
+        "Artus": [
+          2,
+          4,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "15": {
+      "ratings": {
+        "Artus": [
+          null,
+          null,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "16": {
+      "ratings": {
+        "Artus": [
+          null,
+          5,
+          null
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "17": {
+      "ratings": {
+        "Artus": [
+          null,
+          null,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "18": {
+      "ratings": {
+        "Artus": [
+          3,
+          4,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "19": {
+      "ratings": {
+        "Artus": [
+          4,
+          3,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "20": {
+      "ratings": {
+        "Artus": [
+          1,
+          1,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "21": {
+      "ratings": {
+        "Artus": [
+          1,
+          1,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "22": {
+      "ratings": {
+        "Artus": [
+          1,
+          3,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "23": {
+      "ratings": {
+        "Artus": [
+          3,
+          4,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "24": {
+      "ratings": {
+        "Artus": [
+          2,
+          5,
+          2
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "25": {
+      "ratings": {
+        "Artus": [
+          5,
+          2,
+          2
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "26": {
+      "ratings": {
+        "Artus": [
+          4,
+          5,
+          3
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "27": {
+      "ratings": {
+        "Artus": [
+          1,
+          1,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "28": {
+      "ratings": {
+        "Artus": [
+          5,
+          4,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "29": {
+      "ratings": {
+        "Artus": [
+          2,
+          3,
+          2
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "30": {
+      "ratings": {
+        "Artus": [
+          3,
+          5,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "01": {
+      "ratings": {
+        "Artus": [
+          2,
+          5,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "02": {
+      "ratings": {
+        "Artus": [
+          1,
+          1,
+          1
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "03": {
+      "ratings": {
+        "Artus": [
+          2,
+          4,
+          3
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "04": {
+      "ratings": {
+        "Artus": [
+          2,
+          3,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "05": {
+      "ratings": {
+        "Artus": [
+          5,
+          4,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "06": {
+      "ratings": {
+        "Artus": [
+          5,
+          4,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "07": {
+      "ratings": {
+        "Artus": [
+          5,
+          2,
+          3
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "08": {
+      "ratings": {
+        "Artus": [
+          4,
+          3,
+          5
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    },
+    "09": {
+      "ratings": {
+        "Artus": [
+          5,
+          4,
+          4
+        ],
+        "Juna": [
+          null,
+          null,
+          null
+        ]
+      },
+      "notes": {
+        "Artus": "",
+        "Juna": ""
+      }
+    }
+  },
+  "exportedAt": "2026-12-13T07:12:25.698Z",
+  "names": [
+    "Artus",
+    "Juna"
+  ],
+  "results": [
+    {
+      "id": "01",
+      "name": "Lion",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 5/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "02",
+      "name": "Gorilla",
+      "status": "excluded",
+      "candidates": [],
+      "selected": null,
+      "reason": "Not selected: Artus rated all three below 3/5.",
+      "style": null
+    },
+    {
+      "id": "03",
+      "name": "Orangutan",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 4/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "04",
+      "name": "Rhino",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "05",
+      "name": "Hippo",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "06",
+      "name": "Giraffe",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "07",
+      "name": "Crocodile",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "08",
+      "name": "Komodo Dragon",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "09",
+      "name": "Meerkat",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "10",
+      "name": "Kangaroo",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "11",
+      "name": "Koala",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "12",
+      "name": "Platypus",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "13",
+      "name": "Red Panda",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "14",
+      "name": "Sloth",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "15",
+      "name": "Tarsier",
+      "status": "pending",
+      "candidates": [],
+      "selected": null,
+      "reason": "Artus: rate all three styles.",
+      "style": null
+    },
+    {
+      "id": "16",
+      "name": "Toucan",
+      "status": "pending",
+      "candidates": [],
+      "selected": null,
+      "reason": "Artus: rate all three styles.",
+      "style": null
+    },
+    {
+      "id": "17",
+      "name": "Flamingo",
+      "status": "pending",
+      "candidates": [],
+      "selected": null,
+      "reason": "Artus: rate all three styles.",
+      "style": null
+    },
+    {
+      "id": "18",
+      "name": "Hummingbird",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "19",
+      "name": "Penguin",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "20",
+      "name": "Walrus",
+      "status": "excluded",
+      "candidates": [],
+      "selected": null,
+      "reason": "Not selected: Artus rated all three below 3/5.",
+      "style": null
+    },
+    {
+      "id": "21",
+      "name": "Mammoth",
+      "status": "excluded",
+      "candidates": [],
+      "selected": null,
+      "reason": "Not selected: Artus rated all three below 3/5.",
+      "style": null
+    },
+    {
+      "id": "22",
+      "name": "Narwhal",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 3/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "23",
+      "name": "Orca",
+      "status": "selected",
+      "candidates": [
+        "c"
+      ],
+      "selected": "c",
+      "reason": "Artus chose C · 5/5.",
+      "style": "Champion"
+    },
+    {
+      "id": "24",
+      "name": "Manta Ray",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 5/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "25",
+      "name": "Seahorse",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "26",
+      "name": "Jellyfish",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 5/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "27",
+      "name": "Anglerfish",
+      "status": "excluded",
+      "candidates": [],
+      "selected": null,
+      "reason": "Not selected: Artus rated all three below 3/5.",
+      "style": null
+    },
+    {
+      "id": "28",
+      "name": "Pterodactyl",
+      "status": "selected",
+      "candidates": [
+        "a"
+      ],
+      "selected": "a",
+      "reason": "Artus chose A · 5/5.",
+      "style": "Storybook"
+    },
+    {
+      "id": "29",
+      "name": "Ankylosaurus",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 3/5.",
+      "style": "Elemental"
+    },
+    {
+      "id": "30",
+      "name": "T-Rex",
+      "status": "selected",
+      "candidates": [
+        "b"
+      ],
+      "selected": "b",
+      "reason": "Artus chose B · 5/5.",
+      "style": "Elemental"
+    }
+  ],
+  "artwork": [
+    {
+      "id": "01",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/lion-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/lion-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/lion-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/gorilla-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/gorilla-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/gorilla-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/orangutan-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/orangutan-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/orangutan-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/rhino-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/rhino-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/rhino-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/hippo-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/hippo-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/hippo-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/giraffe-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/giraffe-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/giraffe-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/crocodile-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/crocodile-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/crocodile-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/komodo-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/komodo-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/komodo-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/meerkat-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/meerkat-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/meerkat-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/kangaroo-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/kangaroo-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/kangaroo-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/koala-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/koala-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/koala-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/platypus-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/platypus-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/platypus-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/red-panda-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/red-panda-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/red-panda-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/sloth-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/sloth-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/sloth-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/tarsier-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/tarsier-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/tarsier-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/toucan-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/toucan-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/toucan-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/flamingo-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/flamingo-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/flamingo-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/hummingbird-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/hummingbird-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/hummingbird-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/penguin-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/penguin-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/penguin-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/walrus-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/walrus-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/walrus-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/mammoth-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/mammoth-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/mammoth-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/narwhal-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/narwhal-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/narwhal-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/orca-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/orca-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/orca-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/manta-ray-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/manta-ray-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/manta-ray-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/seahorse-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/seahorse-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/seahorse-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/jellyfish-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/jellyfish-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/jellyfish-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/anglerfish-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/anglerfish-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/anglerfish-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/pterodactyl-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/pterodactyl-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/pterodactyl-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/ankylosaurus-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/ankylosaurus-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/ankylosaurus-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "options": [
+        {
+          "id": "a",
+          "title": "Storybook",
+          "description": "",
+          "src": "pictures/t-rex-a.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "b",
+          "title": "Elemental",
+          "description": "",
+          "src": "pictures/t-rex-b.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        },
+        {
+          "id": "c",
+          "title": "Champion",
+          "description": "",
+          "src": "pictures/t-rex-c.webp?v=20261207",
+          "width": 900,
+          "height": 900,
+          "crop": [
+            0,
+            0,
+            900,
+            900
+          ]
+        }
+      ]
+    }
+  ],
+  "gameIntegration": false
+}

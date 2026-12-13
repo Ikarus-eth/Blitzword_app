@@ -1,0 +1,94 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 2,
+ "fixed": 1,
+ "listen_by_ear": [
+  "wore"
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:wore",
+   "word": "wore",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "War."
+    },
+    {
+     "say": "wore.",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "wore!",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "Wore.",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "wore.",
+     "speed": 0.8,
+     "heard": "war."
+    },
+    {
+     "say": "wore!",
+     "speed": 0.8,
+     "heard": "You are."
+    },
+    {
+     "say": "Wore!",
+     "speed": 0.8,
+     "heard": "You are."
+    },
+    {
+     "say": "wore (from \"The word is wore\")",
+     "speed": 0.9,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"The word is wore\")",
+     "speed": 0.8,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"Now, wore\")",
+     "speed": 0.9,
+     "heard": "War."
+    },
+    {
+     "say": "wore (from \"Now, wore\")",
+     "speed": 0.8,
+     "heard": "War."
+    },
+    {
+     "say": "wore (from \"And then, wore\")",
+     "speed": 0.9,
+     "heard": "war."
+    },
+    {
+     "say": "wore (from \"And then, wore\")",
+     "speed": 0.8,
+     "heard": "War."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:ray's",
+   "word": "ray's",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Rays"
+    }
+   ]
+  }
+ ]
+}

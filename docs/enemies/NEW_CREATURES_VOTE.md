@@ -60,6 +60,15 @@ The model drew captions under some cells despite instructions; crops keep the to
 
 `docs/adventures/new-creatures/build-catalog.py` rebuilds `catalog.json`, the sheets and `artwork-manifest.json` (hashes). Tests: `tests/new-creatures-vote.test.js`.
 
+## 13 December: batch 4 results
+
+Artus's file of 13 Dec 15:12 Bali time (07:12 UTC) is saved as `creature-votes/2026-12-13-votes.json`. Juna did not rate.
+
+- Selected (23): Lion B, Orangutan B, Rhino C, Hippo A, Giraffe A, Crocodile A, Komodo Dragon C, Meerkat A, Kangaroo A, Koala A, Platypus C, Red Panda A, Sloth C, Hummingbird C, Penguin C, Narwhal B, Orca C, Manta Ray B, Seahorse A, Jellyfish B, Pterodactyl A, Ankylosaurus B, T-Rex B.
+- Excluded, all three looks below 3/5 (4): Gorilla, Walrus, Mammoth, Anglerfish. The parent: "the low votes are excluded, he doesn't like these." They are not used anywhere.
+- Not fully rated (3): Toucan (only B, 5/5: used as his choice for chapter 15), Flamingo (only C, 5/5), Tarsier (only C, 1/5). Flamingo and Tarsier wait for a rating.
+- Chapters 15–16 replaced the excluded creatures: the lonely zoo gorilla is an orangutan, the walrus on the ice is an old penguin king, and the anglerfish in the deep is the manta ray's dark shape.
+
 ## 29 November: batch 3 and batch 2 results
 
 Artus's file of 29 Nov 16:38 UTC is saved as `creature-votes/2026-11-29-votes.json`. Juna did not rate.

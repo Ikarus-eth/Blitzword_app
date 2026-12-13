@@ -1,0 +1,17 @@
+{
+ "version": "dark-wizard-ch1516-fix-20261211-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1516-fix",
+ "note": "The parent marked 'sees' for a redo by ear on 11 December 2026 and asked Claude to choose. Chosen: the 'exact sounds' take. Load this manifest after voice-ch1516 when chapters 15-16 are released, so it replaces the first clip.",
+ "say": {
+  "w:sees": "[Sees](/sˈiz/)."
+ },
+ "slow": [],
+ "items": [
+  {
+   "id": "w:sees",
+   "text": "sees"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "model": "whisper small.en",
+ "checked": 30,
+ "matched_in_group": 28,
+ "matched_either": 28,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:wore",
+   "word": "wore",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:ray's",
+   "word": "ray's",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:older",
+   "word": "older",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stayed",
+   "word": "stayed",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:watched",
+   "word": "watched",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:carefully",
+   "word": "carefully",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:washed",
+   "word": "washed",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:started",
+   "word": "started",
+   "heard_in_group": "Older stayed watched carefully washed started",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:quietly",
+   "word": "quietly",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:eaten",
+   "word": "eaten",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:twice",
+   "word": "twice",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stuck",
+   "word": "stuck",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:gently",
+   "word": "gently",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:moved",
+   "word": "moved",
+   "heard_in_group": "Quietly, eaten, twice, stuck, gently, moved.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:badly",
+   "word": "badly",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:important",
+   "word": "important",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wore",
+   "word": "wore",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:loud",
+   "word": "loud",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:surprised",
+   "word": "surprised",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:flat",
+   "word": "flat",
+   "heard_in_group": "badly, important, war, loud, surprised, flat",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:louder",
+   "word": "louder",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:worked",
+   "word": "worked",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:front",
+   "word": "front",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:listened",
+   "word": "listened",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:teaches",
+   "word": "teaches",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:colder",
+   "word": "colder",
+   "heard_in_group": "Louder. Worked. Front. Listened. Teaches. Colder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:onto",
+   "word": "onto",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lived",
+   "word": "lived",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:closer",
+   "word": "closer",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ray's",
+   "word": "ray's",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:waited",
+   "word": "waited",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:guards",
+   "word": "guards",
+   "heard_in_group": "Onto. Lived. Closer. Raised. Waited. Guards.",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}
