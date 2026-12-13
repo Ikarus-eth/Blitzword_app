@@ -1,3 +1,13 @@
+## No word explanations inside stories; tappable titles — requested 13 December 2026
+
+The parent read a chapter 14 story with Artus and found the lines that explain a word (“A shoe is what you wear on your foot.”, “A train is a lot of long cars…”) beside the point: Artus knows what these words mean; what he practises is reading them. Whether he understands the words and the text is checked by the questions. This replaces the 5 December rule that about two in five new words are explained in the sentence itself, and the 5 December wish that new words be “explained, not overdone”.
+
+- **Stories never stop to define a word.** No “X is …”, “To X is to …”, “X means …” lines, in narration or in a character’s mouth. A new word is met in a sentence where the story makes it clear; the gold word card (tap) still shows its meaning. The space goes to the story: what characters do, feel and say, jokes, tension.
+- **New creatures are shown, not defined**: how the animal looks and acts in the scene, from the characters’ point of view.
+- **Word-check questions ask about the word in the story** (“Why could Jet not go down the slide?”), never for a dictionary definition (“What is a slide?”).
+- Applied to everything Artus had not read on 13 December 2026 (report 15:24 Bali time, in tm-clue story 2 on page 2): chapter 14 from that story’s page 3, Jet Grows Up, and chapters 15–16 (unreleased). Stories he has read are unchanged.
+- **Titles are tappable**: the story title on every page, the story-quest heading and intro, and the question heading are split into word buttons like the story text (`tappableText` with a `span` inside the `h1`), so he can hear any word he cannot read. Taps are recorded like other story taps.
+
 ## Story read-aloud recordings — requested 13 December 2026
 
 - **In the story reader** every story page (first reads and rereads, not look-backs or questions) shows "🎤 Read aloud and record". Tapping it asks for the microphone once and records the story he is reading, **one clip per page**: turning the page saves that page's clip with the exact page text and starts the next. "● Recording · tap to stop" ends it; it also ends at the questions, when he leaves the story, when the app is hidden, and a page stops itself after 178 seconds. Clips under 1.5 seconds are dropped.

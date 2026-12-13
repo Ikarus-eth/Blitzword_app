@@ -42,7 +42,7 @@
     function stopTiming(){stamp=null;}
     function act(fn){if(!ctx.active())return;timeTap();fn();if(ctx.save()){if(ctx.state().activity==='result')ctx.enter();else renderMission();}}
     function missionArt(m){return m.art||Content.chapterBackgrounds[m.area].src;}
-    function heading(kicker,title,detail){const h=el('header','adventureHeading');let t=title;if(title instanceof Node){t=el('h1','storyTitle');t.append(title);}else t=el('h1','',title);h.append(el('p','adventureEyebrow',kicker),t);if(detail)h.append(detail instanceof Node?detail:el('p','adventureIntro',detail));return h;}
+    function heading(kicker,title,detail){const h=el('header','adventureHeading');let t=title;if(title&&title.nodeType){t=el('h1','storyTitle');t.append(title);}else t=el('h1','',title);h.append(el('p','adventureEyebrow',kicker),t);if(detail)h.append(detail.nodeType?detail:el('p','adventureIntro',detail));return h;}
     function renderProgress(element,compact=false){
       const s=ctx.state(),p=A.progress(s),m=A.current(s);element.replaceChildren();
       element.classList.add('questProgress');element.classList.toggle('compactQuest',compact);
