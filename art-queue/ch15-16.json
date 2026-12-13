@@ -301,9 +301,16 @@
       "mustNotShow": [
         "gorilla"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "00e5bed8f7bb28dc90334ff32340cb2be0be6494190a3dcf6f87a16d80a7de9b",
+      "generatedAt": "2026-12-13T15:59:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-fri-a",
