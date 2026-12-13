@@ -1,0 +1,31 @@
+name: Verify live chapters 15-16 and tappable titles
+on:
+  push:
+    branches: [claude/ch15-16-live-check]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: fa173055966885af91b7c9a86cb51b8fc980077e
+      - name: Compare live files with merge fa17305
+        run: |
+          B=https://ikarus-eth.github.io/Blitzword_app
+          bad=0; n=0
+          for f in index.html adventure-ui.js adventures.css assets/adventures/dark-wizard/campaign.js assets/adventures/jet-grows/campaign.js \
+            assets/adventures/jet-grows/voice-fix/manifest.js assets/adventures/dark-wizard/voice-ch14-fix/manifest.js \
+            assets/adventures/dark-wizard/voice-ch1516/manifest.js assets/adventures/dark-wizard/voice-ch1516-fix/manifest.js \
+            assets/adventures/dark-wizard/voice-ch1516-r2/manifest.js assets/adventures/dark-wizard/voice-ch1516-r3/manifest.js \
+            assets/adventures/dark-wizard/voice-ch1516-r4/manifest.js \
+            $(git ls-files 'assets/adventures/dark-wizard/mx-*.webp' 'assets/adventures/dark-wizard/wh-*.webp') \
+            $(git ls-files 'assets/adventures/dark-wizard/voice-ch1516-r4/*.mp3' | awk 'NR%5==1') \
+            $(git ls-files 'assets/adventures/jet-grows/voice-fix/*.mp3' | awk 'NR%6==1'); do
+            n=$((n+1)); code=$(curl -s -o live.bin -w '%{http_code}' "$B/$f?cb=$GITHUB_RUN_ID")
+            if [ "$code" = 200 ] && cmp -s live.bin "$f"; then :; else echo "MISMATCH $f ($code)"; bad=$((bad+1)); fi
+          done
+          grep -q 'content="ch15-16-20261213-r1"' index.html
+          echo "checked=$n mismatched=$bad"; test $bad -eq 0
