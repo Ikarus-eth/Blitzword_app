@@ -440,9 +440,16 @@
         "little girl with a football"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d6e2c5c23251a722c909d20f894d9736311f42b57b9770da80e9e260fc3b0517",
+      "generatedAt": "2026-12-13T16:09:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-sun-b",
