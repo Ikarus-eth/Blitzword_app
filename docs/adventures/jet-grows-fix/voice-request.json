@@ -3,13 +3,165 @@
  "campaign": "jet-grows",
  "voice": "af_heart",
  "output": "assets/adventures/jet-grows/voice-fix",
- "note": "13 December 2026: Jet Grows Up is rebuilt from its reviewed source (Grandma is the dragon Bramble rode on), so the question jr-saddle-q3 now reads 'Who was Bramble?'. This manifest loads after the Jet Grows Up voice and replaces that one clip.",
+ "note": "13 December 2026: Jet Grows Up without word explanations, rebuilt from its reviewed source (Grandma is the dragon Bramble rode), so question jr-saddle-q3 reads “Who was Bramble?”. Only clips the new text needs that the Jet Grows Up voice lacks or says differently; loaded after it.",
  "say": {},
- "slow": [],
+ "slow": [
+  "w:let",
+  "w:sock",
+  "w:kept",
+  "w:soft",
+  "w:mine",
+  "w:rode",
+  "w:wild",
+  "w:idea",
+  "w:some",
+  "w:tall"
+ ],
+ "retake": true,
  "items": [
+  {
+   "id": "w:tried",
+   "text": "tried"
+  },
+  {
+   "id": "m:tried",
+   "text": "Tried means did your best to do something."
+  },
+  {
+   "id": "w:let",
+   "text": "let"
+  },
+  {
+   "id": "m:let",
+   "text": "Let me help means please can I help."
+  },
+  {
+   "id": "w:sock",
+   "text": "sock"
+  },
+  {
+   "id": "w:kept",
+   "text": "kept"
+  },
+  {
+   "id": "m:kept",
+   "text": "Kept means keep, in the past. He kept Jet warm."
+  },
+  {
+   "id": "w:story",
+   "text": "story"
+  },
+  {
+   "id": "m:story",
+   "text": "A story tells you about things that happen. You can read a story in a book."
+  },
+  {
+   "id": "w:soft",
+   "text": "soft"
+  },
+  {
+   "id": "m:soft",
+   "text": "Soft means not hard. A pillow is soft."
+  },
+  {
+   "id": "w:strange",
+   "text": "strange"
+  },
+  {
+   "id": "w:mine",
+   "text": "mine"
+  },
+  {
+   "id": "w:young",
+   "text": "young"
+  },
+  {
+   "id": "m:young",
+   "text": "Young means not old."
+  },
+  {
+   "id": "w:rode",
+   "text": "rode"
+  },
+  {
+   "id": "m:rode",
+   "text": "Rode means sat on an animal or a dragon as it went along."
+  },
+  {
+   "id": "w:wild",
+   "text": "wild"
+  },
+  {
+   "id": "m:wild",
+   "text": "Wild means not tame. Nobody looks after a wild animal."
+  },
+  {
+   "id": "w:everywhere",
+   "text": "everywhere"
+  },
+  {
+   "id": "m:everywhere",
+   "text": "Everywhere means in all places."
+  },
+  {
+   "id": "w:think",
+   "text": "think"
+  },
+  {
+   "id": "m:think",
+   "text": "To think is to use your mind."
+  },
   {
    "id": "q:jr-saddle-q3",
    "text": "Who was Bramble?"
+  },
+  {
+   "id": "w:silly",
+   "text": "silly"
+  },
+  {
+   "id": "m:silly",
+   "text": "Silly means funny, not very clever."
+  },
+  {
+   "id": "w:grandma's",
+   "text": "grandma's"
+  },
+  {
+   "id": "w:watched",
+   "text": "watched"
+  },
+  {
+   "id": "w:idea",
+   "text": "idea"
+  },
+  {
+   "id": "m:idea",
+   "text": "An idea is a new thought. A good plan in your head."
+  },
+  {
+   "id": "w:didn't",
+   "text": "didn't"
+  },
+  {
+   "id": "m:didnt",
+   "text": "Didn’t means did not."
+  },
+  {
+   "id": "w:some",
+   "text": "some"
+  },
+  {
+   "id": "m:some",
+   "text": "Some means a few, or a little."
+  },
+  {
+   "id": "w:tall",
+   "text": "tall"
+  },
+  {
+   "id": "m:tall",
+   "text": "Tall means very high, like a big tree."
   }
  ]
 }

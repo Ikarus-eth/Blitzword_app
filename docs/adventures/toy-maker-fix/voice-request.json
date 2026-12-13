@@ -1,0 +1,51 @@
+{
+ "version": "dark-wizard-ch14-fix-20261213-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch14-fix",
+ "note": "13 December 2026: chapter 14 without word explanations. Only clips the new text needs that the dark-wizard voice sets lack; loaded after them.",
+ "say": {},
+ "slow": [
+  "w:seat",
+  "w:far"
+ ],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:jet's",
+   "text": "Jet's"
+  },
+  {
+   "id": "w:friendly",
+   "text": "friendly"
+  },
+  {
+   "id": "m:friendly",
+   "text": "Friendly means kind, like a good friend."
+  },
+  {
+   "id": "w:seat",
+   "text": "seat"
+  },
+  {
+   "id": "m:seat",
+   "text": "A seat is a thing you sit on."
+  },
+  {
+   "id": "w:vorn's",
+   "text": "Vorn's"
+  },
+  {
+   "id": "w:far",
+   "text": "far"
+  },
+  {
+   "id": "m:far",
+   "text": "Far means a long way away. The moon is far."
+  },
+  {
+   "id": "w:doll's",
+   "text": "doll's"
+  }
+ ]
+}
