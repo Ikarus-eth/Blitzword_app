@@ -242,9 +242,16 @@
         "Artus brushing Big Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "740c598e90dafb1e245d23863cec0c9cda4f6b50922f11110d7e46581decc065",
+      "generatedAt": "2026-12-13T15:55:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-thu-a",
