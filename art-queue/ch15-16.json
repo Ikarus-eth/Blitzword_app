@@ -599,9 +599,16 @@
         "ice far away"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "626047df7e6c0467c16bf4a7d1b9b6e94b0ab1c7bf7069696633afb31db5d5f3",
+      "generatedAt": "2026-12-13T16:20:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-ice-b",
