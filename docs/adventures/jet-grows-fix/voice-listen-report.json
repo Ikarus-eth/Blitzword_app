@@ -1,0 +1,185 @@
+{
+ "model": "whisper small.en",
+ "checked": 20,
+ "matched_in_group": 15,
+ "matched_either": 15,
+ "retake": [
+  {
+   "id": "story:jet-grows:w:kept",
+   "word": "kept",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:strange",
+   "word": "strange",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:rode",
+   "word": "rode",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:some",
+   "word": "some",
+   "heard_in_group": "Isam, et al.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:tall",
+   "word": "tall",
+   "heard_in_group": "Isam, et al.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:tried",
+   "word": "tried",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:let",
+   "word": "let",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:sock",
+   "word": "sock",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:kept",
+   "word": "kept",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:story",
+   "word": "story",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:soft",
+   "word": "soft",
+   "heard_in_group": "Tried, a let, a sock, capped, a story, a soft",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:strange",
+   "word": "strange",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:mine",
+   "word": "mine",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:young",
+   "word": "young",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:rode",
+   "word": "rode",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:wild",
+   "word": "wild",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:everywhere",
+   "word": "everywhere",
+   "heard_in_group": "A strain, a mine, a young, a road, a wild, everywhere.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:think",
+   "word": "think",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:silly",
+   "word": "silly",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:grandma's",
+   "word": "grandma's",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:watched",
+   "word": "watched",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:idea",
+   "word": "idea",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:didn't",
+   "word": "didn't",
+   "heard_in_group": "Think. Silly. Grandma's. Watched. Idea. Didn't.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:jet-grows:w:some",
+   "word": "some",
+   "heard_in_group": "Isam, et al.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:jet-grows:w:tall",
+   "word": "tall",
+   "heard_in_group": "Isam, et al.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ]
+}

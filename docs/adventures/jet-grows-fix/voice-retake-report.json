@@ -1,0 +1,180 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 5,
+ "fixed": 4,
+ "listen_by_ear": [
+  "rode"
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:kept",
+   "word": "kept",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Kept."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:strange",
+   "word": "strange",
+   "fixed": true,
+   "kept": "strange (from \"The word is strange\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange!",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "Strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "Strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange (from \"The word is strange\")",
+     "speed": 0.9,
+     "heard": "Strange."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:rode",
+   "word": "rode",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Road."
+    },
+    {
+     "say": "rode.",
+     "speed": 0.9,
+     "heard": "Road"
+    },
+    {
+     "say": "rode!",
+     "speed": 0.9,
+     "heard": "Road"
+    },
+    {
+     "say": "Rode.",
+     "speed": 0.9,
+     "heard": "Road"
+    },
+    {
+     "say": "rode.",
+     "speed": 0.8,
+     "heard": "Road"
+    },
+    {
+     "say": "rode!",
+     "speed": 0.8,
+     "heard": "Road"
+    },
+    {
+     "say": "Rode!",
+     "speed": 0.8,
+     "heard": "Road"
+    },
+    {
+     "say": "rode (from \"The word is rode\")",
+     "speed": 0.9,
+     "heard": "road."
+    },
+    {
+     "say": "rode (from \"The word is rode\")",
+     "speed": 0.8,
+     "heard": "road."
+    },
+    {
+     "say": "rode (from \"Now, rode\")",
+     "speed": 0.9,
+     "heard": "road."
+    },
+    {
+     "say": "rode (from \"Now, rode\")",
+     "speed": 0.8,
+     "heard": "Road."
+    },
+    {
+     "say": "rode (from \"And then, rode\")",
+     "speed": 0.9,
+     "heard": "Road"
+    },
+    {
+     "say": "rode (from \"And then, rode\")",
+     "speed": 0.8,
+     "heard": "Road"
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:some",
+   "word": "some",
+   "fixed": true,
+   "kept": "some.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is some."
+    },
+    {
+     "say": "some.",
+     "speed": 0.9,
+     "heard": "Some."
+    }
+   ]
+  },
+  {
+   "id": "story:jet-grows:w:tall",
+   "word": "tall",
+   "fixed": true,
+   "kept": "tall!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "It all."
+    },
+    {
+     "say": "tall.",
+     "speed": 0.9,
+     "heard": "TAL"
+    },
+    {
+     "say": "tall!",
+     "speed": 0.9,
+     "heard": "Tall."
+    }
+   ]
+  }
+ ]
+}

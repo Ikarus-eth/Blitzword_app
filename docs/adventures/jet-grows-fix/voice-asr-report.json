@@ -1,0 +1,198 @@
+{
+ "voice": "af_heart",
+ "checked": 20,
+ "matched": 13,
+ "mismatches": [
+  {
+   "id": "story:jet-grows:w:sock",
+   "word": "sock",
+   "heard": "Is lock.",
+   "match": false,
+   "confidence": -0.712
+  },
+  {
+   "id": "story:jet-grows:w:kept",
+   "word": "kept",
+   "heard": "Encapped.",
+   "match": false,
+   "confidence": -0.537
+  },
+  {
+   "id": "story:jet-grows:w:strange",
+   "word": "strange",
+   "heard": "A strain.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:jet-grows:w:mine",
+   "word": "mine",
+   "heard": "in mind.",
+   "match": false,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:jet-grows:w:rode",
+   "word": "rode",
+   "heard": "Road.",
+   "match": false,
+   "confidence": -0.382
+  },
+  {
+   "id": "story:jet-grows:w:some",
+   "word": "some",
+   "heard": "Isam.",
+   "match": false,
+   "confidence": -0.893
+  },
+  {
+   "id": "story:jet-grows:w:tall",
+   "word": "tall",
+   "heard": "It all.",
+   "match": false,
+   "confidence": -0.515
+  }
+ ],
+ "words": [
+  {
+   "id": "story:jet-grows:w:tried",
+   "word": "tried",
+   "heard": "Tried.",
+   "match": true,
+   "confidence": -0.27
+  },
+  {
+   "id": "story:jet-grows:w:let",
+   "word": "let",
+   "heard": "A let.",
+   "match": true,
+   "confidence": -1.093
+  },
+  {
+   "id": "story:jet-grows:w:sock",
+   "word": "sock",
+   "heard": "Is lock.",
+   "match": false,
+   "confidence": -0.712
+  },
+  {
+   "id": "story:jet-grows:w:kept",
+   "word": "kept",
+   "heard": "Encapped.",
+   "match": false,
+   "confidence": -0.537
+  },
+  {
+   "id": "story:jet-grows:w:story",
+   "word": "story",
+   "heard": "story.",
+   "match": true,
+   "confidence": -0.804
+  },
+  {
+   "id": "story:jet-grows:w:soft",
+   "word": "soft",
+   "heard": "is soft.",
+   "match": true,
+   "confidence": -0.724
+  },
+  {
+   "id": "story:jet-grows:w:strange",
+   "word": "strange",
+   "heard": "A strain.",
+   "match": false,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:jet-grows:w:mine",
+   "word": "mine",
+   "heard": "in mind.",
+   "match": false,
+   "confidence": -0.492
+  },
+  {
+   "id": "story:jet-grows:w:young",
+   "word": "young",
+   "heard": "Young.",
+   "match": true,
+   "confidence": -0.415
+  },
+  {
+   "id": "story:jet-grows:w:rode",
+   "word": "rode",
+   "heard": "Road.",
+   "match": false,
+   "confidence": -0.382
+  },
+  {
+   "id": "story:jet-grows:w:wild",
+   "word": "wild",
+   "heard": "Wild.",
+   "match": true,
+   "confidence": -0.561
+  },
+  {
+   "id": "story:jet-grows:w:everywhere",
+   "word": "everywhere",
+   "heard": "Everywhere.",
+   "match": true,
+   "confidence": -0.363
+  },
+  {
+   "id": "story:jet-grows:w:think",
+   "word": "think",
+   "heard": "Think.",
+   "match": true,
+   "confidence": -0.654
+  },
+  {
+   "id": "story:jet-grows:w:silly",
+   "word": "silly",
+   "heard": "Silly.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:jet-grows:w:grandma's",
+   "word": "grandma's",
+   "heard": "Grandmas.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:jet-grows:w:watched",
+   "word": "watched",
+   "heard": "Watched.",
+   "match": true,
+   "confidence": -0.469
+  },
+  {
+   "id": "story:jet-grows:w:idea",
+   "word": "idea",
+   "heard": "idea.",
+   "match": true,
+   "confidence": -0.844
+  },
+  {
+   "id": "story:jet-grows:w:didn't",
+   "word": "didn't",
+   "heard": "Didn't.",
+   "match": true,
+   "confidence": -0.373
+  },
+  {
+   "id": "story:jet-grows:w:some",
+   "word": "some",
+   "heard": "Isam.",
+   "match": false,
+   "confidence": -0.893
+  },
+  {
+   "id": "story:jet-grows:w:tall",
+   "word": "tall",
+   "heard": "It all.",
+   "match": false,
+   "confidence": -0.515
+  }
+ ]
+}
