@@ -66,6 +66,7 @@ module.exports = {
  questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong',
   'showed', 'twelve', 'bit', 'noise', 'crying', 'burn', 'map', 'whose', 'softly', 'carried', 'happened', 'father', 'smallest', 'biggest', 'oldest', 'slow', 'different', 'later', 'school', 'sure', 'better', 'kind'],
  storyWords: [
+  "orangutan",
   "tower",
   "cage",
   "camel",
@@ -5157,7 +5158,7 @@ module.exports = {
     stretch: []
    },
    end: {
-    title: "The Gorilla",
+    title: "The Orangutan",
     pages: [
      [
       "After the shop, they went to the zoo. It was the same zoo where they had found Sunny, not long ago. But when they came in, the animals saw Max, and they ran.",
@@ -5169,29 +5170,30 @@ module.exports = {
       "“They aren’t afraid of you,” said Artus. “They are afraid of the ring. They don’t know it is gone.”"
      ],
      [
-      "Then they came to a big glass wall. Behind the glass, on the grass, sat a gorilla. A gorilla is a very big, very strong animal, like a giant monkey with black hair.",
-      "He sat alone. There were no other gorillas with him. He had an old ball in his hands, and he turned it again and again."
+      "Then they came to a big glass wall. Behind the glass, high in a tree, sat an orangutan. An orangutan is a big animal like a monkey, with long orange hair and very long arms, and it lives in the trees.",
+      "He sat alone. There were no other orangutans with him. He had an old ball in his hands, and he turned it again and again."
      ],
      [
-      "Max stopped. The gorilla stopped. The old man and the big animal looked at each other, with the glass between them.",
-      "And the gorilla did not run. He came to the glass, very slowly, and he sat down right next to it, near Max."
+      "Max stopped. The orangutan stopped. The old man and the orange animal looked at each other, with the glass between them.",
+      "And the orangutan did not run. He came down from his tree, very slowly, and he sat down right next to the glass, near Max."
      ],
      [
       "“Why is he alone?” Max asked a man from the zoo.",
       "“His family aren’t in this zoo,” said the man. “They are a long way away. He came here as a baby, and he never had anyone. He doesn’t play with anything but that old ball.”"
      ],
      [
-      "Max took off his glove, and he put his black hand on the glass. On the other side, the gorilla put his big black hand on the glass too, right where Max’s hand was.",
+      "Max took off his glove, and he put his black hand on the glass. On the other side, the orangutan put his big hand on the glass too, right where Max’s hand was.",
       "Nobody said anything. Then Max smiled. It was a small smile, but it was real.",
       "On the train home that Thursday, Max did not look out of the window. He looked at his hand. And in his new boots, his feet were warm."
      ]
     ],
     stretch: [
+     "arms",
      "glove",
-     "gorilla",
-     "gorillas",
      "meerkat",
      "meerkats",
+     "orangutan",
+     "orangutans",
      "ring",
      "sloth"
     ]
@@ -5620,7 +5622,7 @@ module.exports = {
     ]
    },
    end: {
-    title: "The Walrus Knows",
+    title: "The Penguin King",
     pages: [
      [
       "Pip came down on the ice. It was very cold. Jet made a little fire, and they all sat near it.",
@@ -5632,16 +5634,16 @@ module.exports = {
       "“Well,” said Max. He did not move. “Look at that.”"
      ],
      [
-      "Then there was a big sound from the water. A huge brown animal came up out of the sea, onto the ice. It had two long white teeth and a face full of hair. It was a walrus.",
-      "A walrus is a very big, very heavy animal that lives in the cold sea, and its two long teeth help it to climb out on the ice."
+      "Then all the penguins stood back. A very big penguin came across the ice, much bigger than the others, with gold on his neck and a slow, old walk. He was the king of the penguins.",
+      "He was older than all of them. He had lived on the ice longer than anyone could remember, and he knew everything about the sea."
      ],
      [
-      "The walrus looked at them for a long time. “You’ve come a long way,” it said, in a big, deep voice. “Dragons. A boy. And an old man. Why?”",
+      "The old penguin looked at them for a long time. “You’ve come a long way,” he said, in a big, deep voice. “Dragons. A boy. And an old man. Why?”",
       "“We are looking for the old whale,” said Artus."
      ],
      [
-      "The walrus did not say anything for a while. “You’ve heard the fairy story,” it said at last. “Well, it is true. The old whale is down there, under the ice. In the deep, deep water. In the dark.”",
-      "It looked at Max’s black hand. “But you can’t go down in the deep sea, old man. Not with a hand like that. Not with magic that is so small.”"
+      "The old penguin did not say anything for a while. “You’ve heard the fairy story,” he said at last. “Well, it is true. The old whale is down there, under the ice. In the deep, deep water. In the dark.”",
+      "He looked at Max’s black hand. “But you can’t go down in the deep sea, old man. Not with a hand like that. Not with magic that is so small.”"
      ],
      [
       "“You’ve seen my hand,” said Max. “Now look at this.” He took off his glove, and he held his black hand out over the sea.",
@@ -5651,10 +5653,14 @@ module.exports = {
     ],
     stretch: [
      "glove",
+     "lived",
+     "longer",
+     "neck",
+     "older",
      "onto",
      "penguin",
      "penguins",
-     "walrus"
+     "slow"
     ]
    }
   },
@@ -5674,7 +5680,7 @@ module.exports = {
      ],
      [
       "They climbed into the ball of air: Artus, Jet, Pip and Max. Inside it was warm and dry. Then, very slowly, the ball went down under the water.",
-      "The walrus watched them until they were gone. The penguins weren’t afraid. They swam around the ball, very fast, like little black and white fish."
+      "The old penguin watched them until they were gone. The other penguins weren’t afraid. They swam around the ball, very fast, like little black and white fish."
      ],
      [
       "Max held out his black hand, and the ball of air followed it down. His face was white. His hand was not still.",
@@ -5692,9 +5698,9 @@ module.exports = {
      ]
     ],
     stretch: [
+     "penguin",
      "penguins",
      "storm",
-     "walrus",
      "watched"
     ]
    },
@@ -5760,38 +5766,37 @@ module.exports = {
       "“I know,” said Max. “My magic is not strong. It isn’t enough to go down for ever.” He held up his black hand, and the ball got a little bigger again. But Max looked very tired."
      ],
      [
-      "Then, in the dark, there was a little light. It came towards them, up and down, up and down, like a torch in the hand of somebody walking.",
-      "Under the light there was a mouth. A big mouth, with lots of long thin teeth."
+      "Then, in the dark, something moved. Something very big and very black, bigger than Pip. It went around the ball of air, once, twice, and they could not see what it was.",
+      "“What is that?” said Jet. He went behind Pip."
      ],
      [
-      "“What is that?” said Jet. He went behind Pip.",
-      "“An anglerfish,” said Max. “It lives in the deep dark. It has a light on its head, and other fish follow the light, and then it eats them.”",
-      "“And we followed the light,” said Pip.",
-      "Jet put his little fire out at once. Now there was only the light of the anglerfish, going up and down in the dark, closer and closer."
+      "“I don’t know,” said Max. He held up his black hand, and the ball of air got a little bigger. But his face was white.",
+      "“Make your fire big, Jet,” said Pip. “We’ve got to see it.”",
+      "So Jet made his fire as big as he could. And in the green light they saw two huge wings, as black as night, and a long thin tail. The thing turned in the water, and it came right at them."
      ]
     ],
     stretch: [
-     "anglerfish",
-     "closer",
      "jellyfish",
-     "seahorses"
+     "moved",
+     "seahorses",
+     "twice"
     ]
    },
    end: {
-    title: "A Light in the Dark",
+    title: "Black Wings",
     pages: [
      [
-      "The anglerfish swam around the ball of air. It looked in at them with its little eyes. It opened its big mouth.",
-      "Then it closed its mouth again. It was not a very big fish. The ball of air was too big for it to eat, and it knew that."
+      "But it did not hit them. It went under the ball of air, as soft as a bird, and it stopped there.",
+      "Then it came up next to the glass, and they saw its face. It had a big wide mouth, but no teeth at all, and two kind little eyes.",
+      "Jet came out from behind Pip and looked at it with big eyes. “Oh,” he said in a small voice. “It has kind eyes.”"
      ],
      [
       "“We’ve met worse,” said Pip. “We’ve met Grax.”",
       "Max laughed, a small tired laugh. “That is true,” he said. “You’ve met the worst. Me.”"
      ],
      [
-      "The anglerfish swam away into the dark, with its little light. And then something else came. Something very big and very thin, like a huge black coat with wings.",
-      "It swam under the ball of air, and then, very slowly, it began to carry the ball down, down, down.",
-      "“A manta ray,” said Max. “A manta ray is a big thin fish that flies through the water like a bird.”"
+      "“A manta ray,” said Max. “A manta ray is a big thin fish that flies through the water like a bird. It isn’t a monster at all.”",
+      "The manta ray went under the ball of air again, and then, very slowly, it began to carry the ball down, down, down."
      ],
      [
       "“Is it a friend?” asked Artus.",
@@ -5810,9 +5815,9 @@ module.exports = {
      ]
     ],
     stretch: [
-     "anglerfish",
      "manta",
-     "ray"
+     "ray",
+     "wide"
     ]
    }
   },
@@ -5914,7 +5919,7 @@ module.exports = {
       "“He went to find the whale,” said the nurse. And she began to cry and laugh at the same time."
      ],
      [
-      "In the deep sea, the manta ray carried the ball of air up again, all the way to the ice. The walrus and the penguins were there. The penguins jumped all over Max.",
+      "In the deep sea, the manta ray carried the ball of air up again, all the way to the ice. The old penguin king and all the other penguins were there. The little penguins jumped all over Max.",
       "The ball of air was as big as before. But it was not Max’s magic any more. It was the whale’s song that held it."
      ],
      [
@@ -5931,9 +5936,9 @@ module.exports = {
     stretch: [
      "carried",
      "manta",
+     "penguin",
      "penguins",
-     "ray",
-     "walrus"
+     "ray"
     ]
    },
    end: {
@@ -5952,7 +5957,7 @@ module.exports = {
       "Oren sat in the sun with the old nurse. She had a new dress for the picnic, a green one. They told each other about the school by the sea, and about the children they knew long ago. Some of those children were old now. Some were not here any more."
      ],
      [
-      "Max had a big box with him. In the box there were toys, all made of wood, with no magic at all. A gorilla. A red panda. A penguin, a walrus, a seahorse. And a very, very big whale.",
+      "Max had a big box with him. In the box there were toys, all made of wood, with no magic at all. An orangutan. A red panda. A penguin with a gold neck, and a seahorse. And a very, very big whale.",
       "“For the children,” said Max. “In the hospital. They need something to play with.”"
      ],
      [
@@ -5967,12 +5972,12 @@ module.exports = {
     ],
     stretch: [
      "basket",
-     "gorilla",
+     "neck",
+     "orangutan",
      "panda",
      "penguin",
      "seahorse",
-     "tower",
-     "walrus"
+     "tower"
     ]
    }
   }

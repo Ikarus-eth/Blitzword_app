@@ -723,4 +723,12 @@ module.exports = {
   washed: ['Washed means made clean with water.', '', 'sh'],
   watched: ['Watched means looked at something for a while.', '', 'tch'],
   wrong: ['Wrong means not right.', '', 'wr'],
+  // 13 December 2026: creatures Artus voted out (gorilla, walrus, anglerfish) replaced in chapters 15-16.
+  orangutan: ['An orangutan is a big animal like a monkey, with long orange hair and very long arms.', 'o|rang|u|tan', 'ang'],
+  orangutans: ['Orangutans means more than one orangutan.', 'o|rang|u|tans', 'ang'],
+  arms: ['Your arms are the two long parts of your body with your hands at the end.', '', 'ar'],
+  neck: ['Your neck is the part between your head and your body.', '', 'ck'],
+  slow: ['Slow means not fast.', '', 'ow'],
+  longer: ['Longer means more long, for more time.', 'long|er', 'ng'],
+  wide: ['Wide means big from one side to the other.', '', 'i_e'],
 };
