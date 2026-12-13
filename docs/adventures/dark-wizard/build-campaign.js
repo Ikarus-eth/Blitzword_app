@@ -191,7 +191,10 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 // chapters 11 and 12, written 5 December 2026, live the same day with their 28 Codex pictures from the art queue).
 // chapters 13 and 14, written 6 December 2026 with 30 Codex pictures from the art queue, live 7 December 2026 (parent: release before Jet's growth engine;
 // chapter 13 part 1 tells how Jet grew).
-const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14];
+// chapters 15 and 16, written 10 December 2026, live 13 December 2026 with 30 Codex pictures (parent: "Deploy"); mx-mon-b was flagged
+// (Max's hand) and not kept, so that story shows mx-mon-a until a picture exists.
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16];
+const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
   if (!m) throw new Error('No meta for ' + q.id);
@@ -201,8 +204,8 @@ const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, 
     intro: m.intro, ending: m.ending, requires: i && story.quests[i - 1].chapter === q.chapter ? [story.quests[i - 1].id] : [],
     ...(m.finale ? { finale: true } : {}), ...(m.chapterFinale ? { finale: true } : {}),
     area: 'dark-ch' + (i + 1), health: q.chapter === 7 ? [10, 12, 13, 15] : q.chapter === 8 ? [12, 13, 15, 16] : q.chapter <= 10 ? [13, 14, 16, 17] : [14, 15, 17, 18],
-    mid: { title: q.mid.title, pages: q.mid.pages, stretch: q.mid.stretch, art: q.mid.pages.map(() => dir + q.id + '-a.webp'), questions: questions(q.id, 'mid') },
-    story: { title: q.end.title, targets: q.targets, pages: q.end.pages, stretch: q.end.stretch, art: q.end.pages.map(() => dir + q.id + '-b.webp'), questions: questions(q.id, 'end') },
+    mid: { title: q.mid.title, pages: q.mid.pages, stretch: q.mid.stretch, art: q.mid.pages.map(() => picture(q.id, 'a')), questions: questions(q.id, 'mid') },
+    story: { title: q.end.title, targets: q.targets, pages: q.end.pages, stretch: q.end.stretch, art: q.end.pages.map(() => picture(q.id, 'b')), questions: questions(q.id, 'end') },
     riddles: [],
   };
 });

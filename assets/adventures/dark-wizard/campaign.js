@@ -621,7 +621,112 @@
   "wrote":["Wrote means put words on paper, before now.","","wr o_e"],
   "yesterday":["Yesterday is the day before today.","yes|ter|day","ay"],
   "yours":["Yours means it is for you, or it is from you.","","our"],
-  "zoo":["A zoo is a place where people keep animals so that you can go and see them.","","oo"]};
+  "zoo":["A zoo is a place where people keep animals so that you can go and see them.","","oo"],
+  "squirrel":["A squirrel is a small animal with a long soft tail. It lives in trees.","squir|rel","qu rr"],
+  "panda":["A red panda is a small red animal with a long tail. It lives in trees.","pan|da"],
+  "bedroom":["A bedroom is the room where you sleep.","bed|room","oo"],
+  "pigs":["Pigs are fat pink farm animals.","","g"],
+  "foxes":["Foxes is the word for more than one fox.","fox|es","x"],
+  "tuesday":["Tuesday is the day after Monday.","tues|day","ue ay"],
+  "soap":["Soap is what you put on your hands with water, to get them clean.","","oa"],
+  "bathroom":["A bathroom is the room where you wash.","bath|room","th oo"],
+  "toilet":["A toilet is the big white thing in the bathroom that you sit on.","toi|let","oi"],
+  "shower":["A shower rains water on you from above, so you can wash.","show|er","ow"],
+  "rains":["Rains means water falls down like rain.","","ai"],
+  "wednesday":["Wednesday is the day in the middle of the week.","wednes|day","d ay"],
+  "hairs":["Hairs is the word for more than one hair.","","air"],
+  "shirt":["A shirt is what you wear on the top of your body.","","sh ir"],
+  "trousers":["Trousers are what you wear on your legs.","trou|sers","ou"],
+  "sock":["A sock is what you wear on your foot, inside your shoe.","","ck"],
+  "socks":["Socks is the word for more than one sock.","","ck"],
+  "thursday":["Thursday is the day after Wednesday.","thurs|day","th ur"],
+  "jackets":["Jackets are short coats.","jack|ets","ck"],
+  "grandpa":["Your grandpa is the father of your mum or dad.","grand|pa"],
+  "meerkat":["A meerkat is a small brown animal that stands up on its back legs to look around.","meer|kat","ee"],
+  "meerkats":["Meerkats is the word for more than one meerkat.","meer|kats","ee"],
+  "lions":["Lions are big wild cats with gold fur.","li|ons"],
+  "sloth":["A sloth is an animal that lives in trees and does everything very slowly.","","th"],
+  "gorilla":["A gorilla is a very big, very strong animal, like a giant monkey.","go|ril|la","ll"],
+  "gorillas":["Gorillas is the word for more than one gorilla.","go|ril|las","ll"],
+  "friday":["Friday is the last day of the school week.","fri|day","ay"],
+  "rainy":["Rainy means with a lot of rain.","rain|y","ai"],
+  "bake":["To bake is to cook a cake or bread in a very hot place.","","a_e"],
+  "pink":["Pink is a light red.","","nk"],
+  "butter":["Butter is soft and yellow. You put it on bread.","but|ter","tt"],
+  "fork":["A fork is a thing you eat with. It has long thin teeth.","","or"],
+  "toucan":["A toucan is a bird with a very big, bright nose.","tou|can","ou"],
+  "fewer":["Fewer means not so many.","few|er","ew"],
+  "saturday":["Saturday is the first day of the weekend.","sat|ur|day","ur ay"],
+  "weekend":["The weekend is Saturday and Sunday, when there is no school.","week|end","ee"],
+  "park":["A park is a big garden in a town, where everybody can walk and play.","","ar"],
+  "playground":["A playground is a place where children play, with things to climb on.","play|ground","ay ou"],
+  "pond":["A pond is a small lake."],
+  "platypus":["A platypus is an animal with fur and a nose like a duck. It lays eggs.","plat|y|pus","y"],
+  "lays":["Lays an egg means makes an egg come out of its body.","","ay"],
+  "havent":["Haven’t means have not.","have|nt","ve"],
+  "football":["A football is a big ball that you kick with your foot.","foot|ball","oo ll"],
+  "father":["Your father is your dad.","fa|ther","th"],
+  "hospital":["A hospital is a big house where doctors help people who are ill.","hos|pi|tal"],
+  "doctors":["Doctors are people who help you when you are ill.","doc|tors","or"],
+  "drive":["To drive is to make a car or a truck go where you want.","","i_e"],
+  "coats":["Coats is the word for more than one coat.","","oa"],
+  "theyre":["They’re means they are.","they|re","ey"],
+  "hummingbird":["A hummingbird is a very small bird. It can stay in one place in the air.","hum|ming|bird","mm ir"],
+  "nurse":["A nurse helps doctors and looks after people in a hospital.","","ur"],
+  "hadnt":["Hadn’t means had not.","had|nt"],
+  "fairy":["A fairy story is an old story with magic in it.","fair|y","air"],
+  "whale":["A whale is a very big animal that lives in the sea.","","wh a_e"],
+  "plane":["A plane is like a big bus with wings that can fly.","","a_e"],
+  "penguin":["A penguin is a black and white bird that can’t fly. It swims in the cold sea.","pen|guin","gu"],
+  "penguins":["Penguins is the word for more than one penguin.","pen|guins","gu"],
+  "walrus":["A walrus is a very big animal of the cold sea, with two long teeth.","wal|rus","al"],
+  "youve":["You’ve means you have.","you|ve","ou"],
+  "ive":["I’ve means I have.","","ve"],
+  "hears":["Hears means can hear.","","ear"],
+  "horses":["Horses is the word for more than one horse.","hor|ses","or"],
+  "seahorse":["A seahorse is a little fish with a head like a horse.","sea|horse","ea or"],
+  "seahorses":["Seahorses is the word for more than one seahorse.","sea|hor|ses","ea or"],
+  "jellyfish":["A jellyfish is a soft sea animal. Some of them make their own light.","jel|ly|fish","ll sh"],
+  "weve":["We’ve means we have.","","ve"],
+  "anglerfish":["An anglerfish lives in the deep dark sea. It has a light on its head.","an|gler|fish","sh"],
+  "manta":["A manta ray is a big thin fish that flies through the water like a bird.","man|ta"],
+  "ray":["A manta ray is a big thin fish that flies through the water like a bird.","","ay"],
+  "bodies":["Bodies is the word for more than one body.","bod|ies","ie"],
+  "narwhal":["A narwhal is a kind of whale with one very long tooth.","nar|whal","wh"],
+  "orca":["An orca is a big black and white whale. It is very fast and strong.","or|ca"],
+  "youre":["You’re means you are.","you|re","ou"],
+  "skirt":["A skirt is what a woman or a girl wears around her legs.","","ir"],
+  "badly":["Badly means not well. He sang badly.","bad|ly","ly"],
+  "carefully":["Carefully means slowly and with care, so nothing goes wrong.","care|ful|ly","are"],
+  "carried":["Carried means took something in your hands or mouth from one place to another.","car|ried","ie"],
+  "closer":["Closer means more near.","clos|er","er"],
+  "eaten":["Eaten is a word for ate. He had not eaten for three days.","eat|en","ea"],
+  "flat":["Flat means with no bumps, like a table.","","a"],
+  "front":["The front is the part that goes first.","","o"],
+  "gently":["Gently means in a soft, kind way.","gent|ly","g"],
+  "listened":["Listened means used your ears to hear something on purpose.","lis|tened","st"],
+  "lived":["Lived means had a home in a place.","","ed"],
+  "loud":["Loud means with a lot of sound.","","ou"],
+  "moved":["Moved means went from one place to another.","","o_e"],
+  "older":["Older means more old.","old|er","er"],
+  "onto":["Onto means to a place on top of something.","on|to","o"],
+  "sang":["Sang is the word for sing when it happened before now.","","ng"],
+  "softly":["Softly means in a quiet, gentle way.","soft|ly","ly"],
+  "started":["Started means began.","start|ed","ar"],
+  "stayed":["Stayed means did not go away.","","ay"],
+  "stuck":["Stuck means it can not move.","","ck"],
+  "surprised":["Surprised means you did not think that would happen.","sur|prised","ur"],
+  "twice":["Twice means two times.","","i_e"],
+  "washed":["Washed means made clean with water.","","sh"],
+  "watched":["Watched means looked at something for a while.","","tch"],
+  "wrong":["Wrong means not right.","","wr"],
+  "orangutan":["An orangutan is a big animal like a monkey, with long orange hair and very long arms.","o|rang|u|tan","ang"],
+  "orangutans":["Orangutans means more than one orangutan.","o|rang|u|tans","ang"],
+  "arms":["Your arms are the two long parts of your body with your hands at the end.","","ar"],
+  "neck":["Your neck is the part between your head and your body.","","ck"],
+  "slow":["Slow means not fast.","","ow"],
+  "longer":["Longer means more long, for more time.","long|er","ng"],
+  "wide":["Wide means big from one side to the other.","","i_e"]};
   const missions=[
  {
   "id": "dw-storm",
@@ -13703,6 +13808,3717 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "mx-mon",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "The Man in the Tower",
+  "place": "Oren’s Tower",
+  "families": [
+   "chestnut-squirrel",
+   "hollow-owl"
+  ],
+  "goal": "Help Max tidy his room.",
+  "item": "A little dragon made of wood",
+  "symbol": "lamp",
+  "intro": "It is Monday, and Max will not eat or talk. Read part 1 of chapter 15.",
+  "ending": "You read part 1! The red panda ran away from Max.",
+  "requires": [],
+  "area": "dark-ch50",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Man in the Tower",
+   "pages": [
+    [
+     "On Monday morning, Oren came to Grandma’s house. He came on foot, in the rain, and he did not even take off his hat.",
+     "Oren looked tired and old, older than Artus had ever seen him. He sat down by the fire and held his hands out to it, and for a while he did not say anything at all."
+    ],
+    [
+     "“It is Max,” he said at last. “He lives in my tower now, in the room at the top. He does not eat. He does not talk. He just sits by the window with his old toys, day and night.”",
+     "“What can we do?” asked Artus.",
+     "“Come and see him,” said Oren. “Maybe he will talk to you. You were his friend in the ring, when nobody else was.”"
+    ],
+    [
+     "So Artus and Jet went with Oren to the tower. It was a tall stone tower on a hill, with a big old tree next to it.",
+     "A red squirrel sat in the tree. It looked down at them with its bright black eyes.",
+     "On a high branch, next to the squirrel, there was another animal. It was red too, with a long tail and a white face, like a little bear and a fox together. “That is a red panda,” said Oren. “It came here in the spring, and it stayed. It likes the tree.”"
+    ],
+    [
+     "They went up the stairs, round and round, to the top of the tower. Oren opened a door. “This is Max’s bedroom,” he said. But he did not go in first.",
+     "But Artus could not even see the bed. There were toys everywhere: on the floor, on the table, on the bed. There were pieces of wood and old cups and papers, and a bowl of cold soup that nobody wanted. It was very, very messy.",
+     "“Max,” said Oren softly. “Artus is here.”"
+    ],
+    [
+     "Max sat by the window. He had a grey coat with holes in it, just like the coat he had as a boy. He did not look up.",
+     "In his black hand there was a little dragon made of wood, and he turned it again and again, the way you turn something when you are thinking about something else.",
+     "“Go away,” he said. “This isn’t a place for children. And it isn’t a place for dragons.”"
+    ]
+   ],
+   "stretch": [
+    "older",
+    "panda",
+    "ring",
+    "softly",
+    "stayed",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-mon-m1",
+     "prompt": "Why did Oren come to Grandma’s house on Monday?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max does not eat or talk, and Oren wants help"
+      },
+      {
+       "id": "1",
+       "label": "Oren wanted to sit by the fire"
+      },
+      {
+       "id": "2",
+       "label": "Oren wanted to show them the red panda"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-mon-m2",
+     "prompt": "Where was the red squirrel?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the big old tree next to the tower"
+      },
+      {
+       "id": "1",
+       "label": "On the stairs of the tower"
+      },
+      {
+       "id": "2",
+       "label": "By the window, next to Max"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "squirrel"
+    },
+    {
+     "id": "mx-mon-m3",
+     "prompt": "Why could Artus not even see the bed in Max’s bedroom?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There were toys and papers everywhere, on the bed too"
+      },
+      {
+       "id": "1",
+       "label": "The bedroom was too dark"
+      },
+      {
+       "id": "2",
+       "label": "Max was sitting on it"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "bedroom"
+    }
+   ]
+  },
+  "story": {
+   "title": "A Tidy Room",
+   "targets": [
+    "monday",
+    "tidy",
+    "bedroom",
+    "isn't",
+    "squirrel"
+   ],
+   "pages": [
+    [
+     "Artus did not go away. He sat down on the floor, next to the toys. “Can I help you tidy your room?” he asked. Max did not even turn his head.",
+     "“No,” said Max. “It isn’t your room. And I like it like this.”"
+    ],
+    [
+     "“I don’t think you do,” said Artus. He took a toy boat and put it on the table. Then a toy train. Then a little doll with a red hat.",
+     "Max watched him. He did not help. But he did not say no again."
+    ],
+    [
+     "Jet began to tidy too. He carried the papers in his mouth and put them in a box. He took the old cups to the door, one by one, very carefully.",
+     "But Jet was too big for the room. His tail hit a box of toy wheels, and the wheels went all over the floor, round and round and round. One of them went all the way across the room and stopped at Max’s foot.",
+     "Max looked down at the wheel. Then he looked at Jet. For a moment there was something new on his face. It was almost a smile."
+    ],
+    [
+     "By the afternoon, the bedroom was tidy. The floor was clean, and the bed was ready for sleep.",
+     "The toys stood in lines on the table, all of them, big and small. There were toy cows and toy pigs, toy owls and toy foxes. And there were dragons, more than Artus could count."
+    ],
+    [
+     "“You made all these?” asked Artus.",
+     "“Yes,” said Max. “In the shop. Every day, for years and years. I made toys for children who never came.”",
+     "He looked out of the window. “Animals don’t like me,” he said. “They never did, after the ring. Look.”"
+    ],
+    [
+     "Outside, the red panda sat on the branch next to the window. Max put out his hand to it, very slowly.",
+     "The red panda looked at the black hand. Then it ran up the tree as fast as it could, and the squirrel ran after it.",
+     "“You see?” said Max. “They can still see the ring in me.”",
+     "“It isn’t in you,” said Artus. “The ring is gone.” But Max just looked at the empty branch, and he did not say another word that Monday."
+    ]
+   ],
+   "stretch": [
+    "carefully",
+    "carried",
+    "lines",
+    "panda",
+    "ring",
+    "watched"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp",
+    "assets/adventures/dark-wizard/mx-mon-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-mon-q1",
+     "prompt": "Artus wanted to help Max tidy his room. What did Max say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "No. It isn’t your room, and I like it like this."
+      },
+      {
+       "id": "1",
+       "label": "Yes. Please help me."
+      },
+      {
+       "id": "2",
+       "label": "Ask Oren first."
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "tidy"
+    },
+    {
+     "id": "mx-mon-q2",
+     "prompt": "Why was there almost a smile on Max’s face?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet was too big for the room, and the wheels went everywhere"
+      },
+      {
+       "id": "1",
+       "label": "Artus put a toy boat on the table"
+      },
+      {
+       "id": "2",
+       "label": "Jet took the old cups to the door"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mx-mon-q3",
+     "prompt": "Why did Max make so many toys?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made toys every day in his shop, for children who never came"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to give them to Artus"
+      },
+      {
+       "id": "2",
+       "label": "Oren asked him to make them"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mx-mon-q4",
+     "prompt": "Why does Max think the red panda ran away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thinks the animals can still see the ring in him"
+      },
+      {
+       "id": "1",
+       "label": "The squirrel ran up the tree first"
+      },
+      {
+       "id": "2",
+       "label": "The red panda did not like the tidy room"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-tue",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "Soap and Water",
+  "place": "Oren’s Tower",
+  "families": [
+   "dam-beaver",
+   "lily-otter"
+  ],
+  "goal": "Help Max wash.",
+  "item": "A piece of white soap",
+  "symbol": "water",
+  "intro": "It is Tuesday, and Max has a smell. Read part 2.",
+  "ending": "You read part 2! Max can sing.",
+  "requires": [
+   "mx-mon"
+  ],
+  "area": "dark-ch51",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Soap and Water",
+   "pages": [
+    [
+     "On Tuesday, Artus and Jet came to the tower again. The sky was grey, and the tree by the tower was empty. Grandma came too, with a big bag.",
+     "“What is in the bag?” asked Jet.",
+     "“You will see,” said Grandma. She had a look on her face that Artus knew very well. It was her look for when the talking is over."
+    ],
+    [
+     "Max sat by the window again. His bedroom was still tidy. That was good. But Max was not.",
+     "His hair was long and wild. His hands were dirty, and so was his face. When Jet came near him, Jet put his nose up in the air.",
+     "“Max,” said Jet, “I am sorry, but you have a smell.”",
+     "Jet was right. Max had a smell like an old cave, or like Gus’s goats after a week of rain."
+    ],
+    [
+     "Max did not even look at him. “I know,” he said. “I don’t wash. Why should I wash? Nobody sees me.” He said it as if it was nothing.",
+     "“We see you,” said Artus.",
+     "Max turned his head. It was the first time he had looked at Artus all morning."
+    ],
+    [
+     "Grandma opened her bag. In it was a big piece of white soap and a towel. Max looked at the soap for a long time, and he did not touch it.",
+     "“The bathroom is down the stairs,” said Oren. He did not look at Max when he said it."
+    ],
+    [
+     "They all went down to the bathroom. It was small and cold, and it was not very clean.",
+     "There was a toilet next to the door. Artus looked inside it, and his mouth fell open. This toilet was full of toy wheels!",
+     "Jet laughed so much that he fell over and hit his head on the door. Then he laughed even more."
+    ]
+   ],
+   "stretch": [
+    "smell",
+    "sorry",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-tue-a.webp",
+    "assets/adventures/dark-wizard/mx-tue-a.webp",
+    "assets/adventures/dark-wizard/mx-tue-a.webp",
+    "assets/adventures/dark-wizard/mx-tue-a.webp",
+    "assets/adventures/dark-wizard/mx-tue-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-tue-m1",
+     "prompt": "Why did Jet put his nose up in the air?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max had a smell, because he did not wash"
+      },
+      {
+       "id": "1",
+       "label": "Max’s room was not tidy any more"
+      },
+      {
+       "id": "2",
+       "label": "Grandma had a big bag with her"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-tue-m2",
+     "prompt": "What did Grandma have in her bag?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A big piece of white soap and a towel"
+      },
+      {
+       "id": "1",
+       "label": "Bread and soup for Max"
+      },
+      {
+       "id": "2",
+       "label": "A new shirt and warm socks"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "soap"
+    },
+    {
+     "id": "mx-tue-m3",
+     "prompt": "Why did Jet laugh so much in the bathroom?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The toilet was full of toy wheels"
+      },
+      {
+       "id": "1",
+       "label": "The bathroom was small and cold"
+      },
+      {
+       "id": "2",
+       "label": "Max did not want to wash"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "toilet"
+    }
+   ]
+  },
+  "story": {
+   "title": "Max Sings",
+   "targets": [
+    "tuesday",
+    "bathroom",
+    "toilet",
+    "wash",
+    "soap",
+    "shower"
+   ],
+   "pages": [
+    [
+     "“Wheels?” said Grandma. “In the toilet?”",
+     "“I had no room for them,” said Max.",
+     "Grandma took all the wheels out of the toilet, one by one. She washed them and put them in a box. She did not say a word, but her face said a lot."
+    ],
+    [
+     "Then she looked at the shower. She turned it on and put her hand in the water.",
+     "But the shower was old, and the water that came out of it was as cold as ice.",
+     "“Cold water!” said Max. “No. Never.”"
+    ],
+    [
+     "“I can help,” said Jet. He put his nose near the shower, and a little green fire came out. Not too much. Just a little.",
+     "Soon the water in the shower was warm, and the little bathroom was warm too."
+    ],
+    [
+     "Max looked at the shower. Then he looked at the soap. “Out,” he said. “All of you. Out of my bathroom.”",
+     "They went out, and Max closed the door. For a while they heard nothing. Then they heard the water. And then, a little later, they heard something that nobody had heard in that tower for years. Max started to sing."
+    ],
+    [
+     "It was an old song, a song about the sea and a little boat. His voice was not good, but it was happy.",
+     "“I know that song,” said Oren quietly. “The children at my school sang it, long ago.”"
+    ],
+    [
+     "When Max came out of the bathroom, he looked different. His face was clean, and his hair was wet and smooth. He was not a monster or a dark wizard now. He was just an old man with a clean face.",
+     "His hands were clean too. All but one. The black hand was still black. No soap could wash that.",
+     "“It will never wash off,” said Max, and he put his glove on again. But that Tuesday he ate some bread and soup with Grandma. It was the first time he had eaten anything in three days."
+    ]
+   ],
+   "stretch": [
+    "eaten",
+    "glove",
+    "quietly",
+    "sang",
+    "started",
+    "tower",
+    "washed"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-tue-b.webp",
+    "assets/adventures/dark-wizard/mx-tue-b.webp",
+    "assets/adventures/dark-wizard/mx-tue-b.webp",
+    "assets/adventures/dark-wizard/mx-tue-b.webp",
+    "assets/adventures/dark-wizard/mx-tue-b.webp",
+    "assets/adventures/dark-wizard/mx-tue-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-tue-q1",
+     "prompt": "Why did Max say no to the shower at first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The water was as cold as ice"
+      },
+      {
+       "id": "1",
+       "label": "The toilet was full of wheels"
+      },
+      {
+       "id": "2",
+       "label": "Grandma was in the bathroom"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "shower"
+    },
+    {
+     "id": "mx-tue-q2",
+     "prompt": "How did Jet help with the shower?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made the cold water warm with a little fire"
+      },
+      {
+       "id": "1",
+       "label": "He took the wheels out of the toilet"
+      },
+      {
+       "id": "2",
+       "label": "He sang a song about the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mx-tue-q3",
+     "prompt": "How did Oren know Max’s song?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The children at his school sang it, long ago"
+      },
+      {
+       "id": "1",
+       "label": "It was a song about the sea and a little boat"
+      },
+      {
+       "id": "2",
+       "label": "Max’s voice was happy"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mx-tue-q4",
+     "prompt": "Why did Max put his glove on again?",
+     "options": [
+      {
+       "id": "0",
+       "label": "No soap could wash his black hand clean"
+      },
+      {
+       "id": "1",
+       "label": "His hands were cold after the shower"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to eat soup with Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-wed",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "The Old Grey Coat",
+  "place": "Oren’s Tower",
+  "families": [
+   "snow-owl",
+   "hazel-hare"
+  ],
+  "goal": "Find Max some new things to wear.",
+  "item": "A grey bag with a name on it",
+  "symbol": "key",
+  "intro": "It is Wednesday. Max will not give up his old coat. Read part 3.",
+  "ending": "You read part 3! Max slept in his bed.",
+  "requires": [
+   "mx-tue"
+  ],
+  "area": "dark-ch52",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Grey Coat",
+   "pages": [
+    [
+     "On Wednesday, Artus came to the tower early. The sun was not up yet, and the grass was white with cold.",
+     "Max was awake. He sat by the window in his old grey coat. Outside, the red panda was in its tree again. It looked at Max, but it did not come near."
+    ],
+    [
+     "“Today we can brush your hair,” said Artus. He had a brush from Grandma. Max did not look happy about it.",
+     "Max did not say no. Artus had to brush and brush, because Max’s hair was so long and wild. Twice the brush got stuck, and Max cried out like a little boy.",
+     "When it was done, Max looked at himself in the window. His hair was still long, but it was smooth now, and it was white, like snow on a mountain."
+    ],
+    [
+     "Then Grandma came, with new things for Max to wear. There was a white shirt. It was soft and warm from Grandma’s fire.",
+     "There were brown trousers. And there were two warm socks. Grandma made them by hand."
+    ],
+    [
+     "“Put them on,” said Grandma. “And then give me that coat. It doesn’t keep you warm. It is all holes.”",
+     "Max held his coat with both hands. “No,” he said."
+    ],
+    [
+     "“Why not?” asked Artus. “It doesn’t look good on you. And it is much too small.”",
+     "“My grandma made it,” said Max. “Long ago, before the storm. It is the last thing I have from her.”",
+     "He held the coat close to him, the way a small child holds a teddy."
+    ]
+   ],
+   "stretch": [
+    "panda",
+    "storm",
+    "stuck",
+    "tower",
+    "twice"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-wed-a.webp",
+    "assets/adventures/dark-wizard/mx-wed-a.webp",
+    "assets/adventures/dark-wizard/mx-wed-a.webp",
+    "assets/adventures/dark-wizard/mx-wed-a.webp",
+    "assets/adventures/dark-wizard/mx-wed-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-wed-m1",
+     "prompt": "Why did Artus need a brush?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To make Max’s long, wild hair smooth"
+      },
+      {
+       "id": "1",
+       "label": "To make Jet happy"
+      },
+      {
+       "id": "2",
+       "label": "To tidy Max’s bedroom"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "brush"
+    },
+    {
+     "id": "mx-wed-m2",
+     "prompt": "What did Grandma bring for Max to wear?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A white shirt, brown trousers and two warm socks"
+      },
+      {
+       "id": "1",
+       "label": "A brown jacket and brown boots"
+      },
+      {
+       "id": "2",
+       "label": "A new grey coat with no holes"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "trousers"
+    },
+    {
+     "id": "mx-wed-m3",
+     "prompt": "Why doesn’t Max want to give Grandma his coat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His grandma made it, and it is the last thing he has from her"
+      },
+      {
+       "id": "1",
+       "label": "It keeps him very warm"
+      },
+      {
+       "id": "2",
+       "label": "It looks good on him"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "doesn't"
+    }
+   ]
+  },
+  "story": {
+   "title": "What Grandma Made",
+   "targets": [
+    "wednesday",
+    "brush",
+    "shirt",
+    "trousers",
+    "sock",
+    "doesn't"
+   ],
+   "pages": [
+    [
+     "Nobody said anything for a moment. Then Grandma sat down next to Max. “Can I see it?” she asked gently.",
+     "Max gave her the coat, very slowly, as if it was made of glass."
+    ],
+    [
+     "Grandma turned the coat over in her hands. She looked at every hole.",
+     "“Your grandma was good with her hands,” she said. “Look at this. Every piece is so small and so smooth.”",
+     "“Can you make it new again?” asked Max. His voice was small, like the voice of a boy.",
+     "“No,” said Grandma. “But I can make it into something new. Something you can keep with you.”"
+    ],
+    [
+     "So Max put on the new shirt and the new trousers and the warm socks. The shirt was white and clean. The trousers were a little long.",
+     "And the socks were so warm that Max did not say a word. He just looked down at his feet in them, and he moved them a little, this way and that way."
+    ],
+    [
+     "All afternoon Grandma sat by the fire with the old coat, and her hands went fast. Max sat at the window and watched her. He did not say anything, but he did not look away once.",
+     "Artus took the brush to Jet’s back too. A dragon doesn’t have hair, but Jet was so happy with the brush on his back that he started to sing, very badly. Max put his hands over his ears. But he did not tell Jet to stop."
+    ],
+    [
+     "In the evening, Grandma gave Max a small grey bag. It was made of the old coat. It had a pocket, and on the pocket was his name: MAX.",
+     "Max held it and looked at it from every side. “It doesn’t have any holes,” he said.",
+     "“No,” said Grandma. “Not any more.”"
+    ],
+    [
+     "Max put his little dragon of wood in the bag. Then he put the bag on, over his new white shirt.",
+     "He said nothing. But that Wednesday night, for the first time in a long time, Max slept in his bed, and not by the window."
+    ]
+   ],
+   "stretch": [
+    "badly",
+    "gently",
+    "moved",
+    "started",
+    "watched"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-wed-b.webp",
+    "assets/adventures/dark-wizard/mx-wed-b.webp",
+    "assets/adventures/dark-wizard/mx-wed-b.webp",
+    "assets/adventures/dark-wizard/mx-wed-b.webp",
+    "assets/adventures/dark-wizard/mx-wed-b.webp",
+    "assets/adventures/dark-wizard/mx-wed-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-wed-q1",
+     "prompt": "How do we know the coat was very important to Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He gave it to Grandma very slowly, as if it was made of glass"
+      },
+      {
+       "id": "1",
+       "label": "He wore it every day"
+      },
+      {
+       "id": "2",
+       "label": "It was all holes"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mx-wed-q2",
+     "prompt": "What did Grandma say she could do with the coat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Make it into something new that Max can keep"
+      },
+      {
+       "id": "1",
+       "label": "Make it new again, with no holes"
+      },
+      {
+       "id": "2",
+       "label": "Make it bigger for Max"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-wed-q3",
+     "prompt": "The bag doesn’t have any holes. What does doesn’t mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Does not"
+      },
+      {
+       "id": "1",
+       "label": "Did not"
+      },
+      {
+       "id": "2",
+       "label": "Is not"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "doesn't"
+    },
+    {
+     "id": "mx-wed-q4",
+     "prompt": "How do we know the bag made Max feel better?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That night he slept in his bed, not by the window"
+      },
+      {
+       "id": "1",
+       "label": "He put his little dragon of wood in it"
+      },
+      {
+       "id": "2",
+       "label": "He put it on over his new shirt"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-thu",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "Boots for Max",
+  "place": "The City Zoo",
+  "families": [
+   "sun-tiger",
+   "guard-okapi"
+  ],
+  "goal": "Buy Max a jacket and boots.",
+  "item": "A pair of brown boots",
+  "symbol": "map",
+  "intro": "It is Thursday. Take the train to the city. Read part 4.",
+  "ending": "You read part 4! The gorilla did not run.",
+  "requires": [
+   "mx-wed"
+  ],
+  "area": "dark-ch53",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Boots for Max",
+   "pages": [
+    [
+     "On Thursday, they took the train to the city: Artus, Jet, Oren and Max. Max had not been on a train for years, and he held his new bag very close.",
+     "Jet was not a dog this time. He sat on the roof of the train, in the wind, with his wings open, and he was very happy.",
+     "The train went through the fields and the woods, and the people on the train looked up at the roof with their mouths open."
+    ],
+    [
+     "Max had his new shirt and his new trousers. But he had no coat now, and his shoes were very old.",
+     "“You need a jacket,” said Oren. “And boots for the winter.” Max looked down at his shoes as if he had never seen them before."
+    ],
+    [
+     "So they went to a shop in a long street. There were jackets of every kind: red ones, blue ones, green ones and black ones.",
+     "Max wanted a black one.",
+     "“Not black,” said Artus. “You aren’t a dark wizard now.”",
+     "“Then what am I?” said Max. Artus opened his mouth, but he did not know what to say."
+    ],
+    [
+     "In the end, Oren bought Max a brown jacket. It was not the one Max wanted. It was the one Artus said was best.",
+     "The jacket was warm, with a pocket on each side. Oren bought him a pair of brown boots too."
+    ],
+    [
+     "Max put on the jacket and the boots. He looked at himself in the shop window. An old man in a brown jacket looked back at him. A kind old man, maybe a grandpa.",
+     "“Who is that?” Max whispered. “I don’t know him.”"
+    ]
+   ],
+   "stretch": [],
+   "art": [
+    "assets/adventures/dark-wizard/mx-thu-a.webp",
+    "assets/adventures/dark-wizard/mx-thu-a.webp",
+    "assets/adventures/dark-wizard/mx-thu-a.webp",
+    "assets/adventures/dark-wizard/mx-thu-a.webp",
+    "assets/adventures/dark-wizard/mx-thu-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-thu-m1",
+     "prompt": "Why did Max need new boots?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His shoes were very old, and the winter was coming"
+      },
+      {
+       "id": "1",
+       "label": "He lost his boots on the train"
+      },
+      {
+       "id": "2",
+       "label": "Artus wanted boots like his own"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "boot"
+    },
+    {
+     "id": "mx-thu-m2",
+     "prompt": "Why did Artus say Max should not have a black jacket?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max isn’t a dark wizard now"
+      },
+      {
+       "id": "1",
+       "label": "Black jackets aren’t warm"
+      },
+      {
+       "id": "2",
+       "label": "The brown jacket was the best one in the shop"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mx-thu-m3",
+     "prompt": "What did Oren do with his money in the shop?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He bought Max a brown jacket and brown boots"
+      },
+      {
+       "id": "1",
+       "label": "He bought a ticket for the train"
+      },
+      {
+       "id": "2",
+       "label": "He bought a black jacket"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "bought"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Orangutan",
+   "targets": [
+    "thursday",
+    "bought",
+    "jacket",
+    "boot",
+    "aren't"
+   ],
+   "pages": [
+    [
+     "After the shop, they went to the zoo. It was the same zoo where they had found Sunny, not long ago. But when they came in, the animals saw Max, and they ran.",
+     "The meerkats ran into their holes. One meerkat looked out again, saw Max, and went down even faster."
+    ],
+    [
+     "The lions went to the back of their rocks. Even the sloth went up its tree, faster than any sloth had ever gone before.",
+     "“You see?” said Max. “Even in new boots, they know.”",
+     "“They aren’t afraid of you,” said Artus. “They are afraid of the ring. They don’t know it is gone.”"
+    ],
+    [
+     "Then they came to a big glass wall. Behind the glass, high in a tree, sat an orangutan. He was big and orange, with long arms that went almost to the ground, and an old, sad face.",
+     "He sat alone. There were no other orangutans with him. He had an old ball in his hands, and he turned it again and again."
+    ],
+    [
+     "Max stopped. The orangutan stopped. The old man and the orange animal looked at each other, with the glass between them.",
+     "And the orangutan did not run. He came down from his tree, very slowly, and he sat down right next to the glass, near Max."
+    ],
+    [
+     "“Why is he alone?” Max asked a man from the zoo.",
+     "“His family aren’t in this zoo,” said the man. “They are a long way away. He came here as a baby, and he never had anyone. He doesn’t play with anything but that old ball.”"
+    ],
+    [
+     "Max took off his glove, and he put his black hand on the glass. On the other side, the orangutan put his big hand on the glass too, right where Max’s hand was.",
+     "Nobody said anything. Then Max smiled. It was a small smile, but it was real.",
+     "On the train home that Thursday, Max did not look out of the window. He looked at his hand. And in his new boots, his feet were warm."
+    ]
+   ],
+   "stretch": [
+    "arms",
+    "glove",
+    "meerkat",
+    "meerkats",
+    "orangutan",
+    "orangutans",
+    "ring",
+    "sloth"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-thu-b.webp",
+    "assets/adventures/dark-wizard/mx-thu-b.webp",
+    "assets/adventures/dark-wizard/mx-thu-b.webp",
+    "assets/adventures/dark-wizard/mx-thu-b.webp",
+    "assets/adventures/dark-wizard/mx-thu-b.webp",
+    "assets/adventures/dark-wizard/mx-thu-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-thu-q1",
+     "prompt": "Why did the animals at the zoo run away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They saw Max, and they did not know the ring was gone"
+      },
+      {
+       "id": "1",
+       "label": "Jet was too big and loud"
+      },
+      {
+       "id": "2",
+       "label": "The sloth went up its tree first"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-thu-q2",
+     "prompt": "Artus says the animals aren’t afraid of Max. What are they afraid of?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The ring"
+      },
+      {
+       "id": "1",
+       "label": "His new boots"
+      },
+      {
+       "id": "2",
+       "label": "Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "aren't"
+    },
+    {
+     "id": "mx-thu-q3",
+     "prompt": "Why is the orangutan alone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His family are a long way away, and he came to the zoo as a baby"
+      },
+      {
+       "id": "1",
+       "label": "He only likes his old ball"
+      },
+      {
+       "id": "2",
+       "label": "The other orangutans ran away from Max"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mx-thu-q4",
+     "prompt": "How is the orangutan like Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Both of them were alone for a long time, with nobody"
+      },
+      {
+       "id": "1",
+       "label": "Both of them like an old ball"
+      },
+      {
+       "id": "2",
+       "label": "Both of them live in a city"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-fri",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "Cake Day",
+  "place": "Grandma’s Kitchen",
+  "families": [
+   "storm-cockatoo",
+   "hazel-hare"
+  ],
+  "goal": "Bake a cake with Max.",
+  "item": "A pink cake",
+  "symbol": "star",
+  "intro": "It is a rainy Friday, the best day to bake. Read part 5.",
+  "ending": "You read part 5! Fewer pieces, but more friends.",
+  "requires": [
+   "mx-thu"
+  ],
+  "area": "dark-ch54",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Cake Day",
+   "pages": [
+    [
+     "On Friday it was rainy, so they were all at Grandma’s house. The rain came down so hard that even Jet did not want to go out.",
+     "Grandma said a rainy Friday is the best day to bake. Jet’s eyes went big. Grandma’s cakes were the best thing in the world."
+    ],
+    [
+     "“What kind of cake?” asked Artus.",
+     "“Max can choose,” said Grandma.",
+     "Max thought about it. “Pink,” he said at last. “My grandma made pink cakes. With fruit in them.” Nobody had ever heard Max talk about his grandma before."
+    ],
+    [
+     "So they made a pink cake. Grandma had the eggs and the sugar and the butter. Artus had the fruit, and he cut it into small pieces. Jet ate one piece for every piece that Artus cut. Jet had the fire too, but Grandma said there would be no fire today, thank you.",
+     "Max had a fork. It was the first time Artus had seen him hold anything but his little dragon of wood. He put the eggs in a bowl and turned them round and round with the fork, very fast, as if he did it every day."
+    ],
+    [
+     "“You know how to bake,” said Grandma, surprised.",
+     "“I did, once,” said Max. “With my grandma. Every Friday. Friday was cake day.”"
+    ],
+    [
+     "Then there was a sound at the window. A black bird with a huge nose, red and yellow and green, sat outside in the rain, and it looked in at the fruit.",
+     "“That is a toucan,” said Grandma. “That one comes every time I bake, and she never asks first.”"
+    ]
+   ],
+   "stretch": [
+    "surprised",
+    "toucan"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-fri-a.webp",
+    "assets/adventures/dark-wizard/mx-fri-a.webp",
+    "assets/adventures/dark-wizard/mx-fri-a.webp",
+    "assets/adventures/dark-wizard/mx-fri-a.webp",
+    "assets/adventures/dark-wizard/mx-fri-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-fri-m1",
+     "prompt": "Why was it a good day to bake, as Grandma says?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was a rainy Friday, and they were all at home"
+      },
+      {
+       "id": "1",
+       "label": "It was Max’s birthday"
+      },
+      {
+       "id": "2",
+       "label": "The toucan wanted cake"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "bake"
+    },
+    {
+     "id": "mx-fri-m2",
+     "prompt": "Why did Max want a pink cake?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His grandma made pink cakes"
+      },
+      {
+       "id": "1",
+       "label": "Pink is like the inside of a shell"
+      },
+      {
+       "id": "2",
+       "label": "The toucan likes pink cake"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "pink"
+    },
+    {
+     "id": "mx-fri-m3",
+     "prompt": "How did Grandma know that Max could bake?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He turned the eggs with his fork very fast, as if he did it every day"
+      },
+      {
+       "id": "1",
+       "label": "He told her about cake day"
+      },
+      {
+       "id": "2",
+       "label": "He cut the fruit into small pieces"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "fork"
+    }
+   ]
+  },
+  "story": {
+   "title": "Fewer Pieces",
+   "targets": [
+    "friday",
+    "bake",
+    "pink",
+    "fork",
+    "fewer"
+   ],
+   "pages": [
+    [
+     "The cake was ready in the afternoon. It was big and pink and warm, and the whole kitchen had a sweet smell.",
+     "Grandma cut the cake. “One piece for Artus, one for Jet, one for Oren, one for Max, one for me,” she said. “Five pieces.”"
+    ],
+    [
+     "But then the toucan came in through the window, very fast, and it took one piece away in its big nose.",
+     "“Now we have fewer pieces than people,” said Artus. Jet looked at the window as if he wanted to go after that bird.",
+     "“Four pieces for five people,” said Jet. “Who has no cake?”"
+    ],
+    [
+     "Max looked at his piece. Then he looked at Artus and at Jet, and at Grandma and Oren.",
+     "Then he cut his piece in two with his fork, and he gave one half to Jet. “There,” said Max. “Fewer pieces. But everybody has some.”"
+    ],
+    [
+     "Oren looked at Max. “That was a kind thing to do,” he said.",
+     "“It was half a piece of cake,” said Max. But his ears went pink."
+    ],
+    [
+     "After the cake, they sat by the fire, and Max told them about his grandma. She had a small house by the sea, and a garden full of pink flowers. She told him stories at night, about the sea and all the animals in it.",
+     "“After the storm, she went to live with her family in the mountains,” said Max, and his voice went very small. “I never went to see her. Not once. First I was too angry. Then I was Grax. And then it was too late.”"
+    ],
+    [
+     "Nobody said anything. The rain was soft on the window. Outside, the toucan sat on the roof, very happy, with pink cake all over its nose.",
+     "“Fewer pieces,” said Jet, “but more friends.”",
+     "That Friday, Max ate dinner with them, and he ate all of it."
+    ]
+   ],
+   "stretch": [
+    "smell",
+    "storm",
+    "toucan"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-fri-b.webp",
+    "assets/adventures/dark-wizard/mx-fri-b.webp",
+    "assets/adventures/dark-wizard/mx-fri-b.webp",
+    "assets/adventures/dark-wizard/mx-fri-b.webp",
+    "assets/adventures/dark-wizard/mx-fri-b.webp",
+    "assets/adventures/dark-wizard/mx-fri-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-fri-q1",
+     "prompt": "Why were there fewer pieces than people?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The toucan took one piece"
+      },
+      {
+       "id": "1",
+       "label": "Jet ate the fruit"
+      },
+      {
+       "id": "2",
+       "label": "Grandma cut only four pieces"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "fewer"
+    },
+    {
+     "id": "mx-fri-q2",
+     "prompt": "Why did Max cut his piece in two?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So everybody had some cake"
+      },
+      {
+       "id": "1",
+       "label": "His piece was too big for him"
+      },
+      {
+       "id": "2",
+       "label": "Jet asked him for it"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mx-fri-q3",
+     "prompt": "Why did Max’s ears go pink?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren said he did a kind thing"
+      },
+      {
+       "id": "1",
+       "label": "The kitchen was too hot"
+      },
+      {
+       "id": "2",
+       "label": "He ate too much pink cake"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mx-fri-q4",
+     "prompt": "What is Max sad about?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He never went to see his grandma, and then it was too late"
+      },
+      {
+       "id": "1",
+       "label": "His grandma’s house by the sea is gone"
+      },
+      {
+       "id": "2",
+       "label": "There was no more cake"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-sat",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "A Boy Who Never Played",
+  "place": "The Park",
+  "families": [
+   "lily-otter",
+   "willow-kingfisher"
+  ],
+  "goal": "Take Max to the playground.",
+  "item": "Sand in his boots",
+  "symbol": "leaf",
+  "intro": "It is Saturday, the first day of the weekend. Read part 6.",
+  "ending": "You read part 6! Max went down the slide nine times.",
+  "requires": [
+   "mx-fri"
+  ],
+  "area": "dark-ch55",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Boy Who Never Played",
+   "pages": [
+    [
+     "On Saturday, the sun came out. It was the first day of the weekend, and the grass was still wet.",
+     "“It is the weekend,” said Artus. “Let’s go to the park!” Jet was already at the door."
+    ],
+    [
+     "Max did not want to go. “What will I do in a park?” he said. “I am old.”",
+     "“You can walk,” said Oren. “You can sit in the sun. You don’t have to play.”",
+     "So Max came, in his brown jacket and his new boots."
+    ],
+    [
+     "The park was full of children. In the middle of the park there was a playground. Children ran everywhere, and shouted, and laughed.",
+     "There were ropes to climb. There was a swing. It went up and back with nobody on it, as if it wanted someone.",
+     "And there was a slide. It was so tall and so fast that Jet wanted to go down it at once, but he was much too big."
+    ],
+    [
+     "Max stood by the playground and looked at it, and he did not move.",
+     "“Did you have a playground at your school?” asked Artus.",
+     "“Yes,” said Max. “But I never went on the swing. Or the slide. The big boys were always there. I just read my books.”"
+    ],
+    [
+     "Near the playground there was a pond. Something swam in it. It had brown fur and a big flat nose, like the nose of a duck.",
+     "“What is that?” asked Jet.",
+     "“A platypus,” said Oren. “It is a very funny animal. It has fur, but it lays eggs, like a bird.” The platypus looked at Max. Then it went under the water and did not come back up."
+    ]
+   ],
+   "stretch": [
+    "flat",
+    "platypus"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-sat-a.webp",
+    "assets/adventures/dark-wizard/mx-sat-a.webp",
+    "assets/adventures/dark-wizard/mx-sat-a.webp",
+    "assets/adventures/dark-wizard/mx-sat-a.webp",
+    "assets/adventures/dark-wizard/mx-sat-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-sat-m1",
+     "prompt": "What did Artus want to do on the weekend?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Go to the park"
+      },
+      {
+       "id": "1",
+       "label": "Go to the zoo"
+      },
+      {
+       "id": "2",
+       "label": "Bake a pink cake"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "weekend"
+    },
+    {
+     "id": "mx-sat-m2",
+     "prompt": "Why could Jet not go down the slide?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was much too big for it"
+      },
+      {
+       "id": "1",
+       "label": "The big boys were always on it"
+      },
+      {
+       "id": "2",
+       "label": "It was wet from the rain"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "slide"
+    },
+    {
+     "id": "mx-sat-m3",
+     "prompt": "Why did Max never go on the swing at school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The big boys were always there"
+      },
+      {
+       "id": "1",
+       "label": "He was too big for it"
+      },
+      {
+       "id": "2",
+       "label": "He did not have a playground"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Up High, Max!",
+   "targets": [
+    "saturday",
+    "weekend",
+    "park",
+    "playground",
+    "swing",
+    "slide"
+   ],
+   "pages": [
+    [
+     "On the swing sat a little girl. She went up, but not very high. “Push me!” she shouted. “My dad is at work. Nobody can push me!”",
+     "Artus went to her, but the girl was not looking at Artus. She was looking at Max.",
+     "“You,” she said. “Old man. Can you push me on the swing?”"
+    ],
+    [
+     "Max looked at his black hand. He put it in his pocket. “I can’t,” he said.",
+     "“Why not?” said the girl. “You have two hands.”",
+     "So Max went to the swing, and he pushed it with one hand. Not very hard. The girl went up, and back, and up again."
+    ],
+    [
+     "“Up! Up!” she shouted. So Max pushed with both hands now, the black one too. The girl went up and up, almost to the sky, and she laughed and laughed."
+    ],
+    [
+     "Then she ran to the slide. “Look at me!” she shouted, and down she went. Then she ran back to the top and went down again. And again.",
+     "“Now you!” she said to Max.",
+     "“Me?” said Max. “On the slide?”",
+     "“Everybody can go on the slide,” said the girl. “That is what a playground is for.”"
+    ],
+    [
+     "So Max went up the stairs to the top of the slide. He was much too big for it. He sat at the top with his legs in the air, and he looked down. Then he went.",
+     "He went down very fast, and his jacket went up over his head, and he came down in the sand at the end. All the children laughed. And Max laughed too."
+    ],
+    [
+     "It was the first time Artus had ever heard Max laugh. It was a big, happy laugh, like a boy’s.",
+     "Max went down the slide nine times. Then he went on the swing, and the girl pushed him.",
+     "That Saturday, Max came home with sand in his boots and in his hair. And on the way home, a little brown bird flew down, sat on his hand for a moment, and flew away again."
+    ]
+   ],
+   "stretch": [],
+   "art": [
+    "assets/adventures/dark-wizard/mx-sat-b.webp",
+    "assets/adventures/dark-wizard/mx-sat-b.webp",
+    "assets/adventures/dark-wizard/mx-sat-b.webp",
+    "assets/adventures/dark-wizard/mx-sat-b.webp",
+    "assets/adventures/dark-wizard/mx-sat-b.webp",
+    "assets/adventures/dark-wizard/mx-sat-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-sat-q1",
+     "prompt": "Why did the girl ask Max to push her?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Her dad was at work, and nobody could push her"
+      },
+      {
+       "id": "1",
+       "label": "She knew Max from the toy shop"
+      },
+      {
+       "id": "2",
+       "label": "Artus could not push very high"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mx-sat-q2",
+     "prompt": "Why did Max put his black hand in his pocket?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want the girl to see his black hand"
+      },
+      {
+       "id": "1",
+       "label": "His hand was cold"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to look for his glove"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-sat-q3",
+     "prompt": "What is a playground for, the girl says?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Everybody can go on the slide"
+      },
+      {
+       "id": "1",
+       "label": "Only small children can play there"
+      },
+      {
+       "id": "2",
+       "label": "It is a place to sit in the sun"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "playground"
+    },
+    {
+     "id": "mx-sat-q4",
+     "prompt": "Why was Max’s laugh important to Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was the first time Artus had ever heard Max laugh"
+      },
+      {
+       "id": "1",
+       "label": "Max laughed louder than the children"
+      },
+      {
+       "id": "2",
+       "label": "Max’s jacket went over his head"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mx-sun",
+  "campaign": "max-week",
+  "voiceSet": "dark-wizard",
+  "name": "Like a Son",
+  "place": "Oren’s Tower",
+  "families": [
+   "chestnut-squirrel",
+   "rowan-stag"
+  ],
+  "goal": "Have a happy Sunday.",
+  "item": "A red bike",
+  "symbol": "star",
+  "intro": "It is Sunday. Max has a present for Artus. Read the end of chapter 15.",
+  "ending": "You finished chapter 15! The red panda stayed, but Oren fell.",
+  "requires": [
+   "mx-sat"
+  ],
+  "finale": true,
+  "area": "dark-ch56",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Bike for Artus",
+   "pages": [
+    [
+     "On Sunday, Max did something new. He came down the stairs of the tower by himself, and he carried a bike. Nobody had seen him outside the tower for years.",
+     "Max put the bike down in front of Artus and stood back, a little shy, like a boy."
+    ],
+    [
+     "It was an old bike. It came from the back of the tower, from under a lot of boxes. But Max made it new. All night he worked on it, with his hands and a little magic.",
+     "“It is for you,” he said to Artus. “For all the days you came. I haven’t got any money for a present. But I can still make things.”"
+    ],
+    [
+     "The bike was red, with silver wheels. On the front of the bike there was a little dragon made of wood. It looked just like Jet.",
+     "Jet looked at it. “That is me!” he said. “I am on a bike!”"
+    ],
+    [
+     "Artus could not ride a bike very well. He went a little way, and he fell. He went a little way more, and he fell again.",
+     "“Again,” said Max. “Don’t look at your feet. Look where you want to go.”",
+     "Artus got up, and he looked at the end of the path. And this time he did not fall."
+    ],
+    [
+     "In the afternoon, the children from the park came up the hill to the tower. The little girl from the swing had a football with her. She held it close, as if it was the best thing she had.",
+     "“Can the old man play football with us?” she said."
+    ]
+   ],
+   "stretch": [
+    "carried",
+    "front",
+    "tower",
+    "worked"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-sun-a.webp",
+    "assets/adventures/dark-wizard/mx-sun-a.webp",
+    "assets/adventures/dark-wizard/mx-sun-a.webp",
+    "assets/adventures/dark-wizard/mx-sun-a.webp",
+    "assets/adventures/dark-wizard/mx-sun-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-sun-m1",
+     "prompt": "What was new about Max on Sunday?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He came out of the tower by himself, with a bike"
+      },
+      {
+       "id": "1",
+       "label": "He went to the park with Oren"
+      },
+      {
+       "id": "2",
+       "label": "He made a pink cake for Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "bike"
+    },
+    {
+     "id": "mx-sun-m2",
+     "prompt": "Why did Max make a bike for Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To say thank you for all the days Artus came, with no money for a present"
+      },
+      {
+       "id": "1",
+       "label": "Artus asked him for a bike"
+      },
+      {
+       "id": "2",
+       "label": "The bike was too small for Max"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-sun-m3",
+     "prompt": "How did Max help Artus to ride the bike?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He told him to look where he wanted to go, not at his feet"
+      },
+      {
+       "id": "1",
+       "label": "He held the bike for him"
+      },
+      {
+       "id": "2",
+       "label": "He made the bike go with magic"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Like a Son",
+   "targets": [
+    "sunday",
+    "bike",
+    "football",
+    "son",
+    "haven't"
+   ],
+   "pages": [
+    [
+     "Max could not play football at all. He ran the wrong way. His foot sent the football into the tree. Then it sent the football into Oren.",
+     "But nobody was angry. They played all afternoon, until the sun was low and red."
+    ],
+    [
+     "When the children went home, Max sat down under the big tree, very tired and very happy. And then, very slowly, something came down the tree.",
+     "It was the red panda. It looked at Max. It looked at his hands, his old black hand too. And then it sat down next to him, right there in the grass."
+    ],
+    [
+     "Max did not move. He did not say a word. He just put out his hand, very slowly, and the red panda let him touch its soft red fur.",
+     "“It stays,” said Max in a small voice. “It isn’t running away.”"
+    ],
+    [
+     "Oren sat down next to them. “You were the best child in my school,” he said. “Do you remember? I said you could be a great wizard.”",
+     "“I remember,” said Max. “I haven’t been a great wizard. I have been a bad one.”"
+    ],
+    [
+     "“I don’t care about that now,” said Oren. “You were like a son to me, Max. I was afraid of you, and that was wrong. I should have come for you after the storm. I should have asked. I am sorry.”",
+     "“A son,” said Max. He looked at Oren, and his eyes were wet. “I haven’t ever said sorry to you,” he said. “I am sorry too. For all of it.”"
+    ],
+    [
+     "Oren smiled and stood up. “Good,” he said. “Now we can begin again. Tomorrow is Monday, and…”",
+     "Then he stopped. His staff fell from his hand. His face went grey, as grey as stone, and Oren fell down in the grass and did not move.",
+     "“Oren!” shouted Max. The red panda ran up the tree. And that Sunday, the sun went down on a very long night."
+    ]
+   ],
+   "stretch": [
+    "panda",
+    "sorry",
+    "staff",
+    "storm",
+    "wrong"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mx-sun-b.webp",
+    "assets/adventures/dark-wizard/mx-sun-b.webp",
+    "assets/adventures/dark-wizard/mx-sun-b.webp",
+    "assets/adventures/dark-wizard/mx-sun-b.webp",
+    "assets/adventures/dark-wizard/mx-sun-b.webp",
+    "assets/adventures/dark-wizard/mx-sun-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mx-sun-q1",
+     "prompt": "Why was nobody angry when Max played football so badly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They were all happy, playing together"
+      },
+      {
+       "id": "1",
+       "label": "Max was very old"
+      },
+      {
+       "id": "2",
+       "label": "The ball did not hurt Oren"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mx-sun-q2",
+     "prompt": "Why was it important that the red panda sat down next to Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was the first animal that did not run away from him"
+      },
+      {
+       "id": "1",
+       "label": "It wanted to play football too"
+      },
+      {
+       "id": "2",
+       "label": "It came down the tree very slowly"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mx-sun-q3",
+     "prompt": "Oren says Max was like a son to him. What does that tell you?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren feels like a father to Max"
+      },
+      {
+       "id": "1",
+       "label": "Max is Oren’s real son"
+      },
+      {
+       "id": "2",
+       "label": "Oren wants Max to go away"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "son"
+    },
+    {
+     "id": "mx-sun-q4",
+     "prompt": "Why did Oren say sorry to Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not come for Max after the storm"
+      },
+      {
+       "id": "1",
+       "label": "Max’s foot sent the football into him"
+      },
+      {
+       "id": "2",
+       "label": "He said Max could be a great wizard"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-ill",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "The Long Night",
+  "place": "The Hospital",
+  "families": [
+   "snow-owl",
+   "hollow-owl"
+  ],
+  "goal": "Get Oren to the hospital.",
+  "item": "A ride in Gus’s truck",
+  "symbol": "lamp",
+  "intro": "Oren will not wake up. Read part 1 of chapter 16.",
+  "ending": "You read part 1! The doctor can’t find what is wrong.",
+  "requires": [],
+  "area": "dark-ch57",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Long Night",
+   "pages": [
+    [
+     "Max held Oren close. Oren was very cold, and his face was as grey as the stones of his tower.",
+     "“Oren!” said Max. “Oren, wake up!” But Oren did not wake up."
+    ],
+    [
+     "Jet flew to Grandma’s house as fast as he could. Soon Grandma came up the hill, and Pip, and Gus with his truck.",
+     "“He has to go to the hospital,” said Grandma. Her voice was quiet, but her eyes were afraid.",
+     "“I can drive,” said Gus. He was already running to his truck."
+    ],
+    [
+     "So Gus put Oren in the back of his truck, on a soft bed of grass, and Max sat next to him. Gus did not drive fast. He did not want the truck to jump on the stones of the road.",
+     "Artus sat next to Gus. Pip and Jet flew over them, in the dark, all the way to the town."
+    ],
+    [
+     "“Is it because he is so old?” asked Artus.",
+     "“No,” said Max. He did not look up. “It is the fight in the den. Oren gave all his magic against Vorn’s wind, to keep us safe. And long ago, I took a lot of his magic with the ring. Now he is old, and his magic can’t come back on its own.”"
+    ],
+    [
+     "The hospital was big and white, with lights in every window. Gus stopped the truck at the door.",
+     "People in white coats came out and took Oren inside. Max went with them. He did not let go of Oren’s hand, not for one moment."
+    ]
+   ],
+   "stretch": [
+    "ring",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-ill-a.webp",
+    "assets/adventures/dark-wizard/wh-ill-a.webp",
+    "assets/adventures/dark-wizard/wh-ill-a.webp",
+    "assets/adventures/dark-wizard/wh-ill-a.webp",
+    "assets/adventures/dark-wizard/wh-ill-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-ill-m1",
+     "prompt": "How did Grandma feel when she said Oren must go to the hospital?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Afraid, but her voice was quiet"
+      },
+      {
+       "id": "1",
+       "label": "Happy, because Oren was all right"
+      },
+      {
+       "id": "2",
+       "label": "Angry with Max"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "hospital"
+    },
+    {
+     "id": "wh-ill-m2",
+     "prompt": "Why did Gus not drive fast?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want the truck to jump on the stones"
+      },
+      {
+       "id": "1",
+       "label": "Pip and Jet were flying over the truck"
+      },
+      {
+       "id": "2",
+       "label": "It was dark"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "drive"
+    },
+    {
+     "id": "wh-ill-m3",
+     "prompt": "Why is Oren ill, as Max tells it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren’s magic is gone, and he is too old for it to come back on its own"
+      },
+      {
+       "id": "1",
+       "label": "Oren is very, very old"
+      },
+      {
+       "id": "2",
+       "label": "Oren fell down in the grass"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "At the Hospital",
+   "targets": [
+    "hospital",
+    "drive",
+    "they're"
+   ],
+   "pages": [
+    [
+     "Inside the hospital, everything was white and clean, and there was a smell of soap. Oren lay in a white bed in a little room, and a doctor came to look at him.",
+     "She looked at Max. “Are you his son?” she asked.",
+     "Max did not know what to say. “Yes,” he said at last. “Something like that.”"
+    ],
+    [
+     "The doctor looked at Oren’s eyes and his hands. Then she listened to his body, very carefully.",
+     "“His eyes are good,” she said. “His hands are good. They’re cold, but they’re good. Nothing is broken. Nothing is ill. I don’t understand it.”"
+    ],
+    [
+     "“You can’t see it,” said Max. “It isn’t something in his body. It is his magic. It is going out, like a fire with no more wood.”",
+     "The doctor looked at Max for a moment. She did not believe in magic. But she did not say that."
+    ],
+    [
+     "Outside the window of Oren’s room there was a little garden. In the garden there were red flowers, and over the flowers there was a hummingbird.",
+     "It was no bigger than a bee, and its wings went so fast that Artus could not see them. It stayed in one place in the air, like a little piece of magic."
+    ],
+    [
+     "Max looked at the hummingbird. It flew to the window, and it stayed there in the air, right next to Max’s face. It did not fly away.",
+     "“They’re not afraid of me now,” said Max quietly. “The animals. Not after Sunday.”",
+     "“Because you are not the same,” said Artus."
+    ],
+    [
+     "All night they sat with Oren. Gus went home to his farm. Pip and Jet slept on the roof of the hospital, and in the morning the people in the street looked up and could not believe their eyes.",
+     "But Oren did not wake up."
+    ]
+   ],
+   "stretch": [
+    "carefully",
+    "hummingbird",
+    "listened",
+    "quietly",
+    "smell",
+    "stayed"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-ill-b.webp",
+    "assets/adventures/dark-wizard/wh-ill-b.webp",
+    "assets/adventures/dark-wizard/wh-ill-b.webp",
+    "assets/adventures/dark-wizard/wh-ill-b.webp",
+    "assets/adventures/dark-wizard/wh-ill-b.webp",
+    "assets/adventures/dark-wizard/wh-ill-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-ill-q1",
+     "prompt": "Why did Max not know what to say when the doctor asked if he was Oren’s son?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He is not Oren’s son, but Oren said Max was like a son to him"
+      },
+      {
+       "id": "1",
+       "label": "He did not hear her"
+      },
+      {
+       "id": "2",
+       "label": "He did not like doctors"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-ill-q2",
+     "prompt": "The doctor says, they’re cold, but they’re good. What does they’re mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They are"
+      },
+      {
+       "id": "1",
+       "label": "They were"
+      },
+      {
+       "id": "2",
+       "label": "There are"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "they're"
+    },
+    {
+     "id": "wh-ill-q3",
+     "prompt": "Why can’t the doctor find what is wrong with Oren?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is his magic that is going out, and she can’t see magic"
+      },
+      {
+       "id": "1",
+       "label": "Oren’s hands are cold"
+      },
+      {
+       "id": "2",
+       "label": "She did not look at his eyes"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "wh-ill-q4",
+     "prompt": "How do we know that the animals are not afraid of Max now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The hummingbird stayed in the air right next to his face"
+      },
+      {
+       "id": "1",
+       "label": "The hummingbird was as small as a bee"
+      },
+      {
+       "id": "2",
+       "label": "Pip and Jet slept on the roof"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-nurse",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "The Old Nurse",
+  "place": "The Hospital",
+  "families": [
+   "lake-swan",
+   "night-kiwi"
+  ],
+  "goal": "Find a way to help Oren.",
+  "item": "A fairy story",
+  "symbol": "book",
+  "intro": "An old nurse knows about magic. Read part 2.",
+  "ending": "You read part 2! Look for the old whale.",
+  "requires": [
+   "wh-ill"
+  ],
+  "area": "dark-ch58",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Nurse",
+   "pages": [
+    [
+     "In the morning a nurse came into the room. Her shoes made no sound on the floor.",
+     "She was very old, with white hair and a kind face. She looked at Oren, and then she looked at Max’s black hand. Max put his hand in his pocket, but it was too late. She had seen it."
+    ],
+    [
+     "The old nurse hadn’t seen a hand like that for seventy years. “Not from the time I was a girl,” she said.",
+     "“You know about magic?” asked Artus.",
+     "“I was a child at a school for magic, long ago,” said the nurse. “A school by the sea. Later I was the nurse there. I know why Oren is ill. His magic is going out.”"
+    ],
+    [
+     "“Can you help him?” asked Max.",
+     "The nurse looked at the floor. “No nurse can help him,” she said. “No doctor. Not with all the things in this hospital. Only something very old can help him. Something as old as the sea.”"
+    ],
+    [
+     "Max stood up. His face went white. “As old as the sea,” he said. “I know that. My grandma said that. In a story.”",
+     "The nurse looked at him. “What kind of story?”",
+     "“A fairy story,” said Max. He looked surprised, as if the words came out on their own."
+    ],
+    [
+     "“Tell us,” said Artus.",
+     "So Max sat down on Oren’s bed. He closed his eyes, and he began. And his voice was not the voice of an old man now. It was the voice of a little boy, in a little house by the sea, at night."
+    ]
+   ],
+   "stretch": [],
+   "art": [
+    "assets/adventures/dark-wizard/wh-nurse-a.webp",
+    "assets/adventures/dark-wizard/wh-nurse-a.webp",
+    "assets/adventures/dark-wizard/wh-nurse-a.webp",
+    "assets/adventures/dark-wizard/wh-nurse-a.webp",
+    "assets/adventures/dark-wizard/wh-nurse-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-nurse-m1",
+     "prompt": "What did the old nurse see that Max wanted to hide?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His black hand"
+      },
+      {
+       "id": "1",
+       "label": "His new boots"
+      },
+      {
+       "id": "2",
+       "label": "Oren’s cold face"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "nurse"
+    },
+    {
+     "id": "wh-nurse-m2",
+     "prompt": "How did the old nurse know what was wrong with Oren?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She knew about magic, from the school by the sea"
+      },
+      {
+       "id": "1",
+       "label": "She saw Max’s black hand"
+      },
+      {
+       "id": "2",
+       "label": "The doctor told her"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "wh-nurse-m3",
+     "prompt": "Where did Max hear the words “as old as the sea”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In a fairy story his grandma told him"
+      },
+      {
+       "id": "1",
+       "label": "At Oren’s school by the sea"
+      },
+      {
+       "id": "2",
+       "label": "From the doctor at the hospital"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "fairy"
+    }
+   ]
+  },
+  "story": {
+   "title": "Grandma’s Fairy Story",
+   "targets": [
+    "nurse",
+    "fairy",
+    "whale",
+    "hadn't"
+   ],
+   "pages": [
+    [
+     "“At the end of the sea, where the ice begins,” said Max, “under the ice, in the deep, deep water, lives an old whale.",
+     "“She is bigger than a house. Bigger than a ship. And no whale is as old as she is. She is as old as the sea.”"
+    ],
+    [
+     "“The old whale sings. She sings all the time, day and night, very low, and her song goes all over the sea.",
+     "“And if you lose something, and you go to the old whale, she sings it back. Anything at all. A boat. A friend. A home.”"
+    ],
+    [
+     "Max opened his eyes. “That was the end of the story,” he said. “I always asked my grandma, could the whale sing back my mum and dad? And she always said: maybe. But you must give her something too. A song for a song.”",
+     "Nobody said anything for a moment. Even Jet was quiet."
+    ],
+    [
+     "“It is only a fairy story,” said Max. He hadn’t thought about it for seventy years. “I was a little boy. I could believe anything.”",
+     "“My grandma never told me a fairy story that wasn’t true,” said Artus. “Did yours?”"
+    ],
+    [
+     "Max looked at him. Then he looked at the old nurse. She smiled at him.",
+     "“I know that story,” she said. “Every child at Oren’s school knew it. We all wanted to find the whale. Nobody ever did.”",
+     "“Because nobody ever went,” said Max. And he stood up."
+    ],
+    [
+     "Pip and Jet were ready on the roof of the hospital. Pip put his head down so that Artus and Max could climb on his back.",
+     "“Look after him,” Max said to the nurse. She held Oren’s cold hand.",
+     "“Find the whale,” she said. “And come back.” And the two dragons flew up into the morning, over the town, towards the sea."
+    ]
+   ],
+   "stretch": [],
+   "art": [
+    "assets/adventures/dark-wizard/wh-nurse-b.webp",
+    "assets/adventures/dark-wizard/wh-nurse-b.webp",
+    "assets/adventures/dark-wizard/wh-nurse-b.webp",
+    "assets/adventures/dark-wizard/wh-nurse-b.webp",
+    "assets/adventures/dark-wizard/wh-nurse-b.webp",
+    "assets/adventures/dark-wizard/wh-nurse-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-nurse-q1",
+     "prompt": "What does the old whale do, in the story?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She sings back things that people lose"
+      },
+      {
+       "id": "1",
+       "label": "She lives in a little house by the sea"
+      },
+      {
+       "id": "2",
+       "label": "She looks after the children at Oren’s school"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "whale"
+    },
+    {
+     "id": "wh-nurse-q2",
+     "prompt": "Why did Max ask about the whale when he was a boy?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He wanted the whale to sing back his mum and dad"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to find a boat"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to swim in the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "wh-nurse-q3",
+     "prompt": "Max hadn’t thought about the story for seventy years. What does hadn’t mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Had not"
+      },
+      {
+       "id": "1",
+       "label": "Has not"
+      },
+      {
+       "id": "2",
+       "label": "Did not"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "hadn't"
+    },
+    {
+     "id": "wh-nurse-q4",
+     "prompt": "Why did nobody ever find the whale, as Max says?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody ever went to look"
+      },
+      {
+       "id": "1",
+       "label": "The whale is not real"
+      },
+      {
+       "id": "2",
+       "label": "The children at the school were too small"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-ice",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "Over the Sea",
+  "place": "The Ice",
+  "families": [
+   "cape-puffin",
+   "frost-lynx"
+  ],
+  "goal": "Fly to the end of the sea.",
+  "item": "A ball of light",
+  "symbol": "map",
+  "intro": "Fly all day over the sea. Read part 3.",
+  "ending": "You read part 3! The walrus knows the way.",
+  "requires": [
+   "wh-nurse"
+  ],
+  "area": "dark-ch59",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Over the Sea",
+   "pages": [
+    [
+     "They flew all day over the sea. Pip was very strong, and he flew fast. Jet flew next to him. He was not as big, but he did not want to be last.",
+     "Below them, the sea was blue and then grey, and the wind got colder and colder."
+    ],
+    [
+     "In the afternoon, a plane came across the sky. Jet had never seen one so close. Its wings did not move at all, and Jet did not understand how it could fly.",
+     "The plane was much bigger than Pip. It was very loud, and Jet flew right up to it to look in the windows.",
+     "Inside the plane, the people looked out at Jet, and Jet looked in at the people. A little boy put up his hand to him. Jet put up his tail."
+    ],
+    [
+     "“Jet!” shouted Artus. “Come back! The plane is too fast!”",
+     "But Jet came back with a big smile. “I was as fast as a plane!” he said. “For one moment, I was as fast as a plane!”"
+    ],
+    [
+     "Max sat behind Artus on Pip’s back. He did not talk much. He looked down at the sea all the time.",
+     "“You don’t like the sea,” said Artus.",
+     "“The sea took my home,” said Max. “I haven’t been near it from that night to this one. Not once.”"
+    ],
+    [
+     "In the evening, they saw something white at the end of the sea. It was ice. Ice everywhere they could look, white and blue under the evening sun.",
+     "“The end of the sea,” said Max, “where the ice begins.”"
+    ]
+   ],
+   "stretch": [
+    "colder",
+    "loud"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-ice-a.webp",
+    "assets/adventures/dark-wizard/wh-ice-a.webp",
+    "assets/adventures/dark-wizard/wh-ice-a.webp",
+    "assets/adventures/dark-wizard/wh-ice-a.webp",
+    "assets/adventures/dark-wizard/wh-ice-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-ice-m1",
+     "prompt": "What did Jet do when he saw the plane?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He flew right up to it to look in the windows"
+      },
+      {
+       "id": "1",
+       "label": "He went behind Pip"
+      },
+      {
+       "id": "2",
+       "label": "He made a big green fire"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "plane"
+    },
+    {
+     "id": "wh-ice-m2",
+     "prompt": "Why was Jet so happy about the plane?",
+     "options": [
+      {
+       "id": "0",
+       "label": "For one moment he was as fast as a plane"
+      },
+      {
+       "id": "1",
+       "label": "A little boy put up his hand to him"
+      },
+      {
+       "id": "2",
+       "label": "He could look in the windows"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "wh-ice-m3",
+     "prompt": "Why does Max look down at the sea all the time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The sea took his home, and he is afraid of it"
+      },
+      {
+       "id": "1",
+       "label": "He is looking for the ice"
+      },
+      {
+       "id": "2",
+       "label": "He is too tired to talk"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Penguin King",
+   "targets": [
+    "plane",
+    "you've"
+   ],
+   "pages": [
+    [
+     "Pip came down on the ice. It was very cold. Jet made a little fire, and they all sat near it.",
+     "Then something came across the ice. Lots of little animals, black and white, walking like little men in coats. They were penguins.",
+     "They could not fly, but they did not care. They walked across the ice as if they were all a little late for something."
+    ],
+    [
+     "The penguins came right up to the fire. One of them stood next to Max and looked up at him. Then it sat down on his boot, to keep warm.",
+     "“Well,” said Max. He did not move. “Look at that.”"
+    ],
+    [
+     "Then all the penguins stood back. A very big penguin came across the ice, much bigger than the others, with gold on his neck and a slow, old walk. He was the king of the penguins.",
+     "He was older than all of them. He had lived on the ice longer than anyone could remember, and he knew everything about the sea."
+    ],
+    [
+     "The old penguin looked at them for a long time. “You’ve come a long way,” he said, in a big, deep voice. “Dragons. A boy. And an old man. Why?”",
+     "“We are looking for the old whale,” said Artus."
+    ],
+    [
+     "The old penguin did not say anything for a while. “You’ve heard the fairy story,” he said at last. “Well, it is true. The old whale is down there, under the ice. In the deep, deep water. In the dark.”",
+     "He looked at Max’s black hand. “But you can’t go down in the deep sea, old man. Not with a hand like that. Not with magic that is so small.”"
+    ],
+    [
+     "“You’ve seen my hand,” said Max. “Now look at this.” He took off his glove, and he held his black hand out over the sea.",
+     "For a moment there was nothing. Then a little light came out of his hand, a little round light, like a ball of glass, and it went down onto the water.",
+     "“It is small,” said Max. “But it is all I have. And it is enough.”"
+    ]
+   ],
+   "stretch": [
+    "glove",
+    "lived",
+    "longer",
+    "neck",
+    "older",
+    "onto",
+    "penguin",
+    "penguins",
+    "slow"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-ice-b.webp",
+    "assets/adventures/dark-wizard/wh-ice-b.webp",
+    "assets/adventures/dark-wizard/wh-ice-b.webp",
+    "assets/adventures/dark-wizard/wh-ice-b.webp",
+    "assets/adventures/dark-wizard/wh-ice-b.webp",
+    "assets/adventures/dark-wizard/wh-ice-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-ice-q1",
+     "prompt": "Why did the penguin sit on Max’s boot?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To keep warm"
+      },
+      {
+       "id": "1",
+       "label": "It was a little late"
+      },
+      {
+       "id": "2",
+       "label": "It wanted to take his boot"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "wh-ice-q2",
+     "prompt": "The old penguin says, you’ve come a long way. What does you’ve mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "You have"
+      },
+      {
+       "id": "1",
+       "label": "You are"
+      },
+      {
+       "id": "2",
+       "label": "You were"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "you've"
+    },
+    {
+     "id": "wh-ice-q3",
+     "prompt": "Why does the old penguin think Max can’t go down in the deep sea?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His hand is black, and his magic is so small"
+      },
+      {
+       "id": "1",
+       "label": "He is too old"
+      },
+      {
+       "id": "2",
+       "label": "He is afraid of the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "wh-ice-q4",
+     "prompt": "How did Max show the old penguin that he could go down?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made a little round light with his black hand"
+      },
+      {
+       "id": "1",
+       "label": "He took off his boots"
+      },
+      {
+       "id": "2",
+       "label": "He told the penguin the fairy story"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-water",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "Into the Sea",
+  "place": "Under the Sea",
+  "families": [
+   "surf-dolphin",
+   "glow-starfish"
+  ],
+  "goal": "Go down into the sea.",
+  "item": "A path of light",
+  "symbol": "water",
+  "intro": "Max has to go into the sea. Read part 4.",
+  "ending": "You read part 4! Now they go down alone.",
+  "requires": [
+   "wh-ice"
+  ],
+  "area": "dark-ch60",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Into the Sea",
+   "pages": [
+    [
+     "The ball of light got bigger and bigger. Soon it was as big as a room, and it sat on the water like a big round glass house.",
+     "“Inside,” said Max. “All of you. Pip too. It is a ball of air. In there, we can go down into the sea.”"
+    ],
+    [
+     "They climbed into the ball of air: Artus, Jet, Pip and Max. Inside it was warm and dry. Then, very slowly, the ball went down under the water.",
+     "The old penguin watched them until they were gone. The other penguins weren’t afraid. They swam around the ball, very fast, like little black and white fish."
+    ],
+    [
+     "Max held out his black hand, and the ball of air followed it down. His face was white. His hand was not still.",
+     "“Are you all right?” asked Artus.",
+     "“No,” said Max. “I’ve never been in the sea. Never, after the storm. Every night for seventy years, I’ve had the same dream. The sea comes into my house, and nobody hears me.”"
+    ],
+    [
+     "Artus took his other hand, the one that was not black. “I can hear you,” he said. “We all can.”",
+     "Max held Artus’s hand very hard. But the ball of air did not stop. It went down and down.",
+     "Pip put his big warm head next to Max. Jet sat on his other side. Nobody said anything. They did not have to."
+    ],
+    [
+     "The water was blue, then green, then blue again. Little fish swam by the ball of air. They weren’t afraid of it.",
+     "“Look!” said Jet. “Look at those!”"
+    ]
+   ],
+   "stretch": [
+    "penguin",
+    "penguins",
+    "storm",
+    "watched"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-water-a.webp",
+    "assets/adventures/dark-wizard/wh-water-a.webp",
+    "assets/adventures/dark-wizard/wh-water-a.webp",
+    "assets/adventures/dark-wizard/wh-water-a.webp",
+    "assets/adventures/dark-wizard/wh-water-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-water-m1",
+     "prompt": "What did the ball of light become?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A ball of air, so they can go down into the sea"
+      },
+      {
+       "id": "1",
+       "label": "A boat with a roof"
+      },
+      {
+       "id": "2",
+       "label": "A big glass house on the ice"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-water-m2",
+     "prompt": "Max says, I’ve never been in the sea. What does I’ve mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "I have"
+      },
+      {
+       "id": "1",
+       "label": "I am"
+      },
+      {
+       "id": "2",
+       "label": "I was"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "i've"
+    },
+    {
+     "id": "wh-water-m3",
+     "prompt": "How did Artus help Max when he was afraid?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He held Max’s other hand and said, I can hear you"
+      },
+      {
+       "id": "1",
+       "label": "He made the ball of air go down"
+      },
+      {
+       "id": "2",
+       "label": "He made a little fire"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Seahorses",
+   "targets": [
+    "weren't",
+    "i've"
+   ],
+   "pages": [
+    [
+     "Outside the ball, there were lots of little animals. They were very small, and they stood up in the water like little horses, with long tails that went round and round.",
+     "“Seahorses,” said Max. “My grandma told me about them. I never thought I would see a real seahorse.”"
+    ],
+    [
+     "The seahorses swam around the ball of air. One of them came right up to the glass next to Max. Then it turned and swam away, down into the water. Then it came back again.",
+     "“It wants us to follow it,” said Artus."
+    ],
+    [
+     "So the ball of air followed the seahorses down. The water was more and more dark. And then, all around them, there were lights. Pink lights, blue lights, white lights, going up and down in the water.",
+     "“Jellyfish,” said Max, and for once he did not sound afraid. Jet put his nose on the glass, and Pip had to pull him back."
+    ],
+    [
+     "The jellyfish were beautiful. They weren’t like fish at all. They had long thin legs that went down below them, and they moved through the water like music.",
+     "“Don’t touch them,” said Max. “Some of them can hurt you.”",
+     "But the jellyfish weren’t there to hurt anyone. They made a path of light down into the dark, and the seahorses swam along it."
+    ],
+    [
+     "“I’ve never seen anything like this,” said Max. His voice was different now. “I’ve been afraid of the sea all my life. And I never knew it was like this.”",
+     "“You never looked,” said Pip.",
+     "“No,” said Max. “I was always too afraid to look. Or too angry.”"
+    ],
+    [
+     "Then the seahorses stopped. Below them, the path of light went into the dark, and the dark was very deep and very black. The seahorses weren’t going on.",
+     "“This is where they stop,” said Max. “Now we go alone.”"
+    ]
+   ],
+   "stretch": [
+    "jellyfish",
+    "moved",
+    "seahorse",
+    "seahorses"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-water-b.webp",
+    "assets/adventures/dark-wizard/wh-water-b.webp",
+    "assets/adventures/dark-wizard/wh-water-b.webp",
+    "assets/adventures/dark-wizard/wh-water-b.webp",
+    "assets/adventures/dark-wizard/wh-water-b.webp",
+    "assets/adventures/dark-wizard/wh-water-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-water-q1",
+     "prompt": "How did the seahorse show them the way?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It swam away, then came back, so they would follow it"
+      },
+      {
+       "id": "1",
+       "label": "It made a path of light"
+      },
+      {
+       "id": "2",
+       "label": "It stood up in the water like a little horse"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "wh-water-q2",
+     "prompt": "What did the jellyfish do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They made a path of light down into the dark"
+      },
+      {
+       "id": "1",
+       "label": "They hurt Jet"
+      },
+      {
+       "id": "2",
+       "label": "They swam round and round the ball"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "wh-water-q3",
+     "prompt": "The jellyfish weren’t there to hurt anyone. What does weren’t mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Were not"
+      },
+      {
+       "id": "1",
+       "label": "Was not"
+      },
+      {
+       "id": "2",
+       "label": "Are not"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "weren't"
+    },
+    {
+     "id": "wh-water-q4",
+     "prompt": "Why did Max never see how beautiful the sea was?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was always too afraid or too angry to look"
+      },
+      {
+       "id": "1",
+       "label": "He lived in a city"
+      },
+      {
+       "id": "2",
+       "label": "The sea was always dark"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-deep",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "The Deep Dark",
+  "place": "The Deep Sea",
+  "families": [
+   "reef-octopus",
+   "tide-hammerhead"
+  ],
+  "goal": "Go down to the end of the sea.",
+  "item": "A very low song",
+  "symbol": "stone",
+  "intro": "The water is as black as night. Read part 5.",
+  "ending": "You read part 5! They found the whale.",
+  "requires": [
+   "wh-water"
+  ],
+  "area": "dark-ch61",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Deep Dark",
+   "pages": [
+    [
+     "The ball of air went down into the dark. Now there was no light at all, only the little light of the ball, and the water all around them was as black as night.",
+     "Jet made a little green fire on his nose, so they could see. It was not much light, but it was something.",
+     "It was very quiet. There were no fish now, no seahorses and no jellyfish. Only the dark, and the cold, and the little ball of air going down."
+    ],
+    [
+     "“We’ve come a long way,” said Jet. “How much more?”",
+     "“I don’t know,” said Max. “Nobody knows. Nobody ever came this deep.”",
+     "His face was wet, and his hand was not still. The ball of air was not as big as before."
+    ],
+    [
+     "“Max,” said Artus. “The ball. It is not as big now.”",
+     "“I know,” said Max. “My magic is not strong. It isn’t enough to go down for ever.” He held up his black hand, and the ball got a little bigger again. But Max looked very tired."
+    ],
+    [
+     "Then, in the dark, something moved. Something very big and very black, bigger than Pip. It went around the ball of air, once, twice, and they could not see what it was.",
+     "“What is that?” said Jet. He went behind Pip."
+    ],
+    [
+     "“I don’t know,” said Max. He held up his black hand, and the ball of air got a little bigger. But his face was white.",
+     "“Make your fire big, Jet,” said Pip. “We’ve got to see it.”",
+     "So Jet made his fire as big as he could. And in the green light they saw two huge wings, as black as night, and a long thin tail. The thing turned in the water, and it came right at them."
+    ]
+   ],
+   "stretch": [
+    "jellyfish",
+    "moved",
+    "seahorses",
+    "twice"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-deep-a.webp",
+    "assets/adventures/dark-wizard/wh-deep-a.webp",
+    "assets/adventures/dark-wizard/wh-deep-a.webp",
+    "assets/adventures/dark-wizard/wh-deep-a.webp",
+    "assets/adventures/dark-wizard/wh-deep-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-deep-m1",
+     "prompt": "Why did Jet make a little fire on his nose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So they could see in the dark"
+      },
+      {
+       "id": "1",
+       "label": "To keep warm in the cold water"
+      },
+      {
+       "id": "2",
+       "label": "To make the ball of air warm"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-deep-m2",
+     "prompt": "Jet says, we’ve come a long way. What does we’ve mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "We have"
+      },
+      {
+       "id": "1",
+       "label": "We are"
+      },
+      {
+       "id": "2",
+       "label": "We were"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "we've"
+    },
+    {
+     "id": "wh-deep-m3",
+     "prompt": "Why did Pip tell Jet to make his fire big?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So they could see what was going around them in the dark"
+      },
+      {
+       "id": "1",
+       "label": "To keep warm in the cold water"
+      },
+      {
+       "id": "2",
+       "label": "To make the ball of air bigger"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Black Wings",
+   "targets": [
+    "we've"
+   ],
+   "pages": [
+    [
+     "But it did not hit them. It went under the ball of air, as soft as a bird, and it stopped there.",
+     "Then it came up next to the glass, and they saw its face. It had a big wide mouth, but no teeth at all, and two kind little eyes.",
+     "Jet came out from behind Pip and looked at it with big eyes. “Oh,” he said in a small voice. “It has kind eyes.”"
+    ],
+    [
+     "“We’ve met worse,” said Pip. “We’ve met Grax.”",
+     "Max laughed, a small tired laugh. “That is true,” he said. “You’ve met the worst. Me.”"
+    ],
+    [
+     "“A manta ray,” said Max, and he almost laughed. “Look at it, Jet. It isn’t a monster at all. It is flying.”",
+     "The manta ray went under the ball of air again, and then, very slowly, it began to carry the ball down, down, down."
+    ],
+    [
+     "“Is it a friend?” asked Artus.",
+     "“I think so,” said Max. “It is carrying us. We’ve got help now.”",
+     "The manta ray took them down and down, down to the end of the sea. Max did not have to hold the ball by himself now. He sat down, very tired, with his black hand on his legs."
+    ],
+    [
+     "Then they heard it. Very low, so low that it was almost not a sound. It went through the water, and through the ball of air, and through their bodies.",
+     "It was a song. A very old, very low song.",
+     "“We’ve found her,” said Max. “We’ve found the whale.”"
+    ],
+    [
+     "Artus looked at Max. Max was very tired, and his hand was not still. But his face was not afraid now.",
+     "“We’ve done it,” said Artus. “We are in the deep sea, and we are all right. You did that, Max. Your magic did that.”",
+     "“Our magic,” said Max. “Jet’s light. Pip’s warm head. Your hand. It was never only my magic.”"
+    ]
+   ],
+   "stretch": [
+    "manta",
+    "ray",
+    "wide"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-deep-b.webp",
+    "assets/adventures/dark-wizard/wh-deep-b.webp",
+    "assets/adventures/dark-wizard/wh-deep-b.webp",
+    "assets/adventures/dark-wizard/wh-deep-b.webp",
+    "assets/adventures/dark-wizard/wh-deep-b.webp",
+    "assets/adventures/dark-wizard/wh-deep-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-deep-q1",
+     "prompt": "How did they know the big black thing was not a monster?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It went under them as soft as a bird, and it had no teeth"
+      },
+      {
+       "id": "1",
+       "label": "Jet’s fire was very big"
+      },
+      {
+       "id": "2",
+       "label": "It was bigger than Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-deep-q2",
+     "prompt": "Pip says, we’ve met worse. Who is the worst they have met, Max says with a laugh?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max himself"
+      },
+      {
+       "id": "1",
+       "label": "The manta ray"
+      },
+      {
+       "id": "2",
+       "label": "Vorn"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "we've"
+    },
+    {
+     "id": "wh-deep-q3",
+     "prompt": "How did the manta ray help Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It carried the ball of air down, so Max did not have to hold it alone"
+      },
+      {
+       "id": "1",
+       "label": "It gave them light"
+      },
+      {
+       "id": "2",
+       "label": "It sang a very low song"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "wh-deep-q4",
+     "prompt": "Whose magic took them down there, as Max says at the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "All of them together: Jet’s light, Pip’s warm head, Artus’s hand"
+      },
+      {
+       "id": "1",
+       "label": "Only Max’s"
+      },
+      {
+       "id": "2",
+       "label": "Only the manta ray’s"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-song",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "A Song for a Song",
+  "place": "The Old Whale’s Home",
+  "families": [
+   "kelp-dugong",
+   "blue-swordfish"
+  ],
+  "goal": "Ask the old whale for help.",
+  "item": "All of Max’s magic",
+  "symbol": "chest",
+  "intro": "Two guards swim out of the dark. Read part 6.",
+  "ending": "You read part 6! Max gave all his magic.",
+  "requires": [
+   "wh-deep"
+  ],
+  "area": "dark-ch62",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Guards of the Deep",
+   "pages": [
+    [
+     "The manta ray swam away. And out of the dark came two more animals.",
+     "The first one was long and grey, with little white stars on its grey back. On its head it had one long white tooth, like a sword. It was a narwhal. It did not look friendly. Its long white tooth was turned right at Artus."
+    ],
+    [
+     "The second one was black and white, and very big, with a lot of teeth. It was an orca. Even Pip moved back a little when it opened its mouth. Jet went behind Pip again, and this time Pip did not laugh.",
+     "The narwhal and the orca swam right up to the ball of air, one on each side. They did not let it go on."
+    ],
+    [
+     "“Who are you?” said the orca. Its voice was cold. “Nobody comes down here.”",
+     "“We are looking for the old whale,” said Artus. “Our friend Oren is ill. His magic is going out.”",
+     "“Lots of people look for the old whale,” said the orca. “Nobody finds her. Go home.”"
+    ],
+    [
+     "The narwhal looked at Max with its little dark eyes. “You,” it said. “I know your face. You’re the one who took the magic of the sea, long ago. With a black ring.”",
+     "“Yes,” said Max. “I took it. That is true.”"
+    ],
+    [
+     "“You’re here to take more,” said the orca.",
+     "“No,” said Max. “I am not here to take. I am here to give.”",
+     "The narwhal and the orca looked at each other for a long time. Then, very slowly, they swam to one side."
+    ]
+   ],
+   "stretch": [
+    "manta",
+    "narwhal",
+    "orca",
+    "ray",
+    "ring"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-song-a.webp",
+    "assets/adventures/dark-wizard/wh-song-a.webp",
+    "assets/adventures/dark-wizard/wh-song-a.webp",
+    "assets/adventures/dark-wizard/wh-song-a.webp",
+    "assets/adventures/dark-wizard/wh-song-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-song-m1",
+     "prompt": "What did the narwhal have on its head?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One long white tooth, like a sword"
+      },
+      {
+       "id": "1",
+       "label": "Little white stars"
+      },
+      {
+       "id": "2",
+       "label": "A gold crown"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-song-m2",
+     "prompt": "The narwhal says, you’re the one who took the magic. What does you’re mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "You are"
+      },
+      {
+       "id": "1",
+       "label": "You were"
+      },
+      {
+       "id": "2",
+       "label": "Your"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "you're"
+    },
+    {
+     "id": "wh-song-m3",
+     "prompt": "Why did the narwhal and the orca let them go on?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max said he was there to give, not to take"
+      },
+      {
+       "id": "1",
+       "label": "Max said the narwhal was right about the ring"
+      },
+      {
+       "id": "2",
+       "label": "Artus told them that Oren was ill"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "A Song for a Song",
+   "targets": [
+    "you're"
+   ],
+   "pages": [
+    [
+     "And then they saw her. The old whale.",
+     "She was bigger than anything Artus had ever seen. Bigger than a house. Bigger than Oren’s tower. Her body went a long way into the dark, and they could not see the end of it. Her body was grey and old, and her eye was as big as a door."
+    ],
+    [
+     "The old whale looked at them with her huge eye. And her song was different. Now it had words in it.",
+     "“Max,” said the whale, in her song. Her voice was so low that it went through the ground. “Little Max. You’re very old now. And you’re very late.”",
+     "“You know me?” said Max."
+    ],
+    [
+     "“I know everybody who ever had a home by the sea,” said the whale. “And I knew your grandma. After the storm she lived in the mountains, but every summer she came back to the sea. She sat on the rocks and told me about you. Every summer, for years. Her little boy, who went away.”",
+     "Max could not say anything."
+    ],
+    [
+     "“She always said: one day he will come back,” said the whale. “He is a good boy. He is only sad. One day he will come back.” The whale looked at Max. “And you’re here.”",
+     "Max cried then. He cried like a little boy, with his face in his hands, the white hand and the black one."
+    ],
+    [
+     "“What do you want, Max?” said the whale.",
+     "“My teacher, Oren,” said Max. “His magic is going out. Sing it back. Please. And you can have my magic. All of it. A song for a song.”",
+     "“All of it?” said the whale. “You will never do magic again.”",
+     "“I know,” said Max. “I want to give it. It is the first thing I ever gave.”"
+    ],
+    [
+     "So the old whale began to sing. And Max held up his black hand. A little light came out of it, and went into the song. Then more light, and more, until all the magic in Max went out of him, into the song of the whale.",
+     "And as it went, the black on his hand went too. Little by little the black went away, until his hand was just a hand. An old man’s hand. White and clean."
+    ]
+   ],
+   "stretch": [
+    "lived",
+    "storm",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-song-b.webp",
+    "assets/adventures/dark-wizard/wh-song-b.webp",
+    "assets/adventures/dark-wizard/wh-song-b.webp",
+    "assets/adventures/dark-wizard/wh-song-b.webp",
+    "assets/adventures/dark-wizard/wh-song-b.webp",
+    "assets/adventures/dark-wizard/wh-song-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-song-q1",
+     "prompt": "How big was the old whale?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Bigger than a house, and bigger than Oren’s tower"
+      },
+      {
+       "id": "1",
+       "label": "As big as a door"
+      },
+      {
+       "id": "2",
+       "label": "As big as Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-song-q2",
+     "prompt": "The whale says, you’re very late. Why is Max late?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His grandma came to the sea every summer for years and waited, but he never came"
+      },
+      {
+       "id": "1",
+       "label": "The manta ray was slow"
+      },
+      {
+       "id": "2",
+       "label": "The guards did not let them go on"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "you're"
+    },
+    {
+     "id": "wh-song-q3",
+     "prompt": "What did Max’s grandma always say about him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One day he will come back. He is a good boy, only sad."
+      },
+      {
+       "id": "1",
+       "label": "He went away after the storm."
+      },
+      {
+       "id": "2",
+       "label": "He will be a great wizard."
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "wh-song-q4",
+     "prompt": "What happened to Max’s black hand when he gave his magic?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The black went away, and it was just a hand"
+      },
+      {
+       "id": "1",
+       "label": "A little light came out of it"
+      },
+      {
+       "id": "2",
+       "label": "He put it in his pocket"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "wh-home",
+  "campaign": "whale-song",
+  "voiceSet": "dark-wizard",
+  "name": "Sunday in the Park",
+  "place": "The Park",
+  "families": [
+   "lake-swan",
+   "cape-puffin"
+  ],
+  "goal": "Take Max home to Oren.",
+  "item": "A box of toys",
+  "symbol": "star",
+  "intro": "Is Oren awake? Read the end of the story.",
+  "ending": "You read the whole story by yourself! Max is Max again.",
+  "requires": [
+   "wh-song"
+  ],
+  "finale": true,
+  "area": "dark-ch63",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Oren Wakes Up",
+   "pages": [
+    [
+     "A long way away, in the white hospital, the old nurse sat by Oren’s bed. She had on a white dress, the dress of a nurse, and she held his hand.",
+     "And then the song came. It came through the sea and the land, through the walls of the hospital, very low. Only the nurse heard it. She knew it at once."
+    ],
+    [
+     "Oren opened his eyes.",
+     "His face was not grey now. His hands were warm. He sat up in his bed and looked at the nurse. “Where am I?” he said. “And where is Max?”",
+     "“He went to find the whale,” said the nurse. And she began to cry and laugh at the same time."
+    ],
+    [
+     "In the deep sea, the manta ray carried the ball of air up again, all the way to the ice. The old penguin king and all the other penguins were there. The little penguins jumped all over Max.",
+     "The ball of air was as big as before. But it was not Max’s magic any more. It was the whale’s song that held it."
+    ],
+    [
+     "They flew home all night. Max sat behind Artus on Pip’s back, and he looked down at the sea all the way. But now he was not afraid of it.",
+     "“No more magic,” said Artus. “Are you sad?”",
+     "Max looked at his hand. His white, clean hand. “No,” he said. “I have two hands now. That is a lot of magic for one old man.”"
+    ],
+    [
+     "In the morning, they came down on the roof of the hospital. Oren was at the window. And when he saw Max, he put out his hands.",
+     "“You came,” said Oren. “When I was ill, you came for me.”",
+     "“Yes,” said Max. “Somebody had to.”"
+    ]
+   ],
+   "stretch": [
+    "carried",
+    "manta",
+    "penguin",
+    "penguins",
+    "ray"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-home-a.webp",
+    "assets/adventures/dark-wizard/wh-home-a.webp",
+    "assets/adventures/dark-wizard/wh-home-a.webp",
+    "assets/adventures/dark-wizard/wh-home-a.webp",
+    "assets/adventures/dark-wizard/wh-home-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-home-m1",
+     "prompt": "How did the nurse know that Max had found the whale?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She heard the whale’s song, and she knew it at once"
+      },
+      {
+       "id": "1",
+       "label": "Oren told her"
+      },
+      {
+       "id": "2",
+       "label": "Max came to the window"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "wh-home-m2",
+     "prompt": "What did the old nurse have on?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A white dress, the dress of a nurse"
+      },
+      {
+       "id": "1",
+       "label": "A brown jacket"
+      },
+      {
+       "id": "2",
+       "label": "A blue skirt"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "dress"
+    },
+    {
+     "id": "wh-home-m3",
+     "prompt": "Is Max sad that he has no more magic?",
+     "options": [
+      {
+       "id": "0",
+       "label": "No. He has two hands now, and that is a lot of magic"
+      },
+      {
+       "id": "1",
+       "label": "Yes, because he can’t make toys now"
+      },
+      {
+       "id": "2",
+       "label": "He is too tired to know"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Sunday in the Park",
+   "targets": [
+    "dress",
+    "skirt"
+   ],
+   "pages": [
+    [
+     "The next Sunday, everybody went to the park for a picnic. Grandma came in her best blue skirt. Gus said she looked very young, and Grandma told him to be quiet, but she smiled.",
+     "Gus came with a basket of food. Pip and Jet came, and Rubi, and Sunny, and all the little sky dragons."
+    ],
+    [
+     "The little girl from the swing was there too, in a pink dress. She had a big smile and no front teeth.",
+     "She ran up to Max. “Old man!” she said. “Your hand! It isn’t black now!”",
+     "“No,” said Max. “I gave the black away.”"
+    ],
+    [
+     "Oren sat in the sun with the old nurse. She had a new dress for the picnic, a green one. They told each other about the school by the sea, and about the children they knew long ago. Some of those children were old now. Some were not here any more."
+    ],
+    [
+     "Max had a big box with him. In the box there were toys, all made of wood, with no magic at all. An orangutan. A red panda. A penguin with a gold neck, and a seahorse. And a very, very big whale.",
+     "“For the children,” said Max. “In the hospital. They need something to play with.”"
+    ],
+    [
+     "After the picnic, Max went on the swing, and the little girl pushed him. Grandma sat on the slide in her skirt and came down it, very fast, and everybody laughed.",
+     "Jet sat with Artus in the grass. “Do you think Max is good now?” he asked.",
+     "“I think he is Max now,” said Artus. “That is better.”"
+    ],
+    [
+     "That evening, the red panda sat in the big tree by Oren’s tower. Max sat under it, with his new hand on its soft fur.",
+     "But up in the sky, a long way away, a grey cloud went across the stars. Very slowly. Like something that was looking for something."
+    ]
+   ],
+   "stretch": [
+    "basket",
+    "neck",
+    "orangutan",
+    "panda",
+    "penguin",
+    "seahorse",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/wh-home-b.webp",
+    "assets/adventures/dark-wizard/wh-home-b.webp",
+    "assets/adventures/dark-wizard/wh-home-b.webp",
+    "assets/adventures/dark-wizard/wh-home-b.webp",
+    "assets/adventures/dark-wizard/wh-home-b.webp",
+    "assets/adventures/dark-wizard/wh-home-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "wh-home-q1",
+     "prompt": "Why did Grandma tell Gus to be quiet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He said she looked very young in her best blue skirt"
+      },
+      {
+       "id": "1",
+       "label": "He ate all the food"
+      },
+      {
+       "id": "2",
+       "label": "He was too loud at the picnic"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "skirt"
+    },
+    {
+     "id": "wh-home-q2",
+     "prompt": "Who came to the picnic in a pink dress?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The little girl from the swing"
+      },
+      {
+       "id": "1",
+       "label": "The old nurse"
+      },
+      {
+       "id": "2",
+       "label": "Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "dress"
+    },
+    {
+     "id": "wh-home-q3",
+     "prompt": "Why did Max make toys with no magic for the children in the hospital?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He has no magic now, and the children need something to play with"
+      },
+      {
+       "id": "1",
+       "label": "The children asked him for a whale"
+      },
+      {
+       "id": "2",
+       "label": "Grandma told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "wh-home-q4",
+     "prompt": "Artus says Max is Max now. What does he mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max is not Grax or the toy maker now, he is himself"
+      },
+      {
+       "id": "1",
+       "label": "Max has a new name"
+      },
+      {
+       "id": "2",
+       "label": "Max is a boy again"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -13862,6 +17678,48 @@
    "tm-zoo",
    "tm-den",
    "tm-end"
+  ]
+ },
+ {
+  "id": "max-week",
+  "name": "A Week with Max",
+  "shortName": "Week with Max",
+  "scene": "assets/adventures/dark-wizard/mx-sun-b.webp",
+  "coverAlt": "Old Max sits under the big tree by the tower, and the red panda sits next to him.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Max lives in Oren’s tower, and he will not eat or talk. Seven days, seven small steps.",
+  "ending": "You finished chapter 15! The red panda stayed with Max, but Oren fell ill.",
+  "prize": "Friend of an Old Toy Maker",
+  "missions": [
+   "mx-mon",
+   "mx-tue",
+   "mx-wed",
+   "mx-thu",
+   "mx-fri",
+   "mx-sat",
+   "mx-sun"
+  ]
+ },
+ {
+  "id": "whale-song",
+  "name": "The Song of the Whale",
+  "shortName": "Song of the Whale",
+  "scene": "assets/adventures/dark-wizard/wh-song-b.webp",
+  "coverAlt": "The old whale looks at Max in the deep sea, and light goes out of his hand.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Oren’s magic is going out. Only something as old as the sea can help him.",
+  "ending": "You read the whole story by yourself! Oren is awake, and Max is Max again.",
+  "prize": "Finder of the Old Whale",
+  "missions": [
+   "wh-ill",
+   "wh-nurse",
+   "wh-ice",
+   "wh-water",
+   "wh-deep",
+   "wh-song",
+   "wh-home"
   ]
  }
 ];
