@@ -189,9 +189,16 @@
         "Big Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "88e6efe97b39e52e42d1c6b12dd1eaff4a20bc649caf508807571211c2a6c399",
+      "generatedAt": "2026-12-13T15:51:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-wed-a",
