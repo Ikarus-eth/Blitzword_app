@@ -216,9 +216,16 @@
         "red panda outside"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6f205539e9bc6bc839619804a4fa989b41a81f11ede554fb3384e5b43e2d5de4",
+      "generatedAt": "2026-12-13T15:53:59+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-wed-b",
