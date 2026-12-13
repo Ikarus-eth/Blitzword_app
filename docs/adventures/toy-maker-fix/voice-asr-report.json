@@ -1,0 +1,72 @@
+{
+ "voice": "af_heart",
+ "checked": 6,
+ "matched": 3,
+ "mismatches": [
+  {
+   "id": "story:dark-wizard:w:seat",
+   "word": "seat",
+   "heard": "Azid.",
+   "match": false,
+   "confidence": -0.975
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard": "Evorns.",
+   "match": false,
+   "confidence": -0.86
+  },
+  {
+   "id": "story:dark-wizard:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.476
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:jet's",
+   "word": "Jet's",
+   "heard": "Jets.",
+   "match": true,
+   "confidence": -0.541
+  },
+  {
+   "id": "story:dark-wizard:w:friendly",
+   "word": "friendly",
+   "heard": "Friendly.",
+   "match": true,
+   "confidence": -0.523
+  },
+  {
+   "id": "story:dark-wizard:w:seat",
+   "word": "seat",
+   "heard": "Azid.",
+   "match": false,
+   "confidence": -0.975
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard": "Evorns.",
+   "match": false,
+   "confidence": -0.86
+  },
+  {
+   "id": "story:dark-wizard:w:far",
+   "word": "far",
+   "heard": "Sorry.",
+   "match": false,
+   "confidence": -0.476
+  },
+  {
+   "id": "story:dark-wizard:w:doll's",
+   "word": "doll's",
+   "heard": "Dolls.",
+   "match": true,
+   "confidence": -0.514
+  }
+ ]
+}

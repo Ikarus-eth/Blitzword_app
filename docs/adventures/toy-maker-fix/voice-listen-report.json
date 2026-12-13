@@ -1,0 +1,59 @@
+{
+ "model": "whisper small.en",
+ "checked": 6,
+ "matched_in_group": 5,
+ "matched_either": 5,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:far",
+   "word": "far",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:jet's",
+   "word": "Jet's",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:friendly",
+   "word": "friendly",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seat",
+   "word": "seat",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:far",
+   "word": "far",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:doll's",
+   "word": "doll's",
+   "heard_in_group": "Jets, Friendly, S-EAT, Vorns, Thar, Dolls",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}
