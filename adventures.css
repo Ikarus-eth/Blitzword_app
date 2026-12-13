@@ -149,6 +149,7 @@
 .storyNav .storyWait{position:relative;overflow:hidden;opacity:.75;cursor:default}.storyNav .storyWait::after{content:'';position:absolute;inset:0;background:#3f7a4a55;pointer-events:none;transform-origin:left;transform:scaleX(0);animation:storyWait var(--story-wait,10s) linear var(--story-waited,0s) forwards}@keyframes storyWait{to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){.storyNav .storyWait::after{animation:none}}
 .storyNav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}.storyNav .greenButton{font-size:21px;min-height:56px;padding:10px 26px}.storyNav .secondaryButton{font-size:19px;min-height:52px}
 .storyCamp{display:block;margin:16px auto 0;min-height:44px}
+.storyMic{display:block;margin:14px 0 4px;min-height:48px;padding:8px 18px;border-radius:999px;border:2px solid #b9ab84;background:#fffaf0;color:#4a4130;font:600 18px/1.2 var(--reading-font);cursor:pointer}.storyMic.recording{border-color:#b33a2e;color:#8c2a20;background:#fff1ec}.storyMic.recording::first-letter{color:#d23b2c}.storyMic:disabled{opacity:.6}.storyMicTip{font-size:16px;margin-top:2px}
 .storyLookback{background:#f4ead3;border-radius:12px;padding:12px 16px;margin:0 0 16px;font:19px/1.5 var(--reading-font)}.storyLookback strong{display:block}.storyLookbackQuestion{margin:4px 0 0;font-size:22px}
 .storyQuestion{font:clamp(23px,2.2vw,29px)/1.6 var(--reading-font);margin:0 0 16px}
 .storyAnswers{display:grid;gap:10px}.storyAnswer{text-align:left;font:21px/1.4 var(--reading-font);min-height:60px;padding:12px 16px}
