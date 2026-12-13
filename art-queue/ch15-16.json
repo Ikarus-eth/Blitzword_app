@@ -1,6 +1,6 @@
 {
   "batch": "ch15-16",
-  "for": "claude/ch15-16-story",
+  "for": "main",
   "output": {
     "width": 1248,
     "height": 832,
@@ -141,9 +141,9 @@
         "Big Jet"
       ],
       "mustNotShow": [],
-      "status": "needs-review",
-      "attempts": 3,
-      "notes": "First two showed Pip instead of Jet. Third fixed Jet but Max has a black glove on the right hand instead of his bare black left hand."
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Show Max's bare left hand, black like coal, reaching out of the window; no glove on either hand. Big Jet (red, green wings, like jet-stage-1) next to Artus, not Pip."
     },
     {
       "id": "mx-tue-a",
