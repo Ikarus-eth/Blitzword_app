@@ -493,9 +493,16 @@
         "Pip and Big Jet flying"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2d7be366eef8f58a9bf97e8a6e6ef791924c1bef9c6bfb21a3e213a5e3b4a15c",
+      "generatedAt": "2026-12-13T16:12:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-ill-b",
