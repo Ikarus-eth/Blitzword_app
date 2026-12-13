@@ -11,7 +11,7 @@ function boot(saved,options={}){
  const schedule=(fn,ms)=>(jobs.set(++uid,{fn,time:now+ms}),uid);
  window.localStorage=storage;
  window.BlitzEnemyArt=require(root+'enemy-art');
- window.BlitzApprovedEnemies=require(root+'assets/enemies/approved-20261129/roster');
+ window.BlitzApprovedEnemies=require(root+'assets/enemies/approved-20261213/roster');
  if(options.storyVoice)window.BlitzStoryVoice={clips:options.storyVoice};
  if(options.storyRecorder)window.BlitzStoryRecorder=options.storyRecorder;
  window.matchMedia=()=>({matches:!!options.reducedMotion,addEventListener(){},removeEventListener(){}});
@@ -1354,7 +1354,7 @@ console.log('PASS 11 expansion lessons: speech, numbers, capitals, legacy sat an
 {
  const s=Core.migrate(Core.fresh());s.profile.name='Reader';s.assessment.done=true;
  let ui=boot(s,{adventures:true});ui.click(ui.get('adventureHub').querySelector('.bookLauncher'));
- assert.equal(ui.get('creatureBook').querySelectorAll(".creatureTile").length,96);
+ assert.equal(ui.get('creatureBook').querySelectorAll(".creatureTile").length,108);// twelve batch-4 creatures joined 13 December 2026
  for(const e of Content.newEnemies.filter(e=>!Core.Adventure.findMission(e.id))){ui.click(ui.get('creatureBook').querySelector('[data-family="'+e.id+'"]'));assert.match(ui.get('creatureDetail').textContent,/A future chapter/);assert.ok(![...ui.get('creatureDetail').querySelectorAll('button')].some(b=>b.textContent==='Find this path'||b.textContent==='Choose for my team'));}
  Core.Adventure.reveal(s,'snow-owl',0);s.expedition.book['snow-owl'].studied=true;
  ui=boot(s,{adventures:true,heldNarration:true});ui.click(ui.get('adventureHub').querySelector('.bookLauncher'));ui.click(ui.get('creatureBook').querySelector('[data-family="snow-owl"]'));
