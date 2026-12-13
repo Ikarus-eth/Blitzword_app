@@ -466,9 +466,16 @@
         "football"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f10e60b19d9b549306d46d6e15089daf97246d933b65d379bbcec184425fe7be",
+      "generatedAt": "2026-12-13T16:11:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-ill-a",
