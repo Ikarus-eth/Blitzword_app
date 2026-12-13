@@ -51,14 +51,21 @@
         "white dress"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "919d54883586edc9e13ca526a7c831defdf4baca1c52356c217e2c12e55d6ca4",
+      "generatedAt": "2026-12-13T15:38:51+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "park-girl",
