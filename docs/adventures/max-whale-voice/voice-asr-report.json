@@ -1,0 +1,947 @@
+{
+ "voice": "af_heart",
+ "checked": 104,
+ "matched": 74,
+ "mismatches": [
+  {
+   "id": "story:dark-wizard:w:tidy",
+   "word": "tidy",
+   "heard": "tighty",
+   "match": false,
+   "confidence": -0.672
+  },
+  {
+   "id": "story:dark-wizard:w:sock",
+   "word": "sock",
+   "heard": "is locked.",
+   "match": false,
+   "confidence": -0.681
+  },
+  {
+   "id": "story:dark-wizard:w:fork",
+   "word": "fork",
+   "heard": "If work.",
+   "match": false,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:dark-wizard:w:park",
+   "word": "park",
+   "heard": "Mark.",
+   "match": false,
+   "confidence": -0.408
+  },
+  {
+   "id": "story:dark-wizard:w:drive",
+   "word": "drive",
+   "heard": "drives.",
+   "match": false,
+   "confidence": -0.69
+  },
+  {
+   "id": "story:dark-wizard:w:they're",
+   "word": "they're",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.356
+  },
+  {
+   "id": "story:dark-wizard:w:fairy",
+   "word": "fairy",
+   "heard": "Very.",
+   "match": false,
+   "confidence": -0.786
+  },
+  {
+   "id": "story:dark-wizard:w:whale",
+   "word": "whale",
+   "heard": "Well.",
+   "match": false,
+   "confidence": -1.031
+  },
+  {
+   "id": "story:dark-wizard:w:you've",
+   "word": "you've",
+   "heard": "You have...",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:dark-wizard:w:skirt",
+   "word": "skirt",
+   "heard": "Is Gert.",
+   "match": false,
+   "confidence": -0.436
+  },
+  {
+   "id": "story:dark-wizard:w:sits",
+   "word": "sits",
+   "heard": "Is it?",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:dark-wizard:w:foxes",
+   "word": "foxes",
+   "heard": "of boxes.",
+   "match": false,
+   "confidence": -0.809
+  },
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard": "A C is.",
+   "match": false,
+   "confidence": -0.779
+  },
+  {
+   "id": "story:dark-wizard:w:rains",
+   "word": "rains",
+   "heard": "Brains.",
+   "match": false,
+   "confidence": -0.696
+  },
+  {
+   "id": "story:dark-wizard:w:socks",
+   "word": "socks",
+   "heard": "Is Ox.",
+   "match": false,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:dark-wizard:w:boots",
+   "word": "boots",
+   "heard": "Boats.",
+   "match": false,
+   "confidence": -0.89
+  },
+  {
+   "id": "story:dark-wizard:w:lions",
+   "word": "lions",
+   "heard": "Alliance.",
+   "match": false,
+   "confidence": -0.47
+  },
+  {
+   "id": "story:dark-wizard:w:sloth",
+   "word": "sloth",
+   "heard": "is Loth.",
+   "match": false,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:dark-wizard:w:shell",
+   "word": "shell",
+   "heard": "Ishael",
+   "match": false,
+   "confidence": -0.799
+  },
+  {
+   "id": "story:dark-wizard:w:toucan",
+   "word": "toucan",
+   "heard": "2 can.",
+   "match": false,
+   "confidence": -0.638
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard": "Evorns.",
+   "match": false,
+   "confidence": -0.871
+  },
+  {
+   "id": "story:dark-wizard:w:coats",
+   "word": "coats",
+   "heard": "and codes.",
+   "match": false,
+   "confidence": -1.16
+  },
+  {
+   "id": "story:dark-wizard:w:sings",
+   "word": "sings",
+   "heard": "It's things.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:mum",
+   "word": "mum",
+   "heard": "Mom.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:walks",
+   "word": "walks",
+   "heard": "Wux",
+   "match": false,
+   "confidence": -0.852
+  },
+  {
+   "id": "story:dark-wizard:w:hears",
+   "word": "hears",
+   "heard": "Here's...",
+   "match": false,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:dark-wizard:w:seahorses",
+   "word": "seahorses",
+   "heard": "I see horses.",
+   "match": false,
+   "confidence": -0.459
+  },
+  {
+   "id": "story:dark-wizard:w:seahorse",
+   "word": "seahorse",
+   "heard": "Is he horse?",
+   "match": false,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:dark-wizard:w:narwhal",
+   "word": "narwhal",
+   "heard": "in our wall.",
+   "match": false,
+   "confidence": -0.595
+  },
+  {
+   "id": "story:dark-wizard:w:orca",
+   "word": "orca",
+   "heard": "Vorka",
+   "match": false,
+   "confidence": -0.843
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:tidy",
+   "word": "tidy",
+   "heard": "tighty",
+   "match": false,
+   "confidence": -0.672
+  },
+  {
+   "id": "story:dark-wizard:w:bedroom",
+   "word": "bedroom",
+   "heard": "bedroom",
+   "match": true,
+   "confidence": -0.324
+  },
+  {
+   "id": "story:dark-wizard:w:squirrel",
+   "word": "squirrel",
+   "heard": "Squirrel.",
+   "match": true,
+   "confidence": -0.8
+  },
+  {
+   "id": "story:dark-wizard:w:tuesday",
+   "word": "tuesday",
+   "heard": "Tuesday.",
+   "match": true,
+   "confidence": -0.163
+  },
+  {
+   "id": "story:dark-wizard:w:bathroom",
+   "word": "bathroom",
+   "heard": "The bathroom.",
+   "match": true,
+   "confidence": -0.509
+  },
+  {
+   "id": "story:dark-wizard:w:toilet",
+   "word": "toilet",
+   "heard": "A toilet.",
+   "match": true,
+   "confidence": -0.576
+  },
+  {
+   "id": "story:dark-wizard:w:wash",
+   "word": "wash",
+   "heard": "Wash.",
+   "match": true,
+   "confidence": -0.269
+  },
+  {
+   "id": "story:dark-wizard:w:soap",
+   "word": "soap",
+   "heard": "Soap.",
+   "match": true,
+   "confidence": -0.499
+  },
+  {
+   "id": "story:dark-wizard:w:shower",
+   "word": "shower",
+   "heard": "Shower.",
+   "match": true,
+   "confidence": -0.513
+  },
+  {
+   "id": "story:dark-wizard:w:wednesday",
+   "word": "wednesday",
+   "heard": "Wednesday.",
+   "match": true,
+   "confidence": -0.139
+  },
+  {
+   "id": "story:dark-wizard:w:brush",
+   "word": "brush",
+   "heard": "Brush.",
+   "match": true,
+   "confidence": -0.9
+  },
+  {
+   "id": "story:dark-wizard:w:shirt",
+   "word": "shirt",
+   "heard": "A shirt.",
+   "match": true,
+   "confidence": -0.655
+  },
+  {
+   "id": "story:dark-wizard:w:trousers",
+   "word": "trousers",
+   "heard": "trousers",
+   "match": true,
+   "confidence": -0.438
+  },
+  {
+   "id": "story:dark-wizard:w:sock",
+   "word": "sock",
+   "heard": "is locked.",
+   "match": false,
+   "confidence": -0.681
+  },
+  {
+   "id": "story:dark-wizard:w:thursday",
+   "word": "thursday",
+   "heard": "Thursday.",
+   "match": true,
+   "confidence": -0.167
+  },
+  {
+   "id": "story:dark-wizard:w:jacket",
+   "word": "jacket",
+   "heard": "jacket.",
+   "match": true,
+   "confidence": -0.548
+  },
+  {
+   "id": "story:dark-wizard:w:boot",
+   "word": "boot",
+   "heard": "Boot.",
+   "match": true,
+   "confidence": -0.714
+  },
+  {
+   "id": "story:dark-wizard:w:friday",
+   "word": "friday",
+   "heard": "Friday.",
+   "match": true,
+   "confidence": -0.231
+  },
+  {
+   "id": "story:dark-wizard:w:bake",
+   "word": "bake",
+   "heard": "Bake.",
+   "match": true,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:dark-wizard:w:pink",
+   "word": "pink",
+   "heard": "a pink",
+   "match": true,
+   "confidence": -0.794
+  },
+  {
+   "id": "story:dark-wizard:w:fork",
+   "word": "fork",
+   "heard": "If work.",
+   "match": false,
+   "confidence": -0.518
+  },
+  {
+   "id": "story:dark-wizard:w:fewer",
+   "word": "fewer",
+   "heard": "Fewer.",
+   "match": true,
+   "confidence": -0.569
+  },
+  {
+   "id": "story:dark-wizard:w:saturday",
+   "word": "saturday",
+   "heard": "Saturday.",
+   "match": true,
+   "confidence": -0.313
+  },
+  {
+   "id": "story:dark-wizard:w:weekend",
+   "word": "weekend",
+   "heard": "weekend.",
+   "match": true,
+   "confidence": -0.378
+  },
+  {
+   "id": "story:dark-wizard:w:park",
+   "word": "park",
+   "heard": "Mark.",
+   "match": false,
+   "confidence": -0.408
+  },
+  {
+   "id": "story:dark-wizard:w:playground",
+   "word": "playground",
+   "heard": "Playground.",
+   "match": true,
+   "confidence": -0.325
+  },
+  {
+   "id": "story:dark-wizard:w:swing",
+   "word": "swing",
+   "heard": "Swing.",
+   "match": true,
+   "confidence": -0.286
+  },
+  {
+   "id": "story:dark-wizard:w:slide",
+   "word": "slide",
+   "heard": "Slide.",
+   "match": true,
+   "confidence": -0.251
+  },
+  {
+   "id": "story:dark-wizard:w:football",
+   "word": "football",
+   "heard": "Football.",
+   "match": true,
+   "confidence": -0.386
+  },
+  {
+   "id": "story:dark-wizard:w:haven't",
+   "word": "haven't",
+   "heard": "Haven't",
+   "match": true,
+   "confidence": -0.442
+  },
+  {
+   "id": "story:dark-wizard:w:hospital",
+   "word": "hospital",
+   "heard": "hospital.",
+   "match": true,
+   "confidence": -0.736
+  },
+  {
+   "id": "story:dark-wizard:w:drive",
+   "word": "drive",
+   "heard": "drives.",
+   "match": false,
+   "confidence": -0.69
+  },
+  {
+   "id": "story:dark-wizard:w:they're",
+   "word": "they're",
+   "heard": "There.",
+   "match": false,
+   "confidence": -0.356
+  },
+  {
+   "id": "story:dark-wizard:w:nurse",
+   "word": "nurse",
+   "heard": "nurse.",
+   "match": true,
+   "confidence": -0.803
+  },
+  {
+   "id": "story:dark-wizard:w:fairy",
+   "word": "fairy",
+   "heard": "Very.",
+   "match": false,
+   "confidence": -0.786
+  },
+  {
+   "id": "story:dark-wizard:w:whale",
+   "word": "whale",
+   "heard": "Well.",
+   "match": false,
+   "confidence": -1.031
+  },
+  {
+   "id": "story:dark-wizard:w:hadn't",
+   "word": "hadn't",
+   "heard": "Hadn't.",
+   "match": true,
+   "confidence": -0.426
+  },
+  {
+   "id": "story:dark-wizard:w:plane",
+   "word": "plane",
+   "heard": "A plane.",
+   "match": true,
+   "confidence": -0.34
+  },
+  {
+   "id": "story:dark-wizard:w:you've",
+   "word": "you've",
+   "heard": "You have...",
+   "match": false,
+   "confidence": -0.931
+  },
+  {
+   "id": "story:dark-wizard:w:i've",
+   "word": "i've",
+   "heard": "I've.",
+   "match": true,
+   "confidence": -0.91
+  },
+  {
+   "id": "story:dark-wizard:w:we've",
+   "word": "we've",
+   "heard": "We've.",
+   "match": true,
+   "confidence": -0.577
+  },
+  {
+   "id": "story:dark-wizard:w:you're",
+   "word": "you're",
+   "heard": "You're",
+   "match": true,
+   "confidence": -0.684
+  },
+  {
+   "id": "story:dark-wizard:w:skirt",
+   "word": "skirt",
+   "heard": "Is Gert.",
+   "match": false,
+   "confidence": -0.436
+  },
+  {
+   "id": "story:dark-wizard:w:sits",
+   "word": "sits",
+   "heard": "Is it?",
+   "match": false,
+   "confidence": -0.75
+  },
+  {
+   "id": "story:dark-wizard:w:panda",
+   "word": "panda",
+   "heard": "Panda.",
+   "match": true,
+   "confidence": -0.435
+  },
+  {
+   "id": "story:dark-wizard:w:woods",
+   "word": "woods",
+   "heard": "Woods.",
+   "match": true,
+   "confidence": -0.391
+  },
+  {
+   "id": "story:dark-wizard:w:pigs",
+   "word": "pigs",
+   "heard": "Pigs.",
+   "match": true,
+   "confidence": -0.472
+  },
+  {
+   "id": "story:dark-wizard:w:owls",
+   "word": "owls",
+   "heard": "Owls.",
+   "match": true,
+   "confidence": -0.452
+  },
+  {
+   "id": "story:dark-wizard:w:foxes",
+   "word": "foxes",
+   "heard": "of boxes.",
+   "match": false,
+   "confidence": -0.809
+  },
+  {
+   "id": "story:dark-wizard:w:jet's",
+   "word": "Jet's",
+   "heard": "Jets.",
+   "match": true,
+   "confidence": -0.575
+  },
+  {
+   "id": "story:dark-wizard:w:dirty",
+   "word": "dirty",
+   "heard": "Dirty.",
+   "match": true,
+   "confidence": -0.458
+  },
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard": "A C is.",
+   "match": false,
+   "confidence": -0.779
+  },
+  {
+   "id": "story:dark-wizard:w:rains",
+   "word": "rains",
+   "heard": "Brains.",
+   "match": false,
+   "confidence": -0.696
+  },
+  {
+   "id": "story:dark-wizard:w:hairs",
+   "word": "hairs",
+   "heard": "Hairs.",
+   "match": true,
+   "confidence": -0.489
+  },
+  {
+   "id": "story:dark-wizard:w:socks",
+   "word": "socks",
+   "heard": "Is Ox.",
+   "match": false,
+   "confidence": -0.626
+  },
+  {
+   "id": "story:dark-wizard:w:boots",
+   "word": "boots",
+   "heard": "Boats.",
+   "match": false,
+   "confidence": -0.89
+  },
+  {
+   "id": "story:dark-wizard:w:jackets",
+   "word": "jackets",
+   "heard": "jackets",
+   "match": true,
+   "confidence": -0.696
+  },
+  {
+   "id": "story:dark-wizard:w:grandpa",
+   "word": "grandpa",
+   "heard": "Grandpa.",
+   "match": true,
+   "confidence": -0.459
+  },
+  {
+   "id": "story:dark-wizard:w:meerkats",
+   "word": "meerkats",
+   "heard": "Meerkats",
+   "match": true,
+   "confidence": -0.838
+  },
+  {
+   "id": "story:dark-wizard:w:meerkat",
+   "word": "meerkat",
+   "heard": "Meerkat",
+   "match": true,
+   "confidence": -0.804
+  },
+  {
+   "id": "story:dark-wizard:w:stands",
+   "word": "stands",
+   "heard": "It stands.",
+   "match": true,
+   "confidence": -0.356
+  },
+  {
+   "id": "story:dark-wizard:w:lions",
+   "word": "lions",
+   "heard": "Alliance.",
+   "match": false,
+   "confidence": -0.47
+  },
+  {
+   "id": "story:dark-wizard:w:sloth",
+   "word": "sloth",
+   "heard": "is Loth.",
+   "match": false,
+   "confidence": -0.483
+  },
+  {
+   "id": "story:dark-wizard:w:gorilla",
+   "word": "gorilla",
+   "heard": "Gorilla.",
+   "match": true,
+   "confidence": -0.777
+  },
+  {
+   "id": "story:dark-wizard:w:gorillas",
+   "word": "gorillas",
+   "heard": "Gorillas.",
+   "match": true,
+   "confidence": -0.569
+  },
+  {
+   "id": "story:dark-wizard:w:rainy",
+   "word": "rainy",
+   "heard": "Rainy.",
+   "match": true,
+   "confidence": -0.372
+  },
+  {
+   "id": "story:dark-wizard:w:shell",
+   "word": "shell",
+   "heard": "Ishael",
+   "match": false,
+   "confidence": -0.799
+  },
+  {
+   "id": "story:dark-wizard:w:butter",
+   "word": "butter",
+   "heard": "Butter.",
+   "match": true,
+   "confidence": -0.51
+  },
+  {
+   "id": "story:dark-wizard:w:toucan",
+   "word": "toucan",
+   "heard": "2 can.",
+   "match": false,
+   "confidence": -0.638
+  },
+  {
+   "id": "story:dark-wizard:w:ropes",
+   "word": "ropes",
+   "heard": "Ropes.",
+   "match": true,
+   "confidence": -0.377
+  },
+  {
+   "id": "story:dark-wizard:w:pond",
+   "word": "pond",
+   "heard": "The pond.",
+   "match": true,
+   "confidence": -0.825
+  },
+  {
+   "id": "story:dark-wizard:w:platypus",
+   "word": "platypus",
+   "heard": "Platypus.",
+   "match": true,
+   "confidence": -0.699
+  },
+  {
+   "id": "story:dark-wizard:w:lays",
+   "word": "lays",
+   "heard": "Lays.",
+   "match": true,
+   "confidence": -0.374
+  },
+  {
+   "id": "story:dark-wizard:w:rope",
+   "word": "rope",
+   "heard": "Rope.",
+   "match": true,
+   "confidence": -0.299
+  },
+  {
+   "id": "story:dark-wizard:w:dad",
+   "word": "dad",
+   "heard": "Dad.",
+   "match": true,
+   "confidence": -0.301
+  },
+  {
+   "id": "story:dark-wizard:w:panda's",
+   "word": "panda's",
+   "heard": "Pandas",
+   "match": true,
+   "confidence": -0.331
+  },
+  {
+   "id": "story:dark-wizard:w:theirs",
+   "word": "theirs",
+   "heard": "Theirs.",
+   "match": true,
+   "confidence": -0.638
+  },
+  {
+   "id": "story:dark-wizard:w:doctors",
+   "word": "doctors",
+   "heard": "Doctors.",
+   "match": true,
+   "confidence": -0.756
+  },
+  {
+   "id": "story:dark-wizard:w:vorn's",
+   "word": "Vorn's",
+   "heard": "Evorns.",
+   "match": false,
+   "confidence": -0.871
+  },
+  {
+   "id": "story:dark-wizard:w:coats",
+   "word": "coats",
+   "heard": "and codes.",
+   "match": false,
+   "confidence": -1.16
+  },
+  {
+   "id": "story:dark-wizard:w:hummingbird",
+   "word": "hummingbird",
+   "heard": "hummingbird",
+   "match": true,
+   "confidence": -0.232
+  },
+  {
+   "id": "story:dark-wizard:w:drives",
+   "word": "drives",
+   "heard": "drives.",
+   "match": true,
+   "confidence": -0.72
+  },
+  {
+   "id": "story:dark-wizard:w:bakes",
+   "word": "bakes",
+   "heard": "Bakes.",
+   "match": true,
+   "confidence": -0.27
+  },
+  {
+   "id": "story:dark-wizard:w:news",
+   "word": "news",
+   "heard": "News.",
+   "match": true,
+   "confidence": -0.398
+  },
+  {
+   "id": "story:dark-wizard:w:ship",
+   "word": "ship",
+   "heard": "Ship.",
+   "match": true,
+   "confidence": -0.811
+  },
+  {
+   "id": "story:dark-wizard:w:sings",
+   "word": "sings",
+   "heard": "It's things.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:mum",
+   "word": "mum",
+   "heard": "Mom.",
+   "match": false,
+   "confidence": -0.565
+  },
+  {
+   "id": "story:dark-wizard:w:penguins",
+   "word": "penguins",
+   "heard": "Penguins",
+   "match": true,
+   "confidence": -0.29
+  },
+  {
+   "id": "story:dark-wizard:w:penguin",
+   "word": "penguin",
+   "heard": "Penguin",
+   "match": true,
+   "confidence": -0.259
+  },
+  {
+   "id": "story:dark-wizard:w:swims",
+   "word": "swims",
+   "heard": "It swims.",
+   "match": true,
+   "confidence": -0.256
+  },
+  {
+   "id": "story:dark-wizard:w:walks",
+   "word": "walks",
+   "heard": "Wux",
+   "match": false,
+   "confidence": -0.852
+  },
+  {
+   "id": "story:dark-wizard:w:walrus",
+   "word": "walrus",
+   "heard": "Walrus.",
+   "match": true,
+   "confidence": -0.35
+  },
+  {
+   "id": "story:dark-wizard:w:hears",
+   "word": "hears",
+   "heard": "Here's...",
+   "match": false,
+   "confidence": -0.495
+  },
+  {
+   "id": "story:dark-wizard:w:horses",
+   "word": "horses",
+   "heard": "Horses.",
+   "match": true,
+   "confidence": -0.828
+  },
+  {
+   "id": "story:dark-wizard:w:seahorses",
+   "word": "seahorses",
+   "heard": "I see horses.",
+   "match": false,
+   "confidence": -0.459
+  },
+  {
+   "id": "story:dark-wizard:w:seahorse",
+   "word": "seahorse",
+   "heard": "Is he horse?",
+   "match": false,
+   "confidence": -0.423
+  },
+  {
+   "id": "story:dark-wizard:w:jellyfish",
+   "word": "jellyfish",
+   "heard": "Jellyfish.",
+   "match": true,
+   "confidence": -0.307
+  },
+  {
+   "id": "story:dark-wizard:w:anglerfish",
+   "word": "anglerfish",
+   "heard": "Angler fish.",
+   "match": true,
+   "confidence": -0.361
+  },
+  {
+   "id": "story:dark-wizard:w:manta",
+   "word": "manta",
+   "heard": "Manta",
+   "match": true,
+   "confidence": -0.35
+  },
+  {
+   "id": "story:dark-wizard:w:ray",
+   "word": "ray",
+   "heard": "Ray.",
+   "match": true,
+   "confidence": -0.62
+  },
+  {
+   "id": "story:dark-wizard:w:bodies",
+   "word": "bodies",
+   "heard": "bodies.",
+   "match": true,
+   "confidence": -0.756
+  },
+  {
+   "id": "story:dark-wizard:w:whale's",
+   "word": "whale's",
+   "heard": "Whales.",
+   "match": true,
+   "confidence": -0.573
+  },
+  {
+   "id": "story:dark-wizard:w:narwhal",
+   "word": "narwhal",
+   "heard": "in our wall.",
+   "match": false,
+   "confidence": -0.595
+  },
+  {
+   "id": "story:dark-wizard:w:orca",
+   "word": "orca",
+   "heard": "Vorka",
+   "match": false,
+   "confidence": -0.843
+  }
+ ]
+}

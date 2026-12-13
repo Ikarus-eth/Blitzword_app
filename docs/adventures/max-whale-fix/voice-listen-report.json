@@ -1,0 +1,24 @@
+{
+ "model": "whisper small.en",
+ "checked": 1,
+ "matched_in_group": 0,
+ "matched_either": 0,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard_in_group": "SCs",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "heard_in_group": "SCs",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ]
+}

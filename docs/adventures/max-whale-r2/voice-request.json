@@ -1,0 +1,375 @@
+{
+ "version": "dark-wizard-ch1516-20261213-r2",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1516-r2",
+ "say": {},
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:older",
+   "text": "older"
+  },
+  {
+   "id": "m:older",
+   "text": "Older means more old."
+  },
+  {
+   "id": "w:stayed",
+   "text": "stayed"
+  },
+  {
+   "id": "m:stayed",
+   "text": "Stayed means did not go away."
+  },
+  {
+   "id": "m:softly",
+   "text": "Softly means in a quiet, gentle way."
+  },
+  {
+   "id": "w:watched",
+   "text": "watched"
+  },
+  {
+   "id": "m:watched",
+   "text": "Watched means looked at something for a while."
+  },
+  {
+   "id": "m:carried",
+   "text": "Carried means took something in your hands or mouth from one place to another."
+  },
+  {
+   "id": "w:carefully",
+   "text": "carefully"
+  },
+  {
+   "id": "m:carefully",
+   "text": "Carefully means slowly and with care, so nothing goes wrong."
+  },
+  {
+   "id": "q:mx-mon-q3",
+   "text": "Why did Max make so many toys?"
+  },
+  {
+   "id": "q:mx-tue-m1",
+   "text": "Why did Jet put his nose up in the air?"
+  },
+  {
+   "id": "q:mx-tue-m3",
+   "text": "Why did Jet laugh so much in the bathroom?"
+  },
+  {
+   "id": "w:washed",
+   "text": "washed"
+  },
+  {
+   "id": "m:washed",
+   "text": "Washed means made clean with water."
+  },
+  {
+   "id": "w:started",
+   "text": "started"
+  },
+  {
+   "id": "m:started",
+   "text": "Started means began."
+  },
+  {
+   "id": "w:quietly",
+   "text": "quietly"
+  },
+  {
+   "id": "m:quietly",
+   "text": "Quietly means with very little sound."
+  },
+  {
+   "id": "m:sang",
+   "text": "Sang is the word for sing when it happened before now."
+  },
+  {
+   "id": "w:eaten",
+   "text": "eaten"
+  },
+  {
+   "id": "m:eaten",
+   "text": "Eaten is a word for ate. He had not eaten for three days."
+  },
+  {
+   "id": "q:mx-tue-q1",
+   "text": "Why did Max say no to the shower at first?"
+  },
+  {
+   "id": "q:mx-tue-q3",
+   "text": "How did Oren know Max’s song?"
+  },
+  {
+   "id": "w:twice",
+   "text": "twice"
+  },
+  {
+   "id": "m:twice",
+   "text": "Twice means two times."
+  },
+  {
+   "id": "w:stuck",
+   "text": "stuck"
+  },
+  {
+   "id": "m:stuck",
+   "text": "Stuck means it can not move."
+  },
+  {
+   "id": "q:mx-wed-m1",
+   "text": "Why did Artus need a brush?"
+  },
+  {
+   "id": "w:gently",
+   "text": "gently"
+  },
+  {
+   "id": "m:gently",
+   "text": "Gently means in a soft, kind way."
+  },
+  {
+   "id": "w:moved",
+   "text": "moved"
+  },
+  {
+   "id": "m:moved",
+   "text": "Moved means went from one place to another."
+  },
+  {
+   "id": "w:badly",
+   "text": "badly"
+  },
+  {
+   "id": "m:badly",
+   "text": "Badly means not well. He sang badly."
+  },
+  {
+   "id": "q:mx-wed-q1",
+   "text": "How do we know the coat was very important to Max?"
+  },
+  {
+   "id": "w:important",
+   "text": "important"
+  },
+  {
+   "id": "w:wore",
+   "text": "wore"
+  },
+  {
+   "id": "q:mx-thu-m3",
+   "text": "What did Oren do with his money in the shop?"
+  },
+  {
+   "id": "q:mx-thu-q1",
+   "text": "Why did the animals at the zoo run away?"
+  },
+  {
+   "id": "w:loud",
+   "text": "loud"
+  },
+  {
+   "id": "m:loud",
+   "text": "Loud means with a lot of sound."
+  },
+  {
+   "id": "w:surprised",
+   "text": "surprised"
+  },
+  {
+   "id": "m:surprised",
+   "text": "Surprised means you did not think that would happen."
+  },
+  {
+   "id": "q:mx-fri-m3",
+   "text": "How did Grandma know that Max could bake?"
+  },
+  {
+   "id": "q:mx-fri-q2",
+   "text": "Why did Max cut his piece in two?"
+  },
+  {
+   "id": "q:mx-fri-q4",
+   "text": "What is Max sad about?"
+  },
+  {
+   "id": "w:flat",
+   "text": "flat"
+  },
+  {
+   "id": "m:flat",
+   "text": "Flat means with no bumps, like a table."
+  },
+  {
+   "id": "q:mx-sat-q2",
+   "text": "Why did Max put his black hand in his pocket?"
+  },
+  {
+   "id": "q:mx-sat-q4",
+   "text": "Why was Max’s laugh important to Artus?"
+  },
+  {
+   "id": "w:louder",
+   "text": "louder"
+  },
+  {
+   "id": "w:worked",
+   "text": "worked"
+  },
+  {
+   "id": "m:worked",
+   "text": "Worked means did a job."
+  },
+  {
+   "id": "w:front",
+   "text": "front"
+  },
+  {
+   "id": "m:front",
+   "text": "The front is the part that goes first."
+  },
+  {
+   "id": "q:mx-sun-m2",
+   "text": "Why did Max make a bike for Artus?"
+  },
+  {
+   "id": "q:mx-sun-m3",
+   "text": "How did Max help Artus to ride the bike?"
+  },
+  {
+   "id": "m:wrong",
+   "text": "Wrong means not right."
+  },
+  {
+   "id": "q:mx-sun-q1",
+   "text": "Why was nobody angry when Max played football so badly?"
+  },
+  {
+   "id": "q:mx-sun-q2",
+   "text": "Why was it important that the red panda sat down next to Max?"
+  },
+  {
+   "id": "q:mx-sun-q4",
+   "text": "Why did Oren say sorry to Max?"
+  },
+  {
+   "id": "w:listened",
+   "text": "listened"
+  },
+  {
+   "id": "m:listened",
+   "text": "Listened means used your ears to hear something on purpose."
+  },
+  {
+   "id": "q:wh-ill-q1",
+   "text": "Why did Max not know what to say when the doctor asked if he was Oren’s son?"
+  },
+  {
+   "id": "q:wh-ill-q3",
+   "text": "Why can’t the doctor find what is wrong with Oren?"
+  },
+  {
+   "id": "q:wh-ill-q4",
+   "text": "How do we know that the animals are not afraid of Max now?"
+  },
+  {
+   "id": "w:teaches",
+   "text": "teaches"
+  },
+  {
+   "id": "q:wh-nurse-m2",
+   "text": "How did the old nurse know what was wrong with Oren?"
+  },
+  {
+   "id": "q:wh-nurse-q2",
+   "text": "Why did Max ask about the whale when he was a boy?"
+  },
+  {
+   "id": "w:colder",
+   "text": "colder"
+  },
+  {
+   "id": "m:colder",
+   "text": "Colder means more cold."
+  },
+  {
+   "id": "w:onto",
+   "text": "onto"
+  },
+  {
+   "id": "m:onto",
+   "text": "Onto means to a place on top of something."
+  },
+  {
+   "id": "q:wh-ice-q1",
+   "text": "Why did the penguin sit on Max’s boot?"
+  },
+  {
+   "id": "q:wh-ice-q4",
+   "text": "How did Max show the walrus that he could go down?"
+  },
+  {
+   "id": "q:wh-water-q1",
+   "text": "How did the seahorse show them the way?"
+  },
+  {
+   "id": "q:wh-water-q4",
+   "text": "Why did Max never see how beautiful the sea was?"
+  },
+  {
+   "id": "w:lived",
+   "text": "lived"
+  },
+  {
+   "id": "m:lived",
+   "text": "Lived means had a home in a place."
+  },
+  {
+   "id": "w:closer",
+   "text": "closer"
+  },
+  {
+   "id": "m:closer",
+   "text": "Closer means more near."
+  },
+  {
+   "id": "q:wh-deep-m3",
+   "text": "Why did Jet put his fire out at once?"
+  },
+  {
+   "id": "q:wh-deep-q3",
+   "text": "How did the manta ray help Max?"
+  },
+  {
+   "id": "w:ray's",
+   "text": "ray's"
+  },
+  {
+   "id": "w:waited",
+   "text": "waited"
+  },
+  {
+   "id": "m:waited",
+   "text": "Waited means wait, in the past. He waited and waited."
+  },
+  {
+   "id": "w:guards",
+   "text": "guards"
+  },
+  {
+   "id": "q:wh-song-q4",
+   "text": "What happened to Max’s black hand when he gave his magic?"
+  },
+  {
+   "id": "q:wh-home-m1",
+   "text": "How did the nurse know that Max had found the whale?"
+  },
+  {
+   "id": "q:wh-home-q3",
+   "text": "Why did Max make toys with no magic for the children in the hospital?"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 8,
+ "fixed": 6,
+ "listen_by_ear": [
+  "they're",
+  "sees"
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:sock",
+   "word": "sock",
+   "fixed": true,
+   "kept": "sock (from \"The word is sock\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Isak!"
+    },
+    {
+     "say": "sock.",
+     "speed": 0.9,
+     "heard": "Zach."
+    },
+    {
+     "say": "sock!",
+     "speed": 0.9,
+     "heard": "Zach."
+    },
+    {
+     "say": "Sock.",
+     "speed": 0.9,
+     "heard": "Zach."
+    },
+    {
+     "say": "sock.",
+     "speed": 0.8,
+     "heard": "Islak"
+    },
+    {
+     "say": "sock!",
+     "speed": 0.8,
+     "heard": "Isak"
+    },
+    {
+     "say": "Sock!",
+     "speed": 0.8,
+     "heard": "Isak"
+    },
+    {
+     "say": "sock (from \"The word is sock\")",
+     "speed": 0.9,
+     "heard": "Sock."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:they're",
+   "word": "they're",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "There."
+    },
+    {
+     "say": "they're.",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "they're!",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "They're.",
+     "speed": 0.9,
+     "heard": "There."
+    },
+    {
+     "say": "they're.",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "they're!",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "They're!",
+     "speed": 0.8,
+     "heard": "There."
+    },
+    {
+     "say": "they're (from \"The word is they're\")",
+     "speed": 0.9,
+     "heard": "there."
+    },
+    {
+     "say": "they're (from \"The word is they're\")",
+     "speed": 0.8,
+     "heard": "there."
+    },
+    {
+     "say": "they're (from \"Now, they're\")",
+     "speed": 0.9,
+     "heard": "there."
+    },
+    {
+     "say": "they're (from \"Now, they're\")",
+     "speed": 0.8,
+     "heard": "there."
+    },
+    {
+     "say": "they're (from \"And then, they're\")",
+     "speed": 0.9,
+     "heard": "there."
+    },
+    {
+     "say": "they're (from \"And then, they're\")",
+     "speed": 0.8,
+     "heard": "there."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:skirt",
+   "word": "skirt",
+   "fixed": true,
+   "kept": "skirt!",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "ISGERT"
+    },
+    {
+     "say": "skirt.",
+     "speed": 0.9,
+     "heard": "is Gert."
+    },
+    {
+     "say": "skirt!",
+     "speed": 0.9,
+     "heard": "Skirt"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:sits",
+   "word": "sits",
+   "fixed": true,
+   "kept": "sits (from \"The word is sits\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Is that so?"
+    },
+    {
+     "say": "sits.",
+     "speed": 0.9,
+     "heard": "Is that so?"
+    },
+    {
+     "say": "sits!",
+     "speed": 0.9,
+     "heard": "Is it?"
+    },
+    {
+     "say": "Sits.",
+     "speed": 0.9,
+     "heard": "Is that so?"
+    },
+    {
+     "say": "sits.",
+     "speed": 0.8,
+     "heard": "Is it?"
+    },
+    {
+     "say": "sits!",
+     "speed": 0.8,
+     "heard": "Is it so?"
+    },
+    {
+     "say": "Sits!",
+     "speed": 0.8,
+     "heard": "Is it so?"
+    },
+    {
+     "say": "sits (from \"The word is sits\")",
+     "speed": 0.9,
+     "heard": "Sets."
+    },
+    {
+     "say": "sits (from \"The word is sits\")",
+     "speed": 0.8,
+     "heard": "Sits."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:foxes",
+   "word": "foxes",
+   "fixed": true,
+   "kept": "Foxes.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Voxis"
+    },
+    {
+     "say": "foxes.",
+     "speed": 0.9,
+     "heard": "Voxis"
+    },
+    {
+     "say": "foxes!",
+     "speed": 0.9,
+     "heard": "Voxes"
+    },
+    {
+     "say": "Foxes.",
+     "speed": 0.9,
+     "heard": "Foxes"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:sees",
+   "word": "sees",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "a seize."
+    },
+    {
+     "say": "sees.",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "sees!",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "Sees.",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "sees.",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "sees!",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "Sees!",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "sees (from \"The word is sees\")",
+     "speed": 0.9,
+     "heard": "Seize."
+    },
+    {
+     "say": "sees (from \"The word is sees\")",
+     "speed": 0.8,
+     "heard": "C's."
+    },
+    {
+     "say": "sees (from \"Now, sees\")",
+     "speed": 0.9,
+     "heard": "seas."
+    },
+    {
+     "say": "sees (from \"Now, sees\")",
+     "speed": 0.8,
+     "heard": "Seize."
+    },
+    {
+     "say": "sees (from \"And then, sees\")",
+     "speed": 0.9,
+     "heard": "seas."
+    },
+    {
+     "say": "sees (from \"And then, sees\")",
+     "speed": 0.8,
+     "heard": "Seize."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:walks",
+   "word": "walks",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Walks"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:orca",
+   "word": "orca",
+   "fixed": true,
+   "kept": "orca.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Vorka"
+    },
+    {
+     "say": "orca.",
+     "speed": 0.9,
+     "heard": "ORCA"
+    }
+   ]
+  }
+ ]
+}

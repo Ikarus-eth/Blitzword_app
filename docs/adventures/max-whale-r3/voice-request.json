@@ -1,0 +1,91 @@
+{
+ "version": "dark-wizard-ch1516-20261213-r3",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1516-r3",
+ "say": {},
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:orangutan",
+   "text": "orangutan"
+  },
+  {
+   "id": "m:orangutan",
+   "text": "An orangutan is a big animal like a monkey, with long orange hair and very long arms."
+  },
+  {
+   "id": "w:arms",
+   "text": "arms"
+  },
+  {
+   "id": "m:arms",
+   "text": "Your arms are the two long parts of your body with your hands at the end."
+  },
+  {
+   "id": "w:orangutans",
+   "text": "orangutans"
+  },
+  {
+   "id": "m:orangutans",
+   "text": "Orangutans means more than one orangutan."
+  },
+  {
+   "id": "q:mx-thu-q3",
+   "text": "Why is the orangutan alone?"
+  },
+  {
+   "id": "q:mx-thu-q4",
+   "text": "How is the orangutan like Max?"
+  },
+  {
+   "id": "w:neck",
+   "text": "neck"
+  },
+  {
+   "id": "m:neck",
+   "text": "Your neck is the part between your head and your body."
+  },
+  {
+   "id": "m:slow",
+   "text": "Slow means not fast."
+  },
+  {
+   "id": "w:longer",
+   "text": "longer"
+  },
+  {
+   "id": "m:longer",
+   "text": "Longer means more long, for more time."
+  },
+  {
+   "id": "q:wh-ice-q2",
+   "text": "The old penguin says, you’ve come a long way. What does you’ve mean?"
+  },
+  {
+   "id": "q:wh-ice-q3",
+   "text": "Why does the old penguin think Max can’t go down in the deep sea?"
+  },
+  {
+   "id": "q:wh-ice-q4",
+   "text": "How did Max show the old penguin that he could go down?"
+  },
+  {
+   "id": "q:wh-deep-m3",
+   "text": "Why did Pip tell Jet to make his fire big?"
+  },
+  {
+   "id": "w:wide",
+   "text": "wide"
+  },
+  {
+   "id": "m:wide",
+   "text": "Wide means big from one side to the other."
+  },
+  {
+   "id": "q:wh-deep-q1",
+   "text": "How did they know the big black thing was not a monster?"
+  }
+ ]
+}
