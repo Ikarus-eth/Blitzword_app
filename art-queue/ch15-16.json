@@ -387,9 +387,16 @@
         "platypus in a pond"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "222416ef2358561035fa2b44cd2764fb758f8b69e75c5dd14558b349eae3ebef",
+      "generatedAt": "2026-12-13T16:05:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-sat-b",
