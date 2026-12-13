@@ -1,6 +1,6 @@
 # Story read-aloud recordings — 13 December 2026
 
-**Implemented and tested; not deployed.** Build `story-read-aloud-20261213-r1`, branch `claude/story-read-aloud`.
+**Deployed 13 December 2026** (PR #316, merge `cd0d187`, Pages run 49076702785; live byte check pending). Build `story-read-aloud-20261213-r1`.
 
 ## Why
 The parent wants to find out whether automatic speech scoring catches Artus's real reading mistakes before building an app that listens and helps. The first step is recordings of him reading the story text he is already reading, with the exact text next to each recording.
