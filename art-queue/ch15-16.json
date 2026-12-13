@@ -722,9 +722,16 @@
         "anglerfish",
         "fish with long teeth"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "06d82cd0c9a0ffc9f8058fd715ced3038a050a86b49c3c02a194b51627b66b2b",
+      "generatedAt": "2026-12-13T16:31:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "wh-deep-b",
