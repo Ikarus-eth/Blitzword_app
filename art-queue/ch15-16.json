@@ -161,9 +161,16 @@
         "Artus"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "05d1d4dc19e498108e8ee3a1fce0c3a154ec78e4e4494c1b9b7c23d9be8872ee",
+      "generatedAt": "2026-12-13T15:48:16+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-tue-b",
