@@ -6,127 +6,127 @@
   "story:dark-wizard:q:mx-mon-m2": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-mon-m2-828fd7d6.mp3",
    "text": "Where was the red squirrel?",
-   "sha256": "c3336557845b9b766a11afe84165ab4fb444628660965b88e079bae717c2da67"
+   "sha256": "5cbe75e62e5410abadb050a578843cbca5e6cada7f51445474b02f32c77bc754"
   },
   "story:dark-wizard:q:mx-mon-m3": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-mon-m3-95b57916.mp3",
    "text": "Why could Artus not even see the bed in Max’s bedroom?",
-   "sha256": "20d724dd782c36275685152bacfe6f2af3f54c35744f450bb23a6132d6de6b44"
+   "sha256": "eb4f1f0f3f1784fdf659206c65e857762315505c832acfdc2190e42bffc37607"
   },
   "story:dark-wizard:q:mx-mon-q1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-mon-q1-409584bb.mp3",
    "text": "Artus wanted to help Max tidy his room. What did Max say?",
-   "sha256": "9f2b8a7eb422c7200cb7e87660160ff6120d645414462506f69c27bccba3f576"
+   "sha256": "438e0cbfebc2473dfcab0186b4b47ecdcce097b10c2beed5c654c82e3e97f296"
   },
   "story:dark-wizard:q:mx-tue-m2": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-tue-m2-0418e339.mp3",
    "text": "What did Grandma have in her bag?",
-   "sha256": "ade52d2a91d6156f17727485f9d500c7076bb48af5d3be2c3ef537fb030a7ace"
+   "sha256": "452244bb915ca8334d3f08559f601b15780aa938cf509a6dd04d895f2593fff9"
   },
   "story:dark-wizard:q:mx-wed-m2": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-wed-m2-925d4ad8.mp3",
    "text": "What did Grandma bring for Max to wear?",
-   "sha256": "3040a0d94d8f73e6b27ed866946cadf911bbd6386c72fc821859362098866601"
+   "sha256": "5baa85232036f7c729f6397e043d2547d1eafef22d6fa9395e36e1912040539d"
   },
   "story:dark-wizard:q:mx-thu-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-thu-m1-accffcd5.mp3",
    "text": "Why did Max need new boots?",
-   "sha256": "cb6a0458f53bdaf91a9233b2571b9b2e6358c3e04c05d9426cf5f0d7b645b687"
+   "sha256": "2454968b98e859894503fbc266a2670ebe6a038830bbe31936288295d18ce882"
   },
   "story:dark-wizard:w:faster": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/w-faster-8d33dfd5.mp3",
    "text": "faster",
-   "sha256": "318d58e5bfe7ef94b90ae5a506913d40dec627d21230f0860c40a5e385fa3729"
+   "sha256": "be84aea82ce44a4502b92a29fd38e3eba33ad705457548eaa6c7dcfb3db9dc27"
   },
   "story:dark-wizard:m:faster": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/m-faster-cc8b7d34.mp3",
    "text": "Faster means more fast.",
-   "sha256": "a6638d13bdbc86b2f133377bcb3f6a27f5d3291a55cf6321fc70686cbaa46bdd"
+   "sha256": "804e369df1993bebd323f1f305e3ee35c011e37e13f2c081b4cc33d7dc6f9744"
   },
   "story:dark-wizard:q:mx-fri-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-fri-m1-a15afdda.mp3",
    "text": "Why was it a good day to bake, as Grandma says?",
-   "sha256": "2b04821992b1c1b9fd8e872e8d5b47910c8e47de9fc0305c643963f108ad5660"
+   "sha256": "e42407bb689ee4a7b0440d3bd8c0cce3693f33765df7c94e359df87e70f82e96"
   },
   "story:dark-wizard:q:mx-sat-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-sat-m1-eba19f78.mp3",
    "text": "What did Artus want to do on the weekend?",
-   "sha256": "9839ca2b0fe9b43f9ae7b3a957965faaaa7828f315432a19c7f15984bf3d33b3"
+   "sha256": "41c2e596382072692a08d22bc45b5dc3788cfb57d7295fc953bc6f9396cea73a"
   },
   "story:dark-wizard:q:mx-sat-m2": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-sat-m2-b51e72fe.mp3",
    "text": "Why could Jet not go down the slide?",
-   "sha256": "dc54709cf70dadb2ab01d4e6dbb274409ab414d0830bc8aada894ec99145aa86"
+   "sha256": "b8914ec95a2f4bf13ed570e35a7de0628593e88ba08713a95809f604ef4f72d6"
   },
   "story:dark-wizard:w:shy": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/w-shy-0abeb308.mp3",
    "text": "shy",
-   "sha256": "f1eedf5786e72b24488e7a9ba7a3e723a3d01194dae33fbe335cf3f1ce6d9d29"
+   "sha256": "abf9efe922104e7c46885438fba8717832dff58018190312c71f2d7f332ddc7f"
   },
   "story:dark-wizard:m:shy": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/m-shy-ccad0cd8.mp3",
    "text": "Shy means a little afraid to talk to people.",
-   "sha256": "16a4683c18bdca4542462219fdfee2b7aeb583e00675ed27cac2d54cac8062da"
+   "sha256": "5bf242b4780e6d798d6b6ebb9bbe73dbca23550af9447cfc4fade742d2c23a98"
   },
   "story:dark-wizard:q:mx-sun-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-sun-m1-f35a8b6c.mp3",
    "text": "What was new about Max on Sunday?",
-   "sha256": "97f2ff6c3b669f04039839dad2d6df3b08138986c630122716fe850edf3cb6f6"
+   "sha256": "0e71e9ec1c358f487e1a1201958529a113a21ac0c743160038f0b269398e1a4d"
   },
   "story:dark-wizard:q:mx-sun-q3": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-mx-sun-q3-461a3c6a.mp3",
    "text": "Oren says Max was like a son to him. What does that tell you?",
-   "sha256": "44937d9ff017f15c422731e6bc1edd37230af4f951e036e4096b84a7b17b9bca"
+   "sha256": "44f446e9b2a38b68ccc656287516fcf66915bd3f5b53ef6c8ad9ad616d297eb5"
   },
   "story:dark-wizard:w:feels": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/w-feels-d6a1286d.mp3",
    "text": "feels",
-   "sha256": "97ffee7c7e21f9139a75c8d86be83bd4f1a94f3819e7e0c5cff6fe3c3feecca0"
+   "sha256": "7537e62218772a883623cfac9ad72bd4725e17b7e11677b3ecafbfe2d9a09f26"
   },
   "story:dark-wizard:q:wh-ill-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-ill-m1-d1a55751.mp3",
    "text": "How did Grandma feel when she said Oren must go to the hospital?",
-   "sha256": "7a192eea4e581d950ede4395e3a7089b3c8b7ac84be4605dc03920c407f961e0"
+   "sha256": "bf77161a55bc44e985b3cdae55a101e8f80aff763d809e0a4f22ce2a97f0adc9"
   },
   "story:dark-wizard:q:wh-nurse-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-nurse-m1-7e814d14.mp3",
    "text": "What did the old nurse see that Max wanted to hide?",
-   "sha256": "c846ade8bcf42c51a1770193c26e8235d8831db8427f88d9f1c6857a78d59837"
+   "sha256": "f29d71aac3f47e891ee3055ece6babf9c6e80c58e9d101242dcb6c1cfd5d83dc"
   },
   "story:dark-wizard:q:wh-nurse-m3": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-nurse-m3-a9f190c0.mp3",
    "text": "Where did Max hear the words “as old as the sea”?",
-   "sha256": "7f0564848d40a509fc6832611cb5566a384505ee8249a6b7c1cb0be8d33ffbcc"
+   "sha256": "8e82c3b36bbf73d5dfb997f188712ae1a70028c4dd9dfe6071801d8f41039f24"
   },
   "story:dark-wizard:q:wh-ice-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-ice-m1-f1a172c1.mp3",
    "text": "What did Jet do when he saw the plane?",
-   "sha256": "bdf2807e7a3b44aa6a1f9ed5b787a405e3d1282b0c3d80cf9becc5849a085558"
+   "sha256": "7552df58015c811c902ef165363eab865ad5f6e3e2325423f60a73f9f3107cd2"
   },
   "story:dark-wizard:w:friendly": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/w-friendly-6c9a7e96.mp3",
    "text": "friendly",
-   "sha256": "06b1c6f901ccf21ddc8b394d20d31fadd189a91f43a6aa614b9c0625a4d81745"
+   "sha256": "aafb903b3ceee9843b535456d7f1b1fcaf5ebc136c253310bddef77d700598b6"
   },
   "story:dark-wizard:m:friendly": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/m-friendly-ee191656.mp3",
    "text": "Friendly means kind, like a good friend.",
-   "sha256": "05bc71ef42bf7ed8f61caa2058103c4f5b6122dd3e4bc5e9811746464e14e037"
+   "sha256": "4e19b8fe49da42953a8231465c0dfe5b65470660706e27a7806c8010d3a9f749"
   },
   "story:dark-wizard:q:wh-song-m1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-song-m1-3945525f.mp3",
    "text": "What did the narwhal have on its head?",
-   "sha256": "c717f0f84b19a7760b8d065c525070c056029764caf42686413546d278a22cec"
+   "sha256": "1f87be7defa5ff7ef72d703545874b15e8e145c24cf8c0bbabea7c884eeb8c56"
   },
   "story:dark-wizard:q:wh-home-q1": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-home-q1-03ba0f9f.mp3",
    "text": "Why did Grandma tell Gus to be quiet?",
-   "sha256": "c09db0e8789d5125129be4c49299f4eaf15961f39e0175a83b05574a88e07f5f"
+   "sha256": "d77ce23012614ceb8937ee3383e78f7e0791faab326e98842a2d0af754ca7bc1"
   },
   "story:dark-wizard:q:wh-home-q2": {
    "file": "assets/adventures/dark-wizard/voice-ch1516-r4/q-wh-home-q2-83ed10ef.mp3",
    "text": "Who came to the picnic in a pink dress?",
-   "sha256": "84b7310783304dcd7f2c814c68a657fbbb60c965d717d9455df9e7f11e3f24b4"
+   "sha256": "8de7293b6cbc34a6365c8ae60ba4fdeea1e380aa02169c3ab20071cd1b515272"
   }
  }
 };

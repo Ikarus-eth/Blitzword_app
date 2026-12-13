@@ -1,44 +1,36 @@
 {
  "voice": "af_heart",
  "checked": 4,
- "matched": 3,
- "mismatches": [
-  {
-   "id": "story:dark-wizard:w:shy",
-   "word": "shy",
-   "heard": "ishai",
-   "match": false,
-   "confidence": -0.931
-  }
- ],
+ "matched": 4,
+ "mismatches": [],
  "words": [
   {
    "id": "story:dark-wizard:w:faster",
    "word": "faster",
    "heard": "Faster.",
    "match": true,
-   "confidence": -0.345
+   "confidence": -0.346
   },
   {
    "id": "story:dark-wizard:w:shy",
    "word": "shy",
-   "heard": "ishai",
-   "match": false,
-   "confidence": -0.931
+   "heard": "it's shy",
+   "match": true,
+   "confidence": -0.922
   },
   {
    "id": "story:dark-wizard:w:feels",
    "word": "feels",
    "heard": "Feels.",
    "match": true,
-   "confidence": -0.631
+   "confidence": -0.632
   },
   {
    "id": "story:dark-wizard:w:friendly",
    "word": "friendly",
    "heard": "Friendly.",
    "match": true,
-   "confidence": -0.693
+   "confidence": -0.691
   }
  ]
 }

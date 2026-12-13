@@ -8,28 +8,28 @@
   {
    "id": "story:dark-wizard:w:faster",
    "word": "faster",
-   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "heard_in_group": "faster, shy, feels, friendly.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:shy",
    "word": "shy",
-   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "heard_in_group": "faster, shy, feels, friendly.",
    "match_in_group": true,
-   "match_alone": false
+   "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:feels",
    "word": "feels",
-   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "heard_in_group": "faster, shy, feels, friendly.",
    "match_in_group": true,
    "match_alone": true
   },
   {
    "id": "story:dark-wizard:w:friendly",
    "word": "friendly",
-   "heard_in_group": "Faster.  Shy.  Feels.  Friendly.",
+   "heard_in_group": "faster, shy, feels, friendly.",
    "match_in_group": true,
    "match_alone": true
   }
