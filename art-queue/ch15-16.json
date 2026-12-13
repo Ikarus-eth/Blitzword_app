@@ -77,14 +77,21 @@
         "pink dress"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "fc336159cdefef24d2fe93e3f3fd8e1fcd57eb82604278f4741b4ad18595b59f",
+      "generatedAt": "2026-12-13T15:39:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mx-mon-a",
