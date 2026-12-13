@@ -2,7 +2,7 @@
  "batch": "ch15-16",
  "for": "claude/ch15-16-story",
  "source": "docs/adventures/dark-wizard/story-source.js (chapters 15 and 16)",
- "waitingFor": "The creature vote (new-creatures-20261207). Each item lists its new creatures; scripts fill in the winning look as a reference, then the queue moves to art-queue/ch15-16.json on art/ch15-16.",
+ "waitingFor": "Vote received 13 December 2026; make-ch15-16-queue.js writes art-queue/ch15-16.json on art/ch15-16.",
  "output": {
   "width": 1248,
   "height": 832,
@@ -240,19 +240,21 @@
     "assets/evolution/jet-stage-1.webp"
    ],
    "creatures": [
-    "gorilla",
+    "orangutan",
     "meerkat"
    ],
-   "prompt": "The city zoo. A big glass wall; behind it, alone on the grass, a gorilla holding an old ball. The gorilla puts his big black hand on the glass, right where old Max puts his black hand on the other side. Max smiles a little. Meerkats peep from their holes behind. Artus and Big Jet watch.",
+   "prompt": "The city zoo. A big glass wall; behind it, alone, an orangutan with long orange hair and very long arms has come down from his tree, holding an old ball. The orangutan puts his big hand on the glass, right where old Max puts his black hand on the other side. Max smiles a little. Meerkats peep from their holes behind. Artus and Big Jet watch.",
    "mustShow": [
-    "gorilla with an old ball",
+    "orangutan with an old ball",
     "hands on the glass",
     "old Max smiling",
     "meerkats",
     "Artus",
     "Big Jet"
    ],
-   "mustNotShow": [],
+   "mustNotShow": [
+    "gorilla"
+   ],
    "status": "pending",
    "attempts": 0,
    "notes": ""
@@ -502,20 +504,21 @@
     "assets/evolution/jet-stage-1.webp"
    ],
    "creatures": [
-    "penguin",
-    "walrus"
+    "penguin"
    ],
-   "prompt": "Evening on white and blue ice by the sea. A little green fire; penguins stand around it, and one penguin sits on old Max's boot. A huge walrus with two long white teeth has come up on the ice. Old Max holds his black hand out over the water, and a little round light like a ball of glass goes down onto the sea. Artus, Pip and Big Jet watch.",
+   "prompt": "Evening on white and blue ice by the sea. A little green fire; penguins stand around it, and one penguin sits on old Max's boot. A big old king penguin with gold on his neck, much bigger than the others, stands near Max and watches. Old Max holds his black hand out over the water, and a little round light like a ball of glass goes down onto the sea. Artus, Pip and Big Jet watch.",
    "mustShow": [
     "penguins",
     "penguin on Max's boot",
-    "walrus",
+    "big old king penguin with gold on his neck",
     "light from Max's black hand",
     "Artus",
     "Pip",
     "Big Jet"
    ],
-   "mustNotShow": [],
+   "mustNotShow": [
+    "walrus"
+   ],
    "status": "pending",
    "attempts": 0,
    "notes": ""
@@ -577,18 +580,21 @@
     "assets/evolution/jet-stage-1.webp"
    ],
    "creatures": [
-    "anglerfish"
+    "manta-ray"
    ],
-   "prompt": "Black deep water. The ball of air is smaller now. Big Jet has a little green fire on his nose. Outside, an anglerfish with a light on its head and lots of long thin teeth comes towards them. Old Max, very tired, holds up his black hand. Artus and Pip look out.",
+   "prompt": "Black deep water. The ball of air is smaller now. Big Jet makes his green fire as big as he can, and in its light a huge dark shape with two wide blue-black wings and a long thin tail turns in the water towards the ball of air: a manta ray, half in shadow, a little scary. Old Max, very tired, holds up his black hand. Artus and Pip look out.",
    "mustShow": [
     "dark deep water",
-    "anglerfish with its light",
-    "Big Jet with green fire on his nose",
+    "huge dark manta ray shape with wide wings",
+    "Big Jet with a big green fire",
     "tired old Max",
     "Artus",
     "Pip"
    ],
-   "mustNotShow": [],
+   "mustNotShow": [
+    "anglerfish",
+    "fish with long teeth"
+   ],
    "status": "pending",
    "attempts": 0,
    "notes": ""
@@ -696,7 +702,7 @@
     "assets/adventures/dark-wizard/sk-hatch-b.webp"
    ],
    "creatures": [],
-   "prompt": "A sunny picnic in the park. Grandma, in a blue skirt, comes down the slide very fast and everybody laughs. The little girl in her pink dress runs to old Max (both hands clean). Max has a box of wooden toys: a gorilla, a red panda, a penguin, a walrus, a seahorse and a big whale. Oren and the old nurse (in a green dress) sit in the sun. Gus with a basket of food; Pip, Big Jet, Rubi, tiny gold Sunny and little sky dragons play.",
+   "prompt": "A sunny picnic in the park. Grandma, in a blue skirt, comes down the slide very fast and everybody laughs. The little girl in her pink dress runs to old Max (both hands clean). Max has a box of wooden toys: an orangutan, a red panda, a penguin, a seahorse and a big whale. Oren and the old nurse (in a green dress) sit in the sun. Gus with a basket of food; Pip, Big Jet, Rubi, tiny gold Sunny and little sky dragons play.",
    "mustShow": [
     "Grandma on the slide in a blue skirt",
     "little girl in pink dress",
@@ -707,7 +713,10 @@
     "Big Jet",
     "Sunny"
    ],
-   "mustNotShow": [],
+   "mustNotShow": [
+    "gorilla",
+    "walrus"
+   ],
    "status": "pending",
    "attempts": 0,
    "notes": ""

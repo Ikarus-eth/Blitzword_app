@@ -5230,7 +5230,7 @@ module.exports = {
       "“I did, once,” said Max. “With my grandma. Every Friday. Friday was cake day.”"
      ],
      [
-      "Then there was a sound at the window. A black bird with a huge orange nose sat outside in the rain, and it looked in at the fruit.",
+      "Then there was a sound at the window. A black bird with a huge nose, red and yellow and green, sat outside in the rain, and it looked in at the fruit.",
       "“That is a toucan,” said Grandma. “A toucan is a bird with a very big, bright nose. That one comes every time I bake.”"
      ]
     ],
