@@ -141,9 +141,9 @@
         "Big Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "needs-review",
+      "attempts": 3,
+      "notes": "First two showed Pip instead of Jet. Third fixed Jet but Max has a black glove on the right hand instead of his bare black left hand."
     },
     {
       "id": "mx-tue-a",
