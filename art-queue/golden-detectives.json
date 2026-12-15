@@ -166,9 +166,16 @@
         "Jakob peering in with magnifying glass"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "eb79bfad0911835656c7d1ca1c43245ba7f9b23633464724ce53cee83dc53fb1",
+      "generatedAt": "2026-12-15T23:58:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-03-hands-up",
