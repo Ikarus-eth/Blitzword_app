@@ -42,11 +42,18 @@ def size_of(q, it):
 
 
 def rules_for(q, it):
+    # golden-detectives branch only: an item may carry "allowText" (the exact words allowed in the picture),
+    # e.g. a cover with hand-lettered title. Every other item keeps the no-text rule.
     o = size_of(q, it)
+    if it.get('allowText'):
+        base = [r for r in GLOBAL_RULES if not r.startswith('No text')]
+        base.append('The ONLY text in the picture is exactly this, spelled letter for letter: ' + it['allowText'] + '. No other words, letters, numbers or signatures.')
+    else:
+        base = GLOBAL_RULES
     w, h = o['width'], o['height']
     shape = 'Square.' if w == h else ('Landscape orientation, about %d:%d.' % ((3, 2) if abs(w / h - 1.5) < 0.02 else (w, h)) if w > h
                                       else 'Portrait orientation.')
-    return GLOBAL_RULES + [shape]
+    return base + [shape]
 
 
 def outputs(q):

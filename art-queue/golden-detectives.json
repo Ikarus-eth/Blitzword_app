@@ -148,6 +148,90 @@
       }
     },
     {
+      "id": "cover-title-a",
+      "out": "assets/golden-detectives/cover-title-a.webp",
+      "references": [
+        "assets/golden-detectives/cover.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover) and add the book title to the empty sky in its top third. Keep the painting itself exactly as it is: same children, dogs, alpaca, farmhouse, colours and composition. The title reads 'The Golden Detectives' (large, the main title) and below it, smaller, 'Part One: The Blue Thief'. The lettering must look like a beautiful classic European children's book from Germany or France: hand-made, warm and elegant, clearly painted or drawn by an illustrator's hand. It must NOT look American, comic-book, cartoon-bubble, or like a Wild West poster, and it must not be a computer font with a thick outline. Style: loose hand-painted brush lettering in deep ultramarine blue watercolour, slightly playful letters of varying size, like a classic French 'album jeunesse', with a few small painted stars and a tiny magnifying glass worked into the letters.",
+      "allowText": "The Golden Detectives / Part One: The Blue Thief",
+      "mustShow": [
+        "the exact title 'The Golden Detectives' spelled correctly",
+        "the subtitle 'Part One: The Blue Thief' spelled correctly",
+        "the cover painting unchanged below the title"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "thick computer-font outline",
+        "Wild West poster lettering"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
+      "id": "cover-title-b",
+      "out": "assets/golden-detectives/cover-title-b.webp",
+      "references": [
+        "assets/golden-detectives/cover.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover) and add the book title to the empty sky in its top third. Keep the painting itself exactly as it is: same children, dogs, alpaca, farmhouse, colours and composition. The title reads 'The Golden Detectives' (large, the main title) and below it, smaller, 'Part One: The Blue Thief'. The lettering must look like a beautiful classic European children's book from Germany or France: hand-made, warm and elegant, clearly painted or drawn by an illustrator's hand. It must NOT look American, comic-book, cartoon-bubble, or like a Wild West poster, and it must not be a computer font with a thick outline. Style: elegant hand-drawn serif lettering in warm dark red-brown ink with fine hairlines and a few gentle swashes, decorated with small painted leaves of gum trees and a little paw print, like a treasured old German Kinderbuch classic.",
+      "allowText": "The Golden Detectives / Part One: The Blue Thief",
+      "mustShow": [
+        "the exact title 'The Golden Detectives' spelled correctly",
+        "the subtitle 'Part One: The Blue Thief' spelled correctly",
+        "the cover painting unchanged below the title"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "thick computer-font outline",
+        "Wild West poster lettering"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
+      "id": "cover-title-c",
+      "out": "assets/golden-detectives/cover-title-c.webp",
+      "references": [
+        "assets/golden-detectives/cover.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover) and add the book title to the empty sky in its top third. Keep the painting itself exactly as it is: same children, dogs, alpaca, farmhouse, colours and composition. The title reads 'The Golden Detectives' (large, the main title) and below it, smaller, 'Part One: The Blue Thief'. The lettering must look like a beautiful classic European children's book from Germany or France: hand-made, warm and elegant, clearly painted or drawn by an illustrator's hand. It must NOT look American, comic-book, cartoon-bubble, or like a Wild West poster, and it must not be a computer font with a thick outline. Style: hand-lettered title in coloured pencil and gouache, cream letters with soft golden shading and a delicate thin dark line, slightly uneven like real handwriting, in a gentle arch over the sky, like a modern European picture book.",
+      "allowText": "The Golden Detectives / Part One: The Blue Thief",
+      "mustShow": [
+        "the exact title 'The Golden Detectives' spelled correctly",
+        "the subtitle 'Part One: The Blue Thief' spelled correctly",
+        "the cover painting unchanged below the title"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "thick computer-font outline",
+        "Wild West poster lettering"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
       "id": "gd-01-breakfast",
       "out": "assets/golden-detectives/gd-01-breakfast.webp",
       "references": [
