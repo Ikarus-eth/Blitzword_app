@@ -568,9 +568,16 @@
       "mustNotShow": [
         "Jakob"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c07ecd4b4b4de31834b3dba947b5b1a3791c73c8577b0f7eb9e7c425417070b8",
+      "generatedAt": "2026-12-16T01:20:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-17-safe-house",
