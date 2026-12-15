@@ -1097,14 +1097,21 @@
         "other people",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "94d0d4a6a7c710eabf2bc2aeefbd5b15de3e92eb8be1312928c5327dd03f5e9b",
+      "generatedAt": "2026-12-16T02:47:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-sia",
