@@ -367,14 +367,21 @@
         "swirly script",
         "garlands or frames"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        992,
+        1585
+      ],
+      "sha256": "20a12bee5902a22bcc892d2df7053092406d9aed94b494d587ee7ed6e81a018b",
+      "generatedAt": "2026-12-16T04:01:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover2-title-f",
