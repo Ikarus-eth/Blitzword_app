@@ -856,14 +856,21 @@
         "animals",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "7d68187c94b045ae19afb060a606ad6244c421020fca1276504be1bc8bc61c82",
+      "generatedAt": "2026-12-16T02:38:52+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-papa",
