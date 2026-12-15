@@ -457,9 +457,16 @@
         "cozy mood"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "14b855d76b56f6f46c19f7101b4ef055e516fc5befc28b6ce6ff45afccaf7c3e",
+      "generatedAt": "2026-12-16T01:11:30+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-13-shed",
