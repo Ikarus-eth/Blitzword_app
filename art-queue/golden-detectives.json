@@ -715,14 +715,21 @@
         "any dog",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "a623ba249c96e572686641c35a7bf94bd3398d9ce5c6ee6963f3b5a1e230c9f4",
+      "generatedAt": "2026-12-16T02:34:38+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-livi",
