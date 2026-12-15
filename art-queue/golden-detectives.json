@@ -29,9 +29,16 @@
         "a dog collar on Mathilda",
         "white muzzle"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+      "status": "done",
+      "attempts": 1,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e0480e70589fbd5a3eebb8f20c0f41b75e9b0ffb3b566ae91e1dbc7ce3974352",
+      "generatedAt": "2026-12-16T03:04:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ref-family",
