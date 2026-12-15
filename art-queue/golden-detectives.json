@@ -369,9 +369,16 @@
       "mustNotShow": [
         "any writing on the board"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d590b2433a6867380697eb0df09bc58b3e4979d83ef070a0cb2f460bd3f02fb1",
+      "generatedAt": "2026-12-16T01:04:38+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-10-ute-stakeout",
