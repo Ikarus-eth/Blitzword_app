@@ -22,9 +22,16 @@
         "plain cream background"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "46d6607965ba645558da27242803cc78e24ca88111df750f61bcd7e55b68dace",
+      "generatedAt": "2026-12-15T23:42:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ref-family",
