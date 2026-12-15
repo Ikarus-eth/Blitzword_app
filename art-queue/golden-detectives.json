@@ -696,6 +696,449 @@
       "sha256": "446cae84a79302fc18561150116152315340cabbcffc8e11950a5358b4ca9fdb",
       "generatedAt": "2026-12-16T01:33:43+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "who-simona",
+      "out": "assets/golden-detectives/who-simona.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SIMONA (11): brown hair in ONE neat braid over her shoulder, freckles, small gap between her front teeth, teal-green T-shirt; the top edge of her small green notebook held against her chest. Thoughtful, clever smile.",
+      "mustShow": [
+        "Simona with one neat braid",
+        "teal-green T-shirt",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "Livi",
+        "any dog",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-livi",
+      "out": "assets/golden-detectives/who-livi.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LIVI (11): Simona's identical twin, same face, freckles and gap, but brown hair in a messy high ponytail with strands falling out, orange T-shirt. Big cheeky grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Livi with messy ponytail",
+        "orange T-shirt",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "Simona",
+        "any dog",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-nala",
+      "out": "assets/golden-detectives/who-nala.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. NALA: the young golden retriever with light golden fur and a red ribbon bow tied to her LEFT ear, tongue out, goofy happy face. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "young light-golden retriever",
+        "red bow on her left ear",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "any person",
+        "the older dog",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-mathilda",
+      "out": "assets/golden-detectives/who-mathilda.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. MATHILDA: the older golden retriever with deeper red-gold fur, a little white around her muzzle and a red collar, calm wise eyes. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "older red-gold retriever",
+        "white muzzle",
+        "red collar",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "any person",
+        "the young dog",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-mama",
+      "out": "assets/golden-detectives/who-mama.webp",
+      "references": [
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. MAMA (Thea): curly auburn hair tied up, freckles, apron straps over a rust-red shirt, warm busy smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Mama with curly auburn hair tied up",
+        "apron",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "animals",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-papa",
+      "out": "assets/golden-detectives/who-papa.webp",
+      "references": [
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. PAPA (Finn): big and kind, short brown beard, wide-brimmed bush hat, khaki work shirt, friendly grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Papa with beard and bush hat",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "animals",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-lena",
+      "out": "assets/golden-detectives/who-lena.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LENA (18): the tall girl from the family reference, dark brown hair in a low ponytail, red checked work shirt, confident smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Lena with dark low ponytail",
+        "red checked shirt",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-sam",
+      "out": "assets/golden-detectives/who-sam.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SAM (15): the lanky boy from the family reference, messy sandy hair, a smudge of grease on his cheek, worn grey T-shirt, teasing grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Sam with messy sandy hair",
+        "grease smudge",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-siana",
+      "out": "assets/golden-detectives/who-siana.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SIANA (15): the girl from the family reference with long sandy hair in a loose braid, wide-brimmed hat hanging on her back, khaki vest, holding a red alpaca lead rope near her shoulder. Warm, determined smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Siana with long sandy hair",
+        "hat on her back",
+        "red lead rope",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "the alpaca",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-alex",
+      "out": "assets/golden-detectives/who-alex.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. ALEX (13): the boy from the family reference with round glasses and wavy brown hair, blue hoodie, binoculars strap round his neck. Curious smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Alex with round glasses",
+        "binoculars strap",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-jakob",
+      "out": "assets/golden-detectives/who-jakob.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. JAKOB (8): the small freckled boy from the family reference in his brown checked detective hat with ear flaps, green striped T-shirt, magnifying glass on a string round his neck. Eager grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Jakob in brown detective hat with ear flaps",
+        "magnifying glass on a string",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-paul",
+      "out": "assets/golden-detectives/who-paul.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. PAUL (5): the little boy from the family reference with curly blond hair and a green dinosaur on his cream T-shirt, a drip of honey on his chin. Delighted smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Paul with curly blond hair",
+        "dinosaur T-shirt",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-sia",
+      "out": "assets/golden-detectives/who-sia.webp",
+      "references": [
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SIA (3): the toddler from the family reference with short pale blonde hair, two tiny blue butterfly clips, yellow flowery dress, hugging her grey toy rabbit Bob against her cheek. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "toddler Sia with blue butterfly clips",
+        "grey toy rabbit",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-hans",
+      "out": "assets/golden-detectives/who-hans.webp",
+      "references": [
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. UNCLE HANS: tall, very thin older man with a white mustache, huge bushy white eyebrows, grey flat cap and grey cable-knit cardigan; SERGEANT, the white sulphur-crested cockatoo with his yellow crest up, sits on his shoulder with his beak open as if shouting. Hans has a kind, amused look. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Uncle Hans with white mustache and bushy eyebrows",
+        "flat cap",
+        "white cockatoo on his shoulder",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "other people",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-houdini",
+      "out": "assets/golden-detectives/who-houdini.webp",
+      "references": [
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. HOUDINI: the white-and-brown goat with curved horns, small beard, yellow eyes and a red collar with a little bell, chewing a corner of a straw hat. Mischievous look. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "white-and-brown goat with beard and horns",
+        "chewing a bit of hat",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "people",
+        "other animals",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
+      "id": "who-marshmallow",
+      "out": "assets/golden-detectives/who-marshmallow.webp",
+      "references": [
+        "assets/golden-detectives/ref-grownups.webp",
+        "assets/golden-detectives/who-simona.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. MARSHMALLOW: the very fluffy pure-white alpaca with big dark eyes, a fluffy topknot and a red halter, smiling and humming. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "fluffy white alpaca",
+        "red halter",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "people",
+        "other animals",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
     }
   ]
 }
