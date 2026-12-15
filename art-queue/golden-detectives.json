@@ -221,9 +221,16 @@
         "bowerbird taking the blue bottle cap, red cap left behind"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2b720a48f32a94776bdc2b8fdb1f105f829b1bc360e1d9feaf820e583aa80cb7",
+      "generatedAt": "2026-12-16T00:56:06+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-05-bower",
