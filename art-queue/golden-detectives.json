@@ -105,14 +105,21 @@
       "mustNotShow": [
         "any title, words or letters"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 86
-      }
+      },
+      "sourceSize": [
+        992,
+        1586
+      ],
+      "sha256": "1b93ee87f28699616189aa6520132b92e6b9c2482acc27996bcc0d29a8df35c3",
+      "generatedAt": "2026-12-15T23:53:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-01-breakfast",
