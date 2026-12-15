@@ -401,9 +401,16 @@
         "messy Nala"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+      "status": "done",
+      "attempts": 1,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "846c0bfce35c3b0a3e0dfd79b51fba220f2e8e1fd786cb41c173c1893116b9d0",
+      "generatedAt": "2026-12-16T03:35:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-06-hut",
