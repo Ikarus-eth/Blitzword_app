@@ -1278,9 +1278,16 @@
         "cozy mood"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+      "status": "done",
+      "attempts": 1,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "68b8d4ea46e62cd6de51347fa6da5f8a0445624b889b30533e00931ce5d4c069",
+      "generatedAt": "2026-12-16T04:09:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-13-shed",
