@@ -399,9 +399,16 @@
         "starry sky"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "de4839ec344156d4966b0162bf80ffbe729be839e23d3655497b1efc9d1f64ff",
+      "generatedAt": "2026-12-16T01:07:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-11-halter",
