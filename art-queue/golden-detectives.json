@@ -47,9 +47,16 @@
         "plain cream background"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ea946f0c2e6f3a9a461c2883b74b4c7f663a96a2589b7f5ce6f44933c0ae6edb",
+      "generatedAt": "2026-12-15T23:47:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "ref-grownups",
