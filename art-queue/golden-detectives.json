@@ -249,9 +249,16 @@
         "messy Nala"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "00dfdefba5ca35d40c9b5d3b9f7ecb3f88c627b20708d69b5d58ffb7bb51199e",
+      "generatedAt": "2026-12-16T00:57:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-06-hut",
