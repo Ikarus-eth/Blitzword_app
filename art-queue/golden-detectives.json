@@ -274,6 +274,124 @@
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
+      "id": "cover2",
+      "out": "assets/golden-detectives/cover2.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Book cover painting in the manner of a beautiful modern European (German or French) picture-book cover, not an American one. One simple, quiet, atmospheric scene with a single focus and lots of air: at golden hour, Simona and Livi sit side by side on the top rail of an old wooden paddock fence, seen from slightly behind and to the side, looking out over the farm and the gum trees toward a glowing low sun; Nala and Mathilda sit in the long golden grass below them, Mathilda in her red bandana, Nala with her red bow. A glossy blue-black bowerbird sits on the fence post at the end of the rail holding a tiny blue bottle cap. Far away, small and soft, the farmhouse with its red roof. Rich painterly texture like gouache and coloured pencil on paper, visible brush grain, soft glowing light with gentle light rays and floating specks of dust and seeds, deep calm colours (golden ochre, soft rose sky, eucalyptus green, a touch of blue), fewer details and more atmosphere than a busy cartoon. The upper third is open, softly glowing sky with nothing in it, so a title can be lettered there later. Gentle, magical, a little mysterious.",
+      "mustShow": [
+        "twins on a fence rail seen partly from behind",
+        "both dogs in the grass",
+        "bowerbird on the fence post",
+        "glowing golden-hour light",
+        "empty sky in the top third",
+        "textured painterly look"
+      ],
+      "mustNotShow": [
+        "text or letters",
+        "busy cartoon look",
+        "jeans or denim"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
+      "id": "cover2-title-d",
+      "out": "assets/golden-detectives/cover2-title-d.webp",
+      "references": [
+        "assets/golden-detectives/cover2.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover2) and letter the title into the empty sky in its top third. Keep the painting itself exactly as it is. The title is 'The Golden Detectives'. Above it, much smaller, 'Part One: The Blue Thief'. The lettering is restrained and elegant like a modern German or French picture-book cover: no outline, no drop shadow, no 3D, no swirly script flourishes, no decorative frames or garlands; it sits calmly in the painting as if it belongs to it. Style: clean, classic book serif in warm off-white, generously spaced, 'The Golden Detectives' set on two lines with 'Detectives' slightly larger; the subtitle in small refined capitals above it. Quiet and literary.",
+      "allowText": "Part One: The Blue Thief / The Golden Detectives",
+      "mustShow": [
+        "'The Golden Detectives' spelled correctly",
+        "'Part One: The Blue Thief' spelled correctly",
+        "painting unchanged"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "outlines or drop shadows",
+        "swirly script",
+        "garlands or frames"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
+      "id": "cover2-title-e",
+      "out": "assets/golden-detectives/cover2-title-e.webp",
+      "references": [
+        "assets/golden-detectives/cover2.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover2) and letter the title into the empty sky in its top third. Keep the painting itself exactly as it is. The title is 'The Golden Detectives'. Above it, much smaller, 'Part One: The Blue Thief'. The lettering is restrained and elegant like a modern German or French picture-book cover: no outline, no drop shadow, no 3D, no swirly script flourishes, no decorative frames or garlands; it sits calmly in the painting as if it belongs to it. Style: hand-painted capital letters in warm apricot-orange and cream, slightly uneven and chalky like real paint on paper, letters of the title gently dancing in size; the subtitle in small hand-painted capitals.",
+      "allowText": "Part One: The Blue Thief / The Golden Detectives",
+      "mustShow": [
+        "'The Golden Detectives' spelled correctly",
+        "'Part One: The Blue Thief' spelled correctly",
+        "painting unchanged"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "outlines or drop shadows",
+        "swirly script",
+        "garlands or frames"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
+      "id": "cover2-title-f",
+      "out": "assets/golden-detectives/cover2-title-f.webp",
+      "references": [
+        "assets/golden-detectives/cover2.webp"
+      ],
+      "prompt": "Take the attached cover painting (cover2) and letter the title into the empty sky in its top third. Keep the painting itself exactly as it is. The title is 'The Golden Detectives'. Above it, much smaller, 'Part One: The Blue Thief'. The lettering is restrained and elegant like a modern German or French picture-book cover: no outline, no drop shadow, no 3D, no swirly script flourishes, no decorative frames or garlands; it sits calmly in the painting as if it belongs to it. Style: an elegant high-contrast serif with one single playful flourish (the D of 'Detectives' with a small loop that becomes a tiny magnifying glass), in deep teal-blue, the rest kept simple and calm.",
+      "allowText": "Part One: The Blue Thief / The Golden Detectives",
+      "mustShow": [
+        "'The Golden Detectives' spelled correctly",
+        "'Part One: The Blue Thief' spelled correctly",
+        "painting unchanged"
+      ],
+      "mustNotShow": [
+        "misspelled words",
+        "any other text",
+        "outlines or drop shadows",
+        "swirly script",
+        "garlands or frames"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 88
+      }
+    },
+    {
       "id": "gd-01-breakfast",
       "out": "assets/golden-detectives/gd-01-breakfast.webp",
       "references": [
