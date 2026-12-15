@@ -222,14 +222,21 @@
         "thick computer-font outline",
         "Wild West poster lettering"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        992,
+        1585
+      ],
+      "sha256": "ff680c5e6c815ecd9c7d9b76e43458922fec68af27c19e16c01d6147a80232cf",
+      "generatedAt": "2026-12-16T03:13:38+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover-title-c",
