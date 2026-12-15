@@ -152,14 +152,21 @@
       "mustNotShow": [
         "any title, words or letters"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 86
-      }
+      },
+      "sourceSize": [
+        992,
+        1585
+      ],
+      "sha256": "5de860ed19c2f85a1f65205914cc58329d56318b794752c86732e7ac6e85b1fa",
+      "generatedAt": "2026-12-16T03:10:36+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover-title-a",
