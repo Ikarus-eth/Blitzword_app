@@ -1236,14 +1236,21 @@
         "other animals",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "776b067f66073b1d80cb936f2cdf380515d7da246eaa9ec4fbf42e6fce1333a1",
+      "generatedAt": "2026-12-16T02:52:54+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
