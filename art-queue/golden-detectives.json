@@ -464,14 +464,21 @@
         "any dog",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "9359aff1a8daad5d355086db774a1c995f54bae7ac753831c9c5fdd3983abba1",
+      "generatedAt": "2026-12-16T03:38:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-nala",
