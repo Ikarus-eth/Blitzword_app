@@ -318,9 +318,16 @@
         "Jakob peering in with magnifying glass"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+      "status": "done",
+      "attempts": 1,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "52aeea67ce0d6fbf022326b30c638647bf0d57725a5e2306da3b077d4bf99b82",
+      "generatedAt": "2026-12-16T03:23:08+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-03-hands-up",
