@@ -513,9 +513,16 @@
         "Uncle Hans smiling"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0f73ebbd5764b3d3f0dec679c1c10a7821771b47e44eb07544e46c3f194a2b3c",
+      "generatedAt": "2026-12-16T01:18:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-15-make-up",
