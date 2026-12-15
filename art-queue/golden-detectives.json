@@ -1029,14 +1029,21 @@
         "other people",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "1eff6113bb8d1c4d9e7ea710fe5721ebf36de6cc53bffc71ead16c0206dcbc67",
+      "generatedAt": "2026-12-16T02:45:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-jakob",
