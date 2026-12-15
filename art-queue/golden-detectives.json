@@ -821,14 +821,21 @@
         "the young dog",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "547c32d8414bf75a70d6eb835a8bb962cc1e296409da1c34faf815299856f368",
+      "generatedAt": "2026-12-16T02:37:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-mama",
