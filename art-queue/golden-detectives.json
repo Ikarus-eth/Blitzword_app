@@ -74,9 +74,16 @@
         "fluffy white alpaca with red halter"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "19658290b3c465614129c24ec9e01e694edf610884b5a5e7ed0cbf59a6c73d59",
+      "generatedAt": "2026-12-15T23:48:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover",
