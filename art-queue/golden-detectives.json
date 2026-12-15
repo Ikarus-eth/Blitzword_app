@@ -995,14 +995,21 @@
         "the alpaca",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "62264d57e9614ad6a11a18b50441b9032ce55cd790f306c2903823473105592d",
+      "generatedAt": "2026-12-16T02:44:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-alex",
