@@ -1166,14 +1166,21 @@
         "other people",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "b256ed24cb49917aa9b92399ad3f3e6bbff5db10966419c262130bd4565724b2",
+      "generatedAt": "2026-12-16T02:50:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-houdini",
