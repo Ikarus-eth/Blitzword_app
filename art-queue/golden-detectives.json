@@ -1,0 +1,533 @@
+{
+  "batch": "golden-detectives",
+  "for": "none: illustrations for Juna's Kindle book 'The Golden Detectives'. Not BlitzWord game art; never merge this branch into main or a chapter branch. Claude collects the pictures from this branch for the e-book.",
+  "output": {
+    "width": 1248,
+    "height": 832,
+    "quality": 84
+  },
+  "style": "Warm, gently funny painted illustration for an illustrated chapter book for a 10-to-11-year-old reader: soft gouache-and-coloured-pencil look, expressive faces, small funny details, never scary. Setting: a family farm in the hills of New South Wales, Australia, in hot summer: golden dry grass, tall gum trees with white peeling trunks, an old wooden farmhouse on short stumps with a wide veranda all around and a red corrugated-iron roof, a round water tank. Clear shapes and strong light-and-dark contrast, so the picture still reads in black and white on an e-ink Kindle. Keep every recurring character exactly as on the attached reference pictures; never change faces, hair, colours, clothes or proportions. Only the characters named in the prompt appear. Characters: SIMONA (11) girl, brown hair in ONE neat braid, freckles, small gap between her front teeth, teal-green T-shirt, denim shorts, holds a small green notebook and a pencil. LIVI (11) Simona's identical twin, same face, freckles and gap, but brown hair in a messy high ponytail with strands falling out, orange T-shirt, denim shorts, scuffed sneakers. NALA young golden retriever, light golden fur, a red ribbon bow tied to her LEFT ear, goofy happy face. MATHILDA older golden retriever, deeper red-gold fur, a little white around her muzzle, red collar, calm wise eyes. JAKOB (8) small freckled boy, brown detective hat with ear flaps, magnifying glass on a string round his neck, green striped T-shirt. PAUL (5) curly blond hair, dinosaur T-shirt. SIA (3) toddler with short pale hair, two tiny blue butterfly hair clips, blue rain boots, carries a grey toy rabbit. LENA (18) tall, dark brown hair in a low ponytail, checked work shirt, farm boots. SAM (15) tall lanky boy, messy sandy hair, grease on his hands, old T-shirt and work shorts. SIANA (15) long sandy hair, wide-brimmed hat hanging on her back, often holds a red alpaca lead rope. ALEX (13) round glasses, binoculars, a book about wombats. MAMA kind, curly auburn hair tied up, apron. PAPA big and kind, short brown beard, wide-brimmed bush hat, work shirt. UNCLE HANS tall, very thin older man, white mustache, huge bushy white eyebrows, grey cardigan, flat cap; SERGEANT, a white sulphur-crested cockatoo with a yellow crest, usually on his shoulder. HOUDINI a white-and-brown goat with a small beard and yellow eyes, mischievous. MARSHMALLOW a very fluffy pure-white alpaca with big dark eyes and a fluffy topknot, a red halter. THE BOWERBIRD a male satin bowerbird: glossy blue-black feathers that shine like silk, bright violet-blue eyes, pale beak.",
+  "globalReferences": [],
+  "items": [
+    {
+      "id": "ref-twins",
+      "out": "assets/golden-detectives/ref-twins.webp",
+      "references": [],
+      "prompt": "Character reference picture. Simona and Livi, identical eleven-year-old twin sisters, stand side by side, full body, smiling, on a plain warm cream background. Simona (left) has one neat braid and holds her green notebook; Livi (right) has a messy ponytail and gives a thumbs-up. In front of them sit their two golden retrievers: Nala (young, light golden, red ribbon bow on her LEFT ear, tongue out) in front of Livi, and Mathilda (older, red-gold, white muzzle, red collar, calm) in front of Simona.",
+      "mustShow": [
+        "Simona with one neat braid and green notebook",
+        "Livi with messy ponytail",
+        "Nala with red bow on left ear",
+        "Mathilda with red collar and white muzzle",
+        "plain cream background"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ref-family",
+      "out": "assets/golden-detectives/ref-family.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp"
+      ],
+      "prompt": "Character reference picture. Seven children stand in a row from tallest to smallest, full body, on a plain warm cream background: Lena (18), Sam (15), Siana (15, holding a red alpaca lead rope), Alex (13, glasses and binoculars), Jakob (8, brown detective hat with ear flaps, magnifying glass), Paul (5, curly blond hair, dinosaur T-shirt) and little Sia (3, blue rain boots, grey toy rabbit). Each child is clearly different and friendly.",
+      "mustShow": [
+        "seven children in a row from tallest to smallest",
+        "Jakob in brown detective hat",
+        "Sia with grey toy rabbit and blue boots",
+        "plain cream background"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "ref-grownups",
+      "out": "assets/golden-detectives/ref-grownups.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp"
+      ],
+      "prompt": "Character reference picture, full body, on a plain warm cream background: Mama, Papa and Uncle Hans standing side by side. Sergeant the white cockatoo sits on Uncle Hans's shoulder. In front of them stand Houdini the goat and Marshmallow the very fluffy white alpaca with her red halter.",
+      "mustShow": [
+        "Mama with curly auburn hair and apron",
+        "Papa with beard and bush hat",
+        "thin Uncle Hans with white mustache and bushy eyebrows",
+        "white cockatoo on his shoulder",
+        "goat",
+        "fluffy white alpaca with red halter"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "cover",
+      "out": "assets/golden-detectives/cover.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Book cover painting. On a grassy hilltop at golden hour above an Australian farm, Simona and Livi stand side by side in the lower half of the picture: Simona holds her green notebook open, Livi points excitedly toward something off to the side. In front of them Nala has her nose to the ground, tracking, and Mathilda sits alert and watchful. Below and behind them: the old farmhouse with its wide veranda, gum trees, a glinting creek, and Marshmallow the fluffy white alpaca peeking curiously over a wooden fence; a glossy blue-black bowerbird sits on a fence post. The TOP THIRD of the picture is open warm evening sky with nothing in it, so a title can be added later. Adventurous, warm and funny, not scary.",
+      "mustShow": [
+        "Simona and Livi together",
+        "Nala tracking",
+        "Mathilda sitting",
+        "farmhouse",
+        "white alpaca behind a fence",
+        "empty sky in the top third"
+      ],
+      "mustNotShow": [
+        "any title, words or letters"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 960,
+        "height": 1536,
+        "quality": 86
+      }
+    },
+    {
+      "id": "gd-01-breakfast",
+      "out": "assets/golden-detectives/gd-01-breakfast.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 1. Breakfast chaos in the farmhouse kitchen. Houdini the goat stands right on the long wooden breakfast table between a honey jar and a teapot, munching a slice of toast. Papa stands frozen in the doorway, staring. Mama at the stove points one finger, counting children. At the table: Simona writing in her green notebook, Livi balancing a spoon on her nose, Jakob in his detective hat, Paul pouring honey that drips onto his elbow. Under the table Nala and Mathilda peek out. Morning sun through the window.",
+      "mustShow": [
+        "goat standing on the table eating toast",
+        "Papa in the doorway",
+        "Mama counting",
+        "Livi with a spoon on her nose",
+        "Jakob in his hat",
+        "both dogs under the table"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-02-sock-stash",
+      "out": "assets/golden-detectives/gd-02-sock-stash.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 1. Under the old farmhouse veranda: a low, dusty, dark space between short wooden stumps. Simona and Livi lie on their stomachs; Simona's flashlight beam lights up Mathilda's secret collection behind an old brick: a big pile of odd socks, one garden glove, a slipper, two tennis balls and a wooden spoon. Mathilda sits proudly beside her treasure, tail thumping. At the bright sunny edge, Jakob lies on the grass outside peering in through his magnifying glass, his hat squashed.",
+      "mustShow": [
+        "twins lying under the veranda with a flashlight",
+        "pile of odd socks, glove, slipper, tennis balls, wooden spoon",
+        "proud Mathilda",
+        "Jakob peering in with magnifying glass"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-03-hands-up",
+      "out": "assets/golden-detectives/gd-03-hands-up.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 1. A very old, very rusty green ute (a small Australian pickup truck) rattles up the dusty farm driveway past a round water tank. Uncle Hans is at the wheel. Sergeant the cockatoo stands on the passenger seat with his yellow crest straight up and his beak wide open, screaming. On the veranda, little Paul has shot both hands straight up in the air, honey dripping from his elbow; Simona and Livi grin; Nala barks happily.",
+      "mustShow": [
+        "rusty green ute",
+        "Uncle Hans driving",
+        "screaming cockatoo with crest up",
+        "Paul with both hands up",
+        "twins grinning"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-04-woodpile",
+      "out": "assets/golden-detectives/gd-04-woodpile.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 2. Hiding behind a woodpile at the corner of the farmhouse on a hot afternoon: Simona watches seriously with her notebook, Livi fidgets impatiently, Jakob eats the last biscuit, Nala sleeps and snores with her head on Livi's foot, Mathilda watches calmly, and little Sia crouches with them holding her grey toy rabbit, cupping her mouth to 'whisper' very loudly. In the background, on the veranda rail, the glossy blue-black bowerbird picks up a blue bottle cap and ignores a red bottle cap next to it.",
+      "mustShow": [
+        "children and dogs hiding behind a woodpile",
+        "sleeping Nala",
+        "Sia whispering loudly",
+        "bowerbird taking the blue bottle cap, red cap left behind"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-05-bower",
+      "out": "assets/golden-detectives/gd-05-bower.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 2. Cool green shade by a creek under gum trees. A satin bowerbird's bower: two little parallel walls of thin sticks like a tiny roofless tunnel, and in front of it a carpet of blue treasures: blue bottle caps, blue drinking straws, blue clothes pegs, a blue pen, a tiny blue butterfly hair clip, a blue toothbrush and a dark-blue marble with silver specks. The glossy blue-black male bowerbird dances with a blue bottle cap in his beak, feathers puffed up, in front of an unimpressed olive-brown female bird. Simona, Livi and Jakob crouch behind a bush watching with wide eyes; Livi has her hand on her heart. Nala sits proudly nearby, her fur messy and smeared brown from rolling in a cow pat.",
+      "mustShow": [
+        "stick bower with blue treasures in front",
+        "dancing blue-black bird",
+        "olive-brown female bird",
+        "twins and Jakob watching",
+        "messy Nala"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-06-hut",
+      "out": "assets/golden-detectives/gd-06-hut.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 2. On the far side of a shallow creek with stepping stones, half hidden behind tall grass, young trees and climbing vines: a tiny old stockman's hut of rough grey planks with a rusty corrugated-iron roof, a chimney of round creek stones and a door hanging crooked on one hinge. Jakob stands on a stepping stone pointing at it in amazement; Simona and Livi stand behind him; Nala and Mathilda splash in the ankle-deep water.",
+      "mustShow": [
+        "small old hut half hidden by vines",
+        "crooked door",
+        "stepping stones in a shallow creek",
+        "Jakob pointing",
+        "twins",
+        "dogs in the water"
+      ],
+      "mustNotShow": [
+        "any alpaca"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-07-spit",
+      "out": "assets/golden-detectives/gd-07-spit.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 3. By the wooden fence of the alpaca paddock: Marshmallow the fluffy white alpaca has just spat a big wet splat onto the very shiny shoes of Mr. Pemberton, a smartly dressed man in a crisp white shirt, who jumps back in horror. Siana holds Marshmallow's red lead rope and tries hard not to laugh. Beside them, Chloe Pemberton (15, neat hair, riding boots) holds her own elegant white alpaca, Snowflake, who wears a smart show blanket and looks very superior. Papa stands nearby, politely shocked. Simona and Livi watch from the fence rail.",
+      "mustShow": [
+        "white alpaca spitting on a man's shiny shoes",
+        "Siana holding the lead rope",
+        "Chloe with a second white alpaca in a show blanket",
+        "Papa",
+        "twins on the fence"
+      ],
+      "mustNotShow": [
+        "Jakob"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-08-empty-paddock",
+      "out": "assets/golden-detectives/gd-08-empty-paddock.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 4. Early morning mist over an empty alpaca paddock with a closed wooden gate. Siana stands at the gate in pyjamas and boots with her hands over her mouth. Simona kneels studying muddy shoe prints and thin bicycle tracks with a magnifying glass while Livi kneels beside her; Mathilda sniffs the ground with her nose down; in the next paddock Houdini the goat watches over his fence, looking very innocent.",
+      "mustShow": [
+        "empty paddock with a closed gate",
+        "Siana in pyjamas",
+        "Simona with magnifying glass over tracks",
+        "Mathilda sniffing",
+        "goat looking innocent"
+      ],
+      "mustNotShow": [
+        "any alpaca"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-09-case-board",
+      "out": "assets/golden-detectives/gd-09-case-board.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 5. Inside a hay shed with stripes of golden light through the wall planks. A case board made from an old door leans on hay bales, with simple drawings pinned to it (no writing): a cabbage, a pair of shiny shoes, a bicycle. Simona points at it with her pencil; Livi thinks with her arms crossed; Jakob in his detective hat proudly holds up a chicken feather and half a sandwich as 'clues'; behind them Mathilda sneaks away with a sock in her mouth; Paul sits on a hay bale swinging his legs.",
+      "mustShow": [
+        "case board with drawings of a cabbage, shoes and a bicycle",
+        "Jakob holding a feather and half a sandwich",
+        "Mathilda sneaking off with a sock",
+        "twins"
+      ],
+      "mustNotShow": [
+        "any writing on the board"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-10-ute-stakeout",
+      "out": "assets/golden-detectives/gd-10-ute-stakeout.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 6. Night, inside an old farm ute parked at the side of a dark country road: Lena at the wheel, sleepy; Livi in the middle surrounded by empty snack wrappers; Simona looking through Alex's binoculars; Nala asleep and snoring across their laps; Mathilda in the back with a sock in her mouth. Through the windscreen, far ahead, a single small bicycle light wobbles along the road under a sky full of stars.",
+      "mustShow": [
+        "inside a ute at night",
+        "Lena driving",
+        "snack wrappers around Livi",
+        "Simona with binoculars",
+        "sleeping Nala",
+        "small bicycle light far ahead",
+        "starry sky"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-11-halter",
+      "out": "assets/golden-detectives/gd-11-halter.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 7. Mr. Bramble's vegetable garden: rows of enormous round cabbages, each with its own little blank wooden name stake. Mathilda trots proudly out between the cabbages carrying a red alpaca halter in her mouth. Mr. Bramble, a round, grumpy old man with white stubble, braces and gardening gloves, waves his arms and shouts over his fence. Simona and Livi stare; Uncle Hans, with Sergeant on his shoulder, holds up one calm hand; Nala sniffs a cabbage with a big bite missing.",
+      "mustShow": [
+        "rows of big cabbages with blank wooden stakes",
+        "Mathilda carrying a red halter",
+        "grumpy old man shouting",
+        "Uncle Hans with cockatoo",
+        "a bitten cabbage"
+      ],
+      "mustNotShow": [
+        "letters or names on the stakes"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-12-storm",
+      "out": "assets/golden-detectives/gd-12-storm.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 8. Storm night in the farmhouse living room, lit only by an oil lamp and a flashlight. The family sits around a big table playing cards while rain streams down the windows and lightning flashes outside. Mama shines the flashlight around the table, counting children. We see Simona, Livi, Jakob, Siana, Sam and Paul at the table, others at the edges. Cozy and safe, not scary. Mathilda lies by the back door, watching it.",
+      "mustShow": [
+        "family playing cards by lamplight",
+        "lightning outside the window",
+        "Mama counting with a flashlight",
+        "Mathilda watching the back door",
+        "cozy mood"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-13-shed",
+      "out": "assets/golden-detectives/gd-13-shed.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 9. Night. Warm lamplight spills out of the half-open door of Uncle Hans's wooden shed. Inside, Sam, with sawdust in his hair, and Uncle Hans are building a small painted wooden bridge, a little gate and a row of hoops: a practice obstacle course for an alpaca. Outside in the dark, Simona and Livi peek round the door, amazed; Nala and Mathilda peek too. Sergeant sleeps on a shelf with his head under his wing.",
+      "mustShow": [
+        "lit shed door at night",
+        "Sam and Uncle Hans building a small wooden bridge",
+        "hoops and a little gate",
+        "twins and dogs peeking in",
+        "sleeping cockatoo"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-14-snowflake",
+      "out": "assets/golden-detectives/gd-14-snowflake.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 10. The Pembertons' tidy farm. In an open trailer stands a white alpaca in a smart show blanket. It has just spat at Livi, who jumps back with a splat on her orange T-shirt. Simona gasps; Chloe Pemberton laughs kindly while holding the alpaca's lead; Nala sniffs the alpaca and looks completely uninterested; Uncle Hans hides a smile under his white mustache.",
+      "mustShow": [
+        "white alpaca in a show blanket in a trailer",
+        "Livi spat on",
+        "Chloe laughing kindly",
+        "Nala uninterested",
+        "Uncle Hans smiling"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-15-make-up",
+      "out": "assets/golden-detectives/gd-15-make-up.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 10. Late afternoon in a hay loft with golden light through the cracks. Simona and Livi sit back to back on a hay bale, both sulking with crossed arms after a fight. Nala and Mathilda flop down across both their laps at exactly the same moment, so the twins have to turn and look at each other, and they start to smile.",
+      "mustShow": [
+        "twins back to back on a hay bale",
+        "both dogs flopping across their laps",
+        "the twins starting to smile"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-16-dino-sock",
+      "out": "assets/golden-detectives/gd-16-dino-sock.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 11. Under the farmhouse veranda again, in the dusty dark space. In her flashlight beam, Simona holds up one small, muddy child's sock with little dinosaurs on it, covered in fluffy white alpaca hair. Livi's face beside her is lit up, eyes wide with understanding. Mathilda sits beside her sock collection, looking modest.",
+      "mustShow": [
+        "Simona holding up a small dinosaur sock with white fluff",
+        "flashlight beam",
+        "Livi understanding",
+        "Mathilda beside a pile of socks"
+      ],
+      "mustNotShow": [
+        "Jakob"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-17-safe-house",
+      "out": "assets/golden-detectives/gd-17-safe-house.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 12. Golden late-afternoon light at the old stockman's hut by the creek. Marshmallow the fluffy white alpaca lies happily on a red checked picnic blanket in front of the open crooked door, chewing hay, with a bucket of water and some carrots beside her. On the door hangs a homemade painted sign showing only a painted white alpaca and a red heart. Simona and Livi stand near her, smiling with relief; Nala wags; Uncle Hans stands behind. At the edge of the trees, Jakob has just arrived carrying a bucket of apples and has frozen, caught.",
+      "mustShow": [
+        "white alpaca on a checked picnic blanket by the hut",
+        "painted sign with an alpaca and a heart",
+        "twins smiling",
+        "Jakob frozen with a bucket of apples",
+        "Uncle Hans"
+      ],
+      "mustNotShow": [
+        "letters or words on the sign"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-18-sunset",
+      "out": "assets/golden-detectives/gd-18-sunset.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 12. Sunset over the farm. A little procession walks up the hill from the creek: Jakob, with a small plaster on one knee, leads Marshmallow on a rope with a carrot in his other hand; Simona and Livi walk on either side of him, each with an arm round his shoulders; Uncle Hans follows with Sergeant on his shoulder; Nala and Mathilda trot ahead. Long golden shadows.",
+      "mustShow": [
+        "Jakob leading the white alpaca uphill",
+        "twins with arms round him",
+        "Uncle Hans with cockatoo",
+        "both dogs",
+        "sunset"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-19-show",
+      "out": "assets/golden-detectives/gd-19-show.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 13. The Bellbird country show: a grassy arena with an alpaca obstacle course of little painted bridges, gates and hoops, with a crowd behind a white rail fence and bunting overhead. Siana leads Marshmallow (red halter, ears up, fluffy) across a little wooden bridge. At the fence, Jakob whistles with his fingers in his mouth while Simona and Livi cheer with their fists in the air; a round old man in his best hat cheers too. In the background, Houdini the goat runs off with a judge's straw hat in his mouth, chased by the judge.",
+      "mustShow": [
+        "show arena with obstacle course",
+        "Siana leading the alpaca over a small bridge",
+        "Jakob whistling at the fence",
+        "twins cheering",
+        "goat running off with a straw hat"
+      ],
+      "mustNotShow": [
+        "any writing on bunting or signs"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "gd-20-blue-sash",
+      "out": "assets/golden-detectives/gd-20-blue-sash.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 13, last page. Evening on the farmhouse veranda: an empty hook on the wall where a prize sash used to hang. In the gum tree beyond the railing, the glossy blue-black bowerbird flies off with a long blue champion's sash streaming from his beak. Livi grins and points; Simona opens her green notebook; Nala and Mathilda spring up with their ears pricked.",
+      "mustShow": [
+        "bowerbird flying off with a long blue sash",
+        "empty hook on the veranda wall",
+        "Livi pointing and grinning",
+        "Simona opening her notebook",
+        "both dogs alert"
+      ],
+      "mustNotShow": [
+        "letters on the sash"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}
