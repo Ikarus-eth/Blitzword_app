@@ -1131,14 +1131,21 @@
         "other people",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "f1cba9169275df151cfd26b79bd91d159dbb6a89d8ed9f51e755e9a933e91632",
+      "generatedAt": "2026-12-16T02:48:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-hans",
