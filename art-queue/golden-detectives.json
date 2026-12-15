@@ -403,14 +403,21 @@
         "swirly script",
         "garlands or frames"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        992,
+        1585
+      ],
+      "sha256": "ea0d239ea5dbf5824367208010397245fea3053758ac9b97b9ef2581dfc59ed2",
+      "generatedAt": "2026-12-16T04:02:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-01-breakfast",
