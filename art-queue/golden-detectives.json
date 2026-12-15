@@ -750,14 +750,21 @@
         "any dog",
         "any background scenery"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "sha256": "587830a06043087169a06e8bf55fb8a0bac0f84a714489f361df9bc9a330f89d",
+      "generatedAt": "2026-12-16T02:35:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "who-nala",
