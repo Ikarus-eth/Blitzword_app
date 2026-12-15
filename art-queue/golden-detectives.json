@@ -139,9 +139,16 @@
         "both dogs under the table"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4942b16699e1ad5098db3ac27e94f9f1dfd3f2c3a7037cdc59fd77541cff6ec2",
+      "generatedAt": "2026-12-15T23:56:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-02-sock-stash",
