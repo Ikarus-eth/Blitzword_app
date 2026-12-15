@@ -310,9 +310,16 @@
       "mustNotShow": [
         "Jakob"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "229b4be4482cfe2292de40493e05ffa79073fcbe4c85202c5d275c5ec4e5b851",
+      "generatedAt": "2026-12-16T01:00:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-08-empty-paddock",
