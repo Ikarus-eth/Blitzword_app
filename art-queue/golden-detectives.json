@@ -626,9 +626,16 @@
         "sunset"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0b3d4df31509d0cf75e8ba69e25df8655945b08d92af3caf289bfeb55f189169",
+      "generatedAt": "2026-12-16T01:25:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-19-show",
