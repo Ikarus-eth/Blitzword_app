@@ -280,9 +280,16 @@
       "mustNotShow": [
         "any alpaca"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "181970e2473e685c222d946def99356f163bee6d88164ca783bcb571fe32bf90",
+      "generatedAt": "2026-12-16T00:59:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-07-spit",
