@@ -598,9 +598,16 @@
       "mustNotShow": [
         "letters or words on the sign"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "80ff03d491497686f500f2b9e5ab5fe61ac2bb00f2bc334a27dd7a24e097a697",
+      "generatedAt": "2026-12-16T01:23:53+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-18-sunset",
