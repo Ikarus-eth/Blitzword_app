@@ -340,9 +340,16 @@
       "mustNotShow": [
         "any alpaca"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9adbca58698ee8d0b706e644a36c5e9d3986f63ce7b6f03af3c7c98dff06ed19",
+      "generatedAt": "2026-12-16T01:01:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gd-09-case-board",
