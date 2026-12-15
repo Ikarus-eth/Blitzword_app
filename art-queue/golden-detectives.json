@@ -295,14 +295,21 @@
         "busy cartoon look",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        992,
+        1586
+      ],
+      "sha256": "be644a35bf023829f623f5e305194c3541b3680883d4cec06c8d1687297265a2",
+      "generatedAt": "2026-12-16T03:59:50+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "cover2-title-d",
