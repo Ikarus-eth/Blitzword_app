@@ -686,9 +686,16 @@
       "mustNotShow": [
         "letters on the sash"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "446cae84a79302fc18561150116152315340cabbcffc8e11950a5358b4ca9fdb",
+      "generatedAt": "2026-12-16T01:33:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
