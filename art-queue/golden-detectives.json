@@ -6,32 +6,32 @@
     "height": 832,
     "quality": 84
   },
-  "style": "Warm, gently funny painted illustration for an illustrated chapter book for a 10-to-11-year-old reader: soft gouache-and-coloured-pencil look, expressive faces, small funny details, never scary. Setting: a family farm in the hills of New South Wales, Australia, in hot summer: golden dry grass, tall gum trees with white peeling trunks, an old wooden farmhouse on short stumps with a wide veranda all around and a red corrugated-iron roof, a round water tank. Clear shapes and strong light-and-dark contrast, so the picture still reads in black and white on an e-ink Kindle. Keep every recurring character exactly as on the attached reference pictures; never change faces, hair, colours, clothes or proportions. Only the characters named in the prompt appear. Characters: SIMONA (11) girl, brown hair in ONE neat braid, freckles, small gap between her front teeth, teal-green T-shirt, denim shorts, holds a small green notebook and a pencil. LIVI (11) Simona's identical twin, same face, freckles and gap, but brown hair in a messy high ponytail with strands falling out, orange T-shirt, denim shorts, scuffed sneakers. NALA young golden retriever, light golden fur, a red ribbon bow tied to her LEFT ear, goofy happy face. MATHILDA older golden retriever, deeper red-gold fur, a little white around her muzzle, red collar, calm wise eyes. JAKOB (8) small freckled boy, brown detective hat with ear flaps, magnifying glass on a string round his neck, green striped T-shirt. PAUL (5) curly blond hair, dinosaur T-shirt. SIA (3) toddler with short pale hair, two tiny blue butterfly hair clips, blue rain boots, carries a grey toy rabbit. LENA (18) tall, dark brown hair in a low ponytail, checked work shirt, farm boots. SAM (15) tall lanky boy, messy sandy hair, grease on his hands, old T-shirt and work shorts. SIANA (15) long sandy hair, wide-brimmed hat hanging on her back, often holds a red alpaca lead rope. ALEX (13) round glasses, binoculars, a book about wombats. MAMA kind, curly auburn hair tied up, apron. PAPA big and kind, short brown beard, wide-brimmed bush hat, work shirt. UNCLE HANS tall, very thin older man, white mustache, huge bushy white eyebrows, grey cardigan, flat cap; SERGEANT, a white sulphur-crested cockatoo with a yellow crest, usually on his shoulder. HOUDINI a white-and-brown goat with a small beard and yellow eyes, mischievous. MARSHMALLOW a very fluffy pure-white alpaca with big dark eyes and a fluffy topknot, a red halter. THE BOWERBIRD a male satin bowerbird: glossy blue-black feathers that shine like silk, bright violet-blue eyes, pale beak.",
+  "style": "Warm, gently funny painted illustration for an illustrated chapter book for a 10-to-11-year-old reader: soft gouache-and-coloured-pencil look, expressive faces, small funny details, never scary. Setting: a family farm in the hills of New South Wales, Australia, in hot summer: golden dry grass, tall gum trees with white peeling trunks, an old wooden farmhouse on short stumps with a wide veranda all around and a red corrugated-iron roof, a round water tank. Clear shapes and strong light-and-dark contrast, so the picture still reads in black and white on an e-ink Kindle. Keep every recurring character exactly as on the attached reference pictures; never change faces, hair, colours, clothes or proportions. Only the characters named in the prompt appear. Characters: ALL NINE CHILDREN have blond hair and blue eyes. NO CHILD EVER WEARS JEANS OR DENIM: only cotton shorts, skirts or dresses. SIMONA (11, nearly twelve): tall and slim with an older, longer face, clearly not a little child; blond hair in ONE neat braid, blue eyes, light freckles, small gap between her front teeth, teal-green T-shirt, navy-blue cotton skirt, sneakers; holds a small green notebook and a pencil. LIVI (11, nearly twelve): Simona's identical twin, same face, age, height, eyes, freckles and gap, but blond hair in a messy high ponytail with strands falling out, orange T-shirt, khaki cotton shorts, scuffed sneakers. NALA and MATHILDA are golden retriever SISTERS from the same litter: both slim young adult dogs of exactly the same age and size, with narrow, elegant faces and muzzles (never chubby, never old, no white on the muzzle). NALA has light golden fur and a red ribbon bow tied to her LEFT ear, goofy happy face. MATHILDA has deeper red-gold fur and a red bandana (a neckerchief tied around her neck, no collar), calm wise eyes. JAKOB (8) small freckled boy with blond hair and blue eyes, brown detective hat with ear flaps, magnifying glass on a string round his neck, green striped T-shirt, khaki cotton shorts. PAUL (5) curly blond hair, blue eyes, dinosaur T-shirt, red cotton shorts. SIA (3) toddler with short pale blond hair, blue eyes, two tiny blue butterfly hair clips, yellow flowery dress, blue rain boots, carries a grey toy rabbit. LENA (18) tall, blond hair in a low ponytail, blue eyes, checked work shirt, khaki work shorts, farm boots. SAM (15) tall lanky boy, messy blond hair, blue eyes, grease on his hands, old T-shirt and green work shorts. SIANA (15) long blond hair, blue eyes, wide-brimmed hat hanging on her back, khaki cotton shorts, often holds a red alpaca lead rope. ALEX (13) blond hair, blue eyes, round glasses, binoculars, blue T-shirt, cargo shorts, a book about wombats. MAMA kind, curly auburn hair tied up, apron. PAPA big and kind, short brown beard, wide-brimmed bush hat, work shirt. UNCLE HANS tall, very thin older man, white mustache, huge bushy white eyebrows, grey cardigan, flat cap; SERGEANT, a white sulphur-crested cockatoo with a yellow crest, usually on his shoulder. HOUDINI a white-and-brown goat with a small beard and yellow eyes, mischievous. MARSHMALLOW a very fluffy pure-white alpaca with big dark eyes and a fluffy topknot, a red halter. THE BOWERBIRD a male satin bowerbird: glossy blue-black feathers that shine like silk, bright violet-blue eyes, pale beak.",
   "globalReferences": [],
   "items": [
     {
       "id": "ref-twins",
       "out": "assets/golden-detectives/ref-twins.webp",
       "references": [],
-      "prompt": "Character reference picture. Simona and Livi, identical eleven-year-old twin sisters, stand side by side, full body, smiling, on a plain warm cream background. Simona (left) has one neat braid and holds her green notebook; Livi (right) has a messy ponytail and gives a thumbs-up. In front of them sit their two golden retrievers: Nala (young, light golden, red ribbon bow on her LEFT ear, tongue out) in front of Livi, and Mathilda (older, red-gold, white muzzle, red collar, calm) in front of Simona.",
+      "prompt": "Character reference picture. Simona and Livi, identical twin sisters, eleven and nearly twelve, tall and slim, clearly not little children, stand side by side, full body, smiling, on a plain warm cream background. Simona (left): one neat blond braid, blue eyes, teal-green T-shirt, navy-blue cotton skirt, holds her green notebook. Livi (right): messy blond ponytail, blue eyes, orange T-shirt, khaki cotton shorts, gives a thumbs-up. In front of them sit their two golden retrievers, sisters of the same age and size, both slim young adults with narrow faces: Nala (light golden, red ribbon bow on her LEFT ear, tongue out) in front of Livi, and Mathilda (red-gold, red bandana around her neck, no collar, calm) in front of Simona.",
       "mustShow": [
-        "Simona with one neat braid and green notebook",
-        "Livi with messy ponytail",
+        "Simona with one neat blond braid and green notebook",
+        "Livi with messy blond ponytail",
+        "both girls look nearly twelve",
+        "no denim",
+        "two same-age slim golden retrievers",
         "Nala with red bow on left ear",
-        "Mathilda with red collar and white muzzle",
+        "Mathilda with red bandana",
         "plain cream background"
       ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
+      "mustNotShow": [
+        "jeans or denim",
+        "a dog collar on Mathilda",
+        "white muzzle"
       ],
-      "sha256": "46d6607965ba645558da27242803cc78e24ca88111df750f61bcd7e55b68dace",
-      "generatedAt": "2026-12-15T23:42:19+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "ref-family",
@@ -39,24 +39,20 @@
       "references": [
         "assets/golden-detectives/ref-twins.webp"
       ],
-      "prompt": "Character reference picture. Seven children stand in a row from tallest to smallest, full body, on a plain warm cream background: Lena (18), Sam (15), Siana (15, holding a red alpaca lead rope), Alex (13, glasses and binoculars), Jakob (8, brown detective hat with ear flaps, magnifying glass), Paul (5, curly blond hair, dinosaur T-shirt) and little Sia (3, blue rain boots, grey toy rabbit). Each child is clearly different and friendly.",
+      "prompt": "Character reference picture. Seven children stand in a row from tallest to smallest, full body, on a plain warm cream background. ALL of them have blond hair and blue eyes, and nobody wears jeans or denim: Lena (18, low blond ponytail, checked shirt, khaki work shorts, boots), Sam (15, messy blond hair, grease on his hands, green work shorts), Siana (15, long blond hair, hat on her back, khaki cotton shorts, holding a red alpaca lead rope), Alex (13, blond, round glasses, binoculars, blue T-shirt, cargo shorts), Jakob (8, blond, brown detective hat with ear flaps, magnifying glass, khaki shorts), Paul (5, curly blond hair, dinosaur T-shirt, red shorts) and little Sia (3, pale blond, yellow flowery dress, blue rain boots, grey toy rabbit). Each child is clearly different and friendly.",
       "mustShow": [
-        "seven children in a row from tallest to smallest",
+        "seven blond children in a row from tallest to smallest",
         "Jakob in brown detective hat",
         "Sia with grey toy rabbit and blue boots",
         "plain cream background"
       ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
+      "mustNotShow": [
+        "jeans or denim",
+        "brown or dark hair on any child"
       ],
-      "sha256": "ea946f0c2e6f3a9a461c2883b74b4c7f663a96a2589b7f5ce6f44933c0ae6edb",
-      "generatedAt": "2026-12-15T23:47:18+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "ref-grownups",
@@ -86,6 +82,36 @@
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
+      "id": "who-simona",
+      "out": "assets/golden-detectives/who-simona.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/who-paul.webp"
+      ],
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SIMONA (11, nearly twelve, not a little child): blond hair in ONE neat braid over her shoulder, blue eyes, light freckles, small gap between her front teeth, teal-green T-shirt; the top edge of her small green notebook held against her chest. Thoughtful, clever smile. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
+      "mustShow": [
+        "Simona with one neat blond braid",
+        "blue eyes",
+        "looks nearly twelve",
+        "teal-green T-shirt",
+        "plain warm-cream background",
+        "head and shoulders, centred"
+      ],
+      "mustNotShow": [
+        "Livi",
+        "any dog",
+        "any background scenery"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
+      "output": {
+        "width": 768,
+        "height": 768,
+        "quality": 88
+      }
+    },
+    {
       "id": "cover",
       "out": "assets/golden-detectives/cover.webp",
       "references": [
@@ -105,21 +131,14 @@
       "mustNotShow": [
         "any title, words or letters"
       ],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 960,
         "height": 1536,
         "quality": 86
-      },
-      "sourceSize": [
-        992,
-        1586
-      ],
-      "sha256": "1b93ee87f28699616189aa6520132b92e6b9c2482acc27996bcc0d29a8df35c3",
-      "generatedAt": "2026-12-15T23:53:13+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "gd-01-breakfast",
@@ -139,16 +158,9 @@
         "both dogs under the table"
       ],
       "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "4942b16699e1ad5098db3ac27e94f9f1dfd3f2c3a7037cdc59fd77541cff6ec2",
-      "generatedAt": "2026-12-15T23:56:29+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "gd-02-sock-stash",
@@ -166,16 +178,9 @@
         "Jakob peering in with magnifying glass"
       ],
       "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "eb79bfad0911835656c7d1ca1c43245ba7f9b23633464724ce53cee83dc53fb1",
-      "generatedAt": "2026-12-15T23:58:21+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "gd-03-hands-up",
@@ -194,16 +199,9 @@
         "twins grinning"
       ],
       "mustNotShow": [],
-      "status": "done",
-      "attempts": 3,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "b61494814bc5008a6932058c346b169cb1468dd96a0de299ddca18788fc91be2",
-      "generatedAt": "2026-12-16T00:53:44+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "gd-04-woodpile",
@@ -221,16 +219,9 @@
         "bowerbird taking the blue bottle cap, red cap left behind"
       ],
       "mustNotShow": [],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "2b720a48f32a94776bdc2b8fdb1f105f829b1bc360e1d9feaf820e583aa80cb7",
-      "generatedAt": "2026-12-16T00:56:06+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "gd-05-bower",
@@ -249,16 +240,9 @@
         "messy Nala"
       ],
       "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "00dfdefba5ca35d40c9b5d3b9f7ecb3f88c627b20708d69b5d58ffb7bb51199e",
-      "generatedAt": "2026-12-16T00:57:37+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "gd-06-hut",
@@ -280,467 +264,22 @@
       "mustNotShow": [
         "any alpaca"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "181970e2473e685c222d946def99356f163bee6d88164ca783bcb571fe32bf90",
-      "generatedAt": "2026-12-16T00:59:01+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-07-spit",
-      "out": "assets/golden-detectives/gd-07-spit.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 3. By the wooden fence of the alpaca paddock: Marshmallow the fluffy white alpaca has just spat a big wet splat onto the very shiny shoes of Mr. Pemberton, a smartly dressed man in a crisp white shirt, who jumps back in horror. Siana holds Marshmallow's red lead rope and tries hard not to laugh. Beside them, Chloe Pemberton (15, neat hair, riding boots) holds her own elegant white alpaca, Snowflake, who wears a smart show blanket and looks very superior. Papa stands nearby, politely shocked. Simona and Livi watch from the fence rail.",
-      "mustShow": [
-        "white alpaca spitting on a man's shiny shoes",
-        "Siana holding the lead rope",
-        "Chloe with a second white alpaca in a show blanket",
-        "Papa",
-        "twins on the fence"
-      ],
-      "mustNotShow": [
-        "Jakob"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "229b4be4482cfe2292de40493e05ffa79073fcbe4c85202c5d275c5ec4e5b851",
-      "generatedAt": "2026-12-16T01:00:31+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-08-empty-paddock",
-      "out": "assets/golden-detectives/gd-08-empty-paddock.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 4. Early morning mist over an empty alpaca paddock with a closed wooden gate. Siana stands at the gate in pyjamas and boots with her hands over her mouth. Simona kneels studying muddy shoe prints and thin bicycle tracks with a magnifying glass while Livi kneels beside her; Mathilda sniffs the ground with her nose down; in the next paddock Houdini the goat watches over his fence, looking very innocent.",
-      "mustShow": [
-        "empty paddock with a closed gate",
-        "Siana in pyjamas",
-        "Simona with magnifying glass over tracks",
-        "Mathilda sniffing",
-        "goat looking innocent"
-      ],
-      "mustNotShow": [
-        "any alpaca"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "9adbca58698ee8d0b706e644a36c5e9d3986f63ce7b6f03af3c7c98dff06ed19",
-      "generatedAt": "2026-12-16T01:01:37+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-09-case-board",
-      "out": "assets/golden-detectives/gd-09-case-board.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 5. Inside a hay shed with stripes of golden light through the wall planks. A case board made from an old door leans on hay bales, with simple drawings pinned to it (no writing): a cabbage, a pair of shiny shoes, a bicycle. Simona points at it with her pencil; Livi thinks with her arms crossed; Jakob in his detective hat proudly holds up a chicken feather and half a sandwich as 'clues'; behind them Mathilda sneaks away with a sock in her mouth; Paul sits on a hay bale swinging his legs.",
-      "mustShow": [
-        "case board with drawings of a cabbage, shoes and a bicycle",
-        "Jakob holding a feather and half a sandwich",
-        "Mathilda sneaking off with a sock",
-        "twins"
-      ],
-      "mustNotShow": [
-        "any writing on the board"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "d590b2433a6867380697eb0df09bc58b3e4979d83ef070a0cb2f460bd3f02fb1",
-      "generatedAt": "2026-12-16T01:04:38+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-10-ute-stakeout",
-      "out": "assets/golden-detectives/gd-10-ute-stakeout.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 6. Night, inside an old farm ute parked at the side of a dark country road: Lena at the wheel, sleepy; Livi in the middle surrounded by empty snack wrappers; Simona looking through Alex's binoculars; Nala asleep and snoring across their laps; Mathilda in the back with a sock in her mouth. Through the windscreen, far ahead, a single small bicycle light wobbles along the road under a sky full of stars.",
-      "mustShow": [
-        "inside a ute at night",
-        "Lena driving",
-        "snack wrappers around Livi",
-        "Simona with binoculars",
-        "sleeping Nala",
-        "small bicycle light far ahead",
-        "starry sky"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "de4839ec344156d4966b0162bf80ffbe729be839e23d3655497b1efc9d1f64ff",
-      "generatedAt": "2026-12-16T01:07:01+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-11-halter",
-      "out": "assets/golden-detectives/gd-11-halter.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 7. Mr. Bramble's vegetable garden: rows of enormous round cabbages, each with its own little blank wooden name stake. Mathilda trots proudly out between the cabbages carrying a red alpaca halter in her mouth. Mr. Bramble, a round, grumpy old man with white stubble, braces and gardening gloves, waves his arms and shouts over his fence. Simona and Livi stare; Uncle Hans, with Sergeant on his shoulder, holds up one calm hand; Nala sniffs a cabbage with a big bite missing.",
-      "mustShow": [
-        "rows of big cabbages with blank wooden stakes",
-        "Mathilda carrying a red halter",
-        "grumpy old man shouting",
-        "Uncle Hans with cockatoo",
-        "a bitten cabbage"
-      ],
-      "mustNotShow": [
-        "letters or names on the stakes"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "b18552afce47e17ebf517e443fa959bd6b5a3d420d9cce8db9a6badbb0c281c8",
-      "generatedAt": "2026-12-16T01:08:30+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-12-storm",
-      "out": "assets/golden-detectives/gd-12-storm.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 8. Storm night in the farmhouse living room, lit only by an oil lamp and a flashlight. The family sits around a big table playing cards while rain streams down the windows and lightning flashes outside. Mama shines the flashlight around the table, counting children. We see Simona, Livi, Jakob, Siana, Sam and Paul at the table, others at the edges. Cozy and safe, not scary. Mathilda lies by the back door, watching it.",
-      "mustShow": [
-        "family playing cards by lamplight",
-        "lightning outside the window",
-        "Mama counting with a flashlight",
-        "Mathilda watching the back door",
-        "cozy mood"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "14b855d76b56f6f46c19f7101b4ef055e516fc5befc28b6ce6ff45afccaf7c3e",
-      "generatedAt": "2026-12-16T01:11:30+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-13-shed",
-      "out": "assets/golden-detectives/gd-13-shed.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 9. Night. Warm lamplight spills out of the half-open door of Uncle Hans's wooden shed. Inside, Sam, with sawdust in his hair, and Uncle Hans are building a small painted wooden bridge, a little gate and a row of hoops: a practice obstacle course for an alpaca. Outside in the dark, Simona and Livi peek round the door, amazed; Nala and Mathilda peek too. Sergeant sleeps on a shelf with his head under his wing.",
-      "mustShow": [
-        "lit shed door at night",
-        "Sam and Uncle Hans building a small wooden bridge",
-        "hoops and a little gate",
-        "twins and dogs peeking in",
-        "sleeping cockatoo"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "4918f5997380de51569b45f75c8e5a7edd72230937eceeaf7cc04c9bbc3e1702",
-      "generatedAt": "2026-12-16T01:14:32+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-14-snowflake",
-      "out": "assets/golden-detectives/gd-14-snowflake.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 10. The Pembertons' tidy farm. In an open trailer stands a white alpaca in a smart show blanket. It has just spat at Livi, who jumps back with a splat on her orange T-shirt. Simona gasps; Chloe Pemberton laughs kindly while holding the alpaca's lead; Nala sniffs the alpaca and looks completely uninterested; Uncle Hans hides a smile under his white mustache.",
-      "mustShow": [
-        "white alpaca in a show blanket in a trailer",
-        "Livi spat on",
-        "Chloe laughing kindly",
-        "Nala uninterested",
-        "Uncle Hans smiling"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "0f73ebbd5764b3d3f0dec679c1c10a7821771b47e44eb07544e46c3f194a2b3c",
-      "generatedAt": "2026-12-16T01:18:15+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-15-make-up",
-      "out": "assets/golden-detectives/gd-15-make-up.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 10. Late afternoon in a hay loft with golden light through the cracks. Simona and Livi sit back to back on a hay bale, both sulking with crossed arms after a fight. Nala and Mathilda flop down across both their laps at exactly the same moment, so the twins have to turn and look at each other, and they start to smile.",
-      "mustShow": [
-        "twins back to back on a hay bale",
-        "both dogs flopping across their laps",
-        "the twins starting to smile"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "53db7adbc4c2e62c8a99a339829ca82ce4ab46b6d5f981eafd221371be0e5262",
-      "generatedAt": "2026-12-16T01:19:17+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-16-dino-sock",
-      "out": "assets/golden-detectives/gd-16-dino-sock.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 11. Under the farmhouse veranda again, in the dusty dark space. In her flashlight beam, Simona holds up one small, muddy child's sock with little dinosaurs on it, covered in fluffy white alpaca hair. Livi's face beside her is lit up, eyes wide with understanding. Mathilda sits beside her sock collection, looking modest.",
-      "mustShow": [
-        "Simona holding up a small dinosaur sock with white fluff",
-        "flashlight beam",
-        "Livi understanding",
-        "Mathilda beside a pile of socks"
-      ],
-      "mustNotShow": [
-        "Jakob"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "c07ecd4b4b4de31834b3dba947b5b1a3791c73c8577b0f7eb9e7c425417070b8",
-      "generatedAt": "2026-12-16T01:20:40+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-17-safe-house",
-      "out": "assets/golden-detectives/gd-17-safe-house.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 12. Golden late-afternoon light at the old stockman's hut by the creek. Marshmallow the fluffy white alpaca lies happily on a red checked picnic blanket in front of the open crooked door, chewing hay, with a bucket of water and some carrots beside her. On the door hangs a homemade painted sign showing only a painted white alpaca and a red heart. Simona and Livi stand near her, smiling with relief; Nala wags; Uncle Hans stands behind. At the edge of the trees, Jakob has just arrived carrying a bucket of apples and has frozen, caught.",
-      "mustShow": [
-        "white alpaca on a checked picnic blanket by the hut",
-        "painted sign with an alpaca and a heart",
-        "twins smiling",
-        "Jakob frozen with a bucket of apples",
-        "Uncle Hans"
-      ],
-      "mustNotShow": [
-        "letters or words on the sign"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "80ff03d491497686f500f2b9e5ab5fe61ac2bb00f2bc334a27dd7a24e097a697",
-      "generatedAt": "2026-12-16T01:23:53+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-18-sunset",
-      "out": "assets/golden-detectives/gd-18-sunset.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 12. Sunset over the farm. A little procession walks up the hill from the creek: Jakob, with a small plaster on one knee, leads Marshmallow on a rope with a carrot in his other hand; Simona and Livi walk on either side of him, each with an arm round his shoulders; Uncle Hans follows with Sergeant on his shoulder; Nala and Mathilda trot ahead. Long golden shadows.",
-      "mustShow": [
-        "Jakob leading the white alpaca uphill",
-        "twins with arms round him",
-        "Uncle Hans with cockatoo",
-        "both dogs",
-        "sunset"
-      ],
-      "mustNotShow": [],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "0b3d4df31509d0cf75e8ba69e25df8655945b08d92af3caf289bfeb55f189169",
-      "generatedAt": "2026-12-16T01:25:15+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-19-show",
-      "out": "assets/golden-detectives/gd-19-show.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 13. The Bellbird country show: a grassy arena with an alpaca obstacle course of little painted bridges, gates and hoops, with a crowd behind a white rail fence and bunting overhead. Siana leads Marshmallow (red halter, ears up, fluffy) across a little wooden bridge. At the fence, Jakob whistles with his fingers in his mouth while Simona and Livi cheer with their fists in the air; a round old man in his best hat cheers too. In the background, Houdini the goat runs off with a judge's straw hat in his mouth, chased by the judge.",
-      "mustShow": [
-        "show arena with obstacle course",
-        "Siana leading the alpaca over a small bridge",
-        "Jakob whistling at the fence",
-        "twins cheering",
-        "goat running off with a straw hat"
-      ],
-      "mustNotShow": [
-        "any writing on bunting or signs"
-      ],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "198d7e20627fe2afb63a9afd67b78192e727d1f79fe9c7f4c48d52e65cd0a3e9",
-      "generatedAt": "2026-12-16T01:30:40+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "gd-20-blue-sash",
-      "out": "assets/golden-detectives/gd-20-blue-sash.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/ref-grownups.webp"
-      ],
-      "prompt": "Chapter 13, last page. Evening on the farmhouse veranda: an empty hook on the wall where a prize sash used to hang. In the gum tree beyond the railing, the glossy blue-black bowerbird flies off with a long blue champion's sash streaming from his beak. Livi grins and points; Simona opens her green notebook; Nala and Mathilda spring up with their ears pricked.",
-      "mustShow": [
-        "bowerbird flying off with a long blue sash",
-        "empty hook on the veranda wall",
-        "Livi pointing and grinning",
-        "Simona opening her notebook",
-        "both dogs alert"
-      ],
-      "mustNotShow": [
-        "letters on the sash"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "sourceSize": [
-        1536,
-        1024
-      ],
-      "sha256": "446cae84a79302fc18561150116152315340cabbcffc8e11950a5358b4ca9fdb",
-      "generatedAt": "2026-12-16T01:33:43+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
-    },
-    {
-      "id": "who-simona",
-      "out": "assets/golden-detectives/who-simona.webp",
-      "references": [
-        "assets/golden-detectives/ref-twins.webp"
-      ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SIMONA (11): brown hair in ONE neat braid over her shoulder, freckles, small gap between her front teeth, teal-green T-shirt; the top edge of her small green notebook held against her chest. Thoughtful, clever smile.",
-      "mustShow": [
-        "Simona with one neat braid",
-        "teal-green T-shirt",
-        "plain warm-cream background",
-        "head and shoulders, centred"
-      ],
-      "mustNotShow": [
-        "Livi",
-        "any dog",
-        "any background scenery"
-      ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
-      "output": {
-        "width": 768,
-        "height": 768,
-        "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "a623ba249c96e572686641c35a7bf94bd3398d9ce5c6ee6963f3b5a1e230c9f4",
-      "generatedAt": "2026-12-16T02:34:38+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     },
     {
       "id": "who-livi",
       "out": "assets/golden-detectives/who-livi.webp",
       "references": [
         "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LIVI (11): Simona's identical twin, same face, freckles and gap, but brown hair in a messy high ponytail with strands falling out, orange T-shirt. Big cheeky grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LIVI (11, nearly twelve, not a little child): Simona's identical twin, same face, blue eyes, freckles and gap, but blond hair in a messy high ponytail with strands falling out, orange T-shirt. Big cheeky grin. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "Livi with messy ponytail",
+        "Livi with messy blond ponytail",
+        "blue eyes",
+        "looks nearly twelve",
         "orange T-shirt",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -750,32 +289,25 @@
         "any dog",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "587830a06043087169a06e8bf55fb8a0bac0f84a714489f361df9bc9a330f89d",
-      "generatedAt": "2026-12-16T02:35:47+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-nala",
       "out": "assets/golden-detectives/who-nala.webp",
       "references": [
         "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. NALA: the young golden retriever with light golden fur and a red ribbon bow tied to her LEFT ear, tongue out, goofy happy face. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. NALA: slim young adult golden retriever with light golden fur, a narrow face and a red ribbon bow tied to her LEFT ear, tongue out, goofy happy face. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "young light-golden retriever",
+        "slim young adult light-golden retriever",
         "red bow on her left ear",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -785,34 +317,26 @@
         "the older dog",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "bcc21d53cfc564413efafc717acd9977b30bb8c9878f6f1e1d3f36a2b19461a0",
-      "generatedAt": "2026-12-16T02:36:46+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-mathilda",
       "out": "assets/golden-detectives/who-mathilda.webp",
       "references": [
         "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. MATHILDA: the older golden retriever with deeper red-gold fur, a little white around her muzzle and a red collar, calm wise eyes. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. MATHILDA: slim young adult golden retriever, the same age as Nala, with deeper red-gold fur, a narrow elegant face and muzzle (not chubby, no white on the muzzle) and a red bandana tied around her neck (no collar), calm wise eyes. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "older red-gold retriever",
-        "white muzzle",
-        "red collar",
+        "slim red-gold retriever",
+        "red bandana, no collar",
         "plain warm-cream background",
         "head and shoulders, centred"
       ],
@@ -821,21 +345,14 @@
         "the young dog",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "547c32d8414bf75a70d6eb835a8bb962cc1e296409da1c34faf815299856f368",
-      "generatedAt": "2026-12-16T02:37:45+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-mama",
@@ -911,11 +428,12 @@
       "out": "assets/golden-detectives/who-lena.webp",
       "references": [
         "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LENA (18): the tall girl from the family reference, dark brown hair in a low ponytail, red checked work shirt, confident smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. LENA (18): blond hair in a low ponytail, blue eyes, red checked work shirt, confident smile. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "Lena with dark low ponytail",
+        "Lena with blond low ponytail",
+        "blue eyes",
         "red checked shirt",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -924,32 +442,25 @@
         "other people",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "0d8c77f17470f70b80b50a22175d334b8b5bd1a2c0e88869e9fbeb941b95f327",
-      "generatedAt": "2026-12-16T02:41:33+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-sam",
       "out": "assets/golden-detectives/who-sam.webp",
       "references": [
         "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SAM (15): the lanky boy from the family reference, messy sandy hair, a smudge of grease on his cheek, worn grey T-shirt, teasing grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. SAM (15): lanky boy with messy blond hair, blue eyes, a smudge of grease on his cheek, worn grey T-shirt, teasing grin. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "Sam with messy sandy hair",
+        "Sam with messy blond hair",
         "grease smudge",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -958,21 +469,14 @@
         "other people",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "46b0bbc84d315c1f9a7690ab2f00a370b9bba21ef55be1fed8c1390a6e614c02",
-      "generatedAt": "2026-12-16T02:42:36+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-siana",
@@ -1016,11 +520,11 @@
       "out": "assets/golden-detectives/who-alex.webp",
       "references": [
         "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. ALEX (13): the boy from the family reference with round glasses and wavy brown hair, blue hoodie, binoculars strap round his neck. Curious smile. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. ALEX (13): blond wavy hair, blue eyes, round glasses, blue T-shirt, binoculars strap round his neck. Curious smile. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "Alex with round glasses",
+        "Alex with blond hair and round glasses",
         "binoculars strap",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -1029,32 +533,25 @@
         "other people",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "1eff6113bb8d1c4d9e7ea710fe5721ebf36de6cc53bffc71ead16c0206dcbc67",
-      "generatedAt": "2026-12-16T02:45:12+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-jakob",
       "out": "assets/golden-detectives/who-jakob.webp",
       "references": [
         "assets/golden-detectives/ref-family.webp",
-        "assets/golden-detectives/who-simona.webp"
+        "assets/golden-detectives/who-paul.webp"
       ],
-      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. JAKOB (8): the small freckled boy from the family reference in his brown checked detective hat with ear flaps, green striped T-shirt, magnifying glass on a string round his neck. Eager grin. Match the framing, size of the head, background colour and painting style of the who-simona portrait exactly, so all the Who's Who portraits look like one set.",
+      "prompt": "Round portrait for the book's Who's Who page. Head and shoulders only, facing the viewer with a friendly expression, centred in the frame so the face sits in the middle and nothing important touches the edges (the picture will be cut into a circle). Plain soft warm-cream background with nothing else in it, soft even light, the same painted style and colours as the reference pictures. JAKOB (8): small freckled boy with blond hair and blue eyes, in his brown checked detective hat with ear flaps, green striped T-shirt, magnifying glass on a string round his neck. Eager grin. Match the framing, size of the head, round cream background and painting style of the who-paul portrait exactly, so all the Who's Who portraits look like one set.",
       "mustShow": [
-        "Jakob in brown detective hat with ear flaps",
+        "blond Jakob in brown detective hat with ear flaps",
         "magnifying glass on a string",
         "plain warm-cream background",
         "head and shoulders, centred"
@@ -1063,21 +560,14 @@
         "other people",
         "any background scenery"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar.",
       "output": {
         "width": 768,
         "height": 768,
         "quality": 88
-      },
-      "sourceSize": [
-        1254,
-        1254
-      ],
-      "sha256": "8831d01a187b78c68f942cc3c3072adb5748b08a38e9bc815c5c800955673a17",
-      "generatedAt": "2026-12-16T02:46:21+08:00",
-      "method": "Codex built-in image generation (ChatGPT plan)"
+      }
     },
     {
       "id": "who-paul",
@@ -1251,6 +741,314 @@
       "sha256": "776b067f66073b1d80cb936f2cdf380515d7da246eaa9ec4fbf42e6fce1333a1",
       "generatedAt": "2026-12-16T02:52:54+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gd-07-spit",
+      "out": "assets/golden-detectives/gd-07-spit.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 3. By the wooden fence of the alpaca paddock: Marshmallow the fluffy white alpaca has just spat a big wet splat onto the very shiny shoes of Mr. Pemberton, a smartly dressed man in a crisp white shirt, who jumps back in horror. Siana holds Marshmallow's red lead rope and tries hard not to laugh. Beside them, Chloe Pemberton (15, neat hair, riding boots) holds her own elegant white alpaca, Snowflake, who wears a smart show blanket and looks very superior. Papa stands nearby, politely shocked. Simona and Livi watch from the fence rail.",
+      "mustShow": [
+        "white alpaca spitting on a man's shiny shoes",
+        "Siana holding the lead rope",
+        "Chloe with a second white alpaca in a show blanket",
+        "Papa",
+        "twins on the fence"
+      ],
+      "mustNotShow": [
+        "Jakob"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-08-empty-paddock",
+      "out": "assets/golden-detectives/gd-08-empty-paddock.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 4. Early morning mist over an empty alpaca paddock with a closed wooden gate. Siana stands at the gate in pyjamas and boots with her hands over her mouth. Simona kneels studying muddy shoe prints and thin bicycle tracks with a magnifying glass while Livi kneels beside her; Mathilda sniffs the ground with her nose down; in the next paddock Houdini the goat watches over his fence, looking very innocent.",
+      "mustShow": [
+        "empty paddock with a closed gate",
+        "Siana in pyjamas",
+        "Simona with magnifying glass over tracks",
+        "Mathilda sniffing",
+        "goat looking innocent"
+      ],
+      "mustNotShow": [
+        "any alpaca"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-09-case-board",
+      "out": "assets/golden-detectives/gd-09-case-board.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 5. Inside a hay shed with stripes of golden light through the wall planks. A case board made from an old door leans on hay bales, with simple drawings pinned to it (no writing): a cabbage, a pair of shiny shoes, a bicycle. Simona points at it with her pencil; Livi thinks with her arms crossed; Jakob in his detective hat proudly holds up a chicken feather and half a sandwich as 'clues'; behind them Mathilda sneaks away with a sock in her mouth; Paul sits on a hay bale swinging his legs.",
+      "mustShow": [
+        "case board with drawings of a cabbage, shoes and a bicycle",
+        "Jakob holding a feather and half a sandwich",
+        "Mathilda sneaking off with a sock",
+        "twins"
+      ],
+      "mustNotShow": [
+        "any writing on the board"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-10-ute-stakeout",
+      "out": "assets/golden-detectives/gd-10-ute-stakeout.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 6. Night, inside an old farm ute parked at the side of a dark country road: Lena at the wheel, sleepy; Livi in the middle surrounded by empty snack wrappers; Simona looking through Alex's binoculars; Nala asleep and snoring across their laps; Mathilda in the back with a sock in her mouth. Through the windscreen, far ahead, a single small bicycle light wobbles along the road under a sky full of stars.",
+      "mustShow": [
+        "inside a ute at night",
+        "Lena driving",
+        "snack wrappers around Livi",
+        "Simona with binoculars",
+        "sleeping Nala",
+        "small bicycle light far ahead",
+        "starry sky"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-11-halter",
+      "out": "assets/golden-detectives/gd-11-halter.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 7. Mr. Bramble's vegetable garden: rows of enormous round cabbages, each with its own little blank wooden name stake. Mathilda trots proudly out between the cabbages carrying a red alpaca halter in her mouth. Mr. Bramble, a round, grumpy old man with white stubble, braces and gardening gloves, waves his arms and shouts over his fence. Simona and Livi stare; Uncle Hans, with Sergeant on his shoulder, holds up one calm hand; Nala sniffs a cabbage with a big bite missing.",
+      "mustShow": [
+        "rows of big cabbages with blank wooden stakes",
+        "Mathilda carrying a red halter",
+        "grumpy old man shouting",
+        "Uncle Hans with cockatoo",
+        "a bitten cabbage"
+      ],
+      "mustNotShow": [
+        "letters or names on the stakes"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-12-storm",
+      "out": "assets/golden-detectives/gd-12-storm.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 8. Storm night in the farmhouse living room, lit only by an oil lamp and a flashlight. The family sits around a big table playing cards while rain streams down the windows and lightning flashes outside. Mama shines the flashlight around the table, counting children. We see Simona, Livi, Jakob, Siana, Sam and Paul at the table, others at the edges. Cozy and safe, not scary. Mathilda lies by the back door, watching it.",
+      "mustShow": [
+        "family playing cards by lamplight",
+        "lightning outside the window",
+        "Mama counting with a flashlight",
+        "Mathilda watching the back door",
+        "cozy mood"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-13-shed",
+      "out": "assets/golden-detectives/gd-13-shed.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 9. Night. Warm lamplight spills out of the half-open door of Uncle Hans's wooden shed. Inside, Sam, with sawdust in his hair, and Uncle Hans are building a small painted wooden bridge, a little gate and a row of hoops: a practice obstacle course for an alpaca. Outside in the dark, Simona and Livi peek round the door, amazed; Nala and Mathilda peek too. Sergeant sleeps on a shelf with his head under his wing.",
+      "mustShow": [
+        "lit shed door at night",
+        "Sam and Uncle Hans building a small wooden bridge",
+        "hoops and a little gate",
+        "twins and dogs peeking in",
+        "sleeping cockatoo"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-14-snowflake",
+      "out": "assets/golden-detectives/gd-14-snowflake.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 10. The Pembertons' tidy farm. In an open trailer stands a white alpaca in a smart show blanket. It has just spat at Livi, who jumps back with a splat on her orange T-shirt. Simona gasps; Chloe Pemberton laughs kindly while holding the alpaca's lead; Nala sniffs the alpaca and looks completely uninterested; Uncle Hans hides a smile under his white mustache.",
+      "mustShow": [
+        "white alpaca in a show blanket in a trailer",
+        "Livi spat on",
+        "Chloe laughing kindly",
+        "Nala uninterested",
+        "Uncle Hans smiling"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-15-make-up",
+      "out": "assets/golden-detectives/gd-15-make-up.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 10. Late afternoon in a hay loft with golden light through the cracks. Simona and Livi sit back to back on a hay bale, both sulking with crossed arms after a fight. Nala and Mathilda flop down across both their laps at exactly the same moment, so the twins have to turn and look at each other, and they start to smile.",
+      "mustShow": [
+        "twins back to back on a hay bale",
+        "both dogs flopping across their laps",
+        "the twins starting to smile"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-16-dino-sock",
+      "out": "assets/golden-detectives/gd-16-dino-sock.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 11. Under the farmhouse veranda again, in the dusty dark space. In her flashlight beam, Simona holds up one small, muddy child's sock with little dinosaurs on it, covered in fluffy white alpaca hair. Livi's face beside her is lit up, eyes wide with understanding. Mathilda sits beside her sock collection, looking modest.",
+      "mustShow": [
+        "Simona holding up a small dinosaur sock with white fluff",
+        "flashlight beam",
+        "Livi understanding",
+        "Mathilda beside a pile of socks"
+      ],
+      "mustNotShow": [
+        "Jakob"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-17-safe-house",
+      "out": "assets/golden-detectives/gd-17-safe-house.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 12. Golden late-afternoon light at the old stockman's hut by the creek. Marshmallow the fluffy white alpaca lies happily on a red checked picnic blanket in front of the open crooked door, chewing hay, with a bucket of water and some carrots beside her. On the door hangs a homemade painted sign showing only a painted white alpaca and a red heart. Simona and Livi stand near her, smiling with relief; Nala wags; Uncle Hans stands behind. At the edge of the trees, Jakob has just arrived carrying a bucket of apples and has frozen, caught.",
+      "mustShow": [
+        "white alpaca on a checked picnic blanket by the hut",
+        "painted sign with an alpaca and a heart",
+        "twins smiling",
+        "Jakob frozen with a bucket of apples",
+        "Uncle Hans"
+      ],
+      "mustNotShow": [
+        "letters or words on the sign"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-18-sunset",
+      "out": "assets/golden-detectives/gd-18-sunset.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 12. Sunset over the farm. A little procession walks up the hill from the creek: Jakob, with a small plaster on one knee, leads Marshmallow on a rope with a carrot in his other hand; Simona and Livi walk on either side of him, each with an arm round his shoulders; Uncle Hans follows with Sergeant on his shoulder; Nala and Mathilda trot ahead. Long golden shadows.",
+      "mustShow": [
+        "Jakob leading the white alpaca uphill",
+        "twins with arms round him",
+        "Uncle Hans with cockatoo",
+        "both dogs",
+        "sunset"
+      ],
+      "mustNotShow": [],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-19-show",
+      "out": "assets/golden-detectives/gd-19-show.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 13. The Bellbird country show: a grassy arena with an alpaca obstacle course of little painted bridges, gates and hoops, with a crowd behind a white rail fence and bunting overhead. Siana leads Marshmallow (red halter, ears up, fluffy) across a little wooden bridge. At the fence, Jakob whistles with his fingers in his mouth while Simona and Livi cheer with their fists in the air; a round old man in his best hat cheers too. In the background, Houdini the goat runs off with a judge's straw hat in his mouth, chased by the judge.",
+      "mustShow": [
+        "show arena with obstacle course",
+        "Siana leading the alpaca over a small bridge",
+        "Jakob whistling at the fence",
+        "twins cheering",
+        "goat running off with a straw hat"
+      ],
+      "mustNotShow": [
+        "any writing on bunting or signs"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
+    },
+    {
+      "id": "gd-20-blue-sash",
+      "out": "assets/golden-detectives/gd-20-blue-sash.webp",
+      "references": [
+        "assets/golden-detectives/ref-twins.webp",
+        "assets/golden-detectives/ref-family.webp",
+        "assets/golden-detectives/ref-grownups.webp"
+      ],
+      "prompt": "Chapter 13, last page. Evening on the farmhouse veranda: an empty hook on the wall where a prize sash used to hang. In the gum tree beyond the railing, the glossy blue-black bowerbird flies off with a long blue champion's sash streaming from his beak. Livi grins and points; Simona opens her green notebook; Nala and Mathilda spring up with their ears pricked.",
+      "mustShow": [
+        "bowerbird flying off with a long blue sash",
+        "empty hook on the veranda wall",
+        "Livi pointing and grinning",
+        "Simona opening her notebook",
+        "both dogs alert"
+      ],
+      "mustNotShow": [
+        "letters on the sash"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "New looks: all children blond with blue eyes; the twins look nearly twelve (older, taller, slimmer faces); no jeans or denim on any child; Nala and Mathilda are same-age sisters with slim faces, and Mathilda wears a red bandana instead of a collar."
     }
   ]
 }
