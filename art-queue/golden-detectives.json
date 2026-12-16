@@ -1477,15 +1477,15 @@
       "mustNotShow": [
         "any writing on bunting or signs"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Siana (15, tall, long blond hair, hat on her back, khaki shorts) must lead Marshmallow over the bridge, not little Sia. Jakob must be clearly visible at the fence whistling with two fingers in his mouth.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "f7d12e56e8fed1d90902444bd46a37d34e382b91002a69586fed96dc5a2b08ba",
-      "generatedAt": "2026-12-16T05:19:06+08:00",
+      "sha256": "f3b02f682998778ebb69f277077674000ea462103873f718467a4e5d6bb58a55",
+      "generatedAt": "2026-12-16T14:07:16+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
