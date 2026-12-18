@@ -2102,8 +2102,8 @@
         "numbers on the clock",
         "words on the menu"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Sad morning: Ollie must NOT grin. His face is blotchy from crying, mouth turned down, bailing with the saucepan. Papa, with his trousers rolled up, mops quietly with a serious face. Nobody laughs. Gordon looks kindly concerned, not grinning. Water only ankle deep everywhere.",
       "output": {
         "width": 1248,
@@ -2114,8 +2114,8 @@
         1536,
         1024
       ],
-      "sha256": "d793990994062929c6229d3c050a57e51e20cdb4bf3df3dfb4c33abf8f7c4782",
-      "generatedAt": "2026-12-18T18:49:43+08:00",
+      "sha256": "95d23ef64b08829764dc5c5cc86b7fdc68018b728c2b016039f047b128b1d0cf",
+      "generatedAt": "2026-12-18T19:37:38+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
