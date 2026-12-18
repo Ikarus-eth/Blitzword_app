@@ -2063,14 +2063,21 @@
         "readable writing in the notebooks",
         "Gordon"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9c1bd7b7acf3e30d2f1d47907e3f798313cf037b34463cb3deaacd89cd845c37",
+      "generatedAt": "2026-12-18T18:48:25+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-09-flooded-cafe",
