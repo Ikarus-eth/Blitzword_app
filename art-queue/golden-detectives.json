@@ -2248,14 +2248,21 @@
         "Simona",
         "weapons"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c523bbc4d45438b3da39387c61ba939973753f881db7210b1207735c0bd5d98d",
+      "generatedAt": "2026-12-18T18:55:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-14-oil-roll",
