@@ -1731,14 +1731,21 @@
         "jeans or denim",
         "frightening mood"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "b5bcc400ada175ce3cae7ff3bf688f14ad27b18e0f0885f916cca9bee0833517",
+      "generatedAt": "2026-12-18T18:34:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-cover-b-title",
