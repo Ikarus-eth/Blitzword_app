@@ -2437,14 +2437,21 @@
         "water above the girls’ knees",
         "anyone falling"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0def1c5fc59ee69acc7dab058764302f0ca68a3577b4232f81b4cebcd2519998",
+      "generatedAt": "2026-12-18T19:03:26+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-19-keys",
