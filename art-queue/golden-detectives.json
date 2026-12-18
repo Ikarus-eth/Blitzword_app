@@ -2139,8 +2139,8 @@
         "grown-ups",
         "jodhpurs or trousers on Chloe"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Chloe is upset, not dreamy: red-rimmed eyes, trembling chin, knuckles white on the handlebars, looking straight at the twins. The twins are surprised and concerned, not grinning. No bowerbird or other birds.",
       "output": {
         "width": 1248,
@@ -2151,8 +2151,8 @@
         1536,
         1024
       ],
-      "sha256": "997e36ea103992c26f307e37d5945eebeb91a957afc1628902d59e1f8432ace4",
-      "generatedAt": "2026-12-18T18:50:59+08:00",
+      "sha256": "50aa00b8d1be9621a25e9aa8b52ecd3c4784e248366786857cbf23186ed9470c",
+      "generatedAt": "2026-12-18T19:39:11+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
