@@ -2285,14 +2285,21 @@
         "grown-ups",
         "a car or ute"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "afd74147b37a9d321ee985315d0c412e9f92b99c3a423f828876112915306beb",
+      "generatedAt": "2026-12-18T18:57:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-15-accusation",
