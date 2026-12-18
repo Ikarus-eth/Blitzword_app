@@ -1539,14 +1539,21 @@
         "dark hair on any child",
         "the twins"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "99d3c755fc4498de7a44f303ae253861b086e7e74cbd6767d6e5621ef15d8bb0",
+      "generatedAt": "2026-12-18T18:27:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-ref-town-a",
