@@ -2213,8 +2213,8 @@
         "text on the tape",
         "a brick in the street"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "Constable Mai Nguyen must NOT appear (she is overseas); Senior Constable Briggs is the only police officer. Ms Lockwood must not appear. The box of nails bursts INSIDE the shop on the wooden floorboards, not out on the footpath; the glass on the footpath has no nails in it. Rosie and Bree stand on opposite sides of the crowd. No Papa or Mama.",
       "output": {
         "width": 1248,
@@ -2225,8 +2225,8 @@
         1536,
         1024
       ],
-      "sha256": "80f9e107314e154b748ebddab846ed8bb036e20bbe161dda6bdee3f9d43f6edf",
-      "generatedAt": "2026-12-18T18:54:25+08:00",
+      "sha256": "75e5c641ea1d1948d13f9e495cca5e83b45f13b72a6d6985483d74c1b1492179",
+      "generatedAt": "2026-12-18T19:43:34+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
