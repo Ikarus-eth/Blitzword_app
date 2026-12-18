@@ -1655,14 +1655,21 @@
         "faces of grown-ups",
         "stormy or frightening mood"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "fb5f82cf12eac535b8ff968621f507933aa02ff7522f849bb62b3b157984dfae",
+      "generatedAt": "2026-12-18T18:31:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-cover-a-title",
