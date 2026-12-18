@@ -2139,14 +2139,21 @@
         "grown-ups",
         "jodhpurs or trousers on Chloe"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "997e36ea103992c26f307e37d5945eebeb91a957afc1628902d59e1f8432ace4",
+      "generatedAt": "2026-12-18T18:50:59+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-11-veranda",
