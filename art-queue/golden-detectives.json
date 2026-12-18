@@ -1767,14 +1767,21 @@
         "outlines or drop shadows",
         "a different font style from Book 1"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "b6a3da849abba04004514ec37e2d03373466c940714888a2c1d59064e7e593ff",
+      "generatedAt": "2026-12-18T18:35:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-01-bower",
