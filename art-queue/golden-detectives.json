@@ -1613,14 +1613,21 @@
         "children",
         "text, badges or letters"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ba9a6ade6b5664058cae55e86fd357f714cc82c2d0c4be9d274abb4d8434b08c",
+      "generatedAt": "2026-12-18T18:29:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-cover-a",
