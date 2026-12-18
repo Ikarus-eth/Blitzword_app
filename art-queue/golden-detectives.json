@@ -2323,8 +2323,8 @@
         "Gordon",
         "text on the pub"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "The two farmers must NOT look like Papa or Uncle Hans: no bushy-bearded man in a wide bush hat, no thin old man in a flat cap and cardigan. Make them an older woman farmer in a straw hat and a stocky young man in a work cap. Uncle Hans and Papa are not in the picture.",
       "output": {
         "width": 1248,
@@ -2335,8 +2335,8 @@
         1536,
         1024
       ],
-      "sha256": "ad7bd30c564847502d7e4550d49c3f6e3659c215e4883993bbe65f1b74bbc705",
-      "generatedAt": "2026-12-18T18:58:24+08:00",
+      "sha256": "7ffbeebbf40060f0d0711289fbd40a122da1f007bf72ac8244674c626583b481",
+      "generatedAt": "2026-12-18T19:46:38+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
