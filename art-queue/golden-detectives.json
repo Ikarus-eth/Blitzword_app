@@ -1838,14 +1838,21 @@
         "Lena",
         "Uncle Hans"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bfa80a7b52059336c2549c8e3620809c08a0f3205a4c1b77b11aed923021c895",
+      "generatedAt": "2026-12-18T18:38:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-03-houdini-van",
