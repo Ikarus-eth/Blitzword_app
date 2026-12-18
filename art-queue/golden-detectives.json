@@ -1986,14 +1986,21 @@
         "police uniform on the bride",
         "text"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b87a9a1a8700167e096500508c038a377204c76a442c7adbea90ecdb044aba16",
+      "generatedAt": "2026-12-18T18:44:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-07-cold-fridge",
