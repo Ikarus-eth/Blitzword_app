@@ -2546,14 +2546,21 @@
         "writing on the papers",
         "Gordon"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b51776bd3f999e00826c46ceb847026147c503bae7535ac0297509601f6beb9e",
+      "generatedAt": "2026-12-18T19:09:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-22-ruby-steps",
