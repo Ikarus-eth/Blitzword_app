@@ -2399,14 +2399,21 @@
         "a visible face below",
         "Gordon’s face"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "eb49d889461f6daf11b4f68d8b5905a670c913682a7a0918e0c12aecd0cfcede",
+      "generatedAt": "2026-12-18T19:01:25+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-18-wading",
