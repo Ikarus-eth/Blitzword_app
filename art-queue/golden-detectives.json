@@ -1577,14 +1577,21 @@
         "children",
         "text on anything"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2aca8f11f90bbb9ed0d5c48b12a67b9abfa16e8a3796be6895b9ed82d9d297b1",
+      "generatedAt": "2026-12-18T18:28:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-ref-town-b",
