@@ -1986,8 +1986,8 @@
         "police uniform on the bride",
         "text"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 3,
       "notes": "The groom must NOT look like Mr Reyes the teacher: no round glasses, no dark curly hair, no patterned waistcoat. Make him a broad, calm man with short light-brown hair in a plain grey suit. The top tier of the cake must lean clearly to the left. No bowerbird or other birds in the tree. Fewer people: Nguyen, her husband, Briggs, Simona, Mathilda and a few unnamed guests in the background; no Mama dancing.",
       "output": {
         "width": 1248,
@@ -1998,8 +1998,8 @@
         1536,
         1024
       ],
-      "sha256": "b87a9a1a8700167e096500508c038a377204c76a442c7adbea90ecdb044aba16",
-      "generatedAt": "2026-12-18T18:44:33+08:00",
+      "sha256": "9d7684ec4ce6dce6dac5180ff5431edeed31fd1c6012e2bbbb51c2c54bb6cc21",
+      "generatedAt": "2026-12-18T19:33:30+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
