@@ -2025,14 +2025,21 @@
         "Chloe",
         "Gordon"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "99f0160b3bae16e50d53d09b8d33fbdd0ce98de3ef74c74a6d82726bb0a4d34d",
+      "generatedAt": "2026-12-18T18:45:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-08-notebook",
