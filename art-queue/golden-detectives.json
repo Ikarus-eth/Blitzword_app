@@ -2510,14 +2510,21 @@
         "anyone touching the children",
         "blood"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 3,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "a5b3875406141a5fd92be3fd7b62102bd4d57e9a17426d67f96927a957ca6152",
+      "generatedAt": "2026-12-18T19:08:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-21-houdini-car",
