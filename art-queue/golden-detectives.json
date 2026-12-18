@@ -2102,14 +2102,21 @@
         "numbers on the clock",
         "words on the menu"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d793990994062929c6229d3c050a57e51e20cdb4bf3df3dfb4c33abf8f7c4782",
+      "generatedAt": "2026-12-18T18:49:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b2-10-chloe-gate",
