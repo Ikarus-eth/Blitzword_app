@@ -2657,14 +2657,21 @@
         "readable letters on the tin",
         "grown-ups"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ac9924c85f5285e313dbf11dbe741a83e4f5dd015ed2eac5b90ce1fbc278792b",
+      "generatedAt": "2026-12-18T19:14:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
