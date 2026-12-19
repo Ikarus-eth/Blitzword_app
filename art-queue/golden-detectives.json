@@ -1863,22 +1863,25 @@
         "assets/golden-detectives/ref-grownups.webp",
         "assets/golden-detectives/book2/b2-ref-town-a.webp"
       ],
-      "prompt": "Book 2, chapter 2. Grey early dawn at the farm gate, dew on the grass. A small, very old white bakery van stands with its back doors open; on its side is a painted smiling loaf of bread with a half-scrubbed felt-pen moustache, and no words. Houdini the goat has hopped into the back of the van and buried his whole head in a big paper bag of bread rolls. Mia, the young German baker from b2-ref-town-a, shouts and grabs his collar; Livi and Siana pull too. In the front passenger seat, Nala eats a pretzel with an expression of holy joy. Simona sits on the top rail of the gate with her notebook, mouth open; Mathilda lies in the wet grass with her damp red bandana. An empty plastic bread crate stands on an old milk-can stand by the gate. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 2, chapter 2. Grey early dawn at the farm gate, dew on the grass. A small, very old white bakery van stands with its back doors open and its driver's door open; on its side is a painted smiling loaf of bread with a half-scrubbed felt-pen moustache, and no words. Houdini the goat has hopped into the back of the van and buried his whole head in a big paper bag of bread rolls. Mia, the young German baker from b2-ref-town-a, shouts and grabs his collar; Simona and Livi, the twins, pull too, one behind the other. Simona's green notebook lies dropped in the wet grass by the gate. Siana, their big sister (15, a head taller than the twins, long freshly brushed blond hair, wide-brimmed hat on her back, khaki shorts), stands well back beside the gate with her hands raised, keeping her clean clothes away from the goat. In the front seat, Nala eats a pretzel with an expression of holy joy. Mathilda lies in the wet grass with her damp red bandana. An empty plastic bread crate stands on an old milk-can stand by the gate. Nobody sits on the gate. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "old white bakery van with painted loaf",
         "Houdini head-first in a bag of rolls",
-        "Mia pulling Houdini",
+        "Mia, Simona (braid, skirt) and Livi (ponytail, shorts) pulling Houdini",
+        "Siana taller, standing back by the gate, not pulling",
+        "notebook dropped in the grass",
         "Nala eating a pretzel in the front seat",
-        "Simona on the gate",
         "bread crate on a milk-can stand"
       ],
       "mustNotShow": [
         "words on the van",
-        "Gordon"
+        "Gordon",
+        "anyone sitting on the gate",
+        "Siana pulling the goat"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "The text now has Simona, Livi and Mia pulling Houdini out while Siana stays back. Simona must be pulling, not on the gate; Siana stands back by the gate, a head taller than the twins.",
       "output": {
         "width": 1248,
         "height": 832,
