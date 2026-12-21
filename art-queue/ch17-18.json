@@ -116,9 +116,16 @@
       "mustNotShow": [
         "anything blue"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "94456375259cb027c14e42b45e55f60b0bcbd8691f6df0e46d935c28fb2fb571",
+      "generatedAt": "2026-12-22T01:15:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-feather-a",
