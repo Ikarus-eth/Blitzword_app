@@ -29,9 +29,16 @@
         "Pip",
         "a blue cup"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9ef4edde369487f2478d803fb8210790b1fe2a5eb92212b5ad2b201d230cc579",
+      "generatedAt": "2026-12-22T01:08:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-cup-b",
