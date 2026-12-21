@@ -144,9 +144,16 @@
       "mustNotShow": [
         "the bird"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2e360ea5544987d590f76b711cedb5acd446e98b1e932cef672d95382c6293b3",
+      "generatedAt": "2026-12-22T01:16:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-feather-b",
