@@ -6069,7 +6069,7 @@ module.exports = {
      ],
      [
       "On Monday morning, the first wind came. Grandma gave Artus a bag of biscuits and a warm coat. She gave him a kiss on the head, and then, very quietly, she gave Jet a kiss on the nose too.",
-      "“Look after each other,” she said quietly. “And write to me, dear.”"
+      "“Look after each other,” she said. “And write to me, dear.”"
      ],
      [
       "Artus got on Jet’s back. Max and Oren got on Pip. Then the two dragons went up, up, over Grandma’s house, over Gus’s farm, over the hills, and into the clouds.",
@@ -6081,7 +6081,7 @@ module.exports = {
      ],
      [
       "“Oh,” said Jet. “Look at it, Artus. A school in the sky. And there is a class for me in it.”",
-      "Max did not say anything. He looked at the school, and his hands held on to Pip very hard.",
+      "Max did not say anything. He looked at the school quietly, and his hands held on to Pip very hard.",
       "Far away, at the end of the white sea, there was a grey cloud. It was not moving. It was just there, as if it was waiting for something."
      ]
     ],
@@ -6118,13 +6118,13 @@ module.exports = {
       "A tall old woman came across the bridge. She had a long blue dress and white hair, and a little gold bird sat on her shoulder. “That is Lady Gold,” said Oren. “The head of the school.”"
      ],
      [
-      "“Welcome to the School in the Clouds,” said Lady Gold. “Oren, my old friend. And you must be Artus. And Jet.” Jet put his head down, the way Grandma had shown him.",
+      "“Welcome to the School in the Clouds,” said Lady Gold. “Oren, my old friend. And you must be Artus. And Jet. I have heard about you, Artus. You were Max’s friend in the ring, when nobody else was. A school needs a boy like that.” Jet put his head down, the way Grandma had shown him.",
       "Then Lady Gold looked at Max for a long time, and so did the little gold bird on her shoulder. “Max,” she said. “We were in the same class at the school by the sea. You sat at the back, by the window. You were the best of us.”",
       "Max looked at his boots. “I know what I was,” he said."
      ],
      [
-      "“We were not kind to you,” said Lady Gold quietly. “None of us were. I have wanted to say sorry for seventy years.”",
-      "“Welcome back,” she said. Max did not say anything. But he looked up from his boots."
+      "“We were not kind to you,” said Lady Gold quietly. “None of us were. I have wanted to say sorry for seventy years. Welcome back, Max.”",
+      "Max did not say anything. But he looked up from his boots."
      ],
      [
       "Inside the school there was a big hall with a high glass roof. In the middle of the hall stood a stone. It was as big as a door, and it was blue, the blue of the sky on a summer day. A soft light came out of it.",
@@ -6143,6 +6143,7 @@ module.exports = {
     stretch: [
      "none",
      "past",
+     "ring",
      "showed",
      "shown",
      "sorry",
@@ -6215,7 +6216,7 @@ module.exports = {
       "On the floor there was a little blue dust. That was all."
      ],
      [
-      "“Who did this?” said Lady Gold. Nobody said anything. At the back, Kai stood in his night clothes, with his hands deep in his pockets. “The doors of the hall are closed every night. Only teachers have a key. And nobody can cut a Sky Stone without magic.”",
+      "“Who did this?” said Lady Gold. Nobody said anything. “The doors of the hall are closed every night. Only teachers have a key. And nobody can cut a Sky Stone without magic.” At the back, Kai stood in his night clothes, with his hands deep in his pockets.",
       "Artus looked out of the big window. Something was different. The tops of the towers were in the clouds now, not over them.",
       "“The school is going down,” said Mila. “The stone is smaller, so the school is not as high.”"
      ],
@@ -6259,11 +6260,11 @@ module.exports = {
      ],
      [
       "That evening, Artus sat on the roof with Jet and Mila. Mila had a book on her legs and a pen in her hand. Jet put his head closer to look. She wrote down everything they knew.",
-      "“Clue one,” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two, they need magic to cut the stone. Clue three: blue dust on Max’s coat.”"
+      "“Clue one:” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two: they need magic to cut the stone. Clue three: blue dust on Max’s coat.”"
      ],
      [
       "“Max has no magic now,” said Artus. “He gave it all to the old whale. So he can’t cut a Sky Stone. Somebody put that dust on his coat. Or somebody carried it in, and it fell on him.”",
-      "“Where was Max this afternoon?” asked Jet.",
+      "“Where was Max yesterday afternoon?” asked Jet.",
       "Artus thought. “In his room,” he said slowly. “Making things. With Kai and me.”",
       "Mila wrote that down too. Then they all looked out at the grey cloud. It was bigger than before. And it was closer."
      ]
@@ -6293,7 +6294,7 @@ module.exports = {
     pages: [
      [
       "“The answer is in the library,” said Mila. “The answer is always in the library.”",
-      "So that night, when everybody was asleep, Artus and Mila went down the stairs in their socks. Jet could not come. He was too big for the library. So he went up on the roof of the hall to watch the windows."
+      "So that night, when everybody was asleep, Artus and Mila went down the stairs in their socks. Jet could not come. He was too big for the library. So he went up on the roof of the hall to watch the windows. On the way down, the stairs began to move under their feet, the way the stairs in this school did at night. Artus and Mila had to jump to the next one."
      ],
      [
       "The library was very big and very dark. There were books from the floor to the roof, more books than Artus had ever seen. Some of them were so old that they made a little sound when you opened them, like a sleepy cat.",
@@ -6312,7 +6313,7 @@ module.exports = {
       "Mila put out the light. They got behind the big shelf and did not move."
      ],
      [
-      "The somebody came past, very close. It was small, in a long grey coat, with the hat down over its face. It carried a little light in its hand, and something in its pocket made a blue light too.",
+      "The somebody came past, very close. It was small, in a long grey coat, with a hat down over its face. It carried a little light in its hand, and something in its pocket made a blue light too.",
       "It did not stop in the library. It went out of the other door, the one that went to the big hall. Artus wanted to follow. But Mila held his arm. “Not now,” she said very softly. “We have to know more first.”"
      ]
     ],
@@ -6343,7 +6344,7 @@ module.exports = {
      [
       "“Maybe,” said Artus softly. But he was not sure. In the city, the first answer was not the right one. The toy maker had a kind face, and he was the one who had the black stone.",
       "“What about Tom?” asked Jet.",
-      "“Tom is six,” said Mila. “He is the youngest in the school. “He can’t even put his socks on the right feet.”"
+      "“Tom is six,” said Mila. “He is the youngest in the school. He can’t even put his socks on the right feet.”"
      ],
      [
       "At lunch, Artus looked at Dex. Dex was laughing with his friends. He did not look like somebody with a secret. But Artus knew that you can’t always see a secret on somebody’s face.",
@@ -6416,7 +6417,7 @@ module.exports = {
     title: "Not Dex",
     pages: [
      [
-      "“What happened to her mother?” asked Mila. “She died,” said Dex. “She is too little to be alone. She can’t sleep if nobody sings to her. So I come.”",
+      "“What happened to her mother?” asked Mila. “She died,” said Dex. “She is too little to be alone. She can’t sleep if nobody sings to her. So I come. She is too little for Animal Day, so nobody looks after her. Only me.”",
       "“Why is it a secret?” asked Mila.",
       "Dex looked at the floor. “My family are all big wizards,” he said. “They think animals are not important. They think a boy who sings to a hippo is a silly boy.”"
      ],
@@ -6439,7 +6440,7 @@ module.exports = {
      ],
      [
       "Kai smiled. But his hand was not still. And through his coat, from his pocket, came a little blue light.",
-      "At the door, Max stood and watched. His face went as white as paper. “I know that light,” he said very quietly. Only Artus heard him. “I know what it is to be strong all at once.”"
+      "Artus looked at the blue light. And all at once he remembered the blue dust on Max’s coat. It was there after Max’s lesson, and in that lesson Kai sat right next to Max. Artus looked at the door. Max stood there and watched. His face went as white as paper. “I know that light,” he said very quietly. Only Artus heard him. “I know what it is to be strong all at once.”"
      ]
     ],
     stretch: [
@@ -6450,6 +6451,7 @@ module.exports = {
      "horn",
      "left",
      "none",
+     "remembered",
      "rhino",
      "ring",
      "save",
@@ -6479,14 +6481,14 @@ module.exports = {
      ],
      [
       "Kai looked at the door. Then he looked at the window. There was nowhere to go.",
-      "Slowly, he put his hand in his pocket and took it out again. In his hand there were four little pieces of blue stone. They were bright, and they were warm, and they made a little sound, like the sky in summer."
+      "Slowly, he put his hand in his pocket and took it out again. In his hand there was one little piece of blue stone. It was bright, and it was warm, and it made a little sound, like the sky in summer."
      ],
      [
       "And then Kai began to cry. “I didn’t want to,” he said. “But everybody laughs at me. Every day. And one night there was a voice at my window. It came out of the grey cloud, far away.”",
       "“What did the voice say?” asked Max. But he knew. Artus could see that he knew."
      ],
      [
-      "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stones in his hand. “The voice showed me how to cut the stone. With a little piece in your hand, it is easy. I keep one, and the bird takes the rest. Every night. And now I am stronger than all of them. Now they cheer for me.”",
+      "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stone in his hand. “The voice showed me how to cut the stone. With a little piece in your hand, it is easy. I go in through the library. The door from the library to the hall has no key. I cut three pieces. The bird took two, and I kept one. And now I am stronger than all of them. Now they cheer for me.”",
       "Max sat down next to him. “I know that voice,” he said. “Not the same voice. But the same words. A long time ago, a black ring said them to me.”"
      ],
      [
@@ -6505,7 +6507,7 @@ module.exports = {
     pages: [
      [
       "“The voice wants one more piece,” said Kai. “The biggest one. Tomorrow, on Animal Day, when everybody is outside. It said I have to cut it from the middle of the stone.”",
-      "“If he cuts the middle,” said Artus, “the school will fall.”"
+      "“If you cut the middle,” said Artus, “the school will fall.”"
      ],
      [
       "Max went to his table. He took a piece of glass and some blue paint, and he began to work. He did not use magic. He did not have any. He used his hands, slowly and carefully, all evening.",
@@ -6517,11 +6519,11 @@ module.exports = {
       "“With no magic at all,” said Max. “I used to think magic was everything. Hands can do a lot.”"
      ],
      [
-      "“One more thing,” said Max. “Now you have to give the real pieces back. And tell Lady Gold what you did. That is the brave part. That is the part I never did.”",
+      "“One more thing,” said Max. “Now you have to give the real piece back. And tell Lady Gold what you did. That is the brave part. That is the part I never did.”",
       "Kai was afraid. For a moment, Artus thought he would change his mind. But he went. Max went with him, all the way to Lady Gold’s door. And Artus went too."
      ],
      [
-      "Kai told her everything. When he was finished, Lady Gold did not shout. She took the pieces, and she put them back in the Sky Stone, one by one. The stone was bright again, and the school went up, out of the clouds, into the evening sun.",
+      "Kai told her everything. When he was finished, Lady Gold did not shout. She took the little piece, and she put it back in the Sky Stone. The stone was a little brighter, and the school went up a little, out of the wet clouds. But two pieces were still in the grey cloud, with Vorn.",
       "“Thank you, Kai,” she said. “That was very brave.” Then she looked at Max. “And I am sorry, Max. Again. For the second time in seventy years.”"
      ],
      [
@@ -6532,6 +6534,7 @@ module.exports = {
      ]
     ],
     stretch: [
+     "brighter",
      "sorry"
     ]
    }
@@ -6554,10 +6557,10 @@ module.exports = {
     pages: [
      [
       "Animal Day was bright and blue. All the children and teachers came out onto the big green cloud in front of the school. There were flags, and music, and a big table of cakes.",
-      "One by one, the children showed their animals. Mila had a white owl that could count to twenty. Tom had a little brown mouse. The rhino ran away from the mouse, and everybody laughed."
+      "One by one, the children showed their animals. Mila had a white owl that could count to twenty. Tom had a little brown mouse. The rhino, who was afraid of anything small, ran away from the mouse, and everybody laughed. Jet ate three cakes before anyone saw."
      ],
      [
-      "Then it was Dex. He came out with Button the baby hippo, and he sang to her in front of everybody. She was not afraid at all. All the children began to cheer, and Dex went very red. His friends did not laugh at him. Not one of them.",
+      "Then it was Dex. Nobody knew he had an animal. He came out with Button the baby hippo, and he sang to her in front of everybody. She was not afraid at all. All the children began to cheer, and Dex went very red. His friends did not laugh at him. Not one of them.",
       "The old lion came out and lay down in the sun. The giraffe put her head down onto the grass so that the little children could touch her nose."
      ],
      [
@@ -6570,7 +6573,7 @@ module.exports = {
      ],
      [
       "Then the black cloud began to move. It came across the sky, fast, faster than any cloud can go. The wind came first, and the cakes flew off the table. Then the rain came, and then the thunder.",
-      "And out of the cloud came a voice. Everybody heard it. “A stone of glass?” said the voice. “A stone made by hand? Did you think you can trick a storm?”",
+      "And out of the cloud came a voice. Everybody heard it. “A stone of glass?” said the voice. “A stone made by hand? Did you think you could trick a storm?”",
       "It was Vorn."
      ]
     ],
@@ -6599,7 +6602,7 @@ module.exports = {
       "“Hold on!” shouted Lady Gold. She and Oren held up their staffs, and their magic went under the school like a big soft hand. The school did not fall so fast now. But it was still falling."
      ],
      [
-      "Pip flew under the biggest tower, and he stayed there and pushed it up. Jet went under the boys’ tower. The old green dragon took the bridge in his claws. The rhino and the hippo did not know what to do, so they sat down, very hard, in the middle of the floor.",
+      "Pip flew under the biggest tower, and he stayed there and pushed it up. Jet went under the boys’ tower. The old green dragon took the bridge in his claws. The rhino and Button did not know what to do, so they sat down, very hard, in the middle of the floor.",
       "Max ran to Lady Gold. “The bottom of the school is wood!” he shouted. “I saw it from the bottom floor. It is like a boat! Don’t try to stop it. Make it come down flat on the water!”"
      ],
      [
@@ -6618,7 +6621,6 @@ module.exports = {
     ],
     stretch: [
      "claws",
-     "hippo",
      "meant",
      "rhino",
      "splash",
@@ -6651,8 +6653,8 @@ module.exports = {
       "The sky dragons did not fly now. They stayed in their caves, where the wind could not find them."
      ],
      [
-      "On the third day, Rubi came to the school. She came down on the roof, very tired and very wet. Her red wings had holes in them.",
-      "“My brother is on the Sky Mountain,” she said. “He has the Sky Stone, and with it he is stronger than he ever was. Every day his storm gets bigger. Soon it will cover all the sky.”"
+      "On the third day, Rubi came to the school. She came down on the roof, very tired and very wet. Her red wings had holes in them. Pip flew up to her at once, because Rubi was his mother, and he had never seen her so tired.",
+      "“My brother is back in his castle of storms,” she said. “He has the Sky Stone, and with it he is stronger than he ever was. Every day his storm gets bigger. Soon it will cover all the sky.”"
      ],
      [
       "Lady Gold looked at the grey sea. “Magic can’t beat him,” she said. “Not now. Not even all the magic of the school.”",
@@ -6704,7 +6706,7 @@ module.exports = {
       "Dex gave Kai his warm coat. “It is cold over the sea,” he said. “Bring it back.” From Dex, that was a lot."
      ],
      [
-      "Rubi came last. She put her big head down next to Artus. “Bring my brother back,” she said. “Not his storm. My brother. Long ago, before the storm, he was a little grey dragon who liked to make clouds in the shape of rabbits.”",
+      "Rubi came last. She put her head next to Pip’s for a long time. Then she put her big head down next to Artus. “Bring my brother back,” she said. “Not his storm. My brother. Long ago, before the storm, he was a little grey dragon who liked to make clouds in the shape of rabbits.”",
       "Then Artus got on Jet, and Max and Kai got on Pip, and the two dragons flew up into the rain, across the wide grey sea, towards the east."
      ]
     ],
@@ -6752,7 +6754,7 @@ module.exports = {
      [
       "“Good evening!” shouted Jet. The sloth did not move. “Excuse me! Can we have a leaf, please?” The sloth did not move.",
       "Jet flew up to the branch. He put his nose right next to the sloth’s face. “EXCUSE ME!”",
-      "Very, very slowly, the sloth opened one eye. Then, very, very slowly, it opened the other one. Then it said, “Who… are… you?” It took a long time to say it. By the end, Jet was asleep too."
+      "Very, very slowly, the sloth opened one eye. Then, very, very slowly, she opened the other one. Then she said, “Who… are… you?” It took a long time to say it. By the end, Jet was asleep too."
      ]
     ],
     stretch: [
@@ -6780,12 +6782,12 @@ module.exports = {
       "Jet lasted ten minutes. Then a fly sat on his nose, and he ate it. Then his tail moved. Then his wings moved. Then he jumped up and said, “How long is it until the moon comes up? We are in a hurry!” “About five hours,” said Max quietly. The sloth did not open her eyes. Ten minutes later, Jet did it again."
      ],
      [
-      "Pip was slow and still, like a big red hill. Pip lasted an hour. Then he began to sleep, and when Pip sleeps, he makes a sound like thunder. The birds flew away. The sloth did not open her eyes.",
+      "Pip was slow and still, like a big orange hill. Pip lasted an hour. Then he began to sleep, and when Pip sleeps, he makes a sound like thunder. The birds flew away. The sloth did not open her eyes.",
       "Artus tried very hard. But it was hot, and his leg hurt, and he had to move it."
      ],
      [
       "But Max did not move. He sat with his back to the tree and looked at the forest. He had waited seventy years for his life to start again. One night was not long. The night came down over the forest like a soft black blanket.",
-      "And Kai did not move. He sat next to Max, as still as a stone. At school, nobody ever talked to Kai. He was very good at being quiet."
+      "And Kai did not move. He sat next to Max, as still as a stone. At school, people did not talk to Kai much. He was very good at being quiet."
      ],
      [
       "The moon came up over the forest. Very, very slowly, the sloth came down the tree. It took a long time. She came to Kai, and she put out her long arms and gave him a leaf. It was green and soft, with a little silver light in it.",
@@ -6873,7 +6875,7 @@ module.exports = {
      ],
      [
       "It was the crocodile. Max and Kai were on its back too, holding on, very wet. The crocodile swam across the fast water as if it was nothing at all. Jet and Pip swam after it.",
-      "On the other side, the crocodile stopped. They all climbed off onto the grass. Kai still had the leaf. He was holding it over his head the whole time."
+      "On the other side, the crocodile stopped. They all climbed off onto the grass. Kai still had the leaf. He was still holding it high over his head."
      ],
      [
       "“Thank you,” said Max to the crocodile. “You did not have to help us.”",
@@ -6932,7 +6934,7 @@ module.exports = {
      [
       "Jet did not say anything. He went away down the beach, and he sat with his back to everybody, and green smoke came out of his nose.",
       "Artus went and sat next to him. “Don’t listen to them,” he said. “You are the best dragon I know.”",
-      "“I don’t know what I am,” said Jet. “At home I am too small. Here I am too strange. Pip is a real dragon. What am I?”"
+      "“I don’t know what I am,” said Jet. “At home I am the small one. Here I am the strange one. Pip is a real dragon. What am I?”"
      ]
     ],
     stretch: [
@@ -7050,8 +7052,7 @@ module.exports = {
       "The mother kangaroo held him in her pouch for a long time. She did not say anything. She did not have to."
      ],
      [
-      "Then she took the red stone out of her pouch and gave it to Artus. “My mother kept this stone in her pouch,” she said. “And her mother before her, for a hundred years. It has been held by every mother in my family.”",
-      "“It is full of holding,” she said. “And now it is yours to give.”",
+      "Then she took the red stone out of her pouch and gave it to Artus. “My mother kept this stone in her pouch,” she said. “And her mother before her, for a hundred years. It has been held by every mother in my family. It is full of holding. And now it is yours to give.”",
       "Artus held the stone in his hands. It was warm, like a hand that holds yours in the dark."
      ]
     ],
@@ -7090,8 +7091,8 @@ module.exports = {
       "Artus had never heard a song as soft as that one. It had no words, or maybe it did, and he could not hear them. It was like the sound of the sea when you are far away from it. It was like Grandma’s voice at night, when you are almost asleep."
      ],
      [
-      "Artus wanted to listen to the end. He tried very hard. But his eyes closed, all by themselves. Next to him, Jet was asleep. Pip was asleep. Max was asleep, with his old hat over his face. None of them could keep themselves awake.",
-      "Only one of them was still awake."
+      "Artus wanted to listen to the end. He tried very hard. But his eyes closed, all by themselves. Next to him, Jet was asleep. Pip was asleep. Max was asleep, with his old hat over his face. They could not keep themselves awake.",
+      "All of them but one."
      ],
      [
       "In the morning, Artus woke up with the sun in his eyes. Kai was sitting at the bottom of the koala’s tree. His eyes were red, and he looked very tired. But he was smiling.",
@@ -7106,7 +7107,6 @@ module.exports = {
     stretch: [
      "koala",
      "koalas",
-     "none",
      "smell",
      "taste"
     ]
@@ -7183,7 +7183,7 @@ module.exports = {
      ],
      [
       "The T-Rex stood up. She put back her huge head and let out a roar. It was so loud that the storm wolves stopped. They looked at each other. Then they ran away up the mountain.",
-      "The lightning came down at Artus. But the ankylosaurus walked in front of him, and it hit the hard back of the ankylosaurus, and it did not hurt him at all. He just looked a little surprised."
+      "The lightning came down at Artus. But the ankylosaurus walked in front of him, and it hit the hard back of the ankylosaurus, and it did not hurt him at all. The ankylosaurus just looked a little surprised."
      ],
      [
       "“Go!” said the T-Rex. “We will keep the wolves away. Go and give him your gifts.”",
@@ -7211,7 +7211,7 @@ module.exports = {
       "Vorn looked surprised. “What is this?” he said."
      ],
      [
-      "Then Max went. He took the red stone from Artus, and he held it out to Vorn in his clean old hand. “This was held by a hundred mothers,” said Max. “I know what it is to have nobody to hold you. I think you know too.”",
+      "Then it was Artus’s turn. Near Vorn the wind was still strong, but Jet flew right into it, closer and closer, until Artus could almost touch Vorn’s nose. Artus held out the red stone. “This was held by a hundred mothers,” he said. “It is full of holding. It is for you.” From Pip’s back, Max said, “I know what it is to have nobody to hold you, Vorn. I think you know too.”",
       "Vorn looked at the stone. For a moment, his eyes were not lightning. They were just eyes. Grey and tired."
      ],
      [
@@ -7219,19 +7219,19 @@ module.exports = {
       "And slowly, very slowly, the storm began to go to sleep. The wind stopped. The rain stopped. The thunder went far away and did not come back. The whole sky was silent. And Vorn got smaller, and smaller, until he was only a little grey dragon, not much bigger than Sunny."
      ],
      [
-      "His eyes closed. He began to fall. And the Sky Stone fell with him, down through the clouds.",
+      "His eyes closed. He began to fall. And the Sky Stone fell from his chest, down through the clouds.",
       "Jet did not stop to think. He went down after Vorn, faster than ever before, and he caught the little grey dragon easily in his claws. Two pterodactyls caught the Sky Stone and carried it up safely. Artus held on, and Jet carried Vorn up into the sun, safely and easily, as if he had done it all his life.",
       "For the sun was out. For the first time in many days, the sun was out. Down in the valley, the old T-Rex put up her face to it, and her little ones ran out into the light. Soon the plants would be growing again. The T-Rex looked very pleased."
      ],
      [
       "Rubi came that evening, across a clean blue sky. She took her little brother from Jet, very carefully, and held him under her wing. He was asleep. And in his sleep he was smiling, just a little.",
-      "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” She did not look sad now. “I am glad,” she said. “So glad.”"
+      "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” Pip put his head next to his mother’s. She did not look sad now. “I am glad,” she said. “So glad.”"
      ],
      [
       "Three days later, the Sky Stone was back in the big hall. Lady Gold put her hands on it. She was very pleased. And the school went up out of the sea, with water falling from it like rain, up through the clouds and into the sun. Every child in the school shouted, and the baby hippo jumped in her pool.",
       "“What will you do now?” Artus asked Kai.",
       "“Go back to class,” said Kai. “Maybe they will still laugh at me. But I have a song now. And a friend.” He looked at Max. “Two friends.”",
-      "“Three,” said Jet."
+      "“Three,” said Jet. Then Kai gave Dex his coat back. “You brought it back,” said Dex. He looked surprised. “I said I would,” said Kai. And Artus gave Mila her book. It was full now, from the first page to the last."
      ],
      [
       "That night, Artus sat on the roof with Jet and wrote a letter. “Dear Grandma,” he wrote. “Max is a real teacher now. Kai can sing. Vorn is asleep. And Jet is a real dragon. A komodo said so.”",

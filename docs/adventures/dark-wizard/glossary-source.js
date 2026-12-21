@@ -737,7 +737,7 @@ module.exports = {
   dex: ['Dex is a tall boy with gold hair at the School in the Clouds.'],
   tom: ['Tom is the youngest boy at the School in the Clouds.'],
   button: ['Button is the baby hippo at the School in the Clouds.', 'but|ton', 'tt'],
-  bramble: ['Bramble was a dragon long ago. Grandma rode on her.', 'bram|ble'],
+  bramble: ['Bramble was a girl long ago. She rode on Grandma, who is a dragon.', 'bram|ble'],
   t: ['T is a letter. T-Rex is the name of a very big dinosaur.'],
   rex: ['Rex is short for T-Rex, a very big dinosaur with big teeth and small arms.'],
   rexes: ['Rexes means more than one T-Rex.', 'rex|es'],

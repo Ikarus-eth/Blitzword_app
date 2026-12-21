@@ -589,7 +589,7 @@ module.exports = {
     end: [['Why is it a secret that Dex goes there every night?', 1, 'His family think a boy who sings to a hippo is silly', 'Lady Gold said no animals at night', 'The baby hippo is not his'],
           ['What did the old lion in the corner like?', 2, 'He liked his ears to be pulled', 'He liked the school cat', 'He liked to eat from the top window'],
           ['Why was Dex angry with Max at first?', 3, 'His grandma said Grax took her magic long ago', 'Max sat at the teachers’ table', 'Max did not like animals'],
-          ['Why did Max’s face go white when everybody began to cheer?', 6, 'He saw a blue light in Kai’s pocket and knew what it was', 'Oren’s hat went round the room', 'Kai did better than Mila']],
+          ['What did Artus remember when he saw the blue light?', 6, 'The blue dust on Max’s coat, after the lesson where Kai sat next to Max', 'The grey bird at the window', 'The blue book in the library']],
   },
   'sc-kai': {
     mid: [['Why did Kai cut his boat in half?', 1, 'His hands were not careful now, because of his secret', 'Max told him to', 'He wanted two small boats'],
@@ -597,7 +597,7 @@ module.exports = {
           ['Max said, “At first, you think you are getting stronger.” What comes after that?', 5, 'In the end, it takes everything', 'You are the best in the school', 'The bird stops coming']],
     end: [['How did Max make a stone without magic?', 2, 'With glass, blue paint and a little candle', 'With a piece of the real Sky Stone', 'With wood from his table'],
           ['What did Max say was the brave part?', 4, 'Giving the pieces back and telling Lady Gold', 'Giving the glass stone to the bird', 'Cutting the middle of the stone'],
-          ['What happened when Lady Gold put the pieces back?', 5, 'The school went up out of the clouds into the sun', 'The stone went black', 'Kai’s magic went away'],
+          ['What happened when Lady Gold put the piece back?', 5, 'The school went up a little, out of the wet clouds', 'The school went all the way up into the sun', 'Kai’s magic went away'],
           ['Why did Max say “Sorry is not an easy word”?', 6, 'It is hard to say that you did something wrong', 'Dex said it in front of everybody', 'Max did not like Dex']],
   },
   'sc-beast': {
@@ -668,7 +668,7 @@ module.exports = {
           ['Why does the T-Rex want the storm to go away?', 2, 'With no sun, the plants are not growing', 'The storm is too loud', 'She wants the Sky Stone'],
           ['How did the ankylosaurus help Artus?', 5, 'The lightning hit its hard back, not Artus', 'It carried him up the mountain', 'It ate the storm wolves']],
     end: [['What did the leaf do to the storm?', 2, 'It made the wind go slowly', 'It made the rain stop at once', 'It made Vorn angry'],
-          ['What did Max say to Vorn about the stone?', 3, 'He knows what it is to have nobody to hold you', 'It is a present from Lady Gold', 'Vorn can have it for the Sky Stone'],
+          ['How did Artus give Vorn the red stone?', 3, 'Jet flew right into the wind, close to Vorn’s nose', 'Max gave it to him from Pip’s back', 'A pterodactyl carried it to Vorn'],
           ['What happened to Vorn when Kai sang?', 4, 'He got smaller and smaller and went to sleep', 'He flew away', 'He sang with Kai'],
           ['How did Jet catch Vorn?', 5, 'Easily, in his claws', 'With a rope', 'In Pip’s mouth']],
   },
