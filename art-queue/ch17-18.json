@@ -86,9 +86,16 @@
         "anything blue",
         "writing that can be read"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "153535bab8dde3f05efa56757c99f2651f8b8593ae65cc7ba64b9b2c6f83daf0",
+      "generatedAt": "2026-12-22T01:13:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-sunny-b",
