@@ -254,7 +254,7 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'],
   13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'],
   15: ['mx-sun-b', 'Old Max sits under the big tree by the tower, and the red panda sits next to him.'], 16: ['wh-song-b', 'The old whale looks at Max in the deep sea, and light goes out of his hand.'],
-  17: ['sc-hall-a', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Kai sings to the storm, and Vorn becomes a little grey dragon.'] };
+  17: ['sc-hall-a', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
   ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
