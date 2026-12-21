@@ -6180,10 +6180,10 @@ module.exports = {
     pages: [
      [
       "They took the feather to Oren. He was at the top of the tower, reading, with his pointed hat on the table next to him. A fly landed on his book, and he did not even look up. On the front of the hat there was a little blue star.",
-      "Oren held the feather in his hand for a long time. Then he held it up to his nose. The air in the room smelled of rain at once."
+      "Oren held the feather in his hand for a long time. Then he held it up to his nose."
      ],
      [
-      "“It is cold,” he said. “And it smelled of rain when I picked it up. This is not a feather from a garden bird. This is a feather from a storm bird.”",
+      "“It is cold,” he said. “And it smelled of rain the moment I picked it up. The air in the room smelled of rain too, just for a moment. This is not a feather from a garden bird. This is a feather from a storm bird.”",
       "“What is a storm bird?” asked Jet."
      ],
      [
@@ -6289,7 +6289,7 @@ module.exports = {
     pages: [
      [
       "The bird looked at the bowl. It turned its head this way, and then that way. Then it took the side of the bowl in its feet and tried to lift it. It could not lift it very high.",
-      "The bell rang. And at once Sunny was awake. She jumped out of the bush like a gold ball, right onto the wall, and she caught the bird in her two little front feet."
+      "But the bell rang, and the string pulled hard on Artus’s finger. Artus was awake at once. And so was Sunny. She jumped out of the bush like a gold ball, right onto the wall, and she caught the bird in her two little front feet."
      ],
      [
       "“I got it!” said Sunny. “I got it! Is it gold?”",
@@ -6310,6 +6310,7 @@ module.exports = {
      ]
     ],
     stretch: [
+     "finger",
      "none",
      "onto",
      "quietly",
@@ -6342,7 +6343,7 @@ module.exports = {
       "At the top there was one round room. And in the room there was a nest."
      ],
      [
-      "It was not a nest made of grass and sticks. It was made of grey clouds, soft and cold, and it was very big, much too big for a little bird. And all around it, on the floor, there were blue things.",
+      "It was not a nest made of grass and sticks. It was made of grey cloud, soft and cold, like a little piece of a storm. And all around it, on the floor, there were blue things.",
       "Gus’s big blue cup. Grandma’s blue glasses. Max’s little blue boat. Oren’s blue star."
      ],
      [
@@ -6353,6 +6354,7 @@ module.exports = {
     stretch: [
      "lived",
      "missing",
+     "storm",
      "tower"
     ]
    },
@@ -6410,7 +6412,7 @@ module.exports = {
      ],
      [
       "Grandma put on her blue glasses and looked at Artus through them for a long time. “You are a very good detective,” she said. “I could never find my own glasses. You found them in a tower by the sea.”",
-      "Artus sat up very straight. It is a good feeling, when somebody says that."
+      "Artus sat up very straight. It was a good feeling, when somebody said that."
      ],
      [
       "Max gave the little blue boat to the red panda. The red panda took it happily to its corner under the bed, where the socks were. Max did not ask for the socks back. He said he had enough.",
@@ -6680,11 +6682,11 @@ module.exports = {
       "“The school is going down,” said Mila. “The stone is smaller, so the school is not as high.”"
      ],
      [
-      "That day, nobody could think about lessons. The children talked about the missing piece all day. Who took it? How did they get into the hall? And why?",
+      "That day, nobody could think about lessons. The children talked about the missing piece all day. Who took it? How did they get into the hall? And why? Only Max’s lesson went on as always. Kai came again, and he sat right next to Max.",
       "Artus went back to the hall with Jet and looked at the floor. There was blue dust at the bottom of the stone. And there was a little blue dust by the door, as if somebody had carried something blue out of the hall."
      ],
      [
-      "“A piece is missing,” said Jet. “So somebody took it. Somebody who can get into the hall at night.”",
+      "“A piece is missing,” said Jet. “So somebody took it. Somebody who can get into the hall at night.” Then Artus remembered his promise. He ran to find Oren at once, and he told him about the grey bird across the moon. Oren’s face went very still. “Then the bird has found the right blue,” he said.",
       "“Then we will find them,” said Artus. “Like we did in the city. With clues.”"
      ],
      [
@@ -6693,6 +6695,7 @@ module.exports = {
      ]
     ],
     stretch: [
+     "remembered",
      "towers"
     ]
    },
@@ -6715,7 +6718,7 @@ module.exports = {
      [
       "“I believe you,” said Artus.",
       "“So do I,” said Oren. “And I know you, Max, better than anyone.”",
-      "Then Artus told them about the storm bird: the blue things at home, the old tower, and what the bird said. “It was looking for blue like the sky,” he said. “On my first night here, I saw it again.” Lady Gold went white. “So the bird takes the pieces away,” she said. “But a bird can’t cut a Sky Stone. Somebody in this school is helping it.” She looked at Max for a long time. “Help me find out who it is,” she said. “Before the school falls into the sea.”"
+      "Then Oren told Lady Gold about the storm bird: the blue things at home, the old tower, and what the bird said to Artus. “It was looking for blue like the sky,” said Artus. “On my first night here, I saw it again.” Lady Gold went white. “So the bird takes the pieces away,” she said. “But a bird can’t cut a Sky Stone. Somebody in this school is helping it.” She looked at Max for a long time. “Help me find out who it is,” she said. “Before the school falls into the sea.”"
      ],
      [
       "That evening, Artus sat on the roof with Jet and Mila. Mila had a book on her legs and a pen in her hand. Jet put his head closer to look. She wrote down everything they knew.",
@@ -7254,7 +7257,7 @@ module.exports = {
      [
       "The moon came up over the forest. Very, very slowly, the sloth came down the tree. It took a long time. She came to Kai, and she put out her long arms and gave him a leaf. It was green and soft, with a little silver light in it.",
       "“For… you,” she said. “You… know… how… to… wait. This… leaf… is… slow. It… will… make… any… wind… slow.”",
-      "Kai held the leaf in his hands. He did not say anything. But his face said thank you, and the sloth smiled a slow smile. Then she went back up her tree. It took all night."
+      "Kai held the leaf in his hands. He did not say anything. But his face said thank you, and the sloth smiled a slow smile. Then she went back up her tree. It took all night. And that night, Artus wrote in Mila’s book: Gift one. A slow leaf, given to Kai."
      ]
     ],
     stretch: [
@@ -7515,7 +7518,7 @@ module.exports = {
      ],
      [
       "Then she took the red stone out of her pouch and gave it to Artus. “My mother kept this stone in her pouch,” she said. “And her mother before her, for a hundred years. It has been held by every mother in my family. It is full of holding. And now it is yours to give.”",
-      "Artus held the stone in his hands. It was warm, like a hand that holds yours in the dark."
+      "Artus held the stone in his hands. It was warm, like a hand that holds yours in the dark. That night he wrote in Mila’s book: Gift two. A red stone, full of holding."
      ]
     ],
     stretch: [
@@ -7582,7 +7585,7 @@ module.exports = {
      ],
      [
       "And in the middle of the storm, there was a long grey dragon with eyes like lightning. On his chest, the Sky Stone was bright and blue. Artus felt his heart jump in his chest.",
-      "“Little boy,” said Vorn. His voice was the thunder. “You have something that is mine. Give it to me.”"
+      "“Little boy,” said Vorn. His voice was the thunder. “I know what you have. Give it to me.”"
      ],
      [
       "The wind hit them like a hand. Pip went round and round in the air. Jet held on to Artus, and Artus held on to the saddle. The rain was so hard that they could not see.",
@@ -7629,7 +7632,7 @@ module.exports = {
     pages: [
      [
       "Jet stood in front of Artus, with his wings out. Pip stood in front of everybody. But the T-Rex did not eat them. She looked at them for a long time with her gold eye. Then she sat down, very slowly, because she was very old.",
-      "“Dragons,” she said. “I have not seen dragons for a long time. And a boy. And an old man. What are you doing in my valley?”"
+      "“Dragons,” she said. “I have not seen dragons for a long time. And two boys. And an old man. What are you doing in my valley?”"
      ],
      [
       "Artus told her everything. About Vorn, and the Sky Stone, and the school on the sea, and the three gifts.",
@@ -7690,7 +7693,7 @@ module.exports = {
       "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” Pip put his head next to his mother’s. She did not look sad now. “I am glad,” she said. “So glad.”"
      ],
      [
-      "Three days later, the Sky Stone was back in the big hall. Lady Gold put her hands on it. She was very pleased. And the school went up out of the sea, with water falling from it like rain, up through the clouds and into the sun. Every child in the school shouted, and the baby hippo jumped in her pool.",
+      "Three days later, the pterodactyls carried the Sky Stone all the way to the school on the sea, and it was back in the big hall. Lady Gold put her hands on it. She was very pleased. And the school went up out of the sea, with water falling from it like rain, up through the clouds and into the sun. Every child in the school shouted, and the baby hippo jumped in her pool.",
       "“What will you do now?” Artus asked Kai.",
       "“Go back to class,” said Kai. “Maybe they will still laugh at me. But I have a song now. And a friend.” He looked at Max. “Two friends.”",
       "“Three,” said Jet. Then Kai gave Dex his coat back. “You brought it back,” said Dex. He looked surprised. “I said I would,” said Kai. And Artus gave Mila her book. It was full now, from the first page to the last."
