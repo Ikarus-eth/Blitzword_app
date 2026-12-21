@@ -82,3 +82,10 @@ Artus’s report of 21 November 2026, 07:02 Bali time: 41,306 XP, 39 of 46 quest
 - Targets: 8 per quest from words 1001–2000 never met (report of 21 December), each at least twice in its quest; stretch lists from the same report with earlier targets counted as met. New story words (always dotted): giraffe, rhino, hippo, saddle, koala, crocodile, komodo, pterodactyl, ankylosaurus, roar, pouch.
 - Creatures: `families` are earlier creatures for now; the batch 4 winners cut out in `approved-20261213` join at release where the text places them.
 - Not yet done: voice, pictures (parent: no picture prompts yet), creature registration, Jet gate, release.
+
+## Chapter 16.75: Who Takes the Blue Things? (written 21 December 2026, not released)
+
+- Asked by the parent: chapter 17 has Artus riding Jet, which needs Jet Grows Up (44,000 Jet XP; Artus had 40,100) and replays give no XP. Six short parts at home (about 3,000 words, 5 targets each, 42 questions), about 5,000 XP at his recent pace.
+- Story: blue things go missing (Gus's cup, Grandma's glasses, Max's boat for the red panda, Oren's blue star); Artus's suspect list (Sunny collects only gold, the red panda only Max's socks); a cold grey feather from a storm bird; a trap with Grandma's blue bowl and a bell; Sunny catches the bird, which says the King of Storms wants "blue like the sky"; the old tower by the sea holds hundreds of blue things in rows from light to dark; everything goes back; Max remembers the Sky Stone, and Artus promises Oren to tell him if he sees the bird again.
+- Engine: chapter 17 `needsJet: 2`; Jet Grows Up `orAfter: 'blue-things'` (opens at 44,000 Jet XP or when this chapter is finished).
+- Chapters 17-18 now pick it up: Artus recognises the storm bird at school and tells Lady Gold; at the end the bird stays with sleeping Vorn.
