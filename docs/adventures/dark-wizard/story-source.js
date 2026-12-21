@@ -6486,7 +6486,7 @@ module.exports = {
       "“What did the voice say?” asked Max. But he knew. Artus could see that he knew."
      ],
      [
-      "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stones in his hand. “I keep one, and the bird takes the rest. Every night. And now I am stronger than all of them. Now they cheer for me.”",
+      "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stones in his hand. “The voice showed me how to cut the stone. With a little piece in your hand, it is easy. I keep one, and the bird takes the rest. Every night. And now I am stronger than all of them. Now they cheer for me.”",
       "Max sat down next to him. “I know that voice,” he said. “Not the same voice. But the same words. A long time ago, a black ring said them to me.”"
      ],
      [
