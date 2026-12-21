@@ -144,6 +144,20 @@ const meta = {
     intro: 'Two guards swim out of the dark. Read part 6.', ending: 'You read part 6! Max gave all his magic.' },
   'wh-home': { name: 'Sunday in the Park', place: 'The Park', families: ['lake-swan', 'cape-puffin'], goal: 'Take Max home to Oren.', item: 'A box of toys', symbol: 'star', finale: true,
     intro: 'Is Oren awake? Read the end of the story.', ending: 'You read the whole story by yourself! Max is Max again.' },
+  // Chapter 16.75 (21 December 2026): Who Takes the Blue Things?, a short case at home before the letter, written so Artus
+  // earns the XP that opens Jet Grows Up before chapter 17. Creatures from earlier chapters that fit each place.
+  'bt-cup': { name: 'Gus’s Blue Cup', place: 'Gus’s Farm', families: ['hazel-hare', 'dam-beaver'], goal: 'Look for the blue cup.', item: 'A list of blue things', symbol: 'key',
+    intro: 'Blue things are going missing. Read part 1 of the little chapter.', ending: 'You read part 1! Somebody is taking blue things.' },
+  'bt-sunny': { name: 'Who Likes Bright Things?', place: 'Grandma’s House', families: ['chestnut-squirrel', 'leaf-red-panda'], goal: 'Look at the list.', item: 'Thirty socks', symbol: 'chest',
+    intro: 'Every detective has a list. Read part 2.', ending: 'You read part 2! A cold grey feather.' },
+  'bt-feather': { name: 'A Cold Grey Feather', place: 'Oren’s Tower', families: ['ink-raven', 'storm-cockatoo'], goal: 'Find out about the feather.', item: 'A grey feather', symbol: 'book',
+    intro: 'Oren knows a lot about birds. Read part 3.', ending: 'You read part 3! The bird is too fast.' },
+  'bt-trap': { name: 'A Blue Trap', place: 'Grandma’s Garden', families: ['night-kiwi', 'moon-moth'], goal: 'Catch the bird.', item: 'A blue bowl and a bell', symbol: 'lamp',
+    intro: 'A detective has to wait. Read part 4.', ending: 'You read part 4! The bird talks.' },
+  'bt-tower': { name: 'The Old Tower on the Rocks', place: 'The Old Tower', families: ['wave-pelican', 'cape-puffin'], goal: 'Find the blue things.', item: 'Rows of blue things', symbol: 'stone',
+    intro: 'The bird lives in an old tower by the sea. Read part 5.', ending: 'You read part 5! It is looking for one blue.' },
+  'bt-home': { name: 'A Blue Like the Sky', place: 'Oren’s Tower', families: ['gale-falcon', 'hollow-owl'], goal: 'Give everything back.', item: 'Gus’s cup', symbol: 'star', chapterFinale: true,
+    intro: 'Give the blue things back. Read the end of the little chapter.', ending: 'You finished the little chapter! Vorn is looking for the Sky Stone.' },
   // Chapters 17 and 18 (21 December 2026): The School in the Clouds, and Across the Wide Sea. Earlier creatures that fit each place
   // for now; at release the creatures from Artus's batch 4 vote that the text places join (cut out in approved-20261213, not yet in
   // the roster): lion, giraffe, rhino, hippo (sc-dex, sc-beast); sloth (gs-tree); crocodile (gs-river); komodo (gs-island);
@@ -217,8 +231,12 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   16: { id: 'whale-song', name: 'The Song of the Whale', shortName: 'Song of the Whale', prize: 'Finder of the Old Whale', needsStage: 3,
   intro: 'Oren’s magic is going out. Only something as old as the sea can help him.',
   ending: 'You read the whole story by yourself! Oren is awake, and Max is Max again.' },
-  // Chapters 17 and 18 (21 December 2026): Artus rides Jet (Grandma's saddle), so they should open after Jet Grows Up.
-  17: { id: 'cloud-school', name: 'The School in the Clouds', shortName: 'Cloud School', prize: 'Detective of the Cloud School', needsStage: 3,
+  // Chapter 16.75 (21 December 2026): a short case at home; Pip carries Artus, Jet is not ridden.
+  16.75: { id: 'blue-things', name: 'Who Takes the Blue Things?', shortName: 'Blue Things', prize: 'Detective of the Blue Things', needsStage: 3,
+  intro: 'Blue things are going missing: a cup, glasses, a boat. A case for detectives.',
+  ending: 'You finished the little chapter! A grey cloud waits at the end of the sky.' },
+  // Chapters 17 and 18 (21 December 2026): Artus rides Jet with Grandma's saddle, so chapter 17 waits for Jet Grows Up (needsJet 2).
+  17: { id: 'cloud-school', name: 'The School in the Clouds', shortName: 'Cloud School', prize: 'Detective of the Cloud School', needsStage: 3, needsJet: 2,
   intro: 'A letter comes on the wind. A month at a school in the sky, and something is missing.',
   ending: 'You finished chapter 17! Vorn has the Sky Stone, and the school is on the sea.' },
   18: { id: 'wide-sea', name: 'Across the Wide Sea', shortName: 'Wide Sea', prize: 'Bringer of the Three Gifts', needsStage: 3,
@@ -254,10 +272,11 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'],
   13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'],
   15: ['mx-sun-b', 'Old Max sits under the big tree by the tower, and the red panda sits next to him.'], 16: ['wh-song-b', 'The old whale looks at Max in the deep sea, and light goes out of his hand.'],
+  16.75: ['bt-tower-b', 'Blue things in long rows on the floor of the old tower by the sea.'],
   17: ['sc-hall-a', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
-  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
+  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), ...(chapters[n].needsJet ? { needsJet: chapters[n].needsJet } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
 
 const src = `(function(root,factory){const data=factory();if(typeof module==='object'&&module.exports)module.exports=data;else root.BlitzDarkCampaign=data;})(typeof globalThis!=='undefined'?globalThis:this,function(){
   'use strict';

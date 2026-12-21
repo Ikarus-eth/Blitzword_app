@@ -3207,7 +3207,9 @@
       reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'},
     // Jet Grows Up (7 December 2026): Jet's own gate. At 44,000 Jet XP quests pause until his story is read; its last
     // right answer takes Jet to 45,000 XP and Artus can ride on him. Big Jet needed no story: chapter 13 tells it.
-    {holdXP:44000,stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'toy-maker',
+    // 21 December 2026: it also opens when the little chapter 16.75 (blue-things) is finished, written to earn that XP before
+    // chapter 17 (where Artus rides Jet), so a reader a little short of 44,000 is not left with nothing new.
+    {holdXP:44000,orAfter:'blue-things',stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'toy-maker',
       reason:'Jet is glowing!',name:'Jet'}];
   // Jet (decided 5 December 2026, built 7 December 2026): the companion from now on. His XP is every XP Artus earns
   // from `since` (device-local date of rewards.xpDays). `gated` forms need their own story (Flying Jet: not written yet).

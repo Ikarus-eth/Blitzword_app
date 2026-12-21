@@ -6006,6 +6006,464 @@ module.exports = {
     ]
    }
   },
+  // Chapter 16.75 (21 December 2026): Who Takes the Blue Things?, a short detective case at home between the picnic and the
+  // letter. Asked by the parent so Artus earns the XP that opens Jet Grows Up (44,000 Jet XP; he had 40,100) before chapter 17,
+  // where he rides Jet. Six short parts, 5 targets each. Parts 5-6 never say who rides whom, so Jet Grows Up may come in between.
+  {
+   id: "bt-cup",
+   chapter: 16.75,
+   targets: [
+    "truth",
+    "either",
+    "shake",
+    "bit",
+    "picked"
+   ],
+   mid: {
+    title: "Gus’s Blue Cup",
+    pages: [
+     [
+      "The day after the picnic, Artus and Jet went to Gus’s farm. Gus was in his kitchen, and he did not look happy. He looked under the table. He looked on the top shelf. He even picked up his big boots and looked in them.",
+      "“My cup,” he said. “My big blue cup. It was on the window this morning, and now it is gone.”"
+     ],
+     [
+      "Gus’s cup was as big as Artus’s head. It was the only blue thing in his kitchen, and Gus had his milk in it every morning.",
+      "“My mother gave me that cup,” said Gus, and his voice was sad. “I have had it for forty years. I never lost it before. Not once.”"
+     ],
+     [
+      "Artus looked at the window. It was open. There was nothing on it now. No cup. Only a bit of rain water from the night.",
+      "“Maybe you put it somewhere else,” said Jet.",
+      "Gus gave his big head a shake. “A giant never forgets where his cup is,” he said. “That is the truth.”"
+     ],
+     [
+      "They looked everywhere. In the barn. In the garden. Under the truck. Jet put his nose into every corner of the farm. He did not find it either.",
+      "When they walked home, it began to rain. Far away over the sea, there was a grey cloud."
+     ]
+    ],
+    stretch: [
+     "corner",
+     "far",
+     "shelf"
+    ]
+   },
+   end: {
+    title: "More Blue Things",
+    pages: [
+     [
+      "At home, Grandma was looking for something too. She looked on the garden table. She picked up every pot of flowers and looked under it. Then she gave her head a little shake.",
+      "“My glasses,” she said. “My best glasses, the blue ones. I put them on the table, just for a minute, and now they are gone.”"
+     ],
+     [
+      "Then Max came up the hill. He was out of breath, and he did not look happy either.",
+      "“My little blue boat,” he said. “I made it for the red panda. It was on my table by the window. Now it is not there.”"
+     ],
+     [
+      "Artus sat down on the grass and thought for a bit. A blue cup. Blue glasses. A blue boat. All from tables by a window. All gone.",
+      "“Somebody is taking blue things,” he said slowly. “Only blue things.”"
+     ],
+     [
+      "“Who wants blue things?” asked Jet. “Blue things are not even good to eat.”",
+      "“That is what we have to find out,” said Artus.",
+      "Grandma looked at him over the top of her old brown glasses. “You sound like a detective,” she said."
+     ],
+     [
+      "Artus smiled. In the city, he and Jet had found out the truth about the toy maker. They looked for clues, and they did not stop until they knew.",
+      "“Then we are detectives again,” he said. “Jet, we have a new job.”",
+      "Jet was so happy that he jumped round and round the garden. “A job for detectives!” he said. “What do detectives eat?”"
+     ]
+    ],
+    stretch: [
+     "breath",
+     "detective",
+     "detectives",
+     "job",
+     "maker",
+     "minute",
+     "panda",
+     "pot",
+     "taking"
+    ]
+   }
+  },
+  {
+   id: "bt-sunny",
+   chapter: 16.75,
+   targets: [
+    "list",
+    "collect",
+    "boring",
+    "filled",
+    "stuck"
+   ],
+   mid: {
+    title: "Who Likes Bright Things?",
+    pages: [
+     [
+      "“Every detective has a list,” said Artus. “A list of who could do it.” He found a pencil and a piece of paper.",
+      "“Who likes bright things?” he asked. “Who likes to collect things?”",
+      "Jet thought about it. Then his eyes went big. “Sunny,” he said."
+     ],
+     [
+      "Sunny was the little gold dragon. She lived with Grandma, and she loved bright things more than anything. She had a bed by the fire, and in her bed she kept everything she found.",
+      "They found her in the kitchen, eating a biscuit. “Sunny,” said Artus, “can we look in your bed?”"
+     ],
+     [
+      "Sunny’s bed was filled with things. There was a gold spoon, and some gold buttons, and a gold key, and an old gold watch that did not work. There was gold paper from a birthday present. There was a gold coin from Gus’s pocket.",
+      "But there was not one blue thing."
+     ],
+     [
+      "“I collect gold things,” said Sunny, very proud. “Gold, like me. Blue is boring.”",
+      "“Blue is not boring!” said Jet. “The sky is blue!” Then he began to laugh, and he laughed so much that he fell over. Artus put a line through the first name on his list.",
+      "“Not Sunny,” he said. “Sunny only collects gold.”"
+     ]
+    ],
+    stretch: [
+     "collects",
+     "detective",
+     "eating",
+     "line",
+     "lived",
+     "loved"
+    ]
+   },
+   end: {
+    title: "Under Max’s Bed",
+    pages: [
+     [
+      "The next name on the list was the red panda. Everybody knew that the red panda took things. Max’s hat, Max’s pencils, Max’s biscuits. It was a very clever red panda.",
+      "So Artus and Jet went to Oren’s tower, where Max lived now."
+     ],
+     [
+      "The red panda was asleep on Max’s bed. When Artus came in, it opened one eye and closed it again. It did not look like an animal that takes things. It looked like a red bag of fur with a tail.",
+      "“We have to look under the bed,” said Artus. Jet put his head under the bed first, and he got stuck. Artus had to pull, and Jet came out with a sock stuck on his horn."
+     ],
+     [
+      "Under the bed it was dark. Artus put his head down and looked. Then he began to laugh.",
+      "The space under the bed was filled with socks. Lots of socks. Long socks and short socks, old socks and new socks. Thirty socks, maybe more, every one of them Max’s."
+     ],
+     [
+      "Max came in and saw them. “So that is where my socks go!” he said. He looked at the red panda. The red panda did not open its eyes. But its tail moved a little, as if it was laughing too.",
+      "There were no blue things under the bed. Not one. Artus put a line through the second name."
+     ],
+     [
+      "Then Jet said, “Artus. Look.”",
+      "On Max’s window there was a little grey feather. It was very small, and very light, and when Artus picked it up, it was cold. As cold as the wind in winter.",
+      "“A clue,” said Artus. “A real clue.”"
+     ]
+    ],
+    stretch: [
+     "asleep",
+     "clever",
+     "feather",
+     "horn",
+     "laughing",
+     "line",
+     "lived",
+     "moved",
+     "panda",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-feather",
+   chapter: 16.75,
+   targets: [
+    "landed",
+    "pointed",
+    "quick",
+    "straight",
+    "smelled"
+   ],
+   mid: {
+    title: "A Cold Grey Feather",
+    pages: [
+     [
+      "They took the feather to Oren. He was at the top of the tower, reading, with his pointed hat on the table next to him. A fly landed on his book, and he did not even look up. On the front of the hat there was a little blue star.",
+      "Oren held the feather in his hand for a long time. Then he held it up to his nose. The air in the room smelled of rain at once."
+     ],
+     [
+      "“It is cold,” he said. “And it smelled of rain when I picked it up. This is not a feather from a garden bird. This is a feather from a storm bird.”",
+      "“What is a storm bird?” asked Jet."
+     ],
+     [
+      "“A little grey bird that lives in storms,” said Oren. “They don’t come here very often. They are not happy in the sun. A storm bird is quick and clever, and it works for a storm. It goes where a storm sends it, and it does what a storm tells it to do.”",
+      "Artus thought about that. “So a storm sent it,” he said. “And it is taking blue things for the storm.”"
+     ],
+     [
+      "“But why?” said Jet. “Why does a storm want a cup, and glasses, and a boat?”",
+      "Oren did not answer at once. He pointed out of the window, at the grey cloud far away over the sea. “I don’t know,” he said at last. “But I don’t like it.”"
+     ]
+    ],
+    stretch: [
+     "clever",
+     "far",
+     "feather",
+     "storm",
+     "storms",
+     "taking",
+     "tower"
+    ]
+   },
+   end: {
+    title: "Too Fast",
+    pages: [
+     [
+      "Just then, something came in through the open window. It was so quick that it was only a grey shape in the air. It went straight across the room, right over Oren’s head, and out of the window again.",
+      "Oren looked at his hat. The little blue star was gone."
+     ],
+     [
+      "“After it!” shouted Artus.",
+      "They ran down the stairs, round and round, all the way to the bottom of the tower. Jet was out first. He went up into the sky, after the little grey bird."
+     ],
+     [
+      "The bird was very small. It had the blue star in its mouth, and it flew low and straight over the fields. Jet flew as fast as he could. For a moment he was close, very close. Then the bird turned, and Jet did not turn fast enough.",
+      "Artus ran after them across the fields, all the way to the sea."
+     ],
+     [
+      "At the sea, the bird did not stop. It went out over the water, towards the old white tower that stood on the high rocks, where nobody had lived for years. Then the rain came down, grey and thick, and Artus could not see the bird any more.",
+      "Jet came back and landed next to Artus. He was wet, and he was angry. “It was too fast,” he said. “I nearly had it. Nearly.”"
+     ],
+     [
+      "Artus did not look sad. He looked like he was thinking.",
+      "“We know three things now,” he said. “It is a storm bird. It likes blue things. And it flew to the old tower on the rocks.” He looked at Jet. “If it likes blue things so much, then we will give it a blue thing.”",
+      "“Why?” asked Jet.",
+      "“So we can catch it,” said Artus."
+     ]
+    ],
+    stretch: [
+     "bottom",
+     "lived",
+     "shape",
+     "storm",
+     "thick",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-trap",
+   chapter: 16.75,
+   targets: [
+    "tied",
+    "string",
+    "lift",
+    "scare",
+    "kindly"
+   ],
+   mid: {
+    title: "A Blue Trap",
+    pages: [
+     [
+      "Grandma had a big blue bowl. Nothing in her house was more blue. That evening, Artus put it on the garden wall, where everybody could see it from the sky.",
+      "Then he tied a little bell to it with a long string. He tied the other end of the string to his finger. If anything moved the bowl, the bell would ring."
+     ],
+     [
+      "“And now?” asked Jet.",
+      "“Now we wait,” said Artus. “A detective has to wait.”",
+      "They got behind the bushes next to the wall. Sunny wanted to come too. She said she was very good at being quiet. She was not."
+     ],
+     [
+      "They waited and waited. The sun went down. The moon came up. It got cold, and the grass was wet. Sunny talked about gold things for an hour, and then she fell asleep on Artus’s foot.",
+      "Jet tried to be still. But his tail would not stay behind the bush. It came out at one end, then at the other end, like a big red snake."
+     ],
+     [
+      "Then, very late, when Artus was almost asleep too, there was a little sound. A sound of small wings in the dark.",
+      "Artus opened his eyes. On the garden wall, next to the blue bowl, sat a little grey bird. Its eyes were like two little bits of lightning."
+     ]
+    ],
+    stretch: [
+     "asleep",
+     "being",
+     "detective",
+     "finger",
+     "hour",
+     "moved",
+     "ring",
+     "talked",
+     "waited"
+    ]
+   },
+   end: {
+    title: "The Bird Talks",
+    pages: [
+     [
+      "The bird looked at the bowl. It turned its head this way, and then that way. Then it took the side of the bowl in its feet and tried to lift it. It could not lift it very high.",
+      "The bell rang. And at once Sunny was awake. She jumped out of the bush like a gold ball, right onto the wall, and she caught the bird in her two little front feet."
+     ],
+     [
+      "“I got it!” said Sunny. “I got it! Is it gold?”",
+      "Artus came out of the bush and looked at the bird. It did not try to get away. It was very small, not as big as his hand, and it was cold and afraid."
+     ],
+     [
+      "“Why are you taking blue things?” asked Artus. He said it kindly. He did not want to scare it. “We will not hurt you. Sunny, don’t scare it.”",
+      "The bird opened its little mouth. Its voice was thin and cold, like the wind under a door. “The King of Storms wants blue,” it said. “Blue like the sky. He is looking for something. When he finds it, he will be a king again.”"
+     ],
+     [
+      "Artus felt cold all over. He knew only one King of Storms.",
+      "“Vorn,” he said quietly. The bird did not say anything. But it closed its little eyes."
+     ],
+     [
+      "Then Grandma came out with a light. She looked at the bird in Sunny’s feet. “A bird that is held too hard is a sad bird,” she said kindly. “Let it go, Sunny.”",
+      "Sunny did not want to. But she opened her feet.",
+      "The bird sat on the wall for a moment. “Your blue things are in the old tower on the rocks,” it said. “They are not the right blue. None of them are.” Then it flew away into the dark, towards the grey cloud."
+     ]
+    ],
+    stretch: [
+     "none",
+     "onto",
+     "quietly",
+     "rang",
+     "storms",
+     "taking",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-tower",
+   chapter: 16.75,
+   targets: [
+    "darkest",
+    "left",
+    "except",
+    "row",
+    "brightest"
+   ],
+   mid: {
+    title: "The Old Tower on the Rocks",
+    pages: [
+     [
+      "The next morning, Artus, Jet and Pip flew along the sea to the old white tower. It stood on high black rocks, and the sea hit the rocks under it again and again. The wind went in and out of its broken windows.",
+      "Nobody had lived there for a hundred years. The people who left it took everything with them."
+     ],
+     [
+      "Inside, the tower was dark and cold, and it smelled of the sea. Old stairs went round and round up the walls. Some of the stairs were missing, and Artus had to jump.",
+      "At the top there was one round room. And in the room there was a nest."
+     ],
+     [
+      "It was not a nest made of grass and sticks. It was made of grey clouds, soft and cold, and it was very big, much too big for a little bird. And all around it, on the floor, there were blue things.",
+      "Gus’s big blue cup. Grandma’s blue glasses. Max’s little blue boat. Oren’s blue star."
+     ],
+     [
+      "But there was much more. Blue buttons and blue shoes. Blue glass from the beach. A blue hat, a blue bottle, a blue toy car, a blue egg. Blue flowers that were dry now. Hundreds of blue things, and every one of them blue, except the nest.",
+      "Jet’s mouth fell open. “Where did it get all that?” he said."
+     ]
+    ],
+    stretch: [
+     "lived",
+     "missing",
+     "tower"
+    ]
+   },
+   end: {
+    title: "Not the Right Blue",
+    pages: [
+     [
+      "Then Artus saw something strange. The blue things were not in a pile. They were in rows, long rows across the floor, very carefully.",
+      "At one end of each row there was a blue so light that it was almost white. At the other end there was the darkest blue, almost black. And in between there was every blue in the world, except one."
+     ],
+     [
+      "“It is looking for one blue,” said Artus slowly. “It takes a blue thing and puts it in a row. Then it looks at it, and it is not the right one. Even the brightest blue is not right. So it goes out and gets another one.”",
+      "“What is the right blue?” asked Jet. “Not the darkest one?”"
+     ],
+     [
+      "Artus looked out of the broken window, at the sky. It was grey now, over the sea. But he thought of a summer day, when the sky was blue from one end to the other, with not one cloud in it.",
+      "“Blue like the sky,” he said. “The bird said so. Not the brightest blue, not the darkest. Blue like the sky.”"
+     ],
+     [
+      "They put the things they knew into a big bag: the cup, the glasses, the boat and the star. The other blue things they left in their rows. They did not know who to give them back to.",
+      "Pip carried the bag. It was heavy, because Gus’s cup was very big."
+     ],
+     [
+      "When they went out, Artus looked back at the tower one more time. On the top, on the broken roof, sat the little grey bird. It did not fly away. It watched them go.",
+      "It looked very small, and very alone. And Artus thought that it looked a little bit sad."
+     ]
+    ],
+    stretch: [
+     "carefully",
+     "carried",
+     "pile",
+     "rows",
+     "strange",
+     "tower",
+     "watched"
+    ]
+   }
+  },
+  {
+   id: "bt-home",
+   chapter: 16.75,
+   targets: [
+    "bow",
+    "promise",
+    "forever",
+    "wondered",
+    "happily"
+   ],
+   mid: {
+    title: "Everything Back",
+    pages: [
+     [
+      "They took the blue things back, one by one. First they went to Gus. When he saw his cup, the big giant sat down on the floor of his kitchen and held it like a baby.",
+      "“My mother’s cup,” he said. “I thought it was gone forever.” He did not cry. Not much. Then he filled it with milk and drank happily, and he gave everybody a drink, even Pip."
+     ],
+     [
+      "Grandma put on her blue glasses and looked at Artus through them for a long time. “You are a very good detective,” she said. “I could never find my own glasses. You found them in a tower by the sea.”",
+      "Artus sat up very straight. It is a good feeling, when somebody says that."
+     ],
+     [
+      "Max gave the little blue boat to the red panda. The red panda took it happily to its corner under the bed, where the socks were. Max did not ask for the socks back. He said he had enough.",
+      "And Oren put the blue star back on the front of his hat. “Thank you, detectives,” he said, and he gave Artus a little bow. Pip gave a bow too, a very big one, and his nose hit the floor."
+     ]
+    ],
+    stretch: [
+     "corner",
+     "detective",
+     "detectives",
+     "panda",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Blue Like the Sky",
+    pages: [
+     [
+      "That evening, Artus sat on the roof of Oren’s tower with Max and Oren. The sun went down over the sea. Far away, at the end of the sky, the grey cloud was still there. It did not move. It never moved.",
+      "Artus told them everything the bird said. About the King of Storms, and the blue things, and the rows on the floor of the old tower."
+     ],
+     [
+      "When he said “blue like the sky,” Max went very quiet.",
+      "“When I was a boy,” he said, “at the school by the sea, there was a stone. It was as big as a door, and it was blue. The blue of the sky on a summer day. The teachers said it was the heart of the sky.”"
+     ],
+     [
+      "“The Sky Stone,” said Oren softly. “I remember it too.”",
+      "“Where is it now?” asked Artus.",
+      "“When the school by the sea fell,” said Max, “the teachers took the Sky Stone with them. Nobody knows where they went. Nobody has seen it for a very long time.”"
+     ],
+     [
+      "Oren looked up at the clouds over the tower. “Somewhere high up, I think,” he said. “Somewhere that a storm can’t find.” Artus wondered where that could be.",
+      "“Vorn is looking for it,” said Artus. “That is what the bird is doing. Looking for the right blue. For Vorn.”"
+     ],
+     [
+      "Nobody said anything for a long time. The first stars came out.",
+      "“Maybe he will never find it,” said Artus.",
+      "“Maybe,” said Max. But he did not look sure. “He can look forever,” said Oren. “Let us hope he does.” Then he looked at Artus. “Promise me one thing. If you ever see that little grey bird again, tell me at once.”",
+      "“I promise,” said Artus. And he wondered about the little grey bird, alone in its cold tower, looking for a blue that it could not find. Far away, at the end of the sky, the grey cloud waited."
+     ]
+    ],
+    stretch: [
+     "far",
+     "heart",
+     "moved",
+     "softly",
+     "storm",
+     "storms",
+     "tower",
+     "waited"
+    ]
+   }
+  },
   {
    id: "sc-letter",
    chapter: 17,
@@ -6023,7 +6481,7 @@ module.exports = {
     title: "A Letter on the Wind",
     pages: [
      [
-      "It was a week after the picnic. Artus and Jet were in Grandma’s garden. Jet had Grandma’s old saddle on his back, and they were riding round and round the apple tree, just for fun.",
+      "It was a week after the blue things came back. Artus and Jet were in Grandma’s garden. Jet had Grandma’s old saddle on his back, and they were riding round and round the apple tree, just for fun.",
       "Riding was the best thing in the world. Jet thought so too. He did not want to stop, not even for lunch."
      ],
      [
@@ -6041,7 +6499,7 @@ module.exports = {
       "Grandma came out of the kitchen with a cup of tea. She read the letter, and then she looked at the sky for a long time."
      ],
      [
-      "“The School in the Clouds,” she said. “I have not heard that name for many years. When the old school by the sea fell, the teachers took what was left and went up, high into the sky, where no storm could find them.”",
+      "“The School in the Clouds,” she said. “I have not heard that name for many years. When the old school by the sea fell, the teachers took what was left and went up, high into the sky, where no storm could find them.” Artus sat up. Somewhere high up, where a storm can’t find it. That was what Oren said about the Sky Stone.",
       "“Can I go?” asked Artus.",
       "Grandma smiled. “Your dragon is invited,” she said. “And a dragon does not go anywhere without the boy on his back. That is a very special thing, Artus. Not many people are invited.”"
      ]
@@ -6049,7 +6507,6 @@ module.exports = {
     stretch: [
      "changed",
      "claws",
-     "left",
      "moved",
      "saddle",
      "storm",
@@ -6128,7 +6585,7 @@ module.exports = {
      ],
      [
       "Inside the school there was a big hall with a high glass roof. In the middle of the hall stood a stone. It was as big as a door, and it was blue, the blue of the sky on a summer day. A soft light came out of it.",
-      "“The Sky Stone,” said Lady Gold. “It holds the school up in the clouds. Without it, we would all fall into the sea.”"
+      "“The Sky Stone,” said Lady Gold. “It holds the school up in the clouds. Without it, we would all fall into the sea.” Artus looked at the stone for a long time. Blue like the sky. The right blue. The blue that the grey bird in the old tower was looking for."
      ],
      [
       "Then the children came into the hall. A girl with long black hair and a lot of books came up to Artus. “I am Mila,” she said. “Is that a real dragon? Can I see his teeth?” Jet showed her his teeth. Mila was not afraid at all. She wanted to know everything.",
@@ -6147,6 +6604,7 @@ module.exports = {
      "showed",
      "shown",
      "sorry",
+     "tower",
      "wide"
     ]
    },
@@ -6176,7 +6634,7 @@ module.exports = {
      ],
      [
       "That night, Artus slept in a little room at the top of a tower. Jet slept on the roof above him, with his tail round the top of the tower.",
-      "Before he went to sleep, Artus looked out of the window. Across the moon flew a little grey bird. It went into the dark, towards the grey cloud, and was gone."
+      "Before he went to sleep, Artus looked out of the window. Across the moon flew a little grey bird. Artus sat up. He knew that bird. It was the storm bird from the old tower by the sea. It went into the dark, towards the grey cloud, and was gone."
      ]
     ],
     stretch: [
@@ -6185,6 +6643,7 @@ module.exports = {
      "ring",
      "rings",
      "slow",
+     "storm",
      "tools",
      "tower",
      "written"
@@ -6256,11 +6715,11 @@ module.exports = {
      [
       "“I believe you,” said Artus.",
       "“So do I,” said Oren. “And I know you, Max, better than anyone.”",
-      "Lady Gold looked at Max for a long time. “Then help me find out who it is,” she said. “Before the school falls into the sea.”"
+      "Then Artus told them about the storm bird: the blue things at home, the old tower, and what the bird said. “It was looking for blue like the sky,” he said. “On my first night here, I saw it again.” Lady Gold went white. “So the bird takes the pieces away,” she said. “But a bird can’t cut a Sky Stone. Somebody in this school is helping it.” She looked at Max for a long time. “Help me find out who it is,” she said. “Before the school falls into the sea.”"
      ],
      [
       "That evening, Artus sat on the roof with Jet and Mila. Mila had a book on her legs and a pen in her hand. Jet put his head closer to look. She wrote down everything they knew.",
-      "“Clue one:” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two: they need magic to cut the stone. Clue three: blue dust on Max’s coat.”"
+      "“Clue one:” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two: they need magic to cut the stone. Clue three: blue dust on Max’s coat. Clue four: somebody here is helping the storm bird.”"
      ],
      [
       "“Max has no magic now,” said Artus. “He gave it all to the old whale. So he can’t cut a Sky Stone. Somebody put that dust on his coat. Or somebody carried it in, and it fell on him.”",
@@ -6272,7 +6731,10 @@ module.exports = {
     stretch: [
      "arm",
      "chair",
-     "ring"
+     "helping",
+     "ring",
+     "storm",
+     "tower"
     ]
    }
   },
@@ -6333,7 +6795,7 @@ module.exports = {
       "Artus ran up to the roof to find Jet. Jet was not asleep. He had not slept all night."
      ],
      [
-      "“I saw it,” said Jet. “In the night, a little grey bird came. It went to a window in the boys’ tower. Somebody inside gave it something blue. Then the bird flew away with it, to the grey cloud.”",
+      "“I saw it,” said Jet. “In the night, the storm bird came. The one from the old tower. It went to a window in the boys’ tower. Somebody inside gave it something blue. Then the bird flew away with it, to the grey cloud.”",
       "“Which window?” asked Artus.",
       "“The one with the broken glass at the top,” said Jet. “Fourth from the top. I counted them all.”"
      ],
@@ -6359,6 +6821,7 @@ module.exports = {
      "fingers",
      "maker",
      "ring",
+     "storm",
      "tower"
     ]
    }
@@ -6449,7 +6912,6 @@ module.exports = {
      "giraffe",
      "hippo",
      "horn",
-     "left",
      "none",
      "remembered",
      "rhino",
@@ -7224,7 +7686,7 @@ module.exports = {
       "For the sun was out. For the first time in many days, the sun was out. Down in the valley, the old T-Rex put up her face to it, and her little ones ran out into the light. Soon the plants would be growing again. The T-Rex looked very pleased."
      ],
      [
-      "Rubi came that evening, across a clean blue sky. She took her little brother from Jet, very carefully, and held him under her wing. He was asleep. And in his sleep he was smiling, just a little.",
+      "Rubi came that evening, across a clean blue sky. She took her little brother from Jet, very carefully, and held him under her wing. He was asleep. And in his sleep he was smiling, just a little. Next to him, under Rubi’s wing, sat a little grey bird: the storm bird from the old tower. There was no storm now to tell it what to do. So it stayed with Vorn.",
       "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” Pip put his head next to his mother’s. She did not look sad now. “I am glad,” she said. “So glad.”"
      ],
      [
@@ -7246,7 +7708,8 @@ module.exports = {
      "pterodactyls",
      "sloth",
      "storm",
-     "storms"
+     "storms",
+     "tower"
     ]
    }
   }

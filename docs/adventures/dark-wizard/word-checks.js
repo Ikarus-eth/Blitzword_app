@@ -159,5 +159,17 @@ module.exports = {
  'gs-song-m2': 'medicine',
  'gs-song-q2': 'valley',
  'gs-storm-m2': 'growing',
- 'gs-storm-q4': 'easily'
+ 'gs-storm-q4': 'easily',
+ 'bt-cup-m2': 'truth',
+ 'bt-cup-q2': 'either',
+ 'bt-sunny-m2': 'filled',
+ 'bt-sunny-q2': 'stuck',
+ 'bt-feather-m3': 'pointed',
+ 'bt-feather-q2': 'quick',
+ 'bt-trap-m1': 'tied',
+ 'bt-trap-q2': 'kindly',
+ 'bt-tower-m3': 'except',
+ 'bt-tower-q1': 'darkest',
+ 'bt-home-m1': 'forever',
+ 'bt-home-q4': 'promise'
 };
