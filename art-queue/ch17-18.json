@@ -979,20 +979,20 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Morning rain on the wet roof of the school on the sea. Artus sits on Jet with the saddle; old Max and Kai sit on Pip. Dex gives Kai his warm coat. Mila waves. Rubi, the big red queen dragon, with holes in her red wings, puts her head close to Pip. Lady Gold and Oren stand behind the children.",
+      "prompt": "Morning rain on the wet roof of the school on the sea. Artus sits on Jet with the saddle; old Max and small Kai sit on Pip. Dex, a tall boy of about ten with short gold hair, a full head taller than Kai, stands next to them and gives Kai his warm coat. Mila waves. Rubi, the big red queen dragon, with holes in her red wings, puts her head close to Pip. Lady Gold and Oren stand behind the children.",
       "mustShow": [
         "Artus on Jet",
         "Max and Kai on Pip",
-        "Dex giving Kai a coat",
+        "Dex giving Kai a coat, Dex clearly older and taller than Kai",
         "Mila waving",
         "Rubi the big red dragon"
       ],
       "mustNotShow": [
         "Vorn"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Dex is painted too young and as small as Kai, with a round little-boy face. Dex must be the TALL boy of about ten from his portrait dex.webp: slim, short straight gold hair, proud chin, at least a full head taller than Kai when both stand. Kai stays the small boy with big ears and brown hair. Keep everything else: rain, wet roof, Artus on Jet, Max and Kai on Pip, Mila waving, Rubi’s head at Pip’s, Lady Gold and Oren.",
       "sourceSize": [
         1536,
         1024
