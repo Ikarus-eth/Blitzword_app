@@ -3,8 +3,8 @@ const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../conte
 const R=require('../assets/enemies/approved-20261121/roster'),Art=require('../enemy-art'),S=require('../docs/adventures/dark-wizard/story-source');
 const NOW=Date.UTC(2026,10,21,9);
 const NAMES=new Set(S.names),EXTRA=new Set(S.storyWords);
-const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
-const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
+const words=t=>(t.match(/T-Rex(?:es)?|grey-green|[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);// T-Rex and grey-green are one word, as in the reader
+const key=w=>w.toLowerCase().replace(/-/g,'').replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
 const ids=new Set(M.missions.map(m=>m.id));
 function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)&&m.campaign!=='pip-flies'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
@@ -71,7 +71,7 @@ test('Dark Wizard: the released chapters play through fight, fight, story, fight
   let s=fresh(),now=NOW;
   for(const id of M.missions.map(m=>m.id)){
     // After chapter 9 the flying story opens and chapter 10 waits for Flying Pip (tested in pip-flies tests).
-    if(A.growthDue(s)){for(const f of A.Data.campaigns.find(c=>c.id===A.gate(s).campaign).missions)A.stats(s,f).completedAt=new Date(now).toISOString();s.dragon.xp=Math.max(s.dragon.xp,70000);s=C.migrate(JSON.parse(JSON.stringify(s)));}
+    if(A.growthDue(s)){for(const f of A.Data.campaigns.find(c=>c.id===A.gate(s).campaign).missions)A.stats(s,f).completedAt=new Date(now).toISOString();s.dragon.xp=Math.max(s.dragon.xp,70000);if(A.gate(s)?.dragon==='jet'||A.Data.byId['jr-small']&&A.stats(s,'jr-small').completedAt)s.rewards.jetBonus=45000;/* Jet Grows Up read: Ride on Jet */s=C.migrate(JSON.parse(JSON.stringify(s)));}
     assert.equal(C.startMission(s,id,now),true,id);
     for(let k=0;k<2;k++)now=win(s,now);
     assert.equal(A.story(s).which,0);readAll(s,now);assert.equal(answerAll(s,now).storyDone,'mid');

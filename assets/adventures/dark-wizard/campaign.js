@@ -22603,6 +22603,7 @@
     ]
    ],
    "stretch": [
+    "greygreen",
     "koala",
     "koalas",
     "smell",

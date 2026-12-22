@@ -76,14 +76,15 @@ module.exports = {
   "dex",
   "tom",
   "button",
-  "t",
-  "rex",
+  "trex",
+  "trexes",
   "bramble"
  ],
  // Harder questions (4 December 2026) may use a few more words: every word in a question or answer can be tapped to hear it.
  questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong',
   'showed', 'twelve', 'bit', 'noise', 'crying', 'burn', 'map', 'whose', 'softly', 'carried', 'happened', 'father', 'smallest', 'biggest', 'oldest', 'slow', 'different', 'later', 'school', 'sure', 'better', 'kind'],
  storyWords: [
+  "greygreen",
   "giraffe",
   "rhino",
   "hippo",
@@ -7570,6 +7571,7 @@ module.exports = {
      ]
     ],
     stretch: [
+     "greygreen",
      "koala",
      "koalas",
      "smell",

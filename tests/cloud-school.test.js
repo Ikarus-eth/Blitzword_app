@@ -1,5 +1,5 @@
 // Chapters 16.75, 17 and 18 (21 December 2026): Who Takes the Blue Things? (a short case before Jet Grows Up), The School in
-// the Clouds and Across the Wide Sea. They are unreleased until their pictures arrive, so a trial copy of the chapter 7-18
+// the Clouds and Across the Wide Sea. Released 22 December 2026. A trial copy of the chapter 7-18
 // campaign is built and used in place of the live one.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process'),os=require('node:os'),path=require('node:path'),fs=require('node:fs');
@@ -12,8 +12,9 @@ const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../conte
 const S=require('../docs/adventures/dark-wizard/story-source'),checks=require('../docs/adventures/dark-wizard/word-checks');
 const NOW=Date.UTC(2026,11,22,1);
 const NEW=['blue-things','cloud-school','wide-sea'],BRIDGE='blue-things',ms=M.missions.filter(m=>NEW.includes(m.campaign));
-const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
-const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
+// Like the reader: a hyphenated word (T-Rex, grey-green) is one word.
+const words=t=>(t.match(/[A-Za-z]+(?:[-’'][A-Za-z]+)*/g)||[]);
+const key=w=>w.toLowerCase().replace(/-/g,'').replace(/’/g,"'").replace(/'s$/,'');
 const readerKey=w=>w.toLowerCase().replace(/[’']s$/,'').replace(/[^a-z]/g,'');
 const flat=w=>w.replace(/'/g,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];

@@ -15,8 +15,8 @@ const narration={
   ],
   "language": "en-GB",
   "recoveredClipCount": 994,
-  "recordedClipCount": 3661,
-  "runtimeClipCount": 3661,
+  "recordedClipCount": 3709,
+  "runtimeClipCount": 3709,
   "fallbackOnly": [],
   "clips": {
     "on": {
@@ -28779,6 +28779,294 @@ const narration={
       "offset": 0,
       "duration": 2.4555,
       "sha256": "d80b0efb9bc091a14b5c744df289510ab84b7ea1ab24a1a7069137d8528d94d9"
+    },
+    "Flame Lion": {
+      "file": "assets/narration/november-creatures/flame-lion-name.mp3",
+      "offset": 0,
+      "duration": 1.149375,
+      "sha256": "531555fa344e82311c5f899ac2ca775000445e7ac83a28513e97a7f7a24064ca"
+    },
+    "It is old and sleepy, and it likes to lie in the sun.": {
+      "file": "assets/narration/november-creatures/flame-lion-lore.mp3",
+      "offset": 0,
+      "duration": 3.57875,
+      "sha256": "23871c5e6b237e3a735c0197220b9f1e84d84228e1f3566a517612f44e5319a5"
+    },
+    "A Flame Lion is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/flame-lion-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 2.925688,
+      "sha256": "fc8b142d9456da2c07bf830ec75ef0c07e1f829839c932c3d42b7f8c843bf6ec"
+    },
+    "Flame Lion is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/flame-lion-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.40325,
+      "sha256": "ed3dc229131f02e16bb591e83747b1f86d2be1bae7f0e6d90eaa55ff3b15caa5"
+    },
+    "Bell Giraffe": {
+      "file": "assets/narration/november-creatures/bell-giraffe-name.mp3",
+      "offset": 0,
+      "duration": 1.253875,
+      "sha256": "a15d1eb4bf8679951a62cc346a83a45f21ab57f7c478a190bffc5a9f8603817e"
+    },
+    "It eats the best leaves, high up where nobody else can go.": {
+      "file": "assets/narration/november-creatures/bell-giraffe-lore.mp3",
+      "offset": 0,
+      "duration": 3.84,
+      "sha256": "0753c7ef61804950007b6b76f197916369d94a2144fc27bbd4b1e3e884acf23f"
+    },
+    "A Bell Giraffe is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/bell-giraffe-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.422,
+      "sha256": "fc61990a31674bef2c0744b676a250ae46aeb833b219133be1e6470ab182d8b6"
+    },
+    "Bell Giraffe is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/bell-giraffe-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.638313,
+      "sha256": "693cf1d5f0a19e5aef9f1cb501dcc4a162d581a7b021225e9ff67aba1b211dc1"
+    },
+    "Bronze Rhino": {
+      "file": "assets/narration/november-creatures/bronze-rhino-name.mp3",
+      "offset": 0,
+      "duration": 1.384438,
+      "sha256": "6a05ad2cfb1897fe2720efa7ab6d97769af73e5a60e15cdecd12f73c50b19957"
+    },
+    "It is as big as a truck, but it is afraid of a mouse.": {
+      "file": "assets/narration/november-creatures/bronze-rhino-lore.mp3",
+      "offset": 0,
+      "duration": 3.5265,
+      "sha256": "7a967e3589e0d30cf1d554982e70ff22c6f4807cd9f7745d4d3265bed1c9ee08"
+    },
+    "A Bronze Rhino is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/bronze-rhino-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.343625,
+      "sha256": "3c695344544dd636e0b8cf22a078315127b120c79b7e73ec57a6ba74b949d0d5"
+    },
+    "Bronze Rhino is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/bronze-rhino-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.586063,
+      "sha256": "1a6e25d8ef8781b4f0f3266681b9222e2110235e1938d2e9c90dc87309395d38"
+    },
+    "Lily Hippo": {
+      "file": "assets/narration/november-creatures/lily-hippo-name.mp3",
+      "offset": 0,
+      "duration": 1.253875,
+      "sha256": "c690c740b460e81bed8dc880ef8c0362e45a2f3a0c4696e42eca25f44c8ef3de"
+    },
+    "It loves water, milk and a quiet song.": {
+      "file": "assets/narration/november-creatures/lily-hippo-lore.mp3",
+      "offset": 0,
+      "duration": 2.951813,
+      "sha256": "5af9c90c7216e65cda6e92ce5c77a6ab7a45c636ac52c75b8a8c1aa80d40e7bc"
+    },
+    "A Lily Hippo is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/lily-hippo-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.291375,
+      "sha256": "3e7615451e9dd87f2631d7b921cb757930e3f9e9be8a20d5afbcc966549b1629"
+    },
+    "Lily Hippo is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/lily-hippo-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.638313,
+      "sha256": "4870fe96dfccd2e42bfa75336b4885c9ffc6971bf8da436d7ed9919cc273155d"
+    },
+    "Forest Sloth": {
+      "file": "assets/narration/november-creatures/forest-sloth-name.mp3",
+      "offset": 0,
+      "duration": 1.384438,
+      "sha256": "da630eefa75e0ae8c0fa7bffdb5f502929c7c8efea06697aba7ef839a09279d2"
+    },
+    "It is never in a hurry. It can wait all day.": {
+      "file": "assets/narration/november-creatures/forest-sloth-lore.mp3",
+      "offset": 0,
+      "duration": 3.343625,
+      "sha256": "749591a4c1863aef6ac98bf5c82732239476ed6170f33537787ef9e050286d56"
+    },
+    "A Forest Sloth is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/forest-sloth-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.422,
+      "sha256": "4ce5f123075dab239509ef07c7c294ba50eb7f2e37dec04fda38b3e25241965c"
+    },
+    "Forest Sloth is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/forest-sloth-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.638313,
+      "sha256": "aa3974d25e73eaf437fd488bb671ca95a56e3be04797648f07ceea25cbfe5362"
+    },
+    "River Crocodile": {
+      "file": "assets/narration/november-creatures/river-crocodile-name.mp3",
+      "offset": 0,
+      "duration": 1.436688,
+      "sha256": "ae49cc8a77777d4ef29f9bd907b6953aee03515ac37d6c7b473950591eff4053"
+    },
+    "It has a lot of teeth, and it likes it when you say good morning.": {
+      "file": "assets/narration/november-creatures/river-crocodile-lore.mp3",
+      "offset": 0,
+      "duration": 3.5265,
+      "sha256": "ae719f6289b1836102d4c5ac22b7e86f24c74e6bae9dc0e56a3165cec6d5f997"
+    },
+    "A River Crocodile is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/river-crocodile-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.47425,
+      "sha256": "a04781e7828cf605e664968c06303284a05319ebf9a9e9e284ed90f611f3ca2b"
+    },
+    "River Crocodile is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/river-crocodile-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.742813,
+      "sha256": "b5edd483a5a7ee256d7b7ff2b16941d01bb135231fc3e437b31d8330d8707da1"
+    },
+    "Sand Komodo": {
+      "file": "assets/narration/november-creatures/sand-komodo-name.mp3",
+      "offset": 0,
+      "duration": 1.253875,
+      "sha256": "72633d9d08cbc73b5993df0dc925aefaed1c57dea3b3218165bcf93e7278da93"
+    },
+    "It is a dragon with no wings and no fire.": {
+      "file": "assets/narration/november-creatures/sand-komodo-lore.mp3",
+      "offset": 0,
+      "duration": 2.925688,
+      "sha256": "083127a0b1ae2970895b2011f87304f6df94ad04bd3a3944e97381cbf9862e17"
+    },
+    "A Sand Komodo is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/sand-komodo-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.343625,
+      "sha256": "9e9f783718ec39f2f7838fe47448ab1bd3b439c90984fff3f0ee1ebd3f485a8a"
+    },
+    "Sand Komodo is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/sand-komodo-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.742813,
+      "sha256": "164beb82937f0fb8d533d1cd3ecbc22d9652ee7f8dca63d9b37d37c9e11f6a7a"
+    },
+    "Red Kangaroo": {
+      "file": "assets/narration/november-creatures/red-kangaroo-name.mp3",
+      "offset": 0,
+      "duration": 1.332188,
+      "sha256": "7c10f21ae4e37d2a360697913d28f2f5e63d9118d56402a24b6de686a46e1df1"
+    },
+    "It carries its baby at the front, and it can jump very far.": {
+      "file": "assets/narration/november-creatures/red-kangaroo-lore.mp3",
+      "offset": 0,
+      "duration": 3.84,
+      "sha256": "5652a42bc76eadef5a1594878f8b209788f49cbb53667f572eddbbccb97824c7"
+    },
+    "A Red Kangaroo is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/red-kangaroo-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.36975,
+      "sha256": "48619da68de732167841b7decd4561eee6dc5b7d3e8d7ae98f6a80c07595fe51"
+    },
+    "Red Kangaroo is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/red-kangaroo-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.638313,
+      "sha256": "862fbad53cd2a9a8063e4687cc5bec7e2cd36d79543ea5f502ea46ac7c24bf60"
+    },
+    "Sleepy Koala": {
+      "file": "assets/narration/november-creatures/sleepy-koala-name.mp3",
+      "offset": 0,
+      "duration": 1.384438,
+      "sha256": "193a1d6ddc3b7d1ab8b212105337927aaeaa436321ff714f5070ea4e8dec1efa"
+    },
+    "It sleeps all day, and it sings all night.": {
+      "file": "assets/narration/november-creatures/sleepy-koala-lore.mp3",
+      "offset": 0,
+      "duration": 2.925688,
+      "sha256": "754a3c953c26668d0a6d939c300ac0c6fb1465125b220aac5d2771140bffeb63"
+    },
+    "A Sleepy Koala is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/sleepy-koala-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.36975,
+      "sha256": "ac5af46443fff1a01b654e8ceb9bff6f39efa0c251caaa93f709695d2b3d35c8"
+    },
+    "Sleepy Koala is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/sleepy-koala-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.768938,
+      "sha256": "1c9d2a1396850a40331cd03bafabb8520ecaea83ccbef84491ef980d164df817"
+    },
+    "Sky Pterodactyl": {
+      "file": "assets/narration/november-creatures/sky-pterodactyl-name.mp3",
+      "offset": 0,
+      "duration": 1.697938,
+      "sha256": "f4b5eef37733c1a0f4ef9c983ec99e9730a0d19a648265527f665a2c61c7f4c8"
+    },
+    "It is not a bird and not a dragon, but it can fly.": {
+      "file": "assets/narration/november-creatures/sky-pterodactyl-lore.mp3",
+      "offset": 0,
+      "duration": 3.709375,
+      "sha256": "1ac1f86a1ce03ba83128661815692c536ce3d40323c201abe730503c377750fb"
+    },
+    "A Sky Pterodactyl is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/sky-pterodactyl-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.944438,
+      "sha256": "6d387073ec4ca56aea9f16f3b52cca72b3660d9d6f798f2cb6040d41b97d3826"
+    },
+    "Sky Pterodactyl is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/sky-pterodactyl-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.951813,
+      "sha256": "445b8befea91ed4350b40e11f7990d99a86046018fc1ef127397ee8533a85d34"
+    },
+    "Crystal Ankylosaurus": {
+      "file": "assets/narration/november-creatures/crystal-ankylosaurus-name.mp3",
+      "offset": 0,
+      "duration": 1.906938,
+      "sha256": "2e298de059273b72a7071439678eac2a0ee93abd40cc8f700f780134c36e73ab"
+    },
+    "Its back is as hard as a rock.": {
+      "file": "assets/narration/november-creatures/crystal-ankylosaurus-lore.mp3",
+      "offset": 0,
+      "duration": 2.08975,
+      "sha256": "ee3964b2459c4aecdd6962d5d24e85bcdb5939d7f90aa95d71798ec91e49e31b"
+    },
+    "A Crystal Ankylosaurus is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/crystal-ankylosaurus-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.78775,
+      "sha256": "dbbe95120b0c10faeb2e06b09fa55b46055b144c0944049569a2ace1e55d7f4d"
+    },
+    "Crystal Ankylosaurus is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/crystal-ankylosaurus-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 3.004063,
+      "sha256": "3845ab323bd4b8ccbba25f1072274078083e8d33549476f85442f3221cbe3ec6"
+    },
+    "Fire T-Rex": {
+      "file": "assets/narration/november-creatures/fire-t-rex-name.mp3",
+      "offset": 0,
+      "duration": 1.097125,
+      "sha256": "03c29d95004a762e423fda075df5bb212d767d72e50f58bf7c889d858cfaeaf0"
+    },
+    "It has very small arms and a very big voice.": {
+      "file": "assets/narration/november-creatures/fire-t-rex-lore.mp3",
+      "offset": 0,
+      "duration": 3.186938,
+      "sha256": "2d34055702438fc1bc54ea26041da9894ac82b8ef47fab0b0035a4943cce5775"
+    },
+    "A Fire T-Rex is on the path. Ready to battle?": {
+      "file": "assets/narration/november-creatures/fire-t-rex-trail-encounter.mp3",
+      "offset": 0,
+      "duration": 3.239125,
+      "sha256": "1f3dcd1a807917e57d9806f98f9d5a27179c3d5f9584bbf767ba3e969da8b270"
+    },
+    "Fire T-Rex is ready. Let’s play.": {
+      "file": "assets/narration/november-creatures/fire-t-rex-mission-encounter.mp3",
+      "offset": 0,
+      "duration": 2.586063,
+      "sha256": "3c7c717f4b2ab7f938f0b0b816db1d203caf650d2e60decd73bd630fecd0ac2c"
     }
   }
 };
