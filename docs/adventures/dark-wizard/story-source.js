@@ -45,6 +45,16 @@
 // narwhal and an orca; Max gives all his magic, his hand is clean again, Oren wakes. Only 61 curriculum words were never met (report of
 // 10 December 2026, 07:43 UTC); 53 are this arc's targets (1-6 per quest). Not used as targets: let's, that's, there's, he's, she's, I'll,
 // we'll, we're, because the reader's word key would match let, that, there, he, she, ill, well, were. Stretch lists from the same report.
+// Chapters 17 and 18 (21 December 2026): The School in the Clouds, and Across the Wide Sea. The parent chose the story
+// strands: a Harry-Potter-like month at a school in the sky with a mystery (pieces of the Sky Stone go missing, Max is blamed,
+// Dex is the red herring, Kai, a mocked boy with little magic, is tempted by Vorn's voice like young Max by the ring; Max makes a
+// glass stone by hand; on Animal Day Vorn takes the Sky Stone and the school comes down on the sea), then a journey for three
+// gifts that stop a storm (something slow: the sloth's leaf; something held: the kangaroo's stone; something soft: the koala's
+// song), with the crocodile, the komodo dragons and, at the end, the dinosaurs of a hidden valley; Vorn is not beaten but sung
+// to sleep, and Rubi takes her brother home. Artus rides Jet with Grandma's saddle (after Jet Grows Up). New creatures from the
+// batch 4 vote: lion, giraffe, rhino, hippo (17); sloth, crocodile, komodo, kangaroo, koala, pterodactyl, ankylosaurus, T-Rex (18).
+// Targets: 8 per quest from words 1001-2000 that Artus had not met (report captured 21 December 2026, 12:01 UTC); stretch lists
+// from the same report, earlier quest targets counted as met. No word explanations in the text (rule of 13 December 2026).
 module.exports = {
  names: [
   "artus",
@@ -60,12 +70,31 @@ module.exports = {
   "flint",
   "vorn",
   "daisy",
-  "sunny"
+  "sunny",
+  "kai",
+  "mila",
+  "dex",
+  "tom",
+  "button",
+  "t",
+  "rex",
+  "bramble"
  ],
  // Harder questions (4 December 2026) may use a few more words: every word in a question or answer can be tapped to hear it.
  questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong',
   'showed', 'twelve', 'bit', 'noise', 'crying', 'burn', 'map', 'whose', 'softly', 'carried', 'happened', 'father', 'smallest', 'biggest', 'oldest', 'slow', 'different', 'later', 'school', 'sure', 'better', 'kind'],
  storyWords: [
+  "giraffe",
+  "rhino",
+  "hippo",
+  "saddle",
+  "koala",
+  "crocodile",
+  "komodo",
+  "pterodactyl",
+  "ankylosaurus",
+  "roar",
+  "pouch",
   "orangutan",
   "tower",
   "cage",
@@ -5973,6 +6002,1716 @@ module.exports = {
      "panda",
      "penguin",
      "seahorse",
+     "tower"
+    ]
+   }
+  },
+  // Chapter 16.75 (21 December 2026): Who Takes the Blue Things?, a short detective case at home between the picnic and the
+  // letter. Asked by the parent so Artus earns the XP that opens Jet Grows Up (44,000 Jet XP; he had 40,100) before chapter 17,
+  // where he rides Jet. Six short parts, 5 targets each. Parts 5-6 never say who rides whom, so Jet Grows Up may come in between.
+  {
+   id: "bt-cup",
+   chapter: 16.75,
+   targets: [
+    "truth",
+    "either",
+    "shake",
+    "bit",
+    "picked"
+   ],
+   mid: {
+    title: "Gus’s Blue Cup",
+    pages: [
+     [
+      "The day after the picnic, Artus and Jet went to Gus’s farm. Gus was in his kitchen, and he did not look happy. He looked under the table. He looked on the top shelf. He even picked up his big boots and looked in them.",
+      "“My cup,” he said. “My big blue cup. It was on the window this morning, and now it is gone.”"
+     ],
+     [
+      "Gus’s cup was as big as Artus’s head. It was the only blue thing in his kitchen, and Gus had his milk in it every morning.",
+      "“My mother gave me that cup,” said Gus, and his voice was sad. “I have had it for forty years. I never lost it before. Not once.”"
+     ],
+     [
+      "Artus looked at the window. It was open. There was nothing on it now. No cup. Only a bit of rain water from the night.",
+      "“Maybe you put it somewhere else,” said Jet.",
+      "Gus gave his big head a shake. “A giant never forgets where his cup is,” he said. “That is the truth.”"
+     ],
+     [
+      "They looked everywhere. In the barn. In the garden. Under the truck. Jet put his nose into every corner of the farm. He did not find it either.",
+      "When they walked home, it began to rain. Far away over the sea, there was a grey cloud."
+     ]
+    ],
+    stretch: [
+     "corner",
+     "far",
+     "shelf"
+    ]
+   },
+   end: {
+    title: "More Blue Things",
+    pages: [
+     [
+      "At home, Grandma was looking for something too. She looked on the garden table. She picked up every pot of flowers and looked under it. Then she gave her head a little shake.",
+      "“My glasses,” she said. “My best glasses, the blue ones. I put them on the table, just for a minute, and now they are gone.”"
+     ],
+     [
+      "Then Max came up the hill. He was out of breath, and he did not look happy either.",
+      "“My little blue boat,” he said. “I made it for the red panda. It was on my table by the window. Now it is not there.”"
+     ],
+     [
+      "Artus sat down on the grass and thought for a bit. A blue cup. Blue glasses. A blue boat. All from tables by a window. All gone.",
+      "“Somebody is taking blue things,” he said slowly. “Only blue things.”"
+     ],
+     [
+      "“Who wants blue things?” asked Jet. “Blue things are not even good to eat.”",
+      "“That is what we have to find out,” said Artus.",
+      "Grandma looked at him over the top of her old brown glasses. “You sound like a detective,” she said."
+     ],
+     [
+      "Artus smiled. In the city, he and Jet had found out the truth about the toy maker. They looked for clues, and they did not stop until they knew.",
+      "“Then we are detectives again,” he said. “Jet, we have a new job.”",
+      "Jet was so happy that he jumped round and round the garden. “A job for detectives!” he said. “What do detectives eat?”"
+     ]
+    ],
+    stretch: [
+     "breath",
+     "detective",
+     "detectives",
+     "job",
+     "maker",
+     "minute",
+     "panda",
+     "pot",
+     "taking"
+    ]
+   }
+  },
+  {
+   id: "bt-sunny",
+   chapter: 16.75,
+   targets: [
+    "list",
+    "collect",
+    "boring",
+    "filled",
+    "stuck"
+   ],
+   mid: {
+    title: "Who Likes Bright Things?",
+    pages: [
+     [
+      "“Every detective has a list,” said Artus. “A list of who could do it.” He found a pencil and a piece of paper.",
+      "“Who likes bright things?” he asked. “Who likes to collect things?”",
+      "Jet thought about it. Then his eyes went big. “Sunny,” he said."
+     ],
+     [
+      "Sunny was the little gold dragon. She lived with Grandma, and she loved bright things more than anything. She had a bed by the fire, and in her bed she kept everything she found.",
+      "They found her in the kitchen, eating a biscuit. “Sunny,” said Artus, “can we look in your bed?”"
+     ],
+     [
+      "Sunny’s bed was filled with things. There was a gold spoon, and some gold buttons, and a gold key, and an old gold watch that did not work. There was gold paper from a birthday present. There was a gold coin from Gus’s pocket.",
+      "But there was not one blue thing."
+     ],
+     [
+      "“I collect gold things,” said Sunny, very proud. “Gold, like me. Blue is boring.”",
+      "“Blue is not boring!” said Jet. “The sky is blue!” Then he began to laugh, and he laughed so much that he fell over. Artus put a line through the first name on his list.",
+      "“Not Sunny,” he said. “Sunny only collects gold.”"
+     ]
+    ],
+    stretch: [
+     "collects",
+     "detective",
+     "eating",
+     "line",
+     "lived",
+     "loved"
+    ]
+   },
+   end: {
+    title: "Under Max’s Bed",
+    pages: [
+     [
+      "The next name on the list was the red panda. Everybody knew that the red panda took things. Max’s hat, Max’s pencils, Max’s biscuits. It was a very clever red panda.",
+      "So Artus and Jet went to Oren’s tower, where Max lived now."
+     ],
+     [
+      "The red panda was asleep on Max’s bed. When Artus came in, it opened one eye and closed it again. It did not look like an animal that takes things. It looked like a red bag of fur with a tail.",
+      "“We have to look under the bed,” said Artus. Jet put his head under the bed first, and he got stuck. Artus had to pull, and Jet came out with a sock stuck on his horn."
+     ],
+     [
+      "Under the bed it was dark. Artus put his head down and looked. Then he began to laugh.",
+      "The space under the bed was filled with socks. Lots of socks. Long socks and short socks, old socks and new socks. Thirty socks, maybe more, every one of them Max’s."
+     ],
+     [
+      "Max came in and saw them. “So that is where my socks go!” he said. He looked at the red panda. The red panda did not open its eyes. But its tail moved a little, as if it was laughing too.",
+      "There were no blue things under the bed. Not one. Artus put a line through the second name."
+     ],
+     [
+      "Then Jet said, “Artus. Look.”",
+      "On Max’s window there was a little grey feather. It was very small, and very light, and when Artus picked it up, it was cold. As cold as the wind in winter.",
+      "“A clue,” said Artus. “A real clue.”"
+     ]
+    ],
+    stretch: [
+     "asleep",
+     "clever",
+     "feather",
+     "horn",
+     "laughing",
+     "line",
+     "lived",
+     "moved",
+     "panda",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-feather",
+   chapter: 16.75,
+   targets: [
+    "landed",
+    "pointed",
+    "quick",
+    "straight",
+    "smelled"
+   ],
+   mid: {
+    title: "A Cold Grey Feather",
+    pages: [
+     [
+      "They took the feather to Oren. He was at the top of the tower, reading, with his pointed hat on the table next to him. A fly landed on his book, and he did not even look up. On the front of the hat there was a little blue star.",
+      "Oren held the feather in his hand for a long time. Then he held it up to his nose."
+     ],
+     [
+      "“It is cold,” he said. “And it smelled of rain the moment I picked it up. The air in the room smelled of rain too, just for a moment. This is not a feather from a garden bird. This is a feather from a storm bird.”",
+      "“What is a storm bird?” asked Jet."
+     ],
+     [
+      "“A little grey bird that lives in storms,” said Oren. “They don’t come here very often. They are not happy in the sun. A storm bird is quick and clever, and it works for a storm. It goes where a storm sends it, and it does what a storm tells it to do.”",
+      "Artus thought about that. “So a storm sent it,” he said. “And it is taking blue things for the storm.”"
+     ],
+     [
+      "“But why?” said Jet. “Why does a storm want a cup, and glasses, and a boat?”",
+      "Oren did not answer at once. He pointed out of the window, at the grey cloud far away over the sea. “I don’t know,” he said at last. “But I don’t like it.”"
+     ]
+    ],
+    stretch: [
+     "clever",
+     "far",
+     "feather",
+     "storm",
+     "storms",
+     "taking",
+     "tower"
+    ]
+   },
+   end: {
+    title: "Too Fast",
+    pages: [
+     [
+      "Just then, something came in through the open window. It was so quick that it was only a grey shape in the air. It went straight across the room, right over Oren’s head, and out of the window again.",
+      "Oren looked at his hat. The little blue star was gone."
+     ],
+     [
+      "“After it!” shouted Artus.",
+      "They ran down the stairs, round and round, all the way to the bottom of the tower. Jet was out first. He went up into the sky, after the little grey bird."
+     ],
+     [
+      "The bird was very small. It had the blue star in its mouth, and it flew low and straight over the fields. Jet flew as fast as he could. For a moment he was close, very close. Then the bird turned, and Jet did not turn fast enough.",
+      "Artus ran after them across the fields, all the way to the sea."
+     ],
+     [
+      "At the sea, the bird did not stop. It went out over the water, towards the old white tower that stood on the high rocks, where nobody had lived for years. Then the rain came down, grey and thick, and Artus could not see the bird any more.",
+      "Jet came back and landed next to Artus. He was wet, and he was angry. “It was too fast,” he said. “I nearly had it. Nearly.”"
+     ],
+     [
+      "Artus did not look sad. He looked like he was thinking.",
+      "“We know three things now,” he said. “It is a storm bird. It likes blue things. And it flew to the old tower on the rocks.” He looked at Jet. “If it likes blue things so much, then we will give it a blue thing.”",
+      "“Why?” asked Jet.",
+      "“So we can catch it,” said Artus."
+     ]
+    ],
+    stretch: [
+     "bottom",
+     "lived",
+     "shape",
+     "storm",
+     "thick",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-trap",
+   chapter: 16.75,
+   targets: [
+    "tied",
+    "string",
+    "lift",
+    "scare",
+    "kindly"
+   ],
+   mid: {
+    title: "A Blue Trap",
+    pages: [
+     [
+      "Grandma had a big blue bowl. Nothing in her house was more blue. That evening, Artus put it on the garden wall, where everybody could see it from the sky.",
+      "Then he tied a little bell to it with a long string. He tied the other end of the string to his finger. If anything moved the bowl, the bell would ring."
+     ],
+     [
+      "“And now?” asked Jet.",
+      "“Now we wait,” said Artus. “A detective has to wait.”",
+      "They got behind the bushes next to the wall. Sunny wanted to come too. She said she was very good at being quiet. She was not."
+     ],
+     [
+      "They waited and waited. The sun went down. The moon came up. It got cold, and the grass was wet. Sunny talked about gold things for an hour, and then she fell asleep on Artus’s foot.",
+      "Jet tried to be still. But his tail would not stay behind the bush. It came out at one end, then at the other end, like a big red snake."
+     ],
+     [
+      "Then, very late, when Artus was almost asleep too, there was a little sound. A sound of small wings in the dark.",
+      "Artus opened his eyes. On the garden wall, next to the blue bowl, sat a little grey bird. Its eyes were like two little bits of lightning."
+     ]
+    ],
+    stretch: [
+     "asleep",
+     "being",
+     "detective",
+     "finger",
+     "hour",
+     "moved",
+     "ring",
+     "talked",
+     "waited"
+    ]
+   },
+   end: {
+    title: "The Bird Talks",
+    pages: [
+     [
+      "The bird looked at the bowl. It turned its head this way, and then that way. Then it took the side of the bowl in its feet and tried to lift it. It could not lift it very high.",
+      "But the bell rang, and the string pulled hard on Artus’s finger. Artus was awake at once. And so was Sunny. She jumped out of the bush like a gold ball, right onto the wall, and she caught the bird in her two little front feet."
+     ],
+     [
+      "“I got it!” said Sunny. “I got it! Is it gold?”",
+      "Artus came out of the bush and looked at the bird. It did not try to get away. It was very small, not as big as his hand, and it was cold and afraid."
+     ],
+     [
+      "“Why are you taking blue things?” asked Artus. He said it kindly. He did not want to scare it. “We will not hurt you. Sunny, don’t scare it.”",
+      "The bird opened its little mouth. Its voice was thin and cold, like the wind under a door. “The King of Storms wants blue,” it said. “Blue like the sky. He is looking for something. When he finds it, he will be a king again.”"
+     ],
+     [
+      "Artus felt cold all over. He knew only one King of Storms.",
+      "“Vorn,” he said quietly. The bird did not say anything. But it closed its little eyes."
+     ],
+     [
+      "Then Grandma came out with a light. She looked at the bird in Sunny’s feet. “A bird that is held too hard is a sad bird,” she said kindly. “Let it go, Sunny.”",
+      "Sunny did not want to. But she opened her feet.",
+      "The bird sat on the wall for a moment. “Your blue things are in the old tower on the rocks,” it said. “They are not the right blue. None of them are.” Then it flew away into the dark, towards the grey cloud."
+     ]
+    ],
+    stretch: [
+     "finger",
+     "none",
+     "onto",
+     "quietly",
+     "rang",
+     "storms",
+     "taking",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "bt-tower",
+   chapter: 16.75,
+   targets: [
+    "darkest",
+    "left",
+    "except",
+    "row",
+    "brightest"
+   ],
+   mid: {
+    title: "The Old Tower on the Rocks",
+    pages: [
+     [
+      "The next morning, Artus, Jet and Pip flew along the sea to the old white tower. It stood on high black rocks, and the sea hit the rocks under it again and again. The wind went in and out of its broken windows.",
+      "Nobody had lived there for a hundred years. The people who left it took everything with them."
+     ],
+     [
+      "Inside, the tower was dark and cold, and it smelled of the sea. Old stairs went round and round up the walls. Some of the stairs were missing, and Artus had to jump.",
+      "At the top there was one round room. And in the room there was a nest."
+     ],
+     [
+      "It was not a nest made of grass and sticks. It was made of grey cloud, soft and cold, like a little piece of a storm. And all around it, on the floor, there were blue things.",
+      "Gus’s big blue cup. Grandma’s blue glasses. Max’s little blue boat. Oren’s blue star."
+     ],
+     [
+      "But there was much more. Blue buttons and blue shoes. Blue glass from the beach. A blue hat, a blue bottle, a blue toy car, a blue egg. Blue flowers that were dry now. Hundreds of blue things, and every one of them blue, except the nest.",
+      "Jet’s mouth fell open. “Where did it get all that?” he said."
+     ]
+    ],
+    stretch: [
+     "lived",
+     "missing",
+     "storm",
+     "tower"
+    ]
+   },
+   end: {
+    title: "Not the Right Blue",
+    pages: [
+     [
+      "Then Artus saw something strange. The blue things were not in a pile. They were in rows, long rows across the floor, very carefully.",
+      "At one end of each row there was a blue so light that it was almost white. At the other end there was the darkest blue, almost black. And in between there was every blue in the world, except one."
+     ],
+     [
+      "“It is looking for one blue,” said Artus slowly. “It takes a blue thing and puts it in a row. Then it looks at it, and it is not the right one. Even the brightest blue is not right. So it goes out and gets another one.”",
+      "“What is the right blue?” asked Jet. “Not the darkest one?”"
+     ],
+     [
+      "Artus looked out of the broken window, at the sky. It was grey now, over the sea. But he thought of a summer day, when the sky was blue from one end to the other, with not one cloud in it.",
+      "“Blue like the sky,” he said. “The bird said so. Not the brightest blue, not the darkest. Blue like the sky.”"
+     ],
+     [
+      "They put the things they knew into a big bag: the cup, the glasses, the boat and the star. The other blue things they left in their rows. They did not know who to give them back to.",
+      "Pip carried the bag. It was heavy, because Gus’s cup was very big."
+     ],
+     [
+      "When they went out, Artus looked back at the tower one more time. On the top, on the broken roof, sat the little grey bird. It did not fly away. It watched them go.",
+      "It looked very small, and very alone. And Artus thought that it looked a little bit sad."
+     ]
+    ],
+    stretch: [
+     "carefully",
+     "carried",
+     "pile",
+     "rows",
+     "strange",
+     "tower",
+     "watched"
+    ]
+   }
+  },
+  {
+   id: "bt-home",
+   chapter: 16.75,
+   targets: [
+    "bow",
+    "promise",
+    "forever",
+    "wondered",
+    "happily"
+   ],
+   mid: {
+    title: "Everything Back",
+    pages: [
+     [
+      "They took the blue things back, one by one. First they went to Gus. When he saw his cup, the big giant sat down on the floor of his kitchen and held it like a baby.",
+      "“My mother’s cup,” he said. “I thought it was gone forever.” He did not cry. Not much. Then he filled it with milk and drank happily, and he gave everybody a drink, even Pip."
+     ],
+     [
+      "Grandma put on her blue glasses and looked at Artus through them for a long time. “You are a very good detective,” she said. “I could never find my own glasses. You found them in a tower by the sea.”",
+      "Artus sat up very straight. It was a good feeling, when somebody said that."
+     ],
+     [
+      "Max gave the little blue boat to the red panda. The red panda took it happily to its corner under the bed, where the socks were. Max did not ask for the socks back. He said he had enough.",
+      "And Oren put the blue star back on the front of his hat. “Thank you, detectives,” he said, and he gave Artus a little bow. Pip gave a bow too, a very big one, and his nose hit the floor."
+     ]
+    ],
+    stretch: [
+     "corner",
+     "detective",
+     "detectives",
+     "panda",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Blue Like the Sky",
+    pages: [
+     [
+      "That evening, Artus sat on the roof of Oren’s tower with Max and Oren. The sun went down over the sea. Far away, at the end of the sky, the grey cloud was still there. It did not move. It never moved.",
+      "Artus told them everything the bird said. About the King of Storms, and the blue things, and the rows on the floor of the old tower."
+     ],
+     [
+      "When he said “blue like the sky,” Max went very quiet.",
+      "“When I was a boy,” he said, “at the school by the sea, there was a stone. It was as big as a door, and it was blue. The blue of the sky on a summer day. The teachers said it was the heart of the sky.”"
+     ],
+     [
+      "“The Sky Stone,” said Oren softly. “I remember it too.”",
+      "“Where is it now?” asked Artus.",
+      "“When the school by the sea fell,” said Max, “the teachers took the Sky Stone with them. Nobody knows where they went. Nobody has seen it for a very long time.”"
+     ],
+     [
+      "Oren looked up at the clouds over the tower. “Somewhere high up, I think,” he said. “Somewhere that a storm can’t find.” Artus wondered where that could be.",
+      "“Vorn is looking for it,” said Artus. “That is what the bird is doing. Looking for the right blue. For Vorn.”"
+     ],
+     [
+      "Nobody said anything for a long time. The first stars came out.",
+      "“Maybe he will never find it,” said Artus.",
+      "“Maybe,” said Max. But he did not look sure. “He can look forever,” said Oren. “Let us hope he does.” Then he looked at Artus. “Promise me one thing. If you ever see that little grey bird again, tell me at once.”",
+      "“I promise,” said Artus. And he wondered about the little grey bird, alone in its cold tower, looking for a blue that it could not find. Far away, at the end of the sky, the grey cloud waited."
+     ]
+    ],
+    stretch: [
+     "far",
+     "heart",
+     "moved",
+     "softly",
+     "storm",
+     "storms",
+     "tower",
+     "waited"
+    ]
+   }
+  },
+  {
+   id: "sc-letter",
+   chapter: 17,
+   targets: [
+    "riding",
+    "invited",
+    "class",
+    "dear",
+    "special",
+    "lady",
+    "kiss",
+    "quietly"
+   ],
+   mid: {
+    title: "A Letter on the Wind",
+    pages: [
+     [
+      "It was a week after the blue things came back. Artus and Jet were in Grandma’s garden. Jet had Grandma’s old saddle on his back, and they were riding round and round the apple tree, just for fun.",
+      "Riding was the best thing in the world. Jet thought so too. He did not want to stop, not even for lunch."
+     ],
+     [
+      "Then the wind changed. A big white owl came over the garden, in the middle of the day. It had a letter in its claws.",
+      "The owl sat down on the apple tree and looked at Artus with big gold eyes. Then it let go of the letter, right on his head."
+     ],
+     [
+      "The letter was blue, and it was cold, like a piece of the sky. On the front it said: To Artus and his dragon.",
+      "Artus opened it. Inside, the words were silver, and they moved a little, like clouds.",
+      "“Dear Artus,” he read. “You are invited to the School in the Clouds for one month. Please bring your dragon. There is a special class for dragons, and for the children who ride them. Come on Monday, with the first wind. From Lady Gold, the head teacher.”"
+     ],
+     [
+      "“A school?” said Jet. “With a class for me?” He was so happy that green smoke came out of his nose.",
+      "Artus read the letter again. “But I can’t do magic,” he said. “Why do they want me?”",
+      "Grandma came out of the kitchen with a cup of tea. She read the letter, and then she looked at the sky for a long time."
+     ],
+     [
+      "“The School in the Clouds,” she said. “I have not heard that name for many years. When the old school by the sea fell, the teachers took what was left and went up, high into the sky, where no storm could find them.” Artus sat up. Somewhere high up, where a storm can’t find it. That was what Oren said about the Sky Stone.",
+      "“Can I go?” asked Artus.",
+      "Grandma smiled. “Your dragon is invited,” she said. “And a dragon does not go anywhere without the boy on his back. That is a very special thing, Artus. Not many people are invited.”"
+     ]
+    ],
+    stretch: [
+     "changed",
+     "claws",
+     "moved",
+     "saddle",
+     "storm",
+     "tea"
+    ]
+   },
+   end: {
+    title: "Up to the Clouds",
+    pages: [
+     [
+      "There was a letter for Oren too. Lady Gold wanted him to teach again for one month, now that his magic was back.",
+      "Oren said yes. But he said one more thing. “I will come,” he said, “if Max can come too.”"
+     ],
+     [
+      "Max did not want to go. “They will know my face,” he said. “Everybody at that school knows what Grax did.”",
+      "“Then they will learn what Max can do,” said Oren. And Max had nothing to say to that."
+     ],
+     [
+      "On Monday morning, the first wind came. Grandma gave Artus a bag of biscuits and a warm coat. She gave him a kiss on the head, and then, very quietly, she gave Jet a kiss on the nose too.",
+      "“Look after each other,” she said. “And write to me, dear.”"
+     ],
+     [
+      "Artus got on Jet’s back. Max and Oren got on Pip. Then the two dragons went up, up, over Grandma’s house, over Gus’s farm, over the hills, and into the clouds.",
+      "Inside the clouds it was white and wet, and Artus could not see a thing. He held on to the saddle. Jet’s wings went up and down, up and down. Riding in a cloud was not like riding in the garden."
+     ],
+     [
+      "Then they came out on top. Over the clouds, the sky was blue and the sun was bright. The clouds below them were like a white sea, with no end.",
+      "And on the biggest cloud there was a school. It had tall white towers and long bridges, and flags of every colour, and windows as bright as gold."
+     ],
+     [
+      "“Oh,” said Jet. “Look at it, Artus. A school in the sky. And there is a class for me in it.”",
+      "Max did not say anything. He looked at the school quietly, and his hands held on to Pip very hard.",
+      "Far away, at the end of the white sea, there was a grey cloud. It was not moving. It was just there, as if it was waiting for something."
+     ]
+    ],
+    stretch: [
+     "colour",
+     "far",
+     "flags",
+     "moving",
+     "saddle",
+     "teach",
+     "towers",
+     "waiting"
+    ]
+   }
+  },
+  {
+   id: "sc-hall",
+   chapter: 17,
+   targets: [
+    "feather",
+    "hall",
+    "loud",
+    "welcome",
+    "shoulder",
+    "watched",
+    "waited",
+    "talked"
+   ],
+   mid: {
+    title: "The Sky Stone",
+    pages: [
+     [
+      "They came down on a wide white bridge. The cloud was soft under Artus’s feet, but it held him, like a floor. Children ran out of the school and watched the dragons with big eyes.",
+      "A tall old woman came across the bridge. She had a long blue dress and white hair, and a little gold bird sat on her shoulder. “That is Lady Gold,” said Oren. “The head of the school.”"
+     ],
+     [
+      "“Welcome to the School in the Clouds,” said Lady Gold. “Oren, my old friend. And you must be Artus. And Jet. I have heard about you, Artus. You were Max’s friend in the ring, when nobody else was. A school needs a boy like that.” Jet put his head down, the way Grandma had shown him.",
+      "Then Lady Gold looked at Max for a long time, and so did the little gold bird on her shoulder. “Max,” she said. “We were in the same class at the school by the sea. You sat at the back, by the window. You were the best of us.”",
+      "Max looked at his boots. “I know what I was,” he said."
+     ],
+     [
+      "“We were not kind to you,” said Lady Gold quietly. “None of us were. I have wanted to say sorry for seventy years. Welcome back, Max.”",
+      "Max did not say anything. But he looked up from his boots."
+     ],
+     [
+      "Inside the school there was a big hall with a high glass roof. In the middle of the hall stood a stone. It was as big as a door, and it was blue, the blue of the sky on a summer day. A soft light came out of it.",
+      "“The Sky Stone,” said Lady Gold. “It holds the school up in the clouds. Without it, we would all fall into the sea.” Artus looked at the stone for a long time. Blue like the sky. The right blue. The blue that the grey bird in the old tower was looking for."
+     ],
+     [
+      "Then the children came into the hall. A girl with long black hair and a lot of books came up to Artus. “I am Mila,” she said. “Is that a real dragon? Can I see his teeth?” Jet showed her his teeth. Mila was not afraid at all. She wanted to know everything.",
+      "Behind her stood a small boy with big ears and a red face. “This is Kai,” said Mila. “He does not talk much.” Kai looked at the floor and did not say a word."
+     ],
+     [
+      "Then a tall boy with gold hair came past them. He looked at Max, and he stopped. “That is Grax,” he said in a loud voice. “The dark wizard. My grandma told me about him. Why is he here?” Everybody in the hall turned to look.",
+      "“Dex,” said Lady Gold. Her voice was not loud, but it went all round the hall. “That is Max. He is a teacher here now. And you will be kind to him.”",
+      "But all day the children looked at Max and talked behind their hands."
+     ]
+    ],
+    stretch: [
+     "none",
+     "past",
+     "ring",
+     "showed",
+     "shown",
+     "sorry",
+     "tower",
+     "wide"
+    ]
+   },
+   end: {
+    title: "The First Lessons",
+    pages: [
+     [
+      "The first lesson was magic, with Oren. Every child had a white feather on the table. “Today we will make a feather fly,” said Oren. “Only a little. Only up to your nose.”",
+      "Artus could not do magic, so he watched. Mila’s feather went up at once, and Dex’s feather went round and round his head. Kai looked at his feather very hard. It did not move at all."
+     ],
+     [
+      "Kai looked harder. His face went red. And then, all at once, his feather went up like a bird, across the room, and right into Dex’s ear.",
+      "Everybody laughed and talked at once. Dex laughed the most. “Kai can’t even make a feather go the right way!” he said. Kai got up and ran out of the room. Nobody went after him."
+     ],
+     [
+      "Then came the lesson for dragons, and for the children who ride them. The teacher was an old green dragon with only one eye. Jet waited for his turn. Then he had to fly through rings of cloud, with Artus on his back, and not touch the sides.",
+      "Jet went through every ring. He did not touch one. The old green dragon looked at him with his one eye. “Not bad,” he said. From an old dragon, that was a lot."
+     ],
+     [
+      "In the afternoon, Max had his first lesson. Over the door of his room, Lady Gold had written: Making Things. Max sat at the big table with a lot of wood and a lot of tools, and he waited. Nobody came.",
+      "Then Artus came in. And after him, very late, came Kai."
+     ],
+     [
+      "Max did not say anything about the morning. He gave Kai a piece of wood and a little knife. “Today we will make a bird,” he said. “No magic. Only your hands.”",
+      "Kai’s hands were careful and slow. By the end of the lesson he had a little bird made of wood, with wings and a little mouth and two round eyes. It was better than Artus’s bird. It was a lot better.",
+      "“You don’t need magic for this,” said Max. And for the first time, Kai smiled."
+     ],
+     [
+      "That night, Artus slept in a little room at the top of a tower. Jet slept on the roof above him, with his tail round the top of the tower.",
+      "Before he went to sleep, Artus looked out of the window. Across the moon flew a little grey bird. Artus sat up. He knew that bird. It was the storm bird from the old tower by the sea. It went into the dark, towards the grey cloud, and was gone."
+     ]
+    ],
+    stretch: [
+     "ear",
+     "harder",
+     "ring",
+     "rings",
+     "slow",
+     "storm",
+     "tools",
+     "tower",
+     "written"
+    ]
+   }
+  },
+  {
+   id: "sc-gone",
+   chapter: 17,
+   targets: [
+    "dust",
+    "rang",
+    "missing",
+    "bottom",
+    "smaller",
+    "closer",
+    "clothes",
+    "carried"
+   ],
+   mid: {
+    title: "Something Is Missing",
+    pages: [
+     [
+      "In the morning, a bell rang all over the school. It rang and rang. Everybody ran to the big hall in their night clothes.",
+      "Lady Gold stood next to the Sky Stone. Her face was white. “Look,” she said."
+     ],
+     [
+      "On one side of the stone there was a hole. It was not a big hole. It was as big as an egg. But in the night, somebody had cut a piece out of the Sky Stone, and taken it away.",
+      "On the floor there was a little blue dust. That was all."
+     ],
+     [
+      "“Who did this?” said Lady Gold. Nobody said anything. “The doors of the hall are closed every night. Only teachers have a key. And nobody can cut a Sky Stone without magic.” At the back, Kai stood in his night clothes, with his hands deep in his pockets.",
+      "Artus looked out of the big window. Something was different. The tops of the towers were in the clouds now, not over them.",
+      "“The school is going down,” said Mila. “The stone is smaller, so the school is not as high.”"
+     ],
+     [
+      "That day, nobody could think about lessons. The children talked about the missing piece all day. Who took it? How did they get into the hall? And why? Only Max’s lesson went on as always. Kai came again, and he sat right next to Max.",
+      "Artus went back to the hall with Jet and looked at the floor. There was blue dust at the bottom of the stone. And there was a little blue dust by the door, as if somebody had carried something blue out of the hall."
+     ],
+     [
+      "“A piece is missing,” said Jet. “So somebody took it. Somebody who can get into the hall at night.” Then Artus remembered his promise. He ran to find Oren at once, and he told him about the grey bird across the moon. Oren’s face went very still. “Then the bird has found the right blue,” he said.",
+      "“Then we will find them,” said Artus. “Like we did in the city. With clues.”"
+     ],
+     [
+      "The next morning, the bell rang again. There was another hole in the Sky Stone, and more blue dust on the floor. Another piece was missing, and the stone was smaller again.",
+      "And the school went down again. Now the bottom of the school was in the clouds, and the children could not see the sun from the windows."
+     ]
+    ],
+    stretch: [
+     "remembered",
+     "towers"
+    ]
+   },
+   end: {
+    title: "They Think It Is Max",
+    pages: [
+     [
+      "At lunch, Dex stood up on his chair. “I know who it is,” he said in a loud voice. “It is the dark wizard. He took magic before, with his black ring. He is doing it again.”",
+      "Some of the children shouted yes. Some of them did not say anything. But they all looked at Max."
+     ],
+     [
+      "Max sat at the teachers’ table. He put down his cup, very slowly. He did not say a word.",
+      "Then Dex shouted, “Look at his coat!” On the arm of Max’s grey coat there was a little blue dust. Everybody saw it."
+     ],
+     [
+      "Lady Gold asked Max to come to her room. Artus went too, and Oren. Lady Gold did not sit down.",
+      "“Max,” she said. “I have to ask you. Did you take the pieces of the Sky Stone?”",
+      "“No,” said Max. He looked very tired. “But I know why you have to ask. Seventy years ago, I took everything I could. Why would anyone believe me now?”"
+     ],
+     [
+      "“I believe you,” said Artus.",
+      "“So do I,” said Oren. “And I know you, Max, better than anyone.”",
+      "Then Oren told Lady Gold about the storm bird: the blue things at home, the old tower, and what the bird said to Artus. “It was looking for blue like the sky,” said Artus. “On my first night here, I saw it again.” Lady Gold went white. “So the bird takes the pieces away,” she said. “But a bird can’t cut a Sky Stone. Somebody in this school is helping it.” She looked at Max for a long time. “Help me find out who it is,” she said. “Before the school falls into the sea.”"
+     ],
+     [
+      "That evening, Artus sat on the roof with Jet and Mila. Mila had a book on her legs and a pen in her hand. Jet put his head closer to look. She wrote down everything they knew.",
+      "“Clue one:” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two: they need magic to cut the stone. Clue three: blue dust on Max’s coat. Clue four: somebody here is helping the storm bird.”"
+     ],
+     [
+      "“Max has no magic now,” said Artus. “He gave it all to the old whale. So he can’t cut a Sky Stone. Somebody put that dust on his coat. Or somebody carried it in, and it fell on him.”",
+      "“Where was Max yesterday afternoon?” asked Jet.",
+      "Artus thought. “In his room,” he said slowly. “Making things. With Kai and me.”",
+      "Mila wrote that down too. Then they all looked out at the grey cloud. It was bigger than before. And it was closer."
+     ]
+    ],
+    stretch: [
+     "arm",
+     "chair",
+     "helping",
+     "ring",
+     "storm",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "sc-library",
+   chapter: 17,
+   targets: [
+    "library",
+    "shelf",
+    "asleep",
+    "heart",
+    "softly",
+    "counted",
+    "laughing",
+    "youngest"
+   ],
+   mid: {
+    title: "The Library at Night",
+    pages: [
+     [
+      "“The answer is in the library,” said Mila. “The answer is always in the library.”",
+      "So that night, when everybody was asleep, Artus and Mila went down the stairs in their socks. Jet could not come. He was too big for the library. So he went up on the roof of the hall to watch the windows. On the way down, the stairs began to move under their feet, the way the stairs in this school did at night. Artus and Mila had to jump to the next one."
+     ],
+     [
+      "The library was very big and very dark. There were books from the floor to the roof, more books than Artus had ever seen. Some of them were so old that they made a little sound when you opened them, like a sleepy cat.",
+      "Mila knew the library well. She went right to the back, to a high shelf, and took down a big blue book. On the front it said: The Book of Sky Stones."
+     ],
+     [
+      "They sat on the floor with a little light. Mila read in a low voice.",
+      "“A Sky Stone is the heart of the sky. Long ago, the sky dragons gave it to the first wizards, so they could live in the clouds. A piece of Sky Stone is small. But it is strong. Put enough pieces together, and a storm can become a king again.”"
+     ],
+     [
+      "Artus looked at Mila. “A storm king, with the heart of the sky,” he said. “Vorn. He was the Storm King, with a piece of the black ring. Now the ring is gone. He wants something new to make him strong.”",
+      "“And the grey cloud,” said Mila. “It is coming closer every day.”"
+     ],
+     [
+      "Then they heard something. Feet on the stairs. Slow, quiet feet. Somebody was coming into the library.",
+      "Mila put out the light. They got behind the big shelf and did not move."
+     ],
+     [
+      "The somebody came past, very close. It was small, in a long grey coat, with a hat down over its face. It carried a little light in its hand, and something in its pocket made a blue light too.",
+      "It did not stop in the library. It went out of the other door, the one that went to the big hall. Artus wanted to follow. But Mila held his arm. “Not now,” she said very softly. “We have to know more first.”"
+     ]
+    ],
+    stretch: [
+     "arm",
+     "past",
+     "ring",
+     "slow",
+     "storm"
+    ]
+   },
+   end: {
+    title: "The Grey Bird",
+    pages: [
+     [
+      "In the morning, there was another hole in the Sky Stone. The school went down again. Now the clouds came in at the windows, and everything in the school was wet.",
+      "Artus ran up to the roof to find Jet. Jet was not asleep. He had not slept all night."
+     ],
+     [
+      "“I saw it,” said Jet. “In the night, the storm bird came. The one from the old tower. It went to a window in the boys’ tower. Somebody inside gave it something blue. Then the bird flew away with it, to the grey cloud.”",
+      "“Which window?” asked Artus.",
+      "“The one with the broken glass at the top,” said Jet. “Fourth from the top. I counted them all.”"
+     ],
+     [
+      "Mila knew that window. She counted the windows on her fingers. “That is the room of the youngest boys,” she said. “Three boys sleep in it. Tom, Dex and Kai.”",
+      "She wrote the three names in her book. Then she put a big ring round one of them. “Dex,” she said. “It has to be Dex. He was the one who shouted about Max. He wants us to think it is Max, so nobody thinks it is him.”"
+     ],
+     [
+      "“Maybe,” said Artus softly. But he was not sure. In the city, the first answer was not the right one. The toy maker had a kind face, and he was the one who had the black stone.",
+      "“What about Tom?” asked Jet.",
+      "“Tom is six,” said Mila. “He is the youngest in the school. He can’t even put his socks on the right feet.”"
+     ],
+     [
+      "At lunch, Artus looked at Dex. Dex was laughing with his friends. He did not look like somebody with a secret. But Artus knew that you can’t always see a secret on somebody’s face.",
+      "Kai sat at the end of the table, alone, as always. Nobody was laughing with him. He did not eat. He looked out at the grey cloud."
+     ],
+     [
+      "That evening, Artus saw Dex go out of the boys’ tower. He did not go to the hall. He went the other way, down to the bottom of the school, with a bag on his back. He looked all round him before he went, as if he did not want anyone to see.",
+      "“Come on,” said Artus to Mila. “Let’s follow him.”"
+     ]
+    ],
+    stretch: [
+     "fingers",
+     "maker",
+     "ring",
+     "storm",
+     "tower"
+    ]
+   }
+  },
+  {
+   id: "sc-dex",
+   chapter: 17,
+   targets: [
+    "strange",
+    "showed",
+    "pool",
+    "corner",
+    "chair",
+    "liked",
+    "cheer",
+    "happened"
+   ],
+   mid: {
+    title: "Dex Has a Secret",
+    pages: [
+     [
+      "Dex went down and down, past the kitchens, to a big old house at the bottom of the school. It had a very high door. And from inside came a lot of strange sounds.",
+      "Dex looked round him again. Then he went in. Artus and Mila went in after him, very quietly."
+     ],
+     [
+      "Inside it was warm, and there was a smell of grass and animals. It was the animal house. Here, the school kept its animals for Animal Day, when every child showed the animal that they looked after.",
+      "There was an old lion with a grey face, sleeping on the grass. There was a giraffe so tall that her head went out of a window in the roof. There was a rhino, as big as a truck, with a horn on his nose."
+     ],
+     [
+      "And in a little pool of water in the corner, there was a baby hippo. She was making a sad little sound, again and again.",
+      "Dex took a big bottle of milk out of his bag. He sat down on an old chair by the pool. “Here you are, Button,” he said softly. “I am here now.”"
+     ],
+     [
+      "The baby hippo drank the milk. Then Dex began to sing to her. It was a little song, very quiet, a song for babies. The baby hippo closed her eyes.",
+      "Artus moved, and his foot hit an old pot, and it fell over with a loud CRASH. Dex jumped up. “Who is there?” he shouted."
+     ],
+     [
+      "Artus and Mila came out. Dex’s face went red, then white. “What are you doing here?” he said. “Did you follow me?”",
+      "“Yes,” said Artus. “We thought you were the one who took the pieces of the Sky Stone.”",
+      "Dex looked at them. Then he laughed, but it was not a happy laugh. “Me?” he said. “I come here every night. To look after Button. That is my secret.”"
+     ]
+    ],
+    stretch: [
+     "crash",
+     "giraffe",
+     "hippo",
+     "horn",
+     "moved",
+     "past",
+     "pot",
+     "rhino",
+     "smell"
+    ]
+   },
+   end: {
+    title: "Not Dex",
+    pages: [
+     [
+      "“What happened to her mother?” asked Mila. “She died,” said Dex. “She is too little to be alone. She can’t sleep if nobody sings to her. So I come. She is too little for Animal Day, so nobody looks after her. Only me.”",
+      "“Why is it a secret?” asked Mila.",
+      "Dex looked at the floor. “My family are all big wizards,” he said. “They think animals are not important. They think a boy who sings to a hippo is a silly boy.”"
+     ],
+     [
+      "“I don’t think so,” said Artus. “My best friend is a dragon.”",
+      "Dex almost smiled. Then he showed them the other animals. Mila did not like the smell, but she did not say so. The old lion in the corner liked his ears to be pulled. The giraffe liked to eat from the top window, where the best leaves were. And the rhino, with his big horn, was afraid of the school cat, which was very small."
+     ],
+     [
+      "“I didn’t take the stone,” said Dex. “I don’t even like magic. I like animals. But I said bad things about Max.” He was quiet for a moment. “My grandma told me that he took her magic, long ago, with the black ring. So I was angry.”",
+      "“That was Grax,” said Artus. “Max gave all his magic away to save Oren. He has none left.”",
+      "Dex did not say anything. But he looked like he was thinking."
+     ],
+     [
+      "The next morning there was no new hole in the Sky Stone. But in Oren’s lesson, something strange happened.",
+      "“Today we make a cup of water go up,” said Oren. Every child tried. Mila’s cup went up a little. Dex’s cup went up and fell over."
+     ],
+     [
+      "Then it was Kai. He looked at his cup. And not only his cup went up. All the cups went up, all the books, all the chairs, and Oren’s hat too. They went round and round the room, like birds.",
+      "Everybody looked at Kai. Then they all began to shout and cheer. “Kai! Kai!” Nobody had ever shouted his name before. It was the biggest cheer of the year."
+     ],
+     [
+      "Kai smiled. But his hand was not still. And through his coat, from his pocket, came a little blue light.",
+      "Artus looked at the blue light. And all at once he remembered the blue dust on Max’s coat. It was there after Max’s lesson, and in that lesson Kai sat right next to Max. Artus looked at the door. Max stood there and watched. His face went as white as paper. “I know that light,” he said very quietly. Only Artus heard him. “I know what it is to be strong all at once.”"
+     ]
+    ],
+    stretch: [
+     "chairs",
+     "died",
+     "giraffe",
+     "hippo",
+     "horn",
+     "none",
+     "remembered",
+     "rhino",
+     "ring",
+     "save",
+     "smell"
+    ]
+   }
+  },
+  {
+   id: "sc-kai",
+   chapter: 17,
+   targets: [
+    "part",
+    "stronger",
+    "carefully",
+    "paint",
+    "used",
+    "nowhere",
+    "far",
+    "mind"
+   ],
+   mid: {
+    title: "Kai’s Pocket",
+    pages: [
+     [
+      "That afternoon, Kai came to Max’s lesson as always. Artus was there too. They made little boats out of wood. But Kai’s hands were not careful now. He cut his boat in half, and he did not even look at it. “Never mind,” said Max. But he was watching Kai.",
+      "When the lesson was over, Max closed the door. “Kai,” he said. “Show me your pocket.”"
+     ],
+     [
+      "Kai looked at the door. Then he looked at the window. There was nowhere to go.",
+      "Slowly, he put his hand in his pocket and took it out again. In his hand there was one little piece of blue stone. It was bright, and it was warm, and it made a little sound, like the sky in summer."
+     ],
+     [
+      "And then Kai began to cry. “I didn’t want to,” he said. “But everybody laughs at me. Every day. And one night there was a voice at my window. It came out of the grey cloud, far away.”",
+      "“What did the voice say?” asked Max. But he knew. Artus could see that he knew."
+     ],
+     [
+      "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stone in his hand. “The voice showed me how to cut the stone. With a little piece in your hand, it is easy. I go in through the library. The door from the library to the hall has no key. I cut three pieces. The bird took two, and I kept one. And now I am stronger than all of them. Now they cheer for me.”",
+      "Max sat down next to him. “I know that voice,” he said. “Not the same voice. But the same words. A long time ago, a black ring said them to me.”"
+     ],
+     [
+      "“It gives you a little,” said Max, “and it takes a lot. At first, you think you are getting stronger. But it takes your friends. It takes your name. In the end, it takes everything, and you have nowhere to go. It took seventy years from me.”",
+      "Kai looked at Max’s hand, the clean white hand. “You were Grax,” he said very softly.",
+      "“Yes,” said Max. “And you don’t have to be.”"
+     ]
+    ],
+    stretch: [
+     "ring",
+     "watching"
+    ]
+   },
+   end: {
+    title: "A Stone Made by Hand",
+    pages: [
+     [
+      "“The voice wants one more piece,” said Kai. “The biggest one. Tomorrow, on Animal Day, when everybody is outside. It said I have to cut it from the middle of the stone.”",
+      "“If you cut the middle,” said Artus, “the school will fall.”"
+     ],
+     [
+      "Max went to his table. He took a piece of glass and some blue paint, and he began to work. He did not use magic. He did not have any. He used his hands, slowly and carefully, all evening.",
+      "When he was finished, there was a blue stone on the table. Under the paint, it was only glass. But it looked just like a piece of the Sky Stone. It even had a little light inside it, from a little candle at the back."
+     ],
+     [
+      "“Tomorrow, give this to the bird,” said Max. “Then the voice will think you did what it said. And the Sky Stone stays safe.”",
+      "Kai took the stone carefully, as if it was an egg. “You made that,” he said. “With no magic at all.”",
+      "“With no magic at all,” said Max. “I used to think magic was everything. Hands can do a lot.”"
+     ],
+     [
+      "“One more thing,” said Max. “Now you have to give the real piece back. And tell Lady Gold what you did. That is the brave part. That is the part I never did.”",
+      "Kai was afraid. For a moment, Artus thought he would change his mind. But he went. Max went with him, all the way to Lady Gold’s door. And Artus went too."
+     ],
+     [
+      "Kai told her everything. When he was finished, Lady Gold did not shout. She took the little piece, and she put it back in the Sky Stone. The stone was a little brighter, and the school went up a little, out of the wet clouds. But two pieces were still in the grey cloud, with Vorn.",
+      "“Thank you, Kai,” she said. “That was very brave.” Then she looked at Max. “And I am sorry, Max. Again. For the second time in seventy years.”"
+     ],
+     [
+      "That night at dinner, Dex came over to the teachers’ table. He stood in front of Max for a long time, very red.",
+      "“I said you took the stone,” he said at last. “You didn’t. I am sorry.”",
+      "Max looked up at him. “Thank you,” he said. “Sorry is not an easy word. I know.”",
+      "But far away, the grey cloud was getting bigger. Much bigger. And it was not grey now. It was black."
+     ]
+    ],
+    stretch: [
+     "brighter",
+     "sorry"
+    ]
+   }
+  },
+  {
+   id: "sc-beast",
+   chapter: 17,
+   targets: [
+    "flat",
+    "moved",
+    "faster",
+    "flag",
+    "falling",
+    "onto",
+    "stayed",
+    "understood"
+   ],
+   mid: {
+    title: "Animal Day",
+    pages: [
+     [
+      "Animal Day was bright and blue. All the children and teachers came out onto the big green cloud in front of the school. There were flags, and music, and a big table of cakes.",
+      "One by one, the children showed their animals. Mila had a white owl that could count to twenty. Tom had a little brown mouse. The rhino, who was afraid of anything small, ran away from the mouse, and everybody laughed. Jet ate three cakes before anyone saw."
+     ],
+     [
+      "Then it was Dex. Nobody knew he had an animal. He came out with Button the baby hippo, and he sang to her in front of everybody. She was not afraid at all. All the children began to cheer, and Dex went very red. His friends did not laugh at him. Not one of them.",
+      "The old lion came out and lay down in the sun. The giraffe put her head down onto the grass so that the little children could touch her nose."
+     ],
+     [
+      "Then it was Artus and Jet. Jet flew round the towers of the school, faster and faster, with Artus on his back. He went through the gold rings of cloud. He went under the bridges and over the flags. He made a ring of green fire in the sky.",
+      "The old green dragon watched with his one eye. “Very good,” he said. From him, that was more than a lot."
+     ],
+     [
+      "But Artus was looking at the boys’ tower. At the fourth window from the top, Kai stood with the stone Max made. A little grey bird came down to the window. It took the stone in its mouth and flew away to the black cloud.",
+      "For a moment, nothing happened."
+     ],
+     [
+      "Then the black cloud began to move. It came across the sky, fast, faster than any cloud can go. The wind came first, and the cakes flew off the table. Then the rain came, and then the thunder.",
+      "And out of the cloud came a voice. Everybody heard it. “A stone of glass?” said the voice. “A stone made by hand? Did you think you could trick a storm?”",
+      "It was Vorn."
+     ]
+    ],
+    stretch: [
+     "flags",
+     "giraffe",
+     "hippo",
+     "rhino",
+     "ring",
+     "rings",
+     "sang",
+     "storm",
+     "tower",
+     "towers"
+    ]
+   },
+   end: {
+    title: "Down to the Sea",
+    pages: [
+     [
+      "Vorn came down out of the storm, a long grey dragon with eyes like lightning. He did not even look at the children. He went right through the glass roof of the big hall, and the glass came down like rain.",
+      "When he came out again, he had the Sky Stone in his claws. All of it."
+     ],
+     [
+      "At once, the school began to fall. The towers moved. The bridges broke. The children shouted. The big green cloud went out from under their feet like water, and the whole school was falling, down, down, through the clouds, towards the sea.",
+      "“Hold on!” shouted Lady Gold. She and Oren held up their staffs, and their magic went under the school like a big soft hand. The school did not fall so fast now. But it was still falling."
+     ],
+     [
+      "Pip flew under the biggest tower, and he stayed there and pushed it up. Jet went under the boys’ tower. The old green dragon took the bridge in his claws. The rhino and Button did not know what to do, so they sat down, very hard, in the middle of the floor.",
+      "Max ran to Lady Gold. “The bottom of the school is wood!” he shouted. “I saw it from the bottom floor. It is like a boat! Don’t try to stop it. Make it come down flat on the water!”"
+     ],
+     [
+      "Lady Gold understood. She turned her staff, and Oren turned his. Every child with magic put up their hands, Mila and Dex and all the others.",
+      "And Kai put up his hands too. There was no blue stone in his pocket now. Only his own magic, little and real. It was not much. But it was his."
+     ],
+     [
+      "The school came down out of the clouds. It came down flat, like a big bird on a lake, and it hit the sea with a huge SPLASH. Water went up over the towers.",
+      "Then everything was still. The school was on the sea. It moved up and down a little, like a boat. But it was all in one piece. And nobody was hurt. Not one child. Not one animal."
+     ],
+     [
+      "Up in the black sky, Vorn laughed. Then the storm went away over the sea, fast, with the Sky Stone in it. And the sky stayed grey.",
+      "Lady Gold looked up. “Without the Sky Stone, the school will never fly again,” she said. “And with it, Vorn is a king again.” Everybody understood what that meant.",
+      "Artus stood next to Jet on the wet floor and looked at the grey sky for a long time. “Then we will get it back,” he said."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "meant",
+     "rhino",
+     "splash",
+     "staff",
+     "staffs",
+     "storm",
+     "tower",
+     "towers"
+    ]
+   }
+  },
+  {
+   id: "gs-book",
+   chapter: 18,
+   targets: [
+    "rained",
+    "oldest",
+    "pile",
+    "gift",
+    "wide",
+    "east",
+    "desert",
+    "beat"
+   ],
+   mid: {
+    title: "The Book of Storms",
+    pages: [
+     [
+      "After that, it rained every day. It rained on the school, which sat on the sea like a big boat made of wood. It rained on Grandma’s house and on Gus’s farm. The sky was grey from morning to night, and nobody could remember the colour of the sun.",
+      "The sky dragons did not fly now. They stayed in their caves, where the wind could not find them."
+     ],
+     [
+      "On the third day, Rubi came to the school. She came down on the roof, very tired and very wet. Her red wings had holes in them. Pip flew up to her at once, because Rubi was his mother, and he had never seen her so tired.",
+      "“My brother is back in his castle of storms,” she said. “He has the Sky Stone, and with it he is stronger than he ever was. Every day his storm gets bigger. Soon it will cover all the sky.”"
+     ],
+     [
+      "Lady Gold looked at the grey sea. “Magic can’t beat him,” she said. “Not now. Not even all the magic of the school.”",
+      "But Mila was not listening. She was in the library, which was very wet now. She had a pile of old books on the floor, and she was reading them one after the other, as fast as she could."
+     ],
+     [
+      "Late that night she came running, with a little old book in her hands. It was grey and soft, and it looked like a piece of cloud.",
+      "“The Book of Storms,” she said. “It was at the bottom of the pile. Listen.” And she read."
+     ],
+     [
+      "“A storm is a wind that does not know how to stop. You can’t beat a storm with magic. Magic only makes it bigger. To stop a storm, give it three gifts. Three things that a storm never had.”",
+      "“Something slow: a leaf from the oldest tree, from the one who lives in it. Something held: the stone in the pouch, from the red land. And something soft: the song that puts the night to sleep.”"
+     ],
+     [
+      "Mila looked up. “And there is one more thing,” she said. “You can’t take the gifts. They have to be given to you. A gift that is taken is not a gift.”",
+      "Artus thought of Sunny, and her little fire, and the last page of the Book of the Sky. “Fire that is taken goes out,” he said quietly. “Fire that is given grows.”"
+     ]
+    ],
+    stretch: [
+     "colour",
+     "gifts",
+     "pouch",
+     "slow",
+     "storm",
+     "storms"
+    ]
+   },
+   end: {
+    title: "Who Will Go?",
+    pages: [
+     [
+      "“Where is the oldest tree?” asked Jet. “And where is the red land?”",
+      "Nobody knew. But Max went to his room, and he came back with a big old map. He had made it himself, long ago, when he was Grax and went all over the world. It showed the seas and the islands, and the forests and the deserts, in very small writing."
+     ],
+     [
+      "“The oldest tree is in the green forest, across the wide sea,” said Max. “Here. And the red land is a desert, far to the east. Here. The song I don’t know. But I know where to start.”",
+      "“Then we go,” said Artus."
+     ],
+     [
+      "Lady Gold and Oren could not go. They had to stay with the children and keep the school safe on the sea. “I will go,” said Max. “I can’t do magic. But I can read a map, and I can make things with my hands.”",
+      "And then a small voice said, “I want to go too.” It was Kai."
+     ],
+     [
+      "Everybody looked at him. Kai went red, but he did not look at the floor. “I helped Vorn,” he said. “I gave him the pieces. So I have to help to stop him.”",
+      "Max looked at Kai for a long time. Then he said, “Yes. You can come with me on Pip.”"
+     ],
+     [
+      "In the morning, everybody came out on the wet roof to see them go. Mila gave Artus her book, with all her clues in it. “For the gifts,” she said. “Write everything down.”",
+      "Dex gave Kai his warm coat. “It is cold over the sea,” he said. “Bring it back.” From Dex, that was a lot."
+     ],
+     [
+      "Rubi came last. She put her head next to Pip’s for a long time. Then she put her big head down next to Artus. “Bring my brother back,” she said. “Not his storm. My brother. Long ago, before the storm, he was a little grey dragon who liked to make clouds in the shape of rabbits.”",
+      "Then Artus got on Jet, and Max and Kai got on Pip, and the two dragons flew up into the rain, across the wide grey sea, towards the east."
+     ]
+    ],
+    stretch: [
+     "deserts",
+     "gifts",
+     "helped",
+     "shape",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "gs-tree",
+   chapter: 18,
+   targets: [
+    "slow",
+    "hung",
+    "arm",
+    "blanket",
+    "hurry",
+    "hour",
+    "minute",
+    "lasted"
+   ],
+   mid: {
+    title: "The Oldest Tree",
+    pages: [
+     [
+      "They flew for two days over the wide sea. At night they slept on little islands, with Jet’s fire to keep them warm. On the third morning, they saw the green forest.",
+      "It was so big that it went on and on, to the end of the sky. And it was hot. After the cold sea, the air felt like a warm wet blanket."
+     ],
+     [
+      "They went down into the forest. Inside, it was dark and green. Flowers as big as plates hung from the trees, and there were birds of every colour, and the trees were so tall that you could not see their tops.",
+      "Max looked at his map. “The oldest tree is in the middle,” he said. “We have to walk. The dragons can’t fly between the trees.”"
+     ],
+     [
+      "They walked all day. Jet was too big for the forest, and his wings caught on everything. Pip was much too big, and he pushed the trees out of the way. Kai walked next to Max and did not say much. But he looked at everything.",
+      "In the evening, they found it. The oldest tree. It was as wide as Grandma’s house, and it went up and up into the green, like a tower made of wood."
+     ],
+     [
+      "“Where is the one who lives in it?” asked Artus. They looked and looked. And at last Kai saw it, high up on a long branch. A brown animal, with long arms and long claws. It hung under the branch by its feet, with its head at the bottom, and it was asleep.",
+      "“A sloth,” said Max. “No animal in the world is as slow as a sloth.”"
+     ],
+     [
+      "“Good evening!” shouted Jet. The sloth did not move. “Excuse me! Can we have a leaf, please?” The sloth did not move.",
+      "Jet flew up to the branch. He put his nose right next to the sloth’s face. “EXCUSE ME!”",
+      "Very, very slowly, the sloth opened one eye. Then, very, very slowly, she opened the other one. Then she said, “Who… are… you?” It took a long time to say it. By the end, Jet was asleep too."
+     ]
+    ],
+    stretch: [
+     "arms",
+     "claws",
+     "colour",
+     "excuse",
+     "sloth",
+     "tower"
+    ]
+   },
+   end: {
+    title: "A Leaf for Waiting",
+    pages: [
+     [
+      "“We need a leaf from your tree,” said Artus. “To stop a storm.”",
+      "The sloth looked at them for a long, long time. “Every… body… wants… my… leaves,” she said at last. “Every… body… is… in… a… hurry. No… body… waits.”"
+     ],
+     [
+      "“We can wait,” said Artus.",
+      "“Good,” said the sloth. “Then… sit… with… me. Don’t… talk. Don’t… move. Until… the… moon… comes… up. Then… we… will… see.” And she closed her eyes again."
+     ],
+     [
+      "So they sat under the oldest tree. They did not talk. They did not move. It was very hard.",
+      "Jet lasted ten minutes. Then a fly sat on his nose, and he ate it. Then his tail moved. Then his wings moved. Then he jumped up and said, “How long is it until the moon comes up? We are in a hurry!” “About five hours,” said Max quietly. The sloth did not open her eyes. Ten minutes later, Jet did it again."
+     ],
+     [
+      "Pip was slow and still, like a big orange hill. Pip lasted an hour. Then he began to sleep, and when Pip sleeps, he makes a sound like thunder. The birds flew away. The sloth did not open her eyes.",
+      "Artus tried very hard. But it was hot, and his leg hurt, and he had to move it."
+     ],
+     [
+      "But Max did not move. He sat with his back to the tree and looked at the forest. He had waited seventy years for his life to start again. One night was not long. The night came down over the forest like a soft black blanket.",
+      "And Kai did not move. He sat next to Max, as still as a stone. At school, people did not talk to Kai much. He was very good at being quiet."
+     ],
+     [
+      "The moon came up over the forest. Very, very slowly, the sloth came down the tree. It took a long time. She came to Kai, and she put out her long arms and gave him a leaf. It was green and soft, with a little silver light in it.",
+      "“For… you,” she said. “You… know… how… to… wait. This… leaf… is… slow. It… will… make… any… wind… slow.”",
+      "Kai held the leaf in his hands. He did not say anything. But his face said thank you, and the sloth smiled a slow smile. Then she went back up her tree. It took all night. And that night, Artus wrote in Mila’s book: Gift one. A slow leaf, given to Kai."
+     ]
+    ],
+    stretch: [
+     "arms",
+     "being",
+     "hours",
+     "leg",
+     "minutes",
+     "sloth",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "gs-river",
+   chapter: 18,
+   targets: [
+    "log",
+    "hate",
+    "noise",
+    "tool",
+    "watching",
+    "working",
+    "holding",
+    "mine"
+   ],
+   mid: {
+    title: "The Brown River",
+    pages: [
+     [
+      "In the morning, they walked out of the forest. And at the end of the trees, they came to a river. It was wide and brown and fast, and there was no bridge.",
+      "“We can fly over it,” said Jet. But when he looked up, the sky was grey. Over the forest, a storm was coming."
+     ],
+     [
+      "And out of the storm came wolves. They were grey, and they were made of cloud, and their eyes were like lightning. They ran down out of the sky and into the forest, and they were looking for something.",
+      "“Storm wolves,” said Max. “Vorn’s wolves. He knows we have the leaf.”"
+     ],
+     [
+      "Pip and Jet could not fly in that wind. It pushed them down, again and again. The wolves were getting closer. “The river,” said Max. “Wolves made of cloud hate water. If we can get across, they can’t follow us.”",
+      "“But how?” said Artus. “There is no bridge, and the dragons can’t fly.”"
+     ],
+     [
+      "Max looked at the trees. There were lots of old logs by the river, and long green plants that hung from the trees like rope. “I will make a boat,” he said.",
+      "He did not have magic. He did not have much time. But he had his hands, and his little bag of tools. He took out his tools and began at once. Artus and Kai carried logs. Pip pulled down the long plants with his teeth. Jet held the logs still with his claws. Everybody was working."
+     ],
+     [
+      "In the water, something was watching them. It looked like an old log. But it had two yellow eyes. And when it opened its mouth, it had more teeth than Artus could count.",
+      "“A crocodile,” said Kai in a small voice."
+     ],
+     [
+      "The crocodile swam closer. It did not say anything. Its yellow eyes were watching Max work.",
+      "Max did not stop working. But he looked at the crocodile, and he said, “Good morning. I am sorry to make so much noise in your river. We will go soon.”",
+      "The crocodile looked very surprised. Nobody had ever said good morning to it before."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "crocodile",
+     "logs",
+     "sorry",
+     "storm",
+     "tools",
+     "wolves"
+    ]
+   },
+   end: {
+    title: "A Ride on a Crocodile",
+    pages: [
+     [
+      "The boat was ready. It was not pretty, but it was a boat. They all got in: Artus, Max and Kai, with Jet and Pip in the water at the sides, to push.",
+      "The storm wolves came out of the trees just as the boat went into the river. They stopped at the side of the water, and they made a terrible noise, like the wind. But they hate water, and they did not follow."
+     ],
+     [
+      "In the middle of the river, the water was very fast. It took the boat and turned it round and round. One of the long plants broke. Then another. The logs began to move away from each other.",
+      "“Hold on!” shouted Max. But there was nothing to hold on to. The boat broke in two, and Artus, Max and Kai went into the brown water."
+     ],
+     [
+      "Artus could swim, but the river was too strong. It pulled him down. He could not see. He could not find the top of the water.",
+      "And then something big came up under him. Something hard, with a long back and a long tail. It took him up, out of the water, into the air."
+     ],
+     [
+      "It was the crocodile. Max and Kai were on its back too, holding on, very wet. The crocodile swam across the fast water as if it was nothing at all. Jet and Pip swam after it.",
+      "On the other side, the crocodile stopped. They all climbed off onto the grass. Kai still had the leaf. He was still holding it high over his head."
+     ],
+     [
+      "“Thank you,” said Max to the crocodile. “You did not have to help us.”",
+      "The crocodile looked at him with its yellow eyes. “You said good morning,” it said. Its voice was low and slow, like the river. “Everybody runs away from me. Nobody says good morning to a face like mine.”",
+      "“I know about that,” said Max. “Everybody ran away from me too. For a long time.”"
+     ],
+     [
+      "The crocodile looked at Max’s clean hand. Then it looked at his old face. “It is not easy,” it said, “to have a face that people are afraid of.”",
+      "“No,” said Max. “But it can change. Mine did.”",
+      "The crocodile did not smile. Crocodiles can’t smile. But it did something with its mouth that was almost a smile. Then it went back into the brown river, with only its yellow eyes over the water, and was gone."
+     ]
+    ],
+    stretch: [
+     "crocodile",
+     "crocodiles",
+     "logs",
+     "storm",
+     "terrible",
+     "wolves"
+    ]
+   }
+  },
+  {
+   id: "gs-island",
+   chapter: 18,
+   targets: [
+    "wise",
+    "tongue",
+    "heat",
+    "edge",
+    "noticed",
+    "danger",
+    "darkness",
+    "saved"
+   ],
+   mid: {
+    title: "The Black Island",
+    pages: [
+     [
+      "They flew east for a day and a night, over the sea again. The storm was always somewhere behind them. Sometimes they could see it, like a long grey wall at the end of the sky.",
+      "On the second evening, they came to an island of black rock. It was hot, even at night. The heat came up from the black rocks, and smoke came out of a mountain in the middle of the island."
+     ],
+     [
+      "They came down at the edge of the sea, on a beach of black sand. And all around them, on the rocks, there were big brown animals with long tails and long yellow tongues. They looked a little like dragons.",
+      "“Dragons!” said Jet. “Look, Artus! Real dragons, like me!”"
+     ],
+     [
+      "The biggest one walked up to Jet, very slowly. It was as long as a boat, with heavy legs and old, wise eyes. It noticed Jet’s wings. Then it looked at his nose, where a little green smoke came out.",
+      "“We are the komodo dragons,” it said. “What are you?”",
+      "“I am a dragon too,” said Jet."
+     ],
+     [
+      "All the komodo dragons began to laugh. It was a slow, deep laugh, like rocks falling down a hill.",
+      "“A dragon with wings?” said the big komodo. “Dragons don’t fly. Dragons walk. A dragon that makes fire? Dragons don’t make fire. Dragons eat, and they sleep in the sun. You are not a real dragon, little bird.”"
+     ],
+     [
+      "Jet did not say anything. He went away down the beach, and he sat with his back to everybody, and green smoke came out of his nose.",
+      "Artus went and sat next to him. “Don’t listen to them,” he said. “You are the best dragon I know.”",
+      "“I don’t know what I am,” said Jet. “At home I am the small one. Here I am the strange one. Pip is a real dragon. What am I?”"
+     ]
+    ],
+    stretch: [
+     "komodo",
+     "storm",
+     "tongues"
+    ]
+   },
+   end: {
+    title: "What Makes a Dragon",
+    pages: [
+     [
+      "That night, the storm came to the island. The wind was so strong that the sea came right up over the edge of the beach. Water went into all the holes in the black rocks.",
+      "And in the holes in the rocks were the komodo eggs. Lots of them. The water was coming in, and it was very cold. The eggs were in danger. The komodo mothers ran from hole to hole, but they did not know what to do."
+     ],
+     [
+      "Jet saw the danger, and he did not stop to think. He flew into the storm and the darkness, low over the water. He made his fire as big as he could, and he put it on the rocks, all round the eggs. The heat of the fire kept the eggs warm. It kept the water back.",
+      "Pip came too, and made a wall with his big body. Artus and Kai carried eggs up the beach to a high cave, one by one. Max showed them where to go."
+     ],
+     [
+      "All night Jet flew from hole to hole in the darkness. He was so tired that his wings hurt. But he did not stop. Every time an egg was cold, he was there with his little green and gold fire.",
+      "In the morning, the storm went away. Every egg was warm. Every egg was safe. Jet had saved them all."
+     ],
+     [
+      "The big komodo came to Jet. It walked very slowly, and it looked at him with its old, wise eyes for a long time.",
+      "“Last night,” it said, “I said you are not a real dragon. Then you saved our eggs.” It put its head down, very low, until its nose was on the black sand. “I was wrong. A real dragon is not a dragon that walks. A real dragon is a dragon who comes when somebody needs him.”"
+     ],
+     [
+      "Jet did not know what to say. But he thought of Grandma’s old saddle, and what Grandma said about Bramble. A dragon grows when somebody needs him.",
+      "He did not feel small now. He did not feel strange. He felt like Jet. Artus noticed that he held his head high."
+     ],
+     [
+      "The komodo mothers brought fish for breakfast, and everybody ate on the beach in the morning sun. The big komodo looked at Max’s map. “The red land,” it said. “I know it. Fly to the morning sun for two days. You will know it when you see it. Everything is red.”",
+      "When they flew away, all the komodo dragons came down to the beach to watch them go. And the big one put its long yellow tongue out, which is how komodos say: see you again."
+     ]
+    ],
+    stretch: [
+     "komodo",
+     "komodos",
+     "saddle",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "gs-red",
+   chapter: 18,
+   targets: [
+    "kangaroo",
+    "marks",
+    "thick",
+    "breath",
+    "higher",
+    "covered",
+    "deeper",
+    "lucky"
+   ],
+   mid: {
+    title: "The Red Land",
+    pages: [
+     [
+      "The big komodo was right. They knew it when they saw it. After two days, the land below them turned red. Red sand, red rocks, red hills, all the way to the end of the sky. It was hot and dry, and there were almost no trees.",
+      "“The red land,” said Max. “The desert.”"
+     ],
+     [
+      "They came down by a little water hole. And there they saw a strange animal. It stood on two big back legs, with a long thick tail, and it did not walk. It jumped. Every jump took it as far as a house.",
+      "“A kangaroo,” said Max. “Look at her front. That is her pouch. Kangaroos carry their babies in it.”"
+     ],
+     [
+      "But this kangaroo had no baby in her pouch. She ran from rock to rock, and she called and called. Her voice was high and sad.",
+      "“What is wrong?” asked Artus.",
+      "The kangaroo stopped. She was out of breath. “My baby,” she said. “Last night the storm came. The air was thick with red sand, and we could not see. When it was over, my baby was not in my pouch. He jumped out in the dark, and now I can’t find him.”"
+     ],
+     [
+      "“We will help you,” said Artus at once.",
+      "The kangaroo looked at them. Then she looked at the little stone in her pouch. It was round and red, and a soft light came out of it. “You came for this,” she said. “I know. Everybody who comes here wants the stone.”"
+     ],
+     [
+      "“We need it,” said Artus. “But we will look for your baby first. Even if you don’t give us the stone.”",
+      "Kai looked at Artus, and then at Max. Max did not say anything. But he smiled a little, the way Oren smiled when somebody got an answer right."
+     ],
+     [
+      "So they began to look. Pip and Jet flew higher and higher, over the red hills. Artus and Kai went from rock to rock on foot. Max read the ground. He showed them little marks in the sand, very small, with a long way between them.",
+      "“He went that way,” said Max. “Towards the hills.”"
+     ]
+    ],
+    stretch: [
+     "kangaroos",
+     "komodo",
+     "pouch",
+     "storm"
+    ]
+   },
+   end: {
+    title: "The Stone in the Pouch",
+    pages: [
+     [
+      "They looked all morning. The sun was very hot, and the sand got into their shoes and their eyes and their mouths. The little marks went up into the red hills and then they were gone.",
+      "In the afternoon, Jet heard something. A very small sound, from under the ground."
+     ],
+     [
+      "There was a hole between two big rocks. It went down into the dark. And at the bottom of it, a long way down, there were two big ears and two very big eyes. It was the baby kangaroo.",
+      "He jumped into the hole in the storm, to get out of the wind. Now he was too little to jump out again. “He was lucky,” said Max. “The hole kept him out of the wind.”"
+     ],
+     [
+      "The hole was too small for Jet or Pip. It was too small for Artus. But it was not too small for Kai.",
+      "“I can go,” said Kai. He was afraid of the dark. Everybody could see that. But he did not wait for anyone to say no."
+     ],
+     [
+      "Max held one end of a rope. Kai held the other end, and he went down into the hole, slowly, deeper and deeper, into the dark. Artus held his breath.",
+      "Then there was a pull on the rope. Max and Artus pulled, and up came Kai, very red and covered in dust. In his arms was the baby kangaroo, with his big ears and his big eyes, holding on to Kai’s coat. The baby was covered in red sand too. “We were lucky,” said Artus."
+     ],
+     [
+      "When the mother kangaroo saw her baby, she jumped higher than Artus had ever seen anything jump. The baby jumped too, right into her pouch, head first, with only his feet coming out of the top. Then he turned round, and his little face looked out.",
+      "The mother kangaroo held him in her pouch for a long time. She did not say anything. She did not have to."
+     ],
+     [
+      "Then she took the red stone out of her pouch and gave it to Artus. “My mother kept this stone in her pouch,” she said. “And her mother before her, for a hundred years. It has been held by every mother in my family. It is full of holding. And now it is yours to give.”",
+      "Artus held the stone in his hands. It was warm, like a hand that holds yours in the dark. That night he wrote in Mila’s book: Gift two. A red stone, full of holding."
+     ]
+    ],
+    stretch: [
+     "pouch",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "gs-song",
+   chapter: 18,
+   targets: [
+    "valley",
+    "medicine",
+    "sang",
+    "smiling",
+    "eating",
+    "themselves",
+    "chest",
+    "lived"
+   ],
+   mid: {
+    title: "A Very Soft Song",
+    pages: [
+     [
+      "Two gifts. One more. “The song that puts the night to sleep,” said Artus. “Where do we find a song?”",
+      "“I know who knows,” said the mother kangaroo. “At the end of the red land, where the trees begin again, there is a koala. She sleeps more than any animal in the world. She sleeps all day, and she sings all night, very softly. Nobody has ever heard her song to the end. They all go to sleep first.”"
+     ],
+     [
+      "So they flew to the end of the red land, where the tall grey-green trees began. The trees had a smell like medicine. And at the very top of one of them, there was a little grey animal with big round ears and a big black nose. She was holding on to the tree with her arms and legs, and she was eating a leaf. She did not stop eating, not even to look at the dragons.",
+      "“That is the koala,” said Max. “Koalas eat those leaves all day. They taste like medicine, but koalas love them.”"
+     ],
+     [
+      "They waited until night. When the stars came out, the koala sang.",
+      "Artus had never heard a song as soft as that one. It had no words, or maybe it did, and he could not hear them. It was like the sound of the sea when you are far away from it. It was like Grandma’s voice at night, when you are almost asleep."
+     ],
+     [
+      "Artus wanted to listen to the end. He tried very hard. But his eyes closed, all by themselves. Next to him, Jet was asleep. Pip was asleep. Max was asleep, with his old hat over his face. They could not keep themselves awake.",
+      "All of them but one."
+     ],
+     [
+      "In the morning, Artus woke up with the sun in his eyes. Kai was sitting at the bottom of the koala’s tree. His eyes were red, and he looked very tired. But he was smiling.",
+      "“I heard it,” he said. “All of it. To the end.” Then he sang it, very softly. And it was the koala’s song. Every sound."
+     ],
+     [
+      "The koala looked down from the top of her tree. “You have a soft voice,” she said, smiling a little. She was surprised. “Nobody has ever stayed awake for all of my song.”",
+      "“I always talk very quietly,” said Kai. “At school they say I am too quiet.”",
+      "“A soft voice is the only voice that can sing that song,” said the koala. “Now it is your song too. Take it. I give it to you.” Then she ate one more leaf, and went to sleep."
+     ]
+    ],
+    stretch: [
+     "koala",
+     "koalas",
+     "smell",
+     "taste"
+    ]
+   },
+   end: {
+    title: "The Valley of Old Things",
+    pages: [
+     [
+      "They had the three gifts now: the slow leaf, the red stone and the soft song. They got on the dragons and began to fly home.",
+      "But they did not get far. At the end of the red land, the sky went black. The storm was not behind them now. It was in front of them, all round them, everywhere."
+     ],
+     [
+      "And in the middle of the storm, there was a long grey dragon with eyes like lightning. On his chest, the Sky Stone was bright and blue. Artus felt his heart jump in his chest.",
+      "“Little boy,” said Vorn. His voice was the thunder. “I know what you have. Give it to me.”"
+     ],
+     [
+      "The wind hit them like a hand. Pip went round and round in the air. Jet held on to Artus, and Artus held on to the saddle. The rain was so hard that they could not see.",
+      "Then the wind pushed them down, down, between two tall mountains, into a deep green valley. And they fell into the trees."
+     ],
+     [
+      "When Artus opened his eyes, everything was quiet. The storm was over the valley, but it did not come down. The trees were huge, with big green leaves like hands.",
+      "“Is everybody all right?” said Max. Kai was all right. He still had the leaf, and Artus still had the stone. Pip had a lot of leaves in his ears. Jet had a cut on his wing, but it was not bad."
+     ],
+     [
+      "Then something flew over them, with big dark wings and a long thin head. It was not a bird. It was not a dragon.",
+      "“A pterodactyl,” said Kai. He knew the name from a book at school. “But they lived a long, long time ago. They are all gone.” Nobody knew they still lived here.",
+      "Then the ground began to move under their feet. BOOM. BOOM. BOOM."
+     ],
+     [
+      "Out of the trees came something very big. It had a huge head and a huge mouth, full of teeth as long as Artus’s arm. It had very small arms and very big legs. It looked down at them with one gold eye.",
+      "It was a T-Rex. And it opened its mouth, and it let out a roar that went all round the valley."
+     ]
+    ],
+    stretch: [
+     "boom",
+     "pterodactyl",
+     "roar",
+     "saddle",
+     "storm"
+    ]
+   }
+  },
+  {
+   id: "gs-storm",
+   chapter: 18,
+   targets: [
+    "growing",
+    "shape",
+    "remembered",
+    "safely",
+    "glad",
+    "silent",
+    "easily",
+    "pleased"
+   ],
+   mid: {
+    title: "The Old Ones",
+    pages: [
+     [
+      "Jet stood in front of Artus, with his wings out. Pip stood in front of everybody. But the T-Rex did not eat them. She looked at them for a long time with her gold eye. Then she sat down, very slowly, because she was very old.",
+      "“Dragons,” she said. “I have not seen dragons for a long time. And two boys. And an old man. What are you doing in my valley?”"
+     ],
+     [
+      "Artus told her everything. About Vorn, and the Sky Stone, and the school on the sea, and the three gifts.",
+      "When he was finished, the T-Rex looked up at the black sky over the valley. “The storm,” she said. “It has been over our valley for days. No sun. The plants are not growing. My little ones are hungry.”"
+     ],
+     [
+      "Out of the trees came more of them. A big low animal like a rock, with a hard back and a heavy tail. “That is an ankylosaurus,” said Kai quietly. More pterodactyls came down from the tops of the mountains. And behind the T-Rex were three small T-Rexes, with very small arms, looking at Jet.",
+      "“This valley is very old,” said the T-Rex. “The world forgot us. We like it that way. But we can’t live without the sun.”"
+     ],
+     [
+      "Then the sky came down. The storm came into the valley, and Vorn came with it. His storm wolves ran down the mountains. The lightning hit the trees.",
+      "“Give me the gifts,” said Vorn, “or I will take them.”"
+     ],
+     [
+      "The T-Rex stood up. She put back her huge head and let out a roar. It was so loud that the storm wolves stopped. They looked at each other. Then they ran away up the mountain.",
+      "The lightning came down at Artus. But the ankylosaurus walked in front of him, and it hit the hard back of the ankylosaurus, and it did not hurt him at all. The ankylosaurus just looked a little surprised."
+     ],
+     [
+      "“Go!” said the T-Rex. “We will keep the wolves away. Go and give him your gifts.”",
+      "So Artus got on Jet, and Max and Kai got on Pip, and the pterodactyls flew up with them, all round them, into the middle of the storm."
+     ]
+    ],
+    stretch: [
+     "ankylosaurus",
+     "pterodactyls",
+     "roar",
+     "storm",
+     "wolves"
+    ]
+   },
+   end: {
+    title: "A Song for Vorn",
+    pages: [
+     [
+      "In the middle of the storm, it was silent. Vorn was there, very big, with the Sky Stone on his chest. His eyes were like lightning. His body had no shape now. It was all wind.",
+      "“You can’t beat me, little boy,” he said. “I am the Storm King. Nothing can stop a storm.”",
+      "“We don’t want to beat you,” said Artus. He remembered what Mila read in the Book of Storms. “We have something for you.”"
+     ],
+     [
+      "Kai remembered the sloth, and he went first. He held up the leaf from the oldest tree, and he let the wind take it. The leaf went round and round, very slowly. And where it went, the wind went slowly too. The storm moved more and more slowly, like the sloth on her branch.",
+      "Vorn looked surprised. “What is this?” he said."
+     ],
+     [
+      "Then it was Artus’s turn. Near Vorn the wind was still strong, but Jet flew right into it, closer and closer, until Artus could almost touch Vorn’s nose. Artus held out the red stone. “This was held by a hundred mothers,” he said. “It is full of holding. It is for you.” From Pip’s back, Max said, “I know what it is to have nobody to hold you, Vorn. I think you know too.”",
+      "Vorn looked at the stone. For a moment, his eyes were not lightning. They were just eyes. Grey and tired."
+     ],
+     [
+      "Then Kai began to sing. It was the koala’s song, very soft, as soft as the rain. It went all through the storm.",
+      "And slowly, very slowly, the storm began to go to sleep. The wind stopped. The rain stopped. The thunder went far away and did not come back. The whole sky was silent. And Vorn got smaller, and smaller, until he was only a little grey dragon, not much bigger than Sunny."
+     ],
+     [
+      "His eyes closed. He began to fall. And the Sky Stone fell from his chest, down through the clouds.",
+      "Jet did not stop to think. He went down after Vorn, faster than ever before, and he caught the little grey dragon easily in his claws. Two pterodactyls caught the Sky Stone and carried it up safely. Artus held on, and Jet carried Vorn up into the sun, safely and easily, as if he had done it all his life.",
+      "For the sun was out. For the first time in many days, the sun was out. Down in the valley, the old T-Rex put up her face to it, and her little ones ran out into the light. Soon the plants would be growing again. The T-Rex looked very pleased."
+     ],
+     [
+      "Rubi came that evening, across a clean blue sky. She took her little brother from Jet, very carefully, and held him under her wing. He was asleep. And in his sleep he was smiling, just a little. Next to him, under Rubi’s wing, sat a little grey bird: the storm bird from the old tower. There was no storm now to tell it what to do. So it stayed with Vorn.",
+      "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” Pip put his head next to his mother’s. She did not look sad now. “I am glad,” she said. “So glad.”"
+     ],
+     [
+      "Three days later, the pterodactyls carried the Sky Stone all the way to the school on the sea, and it was back in the big hall. Lady Gold put her hands on it. She was very pleased. And the school went up out of the sea, with water falling from it like rain, up through the clouds and into the sun. Every child in the school shouted, and the baby hippo jumped in her pool.",
+      "“What will you do now?” Artus asked Kai.",
+      "“Go back to class,” said Kai. “Maybe they will still laugh at me. But I have a song now. And a friend.” He looked at Max. “Two friends.”",
+      "“Three,” said Jet. Then Kai gave Dex his coat back. “You brought it back,” said Dex. He looked surprised. “I said I would,” said Kai. And Artus gave Mila her book. It was full now, from the first page to the last."
+     ],
+     [
+      "That night, Artus sat on the roof with Jet and wrote a letter. “Dear Grandma,” he wrote. “Max is a real teacher now. Kai can sing. Vorn is asleep. And Jet is a real dragon. A komodo said so.”",
+      "Then he looked at the sky. It was blue and black and full of stars, from one end to the other. And there was not one grey cloud in it."
+     ]
+    ],
+    stretch: [
+     "claws",
+     "hippo",
+     "koala",
+     "komodo",
+     "pterodactyls",
+     "sloth",
+     "storm",
+     "storms",
      "tower"
     ]
    }

@@ -1373,7 +1373,7 @@ console.log('PASS all '+Content.newEnemies.length+' new enemies render through r
 
 {
  const A=Core.Adventure,s=Core.migrate(Core.fresh());s.profile.name='Reader';s.assessment.done=true;
- let ui=boot(s,{adventures:true});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,16);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(tabs[2].disabled);assert.ok(tabs[3].disabled);assert.ok(tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
+ let ui=boot(s,{adventures:true});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,17);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[16].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(tabs[2].disabled);assert.ok(tabs[3].disabled);assert.ok(tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
  ui.click(ui.get('adventureHub').querySelector('.bookLauncher'));ui.click(ui.get('creatureBook').querySelector('[data-family="snow-owl"]'));
  assert.match(ui.get('creatureDetail').textContent,/The Letter from the Snow Owl/);ui.click([...ui.get('creatureDetail').querySelectorAll('button')].find(b=>b.textContent==='Find this path'));
  assert.equal(ui.get('adventureHub').querySelectorAll('.missionCard').length,8);assert.ok([...ui.get('adventureHub').querySelectorAll('.missionCard')].every(b=>b.disabled));
@@ -1545,9 +1545,9 @@ console.log('PASS failed expansion illustration retains listening and Continue')
 {
  // Story quest reader: tap-to-hear words, meanings, page turns, look-back after a miss and the reading summary.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,10,2);s.profile.name='Reader';s.assessment.done=true;s.settings.storyFights=true;s.dragon.name='Ron';s.dragon.named=true;
- for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&m.campaign!=='blue-things'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='thunder-mountain';
- let ui=boot(s,{adventures:true,heldNarration:true});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,16);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(!tabs[3].disabled);assert.ok(tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
+ let ui=boot(s,{adventures:true,heldNarration:true});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,17);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[16].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(!tabs[3].disabled);assert.ok(tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
  assert.match(ui.get('adventureHub').textContent,/0\/6 treasures/);ui.click(ui.get('adventureHub').querySelector('[data-mission="tm-jet-missing"]'));
  assert.match(ui.get('mission').textContent,/A story quest/);assert.equal(ui.get('mission').querySelectorAll('.storyPreviewWord').length,8);
  ui.click(ui.get('mission').querySelector('.storyPreviewWord'));assert.equal(ui.speechTexts.at(-1),'thunder');ui.finishSpeech();
@@ -1606,7 +1606,7 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  // text and their card shows the meaning; every word in an answer can be tapped without choosing it.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,11,4);s.profile.name='Reader';s.assessment.done=true;s.dragon.name='Ron';s.dragon.named=true;
  assert.equal(s.settings.storyFights,false,'word fights in story quests are off by default');
- for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(m.campaign!=='thunder-mountain'&&m.campaign!=='blue-things'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='thunder-mountain';
  let ui=boot(s,{adventures:true,heldNarration:true});assert.doesNotMatch(ui.get('adventureHub').querySelector('.adventureIntro').textContent,/\bfights?\b/i);
  ui.click(ui.get('adventureHub').querySelector('[data-mission="tm-jet-missing"]'));
@@ -1646,10 +1646,10 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  // Moon Key (8 November 2026): campaign 5 opens after Thunder Mountain; long stories use their own recorded word,
  // meaning and question clips, and fall back to speech when no clip exists or the dragon has another name.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.UTC(2026,10,8);s.profile.name='Reader';s.assessment.done=true;
- for(const m of A.Data.missions)if(m.campaign!=='moon-key'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(m.campaign!=='moon-key'&&m.campaign!=='blue-things'&&!A.isGrowth(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='moon-key';
  const voice={'story:moon-key:w:dark':{file:'assets/adventures/moon-key/voice/w-dark.mp3'},'story:moon-key:m:dark':{file:'m-dark.mp3'},'story:moon-key:w:brave':{file:'w-brave.mp3'},'story:moon-key:q:mk-owl-m1':{file:'q.mp3'}};
- let ui=boot(s,{adventures:true,heldNarration:true,storyVoice:voice});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,16);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(!tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
+ let ui=boot(s,{adventures:true,heldNarration:true,storyVoice:voice});const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,17);assert.ok(tabs[14].disabled);assert.ok(tabs[15].disabled);assert.ok(tabs[16].disabled);assert.ok(tabs[10].disabled);assert.ok(tabs[11].disabled);assert.ok(tabs[12].disabled);assert.ok(tabs[13].disabled);assert.ok(!tabs[4].disabled);assert.ok(tabs[5].disabled);assert.ok(tabs[6].disabled);assert.ok(tabs[7].disabled);assert.ok(tabs[8].disabled);assert.ok(tabs[9].disabled);
  assert.match(ui.get('adventureHub').textContent,/0\/8 treasures/);ui.click(ui.get('adventureHub').querySelector('[data-mission="mk-owl"]'));
  assert.equal(ui.get('mission').querySelectorAll('.storyPreviewWord').length,8);
  ui.click(ui.get('mission').querySelector('.storyPreviewWord'));assert.equal(ui.speechTexts.at(-1),'brave');assert.equal(ui.speechClips.at(-1),'story:moon-key:w:brave');ui.finishSpeech();
@@ -1673,14 +1673,14 @@ console.log('PASS failed expansion illustration retains listening and Continue')
  // waited. A quest played again never hides a new one: the next new quest is the main button, the replay a text button.
  // The Pip stories sit after their chapters as 6¾ and 9¾.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
- for(const m of A.Data.missions)if(!['little-jet','storm-king','jet-grows'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(now-86400000).toISOString();
+ for(const m of A.Data.missions)if(!['little-jet','storm-king','jet-grows','blue-things'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(now-86400000).toISOString();
  Object.assign(s.dragon,{xp:75077,stage:3,evolutionSeen:3,named:true,namingPromptSeen:true});
  assert.equal(Core.startMission(s,'first-spark',now),true);assert.equal(A.of(s).current.replay,true);assert.equal(A.of(s).selectedCampaign,'lost-lights');
  assert.equal(Core.startMissionBattle(s,now),true);assert.equal(A.of(s).current.phase,'battle','his saved replay sat in its word fight');
  let ui=boot(s,{adventures:true,heldNarration:true});
  assert.match(ui.get('missionResume').textContent,/Continue the story: Too Small to Fly/);assert.match(ui.get('replayResume').textContent,/Keep playing again: The First Spark/);
  const labels=[...ui.get('adventureHub').querySelectorAll('.campaignTab')].map(t=>t.textContent.split('.')[0]);
- assert.deepEqual(labels,['1','2','3','4','5','6','6¾','7','8','9','9¾','10','11','12','13','14','15','16']);
+ assert.deepEqual(labels,['1','2','3','4','5','6','6¾','7','8','9','9¾','10','11','12','13','14','15','16','16¾']);
  ui.click(ui.get('adventureHub').querySelectorAll('.campaignTab')[12]);assert.equal(ui.get('adventureHub').querySelector('[data-mission="jg-small"]').disabled,false);
  ui.click(ui.get('missionResume'));assert.equal(ui.state().expedition.current.missionId,'jg-small');assert.equal(ui.state().battle,null);assert.equal(ui.state().expedition.selectedCampaign,'little-jet');
  assert.equal(ui.state().expedition.current.replay,false);
@@ -1693,10 +1693,10 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
  // Pip Grows Up (12 November 2026): at 44,000 XP the camp shows Pip glowing, the open quest waits behind Pip's
  // story, the story reads and asks without fights, and the last right answer starts the riding evolution.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
- for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&m.campaign!=='blue-things'&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
  let ui=boot(s,{adventures:true,heldNarration:true});
- const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,17);assert.match(tabs[6].textContent,/^6¾\. /);assert.ok(!tabs[6].disabled);for(const i of [7,8,9,10,11,12,13,14,15,16])assert.ok(tabs[i].disabled);assert.match(tabs[12].textContent,/^12\. /);assert.match(tabs[14].textContent,/^14\. /);
+ const tabs=ui.get('adventureHub').querySelectorAll('.campaignTab');assert.equal(tabs.length,18);assert.match(tabs[6].textContent,/^6¾\. /);assert.ok(!tabs[6].disabled);for(const i of [7,8,9,10,11,12,13,14,15,16,17])assert.ok(tabs[i].disabled);assert.match(tabs[17].textContent,/^16¾\. /);assert.match(tabs[12].textContent,/^12\. /);assert.match(tabs[14].textContent,/^14\. /);
  assert.ok(ui.get('growthStart'));assert.ok(ui.get('adventureHub').querySelector('[data-mission="mk-castle"]').disabled);
  ui.click(ui.get('missionResume'));assert.match(ui.get('mission').textContent,/This quest will wait for you/);
  ui.click(ui.get('growthStartQuest'));assert.equal(ui.state().expedition.parked.missionId,'mk-storm');assert.match(ui.get('mission').textContent,/No fights in this story/);
@@ -1717,7 +1717,7 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
  // Reading safeguards (6 December 2026): Next pressed right as it unlocks on three new pages in a row shows a slow-down
  // message and makes the next pages wait 1.5 times as long; after a miss the answers stay locked until he looks back.
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
- for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&m.campaign!=='blue-things'&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
  let ui=boot(s,{adventures:true,heldNarration:true});ui.click(ui.get('missionResume'));ui.click(ui.get('growthStartQuest'));ui.click(missionButton(ui,'Read the story'));
  const st=A.currentStory(ui.state());assert.ok(st.pages.length>=4);
@@ -1736,7 +1736,7 @@ console.log('PASS a replay never hides the next new chapter; Pip stories are tab
 // recorder, passes word taps on as help, and stops recording at the questions.
 (async()=>{
  const A=Core.Adventure,s=Core.migrate(Core.fresh()),now=Date.now();s.profile.name='Artus';s.assessment.done=true;
- for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
+ for(const m of A.Data.missions)if(!A.isGrowth(m.id)&&m.campaign!=='blue-things'&&!['mk-storm','mk-castle','mk-nest','mk-moon'].includes(m.id))A.stats(s,m.id).completedAt=new Date(now).toISOString();
  s.expedition.selectedCampaign='moon-key';Core.startMission(s,'mk-storm',now);Object.assign(s.dragon,{xp:44000,stage:1,evolutionSeen:1,named:true,namingPromptSeen:true});
  const calls=[];let on=null;
  const recorder={supported:()=>true,active:info=>!!on&&(!info||info.missionId===on.missionId&&info.storyId===on.storyId),start:async info=>{calls.push(['start',info.page,info.text,info.pages]);on=info;return true;},page:info=>{calls.push(['page',info.page]);return true;},stop:()=>{if(on)calls.push(['stop']);on=null;},tap:w=>calls.push(['tap',w])};
