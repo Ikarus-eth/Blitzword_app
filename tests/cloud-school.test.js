@@ -115,3 +115,17 @@ test('chapter 17 waits for Jet Grows Up (Artus rides Jet); the order 16¾, Jet G
   for(const id of jetGrow.missions)A.stats(s,id).completedAt=new Date(NOW).toISOString();s.rewards.jetBonus=25000;/* the story's top-up */
   assert.equal(A.unlocked(s,'sc-letter'),true,'Ride on Jet: chapter 17 opens');
 });
+
+test('chapters 16.75, 17 and 18: facts that the correction of 22 December 2026 settled',()=>{
+  const text=id=>M.missions.find(m=>m.id===id).stories.flatMap(st=>st.pages.flat()).join(' ');
+  // Grandma turned Max's grey coat into a bag in chapter 15; since then he wears brown.
+  for(const m of ms)assert.ok(!/Max’s grey coat/.test(text(m.id)),m.id);
+  // The school sinks: the clouds reach its bottom first, then its windows; the tops of the towers come last.
+  const gone=text('sc-gone');assert.ok(gone.indexOf('right at the bottom of the school')<gone.indexOf('clouds all round the school'));assert.ok(!/tops of the towers were in the clouds/.test(gone));
+  // Oren was the teacher of Max and Lady Gold, who were in one class.
+  assert.match(text('sc-hall'),/Oren, my old teacher/);
+  // Everybody is inside before the green cloud goes.
+  assert.ok(text('sc-beast').indexOf('Everybody ran to the school')<text('sc-beast').indexOf('the big green cloud went away'));
+  // Meanings that fit these chapters, only for this voice set.
+  assert.ok(Object.keys(D.senses['dark-wizard']).every(k=>D.glossary[k]));assert.match(D.senses['dark-wizard'].max,/boy long ago/);
+});

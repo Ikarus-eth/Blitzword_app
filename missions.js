@@ -257,5 +257,5 @@
   }
   const byId=Object.fromEntries(missions.map(m=>[m.id,m]));
   const puzzles=Object.fromEntries([...legacyPuzzles,...missions.flatMap(m=>m.riddles)].map(r=>[r.id,r]));
-  return {version:1,campaigns,missions,byId,puzzles,legacyPuzzles,lore,glossary:{...(Thunder?.glossary||{}),...(Moon?.glossary||{}),...(Grow?.glossary||{}),...(Tower?.glossary||{}),...(Dark?.glossary||{}),...(Fly?.glossary||{}),...(JetGrows?.glossary||{})}};
+  return {version:1,campaigns,missions,byId,puzzles,legacyPuzzles,lore,senses:{'dark-wizard':Dark?.senses||{}},glossary:{...(Thunder?.glossary||{}),...(Moon?.glossary||{}),...(Grow?.glossary||{}),...(Tower?.glossary||{}),...(Dark?.glossary||{}),...(Fly?.glossary||{}),...(JetGrows?.glossary||{})}};
 });
