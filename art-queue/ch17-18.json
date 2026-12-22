@@ -279,9 +279,16 @@
       "mustNotShow": [
         "Pip inside the room"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "448de0ef062dcd634ad7a6d94af65a9b71508bbc7bc8a79336e45fbeeef56de6",
+      "generatedAt": "2026-12-22T13:53:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-home-a",
