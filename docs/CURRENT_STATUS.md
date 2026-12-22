@@ -1,3 +1,12 @@
+## Chapters 17–18 released (The School in the Clouds, Across the Wide Sea) — 22 December 2026
+
+Parent: “Finish” (22 December), after the proposal to finish and release both chapters including the fal.ai creature lines. Branch `claude/ch17-18-release`, build `ch17-18-20261222-r1`. `RELEASED` 7–18 with 16¾. Chapter 17 opens after 16¾ **and** Jet Grows Up (`needsJet: 2`). 14 quests, 98 questions, 112 targets from words 1001–2000.
+
+- Pictures: all 33 from `art/ch17-18` (5 portraits, 28 scenes) checked on contact sheets. `sc-beast-b` is in use but requeued: Pip is painted smaller than Jet. When Codex has redone it, view it and swap it in.
+- Creatures: the other twelve batch 4 winners joined `approved-20261213` (Flame Lion, Bell Giraffe, Bronze Rhino, Lily Hippo, Forest Sloth, River Crocodile, Sand Komodo, Red Kangaroo, Sleepy Koala, Sky Pterodactyl, Crystal Ankylosaurus, Fire T-Rex); Creature Book 120. Their cut-outs were redone from the originals, because the first ones had lost the pterodactyl's crest and the lion's tail and clipped ears. George lines: 48, 1,714 characters (fal.ai run 50999450549).
+- Voice: `voice-ch1718`, 413 clips (run 50999479717); “riding” is left for a listen by ear. The set also replaces “bow” of 16¾ (bending, not ribbon).
+- “T-Rex”, “T-Rexes” and “grey-green” are one word in the reader, so they have their own meanings and clips.
+
 ## Chapter 16¾ has all 12 pictures — 22 December 2026
 
 Codex finished the queue `art/ch17-18` (45 of 45). The six missing pictures of parts 4–6 (`bt-trap`, `bt-tower`, `bt-home`, a and b) were checked and added; `PENDING_ART` is gone from `tests/dark-wizard.test.js`. Build `ch1675-20261222-r2`. This replaces the "6 of the 12" note in the entry below. The 33 pictures for chapters 17–18 are on `art/ch17-18`, not reviewed yet.
