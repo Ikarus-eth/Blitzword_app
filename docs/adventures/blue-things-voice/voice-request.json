@@ -1,0 +1,819 @@
+{
+ "version": "dark-wizard-ch1675-20261222-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1675",
+ "say": {},
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:truth",
+   "text": "truth"
+  },
+  {
+   "id": "m:truth",
+   "text": "The truth is what really happened."
+  },
+  {
+   "id": "w:either",
+   "text": "either"
+  },
+  {
+   "id": "m:either",
+   "text": "Either means too, in a sentence with not: he did not look happy either."
+  },
+  {
+   "id": "w:shake",
+   "text": "shake"
+  },
+  {
+   "id": "m:shake",
+   "text": "A shake of the head means no."
+  },
+  {
+   "id": "w:picked",
+   "text": "picked"
+  },
+  {
+   "id": "m:picked",
+   "text": "Picked up means took it in your hand."
+  },
+  {
+   "id": "w:list",
+   "text": "list"
+  },
+  {
+   "id": "m:list",
+   "text": "A list is words or names written one under the other."
+  },
+  {
+   "id": "w:collect",
+   "text": "collect"
+  },
+  {
+   "id": "m:collect",
+   "text": "To collect means to get lots of things and keep them together."
+  },
+  {
+   "id": "w:boring",
+   "text": "boring"
+  },
+  {
+   "id": "m:boring",
+   "text": "Boring means not fun or not interesting."
+  },
+  {
+   "id": "w:filled",
+   "text": "filled"
+  },
+  {
+   "id": "m:filled",
+   "text": "Filled means made full."
+  },
+  {
+   "id": "w:landed",
+   "text": "landed"
+  },
+  {
+   "id": "m:landed",
+   "text": "Landed means came down to the ground from the air."
+  },
+  {
+   "id": "w:pointed",
+   "text": "pointed"
+  },
+  {
+   "id": "m:pointed",
+   "text": "Pointed means showed where with your finger. A pointed hat has a thin top."
+  },
+  {
+   "id": "w:quick",
+   "text": "quick"
+  },
+  {
+   "id": "m:quick",
+   "text": "Quick means fast."
+  },
+  {
+   "id": "w:straight",
+   "text": "straight"
+  },
+  {
+   "id": "m:straight",
+   "text": "Straight means with no bends, the shortest way."
+  },
+  {
+   "id": "w:smelled",
+   "text": "smelled"
+  },
+  {
+   "id": "m:smelled",
+   "text": "Smelled means had a smell, or found a smell with your nose."
+  },
+  {
+   "id": "w:tied",
+   "text": "tied"
+  },
+  {
+   "id": "m:tied",
+   "text": "Tied means put a string round something to hold it."
+  },
+  {
+   "id": "w:string",
+   "text": "string"
+  },
+  {
+   "id": "m:string",
+   "text": "String is a thin rope."
+  },
+  {
+   "id": "w:lift",
+   "text": "lift"
+  },
+  {
+   "id": "m:lift",
+   "text": "To lift means to pick something up."
+  },
+  {
+   "id": "w:scare",
+   "text": "scare"
+  },
+  {
+   "id": "m:scare",
+   "text": "To scare means to make someone afraid."
+  },
+  {
+   "id": "w:kindly",
+   "text": "kindly"
+  },
+  {
+   "id": "m:kindly",
+   "text": "Kindly means in a kind way."
+  },
+  {
+   "id": "w:darkest",
+   "text": "darkest"
+  },
+  {
+   "id": "m:darkest",
+   "text": "Darkest means more dark than all the others."
+  },
+  {
+   "id": "w:left",
+   "text": "left"
+  },
+  {
+   "id": "m:left",
+   "text": "Left means went away. It is also a side: left and right."
+  },
+  {
+   "id": "w:except",
+   "text": "except"
+  },
+  {
+   "id": "m:except",
+   "text": "Except means but not. Everything was blue except the nest."
+  },
+  {
+   "id": "w:row",
+   "text": "row"
+  },
+  {
+   "id": "m:row",
+   "text": "A row is things in a line, one next to the other."
+  },
+  {
+   "id": "w:brightest",
+   "text": "brightest"
+  },
+  {
+   "id": "m:brightest",
+   "text": "Brightest means more bright than all the others."
+  },
+  {
+   "id": "w:bow",
+   "text": "bow"
+  },
+  {
+   "id": "m:bow",
+   "text": "A bow is when you bend your body forward to say thank you."
+  },
+  {
+   "id": "w:promise",
+   "text": "promise"
+  },
+  {
+   "id": "m:promise",
+   "text": "A promise is when you say you will do something, and you really will."
+  },
+  {
+   "id": "w:forever",
+   "text": "forever"
+  },
+  {
+   "id": "m:forever",
+   "text": "Forever means for all time, with no end."
+  },
+  {
+   "id": "w:wondered",
+   "text": "wondered"
+  },
+  {
+   "id": "m:wondered",
+   "text": "Wondered means asked yourself."
+  },
+  {
+   "id": "w:happily",
+   "text": "happily"
+  },
+  {
+   "id": "m:happily",
+   "text": "Happily means in a happy way."
+  },
+  {
+   "id": "w:shelf",
+   "text": "shelf"
+  },
+  {
+   "id": "m:shelf",
+   "text": "A shelf is a long flat board on a wall for books or things."
+  },
+  {
+   "id": "w:forgets",
+   "text": "forgets"
+  },
+  {
+   "id": "m:forgets",
+   "text": "Forgets means does not remember."
+  },
+  {
+   "id": "m:barn",
+   "text": "A barn is a big building on a farm for animals, food or old things."
+  },
+  {
+   "id": "w:corner",
+   "text": "corner"
+  },
+  {
+   "id": "m:corner",
+   "text": "A corner is where two walls meet."
+  },
+  {
+   "id": "q:bt-cup-m1",
+   "text": "Why was the cup important to Gus?"
+  },
+  {
+   "id": "m:important",
+   "text": "Important means it matters a lot."
+  },
+  {
+   "id": "q:bt-cup-m2",
+   "text": "Gus said, “That is the truth.” What was the truth?"
+  },
+  {
+   "id": "q:bt-cup-m3",
+   "text": "Where did Gus have the cup that morning?"
+  },
+  {
+   "id": "w:pot",
+   "text": "pot"
+  },
+  {
+   "id": "m:pot",
+   "text": "A pot is a round thing for cooking or for water."
+  },
+  {
+   "id": "w:glasses",
+   "text": "glasses"
+  },
+  {
+   "id": "m:glasses",
+   "text": "Glasses help you see. You wear them on your nose."
+  },
+  {
+   "id": "w:minute",
+   "text": "minute"
+  },
+  {
+   "id": "m:minute",
+   "text": "A minute is sixty seconds, a short time."
+  },
+  {
+   "id": "w:breath",
+   "text": "breath"
+  },
+  {
+   "id": "m:breath",
+   "text": "A breath is the air you take in and let out."
+  },
+  {
+   "id": "w:tables",
+   "text": "tables"
+  },
+  {
+   "id": "m:tables",
+   "text": "Tables are things you eat or work at."
+  },
+  {
+   "id": "w:taking",
+   "text": "taking"
+  },
+  {
+   "id": "m:taking",
+   "text": "Taking means getting something and going away with it."
+  },
+  {
+   "id": "w:detectives",
+   "text": "detectives"
+  },
+  {
+   "id": "m:detectives",
+   "text": "Detectives find out the truth with clues."
+  },
+  {
+   "id": "w:job",
+   "text": "job"
+  },
+  {
+   "id": "m:job",
+   "text": "A job is work that you have to do."
+  },
+  {
+   "id": "q:bt-cup-q1",
+   "text": "What did Grandma lose?"
+  },
+  {
+   "id": "q:bt-cup-q2",
+   "text": "Why was Max not happy either?"
+  },
+  {
+   "id": "q:bt-cup-q3",
+   "text": "What did Artus see, when he thought for a bit?"
+  },
+  {
+   "id": "q:bt-cup-q4",
+   "text": "Why did Grandma say Artus sounds like a detective?"
+  },
+  {
+   "id": "w:sounds",
+   "text": "sounds"
+  },
+  {
+   "id": "m:sounds",
+   "text": "Sounds are things you hear."
+  },
+  {
+   "id": "w:detective's",
+   "text": "detective's"
+  },
+  {
+   "id": "w:loved",
+   "text": "loved"
+  },
+  {
+   "id": "m:loved",
+   "text": "Loved means liked very, very much."
+  },
+  {
+   "id": "w:eating",
+   "text": "eating"
+  },
+  {
+   "id": "m:eating",
+   "text": "Eating means putting food in your mouth."
+  },
+  {
+   "id": "w:buttons",
+   "text": "buttons"
+  },
+  {
+   "id": "m:buttons",
+   "text": "Buttons are small round things that close a shirt or a coat."
+  },
+  {
+   "id": "w:coin",
+   "text": "coin"
+  },
+  {
+   "id": "m:coin",
+   "text": "A coin is a round piece of money."
+  },
+  {
+   "id": "w:proud",
+   "text": "proud"
+  },
+  {
+   "id": "m:proud",
+   "text": "Proud means happy because you did something good."
+  },
+  {
+   "id": "w:collects",
+   "text": "collects"
+  },
+  {
+   "id": "m:collects",
+   "text": "Collects means gets lots of things and keeps them together."
+  },
+  {
+   "id": "q:bt-sunny-m1",
+   "text": "Why was Sunny the first name on the list?"
+  },
+  {
+   "id": "w:loves",
+   "text": "loves"
+  },
+  {
+   "id": "m:loves",
+   "text": "Loves means love. The bird loves gold."
+  },
+  {
+   "id": "q:bt-sunny-m2",
+   "text": "What was Sunny’s bed filled with?"
+  },
+  {
+   "id": "q:bt-sunny-m3",
+   "text": "Why does Sunny think blue is boring?"
+  },
+  {
+   "id": "w:pencils",
+   "text": "pencils"
+  },
+  {
+   "id": "m:pencils",
+   "text": "You write or draw with pencils."
+  },
+  {
+   "id": "w:clever",
+   "text": "clever"
+  },
+  {
+   "id": "m:clever",
+   "text": "Clever means quick to learn and good at thinking."
+  },
+  {
+   "id": "m:asleep",
+   "text": "Asleep means sleeping."
+  },
+  {
+   "id": "w:horn",
+   "text": "horn"
+  },
+  {
+   "id": "m:horn",
+   "text": "A horn is a hard, pointed thing that grows on some animals’ heads."
+  },
+  {
+   "id": "w:space",
+   "text": "space"
+  },
+  {
+   "id": "m:space",
+   "text": "Space is far up, past the sky, where the stars are."
+  },
+  {
+   "id": "w:max's",
+   "text": "max's"
+  },
+  {
+   "id": "w:feather",
+   "text": "feather"
+  },
+  {
+   "id": "m:feather",
+   "text": "A feather is soft and light. Birds have feathers."
+  },
+  {
+   "id": "q:bt-sunny-q1",
+   "text": "Why was the red panda on the list?"
+  },
+  {
+   "id": "q:bt-sunny-q2",
+   "text": "How did Jet get a sock stuck on his horn?"
+  },
+  {
+   "id": "q:bt-sunny-q3",
+   "text": "Why did Max laugh about the socks?"
+  },
+  {
+   "id": "w:wearing",
+   "text": "wearing"
+  },
+  {
+   "id": "q:bt-sunny-q4",
+   "text": "Why did Artus say the feather was a real clue?"
+  },
+  {
+   "id": "w:strange",
+   "text": "strange"
+  },
+  {
+   "id": "m:strange",
+   "text": "Strange means not like anything you know."
+  },
+  {
+   "id": "w:sends",
+   "text": "sends"
+  },
+  {
+   "id": "m:sends",
+   "text": "Sends means makes someone or something go somewhere."
+  },
+  {
+   "id": "q:bt-feather-m1",
+   "text": "What did Oren notice when he picked up the feather?"
+  },
+  {
+   "id": "w:notice",
+   "text": "notice"
+  },
+  {
+   "id": "q:bt-feather-m2",
+   "text": "What does a storm bird do?"
+  },
+  {
+   "id": "w:gardens",
+   "text": "gardens"
+  },
+  {
+   "id": "w:brings",
+   "text": "brings"
+  },
+  {
+   "id": "m:brings",
+   "text": "Brings means bring. He brings rocks."
+  },
+  {
+   "id": "q:bt-feather-m3",
+   "text": "Where did Oren point?"
+  },
+  {
+   "id": "w:point",
+   "text": "point"
+  },
+  {
+   "id": "w:shape",
+   "text": "shape"
+  },
+  {
+   "id": "m:shape",
+   "text": "A shape is what something looks like on the outside, like a circle."
+  },
+  {
+   "id": "w:bottom",
+   "text": "bottom"
+  },
+  {
+   "id": "m:bottom",
+   "text": "The bottom is the lowest part of something."
+  },
+  {
+   "id": "w:thick",
+   "text": "thick"
+  },
+  {
+   "id": "m:thick",
+   "text": "Thick means very wide, or full, so you can’t see through it."
+  },
+  {
+   "id": "q:bt-feather-q1",
+   "text": "What did the grey bird take from Oren’s hat?"
+  },
+  {
+   "id": "q:bt-feather-q2",
+   "text": "The bird was quick. Why could Jet not catch it?"
+  },
+  {
+   "id": "q:bt-feather-q3",
+   "text": "Where did the bird go?"
+  },
+  {
+   "id": "q:bt-feather-q4",
+   "text": "Why does Artus want to give the bird a blue thing?"
+  },
+  {
+   "id": "w:being",
+   "text": "being"
+  },
+  {
+   "id": "m:being",
+   "text": "Being is a form of be. He was good at being quiet."
+  },
+  {
+   "id": "w:finger",
+   "text": "finger"
+  },
+  {
+   "id": "m:finger",
+   "text": "You have five fingers on each hand."
+  },
+  {
+   "id": "w:talked",
+   "text": "talked"
+  },
+  {
+   "id": "m:talked",
+   "text": "Talked means said things."
+  },
+  {
+   "id": "w:hour",
+   "text": "hour"
+  },
+  {
+   "id": "m:hour",
+   "text": "An hour is sixty minutes."
+  },
+  {
+   "id": "m:bush",
+   "text": "A bush is like a little tree, low and full of leaves."
+  },
+  {
+   "id": "w:snake",
+   "text": "snake"
+  },
+  {
+   "id": "m:snake",
+   "text": "A snake is a long animal with no legs."
+  },
+  {
+   "id": "w:bits",
+   "text": "bits"
+  },
+  {
+   "id": "m:bits",
+   "text": "Bits are small pieces of something."
+  },
+  {
+   "id": "q:bt-trap-m1",
+   "text": "Why did Artus tie a bell to the bowl?"
+  },
+  {
+   "id": "w:tie",
+   "text": "tie"
+  },
+  {
+   "id": "q:bt-trap-m2",
+   "text": "Why was it hard for Jet to hide?"
+  },
+  {
+   "id": "q:bt-trap-m3",
+   "text": "What did the bird’s eyes look like?"
+  },
+  {
+   "id": "w:bird's",
+   "text": "bird's"
+  },
+  {
+   "id": "w:coins",
+   "text": "coins"
+  },
+  {
+   "id": "m:coins",
+   "text": "Coins are round pieces of money."
+  },
+  {
+   "id": "w:rang",
+   "text": "rang"
+  },
+  {
+   "id": "m:rang",
+   "text": "Rang means ring, in the past. He rang the bell."
+  },
+  {
+   "id": "w:none",
+   "text": "none"
+  },
+  {
+   "id": "m:none",
+   "text": "None means not one."
+  },
+  {
+   "id": "q:bt-trap-q1",
+   "text": "Who caught the bird?"
+  },
+  {
+   "id": "q:bt-trap-q2",
+   "text": "Why did Artus talk kindly to the bird?"
+  },
+  {
+   "id": "q:bt-trap-q3",
+   "text": "What does the King of Storms want?"
+  },
+  {
+   "id": "q:bt-trap-q4",
+   "text": "Why did Grandma tell Sunny to let the bird go?"
+  },
+  {
+   "id": "w:missing",
+   "text": "missing"
+  },
+  {
+   "id": "m:missing",
+   "text": "Missing means not there, lost."
+  },
+  {
+   "id": "q:bt-tower-m1",
+   "text": "Why was it hard to go up the tower?"
+  },
+  {
+   "id": "q:bt-tower-m2",
+   "text": "What was the nest made of?"
+  },
+  {
+   "id": "q:bt-tower-m3",
+   "text": "What was strange about all the things in the tower?"
+  },
+  {
+   "id": "w:pile",
+   "text": "pile"
+  },
+  {
+   "id": "m:pile",
+   "text": "A pile is a lot of things on top of each other. A pile of leaves."
+  },
+  {
+   "id": "w:rows",
+   "text": "rows"
+  },
+  {
+   "id": "m:rows",
+   "text": "Rows are lines of things, one next to the other."
+  },
+  {
+   "id": "w:puts",
+   "text": "puts"
+  },
+  {
+   "id": "m:puts",
+   "text": "Puts means put. He puts the map in his bag."
+  },
+  {
+   "id": "q:bt-tower-q1",
+   "text": "How were the blue things put on the floor?"
+  },
+  {
+   "id": "w:circle",
+   "text": "circle"
+  },
+  {
+   "id": "q:bt-tower-q2",
+   "text": "What does Artus think the bird is looking for?"
+  },
+  {
+   "id": "q:bt-tower-q3",
+   "text": "Why did they leave the other blue things?"
+  },
+  {
+   "id": "q:bt-tower-q4",
+   "text": "How did the bird look when they went away?"
+  },
+  {
+   "id": "w:mother's",
+   "text": "mother's"
+  },
+  {
+   "id": "q:bt-home-m1",
+   "text": "What did Gus think about his cup?"
+  },
+  {
+   "id": "q:bt-home-m2",
+   "text": "Why did Grandma say Artus is a very good detective?"
+  },
+  {
+   "id": "q:bt-home-m3",
+   "text": "Why did Pip’s nose hit the floor?"
+  },
+  {
+   "id": "w:teachers",
+   "text": "teachers"
+  },
+  {
+   "id": "m:teachers",
+   "text": "Teachers help children learn."
+  },
+  {
+   "id": "w:heart",
+   "text": "heart"
+  },
+  {
+   "id": "m:heart",
+   "text": "Your heart is in your chest. It is also the middle of something."
+  },
+  {
+   "id": "q:bt-home-q1",
+   "text": "What did Max remember from the school by the sea?"
+  },
+  {
+   "id": "q:bt-home-q2",
+   "text": "Where does Oren think the Sky Stone is?"
+  },
+  {
+   "id": "q:bt-home-q3",
+   "text": "Why is the bird taking blue things?"
+  },
+  {
+   "id": "q:bt-home-q4",
+   "text": "What did Artus promise Oren?"
+  }
+ ]
+}
