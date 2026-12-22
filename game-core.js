@@ -918,7 +918,7 @@
     const def=(Content.growths||[]).find(g=>g.dragon==='jet'&&g.stage===stage+1)||null,g=Adventure.GROWTHS.find(g=>g.dragon==='jet'&&g.stage===stage+1)||null;
     const due=!!g&&Adventure.gate(s)===g&&Adventure.growthDue(s);
     return {xp,stage,current,next,start:current.xp,remaining:next?Math.max(0,next.xp-xp):0,
-      fraction:next?Math.max(0,Math.min(1,(xp-current.xp)/(next.xp-current.xp))):1,growthStory:due,storyAt:def?.holdXP??null,later:!!next&&!def};
+      fraction:next?Math.max(0,Math.min(1,(xp-current.xp)/(next.xp-current.xp))):1,growthStory:due,storyAt:def?.holdXP??null,storyWait:def?.wait||null,later:!!next&&!def};
   }
   function syncProgress(s,now=Date.now()){
     for (let i=0;i<Content.areas.length&&s.expedition?.context!=='mission';i++){

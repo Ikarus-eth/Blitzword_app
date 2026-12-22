@@ -1259,8 +1259,9 @@ function renderJetGrowth(){
   $('#jetGrowthTitle').textContent=j.growthStory?'Jet is glowing!':j.current.name;
   const n=v=>Math.floor(v||0).toLocaleString('en-GB'),max=j.next?.xp||Math.max(1,Math.floor(j.xp));$('#jetGrowthXP').textContent=n(j.xp)+' / '+n(max)+' XP';
   const track=$('#jetGrowthTrack');track.querySelector('span').style.width=(j.fraction*100)+'%';track.setAttribute('aria-valuemin',String(j.start));track.setAttribute('aria-valuemax',String(max));track.setAttribute('aria-valuenow',String(Math.floor(j.xp)));
-  $('#jetGrowthNote').textContent=j.growthStory?'Jet has '+n(j.storyAt)+' XP and is glowing. Read Jet’s story in the camp to help him grow.'
+  $('#jetGrowthNote').textContent=j.growthStory?'Jet is glowing. Read Jet’s story in the camp to help him grow.'
     :!j.next?'Jet is fully grown.':j.later?'Jet will grow again in a later story.'
+    :j.storyWait?j.storyWait
     :n(j.remaining)+' XP to '+j.next.name+(j.storyAt?'. At '+n(j.storyAt)+' XP, Jet’s story opens.':'.');
 }
 function openGrowth(){

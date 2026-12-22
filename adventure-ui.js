@@ -146,6 +146,8 @@
       const chapters=D.campaigns.filter(c=>!c.growth&&!c.interlude);
       if(campaign.interlude){const before=D.campaigns.slice(0,D.campaigns.indexOf(campaign)).filter(c=>chapters.includes(c)).length;return before+'¾';}
       if(!campaign.growth)return String(chapters.indexOf(campaign)+1);
+      // Jet Grows Up comes after the short chapter 16¾, so its tab is 16⅞ (22 December 2026).
+      const short=D.campaigns.find(c=>c.interlude&&c.id===A.growthOf(campaign.id)?.tabAfter);if(short)return tabNumber(short).replace('¾','⅞');
       const after=chapters.findIndex(c=>c.id===A.growthOf(campaign.id)?.tabAfter);
       return after>=0?(after+1)+'¾':String(D.campaigns.indexOf(campaign)+1);
     }
@@ -174,6 +176,9 @@
         const current=D.byId[e.current.missionId],resume=button((e.current.replay?'Keep playing again: ':'Continue ')+current.name+' · '+A.progress(s).left+' steps left','greenButton missionResume',()=>ctx.launch(current.id));resume.id='missionResume';screen.append(resume);
       }else if(e.parked&&!A.growthDue(s)){
         const parked=D.byId[e.parked.missionId],resume=button('Continue '+parked.name,'greenButton missionResume',()=>ctx.launch(parked.id));resume.id='missionResume';screen.append(resume);
+      }else if(!A.growthDue(s)&&Object.values(e.missions).some(x=>x.completedAt)&&A.nextOpen(s)){
+        // Nothing under way: the next new quest is one tap away, whichever chapter tab is open (22 December 2026).
+        const next=A.nextOpen(s),go=button('Continue the story: '+next.name,'greenButton missionResume',()=>ctx.launch(next.id));go.id='missionResume';screen.append(go);
       }
       const grid=el('div','missionGrid');
       c.missions.forEach((id,i)=>{
@@ -225,6 +230,10 @@
         const nextCampaign=all?D.campaigns[D.campaigns.indexOf(campaign)+1]:null,parked=e.parked&&D.byId[e.parked.missionId];
         if(m.storyOnly&&!all){const next=D.byId[campaign.missions[campaign.missions.indexOf(m.id)+1]];panel.append(button('Read part '+(campaign.missions.indexOf(m.id)+2)+': '+next.name,'greenButton',()=>ctx.launch(next.id)),button('Rest here','textButton',ctx.home));}
         else if(campaign.growth&&parked)panel.append(button(ctx.dragonText((A.growthOf(campaign.id)?.back||'Ride on Pip: back to ')+parked.name),'greenButton',()=>ctx.launch(parked.id)),button('Rest here','textButton',ctx.home));
+        // The order is automatic (22 December 2026): a finished chapter leads to the growth story that is due, and a finished
+        // growth story leads to the next new quest.
+        else if(all&&!campaign.growth&&A.growthDue(s)&&A.growthNext(s))panel.append(button(says(s,'Read Pip’s story'),'greenButton',startGrowth),button('Rest here','textButton',ctx.home));
+        else if(campaign.growth&&A.nextOpen(s)){const next=A.nextOpen(s);panel.append(button('Continue the story: '+next.name,'greenButton',()=>{e.selectedCampaign=next.campaign;ctx.launch(next.id);}),button('Rest here','textButton',ctx.home));}
         else if(campaign.growth)panel.append(button('Choose a quest','greenButton',()=>{e.selectedCampaign=D.campaigns.find(x=>!x.growth&&!A.campaignComplete(s,x.id))?.id||e.selectedCampaign;if(ctx.save())ctx.home();}),button('Rest here','textButton',ctx.home));
         else panel.append(button(nextCampaign&&!nextCampaign.growth?'Explore '+nextCampaign.shortName:'Choose another mission','greenButton',()=>{if(nextCampaign&&!nextCampaign.growth)e.selectedCampaign=nextCampaign.id;if(ctx.save())ctx.home();}),button('Rest here','textButton',ctx.home));
       }else if(!solving){
