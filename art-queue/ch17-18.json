@@ -1116,9 +1116,16 @@
       "mustNotShow": [
         "storm wolves in the water"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8a77813b8fc5685176644389093dbd9de1530eddd20e44f830a803d3e3e4c61b",
+      "generatedAt": "2026-12-22T14:33:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gs-island-a",
