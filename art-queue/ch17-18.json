@@ -923,15 +923,15 @@
       "mustNotShow": [
         "the school broken into pieces"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Pip (orange, left tower) must be clearly BIGGER than Jet (red-orange, green wings, saddle, right tower): Pip is always the biggest dragon. Keep everything else.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "1bd4ad009464e20d404ba81277dda2b2eba558418bf1b5cedcae68ec9a026923",
-      "generatedAt": "2026-12-22T14:23:23+08:00",
+      "sha256": "a776ccf142c0b57876f24085312298753a4259aa087b7e9ef7800352a455ce4b",
+      "generatedAt": "2026-12-22T16:09:12+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
