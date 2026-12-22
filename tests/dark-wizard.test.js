@@ -92,12 +92,9 @@ test('Dark Wizard: the eleven voted creatures are cut-outs, placed ones are firs
   }
   assert.equal(Content.artFacing('guard-okapi'),'right');assert.equal(Content.artFacing('sun-tiger'),'left');
 });
-// 22 December 2026: chapter 16.75 was released before Codex had made the pictures of its parts 4-6 (art/ch17-18), so Artus could
-// earn Jet's XP; until they arrive those stories show the chapter background. Remove each one here when its picture is merged.
-const PENDING_ART=new Set(['bt-trap-a','bt-tower-a','bt-home-a'].map(id=>'assets/adventures/dark-wizard/'+id+'.webp').filter(p=>!fs.existsSync(path.join(__dirname,'..',p))));
 test('Dark Wizard: every picture the reader needs is there',()=>{
   const file=p=>path.join(__dirname,'..',p.split('?')[0]);
   for(const c of M.campaigns)assert.ok(fs.existsSync(file(c.scene)),c.scene);
   for(const m of M.missions){assert.equal(m.mid.art.length,m.mid.pages.length);assert.equal(m.story.art.length,m.story.pages.length);
-    for(const a of new Set([...m.mid.art,...m.story.art]))if(!PENDING_ART.has(a.split('?')[0]))assert.ok(fs.existsSync(file(a)),a);}
+    for(const a of new Set([...m.mid.art,...m.story.art]))assert.ok(fs.existsSync(file(a)),a);}
 });
