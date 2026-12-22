@@ -829,9 +829,16 @@
         "Pip",
         "Lady Gold"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6dff3727c25ae71b4fdd495d6a5a6ef8386bab748627c4895fe7eb5d5f91b5ed",
+      "generatedAt": "2026-12-22T14:19:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-kai-b",
