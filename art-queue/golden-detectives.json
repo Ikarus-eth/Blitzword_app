@@ -1879,8 +1879,8 @@
         "anyone sitting on the gate",
         "Siana pulling the goat"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "The text now has Simona, Livi and Mia pulling Houdini out while Siana stays back. Simona must be pulling, not on the gate; Siana stands back by the gate, a head taller than the twins.",
       "output": {
         "width": 1248,
@@ -1891,8 +1891,8 @@
         1536,
         1024
       ],
-      "sha256": "01b4fc350d1b1507fdc83e7b895534380fb8116e34f504c6221ce266c8d313c5",
-      "generatedAt": "2026-12-18T18:39:42+08:00",
+      "sha256": "6ce74adbe3c5e9ea84aff479360e89ca3d2b98cf68f5f36904ffcea426ed0a2a",
+      "generatedAt": "2026-12-22T14:50:17+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
