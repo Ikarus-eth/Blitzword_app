@@ -7,7 +7,7 @@ const fs=require('fs'),path=require('path');
 const NOW=Date.UTC(2026,11,12,3);
 function artus(jetXP=15124){
   const s=C.migrate(C.fresh());s.profile={name:'A',age:7,gender:'boy',heroClass:'Mage',heroIndex:0};s.assessment.done=true;
-  for(const m of A.Data.missions)if(!['jet-grows','toy-maker','blue-things'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
+  for(const m of A.Data.missions)if(!['jet-grows','toy-maker','blue-things','cloud-school','wide-sea'].includes(m.campaign))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
   Object.assign(s.dragon,{xp:87422,stage:3,evolutionSeen:3,growthOrigin:{stage:3,xp:70000}});
   // XP before 5 December is Pip's only; from 5 December it is Jet's too.
   s.rewards.xpDays={'2026-12-04':{total:9000,boost:0},'2026-12-05':{total:5000,boost:0},'2026-12-06':{total:jetXP-5000,boost:0}};

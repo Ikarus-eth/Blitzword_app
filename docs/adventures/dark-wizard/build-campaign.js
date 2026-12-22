@@ -158,10 +158,8 @@ const meta = {
     intro: 'The bird lives in an old tower by the sea. Read part 5.', ending: 'You read part 5! It is looking for one blue.' },
   'bt-home': { name: 'A Blue Like the Sky', place: 'Oren’s Tower', families: ['gale-falcon', 'hollow-owl'], goal: 'Give everything back.', item: 'Gus’s cup', symbol: 'star', chapterFinale: true,
     intro: 'Give the blue things back. Read the end of the little chapter.', ending: 'You finished the little chapter! Vorn is looking for the Sky Stone.' },
-  // Chapters 17 and 18 (21 December 2026): The School in the Clouds, and Across the Wide Sea. Earlier creatures that fit each place
-  // for now; at release the creatures from Artus's batch 4 vote that the text places join (cut out in approved-20261213, not yet in
-  // the roster): lion, giraffe, rhino, hippo (sc-dex, sc-beast); sloth (gs-tree); crocodile (gs-river); komodo (gs-island);
-  // kangaroo (gs-red); koala and pterodactyl (gs-song); T-Rex, ankylosaurus and pterodactyl (gs-storm).
+  // Chapters 17 and 18 (21 December 2026): The School in the Clouds, and Across the Wide Sea. The animals of
+  // the stories are Artus's batch 4 winners (approved-20261213, registered 22 December 2026); the other quests keep earlier ones.
   'sc-letter': { name: 'A Letter on the Wind', place: 'Grandma’s Garden', families: ['snow-owl', 'hazel-hare'], goal: 'Read the blue letter.', item: 'A letter from the sky', symbol: 'book',
     intro: 'A white owl has a letter for Artus. Read part 1 of chapter 17.', ending: 'You read part 1! You are invited to the School in the Clouds.' },
   'sc-hall': { name: 'The Sky Stone', place: 'The School in the Clouds', families: ['gale-falcon', 'cloud-yak'], goal: 'Meet Lady Gold.', item: 'A white feather', symbol: 'star',
@@ -170,25 +168,25 @@ const meta = {
     intro: 'A bell rings and rings in the morning. Read part 3.', ending: 'You read part 3! They think it is Max.' },
   'sc-library': { name: 'The Library at Night', place: 'The Library', families: ['hollow-owl', 'briar-bat'], goal: 'Find the Book of Sky Stones.', item: 'A big blue book', symbol: 'book',
     intro: 'The answer is always in the library. Read part 4.', ending: 'You read part 4! A grey bird comes to a window.' },
-  'sc-dex': { name: 'Dex Has a Secret', place: 'The Animal House', families: ['sun-tiger', 'guard-okapi'], goal: 'Follow Dex in the night.', item: 'A bottle of milk', symbol: 'key',
+  'sc-dex': { name: 'Dex Has a Secret', place: 'The Animal House', families: ['flame-lion', 'bell-giraffe'], goal: 'Follow Dex in the night.', item: 'A bottle of milk', symbol: 'key',
     intro: 'Where does Dex go at night? Read part 5.', ending: 'You read part 5! It is not Dex. But who is it?' },
   'sc-kai': { name: 'Kai’s Pocket', place: 'Max’s Room', families: ['chestnut-squirrel', 'velvet-shrew'], goal: 'Talk to Kai.', item: 'A stone made by hand', symbol: 'chest',
     intro: 'Max knows that blue light. Read part 6.', ending: 'You read part 6! Kai told Lady Gold everything.' },
-  'sc-beast': { name: 'Animal Day', place: 'The Green Cloud', families: ['storm-griffin', 'frost-bison'], goal: 'Keep the Sky Stone safe.', item: 'A school on the sea', symbol: 'water', chapterFinale: true,
+  'sc-beast': { name: 'Animal Day', place: 'The Green Cloud', families: ['bronze-rhino', 'lily-hippo'], goal: 'Keep the Sky Stone safe.', item: 'A school on the sea', symbol: 'water', chapterFinale: true,
     intro: 'It is Animal Day! Read the end of chapter 17.', ending: 'You finished chapter 17! Vorn has the Sky Stone.' },
   'gs-book': { name: 'The Book of Storms', place: 'The School on the Sea', families: ['wave-pelican', 'glacier-seal'], goal: 'Find a way to stop a storm.', item: 'The Book of Storms', symbol: 'book',
     intro: 'It rains every day. Read part 1 of chapter 18.', ending: 'You read part 1! Find three gifts.' },
-  'gs-tree': { name: 'The Oldest Tree', place: 'The Green Forest', families: ['vine-orangutan', 'rainbow-toucan'], goal: 'Find the oldest tree.', item: 'A slow leaf', symbol: 'leaf',
+  'gs-tree': { name: 'The Oldest Tree', place: 'The Green Forest', families: ['forest-sloth', 'rainbow-toucan'], goal: 'Find the oldest tree.', item: 'A slow leaf', symbol: 'leaf',
     intro: 'Fly across the wide sea. Read part 2.', ending: 'You read part 2! The first gift is a slow leaf.' },
-  'gs-river': { name: 'The Brown River', place: 'The River', families: ['river-platypus', 'lily-otter'], goal: 'Get across the river.', item: 'A boat made by hand', symbol: 'water',
+  'gs-river': { name: 'The Brown River', place: 'The River', families: ['river-crocodile', 'lily-otter'], goal: 'Get across the river.', item: 'A boat made by hand', symbol: 'water',
     intro: 'Storm wolves are coming. Read part 3.', ending: 'You read part 3! Nobody says good morning to a crocodile.' },
-  'gs-island': { name: 'The Black Island', place: 'The Black Island', families: ['echo-lizard', 'lava-triceratops'], goal: 'Keep the eggs safe.', item: 'Warm eggs', symbol: 'stone',
+  'gs-island': { name: 'The Black Island', place: 'The Black Island', families: ['sand-komodo', 'echo-lizard'], goal: 'Keep the eggs safe.', item: 'Warm eggs', symbol: 'stone',
     intro: 'An island of black rock is hot even at night. Read part 4.', ending: 'You read part 4! Jet is a real dragon.' },
-  'gs-red': { name: 'The Red Land', place: 'The Red Land', families: ['sand-meerkat', 'star-camel'], goal: 'Find the baby.', item: 'A red stone', symbol: 'star',
+  'gs-red': { name: 'The Red Land', place: 'The Red Land', families: ['red-kangaroo', 'star-camel'], goal: 'Find the baby.', item: 'A red stone', symbol: 'star',
     intro: 'Everything is red. Read part 5.', ending: 'You read part 5! The second gift is full of holding.' },
-  'gs-song': { name: 'A Very Soft Song', place: 'The Tall Trees', families: ['night-kiwi', 'gale-falcon'], goal: 'Hear the song to the end.', item: 'A soft song', symbol: 'lamp',
+  'gs-song': { name: 'A Very Soft Song', place: 'The Tall Trees', families: ['sleepy-koala', 'sky-pterodactyl'], goal: 'Hear the song to the end.', item: 'A soft song', symbol: 'lamp',
     intro: 'The koala sings all night. Read part 6.', ending: 'You read part 6! What is in the valley?' },
-  'gs-storm': { name: 'The Old Ones', place: 'The Valley of Old Things', families: ['crystal-stegosaurus', 'lava-triceratops'], goal: 'Give Vorn the three gifts.', item: 'The Sky Stone', symbol: 'star', finale: true,
+  'gs-storm': { name: 'The Old Ones', place: 'The Valley of Old Things', families: ['crystal-ankylosaurus', 'fire-t-rex'], goal: 'Give Vorn the three gifts.', item: 'The Sky Stone', symbol: 'star', finale: true,
     intro: 'The T-Rex looks at you with one gold eye. Read the end of the story.', ending: 'You read the whole story by yourself! The storm is asleep.' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
@@ -250,7 +248,7 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 // chapter 13 part 1 tells how Jet grew).
 // chapters 15 and 16, written 10 December 2026, live 13 December 2026 with 30 Codex pictures (parent: "Deploy"); mx-mon-b was flagged
 // (Max's hand) and not kept, so that story shows mx-mon-a until a picture exists.
-const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75];
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75, 17, 18];
 const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];

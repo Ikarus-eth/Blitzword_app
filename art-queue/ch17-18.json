@@ -1,0 +1,1373 @@
+{
+  "batch": "ch17-18",
+  "for": "claude/ch17-18-story",
+  "output": {
+    "width": 1248,
+    "height": 832,
+    "quality": 84
+  },
+  "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet. Sunny is the little gold baby dragon in sk-hatch-a (a little bigger now). Gus (H) is the friendly giant farmer. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy the letters or labels from the reference sheet. Characters: Artus (C) curly ginger hair, red scarf, armour. Pip (D) big orange dragon with brown saddle; flies with big wings with gold edges; Pip is always the biggest dragon. JET in chapters 17 and 18 has grown up: use jr-hop-b and jet-stage-2, NOT the small Jet (E): a red-orange dragon with a cream belly, cream horns, leaf-green wings and amber eyes, big enough to carry Artus, always with Grandma’s old brown saddle, still clearly smaller than Pip. Grandma (F) old pink dragon with glasses and a yellow scarf, always a dragon. Oren (G) old wizard in a blue starry robe and pointed hat, with a staff. RUBI the big red dragon in B, queen of the sky dragons. VORN: use the picture vorn: a huge, long, thin storm dragon, dark blue-grey scales, cold silver eyes, torn wing edge, lightning sparks around his horns; he no longer wears a black stone. MAX: use max-new (white shirt, brown jacket, brown trousers, brown boots, small grey bag), BUT both of his hands are now normal and clean; never paint his hand black. SCHOOL IN THE CLOUDS: once sc-letter-b exists, its towers, bridges and flags look like that picture; the children wear sky-blue school cloaks. New school characters: use their portraits (lady-gold, mila, kai, dex, old-green-dragon). NEW ANIMALS: use the attached creature picture for each new animal. THE STORM BIRD: once bt-trap-b exists, the grey bird looks exactly like it.",
+  "globalReferences": [
+    "docs/adventures/dark-wizard/references-ch11-12.png"
+  ],
+  "items": [
+    {
+      "id": "bt-cup-a",
+      "out": "assets/adventures/dark-wizard/bt-cup-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Gus’s farm kitchen in the morning. Gus, the friendly giant farmer in green dungarees and a straw hat, looks under his big kitchen table, very worried; one of his big boots is in his hand. Artus and Jet stand by the open window, where there is only a little rain water. Through the window, far over the sea, a small grey cloud. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Gus the giant looking under a table",
+        "Artus",
+        "Jet",
+        "an open window with no cup",
+        "a small grey cloud far away"
+      ],
+      "mustNotShow": [
+        "Pip",
+        "a blue cup"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9ef4edde369487f2478d803fb8210790b1fe2a5eb92212b5ad2b201d230cc579",
+      "generatedAt": "2026-12-22T01:08:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-cup-b",
+      "out": "assets/adventures/dark-wizard/bt-cup-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grandma’s garden. Grandma, the old pink dragon, lifts a flower pot and looks under it, wearing old brown glasses. Old Max comes up the hill, out of breath, his empty hands open. Artus sits on the grass, thinking hard, chin in his hand; Jet jumps round and round with joy behind him. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Grandma the pink dragon looking under a flower pot",
+        "Max out of breath",
+        "Artus thinking on the grass",
+        "Jet jumping"
+      ],
+      "mustNotShow": [
+        "blue glasses",
+        "blue boat"
+      ],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "33c29eb88440aaca902c319767486ff891da602380891912485822b775bb30fc",
+      "generatedAt": "2026-12-22T01:11:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-sunny-a",
+      "out": "assets/adventures/dark-wizard/bt-sunny-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/sk-hatch-a.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grandma’s warm kitchen. Sunny, the little gold baby dragon, sits proudly next to her bed by the fire, which is full of gold things: a gold spoon, gold buttons, a gold key, an old gold watch, gold paper, a gold coin. Artus holds a pencil and a paper list. Jet has fallen over laughing on the floor. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Sunny next to a bed full of gold things",
+        "Artus with a pencil and a list",
+        "Jet on his back laughing"
+      ],
+      "mustNotShow": [
+        "anything blue",
+        "writing that can be read"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "153535bab8dde3f05efa56757c99f2651f8b8593ae65cc7ba64b9b2c6f83daf0",
+      "generatedAt": "2026-12-22T01:13:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-sunny-b",
+      "out": "assets/adventures/dark-wizard/bt-sunny-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/mx-sun-b.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Max’s little room in Oren’s tower. The big red panda sleeps on Max’s bed. Jet has just pulled his head out from under the bed, with a sock stuck on his horn. Under the bed: a huge pile of socks. Old Max stands at the door laughing. Artus kneels on the floor, holding up a tiny grey feather from the window. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "red panda asleep on the bed",
+        "Jet with a sock on his horn",
+        "lots of socks under the bed",
+        "Max laughing",
+        "Artus holding a small grey feather"
+      ],
+      "mustNotShow": [
+        "anything blue"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "94456375259cb027c14e42b45e55f60b0bcbd8691f6df0e46d935c28fb2fb571",
+      "generatedAt": "2026-12-22T01:15:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-feather-a",
+      "out": "assets/adventures/dark-wizard/bt-feather-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "The room at the top of Oren’s tower, full of books. Oren, the old wizard in his blue starry robe, holds a tiny grey feather up to his nose, very serious. His pointed hat lies on the table with a small shining sky-blue glass star on its front. Artus and Jet listen. Through the window, far over the sea, the grey cloud. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Oren holding a small grey feather",
+        "pointed hat with a sky-blue glass star on the table",
+        "Artus",
+        "Jet",
+        "grey cloud through the window"
+      ],
+      "mustNotShow": [
+        "the bird"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2e360ea5544987d590f76b711cedb5acd446e98b1e932cef672d95382c6293b3",
+      "generatedAt": "2026-12-22T01:16:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-feather-b",
+      "out": "assets/adventures/dark-wizard/bt-feather-b.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Fields by the sea under a grey sky, rain coming. A small grey storm bird, smaller than a hand, with soft cloud-grey feathers and two tiny bright white-blue eyes like little bits of lightning, flies low and fast with a small sky-blue glass star in its mouth, towards an old broken white tower on high black rocks in the sea. Jet flies after it, just too late, as it turns. Artus runs across the field below. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "small grey bird with a blue star in its mouth",
+        "Jet flying after it",
+        "Artus running",
+        "old white tower on rocks in the sea"
+      ],
+      "mustNotShow": [
+        "Pip"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bb4c6d9f13485a10f092189e0ac820800ef72aaed0400bfd2337118cf760b34f",
+      "generatedAt": "2026-12-22T01:17:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-trap-a",
+      "out": "assets/adventures/dark-wizard/bt-trap-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/sk-hatch-a.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grandma’s garden at night under the moon. A big blue bowl sits on the garden wall, with a little bell on a long string. Behind the bushes hide Artus, Jet and Sunny; Sunny sleeps on Artus’s foot, and Jet’s long red tail sticks out of the bush like a snake. On the wall next to the bowl sits a small grey storm bird, smaller than a hand, with soft cloud-grey feathers and two tiny bright white-blue eyes like little bits of lightning. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "blue bowl on a wall with a bell and a string",
+        "Artus, Jet and Sunny hiding behind a bush",
+        "Jet’s tail sticking out",
+        "the small grey bird on the wall"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "3edd8c70b722cc9d846d169cfbd492c7b85b1f57cf572a0ad17897c043e3e81c",
+      "generatedAt": "2026-12-22T13:49:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-trap-b",
+      "out": "assets/adventures/dark-wizard/bt-trap-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/sk-hatch-a.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Grandma’s garden at night. Sunny, the little gold baby dragon, gently holds the small grey storm bird in her two front feet on the garden wall, next to the blue bowl. Artus bends down and talks to the bird kindly; Jet looks over his shoulder. Grandma, the old pink dragon, comes with a light. The bird is a small grey storm bird, smaller than a hand, with soft cloud-grey feathers and two tiny bright white-blue eyes like little bits of lightning; it looks cold and afraid. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Sunny holding a small grey bird gently",
+        "Artus talking to the bird",
+        "Grandma with a light",
+        "Jet",
+        "blue bowl"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1eb8dd86cc9d4e629b4199627952ab9ca7162b799d9b011f60e8f8ddeea16d68",
+      "generatedAt": "2026-12-22T13:50:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-tower-a",
+      "out": "assets/adventures/dark-wizard/bt-tower-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "The single round room at the top of an old broken white tower by the sea; wind and grey light come through broken windows. In the middle is a big nest made of soft grey clouds. All around it on the floor lie hundreds of blue things: a big blue cup, blue glasses, a little blue wooden boat, a sky-blue glass star, blue buttons, blue shoes, blue glass from the beach, a blue bottle, a blue toy car, dry blue flowers. Artus and Jet look at it all, mouths open. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "old round tower room with broken windows",
+        "big nest of grey clouds",
+        "hundreds of blue things on the floor",
+        "Artus and Jet amazed"
+      ],
+      "mustNotShow": [
+        "the bird"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "85239576cc4f6f20d31a29b5fecffe5fff5f4afd10f3783d49a4459eb092e8d5",
+      "generatedAt": "2026-12-22T13:51:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-tower-b",
+      "out": "assets/adventures/dark-wizard/bt-tower-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/bt-tower-a.webp",
+        "assets/adventures/dark-wizard/bt-trap-b.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "In the same tower room, seen from above: the blue things lie in long careful rows across the floor, each row going from blue that is almost white to blue that is almost black. Artus kneels and looks along the rows, thinking. Outside the broken window, on the broken roof, sits the small grey storm bird, alone, watching. The bird is a small grey storm bird, smaller than a hand, with soft cloud-grey feathers and two tiny bright white-blue eyes like little bits of lightning. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "blue things in long rows from light to dark",
+        "Artus kneeling and thinking",
+        "the small grey bird alone on the broken roof"
+      ],
+      "mustNotShow": [
+        "Pip inside the room"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "448de0ef062dcd634ad7a6d94af65a9b71508bbc7bc8a79336e45fbeeef56de6",
+      "generatedAt": "2026-12-22T13:53:31+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-home-a",
+      "out": "assets/adventures/dark-wizard/bt-home-a.webp",
+      "references": [
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Gus’s farm kitchen. Gus the giant sits on the floor holding his big blue cup like a baby, very happy, and pours milk for everybody. Pip pushes his big orange head in through the door to get a drink too. Artus and Jet laugh. Grandma wears her blue glasses. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Gus on the floor holding a big blue cup",
+        "Pip’s head through the door",
+        "Artus",
+        "Jet",
+        "Grandma with blue glasses"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c67a8dbdd07ca7766df091b7d7ae72e20cc6b98648829243d3c68be9ab8ad262",
+      "generatedAt": "2026-12-22T13:54:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "bt-home-b",
+      "out": "assets/adventures/dark-wizard/bt-home-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/evolution/jet-stage-1.webp"
+      ],
+      "prompt": "Evening on the roof of Oren’s tower. Artus sits between old Max and Oren; Oren’s hat has its sky-blue glass star again. The sun goes down over the sea. Far away at the end of the sky, a grey cloud waits. Max looks at it, worried. Jet is still BIG JET here, exactly like jet-stage-1: no saddle, nobody rides him, smaller than Pip.",
+      "mustShow": [
+        "Artus between Max and Oren on a tower roof",
+        "sunset over the sea",
+        "a grey cloud far away",
+        "blue star on Oren’s hat"
+      ],
+      "mustNotShow": [
+        "the bird",
+        "Vorn"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "34b8b44bbaafec7dba43f06f105390bbcb284abcbace031dbbeb5d0857fc905c",
+      "generatedAt": "2026-12-22T13:55:52+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "lady-gold",
+      "out": "assets/adventures/dark-wizard/lady-gold.webp",
+      "references": [],
+      "prompt": "Lady Gold, the head teacher of the School in the Clouds, full body, on a plain warm cream background: a tall, very old woman with white hair in a high bun, a long pale sky-blue dress with gold edges, a slim silver staff in one hand, and a little gold bird sitting on her shoulder. A kind but strict face, like a grandma who is also a queen.",
+      "mustShow": [
+        "tall old woman full body",
+        "pale sky-blue dress",
+        "little gold bird on her shoulder",
+        "silver staff"
+      ],
+      "mustNotShow": [
+        "any dragon",
+        "other people"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "de3094b3c3e19efb960fa3eaf64cb55f26f66052ead9a03ec675abd1577f2ed2",
+      "generatedAt": "2026-12-22T13:56:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "mila",
+      "out": "assets/adventures/dark-wizard/mila.webp",
+      "references": [],
+      "prompt": "Mila, a girl of about nine at the School in the Clouds, full body, on a plain warm cream background: long straight black hair, bright curious eyes, a sky-blue school cloak over a white shirt and a grey skirt, her arms full of old books, one pencil behind her ear. She looks clever and very interested in everything.",
+      "mustShow": [
+        "girl full body",
+        "long black hair",
+        "arms full of books",
+        "sky-blue school cloak"
+      ],
+      "mustNotShow": [
+        "any dragon",
+        "other people"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "a5119be031f9bc38aab12eba1f2d42a6c94fc7e5c86a2193d90ae97084a42f83",
+      "generatedAt": "2026-12-22T13:57:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "kai",
+      "out": "assets/adventures/dark-wizard/kai.webp",
+      "references": [],
+      "prompt": "Kai, a small, shy boy of about eight at the School in the Clouds, full body, on a plain warm cream background: big ears, red cheeks, short untidy brown hair, a sky-blue school cloak that is a little too big for him, hands deep in his pockets, looking down at the floor.",
+      "mustShow": [
+        "small boy full body",
+        "big ears",
+        "hands in pockets",
+        "sky-blue school cloak"
+      ],
+      "mustNotShow": [
+        "any dragon",
+        "other people"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "8da539a29ac0e1f3b0c6ddf3696939b3a0d42dd335121dd81e06a75ef69fb30a",
+      "generatedAt": "2026-12-22T13:58:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "dex",
+      "out": "assets/adventures/dark-wizard/dex.webp",
+      "references": [],
+      "prompt": "Dex, a tall boy of about ten at the School in the Clouds, full body, on a plain warm cream background: short gold hair, a proud chin, a sky-blue school cloak with the collar up, arms crossed. He looks proud, but there is a little straw from an animal house on his boots.",
+      "mustShow": [
+        "tall boy full body",
+        "gold hair",
+        "arms crossed",
+        "sky-blue school cloak"
+      ],
+      "mustNotShow": [
+        "any dragon",
+        "other people"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "3d87d6c24fe02ddccd99309c146186221d5ad7f2d70354bed3883f89610ad46a",
+      "generatedAt": "2026-12-22T13:58:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "old-green-dragon",
+      "out": "assets/adventures/dark-wizard/old-green-dragon.webp",
+      "references": [],
+      "prompt": "The old green dragon who teaches flying at the School in the Clouds, full body, on a plain warm cream background: a big, very old dark-green dragon with grey whiskers, many old scars, and only one eye (the other eye is closed with an old scar). He sits like a strict old teacher.",
+      "mustShow": [
+        "old green dragon",
+        "only one eye"
+      ],
+      "mustNotShow": [
+        "other dragons",
+        "people"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "51d63bfa516759cdc3c40ed99634b5701c6977d989f4ad548ad3c5146f33efe6",
+      "generatedAt": "2026-12-22T13:59:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-letter-a",
+      "out": "assets/adventures/dark-wizard/sc-letter-a.webp",
+      "references": [
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Grandma’s sunny garden in the middle of the day. Artus rides Jet, with Grandma’s old brown saddle, round an apple tree. A big white owl flies over them and lets a blue letter fall right onto Artus’s head; Artus looks up, surprised. Grandma, the old pink dragon with glasses and a yellow scarf, stands at the kitchen door with a cup of tea.",
+      "mustShow": [
+        "Artus riding Jet with a saddle",
+        "big white owl",
+        "blue letter falling on Artus",
+        "Grandma the pink dragon with a cup"
+      ],
+      "mustNotShow": [
+        "Pip",
+        "Max",
+        "writing on the letter"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9d3e77e1c9e55bf57cc57f645f56fc93ab4252f65f301d20a2d384aa0668b1b1",
+      "generatedAt": "2026-12-22T14:01:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-letter-b",
+      "out": "assets/adventures/dark-wizard/sc-letter-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "High over a white sea of clouds under a blue sky. Artus rides Jet with the saddle. Next to them flies Pip, the big orange dragon, with old Oren and old Max on his back. Ahead, on the biggest cloud, is the School in the Clouds: tall white towers, long white bridges between them, flags of many colours, windows that shine like gold. Far away at the edge of the white sea is one small grey cloud.",
+      "mustShow": [
+        "the school on a cloud with towers and bridges",
+        "Artus on Jet",
+        "Pip carrying Oren and Max",
+        "a small grey cloud far away"
+      ],
+      "mustNotShow": [
+        "writing on the flags"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0a0cbffb8af27f49f62d03c010ca66878168fcea5ccb297c9ab6d71a891ead58",
+      "generatedAt": "2026-12-22T14:02:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-hall-a",
+      "out": "assets/adventures/dark-wizard/sc-hall-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp"
+      ],
+      "prompt": "Inside the big hall of the School in the Clouds, under a high glass roof. In the middle stands the Sky Stone: a stone as big as a door, sky-blue, with a soft light coming out of it. Lady Gold stands by it with her gold bird. A tall boy with gold hair, Dex, points at old Max and shouts; other children in sky-blue school cloaks turn to look. Max looks down at his boots. Near Artus stand Mila with her books and small Kai, who looks at the floor. Oren is next to Max.",
+      "mustShow": [
+        "big blue glowing Sky Stone",
+        "Lady Gold",
+        "Dex pointing at Max",
+        "Max looking down",
+        "Mila",
+        "Kai",
+        "Artus"
+      ],
+      "mustNotShow": [
+        "Pip",
+        "Jet"
+      ],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "22739a5c25a1de739461e219720d309b56a921af62ce7219f00b8d7714749371",
+      "generatedAt": "2026-12-22T14:04:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-hall-b",
+      "out": "assets/adventures/dark-wizard/sc-hall-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp"
+      ],
+      "prompt": "Max’s classroom in the afternoon, the door sign shows only a picture of a hammer, no words. Old Max sits at a big wooden table full of pieces of wood and tools. Small Kai holds up a little bird he made of wood, with wings and two round eyes, and smiles for the first time. Artus holds up his own wooden bird, which is a lot worse, and laughs. Through the window: white clouds.",
+      "mustShow": [
+        "Max at a table with tools",
+        "Kai holding a small wooden bird and smiling",
+        "Artus with a worse wooden bird"
+      ],
+      "mustNotShow": [
+        "magic light",
+        "Jet",
+        "Pip"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "5df2881b74e3d15cff1fcf934633e81a296a4026cadbb7ae97ef80f2d6c6bd55",
+      "generatedAt": "2026-12-22T14:06:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-gone-a",
+      "out": "assets/adventures/dark-wizard/sc-gone-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/sc-hall-a.webp"
+      ],
+      "prompt": "Early morning in the big hall. Lady Gold, her face white, points at a hole as big as an egg in the side of the blue Sky Stone; a little blue dust lies on the floor below it. Children stand around in night clothes, worried. Mila looks at the hole. At the very back, small Kai stands in his night clothes with his hands deep in his pockets. Through the big window, the tops of the towers are in the clouds.",
+      "mustShow": [
+        "Sky Stone with a hole",
+        "blue dust on the floor",
+        "Lady Gold",
+        "children in night clothes",
+        "Kai at the back with hands in pockets"
+      ],
+      "mustNotShow": [
+        "Dex",
+        "Max",
+        "Jet"
+      ],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2f969ef5e696bde49e1b114d74d6dce2255ad67efcf225d4677d10b4ac89fe8e",
+      "generatedAt": "2026-12-22T14:08:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-gone-b",
+      "out": "assets/adventures/dark-wizard/sc-gone-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Evening on the roof of the School in the Clouds. Artus, Jet and Mila sit together; Mila writes clues in a book on her legs, Jet puts his big head close to look. Far away, the grey cloud is bigger now and closer, darker at its edges.",
+      "mustShow": [
+        "Artus",
+        "Jet",
+        "Mila writing in a book",
+        "a big grey cloud in the distance"
+      ],
+      "mustNotShow": [
+        "writing that can be read",
+        "Pip"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "11e3a04e6e6dacf98b9362adbb6f953fef77d329ed51ef69bf133487ad3567c1",
+      "generatedAt": "2026-12-22T14:10:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-library-a",
+      "out": "assets/adventures/dark-wizard/sc-library-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/mila.webp"
+      ],
+      "prompt": "The school library at night: books from the floor to the high roof, a moving staircase. Artus and Mila, in their socks, hide behind a tall bookshelf with a big blue book. A small figure in a long grey coat, with a hat pulled down so the face cannot be seen, walks past them carrying a little light; a blue glow comes from its coat pocket.",
+      "mustShow": [
+        "Artus and Mila hiding behind a bookshelf",
+        "small figure in a long grey coat and hat, face hidden",
+        "blue glow from a pocket"
+      ],
+      "mustNotShow": [
+        "the face of the figure",
+        "Jet",
+        "writing on the books"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fdef638bb63c50d25ba7bc520ee38e8bd2d79e05468fcef96542ceb20cde9b57",
+      "generatedAt": "2026-12-22T14:11:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-library-b",
+      "out": "assets/adventures/dark-wizard/sc-library-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/sc-letter-b.webp",
+        "assets/adventures/dark-wizard/bt-trap-b.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Night at the School in the Clouds. Jet lies awake on the roof of the hall, watching. Across from him is a tall tower; at the fourth window from the top, which has broken glass at the top, a small hand holds out something blue and glowing. The little grey storm bird from bt-trap-b takes it. Far away, the grey cloud waits under the moon.",
+      "mustShow": [
+        "Jet on a roof at night",
+        "a window with broken glass",
+        "a little grey bird taking something blue from a hand"
+      ],
+      "mustNotShow": [
+        "the face of the person at the window",
+        "Artus"
+      ],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8d9d63e56ab1a93b7f81945087ac0d5e264c3b9eb8546a5dd8f5a13e022944ac",
+      "generatedAt": "2026-12-22T14:12:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-dex-a",
+      "out": "assets/adventures/dark-wizard/sc-dex-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/enemies/approved-20261213/hippo.png",
+        "assets/enemies/approved-20261213/lion.png",
+        "assets/enemies/approved-20261213/giraffe.png",
+        "assets/enemies/approved-20261213/rhino.png"
+      ],
+      "prompt": "Inside the warm animal house at the bottom of the school, at night, lit by a lamp. Dex sits on an old chair by a little pool and gives a big bottle of milk to Button, a baby hippo, singing softly to her. Around them: the old lion, sleeping on the grass, with a little grey in the gold around his face, a giraffe whose head goes out of a window in the roof, and a big rhino. Artus and Mila peek round the door. Button is a baby, much smaller than the hippo in her reference. The lion is a golden lion with a huge flowing fiery-gold mane, exactly like its reference picture lion.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The giraffe is a slim young giraffe with orange-brown patches and a small red ribbon on her neck, exactly like its reference picture giraffe.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The rhino is a big grey rhino wearing old bronze armour plates and a red saddle cloth, exactly like its reference picture rhino.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The hippo is a round pink-purple hippo with a pink water-lily flower behind one ear, exactly like its reference picture hippo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Dex feeding a baby hippo with a milk bottle",
+        "old lion",
+        "giraffe with its head through a roof window",
+        "rhino",
+        "Artus and Mila at the door"
+      ],
+      "mustNotShow": [
+        "Jet",
+        "Kai"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f5f914c92daf78f0b946ceae635ff4174c7fefd06bc25553dc8b70eade1f0888",
+      "generatedAt": "2026-12-22T14:15:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-dex-b",
+      "out": "assets/adventures/dark-wizard/sc-dex-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/dex.webp"
+      ],
+      "prompt": "Oren’s classroom. Cups, books, chairs and Oren’s pointed starry hat fly round and round the room in a circle, like birds. The children in sky-blue cloaks cheer for Kai, who stands in the middle smiling; a little blue light shines through his coat pocket. Artus looks at the blue light. At the door stands old Max, his face white.",
+      "mustShow": [
+        "things flying round the room in a circle",
+        "Kai in the middle",
+        "blue light through his pocket",
+        "Max at the door",
+        "Artus"
+      ],
+      "mustNotShow": [
+        "Jet",
+        "Pip"
+      ],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "788ee2327a08b97198712ef08c8ead4cec59e995854d8a64a16ec877ec0e3f67",
+      "generatedAt": "2026-12-22T14:17:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-kai-a",
+      "out": "assets/adventures/dark-wizard/sc-kai-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp"
+      ],
+      "prompt": "Max’s classroom in the late afternoon. Small Kai sits on a bench and cries; in his open hand is one little glowing blue piece of stone. Old Max sits next to him, kind and serious, his clean hand on Kai’s shoulder. Artus stands near them. On the table lies a little wooden boat cut in half.",
+      "mustShow": [
+        "Kai crying with one glowing blue stone piece in his hand",
+        "Max sitting next to Kai",
+        "Artus",
+        "boat cut in half"
+      ],
+      "mustNotShow": [
+        "Jet",
+        "Pip",
+        "Lady Gold"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6dff3727c25ae71b4fdd495d6a5a6ef8386bab748627c4895fe7eb5d5f91b5ed",
+      "generatedAt": "2026-12-22T14:19:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-kai-b",
+      "out": "assets/adventures/dark-wizard/sc-kai-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp"
+      ],
+      "prompt": "Evening, by candlelight, in Max’s classroom. Old Max carefully paints a piece of glass with blue paint so it looks just like a glowing piece of the Sky Stone; a small candle shines behind it. Kai and Artus watch, amazed.",
+      "mustShow": [
+        "Max painting a piece of glass blue",
+        "candle light",
+        "Kai and Artus watching"
+      ],
+      "mustNotShow": [
+        "magic sparks",
+        "Jet"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "08c5b8223facdae07623e07afc1cfc45a3b95661133e30148e84ca1727937724",
+      "generatedAt": "2026-12-22T14:20:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-beast-a",
+      "out": "assets/adventures/dark-wizard/sc-beast-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/old-green-dragon.webp",
+        "assets/enemies/approved-20261213/hippo.png",
+        "assets/enemies/approved-20261213/rhino.png",
+        "assets/adventures/dark-wizard/sc-letter-b.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Animal Day on a big green cloud in front of the School in the Clouds, under a bright blue sky, with flags and a table of cakes. Dex holds Button the baby hippo and sings; the big rhino in armour runs away from a tiny brown mouse held by a very small boy. Above, Artus rides Jet through golden rings of cloud while Jet breathes a ring of green fire; the old green dragon with one eye watches. At the edge of the sky, a black cloud is coming. The rhino is a big grey rhino wearing old bronze armour plates and a red saddle cloth, exactly like its reference picture rhino.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The hippo is a round pink-purple hippo with a pink water-lily flower behind one ear, exactly like its reference picture hippo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Dex with the baby hippo",
+        "rhino running from a tiny mouse",
+        "Artus on Jet flying through gold rings of cloud",
+        "old one-eyed green dragon",
+        "black cloud coming"
+      ],
+      "mustNotShow": [
+        "Vorn",
+        "writing on the flags"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7032ec21b98850374f30a0a78879355c64a60de927bd634fd5fad09d659f47e5",
+      "generatedAt": "2026-12-22T14:21:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "sc-beast-b",
+      "out": "assets/adventures/dark-wizard/sc-beast-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/vorn.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "The School in the Clouds has just come down flat on the sea with a huge splash; water goes up around the white towers, but the school is in one piece and floats like a boat. Pip and Jet hold up two towers. Lady Gold and Oren stand on a balcony with their staffs raised. High in the black storm above, Vorn flies away with the big glowing blue Sky Stone in his claws.",
+      "mustShow": [
+        "the school on the sea with a big splash",
+        "Pip and Jet holding towers",
+        "Lady Gold and Oren with staffs",
+        "Vorn flying away with the blue Sky Stone"
+      ],
+      "mustNotShow": [
+        "the school broken into pieces"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1bd4ad009464e20d404ba81277dda2b2eba558418bf1b5cedcae68ec9a026923",
+      "generatedAt": "2026-12-22T14:23:23+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-book-a",
+      "out": "assets/adventures/dark-wizard/gs-book-a.webp",
+      "references": [
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp"
+      ],
+      "prompt": "The wet library of the school on the sea, rain running down the windows. Mila sits on the floor next to a pile of old books and holds up a little old book that is grey and soft, like a piece of cloud. Artus, old Max and small Kai listen to her, very serious.",
+      "mustShow": [
+        "Mila holding up a small grey book",
+        "pile of old books",
+        "Artus",
+        "Max",
+        "Kai",
+        "rain on the windows"
+      ],
+      "mustNotShow": [
+        "writing that can be read",
+        "Jet",
+        "Pip"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7e6c152185f2987abee2e4ed684e9b25a11ffc352c42ac8bec63c913313878d1",
+      "generatedAt": "2026-12-22T14:24:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-book-b",
+      "out": "assets/adventures/dark-wizard/gs-book-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Morning rain on the wet roof of the school on the sea. Artus sits on Jet with the saddle; old Max and Kai sit on Pip. Dex gives Kai his warm coat. Mila waves. Rubi, the big red queen dragon, with holes in her red wings, puts her head close to Pip. Lady Gold and Oren stand behind the children.",
+      "mustShow": [
+        "Artus on Jet",
+        "Max and Kai on Pip",
+        "Dex giving Kai a coat",
+        "Mila waving",
+        "Rubi the big red dragon"
+      ],
+      "mustNotShow": [
+        "Vorn"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e86aba52c3afbd1d40c9ce532fa188ee208378076e8cb80c73f7f0176a332274",
+      "generatedAt": "2026-12-22T14:26:23+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-tree-a",
+      "out": "assets/adventures/dark-wizard/gs-tree-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/sloth.png",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "A hot green rainforest with flowers as big as plates. The oldest tree, as wide as a house, goes up into the green. High on a long branch, a sloth hangs by her feet, head down, asleep. Jet hovers in the air with his nose right next to the sloth’s face. Below, Kai points up; Artus, old Max and big Pip look up from the roots. The sloth is a shaggy brown sloth with a leaf crown and a green fringed shawl with wooden beads, exactly like its reference picture sloth.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "huge old tree",
+        "sloth hanging head down from a branch",
+        "Jet nose to nose with the sloth",
+        "Kai pointing",
+        "Artus",
+        "Max",
+        "Pip"
+      ],
+      "mustNotShow": [
+        "crocodile"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4f9ffd9edf67c1fd9b704a067a717192adaa93c77e3bcb110e5e74540730c31d",
+      "generatedAt": "2026-12-22T14:28:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-tree-b",
+      "out": "assets/adventures/dark-wizard/gs-tree-b.webp",
+      "references": [
+        "assets/enemies/approved-20261213/sloth.png",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Moonlight in the rainforest under the oldest tree. The sloth has come down and, with her long arms, gives Kai a green leaf with a little silver light in it. Old Max sits very still against the tree. Big orange Pip sleeps like a hill. Jet is asleep with one eye half open. Artus sits up, rubbing his leg. The sloth is a shaggy brown sloth with a leaf crown and a green fringed shawl with wooden beads, exactly like its reference picture sloth.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "sloth giving a glowing leaf to Kai",
+        "Max sitting still",
+        "Pip asleep",
+        "Jet",
+        "Artus",
+        "moon"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b393e79f914b9e0f0d77736ed38a8cbdfe5a1b868c2c82a5cebd20f4a6a68efb",
+      "generatedAt": "2026-12-22T14:29:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-river-a",
+      "out": "assets/adventures/dark-wizard/gs-river-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/crocodile.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "A wide, fast brown river at the edge of the forest under a dark storm sky. Grey wolves made of cloud, with eyes like lightning, run out of the trees in the distance. Old Max builds a rough boat of logs tied with long green plants, using his tools; Artus and Kai carry logs; Pip pulls down long plants with his teeth; Jet holds logs with his claws. In the water nearby, only the yellow eyes and back of a crocodile show. The crocodile is a long olive-green crocodile with yellow eyes, exactly like its reference picture crocodile.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Max building a log boat",
+        "Artus and Kai carrying logs",
+        "Pip and Jet helping",
+        "storm wolves made of cloud",
+        "crocodile eyes in the water"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f3a4b01a1ff777362cb27ec0200b55414b8dc6537be8397eee3679e58e6d5b95",
+      "generatedAt": "2026-12-22T14:32:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-river-b",
+      "out": "assets/adventures/dark-wizard/gs-river-b.webp",
+      "references": [
+        "assets/enemies/approved-20261213/crocodile.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "In the middle of the fast brown river, Artus, old Max and Kai ride on the back of the big crocodile, holding on, very wet. Kai holds a green glowing leaf high over his head. Pieces of a broken log boat float behind them. Jet and Pip swim after them. The crocodile is a long olive-green crocodile with yellow eyes, exactly like its reference picture crocodile.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Artus, Max and Kai on the crocodile’s back",
+        "Kai holding a glowing leaf high",
+        "broken boat logs",
+        "Jet and Pip swimming"
+      ],
+      "mustNotShow": [
+        "storm wolves in the water"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8a77813b8fc5685176644389093dbd9de1530eddd20e44f830a803d3e3e4c61b",
+      "generatedAt": "2026-12-22T14:33:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-island-a",
+      "out": "assets/adventures/dark-wizard/gs-island-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/komodo.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "An island of black rock in the evening, smoke rising from a mountain in the middle. On the black sand beach, many komodo dragons lie on the rocks and laugh slowly. The biggest, oldest komodo looks at Jet’s wings with wise old eyes. Jet sits a little apart, sad, a thin green smoke coming from his nose; Artus sits next to him with an arm round his neck. Max, Kai and Pip stand behind. The komodo is a big brown komodo dragon with a red and orange patterned cloth over its back and a long forked tongue, exactly like its reference picture komodo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "black sand beach with smoke from a mountain",
+        "komodo dragons laughing",
+        "big old komodo",
+        "Jet sad with green smoke",
+        "Artus next to Jet"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b56315b5ee6d2240b83af5a84dd839d217d3e301b2cd837f732b8db81aaa4299",
+      "generatedAt": "2026-12-22T14:35:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-island-b",
+      "out": "assets/adventures/dark-wizard/gs-island-b.webp",
+      "references": [
+        "assets/enemies/approved-20261213/komodo.png",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "A stormy night on the black island. Jet flies low over the rocks and breathes a warm green and gold fire all round holes full of komodo eggs, keeping the sea water back. Big Pip makes a wall with his body against the waves. Artus and Kai carry eggs up the beach to a high cave. Komodo mothers watch. The komodo is a big brown komodo dragon with a red and orange patterned cloth over its back and a long forked tongue, exactly like its reference picture komodo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Jet breathing green-gold fire round eggs",
+        "Pip as a wall against waves",
+        "Artus and Kai carrying eggs",
+        "komodo mothers"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "80e5c2a7a19a939716516b401fafaa3e5d5d7db2ead9e6e2596794d838959304",
+      "generatedAt": "2026-12-22T14:37:16+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-red-a",
+      "out": "assets/adventures/dark-wizard/gs-red-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/kangaroo.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "A red desert under a hot sun: red sand, red rocks, red hills. By a little water hole, a mother kangaroo calls sadly. Her pouch is empty except for a round red stone with a soft light. Artus, old Max and Kai stand with her. High above, Pip and Jet fly over the red hills, looking. Max points to little marks in the sand. The kangaroo is a red-brown kangaroo with a big pouch, exactly like its reference picture kangaroo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "red desert",
+        "mother kangaroo with an empty pouch and a glowing red stone",
+        "Artus, Max and Kai",
+        "Pip and Jet flying high",
+        "small marks in the sand"
+      ],
+      "mustNotShow": [
+        "a baby in the pouch"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bebda966764da4a08d326902108be0ebf824c39b6571336029105d0bb0d0f3c0",
+      "generatedAt": "2026-12-22T14:38:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-red-b",
+      "out": "assets/adventures/dark-wizard/gs-red-b.webp",
+      "references": [
+        "assets/enemies/approved-20261213/kangaroo.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Between two big red rocks, Kai comes up out of a deep hole on a rope, covered in red dust, holding a baby kangaroo with big ears and big eyes. Old Max and Artus pull the rope. Behind them, the mother kangaroo jumps very high for joy. The kangaroo is a red-brown kangaroo with a big pouch, exactly like its reference picture kangaroo.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Kai coming out of a hole on a rope",
+        "baby kangaroo in Kai’s arms",
+        "Max and Artus pulling the rope",
+        "mother kangaroo jumping high"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1af69c941f10c193d4906d3ae1bf49e021970f47f04e90d84729bfce56491be3",
+      "generatedAt": "2026-12-22T14:40:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-song-a",
+      "out": "assets/adventures/dark-wizard/gs-song-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/koala.png",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "Night under a sky full of stars, at the edge of the red land, among tall grey-green trees. At the very top of one tree, a koala sings softly with her eyes half closed. Below, Artus, Jet and Pip are fast asleep, and old Max sleeps with his hat over his face. Only Kai sits awake at the bottom of the tree, listening, smiling. The koala is a soft grey koala with big round fluffy ears and a big black nose, holding a branch of grey-green leaves, exactly like its reference picture koala.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "koala singing at the top of a tree",
+        "Artus, Jet, Pip and Max asleep",
+        "Kai awake at the bottom of the tree",
+        "stars"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f824d5918a4e56ce09947da64f05c37795949bb25ca68935fdbde126d2773423",
+      "generatedAt": "2026-12-22T14:42:50+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-song-b",
+      "out": "assets/adventures/dark-wizard/gs-song-b.webp",
+      "references": [
+        "assets/enemies/approved-20261213/t-rex.png",
+        "assets/enemies/approved-20261213/pterodactyl.png",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "A hidden green valley between tall mountains, with huge plants and leaves like hands, under a black storm sky. A pterodactyl flies overhead. Out of the trees comes a huge old T-Rex, roaring. Jet stands in front of Artus with his wings out; big Pip stands in front of everybody. Old Max and Kai are behind them. The pterodactyl is an orange-brown pterodactyl with big leathery wings and a long thin head, exactly like its reference picture pterodactyl.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The T-Rex is a huge red-brown T-Rex with glowing orange cracks along its back, big teeth and very small arms, exactly like its reference picture t-rex.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "T-Rex roaring",
+        "pterodactyl flying",
+        "Jet in front of Artus with wings out",
+        "Pip",
+        "Max",
+        "Kai"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "14bcb83e75973f325ed723f87576bc938c870cddb54c949715692eccb978dca2",
+      "generatedAt": "2026-12-22T14:44:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-storm-a",
+      "out": "assets/adventures/dark-wizard/gs-storm-a.webp",
+      "references": [
+        "assets/enemies/approved-20261213/t-rex.png",
+        "assets/enemies/approved-20261213/ankylosaurus.png",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "In the green valley under a black storm. The old T-Rex roars, and grey storm wolves made of cloud run away up the mountain. A bolt of lightning comes down at Artus, but an ankylosaurus with a back of purple crystals stands in front of him, and the lightning hits its hard back; it just looks a little surprised. Three small T-Rexes hide behind their mother. The ankylosaurus is an ankylosaurus with a back of purple crystals like a rock and a club on its tail, exactly like its reference picture ankylosaurus.png (same colours and clothes), painted in this scene's style, not a copy of its pose. The T-Rex is a huge red-brown T-Rex with glowing orange cracks along its back, big teeth and very small arms, exactly like its reference picture t-rex.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "T-Rex roaring",
+        "storm wolves running away",
+        "lightning hitting the ankylosaurus in front of Artus",
+        "three small T-Rexes"
+      ],
+      "mustNotShow": [],
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "48348aabfcf7edb5b674ebb07f746542e84259dbc51f6b45979eff4941ef96bb",
+      "generatedAt": "2026-12-22T14:46:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    },
+    {
+      "id": "gs-storm-b",
+      "out": "assets/adventures/dark-wizard/gs-storm-b.webp",
+      "references": [
+        "assets/adventures/dark-wizard/vorn.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/enemies/approved-20261213/pterodactyl.png",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
+      ],
+      "prompt": "In the middle of the storm, high in the sky. Vorn, a huge storm dragon who is half made of wind, has the big glowing blue Sky Stone on his chest; his lightning eyes are becoming soft and tired. Artus, riding Jet right up close to Vorn’s nose, holds out a round glowing red stone. On Pip’s back, Kai sings with his eyes closed; old Max sits behind him. A green leaf turns slowly in the wind between them. Pterodactyls fly all round them. The pterodactyl is an orange-brown pterodactyl with big leathery wings and a long thin head, exactly like its reference picture pterodactyl.png (same colours and clothes), painted in this scene's style, not a copy of its pose.",
+      "mustShow": [
+        "Vorn with the blue Sky Stone on his chest",
+        "Artus on Jet holding out a red stone to Vorn",
+        "Kai singing on Pip with Max",
+        "green leaf in the wind",
+        "pterodactyls"
+      ],
+      "mustNotShow": [
+        "fire breath",
+        "fighting"
+      ],
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "71df5e7479cb469d9306526ca9630f50399140dc288540cc870ea0aa0ea26e00",
+      "generatedAt": "2026-12-22T14:48:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
+    }
+  ]
+}
