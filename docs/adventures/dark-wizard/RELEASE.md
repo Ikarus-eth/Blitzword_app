@@ -89,3 +89,7 @@ Artus’s report of 21 November 2026, 07:02 Bali time: 41,306 XP, 39 of 46 quest
 - Story: blue things go missing (Gus's cup, Grandma's glasses, Max's boat for the red panda, Oren's blue star); Artus's suspect list (Sunny collects only gold, the red panda only Max's socks); a cold grey feather from a storm bird; a trap with Grandma's blue bowl and a bell; Sunny catches the bird, which says the King of Storms wants "blue like the sky"; the old tower by the sea holds hundreds of blue things in rows from light to dark; everything goes back; Max remembers the Sky Stone, and Artus promises Oren to tell him if he sees the bird again.
 - Engine: chapter 17 `needsJet: 2`; Jet Grows Up `orAfter: 'blue-things'` (opens at 44,000 Jet XP or when this chapter is finished).
 - Chapters 17-18 now pick it up: Artus recognises the storm bird at school and tells Lady Gold; at the end the bird stays with sleeping Vorn.
+
+## Chapters 17 and 18 released 22 December 2026
+
+Build `ch17-18-20261222-r1`; pictures, voice (`voice-ch1718`), creatures and the Jet gate are done. Details in CURRENT_STATUS.md.

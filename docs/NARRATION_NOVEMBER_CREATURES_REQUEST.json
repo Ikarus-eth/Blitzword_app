@@ -9,9 +9,9 @@
   "style": 0,
   "speed": 0.9
  },
- "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026. 30 November 2026: names, lore and encounter lines for the twenty creatures Artus chose on 29 November (chapters 9-10) added; the earlier lines are already recorded and are not sent again. 13 December 2026: the twelve batch 4 creatures placed in chapters 15-16 (assets/enemies/approved-20261213) added; earlier lines are not sent again.",
- "maxCharacters": 6222,
- "characters": 6222,
+ "note": "Names, lore and encounter lines for the eleven creatures Artus chose on 20 November 2026, in the same George voice and settings as the October creatures (docs/NARRATION_APPROVED_ENEMIES_REQUEST.json). One fal request per line. Parent approved fal.ai on 21 November 2026. 30 November 2026: names, lore and encounter lines for the twenty creatures Artus chose on 29 November (chapters 9-10) added; the earlier lines are already recorded and are not sent again. 13 December 2026: the twelve batch 4 creatures placed in chapters 15-16 (assets/enemies/approved-20261213) added; earlier lines are not sent again. 22 December 2026: the other twelve batch 4 creatures, placed in chapters 17-18, added; earlier lines are not sent again.",
+ "maxCharacters": 7936,
+ "characters": 7936,
  "items": [
   {
    "id": "sun-tiger-name",
@@ -1216,6 +1216,342 @@
    "text": "Deep Orca is ready. Let’s play.",
    "kind": "mission-encounter",
    "family": "deep-orca"
+  },
+  {
+   "id": "flame-lion-name",
+   "key": "Flame Lion",
+   "text": "Flame Lion",
+   "kind": "name",
+   "family": "flame-lion"
+  },
+  {
+   "id": "flame-lion-lore",
+   "key": "It is old and sleepy, and it likes to lie in the sun.",
+   "text": "It is old and sleepy, and it likes to lie in the sun.",
+   "kind": "lore",
+   "family": "flame-lion"
+  },
+  {
+   "id": "flame-lion-trail-encounter",
+   "key": "A Flame Lion is on the path. Ready to battle?",
+   "text": "A Flame Lion is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "flame-lion"
+  },
+  {
+   "id": "flame-lion-mission-encounter",
+   "key": "Flame Lion is ready. Let’s play.",
+   "text": "Flame Lion is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "flame-lion"
+  },
+  {
+   "id": "bell-giraffe-name",
+   "key": "Bell Giraffe",
+   "text": "Bell Giraffe",
+   "kind": "name",
+   "family": "bell-giraffe"
+  },
+  {
+   "id": "bell-giraffe-lore",
+   "key": "It eats the best leaves, high up where nobody else can go.",
+   "text": "It eats the best leaves, high up where nobody else can go.",
+   "kind": "lore",
+   "family": "bell-giraffe"
+  },
+  {
+   "id": "bell-giraffe-trail-encounter",
+   "key": "A Bell Giraffe is on the path. Ready to battle?",
+   "text": "A Bell Giraffe is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "bell-giraffe"
+  },
+  {
+   "id": "bell-giraffe-mission-encounter",
+   "key": "Bell Giraffe is ready. Let’s play.",
+   "text": "Bell Giraffe is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "bell-giraffe"
+  },
+  {
+   "id": "bronze-rhino-name",
+   "key": "Bronze Rhino",
+   "text": "Bronze Rhino",
+   "kind": "name",
+   "family": "bronze-rhino"
+  },
+  {
+   "id": "bronze-rhino-lore",
+   "key": "It is as big as a truck, but it is afraid of a mouse.",
+   "text": "It is as big as a truck, but it is afraid of a mouse.",
+   "kind": "lore",
+   "family": "bronze-rhino"
+  },
+  {
+   "id": "bronze-rhino-trail-encounter",
+   "key": "A Bronze Rhino is on the path. Ready to battle?",
+   "text": "A Bronze Rhino is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "bronze-rhino"
+  },
+  {
+   "id": "bronze-rhino-mission-encounter",
+   "key": "Bronze Rhino is ready. Let’s play.",
+   "text": "Bronze Rhino is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "bronze-rhino"
+  },
+  {
+   "id": "lily-hippo-name",
+   "key": "Lily Hippo",
+   "text": "Lily Hippo",
+   "kind": "name",
+   "family": "lily-hippo"
+  },
+  {
+   "id": "lily-hippo-lore",
+   "key": "It loves water, milk and a quiet song.",
+   "text": "It loves water, milk and a quiet song.",
+   "kind": "lore",
+   "family": "lily-hippo"
+  },
+  {
+   "id": "lily-hippo-trail-encounter",
+   "key": "A Lily Hippo is on the path. Ready to battle?",
+   "text": "A Lily Hippo is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "lily-hippo"
+  },
+  {
+   "id": "lily-hippo-mission-encounter",
+   "key": "Lily Hippo is ready. Let’s play.",
+   "text": "Lily Hippo is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "lily-hippo"
+  },
+  {
+   "id": "forest-sloth-name",
+   "key": "Forest Sloth",
+   "text": "Forest Sloth",
+   "kind": "name",
+   "family": "forest-sloth"
+  },
+  {
+   "id": "forest-sloth-lore",
+   "key": "It is never in a hurry. It can wait all day.",
+   "text": "It is never in a hurry. It can wait all day.",
+   "kind": "lore",
+   "family": "forest-sloth"
+  },
+  {
+   "id": "forest-sloth-trail-encounter",
+   "key": "A Forest Sloth is on the path. Ready to battle?",
+   "text": "A Forest Sloth is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "forest-sloth"
+  },
+  {
+   "id": "forest-sloth-mission-encounter",
+   "key": "Forest Sloth is ready. Let’s play.",
+   "text": "Forest Sloth is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "forest-sloth"
+  },
+  {
+   "id": "river-crocodile-name",
+   "key": "River Crocodile",
+   "text": "River Crocodile",
+   "kind": "name",
+   "family": "river-crocodile"
+  },
+  {
+   "id": "river-crocodile-lore",
+   "key": "It has a lot of teeth, and it likes it when you say good morning.",
+   "text": "It has a lot of teeth, and it likes it when you say good morning.",
+   "kind": "lore",
+   "family": "river-crocodile"
+  },
+  {
+   "id": "river-crocodile-trail-encounter",
+   "key": "A River Crocodile is on the path. Ready to battle?",
+   "text": "A River Crocodile is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "river-crocodile"
+  },
+  {
+   "id": "river-crocodile-mission-encounter",
+   "key": "River Crocodile is ready. Let’s play.",
+   "text": "River Crocodile is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "river-crocodile"
+  },
+  {
+   "id": "sand-komodo-name",
+   "key": "Sand Komodo",
+   "text": "Sand Komodo",
+   "kind": "name",
+   "family": "sand-komodo"
+  },
+  {
+   "id": "sand-komodo-lore",
+   "key": "It is a dragon with no wings and no fire.",
+   "text": "It is a dragon with no wings and no fire.",
+   "kind": "lore",
+   "family": "sand-komodo"
+  },
+  {
+   "id": "sand-komodo-trail-encounter",
+   "key": "A Sand Komodo is on the path. Ready to battle?",
+   "text": "A Sand Komodo is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "sand-komodo"
+  },
+  {
+   "id": "sand-komodo-mission-encounter",
+   "key": "Sand Komodo is ready. Let’s play.",
+   "text": "Sand Komodo is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "sand-komodo"
+  },
+  {
+   "id": "red-kangaroo-name",
+   "key": "Red Kangaroo",
+   "text": "Red Kangaroo",
+   "kind": "name",
+   "family": "red-kangaroo"
+  },
+  {
+   "id": "red-kangaroo-lore",
+   "key": "It carries its baby at the front, and it can jump very far.",
+   "text": "It carries its baby at the front, and it can jump very far.",
+   "kind": "lore",
+   "family": "red-kangaroo"
+  },
+  {
+   "id": "red-kangaroo-trail-encounter",
+   "key": "A Red Kangaroo is on the path. Ready to battle?",
+   "text": "A Red Kangaroo is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "red-kangaroo"
+  },
+  {
+   "id": "red-kangaroo-mission-encounter",
+   "key": "Red Kangaroo is ready. Let’s play.",
+   "text": "Red Kangaroo is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "red-kangaroo"
+  },
+  {
+   "id": "sleepy-koala-name",
+   "key": "Sleepy Koala",
+   "text": "Sleepy Koala",
+   "kind": "name",
+   "family": "sleepy-koala"
+  },
+  {
+   "id": "sleepy-koala-lore",
+   "key": "It sleeps all day, and it sings all night.",
+   "text": "It sleeps all day, and it sings all night.",
+   "kind": "lore",
+   "family": "sleepy-koala"
+  },
+  {
+   "id": "sleepy-koala-trail-encounter",
+   "key": "A Sleepy Koala is on the path. Ready to battle?",
+   "text": "A Sleepy Koala is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "sleepy-koala"
+  },
+  {
+   "id": "sleepy-koala-mission-encounter",
+   "key": "Sleepy Koala is ready. Let’s play.",
+   "text": "Sleepy Koala is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "sleepy-koala"
+  },
+  {
+   "id": "sky-pterodactyl-name",
+   "key": "Sky Pterodactyl",
+   "text": "Sky Pterodactyl",
+   "kind": "name",
+   "family": "sky-pterodactyl"
+  },
+  {
+   "id": "sky-pterodactyl-lore",
+   "key": "It is not a bird and not a dragon, but it can fly.",
+   "text": "It is not a bird and not a dragon, but it can fly.",
+   "kind": "lore",
+   "family": "sky-pterodactyl"
+  },
+  {
+   "id": "sky-pterodactyl-trail-encounter",
+   "key": "A Sky Pterodactyl is on the path. Ready to battle?",
+   "text": "A Sky Pterodactyl is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "sky-pterodactyl"
+  },
+  {
+   "id": "sky-pterodactyl-mission-encounter",
+   "key": "Sky Pterodactyl is ready. Let’s play.",
+   "text": "Sky Pterodactyl is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "sky-pterodactyl"
+  },
+  {
+   "id": "crystal-ankylosaurus-name",
+   "key": "Crystal Ankylosaurus",
+   "text": "Crystal Ankylosaurus",
+   "kind": "name",
+   "family": "crystal-ankylosaurus"
+  },
+  {
+   "id": "crystal-ankylosaurus-lore",
+   "key": "Its back is as hard as a rock.",
+   "text": "Its back is as hard as a rock.",
+   "kind": "lore",
+   "family": "crystal-ankylosaurus"
+  },
+  {
+   "id": "crystal-ankylosaurus-trail-encounter",
+   "key": "A Crystal Ankylosaurus is on the path. Ready to battle?",
+   "text": "A Crystal Ankylosaurus is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "crystal-ankylosaurus"
+  },
+  {
+   "id": "crystal-ankylosaurus-mission-encounter",
+   "key": "Crystal Ankylosaurus is ready. Let’s play.",
+   "text": "Crystal Ankylosaurus is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "crystal-ankylosaurus"
+  },
+  {
+   "id": "fire-t-rex-name",
+   "key": "Fire T-Rex",
+   "text": "Fire T-Rex",
+   "kind": "name",
+   "family": "fire-t-rex"
+  },
+  {
+   "id": "fire-t-rex-lore",
+   "key": "It has very small arms and a very big voice.",
+   "text": "It has very small arms and a very big voice.",
+   "kind": "lore",
+   "family": "fire-t-rex"
+  },
+  {
+   "id": "fire-t-rex-trail-encounter",
+   "key": "A Fire T-Rex is on the path. Ready to battle?",
+   "text": "A Fire T-Rex is on the path. Ready to battle?",
+   "kind": "trail-encounter",
+   "family": "fire-t-rex"
+  },
+  {
+   "id": "fire-t-rex-mission-encounter",
+   "key": "Fire T-Rex is ready. Let’s play.",
+   "text": "Fire T-Rex is ready. Let’s play.",
+   "kind": "mission-encounter",
+   "family": "fire-t-rex"
   }
  ]
 }

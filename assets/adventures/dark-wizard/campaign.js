@@ -932,7 +932,10 @@
   "taking":["Taking means getting something and going away with it.","tak|ing"],
   "tied":["Tied means put a string round something to hold it.","","ie"],
   "truth":["The truth is what really happened.","","tr"],
-  "wondered":["Wondered means asked yourself.","won|dered"]};
+  "wondered":["Wondered means asked yourself.","won|dered"],
+  "trex":["A T-Rex is a very big dinosaur with big teeth and small arms."],
+  "trexes":["T-Rexes means more than one T-Rex, a very big dinosaur."],
+  "greygreen":["Grey-green is a colour: green with a little grey in it."]};
   const missions=[
  {
   "id": "dw-storm",
@@ -19272,6 +19275,3841 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "sc-letter",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "A Letter on the Wind",
+  "place": "Grandma’s Garden",
+  "families": [
+   "snow-owl",
+   "hazel-hare"
+  ],
+  "goal": "Read the blue letter.",
+  "item": "A letter from the sky",
+  "symbol": "book",
+  "intro": "A white owl has a letter for Artus. Read part 1 of chapter 17.",
+  "ending": "You read part 1! You are invited to the School in the Clouds.",
+  "requires": [],
+  "area": "dark-ch70",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Letter on the Wind",
+   "pages": [
+    [
+     "It was a week after the blue things came back. Artus and Jet were in Grandma’s garden. Jet had Grandma’s old saddle on his back, and they were riding round and round the apple tree, just for fun.",
+     "Riding was the best thing in the world. Jet thought so too. He did not want to stop, not even for lunch."
+    ],
+    [
+     "Then the wind changed. A big white owl came over the garden, in the middle of the day. It had a letter in its claws.",
+     "The owl sat down on the apple tree and looked at Artus with big gold eyes. Then it let go of the letter, right on his head."
+    ],
+    [
+     "The letter was blue, and it was cold, like a piece of the sky. On the front it said: To Artus and his dragon.",
+     "Artus opened it. Inside, the words were silver, and they moved a little, like clouds.",
+     "“Dear Artus,” he read. “You are invited to the School in the Clouds for one month. Please bring your dragon. There is a special class for dragons, and for the children who ride them. Come on Monday, with the first wind. From Lady Gold, the head teacher.”"
+    ],
+    [
+     "“A school?” said Jet. “With a class for me?” He was so happy that green smoke came out of his nose.",
+     "Artus read the letter again. “But I can’t do magic,” he said. “Why do they want me?”",
+     "Grandma came out of the kitchen with a cup of tea. She read the letter, and then she looked at the sky for a long time."
+    ],
+    [
+     "“The School in the Clouds,” she said. “I have not heard that name for many years. When the old school by the sea fell, the teachers took what was left and went up, high into the sky, where no storm could find them.” Artus sat up. Somewhere high up, where a storm can’t find it. That was what Oren said about the Sky Stone.",
+     "“Can I go?” asked Artus.",
+     "Grandma smiled. “Your dragon is invited,” she said. “And a dragon does not go anywhere without the boy on his back. That is a very special thing, Artus. Not many people are invited.”"
+    ]
+   ],
+   "stretch": [
+    "changed",
+    "claws",
+    "moved",
+    "saddle",
+    "storm",
+    "tea"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-letter-a.webp",
+    "assets/adventures/dark-wizard/sc-letter-a.webp",
+    "assets/adventures/dark-wizard/sc-letter-a.webp",
+    "assets/adventures/dark-wizard/sc-letter-a.webp",
+    "assets/adventures/dark-wizard/sc-letter-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-letter-m1",
+     "prompt": "What was special about the letter?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was cold and blue, and the words moved like clouds"
+      },
+      {
+       "id": "1",
+       "label": "A big white owl wrote it in the garden"
+      },
+      {
+       "id": "2",
+       "label": "It was for Grandma, not for Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "special"
+    },
+    {
+     "id": "sc-letter-m2",
+     "prompt": "Why did Artus think the school did not want him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He can’t do magic"
+      },
+      {
+       "id": "1",
+       "label": "He has no dragon"
+      },
+      {
+       "id": "2",
+       "label": "He is too young for a school"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-letter-m3",
+     "prompt": "Why did the teachers take the school up into the sky?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So that no storm could find them"
+      },
+      {
+       "id": "1",
+       "label": "So that the dragons could fly to it"
+      },
+      {
+       "id": "2",
+       "label": "Because the sea was too cold"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Up to the Clouds",
+   "targets": [
+    "riding",
+    "invited",
+    "class",
+    "dear",
+    "special",
+    "lady",
+    "kiss",
+    "quietly"
+   ],
+   "pages": [
+    [
+     "There was a letter for Oren too. Lady Gold wanted him to teach again for one month, now that his magic was back.",
+     "Oren said yes. But he said one more thing. “I will come,” he said, “if Max can come too.”"
+    ],
+    [
+     "Max did not want to go. “They will know my face,” he said. “Everybody at that school knows what Grax did.”",
+     "“Then they will learn what Max can do,” said Oren. And Max had nothing to say to that."
+    ],
+    [
+     "On Monday morning, the first wind came. Grandma gave Artus a bag of biscuits and a warm coat. She gave him a kiss on the head, and then, very quietly, she gave Jet a kiss on the nose too.",
+     "“Look after each other,” she said. “And write to me, dear.”"
+    ],
+    [
+     "Artus got on Jet’s back. Max and Oren got on Pip. Then the two dragons went up, up, over Grandma’s house, over Gus’s farm, over the hills, and into the clouds.",
+     "Inside the clouds it was white and wet, and Artus could not see a thing. He held on to the saddle. Jet’s wings went up and down, up and down. Riding in a cloud was not like riding in the garden."
+    ],
+    [
+     "Then they came out on top. Over the clouds, the sky was blue and the sun was bright. The clouds below them were like a white sea, with no end.",
+     "And on the biggest cloud there was a school. It had tall white towers and long bridges, and flags of every colour, and windows as bright as gold."
+    ],
+    [
+     "“Oh,” said Jet. “Look at it, Artus. A school in the sky. And there is a class for me in it.”",
+     "Max did not say anything. He looked at the school quietly, and his hands held on to Pip very hard.",
+     "Far away, at the end of the white sea, there was a grey cloud. It was not moving. It was just there, as if it was waiting for something."
+    ]
+   ],
+   "stretch": [
+    "colour",
+    "far",
+    "flags",
+    "moving",
+    "saddle",
+    "teach",
+    "towers",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-letter-b.webp",
+    "assets/adventures/dark-wizard/sc-letter-b.webp",
+    "assets/adventures/dark-wizard/sc-letter-b.webp",
+    "assets/adventures/dark-wizard/sc-letter-b.webp",
+    "assets/adventures/dark-wizard/sc-letter-b.webp",
+    "assets/adventures/dark-wizard/sc-letter-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-letter-q1",
+     "prompt": "Oren said yes to Lady Gold. But what did he want?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max had to come too"
+      },
+      {
+       "id": "1",
+       "label": "Artus had to come too"
+      },
+      {
+       "id": "2",
+       "label": "Pip had to stay at home"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sc-letter-q2",
+     "prompt": "Why did Max not want to go to the school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Everybody there knows what Grax did"
+      },
+      {
+       "id": "1",
+       "label": "He can’t ride on a dragon"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to stay with the red panda"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sc-letter-q3",
+     "prompt": "Grandma gave Artus a kiss on the head. Who got a kiss on the nose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet"
+      },
+      {
+       "id": "1",
+       "label": "Max"
+      },
+      {
+       "id": "2",
+       "label": "Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "kiss"
+    },
+    {
+     "id": "sc-letter-q4",
+     "prompt": "What did Artus see at the end of the white sea?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A grey cloud that was not moving"
+      },
+      {
+       "id": "1",
+       "label": "A school with gold windows"
+      },
+      {
+       "id": "2",
+       "label": "A big white owl"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-hall",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "The Sky Stone",
+  "place": "The School in the Clouds",
+  "families": [
+   "gale-falcon",
+   "cloud-yak"
+  ],
+  "goal": "Meet Lady Gold.",
+  "item": "A white feather",
+  "symbol": "star",
+  "intro": "The school is on the biggest cloud. Read part 2.",
+  "ending": "You read part 2! Kai made a bird with his hands.",
+  "requires": [
+   "sc-letter"
+  ],
+  "area": "dark-ch71",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Sky Stone",
+   "pages": [
+    [
+     "They came down on a wide white bridge. The cloud was soft under Artus’s feet, but it held him, like a floor. Children ran out of the school and watched the dragons with big eyes.",
+     "A tall old woman came across the bridge. She had a long blue dress and white hair, and a little gold bird sat on her shoulder. “That is Lady Gold,” said Oren. “The head of the school.”"
+    ],
+    [
+     "“Welcome to the School in the Clouds,” said Lady Gold. “Oren, my old friend. And you must be Artus. And Jet. I have heard about you, Artus. You were Max’s friend in the ring, when nobody else was. A school needs a boy like that.” Jet put his head down, the way Grandma had shown him.",
+     "Then Lady Gold looked at Max for a long time, and so did the little gold bird on her shoulder. “Max,” she said. “We were in the same class at the school by the sea. You sat at the back, by the window. You were the best of us.”",
+     "Max looked at his boots. “I know what I was,” he said."
+    ],
+    [
+     "“We were not kind to you,” said Lady Gold quietly. “None of us were. I have wanted to say sorry for seventy years. Welcome back, Max.”",
+     "Max did not say anything. But he looked up from his boots."
+    ],
+    [
+     "Inside the school there was a big hall with a high glass roof. In the middle of the hall stood a stone. It was as big as a door, and it was blue, the blue of the sky on a summer day. A soft light came out of it.",
+     "“The Sky Stone,” said Lady Gold. “It holds the school up in the clouds. Without it, we would all fall into the sea.” Artus looked at the stone for a long time. Blue like the sky. The right blue. The blue that the grey bird in the old tower was looking for."
+    ],
+    [
+     "Then the children came into the hall. A girl with long black hair and a lot of books came up to Artus. “I am Mila,” she said. “Is that a real dragon? Can I see his teeth?” Jet showed her his teeth. Mila was not afraid at all. She wanted to know everything.",
+     "Behind her stood a small boy with big ears and a red face. “This is Kai,” said Mila. “He does not talk much.” Kai looked at the floor and did not say a word."
+    ],
+    [
+     "Then a tall boy with gold hair came past them. He looked at Max, and he stopped. “That is Grax,” he said in a loud voice. “The dark wizard. My grandma told me about him. Why is he here?” Everybody in the hall turned to look.",
+     "“Dex,” said Lady Gold. Her voice was not loud, but it went all round the hall. “That is Max. He is a teacher here now. And you will be kind to him.”",
+     "But all day the children looked at Max and talked behind their hands."
+    ]
+   ],
+   "stretch": [
+    "none",
+    "past",
+    "ring",
+    "showed",
+    "shown",
+    "sorry",
+    "tower",
+    "wide"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-hall-a.webp",
+    "assets/adventures/dark-wizard/sc-hall-a.webp",
+    "assets/adventures/dark-wizard/sc-hall-a.webp",
+    "assets/adventures/dark-wizard/sc-hall-a.webp",
+    "assets/adventures/dark-wizard/sc-hall-a.webp",
+    "assets/adventures/dark-wizard/sc-hall-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-hall-m1",
+     "prompt": "How did Lady Gold know Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They were in the same class at the school by the sea"
+      },
+      {
+       "id": "1",
+       "label": "He made toys for her"
+      },
+      {
+       "id": "2",
+       "label": "Oren told her about him in a letter"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sc-hall-m2",
+     "prompt": "Where in the school is the Sky Stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the middle of the big hall"
+      },
+      {
+       "id": "1",
+       "label": "At the top of a tower"
+      },
+      {
+       "id": "2",
+       "label": "On a bridge outside"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "hall"
+    },
+    {
+     "id": "sc-hall-m3",
+     "prompt": "Why did everybody turn to look at Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Dex said in a loud voice that Max was Grax"
+      },
+      {
+       "id": "1",
+       "label": "Jet showed Mila his teeth"
+      },
+      {
+       "id": "2",
+       "label": "Lady Gold came in with her gold bird"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "The First Lessons",
+   "targets": [
+    "feather",
+    "hall",
+    "loud",
+    "welcome",
+    "shoulder",
+    "watched",
+    "waited",
+    "talked"
+   ],
+   "pages": [
+    [
+     "The first lesson was magic, with Oren. Every child had a white feather on the table. “Today we will make a feather fly,” said Oren. “Only a little. Only up to your nose.”",
+     "Artus could not do magic, so he watched. Mila’s feather went up at once, and Dex’s feather went round and round his head. Kai looked at his feather very hard. It did not move at all."
+    ],
+    [
+     "Kai looked harder. His face went red. And then, all at once, his feather went up like a bird, across the room, and right into Dex’s ear.",
+     "Everybody laughed and talked at once. Dex laughed the most. “Kai can’t even make a feather go the right way!” he said. Kai got up and ran out of the room. Nobody went after him."
+    ],
+    [
+     "Then came the lesson for dragons, and for the children who ride them. The teacher was an old green dragon with only one eye. Jet waited for his turn. Then he had to fly through rings of cloud, with Artus on his back, and not touch the sides.",
+     "Jet went through every ring. He did not touch one. The old green dragon looked at him with his one eye. “Not bad,” he said. From an old dragon, that was a lot."
+    ],
+    [
+     "In the afternoon, Max had his first lesson. Over the door of his room, Lady Gold had written: Making Things. Max sat at the big table with a lot of wood and a lot of tools, and he waited. Nobody came.",
+     "Then Artus came in. And after him, very late, came Kai."
+    ],
+    [
+     "Max did not say anything about the morning. He gave Kai a piece of wood and a little knife. “Today we will make a bird,” he said. “No magic. Only your hands.”",
+     "Kai’s hands were careful and slow. By the end of the lesson he had a little bird made of wood, with wings and a little mouth and two round eyes. It was better than Artus’s bird. It was a lot better.",
+     "“You don’t need magic for this,” said Max. And for the first time, Kai smiled."
+    ],
+    [
+     "That night, Artus slept in a little room at the top of a tower. Jet slept on the roof above him, with his tail round the top of the tower.",
+     "Before he went to sleep, Artus looked out of the window. Across the moon flew a little grey bird. Artus sat up. He knew that bird. It was the storm bird from the old tower by the sea. It went into the dark, towards the grey cloud, and was gone."
+    ]
+   ],
+   "stretch": [
+    "ear",
+    "harder",
+    "ring",
+    "rings",
+    "slow",
+    "storm",
+    "tools",
+    "tower",
+    "written"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-hall-b.webp",
+    "assets/adventures/dark-wizard/sc-hall-b.webp",
+    "assets/adventures/dark-wizard/sc-hall-b.webp",
+    "assets/adventures/dark-wizard/sc-hall-b.webp",
+    "assets/adventures/dark-wizard/sc-hall-b.webp",
+    "assets/adventures/dark-wizard/sc-hall-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-hall-q1",
+     "prompt": "What did Kai’s feather do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It went across the room and into Dex’s ear"
+      },
+      {
+       "id": "1",
+       "label": "It did not move at all, not even a little"
+      },
+      {
+       "id": "2",
+       "label": "It went round and round Dex’s head"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "feather"
+    },
+    {
+     "id": "sc-hall-q2",
+     "prompt": "How did the old green dragon feel about Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Happy, but he only said “Not bad”"
+      },
+      {
+       "id": "1",
+       "label": "Angry, because Jet hit the rings"
+      },
+      {
+       "id": "2",
+       "label": "He did not watch Jet at all"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-hall-q3",
+     "prompt": "Why did Max say “You don’t need magic for this”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Kai made a very good bird with only his hands"
+      },
+      {
+       "id": "1",
+       "label": "Kai’s feather did not go up"
+      },
+      {
+       "id": "2",
+       "label": "Nobody came to his lesson"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "sc-hall-q4",
+     "prompt": "Where did the little grey bird fly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Into the dark, towards the grey cloud"
+      },
+      {
+       "id": "1",
+       "label": "Into Max’s room"
+      },
+      {
+       "id": "2",
+       "label": "Up to Jet on the roof"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-gone",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "Something Is Missing",
+  "place": "The Big Hall",
+  "families": [
+   "ink-raven",
+   "moon-moth"
+  ],
+  "goal": "Find out what is missing.",
+  "item": "A little blue dust",
+  "symbol": "lamp",
+  "intro": "A bell rings and rings in the morning. Read part 3.",
+  "ending": "You read part 3! They think it is Max.",
+  "requires": [
+   "sc-hall"
+  ],
+  "area": "dark-ch72",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Something Is Missing",
+   "pages": [
+    [
+     "In the morning, a bell rang all over the school. It rang and rang. Everybody ran to the big hall in their night clothes.",
+     "Lady Gold stood next to the Sky Stone. Her face was white. “Look,” she said."
+    ],
+    [
+     "On one side of the stone there was a hole. It was not a big hole. It was as big as an egg. But in the night, somebody had cut a piece out of the Sky Stone, and taken it away.",
+     "On the floor there was a little blue dust. That was all."
+    ],
+    [
+     "“Who did this?” said Lady Gold. Nobody said anything. “The doors of the hall are closed every night. Only teachers have a key. And nobody can cut a Sky Stone without magic.” At the back, Kai stood in his night clothes, with his hands deep in his pockets.",
+     "Artus looked out of the big window. Something was different. The tops of the towers were in the clouds now, not over them.",
+     "“The school is going down,” said Mila. “The stone is smaller, so the school is not as high.”"
+    ],
+    [
+     "That day, nobody could think about lessons. The children talked about the missing piece all day. Who took it? How did they get into the hall? And why? Only Max’s lesson went on as always. Kai came again, and he sat right next to Max.",
+     "Artus went back to the hall with Jet and looked at the floor. There was blue dust at the bottom of the stone. And there was a little blue dust by the door, as if somebody had carried something blue out of the hall."
+    ],
+    [
+     "“A piece is missing,” said Jet. “So somebody took it. Somebody who can get into the hall at night.” Then Artus remembered his promise. He ran to find Oren at once, and he told him about the grey bird across the moon. Oren’s face went very still. “Then the bird has found the right blue,” he said.",
+     "“Then we will find them,” said Artus. “Like we did in the city. With clues.”"
+    ],
+    [
+     "The next morning, the bell rang again. There was another hole in the Sky Stone, and more blue dust on the floor. Another piece was missing, and the stone was smaller again.",
+     "And the school went down again. Now the bottom of the school was in the clouds, and the children could not see the sun from the windows."
+    ]
+   ],
+   "stretch": [
+    "remembered",
+    "towers"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-gone-a.webp",
+    "assets/adventures/dark-wizard/sc-gone-a.webp",
+    "assets/adventures/dark-wizard/sc-gone-a.webp",
+    "assets/adventures/dark-wizard/sc-gone-a.webp",
+    "assets/adventures/dark-wizard/sc-gone-a.webp",
+    "assets/adventures/dark-wizard/sc-gone-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-gone-m1",
+     "prompt": "The bell rang and rang. Why?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Somebody cut a piece out of the Sky Stone in the night"
+      },
+      {
+       "id": "1",
+       "label": "It was time for lessons"
+      },
+      {
+       "id": "2",
+       "label": "Dex fell off his chair"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "rang"
+    },
+    {
+     "id": "sc-gone-m2",
+     "prompt": "Why did the school go down into the clouds?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The stone was smaller, so the school was not as high"
+      },
+      {
+       "id": "1",
+       "label": "The wind pushed it down"
+      },
+      {
+       "id": "2",
+       "label": "The dragons sat on the roof"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-gone-m3",
+     "prompt": "How did Artus know somebody took the piece out of the hall?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There was blue dust by the door too"
+      },
+      {
+       "id": "1",
+       "label": "Lady Gold saw them do it"
+      },
+      {
+       "id": "2",
+       "label": "The door was open in the morning"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "They Think It Is Max",
+   "targets": [
+    "dust",
+    "rang",
+    "missing",
+    "bottom",
+    "smaller",
+    "closer",
+    "clothes",
+    "carried"
+   ],
+   "pages": [
+    [
+     "At lunch, Dex stood up on his chair. “I know who it is,” he said in a loud voice. “It is the dark wizard. He took magic before, with his black ring. He is doing it again.”",
+     "Some of the children shouted yes. Some of them did not say anything. But they all looked at Max."
+    ],
+    [
+     "Max sat at the teachers’ table. He put down his cup, very slowly. He did not say a word.",
+     "Then Dex shouted, “Look at his coat!” On the arm of Max’s grey coat there was a little blue dust. Everybody saw it."
+    ],
+    [
+     "Lady Gold asked Max to come to her room. Artus went too, and Oren. Lady Gold did not sit down.",
+     "“Max,” she said. “I have to ask you. Did you take the pieces of the Sky Stone?”",
+     "“No,” said Max. He looked very tired. “But I know why you have to ask. Seventy years ago, I took everything I could. Why would anyone believe me now?”"
+    ],
+    [
+     "“I believe you,” said Artus.",
+     "“So do I,” said Oren. “And I know you, Max, better than anyone.”",
+     "Then Oren told Lady Gold about the storm bird: the blue things at home, the old tower, and what the bird said to Artus. “It was looking for blue like the sky,” said Artus. “On my first night here, I saw it again.” Lady Gold went white. “So the bird takes the pieces away,” she said. “But a bird can’t cut a Sky Stone. Somebody in this school is helping it.” She looked at Max for a long time. “Help me find out who it is,” she said. “Before the school falls into the sea.”"
+    ],
+    [
+     "That evening, Artus sat on the roof with Jet and Mila. Mila had a book on her legs and a pen in her hand. Jet put his head closer to look. She wrote down everything they knew.",
+     "“Clue one:” she said. “Somebody can get into the hall at night, when the doors are closed. Clue two: they need magic to cut the stone. Clue three: blue dust on Max’s coat. Clue four: somebody here is helping the storm bird.”"
+    ],
+    [
+     "“Max has no magic now,” said Artus. “He gave it all to the old whale. So he can’t cut a Sky Stone. Somebody put that dust on his coat. Or somebody carried it in, and it fell on him.”",
+     "“Where was Max yesterday afternoon?” asked Jet.",
+     "Artus thought. “In his room,” he said slowly. “Making things. With Kai and me.”",
+     "Mila wrote that down too. Then they all looked out at the grey cloud. It was bigger than before. And it was closer."
+    ]
+   ],
+   "stretch": [
+    "arm",
+    "chair",
+    "helping",
+    "ring",
+    "storm",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-gone-b.webp",
+    "assets/adventures/dark-wizard/sc-gone-b.webp",
+    "assets/adventures/dark-wizard/sc-gone-b.webp",
+    "assets/adventures/dark-wizard/sc-gone-b.webp",
+    "assets/adventures/dark-wizard/sc-gone-b.webp",
+    "assets/adventures/dark-wizard/sc-gone-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-gone-q1",
+     "prompt": "Why did the children think it was Max?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There was blue dust on the arm of his coat"
+      },
+      {
+       "id": "1",
+       "label": "Max was in the hall at night"
+      },
+      {
+       "id": "2",
+       "label": "Max had a piece of the stone in his hand"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sc-gone-q2",
+     "prompt": "Max said, “Why would anyone believe me now?” What did he mean?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Long ago, as Grax, he took everything he could"
+      },
+      {
+       "id": "1",
+       "label": "He was not at the school that night"
+      },
+      {
+       "id": "2",
+       "label": "Nobody at the school can hear him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-gone-q3",
+     "prompt": "Why can’t Max cut the Sky Stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He gave all his magic to the old whale"
+      },
+      {
+       "id": "1",
+       "label": "He is too old to go into the hall"
+      },
+      {
+       "id": "2",
+       "label": "He does not have a key"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    },
+    {
+     "id": "sc-gone-q4",
+     "prompt": "How could the dust get on Max’s coat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Somebody carried it in, and it fell on him"
+      },
+      {
+       "id": "1",
+       "label": "Max cut the stone"
+      },
+      {
+       "id": "2",
+       "label": "Jet put it there"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "carried"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-library",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "The Library at Night",
+  "place": "The Library",
+  "families": [
+   "hollow-owl",
+   "briar-bat"
+  ],
+  "goal": "Find the Book of Sky Stones.",
+  "item": "A big blue book",
+  "symbol": "book",
+  "intro": "The answer is always in the library. Read part 4.",
+  "ending": "You read part 4! A grey bird comes to a window.",
+  "requires": [
+   "sc-gone"
+  ],
+  "area": "dark-ch73",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Library at Night",
+   "pages": [
+    [
+     "“The answer is in the library,” said Mila. “The answer is always in the library.”",
+     "So that night, when everybody was asleep, Artus and Mila went down the stairs in their socks. Jet could not come. He was too big for the library. So he went up on the roof of the hall to watch the windows. On the way down, the stairs began to move under their feet, the way the stairs in this school did at night. Artus and Mila had to jump to the next one."
+    ],
+    [
+     "The library was very big and very dark. There were books from the floor to the roof, more books than Artus had ever seen. Some of them were so old that they made a little sound when you opened them, like a sleepy cat.",
+     "Mila knew the library well. She went right to the back, to a high shelf, and took down a big blue book. On the front it said: The Book of Sky Stones."
+    ],
+    [
+     "They sat on the floor with a little light. Mila read in a low voice.",
+     "“A Sky Stone is the heart of the sky. Long ago, the sky dragons gave it to the first wizards, so they could live in the clouds. A piece of Sky Stone is small. But it is strong. Put enough pieces together, and a storm can become a king again.”"
+    ],
+    [
+     "Artus looked at Mila. “A storm king, with the heart of the sky,” he said. “Vorn. He was the Storm King, with a piece of the black ring. Now the ring is gone. He wants something new to make him strong.”",
+     "“And the grey cloud,” said Mila. “It is coming closer every day.”"
+    ],
+    [
+     "Then they heard something. Feet on the stairs. Slow, quiet feet. Somebody was coming into the library.",
+     "Mila put out the light. They got behind the big shelf and did not move."
+    ],
+    [
+     "The somebody came past, very close. It was small, in a long grey coat, with a hat down over its face. It carried a little light in its hand, and something in its pocket made a blue light too.",
+     "It did not stop in the library. It went out of the other door, the one that went to the big hall. Artus wanted to follow. But Mila held his arm. “Not now,” she said very softly. “We have to know more first.”"
+    ]
+   ],
+   "stretch": [
+    "arm",
+    "past",
+    "ring",
+    "slow",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-library-a.webp",
+    "assets/adventures/dark-wizard/sc-library-a.webp",
+    "assets/adventures/dark-wizard/sc-library-a.webp",
+    "assets/adventures/dark-wizard/sc-library-a.webp",
+    "assets/adventures/dark-wizard/sc-library-a.webp",
+    "assets/adventures/dark-wizard/sc-library-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-library-m1",
+     "prompt": "Why did Jet not go into the library?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was too big, so he watched the windows from the roof"
+      },
+      {
+       "id": "1",
+       "label": "He was asleep on the roof"
+      },
+      {
+       "id": "2",
+       "label": "He was afraid of the books"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "library"
+    },
+    {
+     "id": "sc-library-m2",
+     "prompt": "What can enough pieces of Sky Stone do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Make a storm a king again"
+      },
+      {
+       "id": "1",
+       "label": "Make a school fly"
+      },
+      {
+       "id": "2",
+       "label": "Make a dragon grow"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-library-m3",
+     "prompt": "What did they see in the pocket of the grey coat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A little blue light"
+      },
+      {
+       "id": "1",
+       "label": "A key to the hall"
+      },
+      {
+       "id": "2",
+       "label": "A grey bird"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "The Grey Bird",
+   "targets": [
+    "library",
+    "shelf",
+    "asleep",
+    "heart",
+    "softly",
+    "counted",
+    "laughing",
+    "youngest"
+   ],
+   "pages": [
+    [
+     "In the morning, there was another hole in the Sky Stone. The school went down again. Now the clouds came in at the windows, and everything in the school was wet.",
+     "Artus ran up to the roof to find Jet. Jet was not asleep. He had not slept all night."
+    ],
+    [
+     "“I saw it,” said Jet. “In the night, the storm bird came. The one from the old tower. It went to a window in the boys’ tower. Somebody inside gave it something blue. Then the bird flew away with it, to the grey cloud.”",
+     "“Which window?” asked Artus.",
+     "“The one with the broken glass at the top,” said Jet. “Fourth from the top. I counted them all.”"
+    ],
+    [
+     "Mila knew that window. She counted the windows on her fingers. “That is the room of the youngest boys,” she said. “Three boys sleep in it. Tom, Dex and Kai.”",
+     "She wrote the three names in her book. Then she put a big ring round one of them. “Dex,” she said. “It has to be Dex. He was the one who shouted about Max. He wants us to think it is Max, so nobody thinks it is him.”"
+    ],
+    [
+     "“Maybe,” said Artus softly. But he was not sure. In the city, the first answer was not the right one. The toy maker had a kind face, and he was the one who had the black stone.",
+     "“What about Tom?” asked Jet.",
+     "“Tom is six,” said Mila. “He is the youngest in the school. He can’t even put his socks on the right feet.”"
+    ],
+    [
+     "At lunch, Artus looked at Dex. Dex was laughing with his friends. He did not look like somebody with a secret. But Artus knew that you can’t always see a secret on somebody’s face.",
+     "Kai sat at the end of the table, alone, as always. Nobody was laughing with him. He did not eat. He looked out at the grey cloud."
+    ],
+    [
+     "That evening, Artus saw Dex go out of the boys’ tower. He did not go to the hall. He went the other way, down to the bottom of the school, with a bag on his back. He looked all round him before he went, as if he did not want anyone to see.",
+     "“Come on,” said Artus to Mila. “Let’s follow him.”"
+    ]
+   ],
+   "stretch": [
+    "fingers",
+    "maker",
+    "ring",
+    "storm",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-library-b.webp",
+    "assets/adventures/dark-wizard/sc-library-b.webp",
+    "assets/adventures/dark-wizard/sc-library-b.webp",
+    "assets/adventures/dark-wizard/sc-library-b.webp",
+    "assets/adventures/dark-wizard/sc-library-b.webp",
+    "assets/adventures/dark-wizard/sc-library-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-library-q1",
+     "prompt": "How did Jet know which window it was?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He counted, and it was the fourth from the top"
+      },
+      {
+       "id": "1",
+       "label": "Kai showed him the window"
+      },
+      {
+       "id": "2",
+       "label": "The window had a light in it"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "counted"
+    },
+    {
+     "id": "sc-library-q2",
+     "prompt": "Why did Mila think it was Dex?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He shouted about Max, so nobody would think it was him"
+      },
+      {
+       "id": "1",
+       "label": "He has gold hair"
+      },
+      {
+       "id": "2",
+       "label": "He was in the library at night"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-library-q3",
+     "prompt": "Why was Artus not sure about Dex?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the city, the first answer was not the right one"
+      },
+      {
+       "id": "1",
+       "label": "Dex was his friend"
+      },
+      {
+       "id": "2",
+       "label": "Tom told him it was Kai"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-library-q4",
+     "prompt": "What did Dex do that evening?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He went down to the bottom of the school with a bag"
+      },
+      {
+       "id": "1",
+       "label": "He went to the big hall with a key"
+      },
+      {
+       "id": "2",
+       "label": "He sat alone at the end of the table"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-dex",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "Dex Has a Secret",
+  "place": "The Animal House",
+  "families": [
+   "flame-lion",
+   "bell-giraffe"
+  ],
+  "goal": "Follow Dex in the night.",
+  "item": "A bottle of milk",
+  "symbol": "key",
+  "intro": "Where does Dex go at night? Read part 5.",
+  "ending": "You read part 5! It is not Dex. But who is it?",
+  "requires": [
+   "sc-library"
+  ],
+  "area": "dark-ch74",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Dex Has a Secret",
+   "pages": [
+    [
+     "Dex went down and down, past the kitchens, to a big old house at the bottom of the school. It had a very high door. And from inside came a lot of strange sounds.",
+     "Dex looked round him again. Then he went in. Artus and Mila went in after him, very quietly."
+    ],
+    [
+     "Inside it was warm, and there was a smell of grass and animals. It was the animal house. Here, the school kept its animals for Animal Day, when every child showed the animal that they looked after.",
+     "There was an old lion with a grey face, sleeping on the grass. There was a giraffe so tall that her head went out of a window in the roof. There was a rhino, as big as a truck, with a horn on his nose."
+    ],
+    [
+     "And in a little pool of water in the corner, there was a baby hippo. She was making a sad little sound, again and again.",
+     "Dex took a big bottle of milk out of his bag. He sat down on an old chair by the pool. “Here you are, Button,” he said softly. “I am here now.”"
+    ],
+    [
+     "The baby hippo drank the milk. Then Dex began to sing to her. It was a little song, very quiet, a song for babies. The baby hippo closed her eyes.",
+     "Artus moved, and his foot hit an old pot, and it fell over with a loud CRASH. Dex jumped up. “Who is there?” he shouted."
+    ],
+    [
+     "Artus and Mila came out. Dex’s face went red, then white. “What are you doing here?” he said. “Did you follow me?”",
+     "“Yes,” said Artus. “We thought you were the one who took the pieces of the Sky Stone.”",
+     "Dex looked at them. Then he laughed, but it was not a happy laugh. “Me?” he said. “I come here every night. To look after Button. That is my secret.”"
+    ]
+   ],
+   "stretch": [
+    "crash",
+    "giraffe",
+    "hippo",
+    "horn",
+    "moved",
+    "past",
+    "pot",
+    "rhino",
+    "smell"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-dex-a.webp",
+    "assets/adventures/dark-wizard/sc-dex-a.webp",
+    "assets/adventures/dark-wizard/sc-dex-a.webp",
+    "assets/adventures/dark-wizard/sc-dex-a.webp",
+    "assets/adventures/dark-wizard/sc-dex-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-dex-m1",
+     "prompt": "What was the strange sound in the animal house?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A baby hippo, making a sad little sound"
+      },
+      {
+       "id": "1",
+       "label": "The lion, singing in his sleep"
+      },
+      {
+       "id": "2",
+       "label": "The rhino, who hit the door with his horn"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "strange"
+    },
+    {
+     "id": "sc-dex-m2",
+     "prompt": "Why did Dex shout “Who is there?”",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus hit an old pot, and it fell over"
+      },
+      {
+       "id": "1",
+       "label": "The baby hippo began to cry"
+      },
+      {
+       "id": "2",
+       "label": "The giraffe put her head in the window"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-dex-m3",
+     "prompt": "What was Dex’s secret?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He comes every night to look after Button"
+      },
+      {
+       "id": "1",
+       "label": "He took the pieces of the Sky Stone"
+      },
+      {
+       "id": "2",
+       "label": "He can do magic with animals"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Not Dex",
+   "targets": [
+    "strange",
+    "showed",
+    "pool",
+    "corner",
+    "chair",
+    "liked",
+    "cheer",
+    "happened"
+   ],
+   "pages": [
+    [
+     "“What happened to her mother?” asked Mila. “She died,” said Dex. “She is too little to be alone. She can’t sleep if nobody sings to her. So I come. She is too little for Animal Day, so nobody looks after her. Only me.”",
+     "“Why is it a secret?” asked Mila.",
+     "Dex looked at the floor. “My family are all big wizards,” he said. “They think animals are not important. They think a boy who sings to a hippo is a silly boy.”"
+    ],
+    [
+     "“I don’t think so,” said Artus. “My best friend is a dragon.”",
+     "Dex almost smiled. Then he showed them the other animals. Mila did not like the smell, but she did not say so. The old lion in the corner liked his ears to be pulled. The giraffe liked to eat from the top window, where the best leaves were. And the rhino, with his big horn, was afraid of the school cat, which was very small."
+    ],
+    [
+     "“I didn’t take the stone,” said Dex. “I don’t even like magic. I like animals. But I said bad things about Max.” He was quiet for a moment. “My grandma told me that he took her magic, long ago, with the black ring. So I was angry.”",
+     "“That was Grax,” said Artus. “Max gave all his magic away to save Oren. He has none left.”",
+     "Dex did not say anything. But he looked like he was thinking."
+    ],
+    [
+     "The next morning there was no new hole in the Sky Stone. But in Oren’s lesson, something strange happened.",
+     "“Today we make a cup of water go up,” said Oren. Every child tried. Mila’s cup went up a little. Dex’s cup went up and fell over."
+    ],
+    [
+     "Then it was Kai. He looked at his cup. And not only his cup went up. All the cups went up, all the books, all the chairs, and Oren’s hat too. They went round and round the room, like birds.",
+     "Everybody looked at Kai. Then they all began to shout and cheer. “Kai! Kai!” Nobody had ever shouted his name before. It was the biggest cheer of the year."
+    ],
+    [
+     "Kai smiled. But his hand was not still. And through his coat, from his pocket, came a little blue light.",
+     "Artus looked at the blue light. And all at once he remembered the blue dust on Max’s coat. It was there after Max’s lesson, and in that lesson Kai sat right next to Max. Artus looked at the door. Max stood there and watched. His face went as white as paper. “I know that light,” he said very quietly. Only Artus heard him. “I know what it is to be strong all at once.”"
+    ]
+   ],
+   "stretch": [
+    "chairs",
+    "died",
+    "giraffe",
+    "hippo",
+    "horn",
+    "none",
+    "remembered",
+    "rhino",
+    "ring",
+    "save",
+    "smell"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-dex-b.webp",
+    "assets/adventures/dark-wizard/sc-dex-b.webp",
+    "assets/adventures/dark-wizard/sc-dex-b.webp",
+    "assets/adventures/dark-wizard/sc-dex-b.webp",
+    "assets/adventures/dark-wizard/sc-dex-b.webp",
+    "assets/adventures/dark-wizard/sc-dex-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-dex-q1",
+     "prompt": "Why is it a secret that Dex goes there every night?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His family think a boy who sings to a hippo is silly"
+      },
+      {
+       "id": "1",
+       "label": "Lady Gold said no animals at night"
+      },
+      {
+       "id": "2",
+       "label": "The baby hippo is not his"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sc-dex-q2",
+     "prompt": "What did the old lion in the corner like?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He liked his ears to be pulled"
+      },
+      {
+       "id": "1",
+       "label": "He liked the school cat"
+      },
+      {
+       "id": "2",
+       "label": "He liked to eat from the top window"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "liked"
+    },
+    {
+     "id": "sc-dex-q3",
+     "prompt": "Why was Dex angry with Max at first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His grandma said Grax took her magic long ago"
+      },
+      {
+       "id": "1",
+       "label": "Max sat at the teachers’ table"
+      },
+      {
+       "id": "2",
+       "label": "Max did not like animals"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "sc-dex-q4",
+     "prompt": "What did Artus remember when he saw the blue light?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The blue dust on Max’s coat, after the lesson where Kai sat next to Max"
+      },
+      {
+       "id": "1",
+       "label": "The grey bird at the window"
+      },
+      {
+       "id": "2",
+       "label": "The blue book in the library"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-kai",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "Kai’s Pocket",
+  "place": "Max’s Room",
+  "families": [
+   "chestnut-squirrel",
+   "velvet-shrew"
+  ],
+  "goal": "Talk to Kai.",
+  "item": "A stone made by hand",
+  "symbol": "chest",
+  "intro": "Max knows that blue light. Read part 6.",
+  "ending": "You read part 6! Kai told Lady Gold everything.",
+  "requires": [
+   "sc-dex"
+  ],
+  "area": "dark-ch75",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Kai’s Pocket",
+   "pages": [
+    [
+     "That afternoon, Kai came to Max’s lesson as always. Artus was there too. They made little boats out of wood. But Kai’s hands were not careful now. He cut his boat in half, and he did not even look at it. “Never mind,” said Max. But he was watching Kai.",
+     "When the lesson was over, Max closed the door. “Kai,” he said. “Show me your pocket.”"
+    ],
+    [
+     "Kai looked at the door. Then he looked at the window. There was nowhere to go.",
+     "Slowly, he put his hand in his pocket and took it out again. In his hand there was one little piece of blue stone. It was bright, and it was warm, and it made a little sound, like the sky in summer."
+    ],
+    [
+     "And then Kai began to cry. “I didn’t want to,” he said. “But everybody laughs at me. Every day. And one night there was a voice at my window. It came out of the grey cloud, far away.”",
+     "“What did the voice say?” asked Max. But he knew. Artus could see that he knew."
+    ],
+    [
+     "“It said: Bring me little blue pieces, and I will make you strong. Nobody will laugh at you again. You will be the best in the school.” Kai looked at the stone in his hand. “The voice showed me how to cut the stone. With a little piece in your hand, it is easy. I go in through the library. The door from the library to the hall has no key. I cut three pieces. The bird took two, and I kept one. And now I am stronger than all of them. Now they cheer for me.”",
+     "Max sat down next to him. “I know that voice,” he said. “Not the same voice. But the same words. A long time ago, a black ring said them to me.”"
+    ],
+    [
+     "“It gives you a little,” said Max, “and it takes a lot. At first, you think you are getting stronger. But it takes your friends. It takes your name. In the end, it takes everything, and you have nowhere to go. It took seventy years from me.”",
+     "Kai looked at Max’s hand, the clean white hand. “You were Grax,” he said very softly.",
+     "“Yes,” said Max. “And you don’t have to be.”"
+    ]
+   ],
+   "stretch": [
+    "ring",
+    "watching"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-kai-a.webp",
+    "assets/adventures/dark-wizard/sc-kai-a.webp",
+    "assets/adventures/dark-wizard/sc-kai-a.webp",
+    "assets/adventures/dark-wizard/sc-kai-a.webp",
+    "assets/adventures/dark-wizard/sc-kai-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-kai-m1",
+     "prompt": "Why did Kai cut his boat in half?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His hands were not careful now, because of his secret"
+      },
+      {
+       "id": "1",
+       "label": "Max told him to"
+      },
+      {
+       "id": "2",
+       "label": "He wanted two small boats"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sc-kai-m2",
+     "prompt": "What did the voice say to Kai?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Bring me little blue pieces, and I will make you strong"
+      },
+      {
+       "id": "1",
+       "label": "Go to the library at night"
+      },
+      {
+       "id": "2",
+       "label": "Cut the middle of the stone today"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-kai-m3",
+     "prompt": "Max said, “At first, you think you are getting stronger.” What comes after that?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In the end, it takes everything"
+      },
+      {
+       "id": "1",
+       "label": "You are the best in the school"
+      },
+      {
+       "id": "2",
+       "label": "The bird stops coming"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "stronger"
+    }
+   ]
+  },
+  "story": {
+   "title": "A Stone Made by Hand",
+   "targets": [
+    "part",
+    "stronger",
+    "carefully",
+    "paint",
+    "used",
+    "nowhere",
+    "far",
+    "mind"
+   ],
+   "pages": [
+    [
+     "“The voice wants one more piece,” said Kai. “The biggest one. Tomorrow, on Animal Day, when everybody is outside. It said I have to cut it from the middle of the stone.”",
+     "“If you cut the middle,” said Artus, “the school will fall.”"
+    ],
+    [
+     "Max went to his table. He took a piece of glass and some blue paint, and he began to work. He did not use magic. He did not have any. He used his hands, slowly and carefully, all evening.",
+     "When he was finished, there was a blue stone on the table. Under the paint, it was only glass. But it looked just like a piece of the Sky Stone. It even had a little light inside it, from a little candle at the back."
+    ],
+    [
+     "“Tomorrow, give this to the bird,” said Max. “Then the voice will think you did what it said. And the Sky Stone stays safe.”",
+     "Kai took the stone carefully, as if it was an egg. “You made that,” he said. “With no magic at all.”",
+     "“With no magic at all,” said Max. “I used to think magic was everything. Hands can do a lot.”"
+    ],
+    [
+     "“One more thing,” said Max. “Now you have to give the real piece back. And tell Lady Gold what you did. That is the brave part. That is the part I never did.”",
+     "Kai was afraid. For a moment, Artus thought he would change his mind. But he went. Max went with him, all the way to Lady Gold’s door. And Artus went too."
+    ],
+    [
+     "Kai told her everything. When he was finished, Lady Gold did not shout. She took the little piece, and she put it back in the Sky Stone. The stone was a little brighter, and the school went up a little, out of the wet clouds. But two pieces were still in the grey cloud, with Vorn.",
+     "“Thank you, Kai,” she said. “That was very brave.” Then she looked at Max. “And I am sorry, Max. Again. For the second time in seventy years.”"
+    ],
+    [
+     "That night at dinner, Dex came over to the teachers’ table. He stood in front of Max for a long time, very red.",
+     "“I said you took the stone,” he said at last. “You didn’t. I am sorry.”",
+     "Max looked up at him. “Thank you,” he said. “Sorry is not an easy word. I know.”",
+     "But far away, the grey cloud was getting bigger. Much bigger. And it was not grey now. It was black."
+    ]
+   ],
+   "stretch": [
+    "brighter",
+    "sorry"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-kai-b.webp",
+    "assets/adventures/dark-wizard/sc-kai-b.webp",
+    "assets/adventures/dark-wizard/sc-kai-b.webp",
+    "assets/adventures/dark-wizard/sc-kai-b.webp",
+    "assets/adventures/dark-wizard/sc-kai-b.webp",
+    "assets/adventures/dark-wizard/sc-kai-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-kai-q1",
+     "prompt": "How did Max make a stone without magic?",
+     "options": [
+      {
+       "id": "0",
+       "label": "With glass, blue paint and a little candle"
+      },
+      {
+       "id": "1",
+       "label": "With a piece of the real Sky Stone"
+      },
+      {
+       "id": "2",
+       "label": "With wood from his table"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "paint"
+    },
+    {
+     "id": "sc-kai-q2",
+     "prompt": "What did Max say was the brave part?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Giving the pieces back and telling Lady Gold"
+      },
+      {
+       "id": "1",
+       "label": "Giving the glass stone to the bird"
+      },
+      {
+       "id": "2",
+       "label": "Cutting the middle of the stone"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-kai-q3",
+     "prompt": "What happened when Lady Gold put the piece back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The school went up a little, out of the wet clouds"
+      },
+      {
+       "id": "1",
+       "label": "The school went all the way up into the sun"
+      },
+      {
+       "id": "2",
+       "label": "Kai’s magic went away"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "sc-kai-q4",
+     "prompt": "Why did Max say “Sorry is not an easy word”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is hard to say that you did something wrong"
+      },
+      {
+       "id": "1",
+       "label": "Dex said it in front of everybody"
+      },
+      {
+       "id": "2",
+       "label": "Max did not like Dex"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "sc-beast",
+  "campaign": "cloud-school",
+  "voiceSet": "dark-wizard",
+  "name": "Animal Day",
+  "place": "The Green Cloud",
+  "families": [
+   "bronze-rhino",
+   "lily-hippo"
+  ],
+  "goal": "Keep the Sky Stone safe.",
+  "item": "A school on the sea",
+  "symbol": "water",
+  "intro": "It is Animal Day! Read the end of chapter 17.",
+  "ending": "You finished chapter 17! Vorn has the Sky Stone.",
+  "requires": [
+   "sc-kai"
+  ],
+  "finale": true,
+  "area": "dark-ch76",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Animal Day",
+   "pages": [
+    [
+     "Animal Day was bright and blue. All the children and teachers came out onto the big green cloud in front of the school. There were flags, and music, and a big table of cakes.",
+     "One by one, the children showed their animals. Mila had a white owl that could count to twenty. Tom had a little brown mouse. The rhino, who was afraid of anything small, ran away from the mouse, and everybody laughed. Jet ate three cakes before anyone saw."
+    ],
+    [
+     "Then it was Dex. Nobody knew he had an animal. He came out with Button the baby hippo, and he sang to her in front of everybody. She was not afraid at all. All the children began to cheer, and Dex went very red. His friends did not laugh at him. Not one of them.",
+     "The old lion came out and lay down in the sun. The giraffe put her head down onto the grass so that the little children could touch her nose."
+    ],
+    [
+     "Then it was Artus and Jet. Jet flew round the towers of the school, faster and faster, with Artus on his back. He went through the gold rings of cloud. He went under the bridges and over the flags. He made a ring of green fire in the sky.",
+     "The old green dragon watched with his one eye. “Very good,” he said. From him, that was more than a lot."
+    ],
+    [
+     "But Artus was looking at the boys’ tower. At the fourth window from the top, Kai stood with the stone Max made. A little grey bird came down to the window. It took the stone in its mouth and flew away to the black cloud.",
+     "For a moment, nothing happened."
+    ],
+    [
+     "Then the black cloud began to move. It came across the sky, fast, faster than any cloud can go. The wind came first, and the cakes flew off the table. Then the rain came, and then the thunder.",
+     "And out of the cloud came a voice. Everybody heard it. “A stone of glass?” said the voice. “A stone made by hand? Did you think you could trick a storm?”",
+     "It was Vorn."
+    ]
+   ],
+   "stretch": [
+    "flags",
+    "giraffe",
+    "hippo",
+    "rhino",
+    "ring",
+    "rings",
+    "sang",
+    "storm",
+    "tower",
+    "towers"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-beast-a.webp",
+    "assets/adventures/dark-wizard/sc-beast-a.webp",
+    "assets/adventures/dark-wizard/sc-beast-a.webp",
+    "assets/adventures/dark-wizard/sc-beast-a.webp",
+    "assets/adventures/dark-wizard/sc-beast-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-beast-m1",
+     "prompt": "Why did everybody laugh at the rhino?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He ran away from a little brown mouse"
+      },
+      {
+       "id": "1",
+       "label": "He ate all the cakes"
+      },
+      {
+       "id": "2",
+       "label": "He sat on a flag"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sc-beast-m2",
+     "prompt": "How were Dex’s friends different on Animal Day?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They did not laugh at him when he sang"
+      },
+      {
+       "id": "1",
+       "label": "They sang with him"
+      },
+      {
+       "id": "2",
+       "label": "They went to look at the lion"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "sc-beast-m3",
+     "prompt": "How did Jet fly round the towers?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Faster and faster, with Artus on his back"
+      },
+      {
+       "id": "1",
+       "label": "Slowly, because he was tired"
+      },
+      {
+       "id": "2",
+       "label": "Alone, without Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "faster"
+    }
+   ]
+  },
+  "story": {
+   "title": "Down to the Sea",
+   "targets": [
+    "flat",
+    "moved",
+    "faster",
+    "flag",
+    "falling",
+    "onto",
+    "stayed",
+    "understood"
+   ],
+   "pages": [
+    [
+     "Vorn came down out of the storm, a long grey dragon with eyes like lightning. He did not even look at the children. He went right through the glass roof of the big hall, and the glass came down like rain.",
+     "When he came out again, he had the Sky Stone in his claws. All of it."
+    ],
+    [
+     "At once, the school began to fall. The towers moved. The bridges broke. The children shouted. The big green cloud went out from under their feet like water, and the whole school was falling, down, down, through the clouds, towards the sea.",
+     "“Hold on!” shouted Lady Gold. She and Oren held up their staffs, and their magic went under the school like a big soft hand. The school did not fall so fast now. But it was still falling."
+    ],
+    [
+     "Pip flew under the biggest tower, and he stayed there and pushed it up. Jet went under the boys’ tower. The old green dragon took the bridge in his claws. The rhino and Button did not know what to do, so they sat down, very hard, in the middle of the floor.",
+     "Max ran to Lady Gold. “The bottom of the school is wood!” he shouted. “I saw it from the bottom floor. It is like a boat! Don’t try to stop it. Make it come down flat on the water!”"
+    ],
+    [
+     "Lady Gold understood. She turned her staff, and Oren turned his. Every child with magic put up their hands, Mila and Dex and all the others.",
+     "And Kai put up his hands too. There was no blue stone in his pocket now. Only his own magic, little and real. It was not much. But it was his."
+    ],
+    [
+     "The school came down out of the clouds. It came down flat, like a big bird on a lake, and it hit the sea with a huge SPLASH. Water went up over the towers.",
+     "Then everything was still. The school was on the sea. It moved up and down a little, like a boat. But it was all in one piece. And nobody was hurt. Not one child. Not one animal."
+    ],
+    [
+     "Up in the black sky, Vorn laughed. Then the storm went away over the sea, fast, with the Sky Stone in it. And the sky stayed grey.",
+     "Lady Gold looked up. “Without the Sky Stone, the school will never fly again,” she said. “And with it, Vorn is a king again.” Everybody understood what that meant.",
+     "Artus stood next to Jet on the wet floor and looked at the grey sky for a long time. “Then we will get it back,” he said."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "meant",
+    "rhino",
+    "splash",
+    "staff",
+    "staffs",
+    "storm",
+    "tower",
+    "towers"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/sc-beast-b.webp",
+    "assets/adventures/dark-wizard/sc-beast-b.webp",
+    "assets/adventures/dark-wizard/sc-beast-b.webp",
+    "assets/adventures/dark-wizard/sc-beast-b.webp",
+    "assets/adventures/dark-wizard/sc-beast-b.webp",
+    "assets/adventures/dark-wizard/sc-beast-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "sc-beast-q1",
+     "prompt": "What did Vorn take?",
+     "options": [
+      {
+       "id": "0",
+       "label": "All of the Sky Stone"
+      },
+      {
+       "id": "1",
+       "label": "The glass stone Max made"
+      },
+      {
+       "id": "2",
+       "label": "The baby hippo"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "sc-beast-q2",
+     "prompt": "What was Max’s idea?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Let the school come down flat on the water, like a boat"
+      },
+      {
+       "id": "1",
+       "label": "Fly the school to Grandma’s house"
+      },
+      {
+       "id": "2",
+       "label": "Make the stone again with glass"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "flat"
+    },
+    {
+     "id": "sc-beast-q3",
+     "prompt": "How was Kai’s magic different now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was his own, little and real, with no blue stone"
+      },
+      {
+       "id": "1",
+       "label": "It was stronger than Oren’s"
+      },
+      {
+       "id": "2",
+       "label": "It came from the glass stone"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "sc-beast-q4",
+     "prompt": "Why is it bad that Vorn has the Sky Stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The school can’t fly, and Vorn is a king again"
+      },
+      {
+       "id": "1",
+       "label": "He will give it to Kai"
+      },
+      {
+       "id": "2",
+       "label": "The sea will be too cold"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-book",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Book of Storms",
+  "place": "The School on the Sea",
+  "families": [
+   "wave-pelican",
+   "glacier-seal"
+  ],
+  "goal": "Find a way to stop a storm.",
+  "item": "The Book of Storms",
+  "symbol": "book",
+  "intro": "It rains every day. Read part 1 of chapter 18.",
+  "ending": "You read part 1! Find three gifts.",
+  "requires": [],
+  "area": "dark-ch77",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Book of Storms",
+   "pages": [
+    [
+     "After that, it rained every day. It rained on the school, which sat on the sea like a big boat made of wood. It rained on Grandma’s house and on Gus’s farm. The sky was grey from morning to night, and nobody could remember the colour of the sun.",
+     "The sky dragons did not fly now. They stayed in their caves, where the wind could not find them."
+    ],
+    [
+     "On the third day, Rubi came to the school. She came down on the roof, very tired and very wet. Her red wings had holes in them. Pip flew up to her at once, because Rubi was his mother, and he had never seen her so tired.",
+     "“My brother is back in his castle of storms,” she said. “He has the Sky Stone, and with it he is stronger than he ever was. Every day his storm gets bigger. Soon it will cover all the sky.”"
+    ],
+    [
+     "Lady Gold looked at the grey sea. “Magic can’t beat him,” she said. “Not now. Not even all the magic of the school.”",
+     "But Mila was not listening. She was in the library, which was very wet now. She had a pile of old books on the floor, and she was reading them one after the other, as fast as she could."
+    ],
+    [
+     "Late that night she came running, with a little old book in her hands. It was grey and soft, and it looked like a piece of cloud.",
+     "“The Book of Storms,” she said. “It was at the bottom of the pile. Listen.” And she read."
+    ],
+    [
+     "“A storm is a wind that does not know how to stop. You can’t beat a storm with magic. Magic only makes it bigger. To stop a storm, give it three gifts. Three things that a storm never had.”",
+     "“Something slow: a leaf from the oldest tree, from the one who lives in it. Something held: the stone in the pouch, from the red land. And something soft: the song that puts the night to sleep.”"
+    ],
+    [
+     "Mila looked up. “And there is one more thing,” she said. “You can’t take the gifts. They have to be given to you. A gift that is taken is not a gift.”",
+     "Artus thought of Sunny, and her little fire, and the last page of the Book of the Sky. “Fire that is taken goes out,” he said quietly. “Fire that is given grows.”"
+    ]
+   ],
+   "stretch": [
+    "colour",
+    "gifts",
+    "pouch",
+    "slow",
+    "storm",
+    "storms"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-book-a.webp",
+    "assets/adventures/dark-wizard/gs-book-a.webp",
+    "assets/adventures/dark-wizard/gs-book-a.webp",
+    "assets/adventures/dark-wizard/gs-book-a.webp",
+    "assets/adventures/dark-wizard/gs-book-a.webp",
+    "assets/adventures/dark-wizard/gs-book-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-book-m1",
+     "prompt": "Why did the sky dragons stay in their caves?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The wind could not find them there"
+      },
+      {
+       "id": "1",
+       "label": "It was too hot outside"
+      },
+      {
+       "id": "2",
+       "label": "Vorn told them to"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "gs-book-m2",
+     "prompt": "Where did Mila find the Book of Storms?",
+     "options": [
+      {
+       "id": "0",
+       "label": "At the bottom of a pile of old books"
+      },
+      {
+       "id": "1",
+       "label": "On a high shelf in the library"
+      },
+      {
+       "id": "2",
+       "label": "In Lady Gold’s room"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "pile"
+    },
+    {
+     "id": "gs-book-m3",
+     "prompt": "Why can’t you take the three gifts?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A gift that is taken is not a gift"
+      },
+      {
+       "id": "1",
+       "label": "They are too heavy"
+      },
+      {
+       "id": "2",
+       "label": "Vorn has them"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "Who Will Go?",
+   "targets": [
+    "rained",
+    "oldest",
+    "pile",
+    "gift",
+    "wide",
+    "east",
+    "desert",
+    "beat"
+   ],
+   "pages": [
+    [
+     "“Where is the oldest tree?” asked Jet. “And where is the red land?”",
+     "Nobody knew. But Max went to his room, and he came back with a big old map. He had made it himself, long ago, when he was Grax and went all over the world. It showed the seas and the islands, and the forests and the deserts, in very small writing."
+    ],
+    [
+     "“The oldest tree is in the green forest, across the wide sea,” said Max. “Here. And the red land is a desert, far to the east. Here. The song I don’t know. But I know where to start.”",
+     "“Then we go,” said Artus."
+    ],
+    [
+     "Lady Gold and Oren could not go. They had to stay with the children and keep the school safe on the sea. “I will go,” said Max. “I can’t do magic. But I can read a map, and I can make things with my hands.”",
+     "And then a small voice said, “I want to go too.” It was Kai."
+    ],
+    [
+     "Everybody looked at him. Kai went red, but he did not look at the floor. “I helped Vorn,” he said. “I gave him the pieces. So I have to help to stop him.”",
+     "Max looked at Kai for a long time. Then he said, “Yes. You can come with me on Pip.”"
+    ],
+    [
+     "In the morning, everybody came out on the wet roof to see them go. Mila gave Artus her book, with all her clues in it. “For the gifts,” she said. “Write everything down.”",
+     "Dex gave Kai his warm coat. “It is cold over the sea,” he said. “Bring it back.” From Dex, that was a lot."
+    ],
+    [
+     "Rubi came last. She put her head next to Pip’s for a long time. Then she put her big head down next to Artus. “Bring my brother back,” she said. “Not his storm. My brother. Long ago, before the storm, he was a little grey dragon who liked to make clouds in the shape of rabbits.”",
+     "Then Artus got on Jet, and Max and Kai got on Pip, and the two dragons flew up into the rain, across the wide grey sea, towards the east."
+    ]
+   ],
+   "stretch": [
+    "deserts",
+    "gifts",
+    "helped",
+    "shape",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-book-b.webp",
+    "assets/adventures/dark-wizard/gs-book-b.webp",
+    "assets/adventures/dark-wizard/gs-book-b.webp",
+    "assets/adventures/dark-wizard/gs-book-b.webp",
+    "assets/adventures/dark-wizard/gs-book-b.webp",
+    "assets/adventures/dark-wizard/gs-book-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-book-q1",
+     "prompt": "Why did Max know where to go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made a map long ago, when he went all over the world"
+      },
+      {
+       "id": "1",
+       "label": "Lady Gold told him"
+      },
+      {
+       "id": "2",
+       "label": "Rubi showed him the way"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "gs-book-q2",
+     "prompt": "Where is the red land?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Far to the east, and it is a desert"
+      },
+      {
+       "id": "1",
+       "label": "Across the wide sea, in the green forest"
+      },
+      {
+       "id": "2",
+       "label": "Under the ice"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "desert"
+    },
+    {
+     "id": "gs-book-q3",
+     "prompt": "Why did Kai want to go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He helped Vorn, so he wanted to help to stop him"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to ride on Jet"
+      },
+      {
+       "id": "2",
+       "label": "Dex said he had to"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "gs-book-q4",
+     "prompt": "What did Rubi want them to bring back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Her brother, not his storm"
+      },
+      {
+       "id": "1",
+       "label": "The Sky Stone"
+      },
+      {
+       "id": "2",
+       "label": "The three gifts"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-tree",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Oldest Tree",
+  "place": "The Green Forest",
+  "families": [
+   "forest-sloth",
+   "rainbow-toucan"
+  ],
+  "goal": "Find the oldest tree.",
+  "item": "A slow leaf",
+  "symbol": "leaf",
+  "intro": "Fly across the wide sea. Read part 2.",
+  "ending": "You read part 2! The first gift is a slow leaf.",
+  "requires": [
+   "gs-book"
+  ],
+  "area": "dark-ch78",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Oldest Tree",
+   "pages": [
+    [
+     "They flew for two days over the wide sea. At night they slept on little islands, with Jet’s fire to keep them warm. On the third morning, they saw the green forest.",
+     "It was so big that it went on and on, to the end of the sky. And it was hot. After the cold sea, the air felt like a warm wet blanket."
+    ],
+    [
+     "They went down into the forest. Inside, it was dark and green. Flowers as big as plates hung from the trees, and there were birds of every colour, and the trees were so tall that you could not see their tops.",
+     "Max looked at his map. “The oldest tree is in the middle,” he said. “We have to walk. The dragons can’t fly between the trees.”"
+    ],
+    [
+     "They walked all day. Jet was too big for the forest, and his wings caught on everything. Pip was much too big, and he pushed the trees out of the way. Kai walked next to Max and did not say much. But he looked at everything.",
+     "In the evening, they found it. The oldest tree. It was as wide as Grandma’s house, and it went up and up into the green, like a tower made of wood."
+    ],
+    [
+     "“Where is the one who lives in it?” asked Artus. They looked and looked. And at last Kai saw it, high up on a long branch. A brown animal, with long arms and long claws. It hung under the branch by its feet, with its head at the bottom, and it was asleep.",
+     "“A sloth,” said Max. “No animal in the world is as slow as a sloth.”"
+    ],
+    [
+     "“Good evening!” shouted Jet. The sloth did not move. “Excuse me! Can we have a leaf, please?” The sloth did not move.",
+     "Jet flew up to the branch. He put his nose right next to the sloth’s face. “EXCUSE ME!”",
+     "Very, very slowly, the sloth opened one eye. Then, very, very slowly, she opened the other one. Then she said, “Who… are… you?” It took a long time to say it. By the end, Jet was asleep too."
+    ]
+   ],
+   "stretch": [
+    "arms",
+    "claws",
+    "colour",
+    "excuse",
+    "sloth",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-tree-a.webp",
+    "assets/adventures/dark-wizard/gs-tree-a.webp",
+    "assets/adventures/dark-wizard/gs-tree-a.webp",
+    "assets/adventures/dark-wizard/gs-tree-a.webp",
+    "assets/adventures/dark-wizard/gs-tree-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-tree-m1",
+     "prompt": "Why did they have to walk in the forest?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The dragons can’t fly between the trees"
+      },
+      {
+       "id": "1",
+       "label": "The map said so"
+      },
+      {
+       "id": "2",
+       "label": "Pip was too tired"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "gs-tree-m2",
+     "prompt": "Who saw the sloth first?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Kai"
+      },
+      {
+       "id": "1",
+       "label": "Jet"
+      },
+      {
+       "id": "2",
+       "label": "Max"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "gs-tree-m3",
+     "prompt": "The sloth hung under a branch. How?",
+     "options": [
+      {
+       "id": "0",
+       "label": "By its feet, with its head at the bottom"
+      },
+      {
+       "id": "1",
+       "label": "By its tail"
+      },
+      {
+       "id": "2",
+       "label": "By one long arm"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "hung"
+    }
+   ]
+  },
+  "story": {
+   "title": "A Leaf for Waiting",
+   "targets": [
+    "slow",
+    "hung",
+    "arm",
+    "blanket",
+    "hurry",
+    "hour",
+    "minute",
+    "lasted"
+   ],
+   "pages": [
+    [
+     "“We need a leaf from your tree,” said Artus. “To stop a storm.”",
+     "The sloth looked at them for a long, long time. “Every… body… wants… my… leaves,” she said at last. “Every… body… is… in… a… hurry. No… body… waits.”"
+    ],
+    [
+     "“We can wait,” said Artus.",
+     "“Good,” said the sloth. “Then… sit… with… me. Don’t… talk. Don’t… move. Until… the… moon… comes… up. Then… we… will… see.” And she closed her eyes again."
+    ],
+    [
+     "So they sat under the oldest tree. They did not talk. They did not move. It was very hard.",
+     "Jet lasted ten minutes. Then a fly sat on his nose, and he ate it. Then his tail moved. Then his wings moved. Then he jumped up and said, “How long is it until the moon comes up? We are in a hurry!” “About five hours,” said Max quietly. The sloth did not open her eyes. Ten minutes later, Jet did it again."
+    ],
+    [
+     "Pip was slow and still, like a big orange hill. Pip lasted an hour. Then he began to sleep, and when Pip sleeps, he makes a sound like thunder. The birds flew away. The sloth did not open her eyes.",
+     "Artus tried very hard. But it was hot, and his leg hurt, and he had to move it."
+    ],
+    [
+     "But Max did not move. He sat with his back to the tree and looked at the forest. He had waited seventy years for his life to start again. One night was not long. The night came down over the forest like a soft black blanket.",
+     "And Kai did not move. He sat next to Max, as still as a stone. At school, people did not talk to Kai much. He was very good at being quiet."
+    ],
+    [
+     "The moon came up over the forest. Very, very slowly, the sloth came down the tree. It took a long time. She came to Kai, and she put out her long arms and gave him a leaf. It was green and soft, with a little silver light in it.",
+     "“For… you,” she said. “You… know… how… to… wait. This… leaf… is… slow. It… will… make… any… wind… slow.”",
+     "Kai held the leaf in his hands. He did not say anything. But his face said thank you, and the sloth smiled a slow smile. Then she went back up her tree. It took all night. And that night, Artus wrote in Mila’s book: Gift one. A slow leaf, given to Kai."
+    ]
+   ],
+   "stretch": [
+    "arms",
+    "being",
+    "hours",
+    "leg",
+    "minutes",
+    "sloth",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-tree-b.webp",
+    "assets/adventures/dark-wizard/gs-tree-b.webp",
+    "assets/adventures/dark-wizard/gs-tree-b.webp",
+    "assets/adventures/dark-wizard/gs-tree-b.webp",
+    "assets/adventures/dark-wizard/gs-tree-b.webp",
+    "assets/adventures/dark-wizard/gs-tree-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-tree-q1",
+     "prompt": "Why does the sloth not give her leaves to everybody?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Everybody is in a hurry, and nobody waits"
+      },
+      {
+       "id": "1",
+       "label": "She has only one leaf"
+      },
+      {
+       "id": "2",
+       "label": "Her leaves are not good to eat"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "hurry"
+    },
+    {
+     "id": "gs-tree-q2",
+     "prompt": "How long did Jet sit still?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Ten minutes"
+      },
+      {
+       "id": "1",
+       "label": "An hour"
+      },
+      {
+       "id": "2",
+       "label": "All night"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "gs-tree-q3",
+     "prompt": "Why was it easy for Kai to sit still?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody talks to him at school, so he is good at being quiet"
+      },
+      {
+       "id": "1",
+       "label": "He was asleep"
+      },
+      {
+       "id": "2",
+       "label": "Max held his hand"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "gs-tree-q4",
+     "prompt": "What can the leaf do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Make any wind slow"
+      },
+      {
+       "id": "1",
+       "label": "Make a dragon big"
+      },
+      {
+       "id": "2",
+       "label": "Make the moon come up"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-river",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Brown River",
+  "place": "The River",
+  "families": [
+   "river-crocodile",
+   "lily-otter"
+  ],
+  "goal": "Get across the river.",
+  "item": "A boat made by hand",
+  "symbol": "water",
+  "intro": "Storm wolves are coming. Read part 3.",
+  "ending": "You read part 3! Nobody says good morning to a crocodile.",
+  "requires": [
+   "gs-tree"
+  ],
+  "area": "dark-ch79",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Brown River",
+   "pages": [
+    [
+     "In the morning, they walked out of the forest. And at the end of the trees, they came to a river. It was wide and brown and fast, and there was no bridge.",
+     "“We can fly over it,” said Jet. But when he looked up, the sky was grey. Over the forest, a storm was coming."
+    ],
+    [
+     "And out of the storm came wolves. They were grey, and they were made of cloud, and their eyes were like lightning. They ran down out of the sky and into the forest, and they were looking for something.",
+     "“Storm wolves,” said Max. “Vorn’s wolves. He knows we have the leaf.”"
+    ],
+    [
+     "Pip and Jet could not fly in that wind. It pushed them down, again and again. The wolves were getting closer. “The river,” said Max. “Wolves made of cloud hate water. If we can get across, they can’t follow us.”",
+     "“But how?” said Artus. “There is no bridge, and the dragons can’t fly.”"
+    ],
+    [
+     "Max looked at the trees. There were lots of old logs by the river, and long green plants that hung from the trees like rope. “I will make a boat,” he said.",
+     "He did not have magic. He did not have much time. But he had his hands, and his little bag of tools. He took out his tools and began at once. Artus and Kai carried logs. Pip pulled down the long plants with his teeth. Jet held the logs still with his claws. Everybody was working."
+    ],
+    [
+     "In the water, something was watching them. It looked like an old log. But it had two yellow eyes. And when it opened its mouth, it had more teeth than Artus could count.",
+     "“A crocodile,” said Kai in a small voice."
+    ],
+    [
+     "The crocodile swam closer. It did not say anything. Its yellow eyes were watching Max work.",
+     "Max did not stop working. But he looked at the crocodile, and he said, “Good morning. I am sorry to make so much noise in your river. We will go soon.”",
+     "The crocodile looked very surprised. Nobody had ever said good morning to it before."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "crocodile",
+    "logs",
+    "sorry",
+    "storm",
+    "tools",
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-river-a.webp",
+    "assets/adventures/dark-wizard/gs-river-a.webp",
+    "assets/adventures/dark-wizard/gs-river-a.webp",
+    "assets/adventures/dark-wizard/gs-river-a.webp",
+    "assets/adventures/dark-wizard/gs-river-a.webp",
+    "assets/adventures/dark-wizard/gs-river-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-river-m1",
+     "prompt": "Why did Max want to get across the river?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Storm wolves hate water, so they can’t follow"
+      },
+      {
+       "id": "1",
+       "label": "The oldest tree is on the other side"
+      },
+      {
+       "id": "2",
+       "label": "The crocodile asked them to"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "hate"
+    },
+    {
+     "id": "gs-river-m2",
+     "prompt": "How did everybody help with the boat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus and Kai carried logs, and the dragons held and pulled"
+      },
+      {
+       "id": "1",
+       "label": "Pip made the boat with fire"
+      },
+      {
+       "id": "2",
+       "label": "The crocodile pushed the logs"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "gs-river-m3",
+     "prompt": "Why was the crocodile surprised?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody had ever said good morning to it before"
+      },
+      {
+       "id": "1",
+       "label": "The boat was very pretty"
+      },
+      {
+       "id": "2",
+       "label": "Max had no magic"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "A Ride on a Crocodile",
+   "targets": [
+    "log",
+    "hate",
+    "noise",
+    "tool",
+    "watching",
+    "working",
+    "holding",
+    "mine"
+   ],
+   "pages": [
+    [
+     "The boat was ready. It was not pretty, but it was a boat. They all got in: Artus, Max and Kai, with Jet and Pip in the water at the sides, to push.",
+     "The storm wolves came out of the trees just as the boat went into the river. They stopped at the side of the water, and they made a terrible noise, like the wind. But they hate water, and they did not follow."
+    ],
+    [
+     "In the middle of the river, the water was very fast. It took the boat and turned it round and round. One of the long plants broke. Then another. The logs began to move away from each other.",
+     "“Hold on!” shouted Max. But there was nothing to hold on to. The boat broke in two, and Artus, Max and Kai went into the brown water."
+    ],
+    [
+     "Artus could swim, but the river was too strong. It pulled him down. He could not see. He could not find the top of the water.",
+     "And then something big came up under him. Something hard, with a long back and a long tail. It took him up, out of the water, into the air."
+    ],
+    [
+     "It was the crocodile. Max and Kai were on its back too, holding on, very wet. The crocodile swam across the fast water as if it was nothing at all. Jet and Pip swam after it.",
+     "On the other side, the crocodile stopped. They all climbed off onto the grass. Kai still had the leaf. He was still holding it high over his head."
+    ],
+    [
+     "“Thank you,” said Max to the crocodile. “You did not have to help us.”",
+     "The crocodile looked at him with its yellow eyes. “You said good morning,” it said. Its voice was low and slow, like the river. “Everybody runs away from me. Nobody says good morning to a face like mine.”",
+     "“I know about that,” said Max. “Everybody ran away from me too. For a long time.”"
+    ],
+    [
+     "The crocodile looked at Max’s clean hand. Then it looked at his old face. “It is not easy,” it said, “to have a face that people are afraid of.”",
+     "“No,” said Max. “But it can change. Mine did.”",
+     "The crocodile did not smile. Crocodiles can’t smile. But it did something with its mouth that was almost a smile. Then it went back into the brown river, with only its yellow eyes over the water, and was gone."
+    ]
+   ],
+   "stretch": [
+    "crocodile",
+    "crocodiles",
+    "logs",
+    "storm",
+    "terrible",
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-river-b.webp",
+    "assets/adventures/dark-wizard/gs-river-b.webp",
+    "assets/adventures/dark-wizard/gs-river-b.webp",
+    "assets/adventures/dark-wizard/gs-river-b.webp",
+    "assets/adventures/dark-wizard/gs-river-b.webp",
+    "assets/adventures/dark-wizard/gs-river-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-river-q1",
+     "prompt": "What happened to the boat in the middle of the river?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The fast water broke it in two"
+      },
+      {
+       "id": "1",
+       "label": "The crocodile bit it"
+      },
+      {
+       "id": "2",
+       "label": "The wolves pushed it"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "gs-river-q2",
+     "prompt": "What did Kai do with the leaf in the water?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was holding it over his head the whole time"
+      },
+      {
+       "id": "1",
+       "label": "He gave it to Max"
+      },
+      {
+       "id": "2",
+       "label": "He lost it in the river"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "holding"
+    },
+    {
+     "id": "gs-river-q3",
+     "prompt": "Why did the crocodile help them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max said good morning to it"
+      },
+      {
+       "id": "1",
+       "label": "It wanted the leaf"
+      },
+      {
+       "id": "2",
+       "label": "Pip asked it"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "gs-river-q4",
+     "prompt": "Why does Max understand the crocodile?",
+     "options": [
+      {
+       "id": "0",
+       "label": "People were afraid of his face too"
+      },
+      {
+       "id": "1",
+       "label": "He has yellow eyes too"
+      },
+      {
+       "id": "2",
+       "label": "He likes rivers"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-island",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Black Island",
+  "place": "The Black Island",
+  "families": [
+   "sand-komodo",
+   "echo-lizard"
+  ],
+  "goal": "Keep the eggs safe.",
+  "item": "Warm eggs",
+  "symbol": "stone",
+  "intro": "An island of black rock is hot even at night. Read part 4.",
+  "ending": "You read part 4! Jet is a real dragon.",
+  "requires": [
+   "gs-river"
+  ],
+  "area": "dark-ch80",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Black Island",
+   "pages": [
+    [
+     "They flew east for a day and a night, over the sea again. The storm was always somewhere behind them. Sometimes they could see it, like a long grey wall at the end of the sky.",
+     "On the second evening, they came to an island of black rock. It was hot, even at night. The heat came up from the black rocks, and smoke came out of a mountain in the middle of the island."
+    ],
+    [
+     "They came down at the edge of the sea, on a beach of black sand. And all around them, on the rocks, there were big brown animals with long tails and long yellow tongues. They looked a little like dragons.",
+     "“Dragons!” said Jet. “Look, Artus! Real dragons, like me!”"
+    ],
+    [
+     "The biggest one walked up to Jet, very slowly. It was as long as a boat, with heavy legs and old, wise eyes. It noticed Jet’s wings. Then it looked at his nose, where a little green smoke came out.",
+     "“We are the komodo dragons,” it said. “What are you?”",
+     "“I am a dragon too,” said Jet."
+    ],
+    [
+     "All the komodo dragons began to laugh. It was a slow, deep laugh, like rocks falling down a hill.",
+     "“A dragon with wings?” said the big komodo. “Dragons don’t fly. Dragons walk. A dragon that makes fire? Dragons don’t make fire. Dragons eat, and they sleep in the sun. You are not a real dragon, little bird.”"
+    ],
+    [
+     "Jet did not say anything. He went away down the beach, and he sat with his back to everybody, and green smoke came out of his nose.",
+     "Artus went and sat next to him. “Don’t listen to them,” he said. “You are the best dragon I know.”",
+     "“I don’t know what I am,” said Jet. “At home I am the small one. Here I am the strange one. Pip is a real dragon. What am I?”"
+    ]
+   ],
+   "stretch": [
+    "komodo",
+    "storm",
+    "tongues"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-island-a.webp",
+    "assets/adventures/dark-wizard/gs-island-a.webp",
+    "assets/adventures/dark-wizard/gs-island-a.webp",
+    "assets/adventures/dark-wizard/gs-island-a.webp",
+    "assets/adventures/dark-wizard/gs-island-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-island-m1",
+     "prompt": "Why did Jet think the komodos were like him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They looked a little like dragons"
+      },
+      {
+       "id": "1",
+       "label": "They had wings"
+      },
+      {
+       "id": "2",
+       "label": "They could make fire"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "gs-island-m2",
+     "prompt": "The big komodo noticed something. What?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet’s wings, and the smoke from his nose"
+      },
+      {
+       "id": "1",
+       "label": "Jet’s saddle"
+      },
+      {
+       "id": "2",
+       "label": "Max’s map"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "noticed"
+    },
+    {
+     "id": "gs-island-m3",
+     "prompt": "Why did the komodos laugh at Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They think real dragons walk, and don’t fly or make fire"
+      },
+      {
+       "id": "1",
+       "label": "Jet fell on the black sand"
+      },
+      {
+       "id": "2",
+       "label": "Jet was too small"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "What Makes a Dragon",
+   "targets": [
+    "wise",
+    "tongue",
+    "heat",
+    "edge",
+    "noticed",
+    "danger",
+    "darkness",
+    "saved"
+   ],
+   "pages": [
+    [
+     "That night, the storm came to the island. The wind was so strong that the sea came right up over the edge of the beach. Water went into all the holes in the black rocks.",
+     "And in the holes in the rocks were the komodo eggs. Lots of them. The water was coming in, and it was very cold. The eggs were in danger. The komodo mothers ran from hole to hole, but they did not know what to do."
+    ],
+    [
+     "Jet saw the danger, and he did not stop to think. He flew into the storm and the darkness, low over the water. He made his fire as big as he could, and he put it on the rocks, all round the eggs. The heat of the fire kept the eggs warm. It kept the water back.",
+     "Pip came too, and made a wall with his big body. Artus and Kai carried eggs up the beach to a high cave, one by one. Max showed them where to go."
+    ],
+    [
+     "All night Jet flew from hole to hole in the darkness. He was so tired that his wings hurt. But he did not stop. Every time an egg was cold, he was there with his little green and gold fire.",
+     "In the morning, the storm went away. Every egg was warm. Every egg was safe. Jet had saved them all."
+    ],
+    [
+     "The big komodo came to Jet. It walked very slowly, and it looked at him with its old, wise eyes for a long time.",
+     "“Last night,” it said, “I said you are not a real dragon. Then you saved our eggs.” It put its head down, very low, until its nose was on the black sand. “I was wrong. A real dragon is not a dragon that walks. A real dragon is a dragon who comes when somebody needs him.”"
+    ],
+    [
+     "Jet did not know what to say. But he thought of Grandma’s old saddle, and what Grandma said about Bramble. A dragon grows when somebody needs him.",
+     "He did not feel small now. He did not feel strange. He felt like Jet. Artus noticed that he held his head high."
+    ],
+    [
+     "The komodo mothers brought fish for breakfast, and everybody ate on the beach in the morning sun. The big komodo looked at Max’s map. “The red land,” it said. “I know it. Fly to the morning sun for two days. You will know it when you see it. Everything is red.”",
+     "When they flew away, all the komodo dragons came down to the beach to watch them go. And the big one put its long yellow tongue out, which is how komodos say: see you again."
+    ]
+   ],
+   "stretch": [
+    "komodo",
+    "komodos",
+    "saddle",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-island-b.webp",
+    "assets/adventures/dark-wizard/gs-island-b.webp",
+    "assets/adventures/dark-wizard/gs-island-b.webp",
+    "assets/adventures/dark-wizard/gs-island-b.webp",
+    "assets/adventures/dark-wizard/gs-island-b.webp",
+    "assets/adventures/dark-wizard/gs-island-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-island-q1",
+     "prompt": "Why were the komodo eggs in danger?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Cold water was coming into the holes in the rocks"
+      },
+      {
+       "id": "1",
+       "label": "Vorn wanted to take them"
+      },
+      {
+       "id": "2",
+       "label": "The komodos forgot them"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "danger"
+    },
+    {
+     "id": "gs-island-q2",
+     "prompt": "How did Jet keep the eggs warm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "With the heat of his fire"
+      },
+      {
+       "id": "1",
+       "label": "With his wings"
+      },
+      {
+       "id": "2",
+       "label": "He carried them to Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "gs-island-q3",
+     "prompt": "What did the big komodo say a real dragon is?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A dragon who comes when somebody needs him"
+      },
+      {
+       "id": "1",
+       "label": "A dragon who walks"
+      },
+      {
+       "id": "2",
+       "label": "A dragon who is very big"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "gs-island-q4",
+     "prompt": "How do komodos say “see you again”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They put their long yellow tongues out"
+      },
+      {
+       "id": "1",
+       "label": "They make fire"
+      },
+      {
+       "id": "2",
+       "label": "They walk into the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-red",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Red Land",
+  "place": "The Red Land",
+  "families": [
+   "red-kangaroo",
+   "star-camel"
+  ],
+  "goal": "Find the baby.",
+  "item": "A red stone",
+  "symbol": "star",
+  "intro": "Everything is red. Read part 5.",
+  "ending": "You read part 5! The second gift is full of holding.",
+  "requires": [
+   "gs-island"
+  ],
+  "area": "dark-ch81",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Red Land",
+   "pages": [
+    [
+     "The big komodo was right. They knew it when they saw it. After two days, the land below them turned red. Red sand, red rocks, red hills, all the way to the end of the sky. It was hot and dry, and there were almost no trees.",
+     "“The red land,” said Max. “The desert.”"
+    ],
+    [
+     "They came down by a little water hole. And there they saw a strange animal. It stood on two big back legs, with a long thick tail, and it did not walk. It jumped. Every jump took it as far as a house.",
+     "“A kangaroo,” said Max. “Look at her front. That is her pouch. Kangaroos carry their babies in it.”"
+    ],
+    [
+     "But this kangaroo had no baby in her pouch. She ran from rock to rock, and she called and called. Her voice was high and sad.",
+     "“What is wrong?” asked Artus.",
+     "The kangaroo stopped. She was out of breath. “My baby,” she said. “Last night the storm came. The air was thick with red sand, and we could not see. When it was over, my baby was not in my pouch. He jumped out in the dark, and now I can’t find him.”"
+    ],
+    [
+     "“We will help you,” said Artus at once.",
+     "The kangaroo looked at them. Then she looked at the little stone in her pouch. It was round and red, and a soft light came out of it. “You came for this,” she said. “I know. Everybody who comes here wants the stone.”"
+    ],
+    [
+     "“We need it,” said Artus. “But we will look for your baby first. Even if you don’t give us the stone.”",
+     "Kai looked at Artus, and then at Max. Max did not say anything. But he smiled a little, the way Oren smiled when somebody got an answer right."
+    ],
+    [
+     "So they began to look. Pip and Jet flew higher and higher, over the red hills. Artus and Kai went from rock to rock on foot. Max read the ground. He showed them little marks in the sand, very small, with a long way between them.",
+     "“He went that way,” said Max. “Towards the hills.”"
+    ]
+   ],
+   "stretch": [
+    "kangaroos",
+    "komodo",
+    "pouch",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-red-a.webp",
+    "assets/adventures/dark-wizard/gs-red-a.webp",
+    "assets/adventures/dark-wizard/gs-red-a.webp",
+    "assets/adventures/dark-wizard/gs-red-a.webp",
+    "assets/adventures/dark-wizard/gs-red-a.webp",
+    "assets/adventures/dark-wizard/gs-red-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-red-m1",
+     "prompt": "How does a kangaroo move?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It jumps on two big back legs"
+      },
+      {
+       "id": "1",
+       "label": "It walks on four legs"
+      },
+      {
+       "id": "2",
+       "label": "It flies"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "kangaroo"
+    },
+    {
+     "id": "gs-red-m2",
+     "prompt": "Why could the mother kangaroo not see her baby in the storm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The air was thick with red sand"
+      },
+      {
+       "id": "1",
+       "label": "It was too far away"
+      },
+      {
+       "id": "2",
+       "label": "She was asleep"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "gs-red-m3",
+     "prompt": "Why did Max smile a little?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus wanted to help, even if they got no stone"
+      },
+      {
+       "id": "1",
+       "label": "The kangaroo gave them the stone"
+      },
+      {
+       "id": "2",
+       "label": "He found the baby"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Stone in the Pouch",
+   "targets": [
+    "kangaroo",
+    "marks",
+    "thick",
+    "breath",
+    "higher",
+    "covered",
+    "deeper",
+    "lucky"
+   ],
+   "pages": [
+    [
+     "They looked all morning. The sun was very hot, and the sand got into their shoes and their eyes and their mouths. The little marks went up into the red hills and then they were gone.",
+     "In the afternoon, Jet heard something. A very small sound, from under the ground."
+    ],
+    [
+     "There was a hole between two big rocks. It went down into the dark. And at the bottom of it, a long way down, there were two big ears and two very big eyes. It was the baby kangaroo.",
+     "He jumped into the hole in the storm, to get out of the wind. Now he was too little to jump out again. “He was lucky,” said Max. “The hole kept him out of the wind.”"
+    ],
+    [
+     "The hole was too small for Jet or Pip. It was too small for Artus. But it was not too small for Kai.",
+     "“I can go,” said Kai. He was afraid of the dark. Everybody could see that. But he did not wait for anyone to say no."
+    ],
+    [
+     "Max held one end of a rope. Kai held the other end, and he went down into the hole, slowly, deeper and deeper, into the dark. Artus held his breath.",
+     "Then there was a pull on the rope. Max and Artus pulled, and up came Kai, very red and covered in dust. In his arms was the baby kangaroo, with his big ears and his big eyes, holding on to Kai’s coat. The baby was covered in red sand too. “We were lucky,” said Artus."
+    ],
+    [
+     "When the mother kangaroo saw her baby, she jumped higher than Artus had ever seen anything jump. The baby jumped too, right into her pouch, head first, with only his feet coming out of the top. Then he turned round, and his little face looked out.",
+     "The mother kangaroo held him in her pouch for a long time. She did not say anything. She did not have to."
+    ],
+    [
+     "Then she took the red stone out of her pouch and gave it to Artus. “My mother kept this stone in her pouch,” she said. “And her mother before her, for a hundred years. It has been held by every mother in my family. It is full of holding. And now it is yours to give.”",
+     "Artus held the stone in his hands. It was warm, like a hand that holds yours in the dark. That night he wrote in Mila’s book: Gift two. A red stone, full of holding."
+    ]
+   ],
+   "stretch": [
+    "pouch",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-red-b.webp",
+    "assets/adventures/dark-wizard/gs-red-b.webp",
+    "assets/adventures/dark-wizard/gs-red-b.webp",
+    "assets/adventures/dark-wizard/gs-red-b.webp",
+    "assets/adventures/dark-wizard/gs-red-b.webp",
+    "assets/adventures/dark-wizard/gs-red-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-red-q1",
+     "prompt": "Why was the baby kangaroo lucky?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The hole kept him out of the wind"
+      },
+      {
+       "id": "1",
+       "label": "Kai found him at once"
+      },
+      {
+       "id": "2",
+       "label": "He had his mother with him"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "lucky"
+    },
+    {
+     "id": "gs-red-q2",
+     "prompt": "Why could Kai go into the hole?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The hole was too small for the others, but not for him"
+      },
+      {
+       "id": "1",
+       "label": "He was not afraid of the dark"
+      },
+      {
+       "id": "2",
+       "label": "Max told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "gs-red-q3",
+     "prompt": "What did the baby do when he saw his mother?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He jumped into her pouch, head first"
+      },
+      {
+       "id": "1",
+       "label": "He ran into the hole again"
+      },
+      {
+       "id": "2",
+       "label": "He jumped onto Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "gs-red-q4",
+     "prompt": "Why is the stone full of holding?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Every mother in her family held it, for a hundred years"
+      },
+      {
+       "id": "1",
+       "label": "It is very heavy"
+      },
+      {
+       "id": "2",
+       "label": "It holds water"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-song",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "A Very Soft Song",
+  "place": "The Tall Trees",
+  "families": [
+   "sleepy-koala",
+   "sky-pterodactyl"
+  ],
+  "goal": "Hear the song to the end.",
+  "item": "A soft song",
+  "symbol": "lamp",
+  "intro": "The koala sings all night. Read part 6.",
+  "ending": "You read part 6! What is in the valley?",
+  "requires": [
+   "gs-red"
+  ],
+  "area": "dark-ch82",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Very Soft Song",
+   "pages": [
+    [
+     "Two gifts. One more. “The song that puts the night to sleep,” said Artus. “Where do we find a song?”",
+     "“I know who knows,” said the mother kangaroo. “At the end of the red land, where the trees begin again, there is a koala. She sleeps more than any animal in the world. She sleeps all day, and she sings all night, very softly. Nobody has ever heard her song to the end. They all go to sleep first.”"
+    ],
+    [
+     "So they flew to the end of the red land, where the tall grey-green trees began. The trees had a smell like medicine. And at the very top of one of them, there was a little grey animal with big round ears and a big black nose. She was holding on to the tree with her arms and legs, and she was eating a leaf. She did not stop eating, not even to look at the dragons.",
+     "“That is the koala,” said Max. “Koalas eat those leaves all day. They taste like medicine, but koalas love them.”"
+    ],
+    [
+     "They waited until night. When the stars came out, the koala sang.",
+     "Artus had never heard a song as soft as that one. It had no words, or maybe it did, and he could not hear them. It was like the sound of the sea when you are far away from it. It was like Grandma’s voice at night, when you are almost asleep."
+    ],
+    [
+     "Artus wanted to listen to the end. He tried very hard. But his eyes closed, all by themselves. Next to him, Jet was asleep. Pip was asleep. Max was asleep, with his old hat over his face. They could not keep themselves awake.",
+     "All of them but one."
+    ],
+    [
+     "In the morning, Artus woke up with the sun in his eyes. Kai was sitting at the bottom of the koala’s tree. His eyes were red, and he looked very tired. But he was smiling.",
+     "“I heard it,” he said. “All of it. To the end.” Then he sang it, very softly. And it was the koala’s song. Every sound."
+    ],
+    [
+     "The koala looked down from the top of her tree. “You have a soft voice,” she said, smiling a little. She was surprised. “Nobody has ever stayed awake for all of my song.”",
+     "“I always talk very quietly,” said Kai. “At school they say I am too quiet.”",
+     "“A soft voice is the only voice that can sing that song,” said the koala. “Now it is your song too. Take it. I give it to you.” Then she ate one more leaf, and went to sleep."
+    ]
+   ],
+   "stretch": [
+    "greygreen",
+    "koala",
+    "koalas",
+    "smell",
+    "taste"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-song-a.webp",
+    "assets/adventures/dark-wizard/gs-song-a.webp",
+    "assets/adventures/dark-wizard/gs-song-a.webp",
+    "assets/adventures/dark-wizard/gs-song-a.webp",
+    "assets/adventures/dark-wizard/gs-song-a.webp",
+    "assets/adventures/dark-wizard/gs-song-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-song-m1",
+     "prompt": "Why has nobody heard the koala’s song to the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They all go to sleep first"
+      },
+      {
+       "id": "1",
+       "label": "She sings it only once a year"
+      },
+      {
+       "id": "2",
+       "label": "She sings with no voice"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "gs-song-m2",
+     "prompt": "What was the smell of the trees like?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Like medicine"
+      },
+      {
+       "id": "1",
+       "label": "Like the sea"
+      },
+      {
+       "id": "2",
+       "label": "Like cake"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "medicine"
+    },
+    {
+     "id": "gs-song-m3",
+     "prompt": "Why could Kai sing the song?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Only a soft voice can sing it, and his voice is soft"
+      },
+      {
+       "id": "1",
+       "label": "He found it in a book"
+      },
+      {
+       "id": "2",
+       "label": "Max showed him how"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "The Valley of Old Things",
+   "targets": [
+    "valley",
+    "medicine",
+    "sang",
+    "smiling",
+    "eating",
+    "themselves",
+    "chest",
+    "lived"
+   ],
+   "pages": [
+    [
+     "They had the three gifts now: the slow leaf, the red stone and the soft song. They got on the dragons and began to fly home.",
+     "But they did not get far. At the end of the red land, the sky went black. The storm was not behind them now. It was in front of them, all round them, everywhere."
+    ],
+    [
+     "And in the middle of the storm, there was a long grey dragon with eyes like lightning. On his chest, the Sky Stone was bright and blue. Artus felt his heart jump in his chest.",
+     "“Little boy,” said Vorn. His voice was the thunder. “I know what you have. Give it to me.”"
+    ],
+    [
+     "The wind hit them like a hand. Pip went round and round in the air. Jet held on to Artus, and Artus held on to the saddle. The rain was so hard that they could not see.",
+     "Then the wind pushed them down, down, between two tall mountains, into a deep green valley. And they fell into the trees."
+    ],
+    [
+     "When Artus opened his eyes, everything was quiet. The storm was over the valley, but it did not come down. The trees were huge, with big green leaves like hands.",
+     "“Is everybody all right?” said Max. Kai was all right. He still had the leaf, and Artus still had the stone. Pip had a lot of leaves in his ears. Jet had a cut on his wing, but it was not bad."
+    ],
+    [
+     "Then something flew over them, with big dark wings and a long thin head. It was not a bird. It was not a dragon.",
+     "“A pterodactyl,” said Kai. He knew the name from a book at school. “But they lived a long, long time ago. They are all gone.” Nobody knew they still lived here.",
+     "Then the ground began to move under their feet. BOOM. BOOM. BOOM."
+    ],
+    [
+     "Out of the trees came something very big. It had a huge head and a huge mouth, full of teeth as long as Artus’s arm. It had very small arms and very big legs. It looked down at them with one gold eye.",
+     "It was a T-Rex. And it opened its mouth, and it let out a roar that went all round the valley."
+    ]
+   ],
+   "stretch": [
+    "boom",
+    "pterodactyl",
+    "roar",
+    "saddle",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-song-b.webp",
+    "assets/adventures/dark-wizard/gs-song-b.webp",
+    "assets/adventures/dark-wizard/gs-song-b.webp",
+    "assets/adventures/dark-wizard/gs-song-b.webp",
+    "assets/adventures/dark-wizard/gs-song-b.webp",
+    "assets/adventures/dark-wizard/gs-song-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-song-q1",
+     "prompt": "Where was the storm now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In front of them and all round them"
+      },
+      {
+       "id": "1",
+       "label": "Behind them, far away"
+      },
+      {
+       "id": "2",
+       "label": "Only over the red land"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "gs-song-q2",
+     "prompt": "Where did the wind push them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Down between two mountains, into a deep green valley"
+      },
+      {
+       "id": "1",
+       "label": "Into the sea"
+      },
+      {
+       "id": "2",
+       "label": "Back to the school"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "valley"
+    },
+    {
+     "id": "gs-song-q3",
+     "prompt": "How did Kai know the name pterodactyl?",
+     "options": [
+      {
+       "id": "0",
+       "label": "From a book at school"
+      },
+      {
+       "id": "1",
+       "label": "Max told him"
+      },
+      {
+       "id": "2",
+       "label": "The T-Rex told him"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "gs-song-q4",
+     "prompt": "What did the T-Rex do when it saw them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It let out a roar"
+      },
+      {
+       "id": "1",
+       "label": "It ate a tree"
+      },
+      {
+       "id": "2",
+       "label": "It went to sleep"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "gs-storm",
+  "campaign": "wide-sea",
+  "voiceSet": "dark-wizard",
+  "name": "The Old Ones",
+  "place": "The Valley of Old Things",
+  "families": [
+   "crystal-ankylosaurus",
+   "fire-t-rex"
+  ],
+  "goal": "Give Vorn the three gifts.",
+  "item": "The Sky Stone",
+  "symbol": "star",
+  "intro": "The T-Rex looks at you with one gold eye. Read the end of the story.",
+  "ending": "You read the whole story by yourself! The storm is asleep.",
+  "requires": [
+   "gs-song"
+  ],
+  "finale": true,
+  "area": "dark-ch83",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Ones",
+   "pages": [
+    [
+     "Jet stood in front of Artus, with his wings out. Pip stood in front of everybody. But the T-Rex did not eat them. She looked at them for a long time with her gold eye. Then she sat down, very slowly, because she was very old.",
+     "“Dragons,” she said. “I have not seen dragons for a long time. And two boys. And an old man. What are you doing in my valley?”"
+    ],
+    [
+     "Artus told her everything. About Vorn, and the Sky Stone, and the school on the sea, and the three gifts.",
+     "When he was finished, the T-Rex looked up at the black sky over the valley. “The storm,” she said. “It has been over our valley for days. No sun. The plants are not growing. My little ones are hungry.”"
+    ],
+    [
+     "Out of the trees came more of them. A big low animal like a rock, with a hard back and a heavy tail. “That is an ankylosaurus,” said Kai quietly. More pterodactyls came down from the tops of the mountains. And behind the T-Rex were three small T-Rexes, with very small arms, looking at Jet.",
+     "“This valley is very old,” said the T-Rex. “The world forgot us. We like it that way. But we can’t live without the sun.”"
+    ],
+    [
+     "Then the sky came down. The storm came into the valley, and Vorn came with it. His storm wolves ran down the mountains. The lightning hit the trees.",
+     "“Give me the gifts,” said Vorn, “or I will take them.”"
+    ],
+    [
+     "The T-Rex stood up. She put back her huge head and let out a roar. It was so loud that the storm wolves stopped. They looked at each other. Then they ran away up the mountain.",
+     "The lightning came down at Artus. But the ankylosaurus walked in front of him, and it hit the hard back of the ankylosaurus, and it did not hurt him at all. The ankylosaurus just looked a little surprised."
+    ],
+    [
+     "“Go!” said the T-Rex. “We will keep the wolves away. Go and give him your gifts.”",
+     "So Artus got on Jet, and Max and Kai got on Pip, and the pterodactyls flew up with them, all round them, into the middle of the storm."
+    ]
+   ],
+   "stretch": [
+    "ankylosaurus",
+    "pterodactyls",
+    "roar",
+    "storm",
+    "wolves"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-storm-a.webp",
+    "assets/adventures/dark-wizard/gs-storm-a.webp",
+    "assets/adventures/dark-wizard/gs-storm-a.webp",
+    "assets/adventures/dark-wizard/gs-storm-a.webp",
+    "assets/adventures/dark-wizard/gs-storm-a.webp",
+    "assets/adventures/dark-wizard/gs-storm-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-storm-m1",
+     "prompt": "Why did the T-Rex sit down slowly?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She was very old"
+      },
+      {
+       "id": "1",
+       "label": "She was hungry"
+      },
+      {
+       "id": "2",
+       "label": "She was afraid of Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "gs-storm-m2",
+     "prompt": "Why does the T-Rex want the storm to go away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "With no sun, the plants are not growing"
+      },
+      {
+       "id": "1",
+       "label": "The storm is too loud"
+      },
+      {
+       "id": "2",
+       "label": "She wants the Sky Stone"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "growing"
+    },
+    {
+     "id": "gs-storm-m3",
+     "prompt": "How did the ankylosaurus help Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The lightning hit its hard back, not Artus"
+      },
+      {
+       "id": "1",
+       "label": "It carried him up the mountain"
+      },
+      {
+       "id": "2",
+       "label": "It ate the storm wolves"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "A Song for Vorn",
+   "targets": [
+    "growing",
+    "shape",
+    "remembered",
+    "safely",
+    "glad",
+    "silent",
+    "easily",
+    "pleased"
+   ],
+   "pages": [
+    [
+     "In the middle of the storm, it was silent. Vorn was there, very big, with the Sky Stone on his chest. His eyes were like lightning. His body had no shape now. It was all wind.",
+     "“You can’t beat me, little boy,” he said. “I am the Storm King. Nothing can stop a storm.”",
+     "“We don’t want to beat you,” said Artus. He remembered what Mila read in the Book of Storms. “We have something for you.”"
+    ],
+    [
+     "Kai remembered the sloth, and he went first. He held up the leaf from the oldest tree, and he let the wind take it. The leaf went round and round, very slowly. And where it went, the wind went slowly too. The storm moved more and more slowly, like the sloth on her branch.",
+     "Vorn looked surprised. “What is this?” he said."
+    ],
+    [
+     "Then it was Artus’s turn. Near Vorn the wind was still strong, but Jet flew right into it, closer and closer, until Artus could almost touch Vorn’s nose. Artus held out the red stone. “This was held by a hundred mothers,” he said. “It is full of holding. It is for you.” From Pip’s back, Max said, “I know what it is to have nobody to hold you, Vorn. I think you know too.”",
+     "Vorn looked at the stone. For a moment, his eyes were not lightning. They were just eyes. Grey and tired."
+    ],
+    [
+     "Then Kai began to sing. It was the koala’s song, very soft, as soft as the rain. It went all through the storm.",
+     "And slowly, very slowly, the storm began to go to sleep. The wind stopped. The rain stopped. The thunder went far away and did not come back. The whole sky was silent. And Vorn got smaller, and smaller, until he was only a little grey dragon, not much bigger than Sunny."
+    ],
+    [
+     "His eyes closed. He began to fall. And the Sky Stone fell from his chest, down through the clouds.",
+     "Jet did not stop to think. He went down after Vorn, faster than ever before, and he caught the little grey dragon easily in his claws. Two pterodactyls caught the Sky Stone and carried it up safely. Artus held on, and Jet carried Vorn up into the sun, safely and easily, as if he had done it all his life.",
+     "For the sun was out. For the first time in many days, the sun was out. Down in the valley, the old T-Rex put up her face to it, and her little ones ran out into the light. Soon the plants would be growing again. The T-Rex looked very pleased."
+    ],
+    [
+     "Rubi came that evening, across a clean blue sky. She took her little brother from Jet, very carefully, and held him under her wing. He was asleep. And in his sleep he was smiling, just a little. Next to him, under Rubi’s wing, sat a little grey bird: the storm bird from the old tower. There was no storm now to tell it what to do. So it stayed with Vorn.",
+     "“When he wakes up,” said Rubi, “maybe he will remember how to be my brother. Maybe he will make clouds in the shape of rabbits again.” Pip put his head next to his mother’s. She did not look sad now. “I am glad,” she said. “So glad.”"
+    ],
+    [
+     "Three days later, the pterodactyls carried the Sky Stone all the way to the school on the sea, and it was back in the big hall. Lady Gold put her hands on it. She was very pleased. And the school went up out of the sea, with water falling from it like rain, up through the clouds and into the sun. Every child in the school shouted, and the baby hippo jumped in her pool.",
+     "“What will you do now?” Artus asked Kai.",
+     "“Go back to class,” said Kai. “Maybe they will still laugh at me. But I have a song now. And a friend.” He looked at Max. “Two friends.”",
+     "“Three,” said Jet. Then Kai gave Dex his coat back. “You brought it back,” said Dex. He looked surprised. “I said I would,” said Kai. And Artus gave Mila her book. It was full now, from the first page to the last."
+    ],
+    [
+     "That night, Artus sat on the roof with Jet and wrote a letter. “Dear Grandma,” he wrote. “Max is a real teacher now. Kai can sing. Vorn is asleep. And Jet is a real dragon. A komodo said so.”",
+     "Then he looked at the sky. It was blue and black and full of stars, from one end to the other. And there was not one grey cloud in it."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "hippo",
+    "koala",
+    "komodo",
+    "pterodactyls",
+    "sloth",
+    "storm",
+    "storms",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp",
+    "assets/adventures/dark-wizard/gs-storm-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "gs-storm-q1",
+     "prompt": "What did the leaf do to the storm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It made the wind go slowly"
+      },
+      {
+       "id": "1",
+       "label": "It made the rain stop at once"
+      },
+      {
+       "id": "2",
+       "label": "It made Vorn angry"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "gs-storm-q2",
+     "prompt": "How did Artus give Vorn the red stone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet flew right into the wind, close to Vorn’s nose"
+      },
+      {
+       "id": "1",
+       "label": "Max gave it to him from Pip’s back"
+      },
+      {
+       "id": "2",
+       "label": "A pterodactyl carried it to Vorn"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "gs-storm-q3",
+     "prompt": "What happened to Vorn when Kai sang?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He got smaller and smaller and went to sleep"
+      },
+      {
+       "id": "1",
+       "label": "He flew away"
+      },
+      {
+       "id": "2",
+       "label": "He sang with Kai"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "gs-storm-q4",
+     "prompt": "How did Jet catch Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Easily, in his claws"
+      },
+      {
+       "id": "1",
+       "label": "With a rope"
+      },
+      {
+       "id": "2",
+       "label": "In Pip’s mouth"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "easily"
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -19494,6 +23332,49 @@
    "bt-trap",
    "bt-tower",
    "bt-home"
+  ]
+ },
+ {
+  "id": "cloud-school",
+  "name": "The School in the Clouds",
+  "shortName": "Cloud School",
+  "scene": "assets/adventures/dark-wizard/sc-hall-a.webp",
+  "coverAlt": "The School in the Clouds on the biggest cloud, with white towers and long bridges.",
+  "needsStage": 3,
+  "needsJet": 2,
+  "story": true,
+  "intro": "A letter comes on the wind. A month at a school in the sky, and something is missing.",
+  "ending": "You finished chapter 17! Vorn has the Sky Stone, and the school is on the sea.",
+  "prize": "Detective of the Cloud School",
+  "missions": [
+   "sc-letter",
+   "sc-hall",
+   "sc-gone",
+   "sc-library",
+   "sc-dex",
+   "sc-kai",
+   "sc-beast"
+  ]
+ },
+ {
+  "id": "wide-sea",
+  "name": "Across the Wide Sea",
+  "shortName": "Wide Sea",
+  "scene": "assets/adventures/dark-wizard/gs-storm-b.webp",
+  "coverAlt": "Artus holds out a red stone to Vorn, and Kai sings to the storm.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Three gifts can stop a storm: something slow, something held and something soft.",
+  "ending": "You read the whole story by yourself! The storm is asleep, and the sky is blue again.",
+  "prize": "Bringer of the Three Gifts",
+  "missions": [
+   "gs-book",
+   "gs-tree",
+   "gs-river",
+   "gs-island",
+   "gs-red",
+   "gs-song",
+   "gs-storm"
   ]
  }
 ];

@@ -3,8 +3,8 @@ const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../conte
 const R=require('../assets/enemies/approved-20261121/roster'),Art=require('../enemy-art'),S=require('../docs/adventures/dark-wizard/story-source');
 const NOW=Date.UTC(2026,10,21,9);
 const NAMES=new Set(S.names),EXTRA=new Set(S.storyWords);
-const words=t=>(t.match(/[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);
-const key=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
+const words=t=>(t.match(/T-Rex(?:es)?|grey-green|[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);// T-Rex and grey-green are one word, as in the reader
+const key=w=>w.toLowerCase().replace(/-/g,'').replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
 const ids=new Set(M.missions.map(m=>m.id));
 function fresh(){const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=true;s.dragon.xp=46000;s.dragon.stage=2;for(const m of D.missions.filter(m=>!ids.has(m.id)&&m.campaign!=='pip-flies'))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;}
@@ -20,7 +20,7 @@ function answerAll(s,now=NOW){let r;for(const q of A.currentStory(s).questions){
 const CH8=M.campaigns.some(c=>c.id==='wizard-fall');
 test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, new curriculum targets, longer stories',()=>{
   const i=D.campaigns.findIndex(c=>c.id==='dark-wizard');assert.equal(D.campaigns[i-1].id,'wizard-tower');if(CH8)assert.equal(D.campaigns[i+1].id,'wizard-fall');
-  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7,7,7,7,7,6].slice(0,M.campaigns.length));
+  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7,7,7,7,7,6,7,7].slice(0,M.campaigns.length));
   const targets=M.missions.flatMap(m=>m.story.targets);assert.equal(new Set(targets).size,targets.length);// Chapters 15-16 (released 13 December 2026) teach the last 53 unmet words, 1-6 per quest; tests/max-week.test.js checks them.
   // Chapter 16.75 (released 22 December 2026) has 5 short targets per part; tests/cloud-school.test.js checks it.
   const older=M.missions.filter(m=>!['max-week','whale-song','blue-things'].includes(m.campaign));assert.ok(older.flatMap(m=>m.story.targets).length>=older.length*7);
@@ -35,7 +35,7 @@ test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, n
     // Chapter 16.75 is short on purpose (22 December 2026); tests/cloud-school.test.js checks its lengths.
     const short=m.campaign==='blue-things';
     assert.ok(short||m.mid.pages.length>=4&&m.story.pages.length>=6,m.id);// Harder questions from 4 December 2026: chapter 10 has three per mid story and four per end story, the chapter 9 finale four at the end.
-    const harder=['hidden-garden','little-jet','storm-king','ninety-nine','toy-maker','max-week','whale-song','blue-things'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
+    const harder=['hidden-garden','little-jet','storm-king','ninety-nine','toy-maker','max-week','whale-song','blue-things','cloud-school','wide-sea'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
     // Longer than the Wizard’s Tower (parent, 21 November 2026): mid stories at least 190 words, end stories at least 290.
     assert.ok(short||m.mid.words>=190,m.id+' mid '+m.mid.words);assert.ok(short||m.story.words>=290,m.id+' end '+m.story.words);total+=m.mid.words+m.story.words;
     for(const st of m.stories)for(const q of st.questions){qids.add(q.id);assert.equal(new Set(q.options.map(o=>o.id)).size,3);assert.ok(q.options.some(o=>o.id===q.answer));assert.ok(q.page>=1&&q.page<=st.pages.length);}
@@ -71,7 +71,7 @@ test('Dark Wizard: the released chapters play through fight, fight, story, fight
   let s=fresh(),now=NOW;
   for(const id of M.missions.map(m=>m.id)){
     // After chapter 9 the flying story opens and chapter 10 waits for Flying Pip (tested in pip-flies tests).
-    if(A.growthDue(s)){for(const f of A.Data.campaigns.find(c=>c.id===A.gate(s).campaign).missions)A.stats(s,f).completedAt=new Date(now).toISOString();s.dragon.xp=Math.max(s.dragon.xp,70000);s=C.migrate(JSON.parse(JSON.stringify(s)));}
+    if(A.growthDue(s)){for(const f of A.Data.campaigns.find(c=>c.id===A.gate(s).campaign).missions)A.stats(s,f).completedAt=new Date(now).toISOString();s.dragon.xp=Math.max(s.dragon.xp,70000);if(A.gate(s)?.dragon==='jet'||A.Data.byId['jr-small']&&A.stats(s,'jr-small').completedAt)s.rewards.jetBonus=45000;/* Jet Grows Up read: Ride on Jet */s=C.migrate(JSON.parse(JSON.stringify(s)));}
     assert.equal(C.startMission(s,id,now),true,id);
     for(let k=0;k<2;k++)now=win(s,now);
     assert.equal(A.story(s).which,0);readAll(s,now);assert.equal(answerAll(s,now).storyDone,'mid');

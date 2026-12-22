@@ -1,0 +1,1242 @@
+{
+ "model": "whisper small.en",
+ "checked": 161,
+ "matched_in_group": 140,
+ "matched_either": 146,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:riding",
+   "word": "riding",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hall",
+   "word": "hall",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:part",
+   "word": "part",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:east",
+   "word": "east",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lasted",
+   "word": "lasted",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tea",
+   "word": "tea",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:teach",
+   "word": "teach",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:colour",
+   "word": "colour",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:ear",
+   "word": "ear",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tools",
+   "word": "tools",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:staffs",
+   "word": "staffs",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:seas",
+   "word": "seas",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sloth's",
+   "word": "sloth's",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:greygreen",
+   "word": "greygreen",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:riding",
+   "word": "riding",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:invited",
+   "word": "invited",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:class",
+   "word": "class",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dear",
+   "word": "dear",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:special",
+   "word": "special",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lady",
+   "word": "lady",
+   "heard_in_group": "writing, invited, glass, dear, special, a lady.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kiss",
+   "word": "kiss",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hall",
+   "word": "hall",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:welcome",
+   "word": "welcome",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shoulder",
+   "word": "shoulder",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dust",
+   "word": "dust",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:smaller",
+   "word": "smaller",
+   "heard_in_group": "Kiss, hurl, welcome, shoulder, dust, smaller.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:clothes",
+   "word": "clothes",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:library",
+   "word": "library",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:counted",
+   "word": "counted",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:youngest",
+   "word": "youngest",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pool",
+   "word": "pool",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:chair",
+   "word": "chair",
+   "heard_in_group": "Clothes. Library. Counted. Youngest. Pool. Chair.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cheer",
+   "word": "cheer",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:part",
+   "word": "part",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:paint",
+   "word": "paint",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:used",
+   "word": "used",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:nowhere",
+   "word": "nowhere",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mind",
+   "word": "mind",
+   "heard_in_group": "Cheer. Heart. Paint. Used. Nowhere. Mind.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:flag",
+   "word": "flag",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:falling",
+   "word": "falling",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:understood",
+   "word": "understood",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rained",
+   "word": "rained",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:gift",
+   "word": "gift",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:east",
+   "word": "east",
+   "heard_in_group": "Flag. Falling. Understood. Rained. Gift. Least.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:desert",
+   "word": "desert",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:beat",
+   "word": "beat",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hung",
+   "word": "hung",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:arm",
+   "word": "arm",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:blanket",
+   "word": "blanket",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hurry",
+   "word": "hurry",
+   "heard_in_group": "Desert. Beat. Hung. Arm. Blanket. Hurry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lasted",
+   "word": "lasted",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:log",
+   "word": "log",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hate",
+   "word": "hate",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tool",
+   "word": "tool",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:watching",
+   "word": "watching",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:working",
+   "word": "working",
+   "heard_in_group": "Elasted. Log. Hate. Tool. Watching. Working.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:holding",
+   "word": "holding",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mine",
+   "word": "mine",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wise",
+   "word": "wise",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tongue",
+   "word": "tongue",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:heat",
+   "word": "heat",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:edge",
+   "word": "edge",
+   "heard_in_group": "holding, mind, wise, tongue, heat, edge",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:noticed",
+   "word": "noticed",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:danger",
+   "word": "danger",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:darkness",
+   "word": "darkness",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:saved",
+   "word": "saved",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kangaroo",
+   "word": "kangaroo",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:marks",
+   "word": "marks",
+   "heard_in_group": "noticed, danger, darkness, saved, kangaroo, marks",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:higher",
+   "word": "higher",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:covered",
+   "word": "covered",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:deeper",
+   "word": "deeper",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lucky",
+   "word": "lucky",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:valley",
+   "word": "valley",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:medicine",
+   "word": "medicine",
+   "heard_in_group": "Higher. Covered. Deeper. Lucky. Valley. Medicine.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:smiling",
+   "word": "smiling",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:themselves",
+   "word": "themselves",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:chest",
+   "word": "chest",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:growing",
+   "word": "growing",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:remembered",
+   "word": "remembered",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:safely",
+   "word": "safely",
+   "heard_in_group": "smiling, themselves, just, growing, remembered, safely.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:glad",
+   "word": "glad",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:silent",
+   "word": "silent",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:easily",
+   "word": "easily",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pleased",
+   "word": "pleased",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:saddle",
+   "word": "saddle",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:changed",
+   "word": "changed",
+   "heard_in_group": "Glad.  Silent.  Easily.  Pleased.  Saddle.  Changed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:owl",
+   "word": "owl",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tea",
+   "word": "tea",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:teach",
+   "word": "teach",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:towers",
+   "word": "towers",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bridges",
+   "word": "bridges",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:flags",
+   "word": "flags",
+   "heard_in_group": "owl, sea, siege, towers, bridges, flags",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:colour",
+   "word": "colour",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:moving",
+   "word": "moving",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:waiting",
+   "word": "waiting",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:shown",
+   "word": "shown",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mila",
+   "word": "Mila",
+   "heard_in_group": "Color. Moving. Waiting. Maxes. Shown. Mila.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kai",
+   "word": "Kai",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:past",
+   "word": "past",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dex",
+   "word": "Dex",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mila's",
+   "word": "Mila's",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dex's",
+   "word": "Dex's",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:harder",
+   "word": "harder",
+   "heard_in_group": "Kai. Past. Dex. Mila's. Dex's. Harder.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ear",
+   "word": "ear",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:written",
+   "word": "written",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tools",
+   "word": "tools",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:kai's",
+   "word": "Kai's",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pockets",
+   "word": "pockets",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tops",
+   "word": "tops",
+   "heard_in_group": "Year, written, twills, kites, pockets, tops.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:teachers'",
+   "word": "teachers'",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:helping",
+   "word": "helping",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pen",
+   "word": "pen",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sleepy",
+   "word": "sleepy",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:boys'",
+   "word": "boys'",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fingers",
+   "word": "fingers",
+   "heard_in_group": "teachers, helping, pen, sleepy, boys, fingers.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tom",
+   "word": "Tom",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:names",
+   "word": "names",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:somebody's",
+   "word": "somebody's",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:kitchens",
+   "word": "kitchens",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:giraffe",
+   "word": "giraffe",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rhino",
+   "word": "rhino",
+   "heard_in_group": "Tom. Names. Somebody's. Kitchens. Giraffe. Rhino.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hippo",
+   "word": "hippo",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:button",
+   "word": "Button",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:crash",
+   "word": "crash",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:singing",
+   "word": "singing",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:died",
+   "word": "died",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:save",
+   "word": "save",
+   "heard_in_group": "Hippo button crash singing died save",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:chairs",
+   "word": "chairs",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:laughs",
+   "word": "laughs",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:gold's",
+   "word": "gold's",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brighter",
+   "word": "brighter",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:giving",
+   "word": "giving",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:telling",
+   "word": "telling",
+   "heard_in_group": "Chairs.  Laughs.  Golds.  Brighter.  Giving.  Telling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cutting",
+   "word": "cutting",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:staffs",
+   "word": "staffs",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:meant",
+   "word": "meant",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:gifts",
+   "word": "gifts",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:pouch",
+   "word": "pouch",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seas",
+   "word": "seas",
+   "heard_in_group": "Cutting is daft's meant gifts pouch a seize",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:islands",
+   "word": "islands",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:forests",
+   "word": "forests",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:deserts",
+   "word": "deserts",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:helped",
+   "word": "helped",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rabbits",
+   "word": "rabbits",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:excuse",
+   "word": "excuse",
+   "heard_in_group": "Islands, forests, deserts, helped, rabbits, excuse.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sloth's",
+   "word": "sloth's",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:waits",
+   "word": "waits",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:minutes",
+   "word": "minutes",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hours",
+   "word": "hours",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:leg",
+   "word": "leg",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:logs",
+   "word": "logs",
+   "heard_in_group": "is lofts, weights, minutes, hours, leg, logs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:crocodile",
+   "word": "crocodile",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pretty",
+   "word": "pretty",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:crocodiles",
+   "word": "crocodiles",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sometimes",
+   "word": "sometimes",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tongues",
+   "word": "tongues",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:komodo",
+   "word": "komodo",
+   "heard_in_group": "crocodile, pretty, crocodiles, sometimes, tongues, komodo",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:komodos",
+   "word": "komodos",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bramble",
+   "word": "Bramble",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kangaroos",
+   "word": "kangaroos",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:jumps",
+   "word": "jumps",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:koala",
+   "word": "koala",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:greygreen",
+   "word": "greygreen",
+   "heard_in_group": "komodos, bramble, kangaroos, jumps, koala, gray-green",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:koalas",
+   "word": "koalas",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:taste",
+   "word": "taste",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:koala's",
+   "word": "koala's",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pterodactyl",
+   "word": "pterodactyl",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:trex",
+   "word": "trex",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:roar",
+   "word": "roar",
+   "heard_in_group": "Koalas. Taste. Koalas. Pterodactyl. T. rex. Roar.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:ankylosaurus",
+   "word": "ankylosaurus",
+   "heard_in_group": "Ankylosaurus pterodactyls t-rexes wakes bow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pterodactyls",
+   "word": "pterodactyls",
+   "heard_in_group": "Ankylosaurus pterodactyls t-rexes wakes bow",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:trexes",
+   "word": "trexes",
+   "heard_in_group": "Ankylosaurus pterodactyls t-rexes wakes bow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wakes",
+   "word": "wakes",
+   "heard_in_group": "Ankylosaurus pterodactyls t-rexes wakes bow",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bow",
+   "word": "bow",
+   "heard_in_group": "Ankylosaurus pterodactyls t-rexes wakes bow",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}

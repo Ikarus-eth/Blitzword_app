@@ -939,4 +939,8 @@ module.exports = {
   tied: ['Tied means put a string round something to hold it.', '', 'ie'],
   truth: ['The truth is what really happened.', '', 'tr'],
   wondered: ['Wondered means asked yourself.', 'won|dered'],
+  // The reader taps a hyphenated word as one word (22 December 2026).
+  trex: ['A T-Rex is a very big dinosaur with big teeth and small arms.'],
+  trexes: ['T-Rexes means more than one T-Rex, a very big dinosaur.'],
+  greygreen: ['Grey-green is a colour: green with a little grey in it.'],
 };

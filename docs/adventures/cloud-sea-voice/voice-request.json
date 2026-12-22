@@ -1,0 +1,1669 @@
+{
+ "version": "dark-wizard-ch1718-20261222-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1718",
+ "say": {
+  "w:trex": "tee rex",
+  "w:trexes": "tee rexes",
+  "w:greygreen": "grey green",
+  "w:bow": "bough",
+  "m:bow": "A bough is when you bend your body forward to say thank you."
+ },
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:riding",
+   "text": "riding"
+  },
+  {
+   "id": "m:riding",
+   "text": "Riding means sitting on an animal while it goes."
+  },
+  {
+   "id": "w:invited",
+   "text": "invited"
+  },
+  {
+   "id": "m:invited",
+   "text": "Invited means asked to come."
+  },
+  {
+   "id": "w:class",
+   "text": "class"
+  },
+  {
+   "id": "m:class",
+   "text": "A class is a group of children who learn together. It is also a lesson."
+  },
+  {
+   "id": "w:dear",
+   "text": "dear"
+  },
+  {
+   "id": "m:dear",
+   "text": "Dear is how you start a letter. It also means much loved."
+  },
+  {
+   "id": "w:special",
+   "text": "special"
+  },
+  {
+   "id": "m:special",
+   "text": "Special means not like the others, and very good."
+  },
+  {
+   "id": "w:lady",
+   "text": "lady"
+  },
+  {
+   "id": "m:lady",
+   "text": "A lady is a woman. Lady Gold is the head of the school."
+  },
+  {
+   "id": "w:kiss",
+   "text": "kiss"
+  },
+  {
+   "id": "m:kiss",
+   "text": "A kiss is when you touch someone with your lips, because you love them."
+  },
+  {
+   "id": "w:hall",
+   "text": "hall"
+  },
+  {
+   "id": "m:hall",
+   "text": "A hall is a very big room."
+  },
+  {
+   "id": "w:welcome",
+   "text": "welcome"
+  },
+  {
+   "id": "m:welcome",
+   "text": "Welcome is what you say to someone when they come, to show you are happy."
+  },
+  {
+   "id": "w:shoulder",
+   "text": "shoulder"
+  },
+  {
+   "id": "m:shoulder",
+   "text": "Your shoulder is at the top of your arm."
+  },
+  {
+   "id": "w:dust",
+   "text": "dust"
+  },
+  {
+   "id": "m:dust",
+   "text": "Dust is very small, dry bits of dirt or stone."
+  },
+  {
+   "id": "w:smaller",
+   "text": "smaller"
+  },
+  {
+   "id": "m:smaller",
+   "text": "Smaller means more small."
+  },
+  {
+   "id": "w:clothes",
+   "text": "clothes"
+  },
+  {
+   "id": "m:clothes",
+   "text": "Clothes are the things you wear, like a shirt or a coat."
+  },
+  {
+   "id": "w:library",
+   "text": "library"
+  },
+  {
+   "id": "m:library",
+   "text": "A library is a place with lots of books."
+  },
+  {
+   "id": "w:counted",
+   "text": "counted"
+  },
+  {
+   "id": "m:counted",
+   "text": "Counted means said the numbers to find how many."
+  },
+  {
+   "id": "w:youngest",
+   "text": "youngest"
+  },
+  {
+   "id": "m:youngest",
+   "text": "Youngest means more young than all the others."
+  },
+  {
+   "id": "m:showed",
+   "text": "Showed means let someone see."
+  },
+  {
+   "id": "w:pool",
+   "text": "pool"
+  },
+  {
+   "id": "m:pool",
+   "text": "A pool is a small place with water in it."
+  },
+  {
+   "id": "w:chair",
+   "text": "chair"
+  },
+  {
+   "id": "m:chair",
+   "text": "A chair is a seat for one person."
+  },
+  {
+   "id": "m:liked",
+   "text": "Liked means thought it was good."
+  },
+  {
+   "id": "w:cheer",
+   "text": "cheer"
+  },
+  {
+   "id": "m:cheer",
+   "text": "To cheer means to shout because you are happy for someone."
+  },
+  {
+   "id": "m:happened",
+   "text": "Happened means took place."
+  },
+  {
+   "id": "w:part",
+   "text": "part"
+  },
+  {
+   "id": "m:part",
+   "text": "A part is one piece of something."
+  },
+  {
+   "id": "w:paint",
+   "text": "paint"
+  },
+  {
+   "id": "m:paint",
+   "text": "Paint is a colour that you put on with a brush."
+  },
+  {
+   "id": "w:used",
+   "text": "used"
+  },
+  {
+   "id": "m:used",
+   "text": "Used means did something with it."
+  },
+  {
+   "id": "w:nowhere",
+   "text": "nowhere"
+  },
+  {
+   "id": "m:nowhere",
+   "text": "Nowhere means no place at all."
+  },
+  {
+   "id": "w:mind",
+   "text": "mind"
+  },
+  {
+   "id": "m:mind",
+   "text": "Never mind means it is not important."
+  },
+  {
+   "id": "w:flag",
+   "text": "flag"
+  },
+  {
+   "id": "w:falling",
+   "text": "falling"
+  },
+  {
+   "id": "m:falling",
+   "text": "Falling means going down fast, from up high."
+  },
+  {
+   "id": "w:understood",
+   "text": "understood"
+  },
+  {
+   "id": "m:understood",
+   "text": "Understood means knew what it meant."
+  },
+  {
+   "id": "w:rained",
+   "text": "rained"
+  },
+  {
+   "id": "m:rained",
+   "text": "Rained means water fell from the clouds."
+  },
+  {
+   "id": "m:oldest",
+   "text": "Oldest means more old than all the others."
+  },
+  {
+   "id": "w:gift",
+   "text": "gift"
+  },
+  {
+   "id": "m:gift",
+   "text": "A gift is something you give to someone. A present."
+  },
+  {
+   "id": "w:east",
+   "text": "east"
+  },
+  {
+   "id": "m:east",
+   "text": "East is where the sun comes up in the morning."
+  },
+  {
+   "id": "w:desert",
+   "text": "desert"
+  },
+  {
+   "id": "m:desert",
+   "text": "A desert is a very dry, hot place with sand and almost no rain."
+  },
+  {
+   "id": "w:beat",
+   "text": "beat"
+  },
+  {
+   "id": "m:beat",
+   "text": "To beat someone means to win against them."
+  },
+  {
+   "id": "w:hung",
+   "text": "hung"
+  },
+  {
+   "id": "m:hung",
+   "text": "Hung means was up high and did not touch the ground."
+  },
+  {
+   "id": "w:arm",
+   "text": "arm"
+  },
+  {
+   "id": "m:arm",
+   "text": "Your arm goes from your shoulder to your hand."
+  },
+  {
+   "id": "w:blanket",
+   "text": "blanket"
+  },
+  {
+   "id": "m:blanket",
+   "text": "A blanket is a big, soft, warm cover for a bed."
+  },
+  {
+   "id": "w:hurry",
+   "text": "hurry"
+  },
+  {
+   "id": "m:hurry",
+   "text": "To be in a hurry means you want to go fast."
+  },
+  {
+   "id": "w:lasted",
+   "text": "lasted"
+  },
+  {
+   "id": "m:lasted",
+   "text": "Lasted means went on for that long."
+  },
+  {
+   "id": "w:log",
+   "text": "log"
+  },
+  {
+   "id": "m:log",
+   "text": "A log is a thick piece of a tree."
+  },
+  {
+   "id": "w:hate",
+   "text": "hate"
+  },
+  {
+   "id": "m:hate",
+   "text": "To hate means to not like something at all."
+  },
+  {
+   "id": "m:noise",
+   "text": "A noise is a sound, often a loud one."
+  },
+  {
+   "id": "w:tool",
+   "text": "tool"
+  },
+  {
+   "id": "w:watching",
+   "text": "watching"
+  },
+  {
+   "id": "m:watching",
+   "text": "Watching means looking at something for a while."
+  },
+  {
+   "id": "w:working",
+   "text": "working"
+  },
+  {
+   "id": "m:working",
+   "text": "Working means doing a job."
+  },
+  {
+   "id": "w:holding",
+   "text": "holding"
+  },
+  {
+   "id": "m:holding",
+   "text": "Holding means having something in your hands, or in your claws."
+  },
+  {
+   "id": "w:mine",
+   "text": "mine"
+  },
+  {
+   "id": "m:mine",
+   "text": "Mine means it is mine, it is for me."
+  },
+  {
+   "id": "w:wise",
+   "text": "wise"
+  },
+  {
+   "id": "m:wise",
+   "text": "Wise means knowing a lot, and good at deciding things."
+  },
+  {
+   "id": "w:tongue",
+   "text": "tongue"
+  },
+  {
+   "id": "m:tongue",
+   "text": "Your tongue is in your mouth. You taste with it."
+  },
+  {
+   "id": "w:heat",
+   "text": "heat"
+  },
+  {
+   "id": "m:heat",
+   "text": "Heat is the hot feeling from a fire or the sun."
+  },
+  {
+   "id": "w:edge",
+   "text": "edge"
+  },
+  {
+   "id": "m:edge",
+   "text": "The edge is the very end of something, where it stops. Do not stand on the edge."
+  },
+  {
+   "id": "w:noticed",
+   "text": "noticed"
+  },
+  {
+   "id": "m:noticed",
+   "text": "Noticed means saw it."
+  },
+  {
+   "id": "w:danger",
+   "text": "danger"
+  },
+  {
+   "id": "m:danger",
+   "text": "Danger means something can hurt you."
+  },
+  {
+   "id": "w:darkness",
+   "text": "darkness"
+  },
+  {
+   "id": "m:darkness",
+   "text": "Darkness is when there is no light."
+  },
+  {
+   "id": "w:saved",
+   "text": "saved"
+  },
+  {
+   "id": "m:saved",
+   "text": "Saved means kept someone safe."
+  },
+  {
+   "id": "w:kangaroo",
+   "text": "kangaroo"
+  },
+  {
+   "id": "m:kangaroo",
+   "text": "A kangaroo is an animal that jumps on its big back legs."
+  },
+  {
+   "id": "w:marks",
+   "text": "marks"
+  },
+  {
+   "id": "m:marks",
+   "text": "Marks are little lines or holes that something leaves."
+  },
+  {
+   "id": "w:higher",
+   "text": "higher"
+  },
+  {
+   "id": "m:higher",
+   "text": "Higher means more high."
+  },
+  {
+   "id": "w:covered",
+   "text": "covered"
+  },
+  {
+   "id": "m:covered",
+   "text": "Covered means with something all over it."
+  },
+  {
+   "id": "w:deeper",
+   "text": "deeper"
+  },
+  {
+   "id": "m:deeper",
+   "text": "Deeper means more deep, further down."
+  },
+  {
+   "id": "w:lucky",
+   "text": "lucky"
+  },
+  {
+   "id": "m:lucky",
+   "text": "Lucky means something good happened to you."
+  },
+  {
+   "id": "w:valley",
+   "text": "valley"
+  },
+  {
+   "id": "m:valley",
+   "text": "A valley is low land between hills or mountains."
+  },
+  {
+   "id": "w:medicine",
+   "text": "medicine"
+  },
+  {
+   "id": "m:medicine",
+   "text": "Medicine is what you take when you are ill."
+  },
+  {
+   "id": "w:smiling",
+   "text": "smiling"
+  },
+  {
+   "id": "m:smiling",
+   "text": "Smiling means with a happy face."
+  },
+  {
+   "id": "w:themselves",
+   "text": "themselves"
+  },
+  {
+   "id": "m:themselves",
+   "text": "Themselves means those people or things and nobody else."
+  },
+  {
+   "id": "w:chest",
+   "text": "chest"
+  },
+  {
+   "id": "m:chest",
+   "text": "Your chest is the front of your body, under your neck."
+  },
+  {
+   "id": "w:growing",
+   "text": "growing"
+  },
+  {
+   "id": "m:growing",
+   "text": "Growing means getting bigger."
+  },
+  {
+   "id": "w:remembered",
+   "text": "remembered"
+  },
+  {
+   "id": "m:remembered",
+   "text": "Remembered means thought of it again."
+  },
+  {
+   "id": "w:safely",
+   "text": "safely"
+  },
+  {
+   "id": "m:safely",
+   "text": "Safely means with nothing bad happening."
+  },
+  {
+   "id": "w:glad",
+   "text": "glad"
+  },
+  {
+   "id": "m:glad",
+   "text": "Glad means happy."
+  },
+  {
+   "id": "w:silent",
+   "text": "silent"
+  },
+  {
+   "id": "m:silent",
+   "text": "Silent means with no sound at all."
+  },
+  {
+   "id": "w:easily",
+   "text": "easily"
+  },
+  {
+   "id": "m:easily",
+   "text": "Easily means with no trouble at all."
+  },
+  {
+   "id": "w:pleased",
+   "text": "pleased"
+  },
+  {
+   "id": "m:pleased",
+   "text": "Pleased means happy about something."
+  },
+  {
+   "id": "w:saddle",
+   "text": "saddle"
+  },
+  {
+   "id": "m:saddle",
+   "text": "A saddle is a seat you put on an animal’s back, so you can ride."
+  },
+  {
+   "id": "w:changed",
+   "text": "changed"
+  },
+  {
+   "id": "m:changed",
+   "text": "Changed means became different."
+  },
+  {
+   "id": "w:owl",
+   "text": "owl"
+  },
+  {
+   "id": "m:owl",
+   "text": "An owl is a bird with big eyes. Owls fly at night."
+  },
+  {
+   "id": "w:tea",
+   "text": "tea"
+  },
+  {
+   "id": "m:tea",
+   "text": "Tea is a hot drink."
+  },
+  {
+   "id": "q:sc-letter-m1",
+   "text": "What was special about the letter?"
+  },
+  {
+   "id": "q:sc-letter-m2",
+   "text": "Why did Artus think the school did not want him?"
+  },
+  {
+   "id": "q:sc-letter-m3",
+   "text": "Why did the teachers take the school up into the sky?"
+  },
+  {
+   "id": "w:teach",
+   "text": "teach"
+  },
+  {
+   "id": "m:teach",
+   "text": "To teach means to help someone learn."
+  },
+  {
+   "id": "m:write",
+   "text": "To write means to put words on paper."
+  },
+  {
+   "id": "w:towers",
+   "text": "towers"
+  },
+  {
+   "id": "m:towers",
+   "text": "Towers are very tall, thin buildings."
+  },
+  {
+   "id": "w:bridges",
+   "text": "bridges"
+  },
+  {
+   "id": "m:bridges",
+   "text": "Bridges go over water or between places, so you can get across."
+  },
+  {
+   "id": "w:flags",
+   "text": "flags"
+  },
+  {
+   "id": "m:flags",
+   "text": "Flags are pieces of cloth with colours, high on a stick."
+  },
+  {
+   "id": "w:colour",
+   "text": "colour"
+  },
+  {
+   "id": "m:colour",
+   "text": "Red, blue and green are colours."
+  },
+  {
+   "id": "w:moving",
+   "text": "moving"
+  },
+  {
+   "id": "m:moving",
+   "text": "Moving means going from one place to another."
+  },
+  {
+   "id": "w:waiting",
+   "text": "waiting"
+  },
+  {
+   "id": "m:waiting",
+   "text": "Waiting means staying until something comes."
+  },
+  {
+   "id": "q:sc-letter-q1",
+   "text": "Oren said yes to Lady Gold. But what did he want?"
+  },
+  {
+   "id": "q:sc-letter-q2",
+   "text": "Why did Max not want to go to the school?"
+  },
+  {
+   "id": "q:sc-letter-q3",
+   "text": "Grandma gave Artus a kiss on the head. Who got a kiss on the nose?"
+  },
+  {
+   "id": "q:sc-letter-q4",
+   "text": "What did Artus see at the end of the white sea?"
+  },
+  {
+   "id": "w:max's",
+   "text": "Max's"
+  },
+  {
+   "id": "w:shown",
+   "text": "shown"
+  },
+  {
+   "id": "m:shown",
+   "text": "Shown means let someone see."
+  },
+  {
+   "id": "w:mila",
+   "text": "Mila"
+  },
+  {
+   "id": "m:mila",
+   "text": "Mila is a girl at the School in the Clouds. She loves books and clues."
+  },
+  {
+   "id": "w:kai",
+   "text": "Kai"
+  },
+  {
+   "id": "m:kai",
+   "text": "Kai is a quiet boy at the School in the Clouds."
+  },
+  {
+   "id": "w:past",
+   "text": "past"
+  },
+  {
+   "id": "m:past",
+   "text": "Past means going by. He walked past the door."
+  },
+  {
+   "id": "w:dex",
+   "text": "Dex"
+  },
+  {
+   "id": "m:dex",
+   "text": "Dex is a tall boy with gold hair at the School in the Clouds."
+  },
+  {
+   "id": "q:sc-hall-m1",
+   "text": "How did Lady Gold know Max?"
+  },
+  {
+   "id": "q:sc-hall-m2",
+   "text": "Where in the school is the Sky Stone?"
+  },
+  {
+   "id": "q:sc-hall-m3",
+   "text": "Why did everybody turn to look at Max?"
+  },
+  {
+   "id": "w:mila's",
+   "text": "Mila's"
+  },
+  {
+   "id": "w:dex's",
+   "text": "Dex's"
+  },
+  {
+   "id": "w:harder",
+   "text": "harder"
+  },
+  {
+   "id": "m:harder",
+   "text": "Harder means more hard."
+  },
+  {
+   "id": "w:ear",
+   "text": "ear"
+  },
+  {
+   "id": "m:ear",
+   "text": "You hear with your ear."
+  },
+  {
+   "id": "w:written",
+   "text": "written"
+  },
+  {
+   "id": "m:written",
+   "text": "Written means put down in words."
+  },
+  {
+   "id": "w:tools",
+   "text": "tools"
+  },
+  {
+   "id": "m:tools",
+   "text": "Tools are things you use to make or fix things, like a knife."
+  },
+  {
+   "id": "w:kai's",
+   "text": "Kai's"
+  },
+  {
+   "id": "q:sc-hall-q1",
+   "text": "What did Kai’s feather do?"
+  },
+  {
+   "id": "q:sc-hall-q2",
+   "text": "How did the old green dragon feel about Jet?"
+  },
+  {
+   "id": "q:sc-hall-q3",
+   "text": "Why did Max say “You don’t need magic for this”?"
+  },
+  {
+   "id": "q:sc-hall-q4",
+   "text": "Where did the little grey bird fly?"
+  },
+  {
+   "id": "w:pockets",
+   "text": "pockets"
+  },
+  {
+   "id": "m:pockets",
+   "text": "Pockets are little bags in your clothes."
+  },
+  {
+   "id": "w:tops",
+   "text": "tops"
+  },
+  {
+   "id": "m:tops",
+   "text": "The tops are the highest parts."
+  },
+  {
+   "id": "q:sc-gone-m1",
+   "text": "The bell rang and rang. Why?"
+  },
+  {
+   "id": "q:sc-gone-m2",
+   "text": "Why did the school go down into the clouds?"
+  },
+  {
+   "id": "q:sc-gone-m3",
+   "text": "How did Artus know somebody took the piece out of the hall?"
+  },
+  {
+   "id": "w:teachers'",
+   "text": "teachers'"
+  },
+  {
+   "id": "w:helping",
+   "text": "helping"
+  },
+  {
+   "id": "m:helping",
+   "text": "Helping means doing something for someone."
+  },
+  {
+   "id": "w:pen",
+   "text": "pen"
+  },
+  {
+   "id": "m:pen",
+   "text": "You write with a pen."
+  },
+  {
+   "id": "q:sc-gone-q1",
+   "text": "Why did the children think it was Max?"
+  },
+  {
+   "id": "q:sc-gone-q2",
+   "text": "Max said, “Why would anyone believe me now?” What did he mean?"
+  },
+  {
+   "id": "q:sc-gone-q3",
+   "text": "Why can’t Max cut the Sky Stone?"
+  },
+  {
+   "id": "q:sc-gone-q4",
+   "text": "How could the dust get on Max’s coat?"
+  },
+  {
+   "id": "w:sleepy",
+   "text": "sleepy"
+  },
+  {
+   "id": "m:sleepy",
+   "text": "Sleepy means you want to go to sleep."
+  },
+  {
+   "id": "q:sc-library-m1",
+   "text": "Why did Jet not go into the library?"
+  },
+  {
+   "id": "q:sc-library-m2",
+   "text": "What can enough pieces of Sky Stone do?"
+  },
+  {
+   "id": "q:sc-library-m3",
+   "text": "What did they see in the pocket of the grey coat?"
+  },
+  {
+   "id": "w:boys'",
+   "text": "boys'"
+  },
+  {
+   "id": "w:fingers",
+   "text": "fingers"
+  },
+  {
+   "id": "m:fingers",
+   "text": "You have five fingers on each hand."
+  },
+  {
+   "id": "w:tom",
+   "text": "Tom"
+  },
+  {
+   "id": "m:tom",
+   "text": "Tom is the youngest boy at the School in the Clouds."
+  },
+  {
+   "id": "w:names",
+   "text": "names"
+  },
+  {
+   "id": "m:names",
+   "text": "A name is what someone is called."
+  },
+  {
+   "id": "w:somebody's",
+   "text": "somebody's"
+  },
+  {
+   "id": "q:sc-library-q1",
+   "text": "How did Jet know which window it was?"
+  },
+  {
+   "id": "q:sc-library-q2",
+   "text": "Why did Mila think it was Dex?"
+  },
+  {
+   "id": "q:sc-library-q3",
+   "text": "Why was Artus not sure about Dex?"
+  },
+  {
+   "id": "q:sc-library-q4",
+   "text": "What did Dex do that evening?"
+  },
+  {
+   "id": "w:kitchens",
+   "text": "kitchens"
+  },
+  {
+   "id": "m:kitchens",
+   "text": "Kitchens are rooms where food is made."
+  },
+  {
+   "id": "w:giraffe",
+   "text": "giraffe"
+  },
+  {
+   "id": "m:giraffe",
+   "text": "A giraffe is a very tall animal with a very long neck."
+  },
+  {
+   "id": "w:rhino",
+   "text": "rhino"
+  },
+  {
+   "id": "m:rhino",
+   "text": "A rhino is a big, heavy animal with a horn on its nose."
+  },
+  {
+   "id": "w:hippo",
+   "text": "hippo"
+  },
+  {
+   "id": "m:hippo",
+   "text": "A hippo is a big, heavy animal. It likes to sit in water."
+  },
+  {
+   "id": "w:button",
+   "text": "Button"
+  },
+  {
+   "id": "m:button",
+   "text": "Button is the baby hippo at the School in the Clouds."
+  },
+  {
+   "id": "w:crash",
+   "text": "crash"
+  },
+  {
+   "id": "m:crash",
+   "text": "A crash is a loud sound when something falls or hits."
+  },
+  {
+   "id": "q:sc-dex-m1",
+   "text": "What was the strange sound in the animal house?"
+  },
+  {
+   "id": "w:singing",
+   "text": "singing"
+  },
+  {
+   "id": "m:singing",
+   "text": "Singing means making a song with your voice."
+  },
+  {
+   "id": "q:sc-dex-m2",
+   "text": "Why did Dex shout “Who is there?”"
+  },
+  {
+   "id": "q:sc-dex-m3",
+   "text": "What was Dex’s secret?"
+  },
+  {
+   "id": "w:died",
+   "text": "died"
+  },
+  {
+   "id": "m:died",
+   "text": "Died means stopped living."
+  },
+  {
+   "id": "w:save",
+   "text": "save"
+  },
+  {
+   "id": "m:save",
+   "text": "To save means to keep someone safe."
+  },
+  {
+   "id": "w:chairs",
+   "text": "chairs"
+  },
+  {
+   "id": "m:chairs",
+   "text": "Chairs are seats for one person."
+  },
+  {
+   "id": "q:sc-dex-q1",
+   "text": "Why is it a secret that Dex goes there every night?"
+  },
+  {
+   "id": "q:sc-dex-q2",
+   "text": "What did the old lion in the corner like?"
+  },
+  {
+   "id": "q:sc-dex-q3",
+   "text": "Why was Dex angry with Max at first?"
+  },
+  {
+   "id": "q:sc-dex-q4",
+   "text": "What did Artus remember when he saw the blue light?"
+  },
+  {
+   "id": "w:laughs",
+   "text": "laughs"
+  },
+  {
+   "id": "m:laughs",
+   "text": "Laughs means laugh. Ha, ha!"
+  },
+  {
+   "id": "q:sc-kai-m1",
+   "text": "Why did Kai cut his boat in half?"
+  },
+  {
+   "id": "q:sc-kai-m2",
+   "text": "What did the voice say to Kai?"
+  },
+  {
+   "id": "q:sc-kai-m3",
+   "text": "Max said, “At first, you think you are getting stronger.” What comes after that?"
+  },
+  {
+   "id": "w:gold's",
+   "text": "gold's"
+  },
+  {
+   "id": "w:brighter",
+   "text": "brighter"
+  },
+  {
+   "id": "m:brighter",
+   "text": "Brighter means more bright, with more light."
+  },
+  {
+   "id": "q:sc-kai-q1",
+   "text": "How did Max make a stone without magic?"
+  },
+  {
+   "id": "q:sc-kai-q2",
+   "text": "What did Max say was the brave part?"
+  },
+  {
+   "id": "w:giving",
+   "text": "giving"
+  },
+  {
+   "id": "w:telling",
+   "text": "telling"
+  },
+  {
+   "id": "w:cutting",
+   "text": "cutting"
+  },
+  {
+   "id": "q:sc-kai-q3",
+   "text": "What happened when Lady Gold put the piece back?"
+  },
+  {
+   "id": "q:sc-kai-q4",
+   "text": "Why did Max say “Sorry is not an easy word”?"
+  },
+  {
+   "id": "q:sc-beast-m1",
+   "text": "Why did everybody laugh at the rhino?"
+  },
+  {
+   "id": "q:sc-beast-m2",
+   "text": "How were Dex’s friends different on Animal Day?"
+  },
+  {
+   "id": "q:sc-beast-m3",
+   "text": "How did Jet fly round the towers?"
+  },
+  {
+   "id": "w:staffs",
+   "text": "staffs"
+  },
+  {
+   "id": "m:staffs",
+   "text": "Staffs are long sticks that wizards use for magic."
+  },
+  {
+   "id": "w:meant",
+   "text": "meant"
+  },
+  {
+   "id": "m:meant",
+   "text": "Meant means wanted to say."
+  },
+  {
+   "id": "q:sc-beast-q1",
+   "text": "What did Vorn take?"
+  },
+  {
+   "id": "q:sc-beast-q2",
+   "text": "What was Max’s idea?"
+  },
+  {
+   "id": "q:sc-beast-q3",
+   "text": "How was Kai’s magic different now?"
+  },
+  {
+   "id": "q:sc-beast-q4",
+   "text": "Why is it bad that Vorn has the Sky Stone?"
+  },
+  {
+   "id": "w:gifts",
+   "text": "gifts"
+  },
+  {
+   "id": "m:gifts",
+   "text": "Gifts are things you give to someone. Presents."
+  },
+  {
+   "id": "w:pouch",
+   "text": "pouch"
+  },
+  {
+   "id": "m:pouch",
+   "text": "A pouch is like a pocket. A kangaroo carries her baby in her pouch."
+  },
+  {
+   "id": "q:gs-book-m1",
+   "text": "Why did the sky dragons stay in their caves?"
+  },
+  {
+   "id": "q:gs-book-m2",
+   "text": "Where did Mila find the Book of Storms?"
+  },
+  {
+   "id": "q:gs-book-m3",
+   "text": "Why can’t you take the three gifts?"
+  },
+  {
+   "id": "w:seas",
+   "text": "seas"
+  },
+  {
+   "id": "m:seas",
+   "text": "Seas are lots of big salt water."
+  },
+  {
+   "id": "w:islands",
+   "text": "islands"
+  },
+  {
+   "id": "m:islands",
+   "text": "Islands are land with water all round."
+  },
+  {
+   "id": "w:forests",
+   "text": "forests"
+  },
+  {
+   "id": "m:forests",
+   "text": "Forests are places with lots and lots of trees."
+  },
+  {
+   "id": "w:deserts",
+   "text": "deserts"
+  },
+  {
+   "id": "m:deserts",
+   "text": "Deserts are very dry, hot places with sand and almost no rain."
+  },
+  {
+   "id": "w:helped",
+   "text": "helped"
+  },
+  {
+   "id": "m:helped",
+   "text": "Helped means help, in the past."
+  },
+  {
+   "id": "w:rabbits",
+   "text": "rabbits"
+  },
+  {
+   "id": "m:rabbits",
+   "text": "Rabbits are small animals with long ears."
+  },
+  {
+   "id": "q:gs-book-q1",
+   "text": "Why did Max know where to go?"
+  },
+  {
+   "id": "q:gs-book-q2",
+   "text": "Where is the red land?"
+  },
+  {
+   "id": "q:gs-book-q3",
+   "text": "Why did Kai want to go?"
+  },
+  {
+   "id": "q:gs-book-q4",
+   "text": "What did Rubi want them to bring back?"
+  },
+  {
+   "id": "w:excuse",
+   "text": "excuse"
+  },
+  {
+   "id": "m:excuse",
+   "text": "Excuse me is a kind way to ask someone to listen."
+  },
+  {
+   "id": "w:sloth's",
+   "text": "sloth's"
+  },
+  {
+   "id": "q:gs-tree-m1",
+   "text": "Why did they have to walk in the forest?"
+  },
+  {
+   "id": "q:gs-tree-m2",
+   "text": "Who saw the sloth first?"
+  },
+  {
+   "id": "q:gs-tree-m3",
+   "text": "The sloth hung under a branch. How?"
+  },
+  {
+   "id": "w:waits",
+   "text": "waits"
+  },
+  {
+   "id": "m:waits",
+   "text": "To wait is to stay until something comes."
+  },
+  {
+   "id": "w:minutes",
+   "text": "minutes"
+  },
+  {
+   "id": "m:minutes",
+   "text": "A minute is sixty seconds. Ten minutes is not a long time."
+  },
+  {
+   "id": "w:hours",
+   "text": "hours"
+  },
+  {
+   "id": "m:hours",
+   "text": "Hours are lots of sixty minutes."
+  },
+  {
+   "id": "w:leg",
+   "text": "leg"
+  },
+  {
+   "id": "m:leg",
+   "text": "You walk on your legs."
+  },
+  {
+   "id": "q:gs-tree-q1",
+   "text": "Why does the sloth not give her leaves to everybody?"
+  },
+  {
+   "id": "q:gs-tree-q2",
+   "text": "How long did Jet sit still?"
+  },
+  {
+   "id": "q:gs-tree-q3",
+   "text": "Why was it easy for Kai to sit still?"
+  },
+  {
+   "id": "q:gs-tree-q4",
+   "text": "What can the leaf do?"
+  },
+  {
+   "id": "w:logs",
+   "text": "logs"
+  },
+  {
+   "id": "m:logs",
+   "text": "Logs are thick pieces of a tree."
+  },
+  {
+   "id": "m:plants",
+   "text": "Plants means more than one plant. A plant is anything green that grows."
+  },
+  {
+   "id": "w:crocodile",
+   "text": "crocodile"
+  },
+  {
+   "id": "m:crocodile",
+   "text": "A crocodile is a long animal with a lot of teeth. It lives in rivers."
+  },
+  {
+   "id": "q:gs-river-m1",
+   "text": "Why did Max want to get across the river?"
+  },
+  {
+   "id": "q:gs-river-m2",
+   "text": "How did everybody help with the boat?"
+  },
+  {
+   "id": "q:gs-river-m3",
+   "text": "Why was the crocodile surprised?"
+  },
+  {
+   "id": "w:pretty",
+   "text": "pretty"
+  },
+  {
+   "id": "m:pretty",
+   "text": "Pretty means nice to look at."
+  },
+  {
+   "id": "m:terrible",
+   "text": "Terrible means very, very bad."
+  },
+  {
+   "id": "w:crocodiles",
+   "text": "crocodiles"
+  },
+  {
+   "id": "m:crocodiles",
+   "text": "Crocodiles are long animals with a lot of teeth. They live in rivers."
+  },
+  {
+   "id": "q:gs-river-q1",
+   "text": "What happened to the boat in the middle of the river?"
+  },
+  {
+   "id": "q:gs-river-q2",
+   "text": "What did Kai do with the leaf in the water?"
+  },
+  {
+   "id": "q:gs-river-q3",
+   "text": "Why did the crocodile help them?"
+  },
+  {
+   "id": "q:gs-river-q4",
+   "text": "Why does Max understand the crocodile?"
+  },
+  {
+   "id": "w:sometimes",
+   "text": "sometimes"
+  },
+  {
+   "id": "m:sometimes",
+   "text": "Sometimes means at some times, but not all the time."
+  },
+  {
+   "id": "w:tongues",
+   "text": "tongues"
+  },
+  {
+   "id": "m:tongues",
+   "text": "Tongues are in mouths. You taste with your tongue."
+  },
+  {
+   "id": "w:komodo",
+   "text": "komodo"
+  },
+  {
+   "id": "m:komodo",
+   "text": "A komodo dragon is a very big lizard. It has no wings."
+  },
+  {
+   "id": "q:gs-island-m1",
+   "text": "Why did Jet think the komodos were like him?"
+  },
+  {
+   "id": "w:komodos",
+   "text": "komodos"
+  },
+  {
+   "id": "m:komodos",
+   "text": "Komodos are very big lizards. They have no wings."
+  },
+  {
+   "id": "q:gs-island-m2",
+   "text": "The big komodo noticed something. What?"
+  },
+  {
+   "id": "q:gs-island-m3",
+   "text": "Why did the komodos laugh at Jet?"
+  },
+  {
+   "id": "w:bramble",
+   "text": "Bramble"
+  },
+  {
+   "id": "m:bramble",
+   "text": "Bramble was a girl long ago. She rode on Grandma, who is a dragon."
+  },
+  {
+   "id": "q:gs-island-q1",
+   "text": "Why were the komodo eggs in danger?"
+  },
+  {
+   "id": "q:gs-island-q2",
+   "text": "How did Jet keep the eggs warm?"
+  },
+  {
+   "id": "q:gs-island-q3",
+   "text": "What did the big komodo say a real dragon is?"
+  },
+  {
+   "id": "q:gs-island-q4",
+   "text": "How do komodos say “see you again”?"
+  },
+  {
+   "id": "w:kangaroos",
+   "text": "kangaroos"
+  },
+  {
+   "id": "m:kangaroos",
+   "text": "Kangaroos are animals that jump on their big back legs."
+  },
+  {
+   "id": "q:gs-red-m1",
+   "text": "How does a kangaroo move?"
+  },
+  {
+   "id": "w:jumps",
+   "text": "jumps"
+  },
+  {
+   "id": "m:jumps",
+   "text": "Jumps means jump."
+  },
+  {
+   "id": "q:gs-red-m2",
+   "text": "Why could the mother kangaroo not see her baby in the storm?"
+  },
+  {
+   "id": "q:gs-red-m3",
+   "text": "Why did Max smile a little?"
+  },
+  {
+   "id": "q:gs-red-q1",
+   "text": "Why was the baby kangaroo lucky?"
+  },
+  {
+   "id": "q:gs-red-q2",
+   "text": "Why could Kai go into the hole?"
+  },
+  {
+   "id": "q:gs-red-q3",
+   "text": "What did the baby do when he saw his mother?"
+  },
+  {
+   "id": "q:gs-red-q4",
+   "text": "Why is the stone full of holding?"
+  },
+  {
+   "id": "w:koala",
+   "text": "koala"
+  },
+  {
+   "id": "m:koala",
+   "text": "A koala is a small grey animal with round ears. It lives in trees."
+  },
+  {
+   "id": "w:greygreen",
+   "text": "greygreen"
+  },
+  {
+   "id": "m:greygreen",
+   "text": "Grey-green is a colour: green with a little grey in it."
+  },
+  {
+   "id": "w:koalas",
+   "text": "koalas"
+  },
+  {
+   "id": "m:koalas",
+   "text": "Koalas are small grey animals with round ears. They live in trees."
+  },
+  {
+   "id": "w:taste",
+   "text": "taste"
+  },
+  {
+   "id": "m:taste",
+   "text": "Taste is what food is like in your mouth."
+  },
+  {
+   "id": "w:koala's",
+   "text": "koala's"
+  },
+  {
+   "id": "q:gs-song-m1",
+   "text": "Why has nobody heard the koala’s song to the end?"
+  },
+  {
+   "id": "q:gs-song-m2",
+   "text": "What was the smell of the trees like?"
+  },
+  {
+   "id": "q:gs-song-m3",
+   "text": "Why could Kai sing the song?"
+  },
+  {
+   "id": "w:pterodactyl",
+   "text": "pterodactyl"
+  },
+  {
+   "id": "m:pterodactyl",
+   "text": "A pterodactyl is an animal from long ago. It could fly on big wings."
+  },
+  {
+   "id": "w:trex",
+   "text": "trex"
+  },
+  {
+   "id": "m:trex",
+   "text": "A T-Rex is a very big dinosaur with big teeth and small arms."
+  },
+  {
+   "id": "w:roar",
+   "text": "roar"
+  },
+  {
+   "id": "m:roar",
+   "text": "A roar is a very loud, deep sound, like a lion makes."
+  },
+  {
+   "id": "q:gs-song-q1",
+   "text": "Where was the storm now?"
+  },
+  {
+   "id": "q:gs-song-q2",
+   "text": "Where did the wind push them?"
+  },
+  {
+   "id": "q:gs-song-q3",
+   "text": "How did Kai know the name pterodactyl?"
+  },
+  {
+   "id": "q:gs-song-q4",
+   "text": "What did the T-Rex do when it saw them?"
+  },
+  {
+   "id": "w:ankylosaurus",
+   "text": "ankylosaurus"
+  },
+  {
+   "id": "m:ankylosaurus",
+   "text": "An ankylosaurus is a dinosaur with a hard back, like a rock, and a heavy tail."
+  },
+  {
+   "id": "w:pterodactyls",
+   "text": "pterodactyls"
+  },
+  {
+   "id": "m:pterodactyls",
+   "text": "Pterodactyls are animals from long ago. They could fly on big wings."
+  },
+  {
+   "id": "w:trexes",
+   "text": "trexes"
+  },
+  {
+   "id": "m:trexes",
+   "text": "T-Rexes means more than one T-Rex, a very big dinosaur."
+  },
+  {
+   "id": "q:gs-storm-m1",
+   "text": "Why did the T-Rex sit down slowly?"
+  },
+  {
+   "id": "q:gs-storm-m2",
+   "text": "Why does the T-Rex want the storm to go away?"
+  },
+  {
+   "id": "q:gs-storm-m3",
+   "text": "How did the ankylosaurus help Artus?"
+  },
+  {
+   "id": "w:wakes",
+   "text": "wakes"
+  },
+  {
+   "id": "m:wakes",
+   "text": "Wakes up means stops sleeping."
+  },
+  {
+   "id": "q:gs-storm-q1",
+   "text": "What did the leaf do to the storm?"
+  },
+  {
+   "id": "q:gs-storm-q2",
+   "text": "How did Artus give Vorn the red stone?"
+  },
+  {
+   "id": "q:gs-storm-q3",
+   "text": "What happened to Vorn when Kai sang?"
+  },
+  {
+   "id": "q:gs-storm-q4",
+   "text": "How did Jet catch Vorn?"
+  },
+  {
+   "id": "w:bow",
+   "text": "bow"
+  },
+  {
+   "id": "m:bow",
+   "text": "A bow is when you bend your body forward to say thank you."
+  }
+ ]
+}
