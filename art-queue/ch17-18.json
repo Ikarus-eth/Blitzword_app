@@ -892,9 +892,16 @@
         "Vorn",
         "writing on the flags"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7032ec21b98850374f30a0a78879355c64a60de927bd634fd5fad09d659f47e5",
+      "generatedAt": "2026-12-22T14:21:48+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-beast-b",
