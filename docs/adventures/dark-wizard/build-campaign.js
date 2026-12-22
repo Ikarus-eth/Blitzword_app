@@ -250,7 +250,7 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 // chapter 13 part 1 tells how Jet grew).
 // chapters 15 and 16, written 10 December 2026, live 13 December 2026 with 30 Codex pictures (parent: "Deploy"); mx-mon-b was flagged
 // (Max's hand) and not kept, so that story shows mx-mon-a until a picture exists.
-const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16];
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75];
 const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
   const m = meta[q.id];
@@ -272,7 +272,7 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   11: ['jg-sky-a', 'Little Jet and Flint race around tall white clouds above the sky.'], 12: ['sk-hatch-a', 'A tiny gold baby dragon looks up at little Jet at sunrise.'],
   13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'],
   15: ['mx-sun-b', 'Old Max sits under the big tree by the tower, and the red panda sits next to him.'], 16: ['wh-song-b', 'The old whale looks at Max in the deep sea, and light goes out of his hand.'],
-  16.75: ['bt-tower-b', 'Blue things in long rows on the floor of the old tower by the sea.'],
+  16.75: ['bt-feather-b', 'The storm bird flies to the old tower by the sea with Oren’s blue star, and Jet flies after it.'],
   17: ['sc-hall-a', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],

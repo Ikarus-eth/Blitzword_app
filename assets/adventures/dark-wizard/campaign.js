@@ -726,7 +726,213 @@
   "neck":["Your neck is the part between your head and your body.","","ck"],
   "slow":["Slow means not fast.","","ow"],
   "longer":["Longer means more long, for more time.","long|er","ng"],
-  "wide":["Wide means big from one side to the other.","","i_e"]};
+  "wide":["Wide means big from one side to the other.","","i_e"],
+  "kai":["Kai is a quiet boy at the School in the Clouds."],
+  "mila":["Mila is a girl at the School in the Clouds. She loves books and clues.","mi|la"],
+  "dex":["Dex is a tall boy with gold hair at the School in the Clouds."],
+  "tom":["Tom is the youngest boy at the School in the Clouds."],
+  "button":["Button is the baby hippo at the School in the Clouds.","but|ton","tt"],
+  "bramble":["Bramble was a girl long ago. She rode on Grandma, who is a dragon.","bram|ble"],
+  "t":["T is a letter. T-Rex is the name of a very big dinosaur."],
+  "rex":["Rex is short for T-Rex, a very big dinosaur with big teeth and small arms."],
+  "rexes":["Rexes means more than one T-Rex.","rex|es"],
+  "ankylosaurus":["An ankylosaurus is a dinosaur with a hard back, like a rock, and a heavy tail.","an|ky|lo|sau|rus","au"],
+  "pterodactyl":["A pterodactyl is an animal from long ago. It could fly on big wings.","pter|o|dac|tyl","pt"],
+  "pterodactyls":["Pterodactyls are animals from long ago. They could fly on big wings.","pter|o|dac|tyls","pt"],
+  "crocodile":["A crocodile is a long animal with a lot of teeth. It lives in rivers.","croc|o|dile","i_e"],
+  "crocodiles":["Crocodiles are long animals with a lot of teeth. They live in rivers.","croc|o|diles","i_e"],
+  "giraffe":["A giraffe is a very tall animal with a very long neck.","gi|raffe","ff"],
+  "hippo":["A hippo is a big, heavy animal. It likes to sit in water.","hip|po","pp"],
+  "rhino":["A rhino is a big, heavy animal with a horn on its nose.","rhi|no","rh"],
+  "kangaroo":["A kangaroo is an animal that jumps on its big back legs.","kan|ga|roo","oo"],
+  "kangaroos":["Kangaroos are animals that jump on their big back legs.","kan|ga|roos","oo"],
+  "koala":["A koala is a small grey animal with round ears. It lives in trees.","ko|a|la"],
+  "koalas":["Koalas are small grey animals with round ears. They live in trees.","ko|a|las"],
+  "komodo":["A komodo dragon is a very big lizard. It has no wings.","ko|mo|do"],
+  "komodos":["Komodos are very big lizards. They have no wings.","ko|mo|dos"],
+  "pouch":["A pouch is like a pocket. A kangaroo carries her baby in her pouch.","","ou"],
+  "roar":["A roar is a very loud, deep sound, like a lion makes.","","oar"],
+  "arm":["Your arm goes from your shoulder to your hand."],
+  "asleep":["Asleep means sleeping.","a|sleep","ee"],
+  "beat":["To beat someone means to win against them.","","ea"],
+  "being":["Being is a form of be. He was good at being quiet.","be|ing"],
+  "blanket":["A blanket is a big, soft, warm cover for a bed.","blan|ket"],
+  "bottom":["The bottom is the lowest part of something.","bot|tom","tt"],
+  "breath":["A breath is the air you take in and let out.","","ea"],
+  "bridges":["Bridges go over water or between places, so you can get across.","bridg|es","dge"],
+  "chair":["A chair is a seat for one person.","","air"],
+  "chairs":["Chairs are seats for one person.","","air"],
+  "changed":["Changed means became different.","","ange"],
+  "cheer":["To cheer means to shout because you are happy for someone.","","ee"],
+  "chest":["Your chest is the front of your body, under your neck.","","ch"],
+  "class":["A class is a group of children who learn together. It is also a lesson.","","ss"],
+  "clothes":["Clothes are the things you wear, like a shirt or a coat.","","o_e"],
+  "colour":["Red, blue and green are colours.","col|our","our"],
+  "corner":["A corner is where two walls meet.","cor|ner"],
+  "counted":["Counted means said the numbers to find how many.","count|ed","ou"],
+  "covered":["Covered means with something all over it.","cov|ered"],
+  "crash":["A crash is a loud sound when something falls or hits.","","sh"],
+  "cuts":["To cut means to make something go into pieces with a knife."],
+  "danger":["Danger means something can hurt you.","dan|ger","ger"],
+  "darkness":["Darkness is when there is no light.","dark|ness"],
+  "dear":["Dear is how you start a letter. It also means much loved.","","ear"],
+  "deeper":["Deeper means more deep, further down.","deep|er","ee"],
+  "desert":["A desert is a very dry, hot place with sand and almost no rain.","des|ert"],
+  "deserts":["Deserts are very dry, hot places with sand and almost no rain.","des|erts"],
+  "died":["Died means stopped living.","","ie"],
+  "dust":["Dust is very small, dry bits of dirt or stone."],
+  "ear":["You hear with your ear.","","ear"],
+  "easily":["Easily means with no trouble at all.","eas|i|ly","ea"],
+  "east":["East is where the sun comes up in the morning.","","ea"],
+  "eating":["Eating means putting food in your mouth.","eat|ing","ea"],
+  "excuse":["Excuse me is a kind way to ask someone to listen.","ex|cuse","u_e"],
+  "falling":["Falling means going down fast, from up high.","fall|ing","all"],
+  "feather":["A feather is soft and light. Birds have feathers.","feath|er","ea"],
+  "fingers":["You have five fingers on each hand.","fin|gers"],
+  "flags":["Flags are pieces of cloth with colours, high on a stick."],
+  "forests":["Forests are places with lots and lots of trees.","for|ests"],
+  "gift":["A gift is something you give to someone. A present."],
+  "gifts":["Gifts are things you give to someone. Presents."],
+  "giraffes":["Giraffes are very tall animals with very long necks.","gi|raffes","ff"],
+  "glad":["Glad means happy."],
+  "growing":["Growing means getting bigger.","grow|ing","ow"],
+  "hall":["A hall is a very big room.","","all"],
+  "happened":["Happened means took place.","hap|pened","pp"],
+  "harder":["Harder means more hard.","hard|er"],
+  "hate":["To hate means to not like something at all.","","a_e"],
+  "heart":["Your heart is in your chest. It is also the middle of something.","","ear"],
+  "heat":["Heat is the hot feeling from a fire or the sun.","","ea"],
+  "horn":["A horn is a hard, pointed thing that grows on some animals’ heads.","","or"],
+  "hour":["An hour is sixty minutes.","","our"],
+  "hours":["Hours are lots of sixty minutes.","","our"],
+  "hung":["Hung means was up high and did not touch the ground."],
+  "hurry":["To be in a hurry means you want to go fast.","hur|ry","rr"],
+  "important":["Important means it matters a lot.","im|por|tant"],
+  "invited":["Invited means asked to come.","in|vit|ed"],
+  "islands":["Islands are land with water all round.","is|lands","s"],
+  "kiss":["A kiss is when you touch someone with your lips, because you love them.","","ss"],
+  "kitchens":["Kitchens are rooms where food is made.","kitch|ens","tch"],
+  "lady":["A lady is a woman. Lady Gold is the head of the school.","la|dy"],
+  "lasted":["Lasted means went on for that long.","last|ed"],
+  "left":["Left means went away. It is also a side: left and right."],
+  "leg":["You walk on your legs."],
+  "library":["A library is a place with lots of books.","li|brar|y"],
+  "liked":["Liked means thought it was good.","","i_e"],
+  "log":["A log is a thick piece of a tree."],
+  "logs":["Logs are thick pieces of a tree."],
+  "lucky":["Lucky means something good happened to you.","luck|y","ck"],
+  "marks":["Marks are little lines or holes that something leaves.","","ar"],
+  "meant":["Meant means wanted to say.","","ea"],
+  "medicine":["Medicine is what you take when you are ill.","med|i|cine"],
+  "mind":["Never mind means it is not important.","","i"],
+  "mine":["Mine means it is mine, it is for me.","","i_e"],
+  "minutes":["A minute is sixty seconds. Ten minutes is not a long time.","min|utes"],
+  "missing":["Missing means not there, lost.","miss|ing","ss"],
+  "moving":["Moving means going from one place to another.","mov|ing"],
+  "names":["A name is what someone is called.","","a_e"],
+  "noise":["A noise is a sound, often a loud one.","","oi"],
+  "none":["None means not one.","","o_e"],
+  "noticed":["Noticed means saw it.","no|ticed"],
+  "nowhere":["Nowhere means no place at all.","no|where","wh"],
+  "oldest":["Oldest means more old than all the others.","old|est"],
+  "paint":["Paint is a colour that you put on with a brush.","","ai"],
+  "part":["A part is one piece of something.","","ar"],
+  "past":["Past means going by. He walked past the door."],
+  "pen":["You write with a pen."],
+  "pleased":["Pleased means happy about something.","","ea"],
+  "pockets":["Pockets are little bags in your clothes.","pock|ets","ck"],
+  "pool":["A pool is a small place with water in it.","","oo"],
+  "pot":["A pot is a round thing for cooking or for water."],
+  "rabbits":["Rabbits are small animals with long ears.","rab|bits","bb"],
+  "rained":["Rained means water fell from the clouds.","","ai"],
+  "remembered":["Remembered means thought of it again.","re|mem|bered"],
+  "riding":["Riding means sitting on an animal while it goes.","rid|ing"],
+  "safely":["Safely means with nothing bad happening.","safe|ly","a_e"],
+  "save":["To save means to keep someone safe.","","a_e"],
+  "saved":["Saved means kept someone safe.","","a_e"],
+  "seas":["Seas are lots of big salt water.","","ea"],
+  "shape":["A shape is what something looks like on the outside, like a circle.","","a_e"],
+  "shelf":["A shelf is a long flat board on a wall for books or things.","","sh"],
+  "shoulder":["Your shoulder is at the top of your arm.","shoul|der","ou"],
+  "showed":["Showed means let someone see.","","ow"],
+  "shown":["Shown means let someone see.","","ow"],
+  "silent":["Silent means with no sound at all.","si|lent"],
+  "smaller":["Smaller means more small.","small|er"],
+  "smiling":["Smiling means with a happy face.","smil|ing"],
+  "sounds":["Sounds are things you hear.","","ou"],
+  "special":["Special means not like the others, and very good.","spe|cial","ci"],
+  "staffs":["Staffs are long sticks that wizards use for magic.","","ff"],
+  "strange":["Strange means not like anything you know.","","a_e"],
+  "talked":["Talked means said things.","","al"],
+  "taste":["Taste is what food is like in your mouth.","","a_e"],
+  "tea":["Tea is a hot drink.","","ea"],
+  "teach":["To teach means to help someone learn.","","ea"],
+  "teachers":["Teachers help children learn.","teach|ers","ea"],
+  "terrible":["Terrible means very, very bad.","ter|ri|ble","rr"],
+  "themselves":["Themselves means those people or things and nobody else.","them|selves"],
+  "thick":["Thick means very wide, or full, so you can’t see through it.","","ck"],
+  "tongue":["Your tongue is in your mouth. You taste with it.","","ue"],
+  "tongues":["Tongues are in mouths. You taste with your tongue.","","ue"],
+  "tools":["Tools are things you use to make or fix things, like a knife.","","oo"],
+  "tops":["The tops are the highest parts."],
+  "towers":["Towers are very tall, thin buildings.","tow|ers","ow"],
+  "understood":["Understood means knew what it meant.","un|der|stood","oo"],
+  "used":["Used means did something with it.","","u_e"],
+  "valley":["A valley is low land between hills or mountains.","val|ley","ll"],
+  "waiting":["Waiting means staying until something comes.","wait|ing","ai"],
+  "wakes":["Wakes up means stops sleeping.","","a_e"],
+  "watching":["Watching means looking at something for a while.","watch|ing","tch"],
+  "welcome":["Welcome is what you say to someone when they come, to show you are happy.","wel|come"],
+  "wise":["Wise means knowing a lot, and good at deciding things.","","i_e"],
+  "working":["Working means doing a job.","work|ing","or"],
+  "write":["To write means to put words on paper.","","wr"],
+  "written":["Written means put down in words.","writ|ten","wr"],
+  "youngest":["Youngest means more young than all the others.","young|est","ou"],
+  "bits":["Bits are small pieces of something."],
+  "boring":["Boring means not fun or not interesting.","bor|ing","or"],
+  "bow":["A bow is when you bend your body forward to say thank you.","","ow"],
+  "brightest":["Brightest means more bright than all the others.","bright|est","igh"],
+  "buttons":["Buttons are small round things that close a shirt or a coat.","but|tons","tt"],
+  "clever":["Clever means quick to learn and good at thinking.","clev|er"],
+  "collect":["To collect means to get lots of things and keep them together.","col|lect","ll"],
+  "collects":["Collects means gets lots of things and keeps them together.","col|lects","ll"],
+  "darkest":["Darkest means more dark than all the others.","dark|est"],
+  "detectives":["Detectives find out the truth with clues.","de|tec|tives"],
+  "either":["Either means too, in a sentence with not: he did not look happy either.","ei|ther","ei"],
+  "except":["Except means but not. Everything was blue except the nest.","ex|cept"],
+  "filled":["Filled means made full.","","ll"],
+  "finger":["You have five fingers on each hand.","fin|ger"],
+  "forever":["Forever means for all time, with no end.","for|ev|er"],
+  "forgets":["Forgets means does not remember.","for|gets"],
+  "glasses":["Glasses help you see. You wear them on your nose.","glass|es","ss"],
+  "happily":["Happily means in a happy way.","hap|pi|ly","pp"],
+  "helping":["Helping means doing something for someone.","help|ing"],
+  "job":["A job is work that you have to do."],
+  "kindly":["Kindly means in a kind way.","kind|ly"],
+  "landed":["Landed means came down to the ground from the air.","land|ed"],
+  "lift":["To lift means to pick something up."],
+  "list":["A list is words or names written one under the other."],
+  "loved":["Loved means liked very, very much.","","o_e"],
+  "minute":["A minute is sixty seconds, a short time.","min|ute"],
+  "pencils":["You write or draw with pencils.","pen|cils"],
+  "picked":["Picked up means took it in your hand.","","ck"],
+  "pointed":["Pointed means showed where with your finger. A pointed hat has a thin top.","point|ed","oi"],
+  "promise":["A promise is when you say you will do something, and you really will.","prom|ise"],
+  "quick":["Quick means fast.","","qu"],
+  "row":["A row is things in a line, one next to the other.","","ow"],
+  "rows":["Rows are lines of things, one next to the other.","","ow"],
+  "scare":["To scare means to make someone afraid.","","are"],
+  "sends":["Sends means makes someone or something go somewhere."],
+  "shake":["A shake of the head means no.","","a_e"],
+  "smelled":["Smelled means had a smell, or found a smell with your nose.","","ll"],
+  "snake":["A snake is a long animal with no legs.","","a_e"],
+  "straight":["Straight means with no bends, the shortest way.","","aigh"],
+  "string":["String is a thin rope."],
+  "tables":["Tables are things you eat or work at.","ta|bles"],
+  "taking":["Taking means getting something and going away with it.","tak|ing"],
+  "tied":["Tied means put a string round something to hold it.","","ie"],
+  "truth":["The truth is what really happened.","","tr"],
+  "wondered":["Wondered means asked yourself.","won|dered"]};
   const missions=[
  {
   "id": "dw-storm",
@@ -17519,6 +17725,1553 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "bt-cup",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "Gus’s Blue Cup",
+  "place": "Gus’s Farm",
+  "families": [
+   "hazel-hare",
+   "dam-beaver"
+  ],
+  "goal": "Look for the blue cup.",
+  "item": "A list of blue things",
+  "symbol": "key",
+  "intro": "Blue things are going missing. Read part 1 of the little chapter.",
+  "ending": "You read part 1! Somebody is taking blue things.",
+  "requires": [],
+  "area": "dark-ch64",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Gus’s Blue Cup",
+   "pages": [
+    [
+     "The day after the picnic, Artus and Jet went to Gus’s farm. Gus was in his kitchen, and he did not look happy. He looked under the table. He looked on the top shelf. He even picked up his big boots and looked in them.",
+     "“My cup,” he said. “My big blue cup. It was on the window this morning, and now it is gone.”"
+    ],
+    [
+     "Gus’s cup was as big as Artus’s head. It was the only blue thing in his kitchen, and Gus had his milk in it every morning.",
+     "“My mother gave me that cup,” said Gus, and his voice was sad. “I have had it for forty years. I never lost it before. Not once.”"
+    ],
+    [
+     "Artus looked at the window. It was open. There was nothing on it now. No cup. Only a bit of rain water from the night.",
+     "“Maybe you put it somewhere else,” said Jet.",
+     "Gus gave his big head a shake. “A giant never forgets where his cup is,” he said. “That is the truth.”"
+    ],
+    [
+     "They looked everywhere. In the barn. In the garden. Under the truck. Jet put his nose into every corner of the farm. He did not find it either.",
+     "When they walked home, it began to rain. Far away over the sea, there was a grey cloud."
+    ]
+   ],
+   "stretch": [
+    "corner",
+    "far",
+    "shelf"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-cup-a.webp",
+    "assets/adventures/dark-wizard/bt-cup-a.webp",
+    "assets/adventures/dark-wizard/bt-cup-a.webp",
+    "assets/adventures/dark-wizard/bt-cup-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-cup-m1",
+     "prompt": "Why was the cup important to Gus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His mother gave it to him, forty years ago"
+      },
+      {
+       "id": "1",
+       "label": "It was the biggest cup on the farm"
+      },
+      {
+       "id": "2",
+       "label": "He found it in the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-cup-m2",
+     "prompt": "Gus said, “That is the truth.” What was the truth?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A giant never forgets where his cup is"
+      },
+      {
+       "id": "1",
+       "label": "Jet took the cup"
+      },
+      {
+       "id": "2",
+       "label": "The cup was under the truck"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "truth"
+    },
+    {
+     "id": "bt-cup-m3",
+     "prompt": "Where did Gus have the cup that morning?",
+     "options": [
+      {
+       "id": "0",
+       "label": "On the window"
+      },
+      {
+       "id": "1",
+       "label": "On the kitchen table"
+      },
+      {
+       "id": "2",
+       "label": "In his big boots"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    }
+   ]
+  },
+  "story": {
+   "title": "More Blue Things",
+   "targets": [
+    "truth",
+    "either",
+    "shake",
+    "bit",
+    "picked"
+   ],
+   "pages": [
+    [
+     "At home, Grandma was looking for something too. She looked on the garden table. She picked up every pot of flowers and looked under it. Then she gave her head a little shake.",
+     "“My glasses,” she said. “My best glasses, the blue ones. I put them on the table, just for a minute, and now they are gone.”"
+    ],
+    [
+     "Then Max came up the hill. He was out of breath, and he did not look happy either.",
+     "“My little blue boat,” he said. “I made it for the red panda. It was on my table by the window. Now it is not there.”"
+    ],
+    [
+     "Artus sat down on the grass and thought for a bit. A blue cup. Blue glasses. A blue boat. All from tables by a window. All gone.",
+     "“Somebody is taking blue things,” he said slowly. “Only blue things.”"
+    ],
+    [
+     "“Who wants blue things?” asked Jet. “Blue things are not even good to eat.”",
+     "“That is what we have to find out,” said Artus.",
+     "Grandma looked at him over the top of her old brown glasses. “You sound like a detective,” she said."
+    ],
+    [
+     "Artus smiled. In the city, he and Jet had found out the truth about the toy maker. They looked for clues, and they did not stop until they knew.",
+     "“Then we are detectives again,” he said. “Jet, we have a new job.”",
+     "Jet was so happy that he jumped round and round the garden. “A job for detectives!” he said. “What do detectives eat?”"
+    ]
+   ],
+   "stretch": [
+    "breath",
+    "detective",
+    "detectives",
+    "job",
+    "maker",
+    "minute",
+    "panda",
+    "pot",
+    "taking"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-cup-b.webp",
+    "assets/adventures/dark-wizard/bt-cup-b.webp",
+    "assets/adventures/dark-wizard/bt-cup-b.webp",
+    "assets/adventures/dark-wizard/bt-cup-b.webp",
+    "assets/adventures/dark-wizard/bt-cup-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-cup-q1",
+     "prompt": "What did Grandma lose?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Her best glasses, the blue ones"
+      },
+      {
+       "id": "1",
+       "label": "Her old brown glasses"
+      },
+      {
+       "id": "2",
+       "label": "Her blue bowl"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "bt-cup-q2",
+     "prompt": "Why was Max not happy either?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His little blue boat for the red panda was gone"
+      },
+      {
+       "id": "1",
+       "label": "The red panda was lost"
+      },
+      {
+       "id": "2",
+       "label": "He lost his socks"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "either"
+    },
+    {
+     "id": "bt-cup-q3",
+     "prompt": "What did Artus see, when he thought for a bit?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Only blue things were gone, all from tables by a window"
+      },
+      {
+       "id": "1",
+       "label": "Only Gus’s things were gone"
+      },
+      {
+       "id": "2",
+       "label": "Everything was gone in the night"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-cup-q4",
+     "prompt": "Why did Grandma say Artus sounds like a detective?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He wants to find out who takes the blue things"
+      },
+      {
+       "id": "1",
+       "label": "He has a detective’s hat"
+      },
+      {
+       "id": "2",
+       "label": "He found her glasses"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "bt-sunny",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "Who Likes Bright Things?",
+  "place": "Grandma’s House",
+  "families": [
+   "chestnut-squirrel",
+   "leaf-red-panda"
+  ],
+  "goal": "Look at the list.",
+  "item": "Thirty socks",
+  "symbol": "chest",
+  "intro": "Every detective has a list. Read part 2.",
+  "ending": "You read part 2! A cold grey feather.",
+  "requires": [
+   "bt-cup"
+  ],
+  "area": "dark-ch65",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Who Likes Bright Things?",
+   "pages": [
+    [
+     "“Every detective has a list,” said Artus. “A list of who could do it.” He found a pencil and a piece of paper.",
+     "“Who likes bright things?” he asked. “Who likes to collect things?”",
+     "Jet thought about it. Then his eyes went big. “Sunny,” he said."
+    ],
+    [
+     "Sunny was the little gold dragon. She lived with Grandma, and she loved bright things more than anything. She had a bed by the fire, and in her bed she kept everything she found.",
+     "They found her in the kitchen, eating a biscuit. “Sunny,” said Artus, “can we look in your bed?”"
+    ],
+    [
+     "Sunny’s bed was filled with things. There was a gold spoon, and some gold buttons, and a gold key, and an old gold watch that did not work. There was gold paper from a birthday present. There was a gold coin from Gus’s pocket.",
+     "But there was not one blue thing."
+    ],
+    [
+     "“I collect gold things,” said Sunny, very proud. “Gold, like me. Blue is boring.”",
+     "“Blue is not boring!” said Jet. “The sky is blue!” Then he began to laugh, and he laughed so much that he fell over. Artus put a line through the first name on his list.",
+     "“Not Sunny,” he said. “Sunny only collects gold.”"
+    ]
+   ],
+   "stretch": [
+    "collects",
+    "detective",
+    "eating",
+    "line",
+    "lived",
+    "loved"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-sunny-a.webp",
+    "assets/adventures/dark-wizard/bt-sunny-a.webp",
+    "assets/adventures/dark-wizard/bt-sunny-a.webp",
+    "assets/adventures/dark-wizard/bt-sunny-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-sunny-m1",
+     "prompt": "Why was Sunny the first name on the list?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She loves bright things and keeps them in her bed"
+      },
+      {
+       "id": "1",
+       "label": "She was in the kitchen"
+      },
+      {
+       "id": "2",
+       "label": "She is a gold dragon"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-sunny-m2",
+     "prompt": "What was Sunny’s bed filled with?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Gold things"
+      },
+      {
+       "id": "1",
+       "label": "Blue things"
+      },
+      {
+       "id": "2",
+       "label": "Socks"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "filled"
+    },
+    {
+     "id": "bt-sunny-m3",
+     "prompt": "Why does Sunny think blue is boring?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She only likes gold, like her"
+      },
+      {
+       "id": "1",
+       "label": "Blue things are not good to eat"
+      },
+      {
+       "id": "2",
+       "label": "Jet told her so"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Under Max’s Bed",
+   "targets": [
+    "list",
+    "collect",
+    "boring",
+    "filled",
+    "stuck"
+   ],
+   "pages": [
+    [
+     "The next name on the list was the red panda. Everybody knew that the red panda took things. Max’s hat, Max’s pencils, Max’s biscuits. It was a very clever red panda.",
+     "So Artus and Jet went to Oren’s tower, where Max lived now."
+    ],
+    [
+     "The red panda was asleep on Max’s bed. When Artus came in, it opened one eye and closed it again. It did not look like an animal that takes things. It looked like a red bag of fur with a tail.",
+     "“We have to look under the bed,” said Artus. Jet put his head under the bed first, and he got stuck. Artus had to pull, and Jet came out with a sock stuck on his horn."
+    ],
+    [
+     "Under the bed it was dark. Artus put his head down and looked. Then he began to laugh.",
+     "The space under the bed was filled with socks. Lots of socks. Long socks and short socks, old socks and new socks. Thirty socks, maybe more, every one of them Max’s."
+    ],
+    [
+     "Max came in and saw them. “So that is where my socks go!” he said. He looked at the red panda. The red panda did not open its eyes. But its tail moved a little, as if it was laughing too.",
+     "There were no blue things under the bed. Not one. Artus put a line through the second name."
+    ],
+    [
+     "Then Jet said, “Artus. Look.”",
+     "On Max’s window there was a little grey feather. It was very small, and very light, and when Artus picked it up, it was cold. As cold as the wind in winter.",
+     "“A clue,” said Artus. “A real clue.”"
+    ]
+   ],
+   "stretch": [
+    "asleep",
+    "clever",
+    "feather",
+    "horn",
+    "laughing",
+    "line",
+    "lived",
+    "moved",
+    "panda",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-sunny-b.webp",
+    "assets/adventures/dark-wizard/bt-sunny-b.webp",
+    "assets/adventures/dark-wizard/bt-sunny-b.webp",
+    "assets/adventures/dark-wizard/bt-sunny-b.webp",
+    "assets/adventures/dark-wizard/bt-sunny-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-sunny-q1",
+     "prompt": "Why was the red panda on the list?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is clever and takes Max’s things"
+      },
+      {
+       "id": "1",
+       "label": "It was asleep on the bed"
+      },
+      {
+       "id": "2",
+       "label": "It likes blue things"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "bt-sunny-q2",
+     "prompt": "How did Jet get a sock stuck on his horn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He put his head under the bed first"
+      },
+      {
+       "id": "1",
+       "label": "The red panda put it there"
+      },
+      {
+       "id": "2",
+       "label": "Max gave it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "stuck"
+    },
+    {
+     "id": "bt-sunny-q3",
+     "prompt": "Why did Max laugh about the socks?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Now he knows where his socks go"
+      },
+      {
+       "id": "1",
+       "label": "The socks were blue"
+      },
+      {
+       "id": "2",
+       "label": "The red panda was wearing them"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "bt-sunny-q4",
+     "prompt": "Why did Artus say the feather was a real clue?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was on Max’s window, and it was strange and cold"
+      },
+      {
+       "id": "1",
+       "label": "It was blue"
+      },
+      {
+       "id": "2",
+       "label": "Sunny gave it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "bt-feather",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "A Cold Grey Feather",
+  "place": "Oren’s Tower",
+  "families": [
+   "ink-raven",
+   "storm-cockatoo"
+  ],
+  "goal": "Find out about the feather.",
+  "item": "A grey feather",
+  "symbol": "book",
+  "intro": "Oren knows a lot about birds. Read part 3.",
+  "ending": "You read part 3! The bird is too fast.",
+  "requires": [
+   "bt-sunny"
+  ],
+  "area": "dark-ch66",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Cold Grey Feather",
+   "pages": [
+    [
+     "They took the feather to Oren. He was at the top of the tower, reading, with his pointed hat on the table next to him. A fly landed on his book, and he did not even look up. On the front of the hat there was a little blue star.",
+     "Oren held the feather in his hand for a long time. Then he held it up to his nose."
+    ],
+    [
+     "“It is cold,” he said. “And it smelled of rain the moment I picked it up. The air in the room smelled of rain too, just for a moment. This is not a feather from a garden bird. This is a feather from a storm bird.”",
+     "“What is a storm bird?” asked Jet."
+    ],
+    [
+     "“A little grey bird that lives in storms,” said Oren. “They don’t come here very often. They are not happy in the sun. A storm bird is quick and clever, and it works for a storm. It goes where a storm sends it, and it does what a storm tells it to do.”",
+     "Artus thought about that. “So a storm sent it,” he said. “And it is taking blue things for the storm.”"
+    ],
+    [
+     "“But why?” said Jet. “Why does a storm want a cup, and glasses, and a boat?”",
+     "Oren did not answer at once. He pointed out of the window, at the grey cloud far away over the sea. “I don’t know,” he said at last. “But I don’t like it.”"
+    ]
+   ],
+   "stretch": [
+    "clever",
+    "far",
+    "feather",
+    "storm",
+    "storms",
+    "taking",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-feather-a.webp",
+    "assets/adventures/dark-wizard/bt-feather-a.webp",
+    "assets/adventures/dark-wizard/bt-feather-a.webp",
+    "assets/adventures/dark-wizard/bt-feather-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-feather-m1",
+     "prompt": "What did Oren notice when he picked up the feather?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was cold and it smelled of rain"
+      },
+      {
+       "id": "1",
+       "label": "It was blue"
+      },
+      {
+       "id": "2",
+       "label": "It was from a garden bird"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-feather-m2",
+     "prompt": "What does a storm bird do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It goes where a storm sends it, and does what it says"
+      },
+      {
+       "id": "1",
+       "label": "It sings in gardens"
+      },
+      {
+       "id": "2",
+       "label": "It brings the rain to the farm"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-feather-m3",
+     "prompt": "Where did Oren point?",
+     "options": [
+      {
+       "id": "0",
+       "label": "At the grey cloud far away over the sea"
+      },
+      {
+       "id": "1",
+       "label": "At his hat"
+      },
+      {
+       "id": "2",
+       "label": "At the stairs"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "pointed"
+    }
+   ]
+  },
+  "story": {
+   "title": "Too Fast",
+   "targets": [
+    "landed",
+    "pointed",
+    "quick",
+    "straight",
+    "smelled"
+   ],
+   "pages": [
+    [
+     "Just then, something came in through the open window. It was so quick that it was only a grey shape in the air. It went straight across the room, right over Oren’s head, and out of the window again.",
+     "Oren looked at his hat. The little blue star was gone."
+    ],
+    [
+     "“After it!” shouted Artus.",
+     "They ran down the stairs, round and round, all the way to the bottom of the tower. Jet was out first. He went up into the sky, after the little grey bird."
+    ],
+    [
+     "The bird was very small. It had the blue star in its mouth, and it flew low and straight over the fields. Jet flew as fast as he could. For a moment he was close, very close. Then the bird turned, and Jet did not turn fast enough.",
+     "Artus ran after them across the fields, all the way to the sea."
+    ],
+    [
+     "At the sea, the bird did not stop. It went out over the water, towards the old white tower that stood on the high rocks, where nobody had lived for years. Then the rain came down, grey and thick, and Artus could not see the bird any more.",
+     "Jet came back and landed next to Artus. He was wet, and he was angry. “It was too fast,” he said. “I nearly had it. Nearly.”"
+    ],
+    [
+     "Artus did not look sad. He looked like he was thinking.",
+     "“We know three things now,” he said. “It is a storm bird. It likes blue things. And it flew to the old tower on the rocks.” He looked at Jet. “If it likes blue things so much, then we will give it a blue thing.”",
+     "“Why?” asked Jet.",
+     "“So we can catch it,” said Artus."
+    ]
+   ],
+   "stretch": [
+    "bottom",
+    "lived",
+    "shape",
+    "storm",
+    "thick",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-feather-b.webp",
+    "assets/adventures/dark-wizard/bt-feather-b.webp",
+    "assets/adventures/dark-wizard/bt-feather-b.webp",
+    "assets/adventures/dark-wizard/bt-feather-b.webp",
+    "assets/adventures/dark-wizard/bt-feather-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-feather-q1",
+     "prompt": "What did the grey bird take from Oren’s hat?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The little blue star"
+      },
+      {
+       "id": "1",
+       "label": "The whole hat"
+      },
+      {
+       "id": "2",
+       "label": "A grey feather"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "bt-feather-q2",
+     "prompt": "The bird was quick. Why could Jet not catch it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The bird turned, and Jet did not turn fast enough"
+      },
+      {
+       "id": "1",
+       "label": "Jet was too slow from the start"
+      },
+      {
+       "id": "2",
+       "label": "Pip was in the way"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "quick"
+    },
+    {
+     "id": "bt-feather-q3",
+     "prompt": "Where did the bird go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Towards the old white tower on the high rocks"
+      },
+      {
+       "id": "1",
+       "label": "Into the grey cloud"
+      },
+      {
+       "id": "2",
+       "label": "Back to Oren’s tower"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "bt-feather-q4",
+     "prompt": "Why does Artus want to give the bird a blue thing?",
+     "options": [
+      {
+       "id": "0",
+       "label": "So they can catch it"
+      },
+      {
+       "id": "1",
+       "label": "So it will stop being sad"
+      },
+      {
+       "id": "2",
+       "label": "So it gives the star back"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "bt-trap",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "A Blue Trap",
+  "place": "Grandma’s Garden",
+  "families": [
+   "night-kiwi",
+   "moon-moth"
+  ],
+  "goal": "Catch the bird.",
+  "item": "A blue bowl and a bell",
+  "symbol": "lamp",
+  "intro": "A detective has to wait. Read part 4.",
+  "ending": "You read part 4! The bird talks.",
+  "requires": [
+   "bt-feather"
+  ],
+  "area": "dark-ch67",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Blue Trap",
+   "pages": [
+    [
+     "Grandma had a big blue bowl. Nothing in her house was more blue. That evening, Artus put it on the garden wall, where everybody could see it from the sky.",
+     "Then he tied a little bell to it with a long string. He tied the other end of the string to his finger. If anything moved the bowl, the bell would ring."
+    ],
+    [
+     "“And now?” asked Jet.",
+     "“Now we wait,” said Artus. “A detective has to wait.”",
+     "They got behind the bushes next to the wall. Sunny wanted to come too. She said she was very good at being quiet. She was not."
+    ],
+    [
+     "They waited and waited. The sun went down. The moon came up. It got cold, and the grass was wet. Sunny talked about gold things for an hour, and then she fell asleep on Artus’s foot.",
+     "Jet tried to be still. But his tail would not stay behind the bush. It came out at one end, then at the other end, like a big red snake."
+    ],
+    [
+     "Then, very late, when Artus was almost asleep too, there was a little sound. A sound of small wings in the dark.",
+     "Artus opened his eyes. On the garden wall, next to the blue bowl, sat a little grey bird. Its eyes were like two little bits of lightning."
+    ]
+   ],
+   "stretch": [
+    "asleep",
+    "being",
+    "detective",
+    "finger",
+    "hour",
+    "moved",
+    "ring",
+    "talked",
+    "waited"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-trap-m1",
+     "prompt": "Why did Artus tie a bell to the bowl?",
+     "options": [
+      {
+       "id": "0",
+       "label": "If anything moved the bowl, the bell would ring"
+      },
+      {
+       "id": "1",
+       "label": "So Sunny could play with it"
+      },
+      {
+       "id": "2",
+       "label": "So Grandma could find it"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "tied"
+    },
+    {
+     "id": "bt-trap-m2",
+     "prompt": "Why was it hard for Jet to hide?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His tail would not stay behind the bush"
+      },
+      {
+       "id": "1",
+       "label": "He was too gold"
+      },
+      {
+       "id": "2",
+       "label": "He talked all the time"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-trap-m3",
+     "prompt": "What did the bird’s eyes look like?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Two little bits of lightning"
+      },
+      {
+       "id": "1",
+       "label": "Two blue stones"
+      },
+      {
+       "id": "2",
+       "label": "Two gold coins"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Bird Talks",
+   "targets": [
+    "tied",
+    "string",
+    "lift",
+    "scare",
+    "kindly"
+   ],
+   "pages": [
+    [
+     "The bird looked at the bowl. It turned its head this way, and then that way. Then it took the side of the bowl in its feet and tried to lift it. It could not lift it very high.",
+     "But the bell rang, and the string pulled hard on Artus’s finger. Artus was awake at once. And so was Sunny. She jumped out of the bush like a gold ball, right onto the wall, and she caught the bird in her two little front feet."
+    ],
+    [
+     "“I got it!” said Sunny. “I got it! Is it gold?”",
+     "Artus came out of the bush and looked at the bird. It did not try to get away. It was very small, not as big as his hand, and it was cold and afraid."
+    ],
+    [
+     "“Why are you taking blue things?” asked Artus. He said it kindly. He did not want to scare it. “We will not hurt you. Sunny, don’t scare it.”",
+     "The bird opened its little mouth. Its voice was thin and cold, like the wind under a door. “The King of Storms wants blue,” it said. “Blue like the sky. He is looking for something. When he finds it, he will be a king again.”"
+    ],
+    [
+     "Artus felt cold all over. He knew only one King of Storms.",
+     "“Vorn,” he said quietly. The bird did not say anything. But it closed its little eyes."
+    ],
+    [
+     "Then Grandma came out with a light. She looked at the bird in Sunny’s feet. “A bird that is held too hard is a sad bird,” she said kindly. “Let it go, Sunny.”",
+     "Sunny did not want to. But she opened her feet.",
+     "The bird sat on the wall for a moment. “Your blue things are in the old tower on the rocks,” it said. “They are not the right blue. None of them are.” Then it flew away into the dark, towards the grey cloud."
+    ]
+   ],
+   "stretch": [
+    "finger",
+    "none",
+    "onto",
+    "quietly",
+    "rang",
+    "storms",
+    "taking",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp",
+    "assets/adventures/dark-wizard/bt-trap-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-trap-q1",
+     "prompt": "Who caught the bird?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Sunny"
+      },
+      {
+       "id": "1",
+       "label": "Jet"
+      },
+      {
+       "id": "2",
+       "label": "Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "bt-trap-q2",
+     "prompt": "Why did Artus talk kindly to the bird?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want to scare it"
+      },
+      {
+       "id": "1",
+       "label": "He wanted it to be his pet"
+      },
+      {
+       "id": "2",
+       "label": "Grandma told him to"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "kindly"
+    },
+    {
+     "id": "bt-trap-q3",
+     "prompt": "What does the King of Storms want?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Blue like the sky, so he can be a king again"
+      },
+      {
+       "id": "1",
+       "label": "Gold things, like Sunny"
+      },
+      {
+       "id": "2",
+       "label": "A new castle"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-trap-q4",
+     "prompt": "Why did Grandma tell Sunny to let the bird go?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A bird that is held too hard is a sad bird"
+      },
+      {
+       "id": "1",
+       "label": "The bird was going to bite her"
+      },
+      {
+       "id": "2",
+       "label": "It was time for bed"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "bt-tower",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "The Old Tower on the Rocks",
+  "place": "The Old Tower",
+  "families": [
+   "wave-pelican",
+   "cape-puffin"
+  ],
+  "goal": "Find the blue things.",
+  "item": "Rows of blue things",
+  "symbol": "stone",
+  "intro": "The bird lives in an old tower by the sea. Read part 5.",
+  "ending": "You read part 5! It is looking for one blue.",
+  "requires": [
+   "bt-trap"
+  ],
+  "area": "dark-ch68",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Old Tower on the Rocks",
+   "pages": [
+    [
+     "The next morning, Artus, Jet and Pip flew along the sea to the old white tower. It stood on high black rocks, and the sea hit the rocks under it again and again. The wind went in and out of its broken windows.",
+     "Nobody had lived there for a hundred years. The people who left it took everything with them."
+    ],
+    [
+     "Inside, the tower was dark and cold, and it smelled of the sea. Old stairs went round and round up the walls. Some of the stairs were missing, and Artus had to jump.",
+     "At the top there was one round room. And in the room there was a nest."
+    ],
+    [
+     "It was not a nest made of grass and sticks. It was made of grey cloud, soft and cold, like a little piece of a storm. And all around it, on the floor, there were blue things.",
+     "Gus’s big blue cup. Grandma’s blue glasses. Max’s little blue boat. Oren’s blue star."
+    ],
+    [
+     "But there was much more. Blue buttons and blue shoes. Blue glass from the beach. A blue hat, a blue bottle, a blue toy car, a blue egg. Blue flowers that were dry now. Hundreds of blue things, and every one of them blue, except the nest.",
+     "Jet’s mouth fell open. “Where did it get all that?” he said."
+    ]
+   ],
+   "stretch": [
+    "lived",
+    "missing",
+    "storm",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-tower-m1",
+     "prompt": "Why was it hard to go up the tower?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Some of the stairs were missing"
+      },
+      {
+       "id": "1",
+       "label": "The door was closed"
+      },
+      {
+       "id": "2",
+       "label": "The tower was full of water"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-tower-m2",
+     "prompt": "What was the nest made of?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Grey clouds, soft and cold"
+      },
+      {
+       "id": "1",
+       "label": "Grass and sticks"
+      },
+      {
+       "id": "2",
+       "label": "Blue things"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-tower-m3",
+     "prompt": "What was strange about all the things in the tower?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Every one of them was blue, except the nest"
+      },
+      {
+       "id": "1",
+       "label": "They were all gold"
+      },
+      {
+       "id": "2",
+       "label": "They were all from Gus’s farm"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "except"
+    }
+   ]
+  },
+  "story": {
+   "title": "Not the Right Blue",
+   "targets": [
+    "darkest",
+    "left",
+    "except",
+    "row",
+    "brightest"
+   ],
+   "pages": [
+    [
+     "Then Artus saw something strange. The blue things were not in a pile. They were in rows, long rows across the floor, very carefully.",
+     "At one end of each row there was a blue so light that it was almost white. At the other end there was the darkest blue, almost black. And in between there was every blue in the world, except one."
+    ],
+    [
+     "“It is looking for one blue,” said Artus slowly. “It takes a blue thing and puts it in a row. Then it looks at it, and it is not the right one. Even the brightest blue is not right. So it goes out and gets another one.”",
+     "“What is the right blue?” asked Jet. “Not the darkest one?”"
+    ],
+    [
+     "Artus looked out of the broken window, at the sky. It was grey now, over the sea. But he thought of a summer day, when the sky was blue from one end to the other, with not one cloud in it.",
+     "“Blue like the sky,” he said. “The bird said so. Not the brightest blue, not the darkest. Blue like the sky.”"
+    ],
+    [
+     "They put the things they knew into a big bag: the cup, the glasses, the boat and the star. The other blue things they left in their rows. They did not know who to give them back to.",
+     "Pip carried the bag. It was heavy, because Gus’s cup was very big."
+    ],
+    [
+     "When they went out, Artus looked back at the tower one more time. On the top, on the broken roof, sat the little grey bird. It did not fly away. It watched them go.",
+     "It looked very small, and very alone. And Artus thought that it looked a little bit sad."
+    ]
+   ],
+   "stretch": [
+    "carefully",
+    "carried",
+    "pile",
+    "rows",
+    "strange",
+    "tower",
+    "watched"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp",
+    "assets/adventures/dark-wizard/bt-tower-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-tower-q1",
+     "prompt": "How were the blue things put on the floor?",
+     "options": [
+      {
+       "id": "0",
+       "label": "In long rows, from almost white to the darkest blue"
+      },
+      {
+       "id": "1",
+       "label": "In one big pile"
+      },
+      {
+       "id": "2",
+       "label": "In a circle round the nest"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "darkest"
+    },
+    {
+     "id": "bt-tower-q2",
+     "prompt": "What does Artus think the bird is looking for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One blue, blue like the sky"
+      },
+      {
+       "id": "1",
+       "label": "The darkest blue"
+      },
+      {
+       "id": "2",
+       "label": "A gold thing"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "bt-tower-q3",
+     "prompt": "Why did they leave the other blue things?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They did not know who to give them back to"
+      },
+      {
+       "id": "1",
+       "label": "They were too heavy"
+      },
+      {
+       "id": "2",
+       "label": "The bird told them to"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "bt-tower-q4",
+     "prompt": "How did the bird look when they went away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Small, alone and a little sad"
+      },
+      {
+       "id": "1",
+       "label": "Angry"
+      },
+      {
+       "id": "2",
+       "label": "Happy"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "bt-home",
+  "campaign": "blue-things",
+  "voiceSet": "dark-wizard",
+  "name": "A Blue Like the Sky",
+  "place": "Oren’s Tower",
+  "families": [
+   "gale-falcon",
+   "hollow-owl"
+  ],
+  "goal": "Give everything back.",
+  "item": "Gus’s cup",
+  "symbol": "star",
+  "intro": "Give the blue things back. Read the end of the little chapter.",
+  "ending": "You finished the little chapter! Vorn is looking for the Sky Stone.",
+  "requires": [
+   "bt-tower"
+  ],
+  "finale": true,
+  "area": "dark-ch69",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Everything Back",
+   "pages": [
+    [
+     "They took the blue things back, one by one. First they went to Gus. When he saw his cup, the big giant sat down on the floor of his kitchen and held it like a baby.",
+     "“My mother’s cup,” he said. “I thought it was gone forever.” He did not cry. Not much. Then he filled it with milk and drank happily, and he gave everybody a drink, even Pip."
+    ],
+    [
+     "Grandma put on her blue glasses and looked at Artus through them for a long time. “You are a very good detective,” she said. “I could never find my own glasses. You found them in a tower by the sea.”",
+     "Artus sat up very straight. It was a good feeling, when somebody said that."
+    ],
+    [
+     "Max gave the little blue boat to the red panda. The red panda took it happily to its corner under the bed, where the socks were. Max did not ask for the socks back. He said he had enough.",
+     "And Oren put the blue star back on the front of his hat. “Thank you, detectives,” he said, and he gave Artus a little bow. Pip gave a bow too, a very big one, and his nose hit the floor."
+    ]
+   ],
+   "stretch": [
+    "corner",
+    "detective",
+    "detectives",
+    "panda",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-home-m1",
+     "prompt": "What did Gus think about his cup?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thought it was gone forever"
+      },
+      {
+       "id": "1",
+       "label": "He thought Jet had it"
+      },
+      {
+       "id": "2",
+       "label": "He thought it was in the barn"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "forever"
+    },
+    {
+     "id": "bt-home-m2",
+     "prompt": "Why did Grandma say Artus is a very good detective?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He found her glasses in a tower by the sea"
+      },
+      {
+       "id": "1",
+       "label": "He caught the bird"
+      },
+      {
+       "id": "2",
+       "label": "He found Gus’s cup in the barn"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-home-m3",
+     "prompt": "Why did Pip’s nose hit the floor?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He gave a very big bow"
+      },
+      {
+       "id": "1",
+       "label": "He fell asleep"
+      },
+      {
+       "id": "2",
+       "label": "He was looking for socks"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    }
+   ]
+  },
+  "story": {
+   "title": "A Blue Like the Sky",
+   "targets": [
+    "bow",
+    "promise",
+    "forever",
+    "wondered",
+    "happily"
+   ],
+   "pages": [
+    [
+     "That evening, Artus sat on the roof of Oren’s tower with Max and Oren. The sun went down over the sea. Far away, at the end of the sky, the grey cloud was still there. It did not move. It never moved.",
+     "Artus told them everything the bird said. About the King of Storms, and the blue things, and the rows on the floor of the old tower."
+    ],
+    [
+     "When he said “blue like the sky,” Max went very quiet.",
+     "“When I was a boy,” he said, “at the school by the sea, there was a stone. It was as big as a door, and it was blue. The blue of the sky on a summer day. The teachers said it was the heart of the sky.”"
+    ],
+    [
+     "“The Sky Stone,” said Oren softly. “I remember it too.”",
+     "“Where is it now?” asked Artus.",
+     "“When the school by the sea fell,” said Max, “the teachers took the Sky Stone with them. Nobody knows where they went. Nobody has seen it for a very long time.”"
+    ],
+    [
+     "Oren looked up at the clouds over the tower. “Somewhere high up, I think,” he said. “Somewhere that a storm can’t find.” Artus wondered where that could be.",
+     "“Vorn is looking for it,” said Artus. “That is what the bird is doing. Looking for the right blue. For Vorn.”"
+    ],
+    [
+     "Nobody said anything for a long time. The first stars came out.",
+     "“Maybe he will never find it,” said Artus.",
+     "“Maybe,” said Max. But he did not look sure. “He can look forever,” said Oren. “Let us hope he does.” Then he looked at Artus. “Promise me one thing. If you ever see that little grey bird again, tell me at once.”",
+     "“I promise,” said Artus. And he wondered about the little grey bird, alone in its cold tower, looking for a blue that it could not find. Far away, at the end of the sky, the grey cloud waited."
+    ]
+   ],
+   "stretch": [
+    "far",
+    "heart",
+    "moved",
+    "softly",
+    "storm",
+    "storms",
+    "tower",
+    "waited"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp",
+    "assets/adventures/dark-wizard/bt-home-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "bt-home-q1",
+     "prompt": "What did Max remember from the school by the sea?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A blue stone as big as a door, the heart of the sky"
+      },
+      {
+       "id": "1",
+       "label": "A grey bird"
+      },
+      {
+       "id": "2",
+       "label": "A big blue cup"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "bt-home-q2",
+     "prompt": "Where does Oren think the Sky Stone is?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Somewhere high up, where a storm can’t find it"
+      },
+      {
+       "id": "1",
+       "label": "In the old tower"
+      },
+      {
+       "id": "2",
+       "label": "At the bottom of the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "bt-home-q3",
+     "prompt": "Why is the bird taking blue things?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is looking for the right blue for Vorn"
+      },
+      {
+       "id": "1",
+       "label": "It likes to collect things"
+      },
+      {
+       "id": "2",
+       "label": "It wants to make a blue nest"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "bt-home-q4",
+     "prompt": "What did Artus promise Oren?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To tell him at once if he sees the grey bird again"
+      },
+      {
+       "id": "1",
+       "label": "To give the blue things back"
+      },
+      {
+       "id": "2",
+       "label": "To go to bed early"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "promise"
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -17720,6 +19473,26 @@
    "wh-deep",
    "wh-song",
    "wh-home"
+  ]
+ },
+ {
+  "id": "blue-things",
+  "name": "Who Takes the Blue Things?",
+  "shortName": "Blue Things",
+  "scene": "assets/adventures/dark-wizard/bt-feather-b.webp",
+  "coverAlt": "The storm bird flies to the old tower by the sea with Oren’s blue star, and Jet flies after it.",
+  "needsStage": 3,
+  "story": true,
+  "intro": "Blue things are going missing: a cup, glasses, a boat. A case for detectives.",
+  "ending": "You finished the little chapter! A grey cloud waits at the end of the sky.",
+  "prize": "Detective of the Blue Things",
+  "missions": [
+   "bt-cup",
+   "bt-sunny",
+   "bt-feather",
+   "bt-trap",
+   "bt-tower",
+   "bt-home"
   ]
  }
 ];

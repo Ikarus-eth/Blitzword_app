@@ -33,8 +33,11 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
       - name: Install Kokoro and Whisper (CPU only)
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" soundfile faster-whisper
+          # 22 December 2026: a newer torch broke spacy-curated-transformers (torch.jit.script), which spaCy loads as a plugin
+          # but Kokoro never uses: pin torch to a version that worked and remove that plugin.
+          pip install -q "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" soundfile faster-whisper "torch==2.6.0" --extra-index-url https://download.pytorch.org/whl/cpu
+          pip uninstall -y -q spacy-curated-transformers curated-transformers || true
           # misaki fetches this spaCy model on first use; a GitHub release download can time out, so retry it here.
           for i in 1 2 3 4 5; do pip install -q https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl && break; sleep 30; done
       - name: Find the request
