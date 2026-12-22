@@ -224,9 +224,16 @@
         "blue bowl"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1eb8dd86cc9d4e629b4199627952ab9ca7162b799d9b011f60e8f8ddeea16d68",
+      "generatedAt": "2026-12-22T13:50:29+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-tower-a",
