@@ -1146,9 +1146,16 @@
         "Artus next to Jet"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b56315b5ee6d2240b83af5a84dd839d217d3e301b2cd837f732b8db81aaa4299",
+      "generatedAt": "2026-12-22T14:35:40+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gs-island-b",
