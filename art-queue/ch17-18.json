@@ -923,9 +923,16 @@
       "mustNotShow": [
         "the school broken into pieces"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1bd4ad009464e20d404ba81277dda2b2eba558418bf1b5cedcae68ec9a026923",
+      "generatedAt": "2026-12-22T14:23:23+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gs-book-a",
