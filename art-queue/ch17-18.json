@@ -482,14 +482,21 @@
         "other dragons",
         "people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "51d63bfa516759cdc3c40ed99634b5701c6977d989f4ad548ad3c5146f33efe6",
+      "generatedAt": "2026-12-22T13:59:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-letter-a",
