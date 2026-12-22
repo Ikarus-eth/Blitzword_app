@@ -857,9 +857,16 @@
         "magic sparks",
         "Jet"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "08c5b8223facdae07623e07afc1cfc45a3b95661133e30148e84ca1727937724",
+      "generatedAt": "2026-12-22T14:20:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-beast-a",
