@@ -1296,9 +1296,16 @@
         "Kai"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "14bcb83e75973f325ed723f87576bc938c870cddb54c949715692eccb978dca2",
+      "generatedAt": "2026-12-22T14:44:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "gs-storm-a",
