@@ -1,3 +1,7 @@
+## Picture gs-book-b repainted — 22 December 2026
+
+Parent: “Fix the image in the queue”, “last image is done. deploy”. Build `gs-book-b-dex-20261222-r1`. In chapter 18, part 1, Dex was painted as a little boy the size of Kai; Codex repainted him from his portrait, clearly older and taller. Same file name, nothing else changed. The queue `ch17-18` has nothing pending.
+
 ## Chapters 16¾, 17 and 18 corrected — 22 December 2026
 
 Parent: “Go over the last 3 chapters that just have been deployed and fix any errors or inconsistencies. Go ahead and deploy the fixes right away.” Build `ch16-18-fixes-20261222-r1`. All text, questions, meanings and pictures of the three chapters were read against each other and against chapters 9–16 and Jet Grows Up. Page counts, question ids, targets and pictures are unchanged, so a story under way continues.
