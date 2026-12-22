@@ -582,9 +582,16 @@
         "Pip",
         "Jet"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "22739a5c25a1de739461e219720d309b56a921af62ce7219f00b8d7714749371",
+      "generatedAt": "2026-12-22T14:04:45+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-hall-b",
