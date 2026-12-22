@@ -1358,9 +1358,16 @@
         "fire breath",
         "fighting"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "71df5e7479cb469d9306526ca9630f50399140dc288540cc870ea0aa0ea26e00",
+      "generatedAt": "2026-12-22T14:48:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
