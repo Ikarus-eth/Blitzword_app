@@ -18672,11 +18672,11 @@
     "tower"
    ],
    "art": [
-    "assets/adventures/dark-wizard/bt-trap-a.webp",
-    "assets/adventures/dark-wizard/bt-trap-a.webp",
-    "assets/adventures/dark-wizard/bt-trap-a.webp",
-    "assets/adventures/dark-wizard/bt-trap-a.webp",
-    "assets/adventures/dark-wizard/bt-trap-a.webp"
+    "assets/adventures/dark-wizard/bt-trap-b.webp",
+    "assets/adventures/dark-wizard/bt-trap-b.webp",
+    "assets/adventures/dark-wizard/bt-trap-b.webp",
+    "assets/adventures/dark-wizard/bt-trap-b.webp",
+    "assets/adventures/dark-wizard/bt-trap-b.webp"
    ],
    "questions": [
     {
@@ -18926,11 +18926,11 @@
     "watched"
    ],
    "art": [
-    "assets/adventures/dark-wizard/bt-tower-a.webp",
-    "assets/adventures/dark-wizard/bt-tower-a.webp",
-    "assets/adventures/dark-wizard/bt-tower-a.webp",
-    "assets/adventures/dark-wizard/bt-tower-a.webp",
-    "assets/adventures/dark-wizard/bt-tower-a.webp"
+    "assets/adventures/dark-wizard/bt-tower-b.webp",
+    "assets/adventures/dark-wizard/bt-tower-b.webp",
+    "assets/adventures/dark-wizard/bt-tower-b.webp",
+    "assets/adventures/dark-wizard/bt-tower-b.webp",
+    "assets/adventures/dark-wizard/bt-tower-b.webp"
    ],
    "questions": [
     {
@@ -19181,11 +19181,11 @@
     "waited"
    ],
    "art": [
-    "assets/adventures/dark-wizard/bt-home-a.webp",
-    "assets/adventures/dark-wizard/bt-home-a.webp",
-    "assets/adventures/dark-wizard/bt-home-a.webp",
-    "assets/adventures/dark-wizard/bt-home-a.webp",
-    "assets/adventures/dark-wizard/bt-home-a.webp"
+    "assets/adventures/dark-wizard/bt-home-b.webp",
+    "assets/adventures/dark-wizard/bt-home-b.webp",
+    "assets/adventures/dark-wizard/bt-home-b.webp",
+    "assets/adventures/dark-wizard/bt-home-b.webp",
+    "assets/adventures/dark-wizard/bt-home-b.webp"
    ],
    "questions": [
     {
