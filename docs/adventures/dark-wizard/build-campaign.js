@@ -232,7 +232,7 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   intro: 'Oren’s magic is going out. Only something as old as the sea can help him.',
   ending: 'You read the whole story by yourself! Oren is awake, and Max is Max again.' },
   // Chapter 16.75 (21 December 2026): a short case at home; Pip carries Artus, Jet is not ridden.
-  16.75: { id: 'blue-things', name: 'Who Takes the Blue Things?', shortName: 'Blue Things', prize: 'Detective of the Blue Things', needsStage: 3,
+  16.75: { id: 'blue-things', name: 'Who Takes the Blue Things?', shortName: 'Blue Things', prize: 'Detective of the Blue Things', needsStage: 3, interlude: true,
   intro: 'Blue things are going missing: a cup, glasses, a boat. A case for detectives.',
   ending: 'You finished the little chapter! A grey cloud waits at the end of the sky.' },
   // Chapters 17 and 18 (21 December 2026): Artus rides Jet with Grandma's saddle, so chapter 17 waits for Jet Grows Up (needsJet 2).
@@ -276,7 +276,7 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   17: ['sc-hall-a', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
-  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), ...(chapters[n].needsJet ? { needsJet: chapters[n].needsJet } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
+  ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), ...(chapters[n].needsJet ? { needsJet: chapters[n].needsJet } : {}), ...(chapters[n].interlude ? { interlude: true } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));
 
 const src = `(function(root,factory){const data=factory();if(typeof module==='object'&&module.exports)module.exports=data;else root.BlitzDarkCampaign=data;})(typeof globalThis!=='undefined'?globalThis:this,function(){
   'use strict';

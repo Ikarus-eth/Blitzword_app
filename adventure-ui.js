@@ -140,8 +140,11 @@
       for(const c of D.campaigns.filter(c=>!c.growth)){order.push(c);order.push(...D.campaigns.filter(g=>g.growth&&A.growthOf(g.id)?.tabAfter===c.id));}
       return [...order,...D.campaigns.filter(c=>!order.includes(c))];
     }
+    // A short chapter between two others (`interlude`, 22 December 2026: 16¾ before chapter 17) is numbered like a Pip story,
+    // after the chapter before it, so the chapters after it keep their numbers.
     function tabNumber(campaign){
-      const chapters=D.campaigns.filter(c=>!c.growth);
+      const chapters=D.campaigns.filter(c=>!c.growth&&!c.interlude);
+      if(campaign.interlude){const before=D.campaigns.slice(0,D.campaigns.indexOf(campaign)).filter(c=>chapters.includes(c)).length;return before+'¾';}
       if(!campaign.growth)return String(chapters.indexOf(campaign)+1);
       const after=chapters.findIndex(c=>c.id===A.growthOf(campaign.id)?.tabAfter);
       return after>=0?(after+1)+'¾':String(D.campaigns.indexOf(campaign)+1);

@@ -19482,6 +19482,7 @@
   "scene": "assets/adventures/dark-wizard/bt-feather-b.webp",
   "coverAlt": "The storm bird flies to the old tower by the sea with Oren’s blue star, and Jet flies after it.",
   "needsStage": 3,
+  "interlude": true,
   "story": true,
   "intro": "Blue things are going missing: a cup, glasses, a boat. A case for detectives.",
   "ending": "You finished the little chapter! A grey cloud waits at the end of the sky.",
