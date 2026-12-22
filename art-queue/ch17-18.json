@@ -197,9 +197,16 @@
         "the small grey bird on the wall"
       ],
       "mustNotShow": [],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "3edd8c70b722cc9d846d169cfbd492c7b85b1f57cf572a0ad17897c043e3e81c",
+      "generatedAt": "2026-12-22T13:49:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bt-trap-b",
