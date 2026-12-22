@@ -1,0 +1,243 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 4,
+ "fixed": 3,
+ "listen_by_ear": [
+  "rows"
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "max's",
+   "fixed": true,
+   "kept": "max's (from \"Now, max's\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Maxes"
+    },
+    {
+     "say": "max's.",
+     "speed": 0.9,
+     "heard": "MAXES"
+    },
+    {
+     "say": "max's!",
+     "speed": 0.9,
+     "heard": "Maxes"
+    },
+    {
+     "say": "Max's.",
+     "speed": 0.9,
+     "heard": "Maxes"
+    },
+    {
+     "say": "max's.",
+     "speed": 0.8,
+     "heard": "Emaxes"
+    },
+    {
+     "say": "max's!",
+     "speed": 0.8,
+     "heard": "Emaxes"
+    },
+    {
+     "say": "Max's!",
+     "speed": 0.8,
+     "heard": "Emaxes."
+    },
+    {
+     "say": "max's (from \"The word is max's\")",
+     "speed": 0.9,
+     "heard": "maxes."
+    },
+    {
+     "say": "max's (from \"The word is max's\")",
+     "speed": 0.8,
+     "heard": "maxes."
+    },
+    {
+     "say": "max's (from \"Now, max's\")",
+     "speed": 0.9,
+     "heard": "Max's."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:strange",
+   "word": "strange",
+   "fixed": true,
+   "kept": "strange (from \"The word is strange\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange!",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "Strange.",
+     "speed": 0.9,
+     "heard": "A strain."
+    },
+    {
+     "say": "strange.",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "Strange!",
+     "speed": 0.8,
+     "heard": "S-Drain"
+    },
+    {
+     "say": "strange (from \"The word is strange\")",
+     "speed": 0.9,
+     "heard": "Strange."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:sends",
+   "word": "sends",
+   "fixed": true,
+   "kept": "sends (from \"Now, sends\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "This ends."
+    },
+    {
+     "say": "sends.",
+     "speed": 0.9,
+     "heard": "This ends."
+    },
+    {
+     "say": "sends!",
+     "speed": 0.9,
+     "heard": "This ends."
+    },
+    {
+     "say": "Sends.",
+     "speed": 0.9,
+     "heard": "This ends."
+    },
+    {
+     "say": "sends.",
+     "speed": 0.8,
+     "heard": "This ends."
+    },
+    {
+     "say": "sends!",
+     "speed": 0.8,
+     "heard": "This ends."
+    },
+    {
+     "say": "Sends!",
+     "speed": 0.8,
+     "heard": "This ends."
+    },
+    {
+     "say": "sends (from \"The word is sends\")",
+     "speed": 0.9,
+     "heard": "SENS"
+    },
+    {
+     "say": "sends (from \"The word is sends\")",
+     "speed": 0.8,
+     "heard": "SENS"
+    },
+    {
+     "say": "sends (from \"Now, sends\")",
+     "speed": 0.9,
+     "heard": "sends."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:rows",
+   "word": "rows",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Rose"
+    },
+    {
+     "say": "rows.",
+     "speed": 0.9,
+     "heard": "Rose"
+    },
+    {
+     "say": "rows!",
+     "speed": 0.9,
+     "heard": "Rose"
+    },
+    {
+     "say": "Rows.",
+     "speed": 0.9,
+     "heard": "Rose"
+    },
+    {
+     "say": "rows.",
+     "speed": 0.8,
+     "heard": "Rose"
+    },
+    {
+     "say": "rows!",
+     "speed": 0.8,
+     "heard": "Rose"
+    },
+    {
+     "say": "Rows!",
+     "speed": 0.8,
+     "heard": "Rose"
+    },
+    {
+     "say": "rows (from \"The word is rows\")",
+     "speed": 0.9,
+     "heard": "Rose."
+    },
+    {
+     "say": "rows (from \"The word is rows\")",
+     "speed": 0.8,
+     "heard": "Rose."
+    },
+    {
+     "say": "rows (from \"Now, rows\")",
+     "speed": 0.9,
+     "heard": "Rose."
+    },
+    {
+     "say": "rows (from \"Now, rows\")",
+     "speed": 0.8,
+     "heard": "Rose."
+    },
+    {
+     "say": "rows (from \"And then, rows\")",
+     "speed": 0.9,
+     "heard": "Rose."
+    },
+    {
+     "say": "rows (from \"And then, rows\")",
+     "speed": 0.8,
+     "heard": "Rose"
+    }
+   ]
+  }
+ ]
+}
