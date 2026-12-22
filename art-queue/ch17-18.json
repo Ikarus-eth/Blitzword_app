@@ -391,14 +391,21 @@
         "any dragon",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "a5119be031f9bc38aab12eba1f2d42a6c94fc7e5c86a2193d90ae97084a42f83",
+      "generatedAt": "2026-12-22T13:57:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "kai",
