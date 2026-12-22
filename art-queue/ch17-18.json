@@ -675,9 +675,16 @@
         "writing that can be read",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "11e3a04e6e6dacf98b9362adbb6f953fef77d329ed51ef69bf133487ad3567c1",
+      "generatedAt": "2026-12-22T14:10:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-library-a",
