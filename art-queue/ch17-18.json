@@ -799,9 +799,16 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "788ee2327a08b97198712ef08c8ead4cec59e995854d8a64a16ec877ec0e3f67",
+      "generatedAt": "2026-12-22T14:17:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-kai-a",
