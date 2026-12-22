@@ -703,9 +703,16 @@
         "Jet",
         "writing on the books"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fdef638bb63c50d25ba7bc520ee38e8bd2d79e05468fcef96542ceb20cde9b57",
+      "generatedAt": "2026-12-22T14:11:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "sc-library-b",
