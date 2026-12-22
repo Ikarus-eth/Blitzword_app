@@ -279,7 +279,7 @@
     // A two-chapter arc shares one voice set: missions may name it with voiceSet (21 November 2026).
     function storyClip(id){const m=A.current(ctx.state()),c=m?.voiceSet||m?.campaign,key=c&&'story:'+c+':'+id;return key&&window.BlitzStoryVoice?.clips?.[key]?key:null;}
     function sayStory(text,id){ctx.speak(text,{clip:storyClip(id)});}
-    function glossaryEntry(key){const s=ctx.state(),name=(s.dragon.name||'Pip').toLowerCase();return D.glossary[key===name?'pip':key]||null;}
+    function glossaryEntry(key){const s=ctx.state(),name=(s.dragon.name||'Pip').toLowerCase();const k=key===name?'pip':key,entry=D.glossary[k]||null,m=A.current(s),sense=D.senses?.[m?.voiceSet||m?.campaign]?.[k];return entry&&sense?[sense,...entry.slice(1)]:entry;}
     function chunked(word,entry){
       const box=el('div','storyChunks');box.setAttribute('aria-hidden','true');
       const parts=(entry?.[1]||word).split('|'),plain=parts.join(''),lower=plain.toLowerCase(),marks=new Set(),pattern=entry?.[2];

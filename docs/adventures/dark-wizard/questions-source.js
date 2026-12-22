@@ -595,8 +595,8 @@ module.exports = {
     mid: [['Why did Kai cut his boat in half?', 1, 'His hands were not careful now, because of his secret', 'Max told him to', 'He wanted two small boats'],
           ['What did the voice say to Kai?', 4, 'Bring me little blue pieces, and I will make you strong', 'Go to the library at night', 'Cut the middle of the stone today'],
           ['Max said, “At first, you think you are getting stronger.” What comes after that?', 5, 'In the end, it takes everything', 'You are the best in the school', 'The bird stops coming']],
-    end: [['How did Max make a stone without magic?', 2, 'With glass, blue paint and a little candle', 'With a piece of the real Sky Stone', 'With wood from his table'],
-          ['What did Max say was the brave part?', 4, 'Giving the pieces back and telling Lady Gold', 'Giving the glass stone to the bird', 'Cutting the middle of the stone'],
+    end: [['How did Max make a stone without magic?', 2, 'With glass and blue paint', 'With a piece of the real Sky Stone', 'With wood from his table'],
+          ['What did Max say was the brave part?', 4, 'Giving the real piece back and telling Lady Gold', 'Giving the glass stone to the bird', 'Cutting the middle of the stone'],
           ['What happened when Lady Gold put the piece back?', 5, 'The school went up a little, out of the wet clouds', 'The school went all the way up into the sun', 'Kai’s magic went away'],
           ['Why did Max say “Sorry is not an easy word”?', 6, 'It is hard to say that you did something wrong', 'Dex said it in front of everybody', 'Max did not like Dex']],
   },
@@ -679,7 +679,7 @@ module.exports = {
           ['Where did Gus have the cup that morning?', 1, 'On the window', 'On the kitchen table', 'In his big boots']],
     end: [['What did Grandma lose?', 1, 'Her best glasses, the blue ones', 'Her old brown glasses', 'Her blue bowl'],
           ['Why was Max not happy either?', 2, 'His little blue boat for the red panda was gone', 'The red panda was lost', 'He lost his socks'],
-          ['What did Artus see, when he thought for a bit?', 3, 'Only blue things were gone, all from tables by a window', 'Only Gus’s things were gone', 'Everything was gone in the night'],
+          ['What did Artus see, when he thought for a bit?', 3, 'Only blue things were gone', 'Only Gus’s things were gone', 'Everything was gone in the night'],
           ['Why did Grandma say Artus sounds like a detective?', 4, 'He wants to find out who takes the blue things', 'He has a detective’s hat', 'He found her glasses']],
   },
   'bt-sunny': {
@@ -711,7 +711,7 @@ module.exports = {
   },
   'bt-tower': {
     mid: [['Why was it hard to go up the tower?', 2, 'Some of the stairs were missing', 'The door was closed', 'The tower was full of water'],
-          ['What was the nest made of?', 3, 'Grey clouds, soft and cold', 'Grass and sticks', 'Blue things'],
+          ['What was the nest made of?', 3, 'Grey cloud, soft and cold', 'Grass and sticks', 'Blue things'],
           ['What was strange about all the things in the tower?', 4, 'Every one of them was blue, except the nest', 'They were all gold', 'They were all from Gus’s farm']],
     end: [['How were the blue things put on the floor?', 1, 'In long rows, from almost white to the darkest blue', 'In one big pile', 'In a circle round the nest'],
           ['What does Artus think the bird is looking for?', 3, 'One blue, blue like the sky', 'The darkest blue', 'A gold thing'],
