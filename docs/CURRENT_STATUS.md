@@ -1,3 +1,7 @@
+## Fixed order 16¾ → Jet Grows Up → 17, independent of XP — 22 December 2026
+
+Parent: “Just make the order automatic then independent of xp. First 16 3 quarter. Then jet grows. Then 17.” Build `jet-order-20261222-r1`. The Jet gate is `after: 'blue-things'` with no XP hold (`content.js`); the 44,000 rule and `orAfter` are gone. The last right answer still tops Jet up to 45,000 if he has less. The finish button of 16¾ reads “Read Jet’s story”, the one of Jet Grows Up “Continue the story: A Letter on the Wind”, and the camp offers “Continue the story” whenever nothing is under way. Jet Grows Up now has tab 16⅞ and a new first page (it opened “the morning after Sunny’s party”, chapter 14). `sc-beast-b` was redone by Codex (Pip bigger than Jet), checked and swapped in; the art queue is finished. New: `tests/jet-order-browser.cjs` plays the whole handover in Chrome. This replaces the XP rules in the entries below.
+
 ## Chapters 17–18 released (The School in the Clouds, Across the Wide Sea) — 22 December 2026
 
 Parent: “Finish” (22 December), after the proposal to finish and release both chapters including the fal.ai creature lines. Branch `claude/ch17-18-release`, build `ch17-18-20261222-r1`. `RELEASED` 7–18 with 16¾. Chapter 17 opens after 16¾ **and** Jet Grows Up (`needsJet: 2`). 14 quests, 98 questions, 112 targets from words 1001–2000.

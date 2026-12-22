@@ -27,8 +27,8 @@
    "targets": [],
    "pages": [
     [
-     "The morning after Sunny’s party, the garden was very quiet.",
-     "Rubi and the ninety nine babies had gone. Pip had gone with them. The babies had to learn to fly over the sea, and Pip was the best teacher in the sky.",
+     "The day after Gus got his blue cup back, Pip had to go away.",
+     "Rubi needed him. The ninety nine babies had to learn to fly over the sea, and Pip was the best teacher in the sky.",
      "“We will come back in a week,” said Pip. “Be good, little brother.”",
      "“I am not little,” said Jet. But Pip was already high in the clouds."
     ],
@@ -149,7 +149,7 @@
      "page": 5
     }
    ],
-   "words": 322
+   "words": 318
   },
   "art": "assets/adventures/jet-grows/jr-small-a.webp",
   "artAlt": "Jet Grows Up, part 1: Not Big Enough.",

@@ -97,7 +97,7 @@ test('chapters 16.75, 17 and 18 play through with word fights off, and each firs
   for(const id of NEW)assert.equal(A.campaignComplete(s,id),true);
 });
 
-test('chapter 17 waits for Jet Grows Up (Artus rides Jet); the little chapter does not, and Jet Grows Up can come in the middle of it',()=>{
+test('chapter 17 waits for Jet Grows Up (Artus rides Jet); the order 16¾, Jet Grows Up, 17 is fixed, whatever the XP',()=>{
   const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=false;Object.assign(s.dragon,{xp:115000,stage:3,evolutionSeen:3});
   const jetGrow=D.campaigns.find(c=>c.growth&&D.byId[c.missions[0]]&&A.growthOf(c.missions[0])?.dragon==='jet');assert.ok(jetGrow,'Jet Grows Up is loaded');
   for(const m of D.missions)if(!NEW.includes(m.campaign)&&m.campaign!==jetGrow.id)A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
@@ -105,13 +105,13 @@ test('chapter 17 waits for Jet Grows Up (Artus rides Jet); the little chapter do
   assert.equal(A.unlocked(s,'bt-cup'),true);
   for(const m of ms.filter(m=>m.campaign===BRIDGE))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
   assert.equal(A.unlocked(s,'sc-letter'),false,'Big Jet, little chapter done: chapter 17 waits');
-  assert.equal(A.unlocked(s,jetGrow.missions[0]),true,'little chapter done a little short of 44,000: Jet Grows Up opens anyway');
-  // Halfway through the little chapter at 44,000: Jet Grows Up holds every quest, the little chapter too.
+  assert.equal(A.unlocked(s,jetGrow.missions[0]),true,'little chapter done: Jet Grows Up opens, whatever the XP');
+  // Halfway through the little chapter, even with far more XP: no Jet story yet, the little chapter goes on.
   for(const m of ms.filter(m=>m.campaign===BRIDGE).slice(4))delete A.of(s).missions[m.id];
-  assert.equal(A.unlocked(s,jetGrow.missions[0]),false,'40,100 and the little chapter not finished: not yet');
-  s.rewards.xpDays['2026-12-22']={total:4000,boost:0};
-  assert.equal(A.unlocked(s,'bt-tower'),false,'44,000: Jet Grows Up holds every quest');assert.equal(A.unlocked(s,jetGrow.missions[0]),true);
+  s.rewards.xpDays['2026-12-22']={total:20000,boost:0};
+  assert.equal(A.unlocked(s,jetGrow.missions[0]),false);assert.equal(A.unlocked(s,'bt-tower'),true);
   for(const m of ms.filter(m=>m.campaign===BRIDGE))A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
-  for(const id of jetGrow.missions)A.stats(s,id).completedAt=new Date(NOW).toISOString();s.rewards.jetBonus=1000;
+  s.rewards.xpDays={'2026-12-21':{total:20000,boost:0}};
+  for(const id of jetGrow.missions)A.stats(s,id).completedAt=new Date(NOW).toISOString();s.rewards.jetBonus=25000;/* the story's top-up */
   assert.equal(A.unlocked(s,'sc-letter'),true,'Ride on Jet: chapter 17 opens');
 });

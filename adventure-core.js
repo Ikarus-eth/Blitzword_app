@@ -70,9 +70,7 @@
   function growthCampaign(s){const c=of(s).current;return growthOf(c?.missionId)?.campaign||gate(s)?.campaign||GROWTH.campaign;}
   function growthRead(s,campaign=growthCampaign(s)){return !!campaign&&campaignComplete(s,campaign);}
   function growthHeld(s){return !!gate(s);}
-  // `orAfter` (21 December 2026): an XP gate that also opens once a named campaign is finished, so a reader who finishes it a
-  // little short of the XP is not left with nothing new to read.
-  function gateReached(s,g){return g.holdXP!=null?dragonOf(s,g).xp>=g.holdXP||!!(g.orAfter&&campaignComplete(s,g.orAfter)):!!(g.after&&campaignComplete(s,g.after));}
+  function gateReached(s,g){return g.holdXP!=null?dragonOf(s,g).xp>=g.holdXP:!!(g.after&&campaignComplete(s,g.after));}
   function growthDue(s){const g=gate(s);return !!g&&gateReached(s,g);}
   function growthOpen(s,campaign=GROWTH.campaign){const g=growthOf(campaign);return !!g&&(campaignComplete(s,g.campaign)||(g.holdXP==null?gate(s)===g:true)&&gateReached(s,g));}
   // A campaign that needs a later form of Pip (chapter 10 needs Flying Pip) waits for it, if that form has a story gate.

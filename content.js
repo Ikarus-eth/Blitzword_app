@@ -3205,12 +3205,11 @@
     // Chapter 10 shows Pip flying, so it opens only after this story (needsStage 3).
     {holdXP:null,stage:3,campaign:'pip-flies',verb:'fly',back:'Fly with Pip: back to ',after:'ring-memory',tabAfter:'ring-memory',
       reason:'Chapter 9 is done!',wait:'Pip will learn to fly after chapter 9, Pip and the Boy in the Ring.'},
-    // Jet Grows Up (7 December 2026): Jet's own gate. At 44,000 Jet XP quests pause until his story is read; its last
-    // right answer takes Jet to 45,000 XP and Artus can ride on him. Big Jet needed no story: chapter 13 tells it.
-    // 21 December 2026: it also opens when the little chapter 16.75 (blue-things) is finished, written to earn that XP before
-    // chapter 17 (where Artus rides Jet), so a reader a little short of 44,000 is not left with nothing new.
-    {holdXP:44000,orAfter:'blue-things',stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'toy-maker',
-      reason:'Jet is glowing!',name:'Jet'}];
+    // Jet Grows Up (7 December 2026): Jet's own gate. 22 December 2026 (parent): no XP hold. The order is fixed: the
+    // little chapter 16¾ (blue-things), then this story, then chapter 17 (where Artus rides Jet), whatever Jet's XP. Its last
+    // right answer tops Jet up to 45,000 XP if he has less. Big Jet needed no story: chapter 13 tells it.
+    {holdXP:null,after:'blue-things',stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'blue-things',
+      reason:'Chapter 16¾ is done!',wait:'Jet will grow up after chapter 16¾, Who Takes the Blue Things?',name:'Jet'}];
   // Jet (decided 5 December 2026, built 7 December 2026): the companion from now on. His XP is every XP Artus earns
   // from `since` (device-local date of rewards.xpDays). `gated` forms need their own story (Flying Jet: not written yet).
   const jet={since:'2026-12-05',stages:[

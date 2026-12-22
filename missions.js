@@ -198,7 +198,7 @@
   if(Grow){campaigns.push(Grow.campaign);missions.push(...Grow.missions);}
   // Pip Learns to Fly (30 November 2026), the second story-only gate: it opens when chapter 9 is finished (any XP) and makes Pip fly.
   if(Fly){campaigns.push(Fly.campaign);missions.push(...Fly.missions);}
-  // Jet Grows Up (7 December 2026), Jet's story gate into Ride on Jet: it opens at 44,000 Jet XP.
+  // Jet Grows Up (7 December 2026), Jet's story gate into Ride on Jet: it opens when the little chapter 16¾ is finished (any XP).
   if(JetGrows){campaigns.push(JetGrows.campaign);missions.push(...JetGrows.missions);}
   const legacyPuzzles=[
         pick('vault-tool','The ticklish lock',['Use something soft with no sharp teeth.','It must brush dust from a tiny lock.'],'Which tool should you take?',[

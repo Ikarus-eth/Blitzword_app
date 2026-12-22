@@ -1,6 +1,6 @@
 // Jet grows by XP (decided 5 December 2026, built 7 December 2026). Jet's XP is every XP earned from 5 December
-// (rewards.xpDays); at 44,000 Jet XP quests pause until Jet Grows Up is read; its last right answer takes Jet to
-// 45,000 and Ride on Jet. Pip's XP is never held for Jet's story.
+// (rewards.xpDays). Since 22 December 2026 Jet Grows Up opens when chapter 16¾ is finished, whatever Jet's XP; its last
+// right answer takes Jet to at least 45,000 and Ride on Jet. Pip's XP is never held for Jet's story.
 const test=require('node:test'),assert=require('node:assert/strict');
 const C=require('../game-core'),A=C.Adventure,Content=require('../content'),J=require('../assets/adventures/jet-grows/campaign');
 const fs=require('fs'),path=require('path');
@@ -28,16 +28,20 @@ test('Jet’s XP counts from 5 December and he is Big Jet now; quests go on',()=
   const s=artus();assert.equal(A.jetXP(s),15124);assert.equal(A.jetStage(s),1);
   assert.equal(A.growthDue(s),false);assert.equal(A.gate(s).campaign,'jet-grows');assert.equal(A.pipGate(s),null);
   assert.equal(A.unlocked(s,'tm-clue'),true);assert.equal(A.unlocked(s,'jr-small'),false);
-  const p=C.jetProgress(s);assert.equal(p.current.name,'Big Jet');assert.equal(p.next.name,'Ride on Jet');assert.equal(p.storyAt,44000);assert.equal(p.growthStory,false);
+  const p=C.jetProgress(s);assert.equal(p.current.name,'Big Jet');assert.equal(p.next.name,'Ride on Jet');assert.equal(p.storyAt,null);assert.match(p.storyWait,/after chapter 16¾/);assert.equal(p.growthStory,false);
 });
-test('at 44,000 Jet XP quests pause for Jet’s story; Jet stops one short of riding; Pip’s XP is not held',()=>{
-  const s=artus(52000);assert.equal(A.jetXP(s),44999);assert.equal(A.jetStage(s),1);
+const bridgeDone=s=>{for(const m of A.Data.missions)if(m.campaign==='blue-things')A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;};
+test('Jet’s XP alone never opens his story: with 52,000 XP and chapter 16¾ unread, quests go on',()=>{
+  const s=artus(52000);assert.equal(A.jetXP(s),44999);assert.equal(A.growthDue(s),false);assert.equal(A.unlocked(s,'jr-small'),false);assert.equal(A.unlocked(s,'tm-clue'),true);
+});
+test('after chapter 16¾ quests pause for Jet’s story; Jet stops one short of riding; Pip’s XP is not held',()=>{
+  const s=bridgeDone(artus(52000));assert.equal(A.jetXP(s),44999);assert.equal(A.jetStage(s),1);
   assert.equal(A.growthDue(s),true);assert.equal(A.growthNext(s),'jr-small');assert.equal(A.unlocked(s,'tm-clue'),false);assert.equal(A.unlocked(s,'jr-small'),true);
   assert.equal(C.jetProgress(s).growthStory,true);assert.equal(C.dragonProgress(s,NOW).growthStory,false);
   const before=s.dragon.xp;C.grantParentXP?.(s,NOW);assert.ok(s.dragon.xp>=before);
 });
 test('reading Jet Grows Up to the last right answer takes Jet to 45,000 and Ride on Jet, and quests go on',()=>{
-  const s=artus(44000);assert.equal(A.growthDue(s),true);let final=null;
+  for(const xp of [20000,44000]){const s=bridgeDone(artus(xp));assert.equal(A.growthDue(s),true);let final=null;
   for(const m of J.missions){
     if(A.of(s).current?.missionId!==m.id)assert.equal(C.startMission(s,m.id,NOW),true,m.id);
     A.beginStory(s,NOW,1);const st=A.currentStory(s);for(let p=1;p<st.pages.length;p++)A.turnStoryPage(s,p);
@@ -46,10 +50,10 @@ test('reading Jet Grows Up to the last right answer takes Jet to 45,000 and Ride
   }
   assert.equal(final?.grower,'jet');
   assert.ok(A.campaignComplete(s,'jet-grows'),'story read');
-  assert.ok(A.jetXP(s)>=45000,A.jetXP(s));assert.equal(A.jetStage(s),2);assert.equal(A.growthDue(s),false);assert.equal(s.rewards.jetBonus||0,0); // 44,000 + 1,500 story XP passes 45,000 without a top-up
+  assert.ok(A.jetXP(s)>=45000,A.jetXP(s));assert.equal(A.jetStage(s),2);assert.equal(A.growthDue(s),false);assert.equal((s.rewards.jetBonus||0)>0,xp===20000); // 44,000 + 1,500 story XP passes 45,000 without a top-up
   assert.equal(C.jetProgress(s).current.name,'Ride on Jet');assert.equal(A.unlocked(s,'tm-clue'),true);
   // Pip's XP was never topped up or held by Jet's story.
-  assert.ok(s.dragon.xp<87422+3000,s.dragon.xp);assert.equal(s.dragon.stage,3);
+  assert.ok(s.dragon.xp<87422+3000,s.dragon.xp);assert.equal(s.dragon.stage,3);}
 });
 test('Flying Jet has no story yet, so Jet’s XP stops short of it',()=>{
   const s=artus(90000);for(const m of J.missions)A.stats(s,m.id).completedAt=new Date(NOW).toISOString();
