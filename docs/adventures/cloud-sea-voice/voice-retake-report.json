@@ -1,0 +1,727 @@
+{
+ "model": "whisper medium.en",
+ "retaken": 15,
+ "fixed": 12,
+ "listen_by_ear": [
+  "riding",
+  "colour",
+  "greygreen"
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:riding",
+   "word": "riding",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Writing"
+    },
+    {
+     "say": "riding.",
+     "speed": 0.9,
+     "heard": "Writing"
+    },
+    {
+     "say": "riding!",
+     "speed": 0.9,
+     "heard": "Writing."
+    },
+    {
+     "say": "Riding.",
+     "speed": 0.9,
+     "heard": "Writing"
+    },
+    {
+     "say": "riding.",
+     "speed": 0.8,
+     "heard": "writing."
+    },
+    {
+     "say": "riding!",
+     "speed": 0.8,
+     "heard": "or writing."
+    },
+    {
+     "say": "Riding!",
+     "speed": 0.8,
+     "heard": "or writing."
+    },
+    {
+     "say": "riding (from \"The word is riding\")",
+     "speed": 0.9,
+     "heard": "writing."
+    },
+    {
+     "say": "riding (from \"The word is riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"Now, riding\")",
+     "speed": 0.9,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"Now, riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"And then, riding\")",
+     "speed": 0.9,
+     "heard": "Writing."
+    },
+    {
+     "say": "riding (from \"And then, riding\")",
+     "speed": 0.8,
+     "heard": "Writing."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:hall",
+   "word": "hall",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Hall."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:part",
+   "word": "part",
+   "fixed": true,
+   "kept": "part.",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "heart."
+    },
+    {
+     "say": "part.",
+     "speed": 0.9,
+     "heard": "heart."
+    },
+    {
+     "say": "part!",
+     "speed": 0.9,
+     "heard": "heart."
+    },
+    {
+     "say": "Part.",
+     "speed": 0.9,
+     "heard": "heart."
+    },
+    {
+     "say": "part.",
+     "speed": 0.8,
+     "heard": "part."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:east",
+   "word": "east",
+   "fixed": true,
+   "kept": "east (from \"The word is east\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "least."
+    },
+    {
+     "say": "east.",
+     "speed": 0.9,
+     "heard": "least."
+    },
+    {
+     "say": "east!",
+     "speed": 0.9,
+     "heard": "least."
+    },
+    {
+     "say": "East.",
+     "speed": 0.9,
+     "heard": "least."
+    },
+    {
+     "say": "east.",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "east!",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "East!",
+     "speed": 0.8,
+     "heard": "Least."
+    },
+    {
+     "say": "east (from \"The word is east\")",
+     "speed": 0.9,
+     "heard": "East."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:lasted",
+   "word": "lasted",
+   "fixed": true,
+   "kept": "lasted (from \"The word is lasted\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Elastid."
+    },
+    {
+     "say": "lasted.",
+     "speed": 0.9,
+     "heard": "Elastid"
+    },
+    {
+     "say": "lasted!",
+     "speed": 0.9,
+     "heard": "Elastid."
+    },
+    {
+     "say": "Lasted.",
+     "speed": 0.9,
+     "heard": "Elastid"
+    },
+    {
+     "say": "lasted.",
+     "speed": 0.8,
+     "heard": "Elastid."
+    },
+    {
+     "say": "lasted!",
+     "speed": 0.8,
+     "heard": "Elastid."
+    },
+    {
+     "say": "Lasted!",
+     "speed": 0.8,
+     "heard": "Elastid."
+    },
+    {
+     "say": "lasted (from \"The word is lasted\")",
+     "speed": 0.9,
+     "heard": "Lasted."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:tea",
+   "word": "tea",
+   "fixed": true,
+   "kept": "tea (from \"The word is tea\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "I see."
+    },
+    {
+     "say": "tea.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "tea!",
+     "speed": 0.9,
+     "heard": "C"
+    },
+    {
+     "say": "Tea.",
+     "speed": 0.9,
+     "heard": "I see."
+    },
+    {
+     "say": "tea.",
+     "speed": 0.8,
+     "heard": "At ease."
+    },
+    {
+     "say": "tea!",
+     "speed": 0.8,
+     "heard": "Ati."
+    },
+    {
+     "say": "Tea!",
+     "speed": 0.8,
+     "heard": "A tea."
+    },
+    {
+     "say": "tea (from \"The word is tea\")",
+     "speed": 0.9,
+     "heard": "tea."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:teach",
+   "word": "teach",
+   "fixed": true,
+   "kept": "teach (from \"The word is teach\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "See ya, chuh."
+    },
+    {
+     "say": "teach.",
+     "speed": 0.9,
+     "heard": "Seeya chan."
+    },
+    {
+     "say": "teach!",
+     "speed": 0.9,
+     "heard": "Teacher."
+    },
+    {
+     "say": "Teach.",
+     "speed": 0.9,
+     "heard": "See you next time!"
+    },
+    {
+     "say": "teach.",
+     "speed": 0.8,
+     "heard": "A teacher."
+    },
+    {
+     "say": "teach!",
+     "speed": 0.8,
+     "heard": "The future."
+    },
+    {
+     "say": "Teach!",
+     "speed": 0.8,
+     "heard": "The future."
+    },
+    {
+     "say": "teach (from \"The word is teach\")",
+     "speed": 0.9,
+     "heard": "Teach."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:colour",
+   "word": "colour",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Color."
+    },
+    {
+     "say": "colour.",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour!",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "Colour.",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour.",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "colour!",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "Colour!",
+     "speed": 0.8,
+     "heard": "A color."
+    },
+    {
+     "say": "colour (from \"The word is colour\")",
+     "speed": 0.9,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"The word is colour\")",
+     "speed": 0.8,
+     "heard": "Color."
+    },
+    {
+     "say": "colour (from \"Now, colour\")",
+     "speed": 0.9,
+     "heard": "color."
+    },
+    {
+     "say": "colour (from \"Now, colour\")",
+     "speed": 0.8,
+     "heard": "Color."
+    },
+    {
+     "say": "colour (from \"And then, colour\")",
+     "speed": 0.9,
+     "heard": "Color."
+    },
+    {
+     "say": "colour (from \"And then, colour\")",
+     "speed": 0.8,
+     "heard": "Color"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:max's",
+   "word": "Max's",
+   "fixed": true,
+   "kept": "Max's (from \"Now, Max's\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Maxes"
+    },
+    {
+     "say": "Max's.",
+     "speed": 0.9,
+     "heard": "Maxes"
+    },
+    {
+     "say": "Max's!",
+     "speed": 0.9,
+     "heard": "Maxes"
+    },
+    {
+     "say": "Max's.",
+     "speed": 0.9,
+     "heard": "Maxes"
+    },
+    {
+     "say": "Max's.",
+     "speed": 0.8,
+     "heard": "Emaxes"
+    },
+    {
+     "say": "Max's!",
+     "speed": 0.8,
+     "heard": "Emaxes"
+    },
+    {
+     "say": "Max's!",
+     "speed": 0.8,
+     "heard": "Emaxes"
+    },
+    {
+     "say": "Max's (from \"The word is Max's\")",
+     "speed": 0.9,
+     "heard": "maxes."
+    },
+    {
+     "say": "Max's (from \"The word is Max's\")",
+     "speed": 0.8,
+     "heard": "maxes."
+    },
+    {
+     "say": "Max's (from \"Now, Max's\")",
+     "speed": 0.9,
+     "heard": "Max's."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:ear",
+   "word": "ear",
+   "fixed": true,
+   "kept": "ear (from \"The word is ear\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Here."
+    },
+    {
+     "say": "ear.",
+     "speed": 0.9,
+     "heard": "Here."
+    },
+    {
+     "say": "ear!",
+     "speed": 0.9,
+     "heard": "Dear."
+    },
+    {
+     "say": "Ear.",
+     "speed": 0.9,
+     "heard": "Here."
+    },
+    {
+     "say": "ear.",
+     "speed": 0.8,
+     "heard": "Dear."
+    },
+    {
+     "say": "ear!",
+     "speed": 0.8,
+     "heard": "Dear."
+    },
+    {
+     "say": "Ear!",
+     "speed": 0.8,
+     "heard": "Dear."
+    },
+    {
+     "say": "ear (from \"The word is ear\")",
+     "speed": 0.9,
+     "heard": "ear."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:tools",
+   "word": "tools",
+   "fixed": true,
+   "kept": "current clip",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "Tools"
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:staffs",
+   "word": "staffs",
+   "fixed": true,
+   "kept": "staffs (from \"The word is staffs\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is DAPPS."
+    },
+    {
+     "say": "staffs.",
+     "speed": 0.9,
+     "heard": "is Daps."
+    },
+    {
+     "say": "staffs!",
+     "speed": 0.9,
+     "heard": "is DAPPS."
+    },
+    {
+     "say": "Staffs.",
+     "speed": 0.9,
+     "heard": "is DAPPS."
+    },
+    {
+     "say": "staffs.",
+     "speed": 0.8,
+     "heard": "is DAFs."
+    },
+    {
+     "say": "staffs!",
+     "speed": 0.8,
+     "heard": "is DAPPS."
+    },
+    {
+     "say": "Staffs!",
+     "speed": 0.8,
+     "heard": "is DAFs."
+    },
+    {
+     "say": "staffs (from \"The word is staffs\")",
+     "speed": 0.9,
+     "heard": "Staffs."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:seas",
+   "word": "seas",
+   "fixed": true,
+   "kept": "seas (from \"Now, seas\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "a seize."
+    },
+    {
+     "say": "seas.",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "seas!",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "Seas.",
+     "speed": 0.9,
+     "heard": "a seize."
+    },
+    {
+     "say": "seas.",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "seas!",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "Seas!",
+     "speed": 0.8,
+     "heard": "SEs."
+    },
+    {
+     "say": "seas (from \"The word is seas\")",
+     "speed": 0.9,
+     "heard": "C's."
+    },
+    {
+     "say": "seas (from \"The word is seas\")",
+     "speed": 0.8,
+     "heard": "C's."
+    },
+    {
+     "say": "seas (from \"Now, seas\")",
+     "speed": 0.9,
+     "heard": "seas."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:sloth's",
+   "word": "sloth's",
+   "fixed": true,
+   "kept": "sloth's (from \"The word is sloth's\")",
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "is lots."
+    },
+    {
+     "say": "sloth's.",
+     "speed": 0.9,
+     "heard": "is lots."
+    },
+    {
+     "say": "sloth's!",
+     "speed": 0.9,
+     "heard": "is lots."
+    },
+    {
+     "say": "Sloth's.",
+     "speed": 0.9,
+     "heard": "is lots."
+    },
+    {
+     "say": "sloth's.",
+     "speed": 0.8,
+     "heard": "is loaths."
+    },
+    {
+     "say": "sloth's!",
+     "speed": 0.8,
+     "heard": "is loaths."
+    },
+    {
+     "say": "Sloth's!",
+     "speed": 0.8,
+     "heard": "is loaths."
+    },
+    {
+     "say": "sloth's (from \"The word is sloth's\")",
+     "speed": 0.9,
+     "heard": "Sloths."
+    }
+   ]
+  },
+  {
+   "id": "story:dark-wizard:w:greygreen",
+   "word": "greygreen",
+   "fixed": false,
+   "kept": null,
+   "tries": [
+    {
+     "say": "current clip",
+     "heard": "A gray-green."
+    },
+    {
+     "say": "greygreen.",
+     "speed": 0.9,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "greygreen!",
+     "speed": 0.9,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "Greygreen.",
+     "speed": 0.9,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "greygreen.",
+     "speed": 0.8,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "greygreen!",
+     "speed": 0.8,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "Greygreen!",
+     "speed": 0.8,
+     "heard": "A gray-green."
+    },
+    {
+     "say": "greygreen (from \"The word is greygreen\")",
+     "speed": 0.9,
+     "heard": "It's gray-green."
+    },
+    {
+     "say": "greygreen (from \"The word is greygreen\")",
+     "speed": 0.8,
+     "heard": "It's gray-green."
+    },
+    {
+     "say": "greygreen (from \"Now, greygreen\")",
+     "speed": 0.9,
+     "heard": "gray-green"
+    },
+    {
+     "say": "greygreen (from \"Now, greygreen\")",
+     "speed": 0.8,
+     "heard": "Gray-Green."
+    },
+    {
+     "say": "greygreen (from \"And then, greygreen\")",
+     "speed": 0.9,
+     "heard": "Gray green."
+    },
+    {
+     "say": "greygreen (from \"And then, greygreen\")",
+     "speed": 0.8,
+     "heard": "Gray greens."
+    }
+   ]
+  }
+ ]
+}
