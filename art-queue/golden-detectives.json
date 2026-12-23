@@ -4693,8 +4693,8 @@
         "a door drawn in the empty corner",
         "a lamp"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4710,7 +4710,14 @@
         "THE DENTIST. Keep to the left or he will have you.",
         "THE LONG WAY ROUND. It is.",
         "Bottom right, small: RABBIT DOOR. I am not telling."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fd305e675ef9aa45d52b763aef2bf682c262c509ce0c00a9bef246d650771c91",
+      "generatedAt": "2026-12-24T04:12:24+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-42-the-church",
