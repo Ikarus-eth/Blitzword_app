@@ -4191,14 +4191,21 @@
         "the cockatoo",
         "bright colours"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "156b07f062d58aea9e9baa60dc52985221d98c26318e9ee71c4d9c5eb2f5a84a",
+      "generatedAt": "2026-12-24T03:56:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-30-handprint",
