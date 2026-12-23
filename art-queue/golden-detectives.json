@@ -3790,14 +3790,21 @@
         "anybody falling",
         "flat cap"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "368ba053a5357521edc730a8f4e5aad8439a6c0b9b692936af9eb3e094043670",
+      "generatedAt": "2026-12-24T03:36:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-20-good-boy",
