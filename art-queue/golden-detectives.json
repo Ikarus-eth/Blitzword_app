@@ -3667,14 +3667,21 @@
         "readable writing",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "3bc45045c081cabcddb376b8ad24657a0276c0b2ac78beaa1bd38b23e0accd7a",
+      "generatedAt": "2026-12-24T03:29:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-17-two-letters",
