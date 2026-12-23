@@ -4031,8 +4031,8 @@
         "modern things",
         "a badge"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4047,7 +4047,14 @@
         "Mr U., bank manager: only two people knew the number. Never wrote it down. (Went red when he said it. Why?)",
         "Finn, 17, farm boy: says D. was with HIM, 10 to 12, at the causeway. Car in creek. Then why wait five days to say so? UNLIKELY.",
         "Between the two strokes: NO DOUBT AT ALL."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "942a6af97f3e6b0c934d5d44e245028d076560ddce7fac5f037d60998deb825d",
+      "generatedAt": "2026-12-24T03:50:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-26-ants",
