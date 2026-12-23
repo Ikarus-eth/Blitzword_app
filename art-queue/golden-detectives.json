@@ -2924,14 +2924,21 @@
         "other people",
         "horror mood"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "b84c05440613d08faec7a737f44bcb66047454bfc93fdeb70ea06021d6f31b91",
+      "generatedAt": "2026-12-24T03:06:58+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-cover-a-title",
