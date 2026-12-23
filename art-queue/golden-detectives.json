@@ -3583,8 +3583,8 @@
         "dogs",
         "a limp or a crutch"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3593,7 +3593,14 @@
       },
       "lettering": [
         "Dripping dark paint, clumsy child's capitals: SECRET CREAK MINE. KEEP OUT."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4ac4edf8cc96f66b40c1e61a4ef26d6d9699d14c867fdc3f0db7d3b22e188702",
+      "generatedAt": "2026-12-24T03:26:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-15-wrist",
