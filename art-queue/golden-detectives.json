@@ -4519,8 +4519,8 @@
         "colour painting of a real table",
         "people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4535,7 +4535,14 @@
         "4 THE ALIBI (farm boot)",
         "5 THE DETECTIVE (policeman's shoe)",
         "and under it: BROKEN! x 5"
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9cf6eb96676b0e558a8d394f4296366cba3e970de4ec8f0f6804a6e1f3e5d181",
+      "generatedAt": "2026-12-24T04:07:16+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-38-cake-battle",
