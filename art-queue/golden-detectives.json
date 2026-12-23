@@ -4078,14 +4078,21 @@
         "gold or money",
         "large scary insects"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b03001fe44f20dc19ff80198dee55e5b59926839552846b791366bed836bf90d",
+      "generatedAt": "2026-12-24T03:52:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-27-two-doors",
