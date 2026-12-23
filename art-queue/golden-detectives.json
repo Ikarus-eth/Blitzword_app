@@ -3503,14 +3503,21 @@
         "other people",
         "day clothes"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "35061d17e428eb4de389b038a72ae5ce27c7a5f7b75018c8175cd6b6d24aeb34",
+      "generatedAt": "2026-12-24T03:23:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-13-mine-mouth",
