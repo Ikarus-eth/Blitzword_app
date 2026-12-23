@@ -3305,8 +3305,8 @@
         "words on signs",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3317,8 +3317,8 @@
         1536,
         1024
       ],
-      "sha256": "6971316452d7cfa9b296cb921dabe3c6904200a3cd2a842a9040c8354579fb1b",
-      "generatedAt": "2026-12-24T03:18:01+08:00",
+      "sha256": "07dbc04fa8e7842d129dbbb346ffce2fd8881c7d43d7eb174c9df9758b9bb145",
+      "generatedAt": "2026-12-24T04:30:08+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
