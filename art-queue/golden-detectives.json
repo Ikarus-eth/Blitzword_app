@@ -3915,8 +3915,8 @@
         "Uncle Hans",
         "pictures or clocks on the wall above the bird"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3925,7 +3925,14 @@
       },
       "lettering": [
         "In the wall space, one after the other, getting bigger: SIX! FOURTEEN! THIRTY! Then, a clear distance away and lower: THREE!"
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "53961740389092fa83b980a586059d84174dda23a974a6cd470ce6006e53fa2b",
+      "generatedAt": "2026-12-24T03:47:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-23-tea-towel",
