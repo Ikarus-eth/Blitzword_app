@@ -4742,14 +4742,21 @@
         "Livi",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "fc0a70f5d9c670ed328d98f8e111903fc15ebad23ae5ee811cbcfe79f1a0168b",
+      "generatedAt": "2026-12-24T04:14:24+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-43-pink-money",
