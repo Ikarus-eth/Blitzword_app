@@ -4863,9 +4863,9 @@
         "Marshmallow",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "",
+      "status": "needs-review",
+      "attempts": 3,
+      "notes": "Edgar still has a lens over his eye as well as two hanging from his ear after three attempts.",
       "output": {
         "width": 1248,
         "height": 832,
