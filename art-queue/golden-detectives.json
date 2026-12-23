@@ -4229,14 +4229,21 @@
         "Livi",
         "a broken window"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c7330e6861d827543294e103cc368e0525aba5639f72230411b4384ec7d4b67c",
+      "generatedAt": "2026-12-24T03:57:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-31-mop-dance",
