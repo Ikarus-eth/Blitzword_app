@@ -3703,8 +3703,8 @@
         "a nail",
         "more than two letters"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3714,7 +3714,14 @@
       "lettering": [
         "Left, typewriter, every E a tiny bit too high: YOU KNEW WHERE I WAS THAT NIGHT. / TELL THE TRUTH BY THE TENTH OF MAY, OR I WILL TELL IT FOR YOU.",
         "Right, thick dripping black brush paint: CREAK"
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ec37f3e93e7fd7ad36241f739e5d65e2b966e5019faf58951ab94b281418a972",
+      "generatedAt": "2026-12-24T03:30:37+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-18-spit",
