@@ -3131,8 +3131,8 @@
         "gold or money",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3142,7 +3142,14 @@
       "lettering": [
         "IF YOU ARE READING THIS, YOU ARE A VERY NOSY PERSON. / GOOD. / SO AM I. / H.M., AGED 11",
         "A child's big black pencil writing, in a hurry."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6cd14e61fb7aaae439bcbcc52618567e41b85b151f42521d5a4f44194cc82121",
+      "generatedAt": "2026-12-24T03:12:26+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-04-mirror-map",
