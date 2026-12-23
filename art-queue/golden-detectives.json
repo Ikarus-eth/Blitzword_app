@@ -3831,14 +3831,21 @@
         "other people",
         "plaster cast"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "faeaf09db9cac89bc96bb175f880c5ed66f5e763f53c574218ae8759b3c60cfa",
+      "generatedAt": "2026-12-24T03:39:59+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-21-breakfast",
