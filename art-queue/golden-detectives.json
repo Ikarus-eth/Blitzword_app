@@ -3424,8 +3424,8 @@
         "ragged or torn edges of the hole",
         "dogs"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3434,7 +3434,14 @@
       },
       "lettering": [
         "Headline: BANK CLERK ARRESTED"
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "c3d5252f4b149430cf1a50313de263cc1dad4829430d2022f2e6ecd63b984712",
+      "generatedAt": "2026-12-24T03:21:27+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-11-coin-trick",
