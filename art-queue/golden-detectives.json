@@ -3041,14 +3041,21 @@
         "a hammer",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "49979dd5508601ea9a18cca98c0bf56adc119fc1e6175a86ebb2308df3a22e20",
+      "generatedAt": "2026-12-24T03:10:09+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-02-price-cards",
