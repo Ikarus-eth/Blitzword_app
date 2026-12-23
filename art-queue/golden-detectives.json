@@ -3172,8 +3172,8 @@
         "hands",
         "a door drawn in the corner"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3189,7 +3189,14 @@
         "Teeth: The Dentist. Keep to the left or he will have you.",
         "Snake: The Long Way Round. It is.",
         "Bottom right corner, very small: Rabbit Door. I am not telling."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9d2d317afcfbd5f39e0070ab627c1b5dc3fadb2e1d7ff444251e919d92c71e1b",
+      "generatedAt": "2026-12-24T03:13:19+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-05-toothpaste",
