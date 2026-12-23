@@ -2769,14 +2769,21 @@
         "weapon",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6df9cb9fd2c890be7bed95a6a1e29dfc9f422755ea7a1bc440e275533b257879",
+      "generatedAt": "2026-12-24T03:02:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-ref-town-c",
