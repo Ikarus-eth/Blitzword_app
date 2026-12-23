@@ -3583,7 +3583,7 @@
         "assets/golden-detectives/book3/b3-ref-twins-school.webp",
         "assets/golden-detectives/ref-grownups.webp"
       ],
-      "prompt": "Book 3, chapter 7. Dark, foggy autumn evening behind the old stone bank: a long, steep flight of worn stone steps, slimy with wet leaves, comes down to the creek; far up at the top one tiny yellow street lamp. At the foot of the steps Uncle Hans sits on the ground with his back against the stone wall, wide awake, pale as the fog, one bushy white eyebrow raised, brave and polite. He wears his grey cardigan, a dark-blue tie that has slipped over his shoulder, and Simona's blue jacket round his shoulders; his left leg lies stretched out very still and straight in front of him. Simona (one neat braid, white polo shirt, blue school skirt) kneels beside him and holds his hand with both hands, frightened but steady. Mathilda (red bandana) lies pressed along his right side to keep him warm. Nala (red bow) lays his wet dark felt hat into his lap. Sergeant the white cockatoo sits alone on the wall above them, crest flat. High up on the steps a small running figure with a messy ponytail and a blue skirt, Livi, disappears into the fog to fetch help. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 7. Shortly after five on an autumn evening, almost dark, in very thick fog, behind the old stone bank: a long, steep flight of worn stone steps, slimy with wet leaves, comes down to the creek; far up at the top one tiny yellow street lamp. At the foot of the steps Uncle Hans sits on the ground with his back against the stone wall, wide awake, pale as the fog, one bushy white eyebrow raised, brave and polite. He wears his grey cardigan, a dark-blue tie that has slipped over his shoulder, and Simona's blue jacket round his shoulders; his left leg lies stretched out very still and straight in front of him. Simona (one neat braid, white polo shirt, blue school skirt) kneels beside him and holds his hand with both hands, frightened but steady. Mathilda (red bandana) lies pressed along his right side to keep him warm. Nala (red bow) lays his wet dark felt hat into his lap. Sergeant the white cockatoo sits alone on the wall above them, crest flat. High up on the steps a small running figure with a messy ponytail and a blue skirt, Livi, disappears into the fog to fetch help. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "Uncle Hans sitting awake against the wall with one eyebrow raised",
         "Simona holding his hand",
@@ -3620,7 +3620,7 @@
         "assets/golden-detectives/ref-grownups.webp",
         "assets/golden-detectives/book2/b2-ref-town-a.webp"
       ],
-      "prompt": "Book 3, chapter 7. At the foot of the foggy stone steps, now in the warm light of a torch. Dr Anika Shah from b2-ref-town-a (short black hair, glasses, green scrubs, gumboots) kneels in the wet leaves and ties a big neat knot in a white bandage with a pattern of small black paw prints, which holds two flat pieces of wood against Uncle Hans's left lower leg, over the trouser. She smiles at him as if he were a big nervous dog. Uncle Hans sits against the wall with Simona's blue jacket round his shoulders and chews, with a very puzzled face and raised eyebrows; in his fingers the other half of a bone-shaped dog biscuit. Livi (messy high ponytail, the same school clothes) holds the torch, laughing and crying at the same time. Simona (one neat braid, white polo shirt, blue school skirt) has a hand over her mouth, relieved. Nala looks at the biscuit with deep longing. An open black vet's bag. Funny and comforting. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 7. At the foot of the stone steps, almost dark and in very thick fog, in the warm light of a torch. Dr Anika Shah from b2-ref-town-a (short black hair, glasses, green scrubs, gumboots) kneels in the wet leaves and ties a big neat knot in a white bandage with a pattern of small black paw prints, which holds two flat pieces of wood against Uncle Hans's left lower leg, over the trouser. She smiles at him as if he were a big nervous dog. Uncle Hans sits against the wall with Simona's blue jacket round his shoulders and chews, with a very puzzled face and raised eyebrows; in his fingers the other half of a bone-shaped dog biscuit. Livi (messy high ponytail, the same school clothes) holds the torch, laughing and crying at the same time. Simona (one neat braid, white polo shirt, blue school skirt) has a hand over her mouth, relieved. Nala looks at the biscuit with deep longing. An open black vet's bag. Funny and comforting. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "Dr Shah tying a bandage with paw prints round two wooden splints",
         "Uncle Hans chewing a bone-shaped biscuit, puzzled",
@@ -4316,6 +4316,7 @@
       "mustNotShow": [
         "Jakob looking scared, crying or grinning",
         "the man’s face",
+        "a sack",
         "other people",
         "weapon"
       ],
@@ -4376,7 +4377,7 @@
         "assets/golden-detectives/book3/b3-ref-twins-farm.webp",
         "assets/golden-detectives/book3/b3-ref-men.webp"
       ],
-      "prompt": "Book 3, chapter 16. Deep inside the hill: an enormous natural cave as high as a cathedral. Grey and honey-coloured stone hangs down in folds like giant curtains and organ pipes and disappears upwards into the dark. At the bottom, very small, stand three figures: the very big man in the long coat, holding a lamp up as high as he can; Simona (one neat braid, blue zip jacket, navy skirt, gumboots) with a white candle in her hand, her head tipped back, for a moment full of wonder in spite of her fear; and Mathilda (red bandana) close beside her. The lamplight climbs up the stone and never reaches the top; their shadows are long. Huge, silent, beautiful and a little frightening. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 16. Deep inside the hill: an enormous natural cave as high as a cathedral. Grey and honey-coloured stone hangs down in folds like giant curtains and organ pipes and disappears upwards into the dark. At the bottom, very small, stand three figures: the very big man in the long coat, a coil of rope over his shoulder, holding a lamp up as high as he can; Simona (one neat braid, blue zip jacket, navy skirt, gumboots) with a white candle in her hand, her head tipped back, for a moment full of wonder in spite of her fear; and Mathilda (red bandana) close beside her. The lamplight climbs up the stone and never reaches the top; their shadows are long. Huge, silent, beautiful and a little frightening. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "huge cave with curtain-like stone",
         "three tiny figures at the bottom",
@@ -4408,7 +4409,7 @@
         "assets/golden-detectives/ref-twins.webp",
         "assets/golden-detectives/book3/b3-ref-twins-farm.webp"
       ],
-      "prompt": "Book 3, chapter 16. A small round chamber at the end of a mine tunnel. An old tin trunk stands open, filled to the brim with neat bundles of smooth, bright-pink banknotes, and their colour throws a soft pink glow on the stone walls and on the faces. The very big man from b3-ref-men kneels before it in his long coat, a bundle in his fingers, his beard full of clay, laughing without joy, with tears in his eyes. Simona (one neat braid, blue zip jacket, navy skirt, gumboots) stands a step behind him with her candle and looks at him, not at the money: serious, no longer only afraid, almost sorry for him. Mathilda (red bandana) lies with her chin on Simona's boot. Loose stones that have been cleared away lie in a heap; a lamp on the ground. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 16. A small round chamber at the end of a mine tunnel. An old tin trunk stands open, filled to the brim with neat bundles of smooth, bright-pink banknotes, and their colour throws a soft pink glow on the stone walls and on the faces. The very big man from b3-ref-men, still wearing his long coat, kneels before it, a bundle in his fingers, his beard full of clay, laughing without joy, with tears in his eyes. Simona (one neat braid, blue zip jacket, navy skirt, gumboots) stands a step behind him with her candle and looks at him, not at the money: serious, no longer only afraid, almost sorry for him. Mathilda (red bandana) lies with her chin on Simona's boot. Loose stones that have been cleared away lie in a heap; a lamp on the ground. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "open tin trunk full of pink bundles",
         "pink glow on walls and faces",
@@ -4544,18 +4545,21 @@
         "assets/golden-detectives/ref-twins.webp",
         "assets/golden-detectives/book3/b3-ref-twins-farm.webp"
       ],
-      "prompt": "Book 3, chapter 17. Deep in the mine, in the light of one lamp and one short candle. The very big bearded man from b3-ref-men lies propped on one elbow in his shirt; his right leg disappears up to the knee under a heap of big stones. Round his right fist is wound a leather strap, stretched tight as a rope: at its other end, at the very edge of a round black hole, hangs an old tin trunk. Beside him kneels thin Edgar in his white shirtsleeves (no cardigan, his right eye swollen and bruised, cracked taped glasses), both hands on a long iron bar pushed under the biggest stone; he does not hurry him, he only waits and looks at him kindly. Livi (messy ponytail, dusty orange jumper, khaki shorts, a rope tied round her waist and shoulders) holds the lamp. Simona (one neat braid, dusty face) wears the man's huge dark-brown coat, which trails on the ground, and leans against her sister. Nala (red bow) lies warm along the man's side with her chin on his chest; Mathilda (red bandana) sits beside Simona. The man looks at his own fist: will he let go? Quiet, warm and full of tension. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 17. Deep in the mine, in the light of one torch and one short candle standing on a stone. The very big bearded man from b3-ref-men, WITHOUT his long coat, lies propped on one elbow in his shirtsleeves; his right leg disappears up to the knee under a heap of big stones. Round his right fist is wound a leather strap, stretched tight as a rope: at its other end, at the very edge of a round black hole, hangs an old tin trunk. Beside him kneels thin Edgar in his white shirtsleeves (no cardigan, his right eye swollen and bruised, cracked taped glasses), both hands on a long iron bar pushed under the biggest stone; he does not hurry him, he only waits and looks at him kindly. Livi (messy ponytail, dusty orange jumper, khaki shorts, a rope tied round her waist and shoulders) shines the torch on the stone. Simona (one neat braid, dusty face) wears the man's huge dark-brown coat, which trails on the ground, and leans against her sister. Nala (red bow) lies warm along the man's side with her chin on his chest; Mathilda (red bandana) sits beside Simona. The man looks at his own fist: will he let go? Quiet, warm and full of tension. The twins' front teeth are normal and even, with no gap.",
       "mustShow": [
         "man with his leg under stones, strap round his fist",
         "tin trunk hanging at the edge of a dark hole",
         "Edgar kneeling with an iron bar, waiting",
         "Simona in the huge coat",
-        "Livi with the lamp and a rope round her",
+        "Livi with a torch and a rope round her",
+        "the man in shirtsleeves, his coat on Simona",
         "Nala lying on the man’s side",
         "Mathilda"
       ],
       "mustNotShow": [
         "blood or a visible injury",
+        "a lamp or lantern",
+        "a pickaxe",
         "money",
         "anybody in the hole",
         "other people",
