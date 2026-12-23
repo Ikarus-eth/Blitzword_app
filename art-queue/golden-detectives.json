@@ -2963,8 +2963,8 @@
         "outlines or drop shadows",
         "a different font style from Book 1"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1024,
@@ -2976,8 +2976,8 @@
         1024,
         1536
       ],
-      "sha256": "72b56af3d2022c3c244606d329ba324171866c0e305435a81ce344e6dd613634",
-      "generatedAt": "2026-12-24T03:07:52+08:00",
+      "sha256": "f68262f56c1a2f310ce61358360a1688ba444094ecde944ffc7e53e76a912252",
+      "generatedAt": "2026-12-24T04:27:11+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
