@@ -4480,8 +4480,8 @@
         "the man in the long coat",
         "children other than the twins"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4493,7 +4493,14 @@
         "EVERY SINGLE WEEK",
         "First name, top left: V. HOLT. AGED 11. TWO DOLLARS.",
         "below it many small unreadable names"
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2aef62081d741f7253360d8858c7fcde0ffa4e395b7eca2bdeea7c354c61ebd3",
+      "generatedAt": "2026-12-24T04:06:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-37-five-legged-table",
