@@ -4656,14 +4656,21 @@
         "other people",
         "weapon"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f2edc7323e5e2165d5b06a28f051b5cf967648038f46680a82dbce63442b65b0",
+      "generatedAt": "2026-12-24T04:11:24+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-41-candle-map",
