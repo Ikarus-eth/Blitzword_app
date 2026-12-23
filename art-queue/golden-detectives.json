@@ -2997,15 +2997,22 @@
         "outlines or drop shadows",
         "a different font style from Book 1"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
       },
-      "allowText": "The Golden Detectives / The Man Who Came Back"
+      "allowText": "The Golden Detectives / The Man Who Came Back",
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "3c743290e2ac468261a7d24e2ba8d84c452c4c7fa0487949c664ab430a6d0e4b",
+      "generatedAt": "2026-12-24T03:08:43+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-01-tin-table",
