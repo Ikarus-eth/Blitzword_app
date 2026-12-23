@@ -3304,14 +3304,21 @@
         "words on signs",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6971316452d7cfa9b296cb921dabe3c6904200a3cd2a842a9040c8354579fb1b",
+      "generatedAt": "2026-12-24T03:18:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-08-man-in-fog",
