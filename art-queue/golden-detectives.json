@@ -5092,14 +5092,21 @@
         "bikinis",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "69585143588e11d7d9924e9e6f96f73ef845dd5f8887d1002228e22649b64d84",
+      "generatedAt": "2026-12-24T04:44:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
