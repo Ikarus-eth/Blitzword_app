@@ -3082,8 +3082,8 @@
         "key board",
         "the man in the long coat"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -3097,7 +3097,14 @@
         "MYSTERY KEY. OPENS SOMETHING. 50 CENTS.",
         "VIDEO PLAYER. WORKS IF YOU ARE KIND TO IT. 5 DOLLARS A WEEK.",
         "Typewriter font; every E sits a tiny bit higher than the other letters."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ac60d59e5dc60b195c23c39d4f7146a21e3618ba7addc6129af3e1591e9bea61",
+      "generatedAt": "2026-12-24T03:11:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-03-open-tin",
