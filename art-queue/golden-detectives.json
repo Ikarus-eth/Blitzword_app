@@ -2732,14 +2732,21 @@
         "shorts",
         "more than two people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "71f2340649a722317266d8b9e702306e5b9a03169be63a5fe9e53c0b73757c4b",
+      "generatedAt": "2026-12-24T03:01:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-ref-men",
