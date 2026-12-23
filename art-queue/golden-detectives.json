@@ -4271,8 +4271,8 @@
         "the man in the long coat",
         "glasses on the dancer"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4281,7 +4281,14 @@
       },
       "lettering": [
         "Card, typewriter, every E a tiny bit too high: VIDEO PLAYER. WORKS IF YOU ARE KIND TO IT. 5 DOLLARS A WEEK."
-      ]
+      ],
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7d3dbce5711636cfafa0189237431aa7a7d9c741bc1a90da43911a4068f1f3c0",
+      "generatedAt": "2026-12-24T03:58:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-32-under-the-chin",
