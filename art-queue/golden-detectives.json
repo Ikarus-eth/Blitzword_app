@@ -2842,14 +2842,21 @@
         "beards",
         "modern clothes"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6c237b48a98c0cefead9182c8ad04a0758762b9d4931334255869a69f58c4490",
+      "generatedAt": "2026-12-24T03:04:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-cover-a",
