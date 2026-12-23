@@ -4936,22 +4936,21 @@
       "id": "b3-47-let-go",
       "out": "assets/golden-detectives/book3/b3-47-let-go.webp",
       "references": [
-        "assets/golden-detectives/book3/b3-ref-men.webp",
-        "assets/golden-detectives/ref-twins.webp",
-        "assets/golden-detectives/book3/b3-ref-twins-farm.webp"
+        "assets/golden-detectives/book3/v1/b3-47-let-go.webp",
+        "assets/golden-detectives/book3/b3-43-pink-money.webp"
       ],
-      "prompt": "Book 3, chapter 17. Deep in the mine, in the light of one torch and one short candle standing on a stone. The very big bearded man from b3-ref-men, WITHOUT his long coat, lies propped on one elbow in his shirtsleeves; his right leg disappears up to the knee under a heap of big stones. Round his right fist is wound a leather strap, stretched tight as a rope: at its other end, at the very edge of a round black hole, hangs an old tin trunk. Beside him kneels thin Edgar in his white shirtsleeves (no cardigan, his right eye swollen and bruised, cracked taped glasses), both hands on a long iron bar pushed under the biggest stone; he does not hurry him, he only waits and looks at him kindly. Livi (messy ponytail, dusty orange jumper, khaki shorts, a rope tied round her waist and shoulders) shines the torch on the stone. Simona (one neat braid, dusty face) wears the man's huge dark-brown coat, which trails on the ground, and leans against her sister. Nala (red bow) lies warm along the man's side with her chin on his chest; Mathilda (red bandana) sits beside Simona. The man looks at his own fist: will he let go? Quiet, warm and full of tension. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 17. Take the attached painting (v1/b3-47-let-go) and paint it again exactly as it is: the same composition, people, faces, places, light, colours and style. Change only this: the old tin trunk that hangs on the strap is the SAME big grey tin trunk as in b3-43-pink-money: large, as wide as a man's shoulders and deep, with rusty corners, a flat lid with two latches and a handle at the side; it hangs heavily over the edge of the black hole. Simona no longer smiles; she is tired, serious and hopeful. Everything else stays exactly the same as in the attached painting.",
       "mustShow": [
+        "same painting as the attached one apart from the changes",
+        "big grey tin trunk as in b3-43",
         "man with his leg under stones, strap round his fist",
         "tin trunk hanging at the edge of a dark hole",
         "Edgar kneeling with an iron bar, waiting",
-        "Simona in the huge coat",
-        "Livi with a torch and a rope round her",
-        "the man in shirtsleeves, his coat on Simona",
-        "Nala lying on the man’s side",
-        "Mathilda"
+        "Simona in the huge coat"
       ],
       "mustNotShow": [
+        "a small toolbox",
+        "smiling Simona",
         "blood or a visible injury",
         "a lamp or lantern",
         "a pickaxe",
@@ -4960,8 +4959,8 @@
         "other people",
         "a fight"
       ],
-      "status": "done",
-      "attempts": 2,
+      "status": "pending",
+      "attempts": 0,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4980,23 +4979,24 @@
       "id": "b3-48-105-candles",
       "out": "assets/golden-detectives/book3/b3-48-105-candles.webp",
       "references": [
-        "assets/golden-detectives/book3/b3-ref-town-c.webp",
-        "assets/golden-detectives/book2/b2-24-tin.webp",
-        "assets/golden-detectives/book3/b3-ref-twins-farm.webp",
-        "assets/golden-detectives/ref-grownups.webp",
-        "assets/golden-detectives/book2/b2-ref-town-a.webp"
+        "assets/golden-detectives/book3/v1/b3-48-105-candles.webp",
+        "assets/golden-detectives/book3/b3-38-cake-battle.webp",
+        "assets/golden-detectives/book3/b3-02-price-cards.webp"
       ],
-      "prompt": "Book 3, chapter 18. Late afternoon in Bellbird's wooden town hall, paper chains under the ceiling, packed with people. On a long table two birthday cakes lie on one old door with a clear gap between them, one of dark chocolate layers, one yellow and crooked, and in the gap stands a rusty old tin. A hundred and five candles of every size and colour blaze like a bonfire, their light golden on the ceiling. Behind the table tiny Hetty Lark (purple tracksuit with a gold stripe, an old paper crown on her white hair) grins with glee, her eyes full of candlelight. Jakob in his detective hat has just lit the last candle, a hippo. Four firefighters in helmets stand ready with a hose and buckets. The front row leans back from the heat, laughing: Mama and Papa, Rosie, Mrs Fairweather, Ben Wilson singing with his mouth wide open, Constable Wilson smiling at him. Simona (teal jumper) and Livi (orange jumper) stand beside Hetty, delighted. Under the ceiling Sergeant the cockatoo flaps his wings. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 18. Take the attached painting (v1/b3-48-105-candles) and paint it again exactly as it is: the same composition, people, faces, places, light, colours and style. Change only this: (1) the two cakes are the two halves of the long cake in b3-38-cake-battle, cut apart in the middle: long, straight, rectangular cakes, not round ones, lying directly on the old door without plates. The left one is dark chocolate with seven straight layers and cherries on top, the right one is yellow, crooked, dripping with passion-fruit icing. Between them a clear gap with the rusty tin. All the candles stand on them, the hippo on the yellow one. (2) The tin between them is low and flat, the size of a shoebox, as in b3-02-price-cards. (3) The little old lady with the binoculars has lilac hair. Everything else stays exactly the same as in the attached painting.",
       "mustShow": [
-        "tiny Hetty with paper crown behind two blazing cakes",
-        "rusty tin in the gap between them",
+        "same painting as the attached one apart from the changes",
+        "two long rectangular cakes, chocolate left and yellow right",
+        "low rusty shoebox-sized tin in the gap",
+        "old lady with binoculars has lilac hair",
         "hippo candle",
         "firefighters in helmets with a hose",
         "Ben singing",
-        "cockatoo under the ceiling",
-        "twins beside Hetty"
+        "cockatoo under the ceiling"
       ],
       "mustNotShow": [
+        "round cakes",
+        "cake plates",
         "Edgar in front",
         "fire on anything except the candles",
         "numbers or words on the cakes or tin",
@@ -5004,8 +5004,8 @@
         "the man in the long coat",
         "jeans or denim"
       ],
-      "status": "done",
-      "attempts": 1,
+      "status": "pending",
+      "attempts": 0,
       "notes": "",
       "output": {
         "width": 1248,
@@ -5024,22 +5024,23 @@
       "id": "b3-49-i-was-wrong",
       "out": "assets/golden-detectives/book3/b3-49-i-was-wrong.webp",
       "references": [
-        "assets/golden-detectives/book3/b3-48-105-candles.webp",
-        "assets/golden-detectives/ref-grownups.webp",
-        "assets/golden-detectives/book3/b3-ref-men.webp",
-        "assets/golden-detectives/book3/b3-ref-twins-farm.webp",
-        "assets/golden-detectives/book3/b3-ref-town-c.webp"
+        "assets/golden-detectives/book3/v1/b3-49-i-was-wrong.webp",
+        "assets/golden-detectives/book3/b3-39-warm-kettle.webp",
+        "assets/golden-detectives/book3/b3-28-two-of-clubs.webp"
       ],
-      "prompt": "Book 3, chapter 18. The same town hall as in b3-48-105-candles, now completely silent, evening light. In the middle of the picture two men face each other beside the entrance door. Uncle Hans stands on two crutches, very straight, chin up, eyes bright with tears, white moustache, no hat, in his good dark-grey tweed jacket and dark-blue tie, his left leg in a white plaster covered with children's drawings; he looks the other man straight in the face. Before him on a wooden chair by the door sits thin Edgar in his brown cardigan and a clean white shirt, taped round glasses, his right eye still greenish, hands on his knees; he looks up at him, not angry, not yet forgiving. Between them a small, honest distance. Around them the people of Bellbird sit and hold their breath: Papa hat in hand, Mr Underwood, Rosie with wet eyes; in front Simona and Livi hold hands. Above, on a paper chain, sits Sergeant and looks from one to the other with his head on one side. The twins' front teeth are normal and even, with no gap.",
+      "prompt": "Book 3, chapter 18. Take the attached painting (v1/b3-49-i-was-wrong) and paint it again exactly as it is: the same composition, people, faces, places, light, colours and style. Change only this: (1) Uncle Hans wears his good dark-grey tweed jacket with lapels, the one that hangs over Simona's arm in b3-39-warm-kettle, buttoned over a white shirt and dark-blue tie, instead of the knitted cardigan. (2) The children's drawings on his white plaster are the same as in b3-28-two-of-clubs: a purple potato with a face, a brown detective hat, a hammer, three alpacas and a paw print, instead of sun, rainbow and house. Everything else stays exactly the same as in the attached painting.",
       "mustShow": [
+        "same painting as the attached one apart from the changes",
+        "Uncle Hans in a dark-grey tweed jacket with lapels",
+        "plaster with potato, hat, hammer, alpacas and paw print",
         "Uncle Hans on crutches, upright, looking Edgar in the face",
-        "plaster with drawings on his left leg",
         "Edgar sitting by the door looking up at him",
         "twins holding hands",
-        "cockatoo on a paper chain looking down at both",
-        "silent audience"
+        "cockatoo on a paper chain looking down at both"
       ],
       "mustNotShow": [
+        "a knitted cardigan on Uncle Hans",
+        "rainbow or sun on the plaster",
         "a hug or handshake",
         "smiling or laughing people",
         "a stage or microphone",
@@ -5047,8 +5048,8 @@
         "a wheelchair",
         "the man in the long coat"
       ],
-      "status": "done",
-      "attempts": 3,
+      "status": "pending",
+      "attempts": 0,
       "notes": "",
       "output": {
         "width": 1248,
