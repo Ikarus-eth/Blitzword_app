@@ -3627,14 +3627,21 @@
         "the goat in front",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9d4c6f8e492d33ef8f94bb254426a0cf644274ab777f9bc07008676b7cdfac7c",
+      "generatedAt": "2026-12-24T03:28:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-16-causeway",
