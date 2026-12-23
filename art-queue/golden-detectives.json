@@ -4395,14 +4395,21 @@
         "the girls smiling",
         "more than two girls"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8f132750db9e4b0d2da7a64116d7aebe3a13a427a4484947187bc715b5263f60",
+      "generatedAt": "2026-12-24T04:02:09+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-35-frozen-peas",
