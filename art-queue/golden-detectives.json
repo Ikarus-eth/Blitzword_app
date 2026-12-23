@@ -2883,14 +2883,21 @@
         "the man's face",
         "horror mood"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1024,
         "height": 1536,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "0cdc03c3944b77d5308ff1c80e0e96227212e2f11923d4c76ae78d4685b0abbe",
+      "generatedAt": "2026-12-24T03:05:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-cover-b",
