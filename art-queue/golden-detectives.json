@@ -4355,14 +4355,21 @@
         "dogs",
         "broken things"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8fa519783c9f5b332f69b2c2ce14daab5fafa0923a117d03e24ba93abcf82774",
+      "generatedAt": "2026-12-24T04:01:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-34-double",
