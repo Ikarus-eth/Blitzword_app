@@ -3346,14 +3346,21 @@
         "Edgar",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e9e4484f9d0d0a2b28f9241107ea70006050431fb45a593bb92d7ef895973ed8",
+      "generatedAt": "2026-12-24T03:19:21+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-09-letter",
