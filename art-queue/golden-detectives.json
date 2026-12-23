@@ -3543,14 +3543,21 @@
         "words on the van",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
         "height": 832,
         "quality": 88
-      }
+      },
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bf17ebb200656e1968a62298c759c7fa5b3d5fa86ba10c7d4ac7f4e57c6ed960",
+      "generatedAt": "2026-12-24T03:24:44+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "b3-14-photo-1984",
