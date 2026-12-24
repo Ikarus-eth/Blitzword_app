@@ -5004,9 +5004,9 @@
         "the man in the long coat",
         "jeans or denim"
       ],
-      "status": "needs-review",
-      "attempts": 3,
-      "notes": "After three attempts the chocolate cake had six visible sponge layers instead of seven, or the crowned lady also acquired lilac hair. Original artwork retained.",
+      "status": "done",
+      "attempts": 1,
+      "notes": "Retry requested. Seven chocolate layers and only the binoculars lady with lilac hair.",
       "output": {
         "width": 1248,
         "height": 832,
@@ -5016,8 +5016,8 @@
         1536,
         1024
       ],
-      "sha256": "64392658e69f90cb0d54a442a48938633fa822cddeb7e157cf17dab8814de192",
-      "generatedAt": "2026-12-24T04:26:05+08:00",
+      "sha256": "5c3b5b5e1b72d2a8f2683e41ee763c183702323d97f71857078d5cc6e6ab5ef1",
+      "generatedAt": "2026-12-24T14:25:19+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
