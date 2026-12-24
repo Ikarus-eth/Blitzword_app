@@ -4959,8 +4959,8 @@
         "other people",
         "a fight"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 1248,
@@ -4971,8 +4971,8 @@
         1536,
         1024
       ],
-      "sha256": "e4a00474fda7aec8bf8a8e1682aed61da707fcd10b35b079fd00d11e357eead6",
-      "generatedAt": "2026-12-24T04:25:48+08:00",
+      "sha256": "2c19a36a8a495f15430676150945445e36fc5fdd1d3c6cf2c3e494cf0db5b21d",
+      "generatedAt": "2026-12-24T14:17:38+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
