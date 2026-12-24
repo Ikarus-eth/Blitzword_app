@@ -5004,9 +5004,9 @@
         "the man in the long coat",
         "jeans or denim"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": "",
+      "status": "needs-review",
+      "attempts": 3,
+      "notes": "After three attempts the chocolate cake had six visible sponge layers instead of seven, or the crowned lady also acquired lilac hair. Original artwork retained.",
       "output": {
         "width": 1248,
         "height": 832,
