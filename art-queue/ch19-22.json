@@ -2178,9 +2178,16 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8ffdcc7c5faa2ba475afac35cd3cf82f5de85168bf644e9a8a1c2d76decf3e78",
+      "generatedAt": "2026-12-26T20:36:17+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-box-c",
