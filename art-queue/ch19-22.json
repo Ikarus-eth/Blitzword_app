@@ -1076,9 +1076,16 @@
         "Gus",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "2c9c95f049cbc38eed15e8b0014ca6d8500860a25ca0e856f78009d6ee1b0e22",
+      "generatedAt": "2026-12-26T19:41:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-kitchen-b",
