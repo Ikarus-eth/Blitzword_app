@@ -6,7 +6,7 @@
     "height": 832,
     "quality": 84
   },
-  "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy the letters or labels from the reference sheet. Characters: Artus (C) curly ginger hair, red scarf, armour. Pip (D) big orange dragon with brown saddle and big wings with gold edges; Pip is always the biggest dragon. JET is grown up: use jr-hop-b and jet-stage-2, NOT the small Jet (E): a red-orange dragon with a cream belly, cream horns, leaf-green wings and amber eyes, with Grandma’s old brown saddle, big enough to carry Artus, clearly smaller than Pip. From nf-wing-b until af-box-b his LEFT wing is burned black at one side with a hole as big as a plate. In af-fly-a and af-fly-b he looks like jet-gold. Grandma (F) old pink dragon with glasses and a yellow scarf, always a dragon. Oren (G) old wizard in a blue starry robe and pointed hat. RUBI the big red dragon in B. SUNNY the little gold dragon in sk-hatch-a. LITTLE VORN in chapter 22 is a small dark blue-grey dragon with silver eyes and a round young face, not much bigger than Sunny. MAX: use max-new, with both hands normal and clean. The children of the school wear sky-blue cloaks; use the portraits lady-gold, mila, kai, dex, tom, old-green-dragon. The school looks like sc-letter-b, the fair like mf-lights-a, the House of Mirrors like mh-trail-b, the beast like fear-beast, the storm bird like the small grey bird in bt-trap-b. BUTTON is the baby hippo in sc-dex-a. Never any blood.",
+  "style": "Picture-book painting for a 7-year-old, in exactly the warm painted style of reference pictures A and B on the reference sheet. Keep every character exactly as in the references; never change faces, colours or proportions. Only the characters named in this picture appear. Do not copy the letters or labels from the reference sheet. ARTUS is C: curly ginger hair, red scarf and red cape, armour; he has no sword and no shield in these chapters. When the picture says dark-blue coat, he wears that coat with his red scarf over his night clothes, and no armour. PIP is D: big orange dragon with a brown saddle and big wings with gold edges; Pip is always the biggest dragon after Rubi. JET is grown up: use jr-hop-b and jet-stage-2, NOT the small Jet (E): a red-orange dragon with a cream belly, cream horns, leaf-green wings and amber eyes, with Grandma’s old brown saddle, big enough to carry Artus, clearly smaller than Pip. From nf-wing-b until af-box-c his LEFT wing is burned black at one side with a hole as big as a plate; before that both wings are whole. In af-fly-a the hole has closed to a black line. In af-fly-c and af-fly-d he looks like jet-gold. GRANDMA is F: old pink dragon with glasses and a yellow scarf, always a dragon, about as tall as a grown man, never a human. OREN is G: old wizard with a long white beard, blue starry robe and pointed hat. RUBI is the very big red dragon in B. SUNNY is the little gold dragon in sk-hatch-a. MAX: face, hair and brown clothes as in max-new, but both his hands are normal and clean now, never black. DEX is tall and blond, older and clearly taller than Artus. KAI is small with brown hair and big pointed ears. MILA has long black hair. The children of the school wear sky-blue cloaks. The school looks like sc-letter-b, the fair like mf-lights-a, the Long Drop like mf-drop-a, the farm cart like nf-kitchen-a, the beast like fear-beast, the storm bird like the small grey bird in the gold dragon’s arms in bt-trap-b. BUTTON is the baby hippo with the pink flower in sc-dex-a. Never any blood.",
   "globalReferences": [
     "docs/adventures/dark-wizard/references-ch11-12.png"
   ],
@@ -15,17 +15,17 @@
       "id": "merry",
       "out": "assets/adventures/dark-wizard/merry.webp",
       "references": [],
-      "prompt": "Merry, the man of the Midnight Fair, full body, on a plain warm cream background: a slim young man who looks about seventeen, with a friendly face, wild brown hair like a bush, and grey eyes that look very old and tired. A tall red hat, a very long dark-red coat down to his ankles, and all over the coat hang many tiny glass bottles with corks, with a little black smoke in each. Under one arm he holds a small plain grey box with a lock. He is kind and a little lost, not evil.",
+      "prompt": "Merry, the man of the Midnight Fair, full body, on a plain warm cream background: a slim young man who looks about seventeen, like somebody’s big brother, with a friendly face, wild brown hair like a bush, and grey eyes that look very old and tired. A tall red hat, a very long dark-red coat down to his ankles, and all over the coat hang many tiny glass bottles with corks, with a little black smoke in each. Under one arm he holds a small plain grey box with a lock. He is kind and a little lost, not evil.",
       "mustShow": [
-        "young man full body",
+        "slim young man full body",
         "tall red hat",
-        "long coat covered with tiny glass bottles",
-        "small grey box"
+        "wild brown hair",
+        "long dark-red coat covered with tiny glass bottles",
+        "small grey box with a lock"
       ],
       "mustNotShow": [
         "other people",
-        "scary face",
-        "text"
+        "scary face"
       ],
       "status": "pending",
       "attempts": 0,
@@ -42,7 +42,7 @@
       "references": [
         "assets/adventures/dark-wizard/merry.webp"
       ],
-      "prompt": "The same man as in the picture merry, but now more than a hundred years old, full body, on a plain warm cream background: a long white beard down to his knees, white bushy hair, the same tall red hat and long dark-red coat, but with no bottles on it at all. He laughs with tears in his eyes and looks at his own old hands.",
+      "prompt": "The same man as in the picture merry, but now more than a hundred years old, full body, on a plain warm cream background: a long white beard down to his knees, white bushy hair, the same tall red hat and the same long dark-red coat, but with no bottles on it at all. He laughs with tears in his eyes and looks at his own old hands.",
       "mustShow": [
         "very old man",
         "white beard down to his knees",
@@ -51,8 +51,34 @@
       ],
       "mustNotShow": [
         "glass bottles",
-        "other people",
-        "text"
+        "other people"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 832,
+        "height": 1248,
+        "quality": 84
+      }
+    },
+    {
+      "id": "bramble",
+      "out": "assets/adventures/dark-wizard/bramble.webp",
+      "references": [
+        "assets/adventures/dark-wizard/merry.webp"
+      ],
+      "prompt": "Bramble as a little girl of about five, full body, on a plain warm cream background: bright brave eyes, a wide smile, wild brown hair as wide as a bush with one green leaf in it, exactly the same hair as Merry in the reference, because he is her big brother. A simple moss-green dress, bare feet, a scratch on one knee.",
+      "mustShow": [
+        "little girl full body",
+        "wild brown hair like a bush",
+        "one green leaf in her hair",
+        "moss-green dress"
+      ],
+      "mustNotShow": [
+        "Merry",
+        "red hat",
+        "other people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -66,16 +92,18 @@
     {
       "id": "tom",
       "out": "assets/adventures/dark-wizard/tom.webp",
-      "references": [],
+      "references": [
+        "assets/adventures/dark-wizard/kai.webp"
+      ],
       "prompt": "Tom, a very small boy of six at the School in the Clouds, full body, on a plain warm cream background: round face, messy light-brown hair, a sky-blue school cloak that is much too long for him, one shoe untied, and a tiny brown mouse looking out of his pocket.",
       "mustShow": [
         "very small boy full body",
         "tiny brown mouse in his pocket",
-        "sky-blue cloak"
+        "sky-blue cloak that is too long"
       ],
       "mustNotShow": [
-        "other people",
-        "text"
+        "Kai",
+        "other people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -92,16 +120,15 @@
       "references": [
         "assets/adventures/dark-wizard/dex.webp"
       ],
-      "prompt": "Dex’s grandmother, full body, on a plain warm cream background: a tiny, very old woman with a hard, proud face, grey-gold hair in a tight bun, her best dark-green dress, and a big knotty walking stick that is taller than she is.",
+      "prompt": "Dex’s grandmother, full body, on a plain warm cream background: a tiny, very old woman with a hard, proud face, white curly hair in a tight bun, her best dark-green dress, and a big knotty walking stick that is taller than she is.",
       "mustShow": [
         "tiny old woman full body",
-        "big walking stick",
+        "big walking stick taller than she is",
         "dark-green dress"
       ],
       "mustNotShow": [
         "Dex",
-        "other people",
-        "text"
+        "other people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -116,15 +143,38 @@
       "id": "fear-beast",
       "out": "assets/adventures/dark-wizard/fear-beast.webp",
       "references": [],
-      "prompt": "The beast made of all the fears, standing alone under a starry sky: a huge soft shape of black smoke like a giant sad dog or bear, as high as a tower, with hundreds of small round glowing eyes all over it, and with thin lines of gold light inside the smoke. It looks lost and sad, not cruel.",
+      "prompt": "The beast made of all the fears, standing alone under a starry sky: a huge soft shape of black smoke like a giant sad dog or bear, as high as a tower, with very many small round glowing eyes all over it, and with thin lines of gold light inside the smoke. It looks lost and sad, not cruel.",
       "mustShow": [
         "huge black smoke creature",
-        "many small round eyes",
-        "thin gold lines inside the smoke"
+        "many small round glowing eyes",
+        "thin gold lines inside the smoke",
+        "sad, lost look"
       ],
       "mustNotShow": [
         "blood",
         "sharp teeth",
+        "people"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "vorn-little",
+      "out": "assets/adventures/dark-wizard/vorn-little.webp",
+      "references": [
+        "assets/adventures/dark-wizard/vorn.webp"
+      ],
+      "prompt": "Little Vorn: the dragon from the reference as he was when he was young, full body, on a plain warm cream background. A small, thin, soft-grey dragon no bigger than a big dog, with a round young face, big silver eyes, short horns, small grey wings with one old hole in the left one, and no lightning at all. He looks frightened and very tired.",
+      "mustShow": [
+        "one small grey dragon with a round young face",
+        "big frightened silver eyes",
+        "small wings"
+      ],
+      "mustNotShow": [
+        "lightning",
+        "storm clouds",
+        "a huge or evil dragon",
         "people"
       ],
       "status": "pending",
@@ -138,16 +188,17 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Jet in his last form, Flying Jet, full body from the side, wings wide open, on a plain warm cream background: the same red-orange dragon as in the references, with cream belly, cream horns and amber eyes and Grandma’s old brown saddle, but his leaf-green wings are now much bigger, as big as Pip’s. Across the left wing runs one bright line of gold shaped like lightning, where a wound has healed.",
+      "prompt": "Jet in his last form, full body from the side, wings wide open, on a plain warm cream background: the same red-orange dragon as in the references, with cream belly, cream horns, amber eyes and Grandma’s old brown saddle, but his leaf-green wings are now much bigger, as big as Pip’s. Across his LEFT wing runs one bright line of gold shaped like lightning, where a wound has healed.",
       "mustShow": [
-        "Jet with very large open green wings",
+        "Jet with very large open leaf-green wings",
         "one gold lightning-shaped line on the left wing",
         "brown saddle"
       ],
       "mustNotShow": [
         "other dragons",
         "people",
-        "a hole in the wing"
+        "a hole in the wing",
+        "black burns"
       ],
       "status": "pending",
       "attempts": 0,
@@ -161,15 +212,39 @@
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "The edge of a cloud high in a bright blue sky, where the cloud just stops. Far below is one very small round cloud with a red flag. Jet hovers in the air and has caught Artus by one foot with his claw; Artus hangs head down, his hair and red scarf hanging, both of them wide-eyed and out of breath. Behind them, the white towers of the school.",
+      "prompt": "The Long Drop: the edge of a green grassy cloud high in a bright blue sky, where the cloud just stops. Far, far below, straight down, is one very small round white cloud with a red flag. Jet stands at the edge with Artus in the saddle; Jet looks down with a happy, wild grin and is ready to jump, but Artus holds on to the saddle with both hands and stares down, his face pale. Behind them, far away, the white towers of the school.",
       "mustShow": [
-        "Artus hanging head down",
-        "Jet holding him by one boot",
-        "small cloud with a red flag far below"
+        "Jet at the edge of the cloud, happy",
+        "Artus in the saddle, scared, holding on",
+        "very small cloud with a red flag far below"
       ],
       "mustNotShow": [
         "Pip",
-        "blood"
+        "other people",
+        "falling"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mf-drop-c",
+      "out": "assets/adventures/dark-wizard/mf-drop-c.webp",
+      "references": [
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/mf-drop-a.webp"
+      ],
+      "prompt": "High in the white and blue air at the Long Drop. Jet has just caught Artus by one boot with his claw. Artus hangs under him head down, hair, red scarf and cape hanging, and both of them have wide eyes and open mouths and are out of breath. The small round cloud with the red flag is now quite close below them.",
+      "mustShow": [
+        "Artus hanging head down",
+        "Jet holding him by one boot",
+        "small cloud with a red flag below"
+      ],
+      "mustNotShow": [
+        "Pip",
+        "blood",
+        "other people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -183,14 +258,15 @@
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Night at the School in the Clouds. Artus sits awake on the edge of his bed in a small tower room, worried, and looks out of the window. Outside in the dark, a little way off, floats a small cloud with red and gold lights and a great wheel. Far to the side, tiny and alone, Jet practises turns under the moon.",
+      "prompt": "Night in a small round tower room at the School in the Clouds. Artus, in a white night shirt, sits awake on the edge of his bed, worried and ashamed, and looks at the window. Outside in the dark, a little way off, floats a small cloud with tiny red and gold lights and a great wheel. On the other side of the sky, tiny and alone under the moon, Jet practises his turn.",
       "mustShow": [
-        "Artus awake in bed",
-        "small cloud with red and gold lights and a great wheel through the window",
+        "Artus awake on his bed in a white night shirt",
+        "small far cloud with red and gold lights through the window",
         "Jet tiny and alone in the night sky"
       ],
       "mustNotShow": [
-        "other children"
+        "other children",
+        "armour"
       ],
       "status": "pending",
       "attempts": 0,
@@ -206,17 +282,18 @@
         "assets/adventures/dark-wizard/tom.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Midnight. A wonderful fair on a small cloud at the end of the school’s white bridge: red tents and gold tents, a huge great wheel up to the stars, wooden horses that run in a circle on nothing but air, hundreds of small lights. It is completely empty. On the bridge stand Artus, Mila, Dex, Kai and very small Tom in night clothes and look at it, amazed.",
+      "prompt": "Midnight. A wonderful fair on a small green cloud at the end of the school’s white bridge: red tents and gold tents, a huge great wheel up to the stars, wooden horses in red, gold and white that run in a circle on nothing but air, hundreds of small lights in the grass. It is completely empty. On the bridge, seen from behind, stand five children and look at it, amazed: Artus, Mila, tall Dex, small Kai and very small Tom.",
       "mustShow": [
         "fair with red and gold tents",
         "great wheel",
         "wooden horses running on air",
-        "five children on a bridge",
-        "nobody else at the fair"
+        "exactly five children on the bridge",
+        "nobody at the fair"
       ],
       "mustNotShow": [
         "Jet",
         "Pip",
+        "Merry",
         "readable writing"
       ],
       "status": "pending",
@@ -234,16 +311,18 @@
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "At the fair at night. Merry kneels in the grass in front of little Tom. Tom holds a tiny glass bottle to his mouth, and a thin soft black smoke comes out with his words and goes into the bottle. Merry holds a cork ready and smiles kindly. Behind them Mila, Dex and Artus watch; Kai steps back, his face white.",
+      "prompt": "At the fair at night. Merry kneels in the grass in front of very small Tom and holds out one empty glass bottle to him with a kind smile. Tom looks down at his shoes, shy, his mouse in his pocket. Mila and Dex stand close and watch, curious; Artus stands next to Kai, and Kai has taken a step back with a worried face.",
       "mustShow": [
-        "Tom whispering black smoke into a small bottle",
-        "Merry kneeling with a cork",
-        "Kai stepping back, afraid",
-        "Artus"
+        "Merry kneeling with an empty bottle",
+        "Tom looking at his shoes",
+        "Kai stepping back, worried",
+        "Artus",
+        "Mila and Dex"
       ],
       "mustNotShow": [
         "Jet",
-        "Pip"
+        "Pip",
+        "black smoke outside the bottles"
       ],
       "status": "pending",
       "attempts": 0,
@@ -259,12 +338,12 @@
         "assets/adventures/dark-wizard/merry.webp",
         "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "At the top of the great wheel at night, Mila and Dex throw up their arms and scream with joy, silver tickets in their hands. Far below, small, Artus stands at a fence next to Kai and holds on to it hard, watching them; Merry stands behind him.",
+      "prompt": "At the top of the great wheel at night, Mila and Dex throw up their arms and shout with joy, a silver ticket in each hand. Far below, small, Artus stands at a wooden fence next to Kai and holds on to the fence hard; Merry stands behind him and looks at him.",
       "mustShow": [
-        "Mila and Dex on the great wheel with arms up",
-        "Artus at the fence below",
-        "Kai",
-        "Merry"
+        "Mila and Dex on the great wheel with their arms up",
+        "Artus at the fence below, holding on",
+        "Kai next to him",
+        "Merry behind him"
       ],
       "mustNotShow": [
         "Jet",
@@ -280,14 +359,15 @@
       "references": [
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "A dark school corridor at the top of long stairs. Small Kai stands in front of a big door with warm light under it. His hand is raised to knock, one finger away from the door, and he does not dare. Big shadows on the wall.",
+      "prompt": "A dark school corridor at the top of long stairs. Small Kai stands in front of a big wooden door with warm light under it. His hand is up to knock, one finger away from the door, and he does not dare. His shadow on the wall is very big.",
       "mustShow": [
         "Kai with a raised hand in front of a door",
         "light under the door"
       ],
       "mustNotShow": [
         "Lady Gold",
-        "other children"
+        "other children",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -299,21 +379,20 @@
       "references": [
         "assets/enemies/approved-20261213/lion.png",
         "assets/enemies/approved-20261213/rhino.png",
-        "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/tom.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "A funny, wild morning in front of the School in the Clouds. Two boys slide down a roof on a dinner plate. A small girl has put her whole head into the mouth of the old golden lion; the lion sits very still and looks at Artus for help. The big rhino in bronze armour hides behind a wall from Tom’s tiny mouse. Dex stands on a table and sings.",
+      "prompt": "A funny, wild morning in front of the School in the Clouds. Two boys slide down a roof on one big dinner plate, laughing. A small girl has put her whole head into the mouth of the old golden lion; the lion sits very still and looks at Artus for help. The big rhino in bronze armour hides behind a wall from Tom’s tiny brown mouse. Artus looks at all of it, worried.",
       "mustShow": [
         "girl with her head in the lion’s mouth",
         "worried lion looking at Artus",
-        "boys on a plate on the roof",
-        "Dex singing on a table",
-        "rhino hiding from a mouse"
+        "two boys on a plate on the roof",
+        "rhino hiding from a tiny mouse"
       ],
       "mustNotShow": [
         "blood",
-        "Jet"
+        "Jet",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
@@ -323,19 +402,42 @@
       "id": "mf-brave-b",
       "out": "assets/adventures/dark-wizard/mf-brave-b.webp",
       "references": [
+        "assets/adventures/dark-wizard/kai.webp"
+      ],
+      "prompt": "Night. Artus and small Kai, in night clothes, go down a long, dark, winding stone staircase with one candle. They have stopped and listen, worried, their heads turned to a warm line of light under a door far below.",
+      "mustShow": [
+        "Artus and Kai on dark stairs with a candle",
+        "line of light under a door far below",
+        "worried, listening faces"
+      ],
+      "mustNotShow": [
+        "animals",
+        "Dex",
+        "Jet",
+        "armour"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mf-brave-d",
+      "out": "assets/adventures/dark-wizard/mf-brave-d.webp",
+      "references": [
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/sc-dex-a.webp",
         "assets/enemies/approved-20261213/lion.png"
       ],
-      "prompt": "Night in the warm animal house. Button, the baby hippo with a pink flower, lies tired next to her pool. Small Kai sits on an old chair, gives her a bottle of milk and sings softly; her nose is in his hand. Artus stands next to them, sad and thoughtful. The old lion watches with one eye open.",
+      "prompt": "Night in the warm animal house. Small Kai sits on Dex’s old chair, gives Button, the baby hippo with a pink flower, a bottle of milk and sings softly; her nose is in his hand and her eyes are closing. Artus stands next to them, sad and thoughtful. The old golden lion watches with one eye open. Both boys wear night clothes.",
       "mustShow": [
         "Kai feeding Button the baby hippo",
-        "Artus",
+        "Artus, thoughtful",
         "old lion with one eye open"
       ],
       "mustNotShow": [
         "Dex",
-        "Jet"
+        "Jet",
+        "armour"
       ],
       "status": "pending",
       "attempts": 0,
@@ -348,17 +450,17 @@
         "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "Oren’s room full of books at breakfast. Old Max has jumped up, angry and hurt, his chair fallen behind him, and points at Oren. Oren sits very small under his big hat, a cup in his hand, tea running over his fingers. Artus and Kai stand by the door, next to a small full grey bag on the floor.",
+      "prompt": "Oren’s room full of books at breakfast. Oren sits very still under his big hat; his cup has stopped in the air, and hot tea runs over his hand, and he does not notice it. Old Max, across the table, stares at him. Artus and small Kai stand by the door, next to a small, full, grey bag on the floor.",
       "mustShow": [
-        "Max standing, angry",
-        "fallen chair",
-        "Oren small and sorry with a tea cup",
-        "Artus and Kai",
-        "small full grey bag by the door"
+        "Oren frozen with a cup, tea running over his hand",
+        "Max staring at him",
+        "Artus and Kai by the door",
+        "small full grey bag on the floor"
       ],
       "mustNotShow": [
         "Jet",
-        "Pip"
+        "Pip",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -372,16 +474,17 @@
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Behind a tall white tower on a green cloud by day. Jet, very tired, with small cuts on his legs and rough wings, proudly shows Artus a curved line he drew in the mud with his claw. The clean brown saddle lies next to him. Artus looks at the line and at Jet’s wings, ashamed, and cannot say anything.",
+      "prompt": "Behind a tall white tower on the green cloud by day. Jet, very tired, with small cuts on his legs and rough edges on his wings, proudly shows Artus one long curved line that he has drawn in the mud with his claw. The very clean brown saddle lies next to him. Artus looks at Jet’s wings, ashamed, and cannot say anything.",
       "mustShow": [
         "Jet tired but proud",
-        "curved line drawn in the mud",
+        "one long curved line in the mud",
         "Artus ashamed",
-        "brown saddle"
+        "clean brown saddle"
       ],
       "mustNotShow": [
         "Pip",
-        "other children"
+        "other children",
+        "blood"
       ],
       "status": "pending",
       "attempts": 0,
@@ -394,16 +497,18 @@
         "assets/adventures/dark-wizard/merry.webp",
         "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "Inside the biggest tent of the fair: shelves and shelves up into the dark, with thousands of small and big glass bottles, a little black smoke moving in each. Artus holds his ear to one bottle, surprised. Merry sits on the floor, eating an apple, with one boot on a small grey locked box; next to him one candle.",
+      "prompt": "Inside the biggest tent of the fair at night: shelves over shelves up into the dark, with thousands of small and big glass bottles, a little black smoke moving in each. Artus holds one bottle to his ear, surprised. Merry sits on the floor, eating an apple, with one boot on his small grey box; next to him burns one candle.",
       "mustShow": [
         "thousands of bottles on high shelves",
         "Artus listening to a bottle",
         "Merry on the floor with an apple",
-        "grey box under his boot"
+        "grey box under his boot",
+        "one candle"
       ],
       "mustNotShow": [
         "readable writing",
-        "other children"
+        "other children",
+        "Jet"
       ],
       "status": "pending",
       "attempts": 0,
@@ -414,17 +519,22 @@
       "out": "assets/adventures/dark-wizard/mf-mirror-b.webp",
       "references": [
         "assets/adventures/dark-wizard/merry.webp",
-        "assets/adventures/dark-wizard/mf-mirror-a.webp"
+        "assets/adventures/dark-wizard/mf-mirror-a.webp",
+        "assets/adventures/dark-wizard/mf-drop-a.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "In the same tent, a tall old mirror with a gold edge. In the mirror a small Artus falls through white clouds. The real Artus stands in front of it, shocked. Merry sits next to him like a friend and holds up one small empty bottle that shines in the candle light.",
+      "prompt": "In the same tent of bottles stands a mirror as tall as a door with a gold edge. Artus stands in front of it, shocked. In the mirror you see Artus on Jet’s back at the edge of the cloud, with his eyes closed and his hands open. Merry sits on the ground next to the real Artus like a friend, one small empty bottle in his hand.",
       "mustShow": [
-        "tall mirror showing Artus falling",
-        "Artus in front of the mirror",
-        "Merry holding up an empty bottle"
+        "tall mirror with a gold edge",
+        "in the mirror: Artus on Jet with closed eyes and open hands",
+        "the real Artus, shocked",
+        "Merry with an empty bottle"
       ],
       "mustNotShow": [
         "Jet outside the mirror",
-        "other children"
+        "other children",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -440,16 +550,18 @@
         "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "The green cloud in front of the school by day, children painting boards and washing animals; all have stopped and are looking. In the middle Artus shouts at Jet, red with anger. Jet, with the saddle on, has lowered his big head; his face is hurt and sad.",
+      "prompt": "The green cloud in front of the school by day; children paint boards and wash animals, flags in the wind. In the middle stands Jet with the saddle on and has put his big head down next to Artus’s ear, to ask him something very softly and kindly. Artus looks at his boots, and his face is getting red. Dex and Mila have turned to look at them.",
       "mustShow": [
-        "Artus shouting",
-        "Jet with lowered head, sad",
-        "children looking",
-        "Dex and Mila"
+        "Jet with his head next to Artus’s ear, kind",
+        "Artus with a red face looking down",
+        "Dex and Mila looking",
+        "children painting boards"
       ],
       "mustNotShow": [
         "Pip",
-        "smoke from Jet’s nose"
+        "shouting",
+        "smoke from Jet’s nose",
+        "Kai"
       ],
       "status": "pending",
       "attempts": 0,
@@ -459,21 +571,22 @@
       "id": "mf-bottle-b",
       "out": "assets/adventures/dark-wizard/mf-bottle-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/merry.webp",
-        "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/mf-lights-a.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
-        "assets/evolution/jet-stage-2.webp"
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/mf-lights-a.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Night at the edge of the fair, at the edge of the sky. Artus runs along the top of a fence with his arms out, laughing, not looking down. Behind him Merry holds a small bottle with thick black smoke and one thin bright line of gold in it. Kai sits in the grass, sad. Far away, on top of the last tower, small and dark red, Jet lies and waits.",
+      "prompt": "Night. Artus, in a dark-blue coat and his red scarf, stands alone at the bottom of a stone staircase between two ways. On the right a dark, empty white bridge leads to a far tower, and on top of it lies Jet, small and dark red, with his back to us. On the left, behind a shut gate, are the warm red and gold lights and the great wheel of the fair. Artus cannot decide.",
       "mustShow": [
-        "Artus balancing on a fence, laughing",
-        "bottle with black smoke and a gold line",
-        "Kai sad in the grass",
-        "Jet small on a far tower"
+        "Artus alone in the middle",
+        "dark bridge and far tower with Jet on the right",
+        "gate and fair lights on the left"
       ],
       "mustNotShow": [
-        "Pip"
+        "Merry",
+        "Kai",
+        "Pip",
+        "armour"
       ],
       "status": "pending",
       "attempts": 0,
@@ -487,14 +600,15 @@
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Morning sun over the school. Artus has jumped off a high tower with his hands in his pockets, whistling, with no dragon under him. Jet dives after him with wide, frightened eyes and reaches for his coat.",
+      "prompt": "Early morning on top of the highest white tower. Jet lies there with tired red eyes and looks up, full of hope. Artus comes up the last two steps at once, whistling, his hands in his pockets, with a big careless smile. Behind them the sun comes up over the clouds.",
       "mustShow": [
-        "Artus falling happily with hands in his pockets",
-        "Jet diving after him, frightened"
+        "Jet lying down, tired, hopeful",
+        "Artus whistling with his hands in his pockets",
+        "morning sun over clouds"
       ],
       "mustNotShow": [
         "Pip",
-        "a fall to the ground"
+        "other people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -509,11 +623,12 @@
         "assets/adventures/dark-wizard/old-green-dragon.webp",
         "assets/adventures/dark-wizard/mf-drop-a.webp"
       ],
-      "prompt": "The Long Drop: Jet makes a perfect landing on the small cloud with a red flag in his teeth. Artus stands on the saddle with his arms out and does not hold on; he waves to the children on the big cloud above and does not look at Jet. Jet looks back at him, hoping. The old green dragon with one eye watches, serious.",
+      "prompt": "The Long Drop by day. Jet flies steeply down, working hard, and looks back at Artus. Artus stands up on the saddle with his arms out wide, singing, holds on to nothing and looks somewhere else. Below, the small round cloud with the red flag. On the edge of the big cloud above, many children cheer, and the old green dragon with one eye watches, serious.",
       "mustShow": [
-        "Artus standing on the saddle, waving",
-        "Jet with a red flag in his teeth looking at Artus",
-        "old one-eyed green dragon"
+        "Artus standing on the saddle with his arms out",
+        "Jet looking back at him",
+        "small cloud with a red flag",
+        "old one-eyed green dragon watching"
       ],
       "mustNotShow": [
         "Pip"
@@ -533,16 +648,15 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/tom.webp",
         "assets/enemies/approved-20261213/rhino.png",
-        "assets/adventures/dark-wizard/sc-letter-a.webp",
-        "assets/adventures/dark-wizard/sc-letter-b.webp"
+        "assets/adventures/dark-wizard/sc-letter-a.webp"
       ],
-      "prompt": "The start of the Cloud Race through golden rings over the clouds. Artus stands on Jet’s back, far ahead, waving. Behind: Mila on a board of cloud pulled by a big white owl; tiny Tom in a soup pot carried by ten blue birds; Dex on a big board next to the rhino in bronze armour, who screams with his eyes shut. Kai, with a helmet, sits low on a small wooden board and holds on with both hands.",
+      "prompt": "The Cloud Race has begun, over the clouds and through golden rings. Artus stands on Jet’s back, far ahead, waving, without a helmet. Behind him: Mila on a small board made of cloud, pulled by a big white owl; tiny Tom in a soup pot carried by ten blue birds; tall Dex on a big board next to the rhino in bronze armour, who screams with his eyes shut. Last comes small Kai with a helmet, low on a little wooden board, holding on with both hands.",
       "mustShow": [
-        "Artus standing on Jet",
-        "Mila on a cloud board with a white owl",
+        "Artus standing on Jet, waving",
+        "Mila on a cloud board pulled by a white owl",
         "Tom in a soup pot with blue birds",
         "screaming rhino on a board with Dex",
-        "Kai with a helmet on a wooden board"
+        "Kai with a helmet on a small wooden board"
       ],
       "mustNotShow": [
         "Pip",
@@ -560,16 +674,18 @@
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "High in the sky. On the right, a long gold string shines in the sun: the finish. On the left, a huge black thunder cloud with lightning inside; Artus on Jet flies right into it. In front of the gold string, Kai on his small wooden board, with his helmet, has stopped and looks back at the black cloud, worried.",
+      "prompt": "High in the sky, the last part of the race. In front is a huge black thunder cloud with lightning deep inside; little red flags show a way all around it. Kai with his helmet, on his small wooden board, is ahead and follows the flags. Artus on Jet has stopped and points straight at the black cloud with a grin; Jet looks at it, afraid.",
       "mustShow": [
-        "gold string across the sky",
-        "black cloud with lightning",
-        "Artus and Jet flying into it",
-        "Kai on his board looking back"
+        "huge black cloud with lightning inside",
+        "little flags leading around it",
+        "Artus on Jet pointing at the cloud",
+        "Jet afraid",
+        "Kai ahead on his board"
       ],
       "mustNotShow": [
         "Pip",
-        "other children"
+        "other children",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -582,16 +698,18 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Inside a black thunder cloud with rain. A bright white line of lightning comes at Artus; Jet throws up his left wing in front of him like a door. Artus looks at the lightning as if it was beautiful, not afraid at all.",
+      "prompt": "Inside the black thunder cloud: heavy rain, darkness, and flashes of lightning far to the left and far to the right. Artus sits on Jet with shining eyes and stretches out a hand, as if it was all beautiful. Jet flies hard, his eyes wide with fear, and looks for the way out.",
       "mustShow": [
-        "Jet’s wing raised in front of Artus",
-        "lightning",
-        "Artus not afraid"
+        "Jet flying in a dark storm, afraid",
+        "Artus delighted, not afraid",
+        "lightning on both sides",
+        "rain"
       ],
       "mustNotShow": [
         "blood",
         "Pip",
-        "Kai"
+        "Kai",
+        "burned wing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -607,17 +725,18 @@
         "assets/adventures/dark-wizard/old-green-dragon.webp",
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "Jet lies in the grass on the green cloud. The left wing is black at one side with a hole as big as a plate, half covered with a wet white sheet that old Max puts over it with great care. The old green dragon looks at the wing. Kai sits next to two pieces of a broken board and hides his face. Artus stands in front of Jet with an empty, curious face. Jet looks at him with one eye, full of tears.",
+      "prompt": "Jet lies in the grass on the green cloud. His LEFT wing is burned black at one side with a hole as big as a plate; old Max puts a wet white sheet over it with great care, but the hole can still be seen. The old green dragon looks at the wing. Kai sits next to the two pieces of his broken board. Artus stands in front of Jet, his hair wet from the rain, with an empty, only curious face. Jet looks up at him with one eye, waiting.",
       "mustShow": [
-        "Jet lying down with a burned wing",
+        "Jet lying down with a burned left wing",
         "Max with a white sheet",
-        "Artus with no feeling in his face",
-        "Kai hiding his face",
-        "broken board"
+        "Artus with an empty face",
+        "Kai with a broken board",
+        "old green dragon"
       ],
       "mustNotShow": [
         "blood",
-        "bones"
+        "bones",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
@@ -633,17 +752,17 @@
         "assets/adventures/dark-wizard/sc-dex-a.webp",
         "assets/enemies/approved-20261213/lion.png"
       ],
-      "prompt": "The animal house in the evening. Jet stands on shaking legs on a bed of dry grass, his left wing under a white sheet, and says no; he is afraid but looks right at Artus. Artus stands at the open door with a silver ticket, not sad, only surprised. Button the baby hippo looks up at Jet; the old lion watches.",
+      "prompt": "The animal house in the evening. Jet lies on a bed of dry grass, his LEFT wing under a white sheet, weak and sad. Button the baby hippo lies next to him with her nose on his foot, and the old golden lion sits by them. Artus stands in the open door in his dark-blue coat with a happy smile and holds up a silver ticket. Jet looks at him.",
       "mustShow": [
-        "Jet standing up to Artus",
-        "white sheet on the left wing",
-        "Artus with a silver ticket",
+        "Jet lying down with a white sheet on his left wing",
+        "Artus at the door with a silver ticket, smiling",
         "Button",
         "old lion"
       ],
       "mustNotShow": [
         "Pip",
-        "Kai"
+        "Kai",
+        "Dex"
       ],
       "status": "pending",
       "attempts": 0,
@@ -659,17 +778,19 @@
         "assets/adventures/dark-wizard/sc-dex-a.webp",
         "assets/enemies/approved-20261213/lion.png"
       ],
-      "prompt": "Rainy night at the animal house. Pip’s huge orange head fills the whole door and keeps it warm inside; his back is outside in the rain. Jet sleeps next to him, peaceful, his wing under a white sheet, Button at his feet. Pip looks at Jet with love and a little sadness. The old lion looks at Pip.",
+      "prompt": "A rainy night at the animal house. Pip’s huge orange head fills the whole door and keeps it warm inside; his back is outside in the rain. Jet lies close to him, very sad, his LEFT wing under a white sheet, and Pip looks at him with love. Button sleeps at Jet’s feet. The old golden lion looks at Pip.",
       "mustShow": [
-        "Pip’s head filling the door",
+        "Pip’s huge head filling the door",
         "rain outside",
-        "Jet asleep",
-        "Button",
+        "Jet, sad",
+        "white sheet on Jet’s left wing",
+        "Button asleep",
         "old lion"
       ],
       "mustNotShow": [
         "Artus",
-        "Kai"
+        "Kai",
+        "Dex"
       ],
       "status": "pending",
       "attempts": 0,
@@ -685,17 +806,19 @@
         "assets/adventures/dark-wizard/sk-hatch-a.webp",
         "assets/adventures/dark-wizard/nf-wing-b.webp"
       ],
-      "prompt": "Grandma’s garden with the apple tree. She has carried her kitchen outside: a table, a big steaming pot on a fire, three chairs. Grandma, the old pink dragon, spreads green honey with a big spoon on Jet’s black left wing. Jet pulls a face. Sunny, the little gold dragon, puts a gold button on Jet’s nose. Kai sits on a chair. A big farm cart stands behind them.",
+      "prompt": "Grandma’s garden with the apple tree by day. She has carried her kitchen outside: a table, three chairs and a big steaming pot on a fire. Grandma, the old pink dragon with glasses, spreads hot green honey with a big spoon on Jet’s burned LEFT wing, and Jet pulls a face. Sunny, the little gold dragon, puts a gold button on Jet’s nose. Kai sits on a chair. Behind them stands a big old wooden farm cart with four wheels, as big as a boat, full of blankets.",
       "mustShow": [
         "Grandma with a big spoon of green honey",
-        "Jet’s hurt wing",
-        "steaming pot in the garden",
+        "Jet’s hurt left wing",
+        "steaming pot on a fire in the garden",
         "Sunny with a gold button",
-        "Kai"
+        "Kai on a chair",
+        "big old wooden cart with blankets"
       ],
       "mustNotShow": [
         "Artus",
-        "Gus"
+        "Gus",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
@@ -705,18 +828,19 @@
       "id": "nf-kitchen-b",
       "out": "assets/adventures/dark-wizard/nf-kitchen-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/mh-wall-a.webp"
+        "assets/adventures/dark-wizard/bramble.webp"
       ],
-      "prompt": "A memory, in soft blue winter light: a young pink dragon, Grandma when she was young, without glasses, flies over a high ice mountain at night with a laughing girl with wild brown hair on her back. Thick heavy ice grows on the dragon’s wing, and her face is full of pain; the girl does not see it.",
+      "prompt": "A memory, in soft blue winter light: a beautiful young pink dragon, Grandma when she was young, without glasses and without a scarf, flies at night to a high mountain of ice. On her back sits Bramble, now about sixteen, with the same wild brown hair, and laughs with her arms in the air. The first thin ice shines on the edge of the dragon’s wing; the dragon has seen it and looks worried, but the girl has not.",
       "mustShow": [
-        "young pink dragon",
-        "laughing girl with wild brown hair",
-        "ice on one wing",
-        "ice mountain at night"
+        "young pink dragon flying at night",
+        "laughing teenage girl with wild brown hair on her back",
+        "first ice on one wing",
+        "mountain of ice"
       ],
       "mustNotShow": [
         "Artus",
         "Jet",
+        "Pip",
         "glasses",
         "blood"
       ],
@@ -732,17 +856,18 @@
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "At the fair at night it is quiet and strangely empty of joy. Artus sits on the great wheel at the top with a stick of pink sugar and a blank face. Below, children with silver tickets sit in the grass and stare at the lights. Mila does a puzzle with the pieces in all the wrong places. Dex stands with his hands in his pockets.",
+      "prompt": "The fair at night, bright, but strangely without joy. In front, Artus in his dark-blue coat sits high up on the great wheel with a stick of pink sugar and a blank face. Below, children with silver tickets sit here and there in the grass and stare at the lights. Mila does a big puzzle and has put the pieces in all the wrong places. Tall Dex stands with his hands in his pockets.",
       "mustShow": [
-        "Artus with pink sugar, blank face",
+        "Artus on the wheel with pink sugar, blank face",
         "children sitting and staring",
         "Mila with a wrong puzzle",
-        "Dex"
+        "Dex with his hands in his pockets"
       ],
       "mustNotShow": [
         "laughing children",
         "Jet",
-        "Pip"
+        "Pip",
+        "Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -752,19 +877,19 @@
       "id": "nf-letter-b",
       "out": "assets/adventures/dark-wizard/nf-letter-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/merry.webp",
-        "assets/adventures/dark-wizard/mf-mirror-a.webp"
+        "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "In the tent of bottles, by candle light. Artus holds an open letter and stands in front of Merry, very serious like a detective. Merry, a bottle at his ear, looks at him in surprise, and for the first time there is something soft and frightened in his face.",
+      "prompt": "Evening at the edge of the fair, under a string of small lights. Artus in his dark-blue coat reads an open letter, very serious, like a detective, with one finger on the page. Around him it is quiet; the red and gold tents and the great wheel behind him are out of focus.",
       "mustShow": [
-        "Artus with a letter",
-        "Merry surprised with a bottle at his ear",
-        "shelves of bottles",
-        "candle"
+        "Artus reading a letter, serious",
+        "fair lights behind him"
       ],
       "mustNotShow": [
         "readable writing",
-        "other children"
+        "Merry",
+        "other children",
+        "Jet",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
@@ -777,20 +902,21 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/nf-wing-b.webp"
+        "assets/adventures/dark-wizard/nf-wing-b.webp",
+        "assets/adventures/dark-wizard/nf-kitchen-a.webp"
       ],
-      "prompt": "Very early morning on the white bridge. Pip has just put down a big wooden farm cart lined with blankets. In it sit Grandma with a pot, Jet with green honey on his left wing, and Kai, who writes something down. Artus stands in front of Jet and talks to him with a calm face. Jet is very angry; thick smoke comes out of his nose.",
+      "prompt": "Very early morning on the white bridge, the sky still dark blue. The big old farm cart full of blankets has just been put down. In it sit Grandma with a pot, Jet with thick green honey on his LEFT wing, and Kai. Artus in his dark-blue coat stands right in front of Jet and speaks to him with a calm face. Jet listens, his eyes getting wide. Behind the cart stands big Pip.",
       "mustShow": [
         "farm cart with blankets",
-        "Jet angry with smoke",
-        "Artus calm",
-        "Kai writing",
-        "Grandma",
+        "Artus speaking, calm",
+        "Jet listening with wide eyes",
+        "Grandma with a pot",
+        "Kai",
         "Pip"
       ],
       "mustNotShow": [
-        "readable writing",
-        "Merry"
+        "Merry",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -802,21 +928,24 @@
       "references": [
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/max-new.webp",
-        "assets/adventures/dark-wizard/sk-hatch-a.webp",
-        "assets/adventures/dark-wizard/mf-lights-a.webp",
-        "assets/adventures/dark-wizard/nf-wing-b.webp"
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/tom.webp",
+        "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "Sunrise. Pip flies with the big farm cart in his claws; in it sit Grandma, Jet with his hurt wing, old Max, Kai and Artus. One small gold tail sticks out from under a blanket. Far ahead, small, the fair with its red and gold lights and the great wheel floats away over the sea.",
+      "prompt": "The first light of the morning. The small cloud with the fair is just pulling away from the white bridge, its ropes flying loose; a few steps of empty air are already between them. On the cloud, along a fence, many children stand in a row and wave happily, Mila and Dex among them, and tiny Tom waves from the great wheel. On the bridge Lady Gold in her night clothes stretches out her arms, Artus stands next to her, and Jet opens his wings, but the burned LEFT one hangs down.",
       "mustShow": [
-        "Pip carrying a cart in his claws",
-        "Grandma, Jet, Max, Kai and Artus in the cart",
-        "gold tail under a blanket",
-        "fair far away"
+        "fair cloud pulling away from the bridge",
+        "happy children waving in a row",
+        "Tom on the great wheel",
+        "Lady Gold stretching out her arms",
+        "Artus",
+        "Jet with one wing hanging down"
       ],
       "mustNotShow": [
-        "Lady Gold"
+        "Merry",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -831,21 +960,19 @@
         "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/sk-hatch-a.webp",
-        "assets/adventures/dark-wizard/bt-trap-b.webp",
-        "assets/adventures/dark-wizard/nf-leaves-b.webp"
+        "assets/adventures/dark-wizard/nf-kitchen-a.webp"
       ],
-      "prompt": "Night over a wide grey sea. In the flying farm cart sit Grandma, Jet, Max, Kai and Artus; Pip’s claws hold it from above. The small grey storm bird sits on the side of the cart and talks to Artus. Sunny looks out from under the blanket with a biscuit in her mouth.",
+      "prompt": "A grey evening over a wide grey sea, no land anywhere. Pip’s big claws carry the old farm cart through the air from above. In the cart sit Grandma, Jet with his hurt LEFT wing, old Max, Kai and Artus. Little gold Sunny looks out from under a blanket with big innocent eyes, and Grandma holds out a biscuit to her.",
       "mustShow": [
-        "small grey storm bird on the cart",
-        "Artus",
-        "Sunny with a biscuit",
-        "Grandma",
-        "Kai",
-        "Max",
-        "Jet"
+        "farm cart carried by Pip’s claws",
+        "Sunny looking out from under a blanket",
+        "Grandma with a biscuit",
+        "Artus, Kai, Max and Jet in the cart",
+        "grey sea"
       ],
       "mustNotShow": [
-        "Merry"
+        "Merry",
+        "land"
       ],
       "status": "pending",
       "attempts": 0,
@@ -860,18 +987,21 @@
         "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/sk-hatch-a.webp",
+        "assets/adventures/dark-wizard/bt-trap-b.webp",
         "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "An island of grey stone in the dark behind the end of the sky, with very close stars. A long, low house all of glass and mirrors goes from one side of the island to the other, with one single door. Behind it, the red and gold lights and the great wheel of the fair. In front of the door stand, small, Pip, Jet, Grandma, Max, Kai, Artus and Sunny.",
+      "prompt": "An island of grey stone in the dark, with very close stars. A long, low house all of glass and mirrors goes from one side of the island to the other, with one single small glass door. Behind it, the red and gold lights and the great wheel of the fair. In front of the door stand, small, seen from behind, Pip, Jet, Grandma, Max, Kai, Artus and little Sunny, and the small grey storm bird flies over them.",
       "mustShow": [
-        "long house made of mirrors with one door",
+        "long house of mirrors with one small door",
         "grey stone island",
         "fair lights behind it",
-        "the group in front of the door"
+        "the group in front of the door",
+        "small grey bird"
       ],
       "mustNotShow": [
         "readable writing",
-        "sun"
+        "sun",
+        "Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -887,16 +1017,18 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/mh-trail-b.webp"
       ],
-      "prompt": "Inside the House of Mirrors: a room with a green floor, every wall a mirror. Through open edges you can see other rooms with red, blue, white and yellow floors turning around each other like a giant puzzle cube. Artus sits on the floor and draws a plan on the back of a letter. Kai, Max, Grandma and Jet look over his shoulder. One lost sock lies on the floor.",
+      "prompt": "Inside the House of Mirrors: a room with a green floor, and every wall is a tall mirror. Past the open corners you see five more rooms that turn around each other like the parts of a giant puzzle cube, with a red, an orange, a blue, a white and a yellow floor. Artus sits on the green floor and draws a plan on the back of a letter. Kai, Max, Grandma and Jet look over his shoulder. One lost striped sock lies on the floor.",
       "mustShow": [
-        "room with mirror walls",
-        "coloured rooms turning like a puzzle cube",
+        "green floor and mirror walls",
+        "more rooms with red, orange, blue, white and yellow floors turning like a puzzle cube",
         "Artus drawing on paper",
-        "one sock on the floor"
+        "one striped sock"
       ],
       "mustNotShow": [
         "readable writing",
-        "Merry"
+        "Merry",
+        "Mila",
+        "Dex"
       ],
       "status": "pending",
       "attempts": 0,
@@ -908,17 +1040,18 @@
       "references": [
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/mh-trail-b.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "A huge mirror from floor to roof. In front of it stands big Pip, his head low. In the mirror is not big Pip but a very small orange dragon who sits alone on a green hill and looks up; high above him a red dragon with a boy on his back flies away. Jet puts his head against Pip’s side. Artus and Grandma stand near.",
+      "prompt": "A huge mirror from the floor to the roof in the room with the green floor. In front of it stands big Pip, his head low. In the mirror there is not big Pip but a very small orange dragon who sits alone on a green hill and looks up; high above him a red dragon with a boy on his back flies past. Jet and Artus stand next to the real Pip and look at him, surprised and worried.",
       "mustShow": [
-        "big Pip in front of a mirror, sad",
+        "big Pip in front of a mirror, head low",
         "small lonely orange dragon in the mirror",
-        "Jet comforting Pip",
-        "Artus"
+        "red dragon with a boy high up in the mirror",
+        "Jet and Artus next to Pip"
       ],
       "mustNotShow": [
-        "Merry"
+        "Merry",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -931,18 +1064,22 @@
         "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/max-new.webp",
-        "assets/adventures/dark-wizard/mh-trail-b.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "A room with a blue floor and books everywhere. Mila sits at a small desk, writes happily and does not look up. Behind her is a tall mirror that stays shut. Artus walks up and down, thinking; Kai looks at her page with worried eyes; Max stands behind him.",
+      "prompt": "A room of the House of Mirrors with a blue floor and books everywhere. Mila sits at a small desk, writes and smiles, and does not look up. Behind her is a tall mirror that stays shut. Kai looks at her page with worried eyes; Artus walks up and down, thinking; Max and Grandma stand behind them.",
       "mustShow": [
+        "blue floor",
         "Mila writing at a desk, smiling",
         "piles of books",
         "Artus thinking",
-        "Kai worried"
+        "Kai worried",
+        "tall shut mirror"
       ],
       "mustNotShow": [
         "readable writing",
-        "Dex"
+        "Dex",
+        "Tom",
+        "Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -952,21 +1089,22 @@
       "id": "mh-mila-b",
       "out": "assets/adventures/dark-wizard/mh-mila-b.webp",
       "references": [
-        "assets/adventures/jet-grows/jr-hop-b.webp",
-        "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/sk-hatch-a.webp",
-        "assets/adventures/dark-wizard/mh-trail-b.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "A room with a yellow floor full of gold paper, gold balls and a long gold necklace. Grandma, the old pink dragon, holds crying little Sunny in one arm and a small gold spoon in the other claw; she is a bit angry and very loving. Sunny cries big gold tears. Behind them a mirror door opens with soft light. Jet and Kai watch.",
+      "prompt": "A room of the House of Mirrors with a yellow floor, full of gold paper, gold balls and a long gold necklace that hangs from the roof. In the tall mirror you see Grandma’s kitchen at night: Grandma, sad, looks for something under every plate, and a little gold dragon lies in a small bed. In front of the mirror stand the real Grandma, Kai, Artus and Mila. Out of the blanket around Grandma’s shoulders look only two small gold horns.",
       "mustShow": [
-        "Grandma holding Sunny",
-        "small gold spoon",
-        "gold tears",
-        "gold things all around"
+        "yellow floor and gold things",
+        "mirror with Grandma searching her kitchen",
+        "little gold dragon in a bed in the mirror",
+        "two small gold horns under the blanket"
       ],
       "mustNotShow": [
-        "Merry"
+        "readable writing",
+        "Merry",
+        "gold spoon"
       ],
       "status": "pending",
       "attempts": 0,
@@ -978,18 +1116,21 @@
       "references": [
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/max-new.webp"
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "A theatre room: a stage with red curtains, and row after row of red seats, all empty. On the stage, in a gold suit, Dex gives a deep bow with a happy face. In the first row sit only small Kai, very sad, and old Max, thoughtful.",
+      "prompt": "A room of the House of Mirrors as big as a theatre, with an orange floor: a stage with red curtains, and row after row of red seats, all empty. On the stage, in a shining gold suit, tall Dex gives a deep bow with a happy face. In front of the first row stand small Kai, very sad, Artus, and old Max with his small full grey bag.",
       "mustShow": [
         "Dex bowing on a stage in a gold suit",
         "rows of empty red seats",
-        "Kai sad in the first row",
-        "Max"
+        "orange floor",
+        "Kai sad",
+        "Max with a full grey bag"
       ],
       "mustNotShow": [
         "Button",
-        "other people"
+        "an audience",
+        "readable writing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1000,17 +1141,20 @@
       "out": "assets/adventures/dark-wizard/mh-stage-b.webp",
       "references": [
         "assets/adventures/dark-wizard/max-new.webp",
-        "assets/adventures/dark-wizard/kai.webp"
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "On the edge of the stage sits old Max with an empty small grey bag in his hands, deeply touched. Kai puts Max’s things in a neat row on the stage: a sweater, a toothbrush, a shirt, socks, a little wooden dragon. Behind them a tall mirror with the fading picture of a dark man in a black coat. Artus watches.",
+      "prompt": "Behind the red curtains of the stage stands a tall mirror. In it a tall dark man in a black coat, with a black ring on his hand, looks out, and children run away from him. In front of it stands old Max, grey and still, one hand over his small full grey bag. Kai and Artus stand next to him; Artus looks at the bag.",
       "mustShow": [
-        "Max with an empty grey bag",
-        "Kai laying out a sweater, a toothbrush and a wooden dragon",
-        "mirror with a dark figure",
-        "Artus"
+        "mirror with a dark man in a black coat",
+        "Max frightened, his hand on a full grey bag",
+        "Artus looking at the bag",
+        "Kai"
       ],
       "mustNotShow": [
-        "Dex"
+        "Dex",
+        "readable writing",
+        "blood"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1019,17 +1163,23 @@
     {
       "id": "mh-wall-a",
       "out": "assets/adventures/dark-wizard/mh-wall-a.webp",
-      "references": [],
-      "prompt": "A room as white as snow with one tall mirror, ice around its edge. In the mirror stands Bramble, a very old woman with bright eyes and wild hair like a bush, still with one leaf in it, and puts her hand against the inside of the glass. Grandma, the old pink dragon, stands in front of it, crying and smiling, her claw on the glass. Artus holds Grandma’s other claw; his face is wet and he does not know why.",
+      "references": [
+        "assets/adventures/dark-wizard/bramble.webp",
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
+      ],
+      "prompt": "A room as white as snow with one tall mirror. In the mirror stands little Bramble with a leaf in her wild brown hair and looks out with bright, friendly eyes, as if she has just asked a question. Ice begins to grow over the edges of the glass. In front of it stands Grandma, the old pink dragon, very sad, with nothing to say. Artus holds Grandma’s claw.",
       "mustShow": [
-        "old woman with wild hair in the mirror",
-        "Grandma the pink dragon with her claw on the glass",
-        "Artus holding her claw, wet face",
-        "ice breaking"
+        "little girl with wild brown hair in the mirror",
+        "ice growing on the edges of the mirror",
+        "Grandma, sad",
+        "Artus holding her claw",
+        "white room"
       ],
       "mustNotShow": [
         "Jet",
-        "Pip"
+        "Pip",
+        "Kai",
+        "Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1039,22 +1189,20 @@
       "id": "mh-wall-b",
       "out": "assets/adventures/dark-wizard/mh-wall-b.webp",
       "references": [
-        "assets/adventures/jet-grows/jr-hop-b.webp",
-        "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/tom.webp",
-        "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/max-new.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "A completely dark room. A door has just opened, and in it stands Jet with a small green flame on his nose, very embarrassed. The green light falls on Artus, who carries sleepy little Tom on his back, and on Grandma. Behind Jet, Kai and old Max hold up their hands. A tiny brown mouse sits at the door.",
+      "prompt": "The door of a completely dark room. On the bright white floor in front of it sits one tiny brown mouse and looks into the dark. Artus stands at the edge of the dark with one hand in front of him, and behind him Grandma, the old pink dragon, holds on to his cape. In the black there is nothing to see at all.",
       "mustShow": [
-        "Jet with a green flame in a doorway, embarrassed",
-        "Artus carrying Tom",
-        "Grandma",
-        "Kai and Max with a hand up",
-        "tiny mouse"
+        "tiny brown mouse in front of a dark room",
+        "Artus with one hand out",
+        "Grandma holding his cape",
+        "deep darkness"
       ],
       "mustNotShow": [
-        "bright room"
+        "Tom",
+        "Jet",
+        "Kai",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1070,18 +1218,48 @@
         "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/mila.webp",
-        "assets/adventures/dark-wizard/mh-trail-b.webp"
+        "assets/adventures/dark-wizard/tom.webp",
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
       ],
-      "prompt": "The round room in the centre of the house. Small Kai stands in front of a door as high as a tower, eyes shut, fists tight, and shouts with all his strength. All the mirrors around him break and fall like silver rain. Behind him Pip, Jet, Grandma, Max, Artus, Dex and Mila hold their ears and stare at him, amazed.",
+      "prompt": "The big round room in the centre of the House of Mirrors. Small Kai, seen from behind, stands before a plain wooden door that is as high as a tower. Behind him the others hold their hands and claws over their ears because of the terrible noise: Pip, Jet, Grandma, Max, Artus, Mila, Dex in his gold suit and tiny Tom on Artus’s back, and behind them many smiling children.",
       "mustShow": [
-        "Kai shouting",
-        "huge door",
-        "mirrors breaking",
-        "the others amazed with hands on their ears"
+        "very high door",
+        "small Kai in front of it",
+        "the others with their hands over their ears",
+        "mirrors all around"
+      ],
+      "mustNotShow": [
+        "readable writing",
+        "Merry",
+        "broken glass"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mh-loud-c",
+      "out": "assets/adventures/dark-wizard/mh-loud-c.webp",
+      "references": [
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
+      ],
+      "prompt": "The same round room. Small Kai stands in front of the door that is as high as a tower, his eyes shut, his fists tight, and shouts with all his strength. All the mirrors around him break and fall like silver rain. Behind him Pip, Jet, Grandma, Max, Artus, Mila and Dex stare at him, amazed.",
+      "mustShow": [
+        "Kai shouting with closed eyes",
+        "mirrors breaking like silver rain",
+        "very high door",
+        "the others amazed"
       ],
       "mustNotShow": [
         "blood",
-        "readable writing"
+        "readable writing",
+        "Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1091,19 +1269,25 @@
       "id": "mh-loud-b",
       "out": "assets/adventures/dark-wizard/mh-loud-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/merry.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/tom.webp",
         "assets/adventures/dark-wizard/bt-trap-b.webp",
         "assets/adventures/dark-wizard/mf-mirror-a.webp"
       ],
-      "prompt": "In the tent with ten thousand bottles. Grandma, the old pink dragon, holds a very small old bottle that is almost all gold inside; its light shines on her face. In a dark corner stands a bottle as tall as a man, covered with ice, with the grey storm bird on top. In the door of the tent stands Merry with the grey box under his arm and one small bottle in his hand.",
+      "prompt": "The biggest tent of the fair, full of bottles. The group stands small in front of shelves that go up into the dark without an end, with ten thousand bottles of black smoke: Pip, Jet, Grandma, Max, Kai and Artus with Tom on his back. In a dark corner stands one bottle as tall as a man, covered with ice, and the small grey storm bird sits on top of it.",
       "mustShow": [
-        "Grandma with a small golden bottle",
-        "tall bottle covered with ice and the storm bird on it",
-        "Merry in the door with a grey box"
+        "endless shelves of bottles",
+        "the small group in front",
+        "tall bottle covered with ice",
+        "small grey bird on top of it"
       ],
       "mustNotShow": [
         "readable writing",
-        "other children"
+        "Merry",
+        "broken bottles"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1117,17 +1301,18 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/mf-mirror-a.webp"
       ],
-      "prompt": "In the tent, close together: Grandma looks over her glasses right into Merry’s face, sad and kind. Merry holds the grey box tight against his chest with white hands and suddenly looks like a small lost boy. Kai and Artus stand next to them. Golden light from the small bottle in Grandma’s claw.",
+      "prompt": "In the tent of bottles, close together: Grandma looks over her glasses into Merry’s face, sad and kind; in her claw shines a very small old bottle that is almost all gold inside. Merry holds his grey box under one arm, puzzled, not angry. Kai and Artus stand next to Grandma.",
       "mustShow": [
         "Grandma looking into Merry’s face",
-        "Merry holding a grey box tight, lost",
-        "golden light",
-        "Kai",
-        "Artus"
+        "very small bottle with golden light",
+        "Merry with a grey box, puzzled",
+        "Kai and Artus"
       ],
       "mustNotShow": [
         "Jet",
-        "Pip"
+        "Pip",
+        "readable writing",
+        "broken bottles"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1137,12 +1322,37 @@
       "id": "mh-merry-b",
       "out": "assets/adventures/dark-wizard/mh-merry-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/fear-beast.webp"
+        "assets/adventures/dark-wizard/merry.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/mf-mirror-a.webp"
       ],
-      "prompt": "The big tent has broken open like an egg under the stars. The tall shelves have fallen against each other like dominoes, and broken bottles lie everywhere. Out of all the black smoke stands up the huge fear beast, as high as a tower, with hundreds of sad eyes. Pip holds his wings over his friends on the ground. In front, at Artus’s boot, lies one small whole bottle with black smoke and a gold line.",
+      "prompt": "In the tent of bottles Grandma, the old pink dragon, and Merry pull at the same very small golden bottle, one from each side, and neither of them lets go. Merry’s foot has just slipped, and the little grey box slides out from under his arm. Behind him the first high shelf full of bottles begins to lean. Max throws up his hands and shouts a warning.",
+      "mustShow": [
+        "Grandma and Merry both pulling one small golden bottle",
+        "grey box slipping",
+        "high shelf beginning to lean",
+        "Max shouting"
+      ],
+      "mustNotShow": [
+        "readable writing",
+        "the beast",
+        "broken bottles"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "mh-merry-d",
+      "out": "assets/adventures/dark-wizard/mh-merry-d.webp",
+      "references": [
+        "assets/adventures/dark-wizard/fear-beast.webp",
+        "assets/adventures/dark-wizard/mf-mirror-a.webp"
+      ],
+      "prompt": "The big tent has broken open like an egg under the stars. The tall shelves lie over each other, and broken bottles are everywhere. Out of all the black smoke stands up the huge fear beast, as high as a tower. Pip holds his big wings over his friends on the ground. In front, at Artus’s boot, lies one small bottle that is not broken, with black smoke and one thin gold line in it.",
       "mustShow": [
         "huge black smoke beast with many eyes",
-        "fallen shelves",
+        "fallen shelves and broken bottles",
         "Pip’s wings over the group",
         "one whole small bottle at Artus’s boot"
       ],
@@ -1159,22 +1369,24 @@
       "out": "assets/adventures/dark-wizard/af-cork-a.webp",
       "references": [
         "assets/adventures/dark-wizard/fear-beast.webp",
-        "assets/adventures/dark-wizard/merry.webp",
         "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/nf-wing-b.webp"
+        "assets/adventures/dark-wizard/nf-wing-b.webp",
+        "assets/adventures/dark-wizard/mf-lights-a.webp"
       ],
-      "prompt": "Dark island under the stars, the fair broken. The huge black beast stands over everything. Artus stands alone in front of it, very small, not afraid, and is just pulling the cork out of a small bottle. Behind him Jet with his hurt wing, Grandma and Kai watch and hold their breath. Merry sits in the broken glass and puts out a hand as if to say: don’t.",
+      "prompt": "The dark island under the stars; the fair is broken: the great wheel is down, the tents are flat, broken glass in the grass. The huge black beast stands over everything. Artus, very small, walks right up to it with a long piece of wood, bored and not afraid at all. Behind him Jet with his hurt LEFT wing, Grandma, Kai and Max shout to him to stop. In the grass between them lies one small whole bottle.",
       "mustShow": [
-        "Artus pulling a cork from a small bottle",
-        "huge beast",
-        "Merry on the ground",
-        "Jet, Grandma and Kai"
+        "huge black beast",
+        "Artus with a long piece of wood, not afraid",
+        "broken fair",
+        "the others behind him, afraid for him",
+        "one small whole bottle in the grass"
       ],
       "mustNotShow": [
         "blood",
-        "fighting"
+        "Merry close to Artus"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1187,15 +1399,17 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Under Jet’s big green right wing, like in a small warm tent with soft golden light: Artus kneels and cries and holds Jet’s neck with both arms. Jet has put his head on Artus’s hair, eyes closed. Outside, at the edge of the picture, there is only darkness with small eyes.",
+      "prompt": "Jet’s big green RIGHT wing has come down around Artus like a small warm tent with soft golden light in it. Artus kneels in the grass and cries, and Jet has put his big head close to him, sad and kind. Outside, at the edge of the picture, there is only darkness with small round eyes.",
       "mustShow": [
-        "Artus crying and hugging Jet’s neck",
-        "Jet’s wing around him",
+        "Artus kneeling and crying",
+        "Jet’s green wing around him like a tent",
         "warm gold light",
-        "darkness outside"
+        "darkness with small eyes outside"
       ],
       "mustNotShow": [
-        "other people"
+        "other people",
+        "Pip",
+        "blood"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1205,23 +1419,49 @@
       "id": "af-horses-a",
       "out": "assets/adventures/dark-wizard/af-horses-a.webp",
       "references": [
-        "assets/adventures/dark-wizard/merry.webp",
-        "assets/adventures/dark-wizard/tom.webp",
+        "assets/adventures/dark-wizard/fear-beast.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/nf-leaves-b.webp"
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/af-cork-a.webp"
       ],
-      "prompt": "Night over a black sea. Forty wooden horses in red, gold and white race through the air with laughing children on their backs; Merry rides in front, his long coat out behind him. Tom’s horse has only three legs. Next to them Pip flies with the farm cart; in it Artus, white with fear, holds on to Jet with both hands, and Jet smiles.",
+      "prompt": "The broken fair at night. Artus looks out from under Jet’s wing, his hair messy and his eyes red from crying. The huge black beast has bent its head right down to him. Now you can see that it is not wild: it looks like a lost dog that wants to go home. Kai stands next to Artus and listens.",
       "mustShow": [
-        "wooden horses flying with children",
-        "Merry leading",
-        "horse with three legs with Tom",
+        "beast with its head low, lost and sad",
+        "Artus looking out from under Jet’s wing",
+        "Kai listening"
+      ],
+      "mustNotShow": [
+        "fighting",
+        "blood",
+        "Merry"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "af-horses-c",
+      "out": "assets/adventures/dark-wizard/af-horses-c.webp",
+      "references": [
+        "assets/adventures/dark-wizard/merry.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/nf-kitchen-a.webp"
+      ],
+      "prompt": "Night over a black sea. Many wooden horses in red, gold and white race through the air with laughing children on their backs. Merry rides in front, his long coat out behind him, with Kai behind him on the same horse. The last horse has only three legs. Next to them Pip flies with the old farm cart in his claws; in it Artus, white with fear, holds on to Jet with both hands, and Jet smiles.",
+      "mustShow": [
+        "wooden horses flying with laughing children",
+        "Merry leading with Kai behind him",
+        "one horse with three legs",
         "Artus holding on to Jet in the cart",
-        "Pip"
+        "Pip carrying the cart"
       ],
       "mustNotShow": [
         "daylight",
-        "the beast"
+        "the beast",
+        "land"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1231,22 +1471,26 @@
       "id": "af-horses-b",
       "out": "assets/adventures/dark-wizard/af-horses-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/kai.webp",
-        "assets/adventures/dark-wizard/merry.webp",
-        "assets/adventures/dark-wizard/lady-gold.webp",
         "assets/adventures/dark-wizard/fear-beast.webp",
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/old-green-dragon.webp",
+        "assets/adventures/dark-wizard/merry.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/af-horses-c.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Dawn over the School in the Clouds. The black beast lies on the towers like a mountain. Wizards and teachers have been shooting blue and red fire at it; now everybody has stopped and looks up. On a flying wooden horse stands small Kai behind Merry, his arms wide, and shouts. Lady Gold and Oren on the bridge lower their staffs.",
+      "prompt": "Sunrise over the School in the Clouds. The huge black beast lies over the towers like a mountain. On the bridge Lady Gold, Oren and other wizards hold up their staffs and send blue and red fire at it, and the old green dragon flies around it. From the sea come the flying wooden horses with the children, Merry in front with Kai behind him, and they look at the battle, shocked.",
       "mustShow": [
-        "Kai standing on a wooden horse, shouting",
-        "beast on the towers",
-        "Lady Gold and Oren lowering their staffs",
-        "crowd looking up"
+        "beast over the towers",
+        "Lady Gold and Oren with raised staffs",
+        "blue and red fire",
+        "flying wooden horses arriving",
+        "Kai behind Merry"
       ],
       "mustNotShow": [
         "blood",
-        "Vorn"
+        "Vorn",
+        "dead people"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1257,19 +1501,19 @@
       "out": "assets/adventures/dark-wizard/af-tom-a.webp",
       "references": [
         "assets/adventures/dark-wizard/tom.webp",
-        "assets/adventures/dark-wizard/lady-gold.webp",
         "assets/adventures/dark-wizard/fear-beast.webp",
-        "assets/adventures/dark-wizard/sc-letter-a.webp"
+        "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "The school yard. The huge black beast sits there like a hill. Tiny Tom has just taken a small piece of it, like a black kitten, and cries; Lady Gold, the strict old head teacher, kneels in her good blue dress and hugs him tight. A big crowd of grown-ups stands far back, ashamed. A white owl sits on a post.",
+      "prompt": "The school yard in the morning. The huge black beast sits there like a hill. A big crowd of grown-ups with swords and staffs stands far back and does not dare. Across the empty yard, all alone, walks tiny Tom in his long sky-blue cloak, his hands in his pockets, right up to the beast. Artus kneels behind him and watches, afraid for him.",
       "mustShow": [
-        "Lady Gold hugging crying Tom",
-        "the beast sitting like a hill",
-        "grown-ups standing back",
-        "white owl"
+        "tiny Tom walking alone to the beast",
+        "huge beast sitting like a hill",
+        "crowd standing far back",
+        "Artus on one knee"
       ],
       "mustNotShow": [
-        "blood"
+        "blood",
+        "fighting"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1282,16 +1526,16 @@
         "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "On the grass, Mila has put her thick book down and holds a pencil. Her face is red, but she smiles, relieved, as if windows had opened in her head. Old Oren laughs with joy next to her. A pen flies into the pond. Kai watches, happy.",
+      "prompt": "On the grass of the school yard Mila sits and writes in her thick book with a happy smile. Right in front of her sits a thin black bird made of smoke, with sharp shining eyes, and waits; she does not look at it. Kai sits down next to her with a kind, serious face.",
       "mustShow": [
-        "Mila with a pencil, her book on the grass",
-        "Oren laughing",
-        "pen falling into a pond",
-        "Kai"
+        "Mila writing, smiling",
+        "thin black smoke bird waiting in front of her",
+        "Kai next to her"
       ],
       "mustNotShow": [
         "readable writing",
-        "the beast close by"
+        "Oren",
+        "Dex"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1305,16 +1549,18 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/sc-dex-a.webp"
       ],
-      "prompt": "Rain on the green grass. Dex, in a wet gold suit, sits on the ground, crying and singing softly, not too close to Button. Button the baby hippo looks out from behind Kai’s legs, unsure; she has made two small steps. Artus stands a little way off.",
+      "prompt": "The wet green school yard. In front of tall Dex in his gold suit stands a tall, thin black shape of smoke, and all over it are laughing mouths. Dex pulls a face at it. Between them little Button, the baby hippo with a pink flower, has come running, has stopped and looks up at Dex with sad, hopeful eyes. Kai and Artus stand near.",
       "mustShow": [
-        "Dex in a wet gold suit sitting in the grass, crying",
-        "Button behind Kai’s legs",
-        "rain",
-        "Artus"
+        "Dex in a gold suit",
+        "tall black smoke shape with laughing mouths",
+        "Button looking up at Dex",
+        "Kai and Artus"
       ],
       "mustNotShow": [
         "Jet",
-        "the lion"
+        "the lion",
+        "Dex hugging Button",
+        "sharp teeth"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1328,16 +1574,18 @@
         "assets/adventures/dark-wizard/dex-grandma.webp",
         "assets/adventures/dark-wizard/sc-dex-a.webp"
       ],
-      "prompt": "Dex sits in the mud and sings with red ears, looking straight ahead, Button’s head asleep on his foot. In front of him stands his family: a tall father in a long silver coat, three tall blond brothers, two of them laughing. His tiny grandmother hits the biggest brother’s boot with her stick and looks at Dex with sudden warmth.",
+      "prompt": "Dex, in a muddy, wet gold suit, sits in the mud and looks up, frightened. In front of him stands his family: a tall father in a long silver coat, three tall blond brothers, and in front of them all his tiny old grandmother with her big stick and a hard face. Button the baby hippo sits a little way from Dex and looks at him.",
       "mustShow": [
-        "Dex singing in the mud",
-        "Button asleep on his foot",
+        "Dex sitting in the mud in a muddy gold suit",
         "tall father in a silver coat",
-        "laughing tall brothers",
-        "tiny grandmother with a stick"
+        "exactly three tall blond brothers",
+        "tiny grandmother with a stick",
+        "Button"
       ],
       "mustNotShow": [
-        "blood"
+        "blood",
+        "Artus",
+        "Jet"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1351,15 +1599,16 @@
         "assets/adventures/dark-wizard/dex-grandma.webp",
         "assets/adventures/dark-wizard/kai.webp"
       ],
-      "prompt": "The school yard, everybody has moved back. Old Max stands still, his hat off, in front of Dex’s tiny grandmother, who holds her big stick high over her head. Max looks at her, afraid but honest. Behind, Oren gently holds Kai back. An empty small grey bag hangs on Max’s shoulder.",
+      "prompt": "The school yard; people have moved back in a wide circle. Dex’s tiny grandmother, mud on her best green dress, points her big stick at old Max, her eyes hard. Max stands in front of a wall in his brown jacket, his small grey bag on his shoulder, pale and still; he has known her at once. Oren holds Kai gently by the arm.",
       "mustShow": [
-        "Max standing still without a hat",
-        "tiny old woman with a raised stick",
-        "Oren holding Kai back"
+        "tiny old woman pointing her stick at Max",
+        "Max pale and still, grey bag on his shoulder",
+        "Oren holding Kai back",
+        "people standing back"
       ],
       "mustNotShow": [
         "blood",
-        "Grax"
+        "a man in a black coat"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1369,20 +1618,22 @@
       "id": "af-cold-b",
       "out": "assets/adventures/dark-wizard/af-cold-b.webp",
       "references": [
+        "assets/adventures/dark-wizard/vorn-little.webp",
         "assets/adventures/dark-wizard/bt-trap-b.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Evening. Little Vorn, now a small grey dragon not much bigger than Sunny, with big frightened eyes, hides half under Rubi’s big red wing. In front of him in icy grass sits a small cold grey smoke shape. Artus sits next to Vorn and gives him the end of his red scarf to hold. Pip and Jet look on with hard, hurt faces. The grey storm bird sits near.",
+      "prompt": "Evening. Rubi, the big red dragon, has just landed in the school yard. Under her big red wing hides little Vorn and looks out with big frightened eyes. In front of him, in grass that is white with ice, sits one small cold grey shape of smoke and waits for him. Artus stands near and holds the end of his red scarf. Pip and Jet look on with hard, hurt faces. The small grey storm bird sits in the ice.",
       "mustShow": [
-        "small grey dragon hiding under a red wing",
+        "little grey dragon hiding under a big red wing",
         "Rubi the big red dragon",
-        "Artus offering the end of his scarf",
-        "cold grey smoke shape in icy grass",
-        "Pip and Jet"
+        "small cold grey smoke shape in icy grass",
+        "Artus with his red scarf",
+        "Pip and Jet with hard faces",
+        "small grey bird"
       ],
       "mustNotShow": [
-        "the big storm dragon Vorn",
+        "a huge storm dragon",
         "lightning"
       ],
       "status": "pending",
@@ -1393,21 +1644,47 @@
       "id": "af-box-a",
       "out": "assets/adventures/dark-wizard/af-box-a.webp",
       "references": [
+        "assets/adventures/dark-wizard/vorn-little.webp"
+      ],
+      "prompt": "Evening. Little Vorn stands in icy grass, his eyes shut tight, one end of Artus’s long red scarf between his teeth, and puts one small grey claw into a cold grey shape of smoke and ice. Artus sits next to him and holds the other end of the scarf with both hands. Rubi, the big red dragon, bends over them, worried and full of love.",
+      "mustShow": [
+        "little grey dragon with a red scarf in his teeth",
+        "his claw in the cold grey smoke",
+        "Artus holding the other end of the scarf",
+        "Rubi above them"
+      ],
+      "mustNotShow": [
+        "a huge storm dragon",
+        "blood",
+        "Jet",
+        "Pip"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "af-box-c",
+      "out": "assets/adventures/dark-wizard/af-box-c.webp",
+      "references": [
+        "assets/adventures/dark-wizard/vorn-little.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
         "assets/adventures/dark-wizard/bt-trap-b.webp"
       ],
-      "prompt": "Evening at a small fire. Grandma turns a pancake in a pan. Little grey Vorn sits next to Jet, shares a pancake as round as the moon with the storm bird, and has just blown a small cloud in the shape of a rabbit with three ears. Rubi looks at it with tears of joy. Pip laughs through his nose. Jet looks away, but he has made room.",
+      "prompt": "Evening at a small fire in the school yard. Grandma turns a pancake in a pan. Little Vorn sits next to Jet, a pancake as round as the moon in his claws, and has just blown one small white cloud in the shape of a rabbit with THREE ears. The small grey storm bird eats a piece of the pancake. Rubi looks at the cloud with tears of joy, and Pip laughs through his nose. Jet looks away, but he sits close.",
       "mustShow": [
-        "small grey dragon Vorn with a pancake",
-        "cloud rabbit with three ears",
+        "little grey dragon with a round pancake",
+        "small cloud rabbit with exactly three ears",
         "Rubi",
         "Pip laughing",
-        "Jet",
-        "Grandma with a pan"
+        "Jet next to Vorn",
+        "Grandma with a pan",
+        "small grey bird"
       ],
       "mustNotShow": [
-        "the big storm dragon Vorn"
+        "a huge storm dragon",
+        "ice"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1417,10 +1694,37 @@
       "id": "af-box-b",
       "out": "assets/adventures/dark-wizard/af-box-b.webp",
       "references": [
-        "assets/adventures/dark-wizard/merry-old.webp",
-        "assets/adventures/dark-wizard/kai.webp"
+        "assets/adventures/dark-wizard/merry.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Night at the end of the white bridge, feet over the edge, stars below and above. Merry has opened the small grey box and has just become very old: white beard down to his knees; he looks at his hands and laughs and cries at once. Kai sits close next to him. Behind them Grandma stands with a small warm gold light in her scarf.",
+      "prompt": "Night at the end of the white school bridge, stars above and below. Merry, still young, sits alone with his feet over the edge, his small grey box on his knees; there are no bottles on his long coat any more. Kai comes along the bridge and sits down next to him.",
+      "mustShow": [
+        "young Merry with brown hair at the end of the bridge",
+        "grey box on his knees, shut",
+        "coat without bottles",
+        "Kai next to him",
+        "stars"
+      ],
+      "mustNotShow": [
+        "glass bottles",
+        "white beard",
+        "Jet",
+        "Grandma"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "af-box-d",
+      "out": "assets/adventures/dark-wizard/af-box-d.webp",
+      "references": [
+        "assets/adventures/dark-wizard/merry-old.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/dark-wizard/sc-letter-b.webp"
+      ],
+      "prompt": "The same place at the end of the white bridge at night. The grey box is open. Merry has just become very old: a long white beard down to his knees; he looks at his old hands and laughs and cries at once. Kai sits close next to him with big, happy eyes. Behind them stands Grandma, the old pink dragon, with a small warm gold light inside her yellow scarf.",
       "mustShow": [
         "very old Merry with a long white beard",
         "open grey box",
@@ -1429,7 +1733,8 @@
       ],
       "mustNotShow": [
         "glass bottles",
-        "Jet"
+        "Jet",
+        "young Merry"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1439,18 +1744,45 @@
       "id": "af-fly-a",
       "out": "assets/adventures/dark-wizard/af-fly-a.webp",
       "references": [
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp",
+        "assets/adventures/dark-wizard/mf-drop-a.webp"
+      ],
+      "prompt": "Very early on a spring morning at the Long Drop, small flowers in the grass, nobody else there. Jet and Artus stand side by side at the edge and look down, both scared. On Jet’s LEFT wing, where the hole was, is a thick BLACK line shaped like lightning. Artus dries his hands on his trousers. Far below, the small round cloud with the red flag.",
+      "mustShow": [
+        "Jet and Artus side by side at the edge, both scared",
+        "black lightning-shaped line on Jet’s left wing",
+        "small cloud with a red flag far below",
+        "spring flowers"
+      ],
+      "mustNotShow": [
+        "gold line on the wing",
+        "a hole in the wing",
+        "Pip",
+        "other people"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "af-fly-c",
+      "out": "assets/adventures/dark-wizard/af-fly-c.webp",
+      "references": [
         "assets/adventures/dark-wizard/jet-gold.webp",
         "assets/adventures/dark-wizard/mf-drop-a.webp"
       ],
-      "prompt": "Early spring morning at the Long Drop. Jet, with huge open green wings and a bright gold line like lightning on the left one, dives straight down from the edge of the cloud. Artus sits in the saddle and holds on with both hands and both knees, his mouth open in a scream that is turning into a laugh, his eyes wide open. Below: the small cloud with a red flag, the blue sea, sun on the clouds.",
+      "prompt": "The Long Drop in the morning sun. Jet, with huge open green wings and a bright GOLD line like lightning on the LEFT one, dives straight down from the edge of the cloud. Artus sits in the saddle and holds on with both hands and both knees, his mouth open in a scream that is turning into a laugh, his eyes wide open. Below: the small round cloud with the red flag, the blue sea, sun on the clouds.",
       "mustShow": [
         "Artus holding on with both hands, screaming and laughing",
-        "Jet with big wings and a gold line on the left wing",
+        "eyes open",
+        "Jet with huge wings and a gold line on the left wing",
         "small cloud with a red flag below"
       ],
       "mustNotShow": [
         "Pip",
-        "other people"
+        "other people",
+        "black line on the wing"
       ],
       "status": "pending",
       "attempts": 0,
@@ -1460,20 +1792,51 @@
       "id": "af-fly-b",
       "out": "assets/adventures/dark-wizard/af-fly-b.webp",
       "references": [
+        "assets/adventures/dark-wizard/merry-old.webp",
+        "assets/adventures/dark-wizard/mila.webp",
+        "assets/adventures/dark-wizard/dex.webp",
+        "assets/adventures/dark-wizard/dex-grandma.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/sc-dex-a.webp",
+        "assets/adventures/dark-wizard/mf-lights-a.webp"
+      ],
+      "prompt": "Evening at the School in the Clouds: a happy fair on the green cloud, with red and gold tents, small lights and the great wheel full of children who scream with joy. At the gate sits very old Merry with his long white beard, and Mila gives him a biscuit. Tall Dex and his tiny grandmother sit in the grass and sing, with Button asleep on their feet and a new brown wooden horse next to them. Old Max sits on a swing and a little girl pushes him.",
+      "mustShow": [
+        "very old Merry at the gate",
+        "Mila with a biscuit",
+        "Dex and his grandmother with sleeping Button",
+        "brown wooden horse",
+        "Max on a swing",
+        "full great wheel"
+      ],
+      "mustNotShow": [
+        "glass bottles",
+        "black smoke",
+        "readable writing"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "af-fly-d",
+      "out": "assets/adventures/dark-wizard/af-fly-d.webp",
+      "references": [
         "assets/adventures/dark-wizard/jet-gold.webp",
         "assets/adventures/dark-wizard/sc-letter-b.webp"
       ],
-      "prompt": "Night on top of the last tower of the School in the Clouds. Artus and Jet sit side by side, legs hanging over the edge, under a sky full of stars. Artus laughs so hard that he almost falls, and he holds on to Jet with both hands; an open book lies next to him. Jet’s left wing with the gold line lies around him. Far below, the last lights of a small happy fair go out.",
+      "prompt": "Night on top of the highest tower of the School in the Clouds. Artus and Jet sit side by side, their legs over the edge, under a sky full of stars. Artus laughs so hard that he almost falls, and he holds on to Jet with both hands; a small open book lies next to him. Jet’s LEFT wing with the gold line lies around him. Far below, the last lights of the fair go out.",
       "mustShow": [
-        "Artus laughing and holding on to Jet",
-        "Jet’s wing with a gold line",
+        "Artus laughing and holding on to Jet with both hands",
+        "Jet’s left wing with a gold line",
         "stars",
-        "open book",
-        "small fair far below"
+        "small open book",
+        "fair lights far below"
       ],
       "mustNotShow": [
         "readable writing",
-        "other people"
+        "other people",
+        "Pip"
       ],
       "status": "pending",
       "attempts": 0,
