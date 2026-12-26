@@ -1935,15 +1935,15 @@
         "the beast",
         "land"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/af-horses-c.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Two small additions, everything else stays. 1. One of the wooden horses, the last one on the left, clearly has only THREE legs. 2. In the cart, behind Artus and Jet, sit Grandma, the old pink dragon with glasses and a yellow scarf, and old Max with long grey hair and a brown jacket.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "5229911c6db2ff2e59cb58cbfaa9bb38971e030d68857a8b67472d36aa61e5d5",
-      "generatedAt": "2026-12-26T20:23:34+08:00",
+      "sha256": "fe3db94afa4daa607c3543ee057ccf71aaa5cca077734d6260693021a281aadd",
+      "generatedAt": "2026-12-27T03:28:55+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
