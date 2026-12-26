@@ -1240,15 +1240,15 @@
         "Merry",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/nf-leaves-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Artus is wrong: he wears Dex’s cloak and waistcoat and looks proud. Artus is a small boy with curly ginger hair in his dark-blue coat and red scarf (as in nf-leaves-a.webp); he stands at the edge of the bridge and shouts, one arm stretched out to the children. Lady Gold must not look happy: she is frightened, in a long white nightgown with her hair open, leans over the edge and stretches both arms out to the children. The children on the cloud and Jet with his burned left wing stay as they are.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "1f895c93f3c1baec9e09aa1992412f2c48badc6ed3f450a6b17898a6e0a8dbff",
-      "generatedAt": "2026-12-26T19:47:58+08:00",
+      "sha256": "e5fbdcce3b3644eada9074f5d361f04560c11e99d22375e79595a5240194fcaf",
+      "generatedAt": "2026-12-27T03:17:55+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
