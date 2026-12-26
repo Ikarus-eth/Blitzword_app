@@ -558,9 +558,16 @@
         "Jet",
         "armour"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bd49af3339af2a2facb5b5f8f3d8a202b47c39f6dc2e762b1d19d9e06da6670d",
+      "generatedAt": "2026-12-26T19:18:32+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-oren-a",
