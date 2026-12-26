@@ -1041,9 +1041,16 @@
         "Kai",
         "Dex"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "eaed49fb68d2378ffef856b1d581f424bc09e745b7e3d6e63c809a174732778e",
+      "generatedAt": "2026-12-26T19:39:44+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-kitchen-a",
