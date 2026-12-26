@@ -1672,15 +1672,15 @@
         "readable writing",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-c.webp as an input image and edit it: keep the composition, the light and everything that is not named here. This picture comes right after mh-loud-a.webp in the same room. The door must be the same plain brown WOODEN door as in mh-loud-a, as high as a tower, not a gold door. Dex must wear the same shining gold jacket and gold trousers as in mh-loud-a, not his blue cloak. Kai, the breaking mirrors and the others stay.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "196b7b35b7c6d5ef34fe01d3c5789da477d62ea261450fe4952617802d2d048e",
-      "generatedAt": "2026-12-26T20:08:55+08:00",
+      "sha256": "91c5cd9b9a69d6dabe70bdec6634b4c6a7cc350d2ffe7b43f9c4c4238ceb8274",
+      "generatedAt": "2026-12-27T03:23:07+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
