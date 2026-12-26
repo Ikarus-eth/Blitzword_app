@@ -1238,9 +1238,16 @@
         "Merry",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1f895c93f3c1baec9e09aa1992412f2c48badc6ed3f450a6b17898a6e0a8dbff",
+      "generatedAt": "2026-12-26T19:47:58+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-trail-a",
