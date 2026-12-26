@@ -27,14 +27,21 @@
         "other people",
         "scary face"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "808b1bc6b9a8055087793f724a422b33bc63f8b321323e6ab701dc4442eef6ca",
+      "generatedAt": "2026-12-26T18:54:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "merry-old",
