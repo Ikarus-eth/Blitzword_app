@@ -1,0 +1,2726 @@
+{
+ "model": "whisper small.en",
+ "checked": 358,
+ "matched_in_group": 324,
+ "matched_either": 328,
+ "retake": [
+  {
+   "id": "story:dark-wizard:w:steam",
+   "word": "steam",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:prove",
+   "word": "prove",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lined",
+   "word": "lined",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:coloured",
+   "word": "coloured",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:quite",
+   "word": "quite",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:stage",
+   "word": "stage",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lips",
+   "word": "lips",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:age",
+   "word": "age",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:centre",
+   "word": "centre",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:slipped",
+   "word": "slipped",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:knee",
+   "word": "knee",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sore",
+   "word": "sore",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fixed",
+   "word": "fixed",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:travelling",
+   "word": "travelling",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:favour",
+   "word": "favour",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:stretch",
+   "word": "stretch",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fault",
+   "word": "fault",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tents",
+   "word": "tents",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:merry",
+   "word": "Merry",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:merry's",
+   "word": "Merry's",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:seems",
+   "word": "seems",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fat",
+   "word": "fat",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lock",
+   "word": "lock",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:since",
+   "word": "since",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fastest",
+   "word": "fastest",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:facts",
+   "word": "facts",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:colours",
+   "word": "colours",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:seats",
+   "word": "seats",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:dex's",
+   "word": "dex's",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fought",
+   "word": "fought",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": false,
+   "match_alone": false
+  }
+ ],
+ "words": [
+  {
+   "id": "story:dark-wizard:w:drop",
+   "word": "drop",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:practice",
+   "word": "practice",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:team",
+   "word": "team",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:breathe",
+   "word": "breathe",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fine",
+   "word": "fine",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:worry",
+   "word": "worry",
+   "heard_in_group": "Drop, practice, team, breathe, fine, worry.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:loudly",
+   "word": "loudly",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:forward",
+   "word": "forward",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fear",
+   "word": "fear",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cost",
+   "word": "cost",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stepped",
+   "word": "stepped",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dancing",
+   "word": "dancing",
+   "heard_in_group": "Loudly, forward, fear, cost, is stepped, dancing.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:offer",
+   "word": "offer",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:enter",
+   "word": "enter",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shining",
+   "word": "shining",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:instead",
+   "word": "instead",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:joke",
+   "word": "joke",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:scary",
+   "word": "scary",
+   "heard_in_group": "Offer. Enter. Shining. Instead. Joke. Scary.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:spin",
+   "word": "spin",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:scream",
+   "word": "scream",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:knock",
+   "word": "knock",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:exciting",
+   "word": "exciting",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:card",
+   "word": "card",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dangerous",
+   "word": "dangerous",
+   "heard_in_group": "A spin, a scream, knock, exciting, card, dangerous.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:answered",
+   "word": "answered",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:matter",
+   "word": "matter",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:feed",
+   "word": "feed",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:forgetting",
+   "word": "forgetting",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:exactly",
+   "word": "exactly",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brushed",
+   "word": "brushed",
+   "heard_in_group": "answered, matter, feed, forgetting, exactly, brushed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:decide",
+   "word": "decide",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stomach",
+   "word": "stomach",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:training",
+   "word": "training",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:difficult",
+   "word": "difficult",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:reply",
+   "word": "reply",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:several",
+   "word": "several",
+   "heard_in_group": "Decide stomach training difficult reply several",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mirror",
+   "word": "mirror",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:belong",
+   "word": "belong",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rather",
+   "word": "rather",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:whatever",
+   "word": "whatever",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:usual",
+   "word": "usual",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:reached",
+   "word": "reached",
+   "heard_in_group": "Mirror. Belong. Rather. Whatever. Usual. Reached.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:born",
+   "word": "born",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:painted",
+   "word": "painted",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shut",
+   "word": "shut",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:grabbed",
+   "word": "grabbed",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:anger",
+   "word": "anger",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:blew",
+   "word": "blew",
+   "heard_in_group": "born, painted, shut, grabbed, anger, blue",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:easier",
+   "word": "easier",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:swallowed",
+   "word": "swallowed",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:worth",
+   "word": "worth",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hardest",
+   "word": "hardest",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wonderful",
+   "word": "wonderful",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:joy",
+   "word": "joy",
+   "heard_in_group": "Easier.  Swallowed.  Worth.  Hardest.  Wonderful.  Joy.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:whistle",
+   "word": "whistle",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:landing",
+   "word": "landing",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:amazing",
+   "word": "amazing",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rolled",
+   "word": "rolled",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:catching",
+   "word": "catching",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:heading",
+   "word": "heading",
+   "heard_in_group": "Whistle. Landing. Amazing. Rolled. Catching. Heading.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:course",
+   "word": "course",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:speed",
+   "word": "speed",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:helmet",
+   "word": "helmet",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ahead",
+   "word": "ahead",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:winner",
+   "word": "winner",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:crossed",
+   "word": "crossed",
+   "heard_in_group": "Course. Speed. Helmet. Ahead. Winner. Crossed.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:shorter",
+   "word": "shorter",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:starting",
+   "word": "starting",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:burned",
+   "word": "burned",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pain",
+   "word": "pain",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:accident",
+   "word": "accident",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dropped",
+   "word": "dropped",
+   "heard_in_group": "shorter starting burned pain accident dropped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sheet",
+   "word": "sheet",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:breathing",
+   "word": "breathing",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:happen",
+   "word": "happen",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bone",
+   "word": "bone",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hardly",
+   "word": "hardly",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:strength",
+   "word": "strength",
+   "heard_in_group": "A sheet. Breathing. Happen. Bone. Hardly. Strength.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:leaving",
+   "word": "leaving",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:unkind",
+   "word": "unkind",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:staying",
+   "word": "staying",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:completely",
+   "word": "completely",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:wished",
+   "word": "wished",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:spread",
+   "word": "spread",
+   "heard_in_group": "leaving, unkind, staying, completely, wished, spread.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:younger",
+   "word": "younger",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:truly",
+   "word": "truly",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:remembering",
+   "word": "remembering",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:steam",
+   "word": "steam",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tight",
+   "word": "tight",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:grown",
+   "word": "grown",
+   "heard_in_group": "younger, truly, remembering, esteem, tight, grown.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:alive",
+   "word": "alive",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tasted",
+   "word": "tasted",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sticky",
+   "word": "sticky",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:envelope",
+   "word": "envelope",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:prove",
+   "word": "prove",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:highest",
+   "word": "highest",
+   "heard_in_group": "Alive tasted a sticky envelope approved highest",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:offered",
+   "word": "offered",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:clearly",
+   "word": "clearly",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:disappear",
+   "word": "disappear",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:repeat",
+   "word": "repeat",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:distance",
+   "word": "distance",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:trapped",
+   "word": "trapped",
+   "heard_in_group": "Offered clearly disappear repeat distance trapped",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:correct",
+   "word": "correct",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lined",
+   "word": "lined",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:useful",
+   "word": "useful",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:waving",
+   "word": "waving",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:guide",
+   "word": "guide",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:direction",
+   "word": "direction",
+   "heard_in_group": "correct, aligned, useful, waving, guide, direction.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:trail",
+   "word": "trail",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sight",
+   "word": "sight",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:entrance",
+   "word": "entrance",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:further",
+   "word": "further",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:asking",
+   "word": "asking",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:anyway",
+   "word": "anyway",
+   "heard_in_group": "Trail, sight, entrance, further, asking, anyway.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:coloured",
+   "word": "coloured",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:matching",
+   "word": "matching",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:changing",
+   "word": "changing",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:turning",
+   "word": "turning",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:opposite",
+   "word": "opposite",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:quite",
+   "word": "quite",
+   "heard_in_group": "Colored, matching, changing, turning, opposite, white.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:nice",
+   "word": "nice",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:size",
+   "word": "size",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:desk",
+   "word": "desk",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:explained",
+   "word": "explained",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cannot",
+   "word": "cannot",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tears",
+   "word": "tears",
+   "heard_in_group": "Nice. Size. Desk. Explained. Cannot. Tears.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hiding",
+   "word": "hiding",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:finding",
+   "word": "finding",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:necklace",
+   "word": "necklace",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stage",
+   "word": "stage",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:suit",
+   "word": "suit",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:actor",
+   "word": "actor",
+   "heard_in_group": "Hiding, finding, necklace, a stay, a suit, actor.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sweater",
+   "word": "sweater",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:toothbrush",
+   "word": "toothbrush",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:secretly",
+   "word": "secretly",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sudden",
+   "word": "sudden",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lips",
+   "word": "lips",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:age",
+   "word": "age",
+   "heard_in_group": "Sweater. Toothbrush. Secretly. Sudden. Ellipse. Ate.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:surely",
+   "word": "surely",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:warming",
+   "word": "warming",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:exit",
+   "word": "exit",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brightly",
+   "word": "brightly",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:centre",
+   "word": "centre",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:shouting",
+   "word": "shouting",
+   "heard_in_group": "Surely, warming, exit, brightly, center, shouting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ringing",
+   "word": "ringing",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hearing",
+   "word": "hearing",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bravely",
+   "word": "bravely",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sounded",
+   "word": "sounded",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:needed",
+   "word": "needed",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pulling",
+   "word": "pulling",
+   "heard_in_group": "ringing, hearing, bravely, sounded, needed, pulling.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:slipped",
+   "word": "slipped",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:knocked",
+   "word": "knocked",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:gathered",
+   "word": "gathered",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:height",
+   "word": "height",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:escaped",
+   "word": "escaped",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fighting",
+   "word": "fighting",
+   "heard_in_group": "is lipped, knocked, gathered, height, escaped, fighting.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:larger",
+   "word": "larger",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kicked",
+   "word": "kicked",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:whispering",
+   "word": "whispering",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:choice",
+   "word": "choice",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:forgotten",
+   "word": "forgotten",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:knee",
+   "word": "knee",
+   "heard_in_group": "larger, kicked, whispering, choice, forgotten, nay",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:sore",
+   "word": "sore",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fixed",
+   "word": "fixed",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:travelling",
+   "word": "travelling",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:racing",
+   "word": "racing",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:searching",
+   "word": "searching",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:spreading",
+   "word": "spreading",
+   "heard_in_group": "SOAR, VIXED, TRAVELING, RACING, SEARCHING, SPREADING",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:battle",
+   "word": "battle",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:arrived",
+   "word": "arrived",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:leading",
+   "word": "leading",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hug",
+   "word": "hug",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:calling",
+   "word": "calling",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cared",
+   "word": "cared",
+   "heard_in_group": "Battle arrived leading hug calling cared",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:safety",
+   "word": "safety",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:checked",
+   "word": "checked",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:smart",
+   "word": "smart",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:instant",
+   "word": "instant",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:score",
+   "word": "score",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:grandson",
+   "word": "grandson",
+   "heard_in_group": "Safety.  Checked.  Smart.  Instant.  Score.  Grandson.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:famous",
+   "word": "famous",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:couple",
+   "word": "couple",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brushing",
+   "word": "brushing",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:unhappy",
+   "word": "unhappy",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:slowed",
+   "word": "slowed",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ugly",
+   "word": "ugly",
+   "heard_in_group": "Famous. Couple. Brushing. Unhappy. Slowed. Ugly.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:grandmother",
+   "word": "grandmother",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:raised",
+   "word": "raised",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:frightened",
+   "word": "frightened",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:handed",
+   "word": "handed",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:favour",
+   "word": "favour",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lying",
+   "word": "lying",
+   "heard_in_group": "grandmother, raised, frightened, handed, favor, lying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dreaming",
+   "word": "dreaming",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:chose",
+   "word": "chose",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sharing",
+   "word": "sharing",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pancake",
+   "word": "pancake",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:beard",
+   "word": "beard",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shaped",
+   "word": "shaped",
+   "heard_in_group": "Dreaming, chose, sharing, pancake, beard, shaped.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:searched",
+   "word": "searched",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:grandfather",
+   "word": "grandfather",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:stretch",
+   "word": "stretch",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:perfect",
+   "word": "perfect",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:strongest",
+   "word": "strongest",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:enjoying",
+   "word": "enjoying",
+   "heard_in_group": "is searched, grandfather, is stretched, perfect, strongest, enjoying.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:happiest",
+   "word": "happiest",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:celebrate",
+   "word": "celebrate",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ended",
+   "word": "ended",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:swinging",
+   "word": "swinging",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:homework",
+   "word": "homework",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seconds",
+   "word": "seconds",
+   "heard_in_group": "Happiest, Celebrate, Ended, Swinging, Homework, Seconds",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:touched",
+   "word": "touched",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lets",
+   "word": "lets",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ashamed",
+   "word": "ashamed",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:potatoes",
+   "word": "potatoes",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fault",
+   "word": "fault",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:tents",
+   "word": "tents",
+   "heard_in_group": "Touched. Let's. Ashamed. Potatoes. Vault. Tensa.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:bottles",
+   "word": "bottles",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:merry",
+   "word": "Merry",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:merry's",
+   "word": "Merry's",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:cork",
+   "word": "cork",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:pop",
+   "word": "pop",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:tom's",
+   "word": "Tom's",
+   "heard_in_group": "Bottles, Mary, Mary's, Cork, Pop, Tom's",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seems",
+   "word": "seems",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:ghosts",
+   "word": "ghosts",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:screamed",
+   "word": "screamed",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hello",
+   "word": "hello",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:waved",
+   "word": "waved",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fat",
+   "word": "fat",
+   "heard_in_group": "Seams, ghosts, screamed, hello, waved, vat.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:lion's",
+   "word": "lion's",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:o'clock",
+   "word": "o'clock",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:worries",
+   "word": "worries",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fears",
+   "word": "fears",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hang",
+   "word": "hang",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:roots",
+   "word": "roots",
+   "heard_in_group": "Lions, Ikhlaq, worries, fears, hang, roots.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lonely",
+   "word": "lonely",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:matters",
+   "word": "matters",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:roared",
+   "word": "roared",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fed",
+   "word": "fed",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:explain",
+   "word": "explain",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:difference",
+   "word": "difference",
+   "heard_in_group": "Lonely. Matters. Roared. Fed. Explain. Difference.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cares",
+   "word": "cares",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:spoke",
+   "word": "spoke",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:yourself",
+   "word": "yourself",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:herself",
+   "word": "herself",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:beds",
+   "word": "beds",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:hidden",
+   "word": "hidden",
+   "heard_in_group": "Cares, spoke, yourself, herself, beds, hidden.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:edges",
+   "word": "edges",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:cleaned",
+   "word": "cleaned",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dreamed",
+   "word": "dreamed",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:missed",
+   "word": "missed",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:believed",
+   "word": "believed",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rides",
+   "word": "rides",
+   "heard_in_group": "edges, cleaned, dreamed, missed, believed, rides.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:thousands",
+   "word": "thousands",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:monsters",
+   "word": "monsters",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:lock",
+   "word": "lock",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:since",
+   "word": "since",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:visit",
+   "word": "visit",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:burns",
+   "word": "burns",
+   "heard_in_group": "Thousands, monsters, luck, sense, visit, burns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:free",
+   "word": "free",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:boards",
+   "word": "boards",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:reasons",
+   "word": "reasons",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:standing",
+   "word": "standing",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:honest",
+   "word": "honest",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:trusts",
+   "word": "trusts",
+   "heard_in_group": "Free.  Boards.  Reasons.  Standing.  Honest.  Trusts.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:also",
+   "word": "also",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:board",
+   "word": "board",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:helmets",
+   "word": "helmets",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:terribly",
+   "word": "terribly",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fastest",
+   "word": "fastest",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:crack",
+   "word": "crack",
+   "heard_in_group": "Also, bored, helmets, terribly, vastest, crack.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:thrown",
+   "word": "thrown",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shook",
+   "word": "shook",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:accidents",
+   "word": "accidents",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:feelings",
+   "word": "feelings",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cross",
+   "word": "cross",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:saying",
+   "word": "saying",
+   "heard_in_group": "thrown, shook, accidents, feelings, cross, saying",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cart",
+   "word": "cart",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:blankets",
+   "word": "blankets",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:ow",
+   "word": "ow",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shaking",
+   "word": "shaking",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:learned",
+   "word": "learned",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:heads",
+   "word": "heads",
+   "heard_in_group": "Cart. Blankets. Ow. Shaking. Learned. Heads.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:raining",
+   "word": "raining",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:facts",
+   "word": "facts",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:shine",
+   "word": "shine",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:turns",
+   "word": "turns",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:eleven",
+   "word": "eleven",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:costs",
+   "word": "costs",
+   "heard_in_group": "Raining. Vax. Shine. Turns. Eleven. Costs.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:smiles",
+   "word": "smiles",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:cries",
+   "word": "cries",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:possible",
+   "word": "possible",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:mirrors",
+   "word": "mirrors",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fit",
+   "word": "fit",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:grandmas",
+   "word": "grandmas",
+   "heard_in_group": "Smiles. Cries. Possible. Mirrors. Fit. Grandma's.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pots",
+   "word": "pots",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:jets",
+   "word": "jets",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pips",
+   "word": "pips",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:kais",
+   "word": "kais",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:rooms",
+   "word": "rooms",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:colours",
+   "word": "colours",
+   "heard_in_group": "Pots, jets, pips, kais, rums, colors",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:puzzles",
+   "word": "puzzles",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:drawn",
+   "word": "drawn",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sandwich",
+   "word": "sandwich",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:jokes",
+   "word": "jokes",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:answers",
+   "word": "answers",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:people's",
+   "word": "people's",
+   "heard_in_group": "puzzles, drawn, sandwich, jokes, answers, peoples.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dried",
+   "word": "dried",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:having",
+   "word": "having",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:loving",
+   "word": "loving",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:seats",
+   "word": "seats",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:button's",
+   "word": "Button's",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:myself",
+   "word": "myself",
+   "heard_in_group": "dried, having, loving, asita, buttons, myself",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bringing",
+   "word": "bringing",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:taller",
+   "word": "taller",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:girl's",
+   "word": "girl's",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:remembers",
+   "word": "remembers",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:interesting",
+   "word": "interesting",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:knees",
+   "word": "knees",
+   "heard_in_group": "Bringing. Taller. Girls. Remembers. Interesting. Nays.",
+   "match_in_group": false,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:burning",
+   "word": "burning",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:courage",
+   "word": "courage",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bells",
+   "word": "bells",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:drums",
+   "word": "drums",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:families",
+   "word": "families",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:shelves",
+   "word": "shelves",
+   "heard_in_group": "burning, courage, bells, drums, families, shelves.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:bramble's",
+   "word": "bramble's",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:elbow",
+   "word": "elbow",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:corks",
+   "word": "corks",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:blow",
+   "word": "blow",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:beast",
+   "word": "beast",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:promised",
+   "word": "promised",
+   "heard_in_group": "brambles, elbow, corks, blow, beast, promised.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:poor",
+   "word": "poor",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:speaking",
+   "word": "speaking",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:dex's",
+   "word": "dex's",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:understands",
+   "word": "understands",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:backs",
+   "word": "backs",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:carts",
+   "word": "carts",
+   "heard_in_group": "Poor. Speaking. Dexes. Understands. Backs. Carts.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:fathers",
+   "word": "fathers",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:father's",
+   "word": "father's",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fires",
+   "word": "fires",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:waking",
+   "word": "waking",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sharp",
+   "word": "sharp",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:fought",
+   "word": "fought",
+   "heard_in_group": "Fathers. Fathers. Fires. Waking. Sharp. Vought.",
+   "match_in_group": false,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hoped",
+   "word": "hoped",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pig",
+   "word": "pig",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:brother's",
+   "word": "brother's",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:belongs",
+   "word": "belongs",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:forgive",
+   "word": "forgive",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:towns",
+   "word": "towns",
+   "heard_in_group": "Hoped. Pig. Brothers. Belongs. Forgives. Towns.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:sisters",
+   "word": "sisters",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:die",
+   "word": "die",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:woken",
+   "word": "woken",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:chance",
+   "word": "chance",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:breaks",
+   "word": "breaks",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:pip's",
+   "word": "pip's",
+   "heard_in_group": "Sisters. Die. Woken. Chance. Breaks. Pips.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:signs",
+   "word": "signs",
+   "heard_in_group": "Signs. Hanging. Happens. Kittens.",
+   "match_in_group": true,
+   "match_alone": false
+  },
+  {
+   "id": "story:dark-wizard:w:hanging",
+   "word": "hanging",
+   "heard_in_group": "Signs. Hanging. Happens. Kittens.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:happens",
+   "word": "happens",
+   "heard_in_group": "Signs. Hanging. Happens. Kittens.",
+   "match_in_group": true,
+   "match_alone": true
+  },
+  {
+   "id": "story:dark-wizard:w:kittens",
+   "word": "kittens",
+   "heard_in_group": "Signs. Hanging. Happens. Kittens.",
+   "match_in_group": true,
+   "match_alone": true
+  }
+ ]
+}
