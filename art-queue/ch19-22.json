@@ -908,9 +908,16 @@
         "other children",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "862bb0607232a39c382fa2161a2801a5bff86b248baa9ac3c363e3d407f3b716",
+      "generatedAt": "2026-12-26T19:34:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-wing-a",
