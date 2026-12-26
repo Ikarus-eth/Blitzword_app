@@ -1372,9 +1372,16 @@
         "Merry",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e4f0d7d4bf291d9e19abe185873db5d886aff0dce93a32df9c2599df36098556",
+      "generatedAt": "2026-12-26T19:53:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-mila-a",
