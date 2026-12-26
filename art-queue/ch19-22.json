@@ -2406,9 +2406,16 @@
         "other people",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8e1b301c18bb9d34be88c4a8077f3b43974af2bb961fb02d3fb0c707104cd44e",
+      "generatedAt": "2026-12-26T20:45:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     }
   ]
 }
