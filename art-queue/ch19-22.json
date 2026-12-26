@@ -651,9 +651,16 @@
         "other children",
         "blood"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "349b087b3e21ba35c23f46b7370addb2c763b17b3c389cff64ab8cdd0f56fd21",
+      "generatedAt": "2026-12-26T19:22:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-mirror-a",
