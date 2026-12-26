@@ -781,9 +781,16 @@
         "Pip",
         "armour"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1adc7062686c1bdf1e63f7c7dcfff1d64c6e91910e6477de99daff375e91a870",
+      "generatedAt": "2026-12-26T19:29:04+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-joy-a",
