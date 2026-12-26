@@ -1202,9 +1202,16 @@
         "Merry",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "09ebcfe951d8704f8ced4c3098fa15cb54a703761ac641e48b3647eb0754b46c",
+      "generatedAt": "2026-12-26T19:46:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-leaves-b",
