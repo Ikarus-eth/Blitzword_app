@@ -309,9 +309,16 @@
         "blood",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "96d4563c9f0866992d3021dfe57ad6f79312051bebb2015afbb8da8f7a0b554e",
+      "generatedAt": "2026-12-26T19:04:09+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-drop-b",
