@@ -939,9 +939,16 @@
         "Kai",
         "burned wing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "03024b6173d7deb7400e2a430a66fab28306eb92ba65e62354c260ef91edd113",
+      "generatedAt": "2026-12-26T19:35:30+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-wing-b",
