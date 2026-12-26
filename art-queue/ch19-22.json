@@ -338,9 +338,16 @@
         "other children",
         "armour"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "43ee3c3c95c966bc2c2af875ea828122cc9d680ffa5213fef92ef9764103de1f",
+      "generatedAt": "2026-12-26T19:05:06+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-lights-a",
