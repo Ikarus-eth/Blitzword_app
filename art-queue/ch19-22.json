@@ -876,9 +876,16 @@
         "Pip",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b8bb1102d9093acebd8c0671a2f0e5974720ac52c9aaabb5ac36491aa952d588",
+      "generatedAt": "2026-12-26T19:33:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-race-b",
