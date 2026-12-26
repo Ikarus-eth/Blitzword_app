@@ -877,15 +877,15 @@
         "Pip",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/nf-race-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Kai is wrong: in the current picture he is a creature with a tail, a pink face and glasses. Kai is a small human BOY with brown hair and big pointed ears, exactly as in kai.webp, in his sky-blue cloak, brown trousers and boots, with the same gold helmet as in nf-race-b.webp; no tail, no glasses, no scales. He lies or sits low on his little wooden board and holds on with both hands. Tom in the soup pot must laugh happily, not scream. The rhino’s eyes are shut. Exactly ten blue birds.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "b8bb1102d9093acebd8c0671a2f0e5974720ac52c9aaabb5ac36491aa952d588",
-      "generatedAt": "2026-12-26T19:33:33+08:00",
+      "sha256": "ba8c5e014519074e77af387046d83afa919dabc64e78372cfe71bdc51f06ebbf",
+      "generatedAt": "2026-12-27T03:15:22+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
