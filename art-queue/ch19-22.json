@@ -190,9 +190,16 @@
         "sharp teeth",
         "people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "63c0060433d4a75f00894ee639cb20a381983af6f42bb3c22516315da8657973",
+      "generatedAt": "2026-12-26T19:00:14+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "vorn-little",
