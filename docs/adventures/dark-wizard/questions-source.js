@@ -932,8 +932,8 @@ module.exports = {
           ['Artus held on so hard that it hurt. Why did Jet like it?', 7, 'He had missed those two hands', 'It kept his wing warm', 'It showed him how strong Artus was after the fair']],
     end: [['Why was the battle such a bad idea?', 1, 'Every hit made the beast bigger', 'The teachers hit the towers with their fire', 'The beast was too fast for the dragon'],
           ['What was so hard for Kai when he shouted?', 3, 'He had to do it in front of people who knew his mistake', 'He had to do it without waking the children', 'He had to do it on a horse with three legs'],
-          ['What does Kai want to say with “It is US”?', 4, 'The beast is made of our own fears', 'The beast looks just like one of us', 'The beast wants to be our friend'],
-          ['How did Merry know about the spiders?', 5, 'The father was at his fair when he was a boy', 'He could hear the father’s voice in the beast', 'The father had told Kai about it']],
+          ['What does Kai want to say with “It is US”?', 5, 'The beast is made of our own fears', 'The beast looks just like one of us', 'The beast wants to be our friend'],
+          ['How did Merry know about the spiders?', 6, 'The father was at his fair when he was a boy', 'He could hear the father’s voice in the beast', 'The father had told Kai about it']],
   },
   'af-tom': {
     mid: [['Why did the man with the sword really step back?', 1, 'He did not want to take his own fear back', 'He wanted everybody to see little Tom', 'He thought that the man next to him was stronger'],

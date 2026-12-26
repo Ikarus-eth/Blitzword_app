@@ -9977,7 +9977,9 @@ module.exports = {
      [
       "It went over the towers like a bell, and a window broke. Everybody stopped. Even the beast stopped, and it turned ten thousand eyes to a small boy with big ears.",
       "“Lady Gold!” called Kai. “I should have knocked on your door!”",
-      "“Is this really the best time for that, Kai?” called Lady Gold.",
+      "“Is this really the best time for that, Kai?” called Lady Gold."
+     ],
+     [
       "“YES!” shouted Kai. “I knew about the fair on the first night, and I did not tell you, because I was afraid of what you would think! And you must stop fighting this thing, because it is not a monster! It is US! It is everything that we did not want to feel! It is only searching for its people, and it gets bigger every time you hit it!”"
      ],
      [
