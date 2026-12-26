@@ -94,14 +94,21 @@
         "red hat",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "90849a41622358474413f5336a424364b06d8295bff332ac6ce76f4ddca12747",
+      "generatedAt": "2026-12-26T18:56:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "tom",
