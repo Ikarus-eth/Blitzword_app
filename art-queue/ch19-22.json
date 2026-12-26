@@ -1472,9 +1472,16 @@
         "an audience",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9719d4ba66536bc514b89101977b90c61a899df3469bbe27afbf998790ff54d3",
+      "generatedAt": "2026-12-26T19:57:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-stage-b",
