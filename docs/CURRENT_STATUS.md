@@ -1,3 +1,7 @@
+## Chapters 17 and 18: answers no longer given away by their length — 26 December 2026
+
+Parent: “Fix whatever he hasn’t read yet if needed” (answer to: the right answer is the longest one in about 80% of the questions of chapters 7–18). Build `ch17-18-answers-20261226-r1`. By the report captured 24 December 2026, 07:37 UTC, chapters 17 and 18 are the only released ones not read, so only they changed: 60 of 98 questions got new answer options. The right answer is now the longest in 22% of them (81% before). Prompts, question ids, pages, word checks, story text and voice are unchanged, and a story under way continues. New options use only words he can know (test). Chapters 7–16¾ are read and stay as they are.
+
 ## Picture gs-book-b repainted — 22 December 2026
 
 Parent: “Fix the image in the queue”, “last image is done. deploy”. Build `gs-book-b-dex-20261222-r1`. In chapter 18, part 1, Dex was painted as a little boy the size of Kai; Codex repainted him from his portrait, clearly older and taller. Same file name, nothing else changed. The queue `ch17-18` has nothing pending.
