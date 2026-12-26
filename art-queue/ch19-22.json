@@ -840,9 +840,16 @@
       "mustNotShow": [
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9a2c843f2b01cb4f2451878869b074f06678d1cfdc51cadefdfe339823c2df88",
+      "generatedAt": "2026-12-26T19:31:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-race-a",
