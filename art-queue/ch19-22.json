@@ -1006,9 +1006,16 @@
         "Kai",
         "Dex"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "61c8c5aae46ac778db7e47ee7170bce5e237692e864c8ad7fff80bd6f1210297",
+      "generatedAt": "2026-12-26T19:38:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-no-b",
