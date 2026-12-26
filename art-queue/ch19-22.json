@@ -2308,9 +2308,16 @@
         "Pip",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6c629f2eb3d9f1d936624348dfa4b1efc5cd1a8bbcf75c56cfb198384aab33cd",
+      "generatedAt": "2026-12-26T20:41:10+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-fly-c",
