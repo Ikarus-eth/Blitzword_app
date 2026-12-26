@@ -499,9 +499,16 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e1ba4d5beb0ab05676b6a69c94f97bfdcb515bcaac5ad27b437a39aa6a3bba34",
+      "generatedAt": "2026-12-26T19:16:09+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-brave-b",
