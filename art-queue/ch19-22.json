@@ -1703,9 +1703,16 @@
         "Merry",
         "broken bottles"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "16064a19420e7b72920498365b38a0d6c2ca6a77c32ca6e35bde71e644af3b8c",
+      "generatedAt": "2026-12-26T20:11:39+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-merry-a",
