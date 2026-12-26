@@ -528,9 +528,16 @@
         "Jet",
         "armour"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8d8ed5d7f321f1c193baf24fd56ed5e751ce8d7bc1879dfbcdb3c43dbdcfbc1d",
+      "generatedAt": "2026-12-26T19:17:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-brave-d",
