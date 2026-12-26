@@ -1636,15 +1636,15 @@
         "Merry",
         "broken glass"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Dex is wrong: in the current picture he is a second knight with a shield. Dex is the tall blond boy from dex.webp, taller than Artus, in his shining gold jacket and gold trousers as in mh-stage-a.webp; no armour, no shield. Everything else stays.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "e9deeba344d5b86407abcaa6260b10cf129e1d097dbda4e17c201aa7a685fcac",
-      "generatedAt": "2026-12-26T20:07:18+08:00",
+      "sha256": "ea0d046191ddc0584514c07a7e2bfec9b8cfa938303988f1eed751dde8ef05f7",
+      "generatedAt": "2026-12-27T03:21:44+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
