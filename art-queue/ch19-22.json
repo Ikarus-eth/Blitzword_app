@@ -1565,9 +1565,16 @@
         "Kai",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d9ddce0fc4afcd64e32af21682822eca4d0961f7cf9a9e497a476de15c203266",
+      "generatedAt": "2026-12-26T20:04:23+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-wall-d",
