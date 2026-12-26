@@ -1308,9 +1308,16 @@
         "sun",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "cfa0cd91a55278118c70f54a09c82267cf88bac85a1cbdd1faee8d2119b3c750",
+      "generatedAt": "2026-12-26T19:51:10+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-turn-a",
