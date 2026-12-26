@@ -1735,9 +1735,16 @@
         "readable writing",
         "broken bottles"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "332cf5dc230eb65cc4a1456787ee0fb857b80775044ed9d79d2333dd8cb210a9",
+      "generatedAt": "2026-12-26T20:12:58+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-merry-b",
