@@ -557,7 +557,7 @@ module.exports = {
   },
   'sc-hall': {
     mid: [['How did Lady Gold know Max?', 2, 'They were in the same class', 'He made toys for her in his shop in the city', 'Oren told her about him in a letter'],
-          ['Where in the school is the Sky Stone?', 4, 'In the middle of the big hall', 'At the top of the tallest white tower', 'On a bridge outside'],
+          ['Where in the school is the Sky Stone?', 4, 'In the middle of the big hall', 'At the top of a very high white tower', 'On a bridge outside'],
           ['Why did everybody turn to look at Max?', 6, 'Dex said in a loud voice that Max was Grax', 'Jet showed Mila all his teeth, and she was not afraid', 'Lady Gold came in with her gold bird']],
     end: [['What did Kai’s feather do?', 2, 'It flew right into Dex’s ear', 'It went up at once, but only as high as his nose', 'It went round and round Dex’s head'],
           ['How did the old green dragon feel about Jet?', 3, 'Happy, but he only said “Not bad”', 'Angry, because Jet hit two of the rings', 'He did not watch Jet at all'],
@@ -592,7 +592,7 @@ module.exports = {
           ['What did Artus remember when he saw the blue light?', 6, 'The blue dust on Max’s coat', 'The grey bird that came to the fourth window', 'The blue book in the library']],
   },
   'sc-kai': {
-    mid: [['Why did Kai cut his boat in half?', 1, 'He was thinking about his secret', 'Max told him to make it a bit shorter', 'He wanted two small boats'],
+    mid: [['Why did Kai cut his boat in half?', 1, 'He was thinking about his secret', 'Max told him to make it a bit smaller', 'He wanted two small boats'],
           ['What did the voice say to Kai?', 4, 'Bring me little blue pieces, and I will make you strong', 'Go to the library at night', 'Cut the middle of the stone today'],
           ['Max said, “At first, you think you are getting stronger.” What comes after that?', 5, 'In the end, it takes everything', 'You are the best in the school, and they all cheer', 'The bird stops coming']],
     end: [['How did Max make a stone without magic?', 2, 'With glass and blue paint', 'With a piece of the real Sky Stone', 'With wood from his table'],

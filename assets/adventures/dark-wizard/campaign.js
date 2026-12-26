@@ -19678,7 +19678,7 @@
       },
       {
        "id": "1",
-       "label": "At the top of the tallest white tower"
+       "label": "At the top of a very high white tower"
       },
       {
        "id": "2",
@@ -20756,7 +20756,7 @@
       },
       {
        "id": "1",
-       "label": "Max told him to make it a bit shorter"
+       "label": "Max told him to make it a bit smaller"
       },
       {
        "id": "2",
