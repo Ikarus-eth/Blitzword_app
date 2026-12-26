@@ -2021,9 +2021,16 @@
         "Oren",
         "Dex"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "437bd629714f9c6e5b4df49109d01e0c2c0210bb9accfbf6f903f5e42ea5666e",
+      "generatedAt": "2026-12-26T20:27:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-button-a",
