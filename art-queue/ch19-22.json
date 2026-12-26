@@ -2276,9 +2276,16 @@
         "Jet",
         "young Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7f3015b2fa2e3736f34e03beb09eaa91ca76044124c99bffb912956932daad5e",
+      "generatedAt": "2026-12-26T20:40:12+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-fly-a",
