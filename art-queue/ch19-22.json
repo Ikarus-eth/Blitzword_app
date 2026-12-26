@@ -1168,9 +1168,16 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "ccd6a2b25bcc637b2ca757803f5394666d2b94fccfab817305feac029d528e23",
+      "generatedAt": "2026-12-26T19:44:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-leaves-a",
