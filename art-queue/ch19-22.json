@@ -1668,9 +1668,16 @@
         "readable writing",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "196b7b35b7c6d5ef34fe01d3c5789da477d62ea261450fe4952617802d2d048e",
+      "generatedAt": "2026-12-26T20:08:55+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-loud-b",
