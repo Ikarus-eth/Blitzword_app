@@ -158,14 +158,21 @@
         "Dex",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "f308fb4d5ad3f2ea2f80af9834929808db379ea9d3fff358929518ddcdf6b4ed",
+      "generatedAt": "2026-12-26T18:58:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "fear-beast",
