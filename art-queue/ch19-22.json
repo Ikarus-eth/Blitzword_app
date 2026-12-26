@@ -1633,9 +1633,16 @@
         "Merry",
         "broken glass"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e9deeba344d5b86407abcaa6260b10cf129e1d097dbda4e17c201aa7a685fcac",
+      "generatedAt": "2026-12-26T20:07:18+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-loud-c",
