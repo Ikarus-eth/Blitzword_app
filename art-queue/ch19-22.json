@@ -682,9 +682,16 @@
         "other children",
         "Jet"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "334ab9094c7f915a93f12532ca51ec9dcf47ac194f43eb17935cd06191bdcccd",
+      "generatedAt": "2026-12-26T19:23:50+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-mirror-b",
