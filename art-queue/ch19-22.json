@@ -249,9 +249,16 @@
         "a hole in the wing",
         "black burns"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4cc87742346245980c9301251a3237ee8b65e835ca83de9774fe05f0504be184",
+      "generatedAt": "2026-12-26T19:02:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-drop-a",
