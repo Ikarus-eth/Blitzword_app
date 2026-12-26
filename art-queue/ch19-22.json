@@ -408,9 +408,16 @@
         "Pip",
         "black smoke outside the bottles"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "3293fc63795283d5a5098bcbd2acbc0a246f30e6a2d622def1b20eae09532a70",
+      "generatedAt": "2026-12-26T19:10:52+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-wheel-a",
