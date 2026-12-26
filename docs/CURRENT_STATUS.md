@@ -12,6 +12,10 @@
 - Picture queue `art/ch19-22` (73 pictures: 8 portraits, 56 scenes, 9 pictures of big moments), made by `make-ch19-22-queue.js`. A picture is on the screen from the first page of its story, so the first picture no longer shows the ending; the big moments have their own picture (`-c` in a mid story, `-d` in an end story) that comes in on its page (`LATER` in `build-campaign.js`).
 - **Before release:** parent's review of the text; pictures; voice request (`make-voice-request.js`, Kokoro on GitHub); `RELEASED` gets 19–22; UI-flow setups that finish every quest must leave the new campaigns out; cache versions and build marker; PR, deploy, verify. **Flying Jet (70,000 Jet XP) still has no engine gate:** `af-fly` tells how he grows, so his last form should open when `all-fears` is finished (needs `jet-stage-3` art, made as `jet-gold` in the queue, and a small change in `adventure-core.js`/`content.js`).
 
+## Chapters 17 and 18: answers no longer given away by their length — 26 December 2026
+
+Parent: “Fix whatever he hasn’t read yet if needed” (answer to: the right answer is the longest one in about 80% of the questions of chapters 7–18). Build `ch17-18-answers-20261226-r1`. By the report captured 24 December 2026, 07:37 UTC, chapters 17 and 18 are the only released ones not read, so only they changed: 60 of 98 questions got new answer options. The right answer is now the longest in 22% of them (81% before). Prompts, question ids, pages, word checks, story text and voice are unchanged, and a story under way continues. New options use only words he can know (test). Chapters 7–16¾ are read and stay as they are.
+
 ## Picture gs-book-b repainted — 22 December 2026
 
 Parent: “Fix the image in the queue”, “last image is done. deploy”. Build `gs-book-b-dex-20261222-r1`. In chapter 18, part 1, Dex was painted as a little boy the size of Kai; Codex repainted him from his portrait, clearly older and taller. Same file name, nothing else changed. The queue `ch17-18` has nothing pending.

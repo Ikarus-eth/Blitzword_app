@@ -19374,15 +19374,15 @@
      "options": [
       {
        "id": "0",
-       "label": "It was cold and blue, and the words moved like clouds"
+       "label": "It was cold, and its words moved like clouds"
       },
       {
        "id": "1",
-       "label": "A big white owl wrote it in the garden"
+       "label": "A big white owl had written it in the garden"
       },
       {
        "id": "2",
-       "label": "It was for Grandma, not for Artus"
+       "label": "It was for Grandma, and not for Artus at all"
       }
      ],
      "answer": "0",
@@ -19560,11 +19560,11 @@
       },
       {
        "id": "1",
-       "label": "A school with gold windows"
+       "label": "A school with a big black flag on it"
       },
       {
        "id": "2",
-       "label": "A big white owl"
+       "label": "A white owl that came to them with a new letter"
       }
      ],
      "answer": "0",
@@ -19654,11 +19654,11 @@
      "options": [
       {
        "id": "0",
-       "label": "They were in the same class at the school by the sea"
+       "label": "They were in the same class"
       },
       {
        "id": "1",
-       "label": "He made toys for her"
+       "label": "He made toys for her in his shop in the city"
       },
       {
        "id": "2",
@@ -19678,7 +19678,7 @@
       },
       {
        "id": "1",
-       "label": "At the top of a tower"
+       "label": "At the top of a very high white tower"
       },
       {
        "id": "2",
@@ -19699,7 +19699,7 @@
       },
       {
        "id": "1",
-       "label": "Jet showed Mila his teeth"
+       "label": "Jet showed Mila all his teeth, and she was not afraid"
       },
       {
        "id": "2",
@@ -19776,11 +19776,11 @@
      "options": [
       {
        "id": "0",
-       "label": "It went across the room and into Dex’s ear"
+       "label": "It flew right into Dex’s ear"
       },
       {
        "id": "1",
-       "label": "It did not move at all, not even a little"
+       "label": "It went up at once, but only as high as his nose"
       },
       {
        "id": "2",
@@ -19801,7 +19801,7 @@
       },
       {
        "id": "1",
-       "label": "Angry, because Jet hit the rings"
+       "label": "Angry, because Jet hit two of the rings"
       },
       {
        "id": "2",
@@ -19841,7 +19841,7 @@
       },
       {
        "id": "1",
-       "label": "Into Max’s room"
+       "label": "Into Max’s room, where the tools were on the table"
       },
       {
        "id": "2",
@@ -19928,15 +19928,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Somebody cut a piece out of the Sky Stone in the night"
+       "label": "Somebody had cut the Sky Stone"
       },
       {
        "id": "1",
-       "label": "It was time for lessons"
+       "label": "It was time for the first lesson with Oren"
       },
       {
        "id": "2",
-       "label": "Dex fell off his chair"
+       "label": "Dex fell off his chair at lunch"
       }
      ],
      "answer": "0",
@@ -19969,11 +19969,11 @@
      "options": [
       {
        "id": "0",
-       "label": "There was blue dust by the door too"
+       "label": "There was blue dust by the door, too"
       },
       {
        "id": "1",
-       "label": "Lady Gold saw them do it"
+       "label": "Lady Gold had seen somebody with a key that night"
       },
       {
        "id": "2",
@@ -20054,11 +20054,11 @@
       },
       {
        "id": "1",
-       "label": "Max was in the hall at night"
+       "label": "He had a piece of the stone in his hand at lunch"
       },
       {
        "id": "2",
-       "label": "Max had a piece of the stone in his hand"
+       "label": "He was in the hall at night"
       }
      ],
      "answer": "0",
@@ -20094,7 +20094,7 @@
       },
       {
        "id": "1",
-       "label": "He is too old to go into the hall"
+       "label": "He is too old to go down all those stairs at night"
       },
       {
        "id": "2",
@@ -20110,11 +20110,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Somebody carried it in, and it fell on him"
+       "label": "Somebody carried it in"
       },
       {
        "id": "1",
-       "label": "Max cut the stone"
+       "label": "Max cut the stone when nobody was looking"
       },
       {
        "id": "2",
@@ -20205,11 +20205,11 @@
      "options": [
       {
        "id": "0",
-       "label": "He was too big, so he watched the windows from the roof"
+       "label": "He was too big for it"
       },
       {
        "id": "1",
-       "label": "He was asleep on the roof"
+       "label": "He was asleep on the roof, as he always is at night"
       },
       {
        "id": "2",
@@ -20230,11 +20230,11 @@
       },
       {
        "id": "1",
-       "label": "Make a school fly"
+       "label": "Open every door in the library"
       },
       {
        "id": "2",
-       "label": "Make a dragon grow"
+       "label": "Make a small dragon grow big and strong"
       }
      ],
      "answer": "0",
@@ -20250,11 +20250,11 @@
       },
       {
        "id": "1",
-       "label": "A key to the hall"
+       "label": "A key to the big hall"
       },
       {
        "id": "2",
-       "label": "A grey bird"
+       "label": "The feather of a grey bird"
       }
      ],
      "answer": "0",
@@ -20326,7 +20326,7 @@
      "options": [
       {
        "id": "0",
-       "label": "He counted, and it was the fourth from the top"
+       "label": "He counted the windows"
       },
       {
        "id": "1",
@@ -20334,7 +20334,7 @@
       },
       {
        "id": "2",
-       "label": "The window had a light in it"
+       "label": "It was the only window with a light in it"
       }
      ],
      "answer": "0",
@@ -20367,15 +20367,15 @@
      "options": [
       {
        "id": "0",
-       "label": "In the city, the first answer was not the right one"
+       "label": "The first answer can be wrong"
       },
       {
        "id": "1",
-       "label": "Dex was his friend"
+       "label": "Dex was his best friend in the whole school"
       },
       {
        "id": "2",
-       "label": "Tom told him it was Kai"
+       "label": "Tom told him that it was Kai"
       }
      ],
      "answer": "0",
@@ -20521,7 +20521,7 @@
      "options": [
       {
        "id": "0",
-       "label": "He comes every night to look after Button"
+       "label": "He looks after Button every night"
       },
       {
        "id": "1",
@@ -20529,7 +20529,7 @@
       },
       {
        "id": "2",
-       "label": "He can do magic with animals"
+       "label": "He can do strong magic with all the animals"
       }
      ],
      "answer": "0",
@@ -20605,11 +20605,11 @@
      "options": [
       {
        "id": "0",
-       "label": "His family think a boy who sings to a hippo is silly"
+       "label": "His family would think that it is silly"
       },
       {
        "id": "1",
-       "label": "Lady Gold said no animals at night"
+       "label": "Lady Gold said that the animals must sleep alone"
       },
       {
        "id": "2",
@@ -20646,11 +20646,11 @@
      "options": [
       {
        "id": "0",
-       "label": "His grandma said Grax took her magic long ago"
+       "label": "Grax took his grandma’s magic long ago"
       },
       {
        "id": "1",
-       "label": "Max sat at the teachers’ table"
+       "label": "Max sat at the teachers’ table and did not say a word"
       },
       {
        "id": "2",
@@ -20666,11 +20666,11 @@
      "options": [
       {
        "id": "0",
-       "label": "The blue dust on Max’s coat, after the lesson where Kai sat next to Max"
+       "label": "The blue dust on Max’s coat"
       },
       {
        "id": "1",
-       "label": "The grey bird at the window"
+       "label": "The grey bird that came to the fourth window"
       },
       {
        "id": "2",
@@ -20752,11 +20752,11 @@
      "options": [
       {
        "id": "0",
-       "label": "His hands were not careful now, because of his secret"
+       "label": "He was thinking about his secret"
       },
       {
        "id": "1",
-       "label": "Max told him to"
+       "label": "Max told him to make it a bit smaller"
       },
       {
        "id": "2",
@@ -20796,7 +20796,7 @@
       },
       {
        "id": "1",
-       "label": "You are the best in the school"
+       "label": "You are the best in the school, and they all cheer"
       },
       {
        "id": "2",
@@ -20890,7 +20890,7 @@
      "options": [
       {
        "id": "0",
-       "label": "Giving the real piece back and telling Lady Gold"
+       "label": "Telling Lady Gold the truth"
       },
       {
        "id": "1",
@@ -20898,7 +20898,7 @@
       },
       {
        "id": "2",
-       "label": "Cutting the middle of the stone"
+       "label": "Cutting the middle of the stone on Animal Day"
       }
      ],
      "answer": "0",
@@ -20930,11 +20930,11 @@
      "options": [
       {
        "id": "0",
-       "label": "It is hard to say that you did something wrong"
+       "label": "It is hard to say that you were wrong"
       },
       {
        "id": "1",
-       "label": "Dex said it in front of everybody"
+       "label": "Dex had to say it in front of the whole school"
       },
       {
        "id": "2",
@@ -21025,11 +21025,11 @@
      "options": [
       {
        "id": "0",
-       "label": "He ran away from a little brown mouse"
+       "label": "He ran away from a little mouse"
       },
       {
        "id": "1",
-       "label": "He ate all the cakes"
+       "label": "He ate all the cakes and then sat down on the table"
       },
       {
        "id": "2",
@@ -21045,11 +21045,11 @@
      "options": [
       {
        "id": "0",
-       "label": "They did not laugh at him when he sang"
+       "label": "They did not laugh at him"
       },
       {
        "id": "1",
-       "label": "They sang with him"
+       "label": "They sang the song for babies with him"
       },
       {
        "id": "2",
@@ -21065,15 +21065,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Faster and faster, with Artus on his back"
+       "label": "Faster and faster"
       },
       {
        "id": "1",
-       "label": "Slowly, because he was tired"
+       "label": "Slowly, because he was full of cake"
       },
       {
        "id": "2",
-       "label": "Alone, without Artus"
+       "label": "Alone, without Artus on his back"
       }
      ],
      "answer": "0",
@@ -21188,11 +21188,11 @@
      "options": [
       {
        "id": "0",
-       "label": "It was his own, little and real, with no blue stone"
+       "label": "It was little, but it was his own"
       },
       {
        "id": "1",
-       "label": "It was stronger than Oren’s"
+       "label": "It was much stronger than Oren’s magic"
       },
       {
        "id": "2",
@@ -21304,11 +21304,11 @@
       },
       {
        "id": "1",
-       "label": "It was too hot outside"
+       "label": "Vorn had told them to stay there for three days"
       },
       {
        "id": "2",
-       "label": "Vorn told them to"
+       "label": "It was too hot outside"
       }
      ],
      "answer": "0",
@@ -21341,15 +21341,15 @@
      "options": [
       {
        "id": "0",
-       "label": "A gift that is taken is not a gift"
+       "label": "A gift has to be given"
       },
       {
        "id": "1",
-       "label": "They are too heavy"
+       "label": "They are too heavy for two dragons"
       },
       {
        "id": "2",
-       "label": "Vorn has them"
+       "label": "Vorn has them in his castle"
       }
      ],
      "answer": "0",
@@ -21417,11 +21417,11 @@
      "options": [
       {
        "id": "0",
-       "label": "He made a map long ago, when he went all over the world"
+       "label": "He had made a map long ago"
       },
       {
        "id": "1",
-       "label": "Lady Gold told him"
+       "label": "Lady Gold had told him about it in the hall"
       },
       {
        "id": "2",
@@ -21482,7 +21482,7 @@
       },
       {
        "id": "1",
-       "label": "The Sky Stone"
+       "label": "The Sky Stone, so that the school can fly again"
       },
       {
        "id": "2",
@@ -21568,11 +21568,11 @@
      "options": [
       {
        "id": "0",
-       "label": "The dragons can’t fly between the trees"
+       "label": "The trees were too close together"
       },
       {
        "id": "1",
-       "label": "The map said so"
+       "label": "The map said that dragons must not fly there"
       },
       {
        "id": "2",
@@ -21616,7 +21616,7 @@
       },
       {
        "id": "2",
-       "label": "By one long arm"
+       "label": "By one long arm, with a green leaf in its mouth"
       }
      ],
      "answer": "0",
@@ -21688,11 +21688,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Everybody is in a hurry, and nobody waits"
+       "label": "They are all in a hurry"
       },
       {
        "id": "1",
-       "label": "She has only one leaf"
+       "label": "She has only one leaf, and she wants to keep it"
       },
       {
        "id": "2",
@@ -21713,11 +21713,11 @@
       },
       {
        "id": "1",
-       "label": "An hour"
+       "label": "About an hour"
       },
       {
        "id": "2",
-       "label": "All night"
+       "label": "All night long"
       }
      ],
      "answer": "0",
@@ -21729,15 +21729,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Nobody talks to him at school, so he is good at being quiet"
+       "label": "He is very good at being quiet"
       },
       {
        "id": "1",
-       "label": "He was asleep"
+       "label": "He was asleep, like Pip"
       },
       {
        "id": "2",
-       "label": "Max held his hand"
+       "label": "Max held his hand and told him a story"
       }
      ],
      "answer": "0",
@@ -21866,11 +21866,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Artus and Kai carried logs, and the dragons held and pulled"
+       "label": "They all did a part of the work"
       },
       {
        "id": "1",
-       "label": "Pip made the boat with fire"
+       "label": "Pip made the boat with his fire, and the others watched"
       },
       {
        "id": "2",
@@ -21890,11 +21890,11 @@
       },
       {
        "id": "1",
-       "label": "The boat was very pretty"
+       "label": "Max was making so much noise in its river"
       },
       {
        "id": "2",
-       "label": "Max had no magic"
+       "label": "The boat was very pretty"
       }
      ],
      "answer": "0",
@@ -21969,7 +21969,7 @@
       },
       {
        "id": "1",
-       "label": "The crocodile bit it"
+       "label": "The crocodile bit it, because it was hungry"
       },
       {
        "id": "2",
@@ -22006,11 +22006,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Max said good morning to it"
+       "label": "Max had been kind to it"
       },
       {
        "id": "1",
-       "label": "It wanted the leaf"
+       "label": "It wanted the leaf from the oldest tree"
       },
       {
        "id": "2",
@@ -22026,11 +22026,11 @@
      "options": [
       {
        "id": "0",
-       "label": "People were afraid of his face too"
+       "label": "People were afraid of him, too"
       },
       {
        "id": "1",
-       "label": "He has yellow eyes too"
+       "label": "He has yellow eyes and a long back, too"
       },
       {
        "id": "2",
@@ -22118,7 +22118,7 @@
       },
       {
        "id": "1",
-       "label": "They had wings"
+       "label": "They had big wings and long yellow tongues"
       },
       {
        "id": "2",
@@ -22155,15 +22155,15 @@
      "options": [
       {
        "id": "0",
-       "label": "They think real dragons walk, and don’t fly or make fire"
+       "label": "They thought that he was not a real dragon"
       },
       {
        "id": "1",
-       "label": "Jet fell on the black sand"
+       "label": "He fell on his nose on the black sand, right in front of them"
       },
       {
        "id": "2",
-       "label": "Jet was too small"
+       "label": "He was too small"
       }
      ],
      "answer": "0",
@@ -22230,11 +22230,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Cold water was coming into the holes in the rocks"
+       "label": "Cold water was coming in"
       },
       {
        "id": "1",
-       "label": "Vorn wanted to take them"
+       "label": "Vorn’s wolves wanted to take them to his castle"
       },
       {
        "id": "2",
@@ -22291,7 +22291,7 @@
      "options": [
       {
        "id": "0",
-       "label": "They put their long yellow tongues out"
+       "label": "They put their long tongues out"
       },
       {
        "id": "1",
@@ -22299,7 +22299,7 @@
       },
       {
        "id": "2",
-       "label": "They walk into the sea"
+       "label": "They walk into the sea and look back once"
       }
      ],
      "answer": "0",
@@ -22388,7 +22388,7 @@
       },
       {
        "id": "1",
-       "label": "It walks on four legs"
+       "label": "It walks slowly on four heavy legs"
       },
       {
        "id": "2",
@@ -22506,7 +22506,7 @@
       },
       {
        "id": "2",
-       "label": "He had his mother with him"
+       "label": "His mother was with him the whole time"
       }
      ],
      "answer": "0",
@@ -22519,11 +22519,11 @@
      "options": [
       {
        "id": "0",
-       "label": "The hole was too small for the others, but not for him"
+       "label": "He was small enough for it"
       },
       {
        "id": "1",
-       "label": "He was not afraid of the dark"
+       "label": "He was the only one who was not afraid of the dark"
       },
       {
        "id": "2",
@@ -22543,7 +22543,7 @@
       },
       {
        "id": "1",
-       "label": "He ran into the hole again"
+       "label": "He ran back into the hole between the two rocks"
       },
       {
        "id": "2",
@@ -22559,11 +22559,11 @@
      "options": [
       {
        "id": "0",
-       "label": "Every mother in her family held it, for a hundred years"
+       "label": "Every mother in her family held it"
       },
       {
        "id": "1",
-       "label": "It is very heavy"
+       "label": "It is so heavy that only a dragon can hold it"
       },
       {
        "id": "2",
@@ -22677,7 +22677,7 @@
       },
       {
        "id": "1",
-       "label": "Like the sea"
+       "label": "Like the sea at night"
       },
       {
        "id": "2",
@@ -22775,7 +22775,7 @@
       },
       {
        "id": "1",
-       "label": "Behind them, far away"
+       "label": "Behind them, like a long grey wall far away"
       },
       {
        "id": "2",
@@ -22791,15 +22791,15 @@
      "options": [
       {
        "id": "0",
-       "label": "Down between two mountains, into a deep green valley"
+       "label": "Into a deep green valley"
       },
       {
        "id": "1",
-       "label": "Into the sea"
+       "label": "Into a hole in the red hills"
       },
       {
        "id": "2",
-       "label": "Back to the school"
+       "label": "Back over the wide sea to the school"
       }
      ],
      "answer": "0",
@@ -22816,7 +22816,7 @@
       },
       {
        "id": "1",
-       "label": "Max told him"
+       "label": "Max had seen one in the city zoo"
       },
       {
        "id": "2",
@@ -22836,7 +22836,7 @@
       },
       {
        "id": "1",
-       "label": "It ate a tree"
+       "label": "It ate the top of a tall tree"
       },
       {
        "id": "2",
@@ -23101,11 +23101,11 @@
      "options": [
       {
        "id": "0",
-       "label": "He got smaller and smaller and went to sleep"
+       "label": "He got very small and went to sleep"
       },
       {
        "id": "1",
-       "label": "He flew away"
+       "label": "He flew away to his castle at the end of the sky"
       },
       {
        "id": "2",
@@ -23125,7 +23125,7 @@
       },
       {
        "id": "1",
-       "label": "With a rope"
+       "label": "With a rope from Max’s bag of tools"
       },
       {
        "id": "2",

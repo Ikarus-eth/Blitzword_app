@@ -129,3 +129,8 @@ test('chapters 16.75, 17 and 18: facts that the correction of 22 December 2026 s
   // Meanings that fit these chapters, only for this voice set.
   assert.ok(Object.keys(D.senses['dark-wizard']).every(k=>D.glossary[k]));assert.match(D.senses['dark-wizard'].max,/boy long ago/);
 });
+test('chapters 17 and 18: the right answer is not given away by its length (26 December 2026)',()=>{
+  // It was the longest of the three in more than 80% of the questions; now at most 40% of a chapter.
+  for(const id of ['cloud-school','wide-sea']){const qs=D.missions.filter(m=>m.campaign===id).flatMap(m=>[m.mid,m.story]).flatMap(st=>st.questions);
+    const longest=qs.filter(q=>{const n=q.options.map(o=>o.label.length);return n[0]>Math.max(n[1],n[2]);}).length;assert.ok(longest/qs.length<=0.4,id+' '+longest+'/'+qs.length);}
+});
