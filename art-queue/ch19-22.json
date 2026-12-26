@@ -1439,9 +1439,16 @@
         "Merry",
         "gold spoon"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1dbd27056e17b0f453256e19b8ef803d331012d0395804e579d2d71f8c86d3de",
+      "generatedAt": "2026-12-26T19:56:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-stage-a",
