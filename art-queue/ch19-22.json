@@ -408,9 +408,9 @@
         "Pip",
         "black smoke outside the bottles"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-lights-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The fair must be completely empty. Take away every person and every dark figure between and in front of the tents and the merry-go-round in the background. Only Merry, Tom, Mila, Dex, Artus and Kai are in the picture.",
       "sourceSize": [
         1536,
         1024
@@ -440,9 +440,9 @@
         "Jet",
         "Pip"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-wheel-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only the two boys at the fence and the background. Artus must not smile: he looks up at the wheel, longing and unhappy, his lips pressed together, and grips the fence with both hands. Kai must not smile either: he looks worried. Take away all the small dark figures at the tents; the rest of the fair is empty.",
       "sourceSize": [
         1536,
         1024
@@ -499,9 +499,9 @@
         "Jet",
         "Pip"
       ],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-brave-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The child with the head in the lion’s mouth must clearly be a small GIRL with two long braids and a school skirt under her cloak. She is not scared at all: she looks at the lion’s teeth, curious and smiling. The rhino must have a normal rhino front leg on the ground, not a bent arm or a trunk; it only looks round the corner of the wall.",
       "sourceSize": [
         1536,
         1024
@@ -715,9 +715,9 @@
         "other children",
         "readable writing"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-mirror-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only what is in the mirror. Mirror-Artus must not look happy and must not spread his arms. He sits on Jet, his eyes shut tight, his teeth together, his face white with fear, and his two hands have just let go of the saddle and are open in front of him. The real Artus, Merry and the tent stay as they are.",
       "sourceSize": [
         1536,
         1024
@@ -862,7 +862,8 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/dark-wizard/tom.webp",
         "assets/enemies/approved-20261213/rhino.png",
-        "assets/adventures/dark-wizard/sc-letter-a.webp"
+        "assets/adventures/dark-wizard/sc-letter-a.webp",
+        "assets/adventures/dark-wizard/nf-race-b.webp"
       ],
       "prompt": "The Cloud Race has begun, over the clouds and through golden rings. Artus stands on Jet’s back, far ahead, waving, without a helmet. Behind him: Mila on a small board made of cloud, pulled by a big white owl; tiny Tom in a soup pot carried by ten blue birds; tall Dex on a big board next to the rhino in bronze armour, who screams with his eyes shut. Last comes small Kai with a helmet, low on a little wooden board, holding on with both hands.",
       "mustShow": [
@@ -876,9 +877,9 @@
         "Pip",
         "readable writing"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/nf-race-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Kai is wrong: in the current picture he is a creature with a tail, a pink face and glasses. Kai is a small human BOY with brown hair and big pointed ears, exactly as in kai.webp, in his sky-blue cloak, brown trousers and boots, with the same gold helmet as in nf-race-b.webp; no tail, no glasses, no scales. He lies or sits low on his little wooden board and holds on with both hands. Tom in the soup pot must laugh happily, not scream. The rhino’s eyes are shut. Exactly ten blue birds.",
       "sourceSize": [
         1536,
         1024
@@ -1223,7 +1224,8 @@
         "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/tom.webp",
-        "assets/adventures/dark-wizard/mf-lights-a.webp"
+        "assets/adventures/dark-wizard/mf-lights-a.webp",
+        "assets/adventures/dark-wizard/nf-leaves-a.webp"
       ],
       "prompt": "The first light of the morning. The small cloud with the fair is just pulling away from the white bridge, its ropes flying loose; a few steps of empty air are already between them. On the cloud, along a fence, many children stand in a row and wave happily, Mila and Dex among them, and tiny Tom waves from the great wheel. On the bridge Lady Gold in her night clothes stretches out her arms, Artus stands next to her, and Jet opens his wings, but the burned LEFT one hangs down.",
       "mustShow": [
@@ -1238,9 +1240,9 @@
         "Merry",
         "readable writing"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/nf-leaves-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Artus is wrong: he wears Dex’s cloak and waistcoat and looks proud. Artus is a small boy with curly ginger hair in his dark-blue coat and red scarf (as in nf-leaves-a.webp); he stands at the edge of the bridge and shouts, one arm stretched out to the children. Lady Gold must not look happy: she is frightened, in a long white nightgown with her hair open, leans over the edge and stretches both arms out to the children. The children on the cloud and Jet with his burned left wing stay as they are.",
       "sourceSize": [
         1536,
         1024
@@ -1308,9 +1310,9 @@
         "sun",
         "Merry"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-trail-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only one thing: Max’s left hand must be a normal, clean, skin-coloured hand. No black hand, no black glove.",
       "sourceSize": [
         1536,
         1024
@@ -1439,9 +1441,9 @@
         "Merry",
         "gold spoon"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-mila-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The blanket lies only around Grandma’s shoulders and back, not over her head; her own two big brown curved horns and her white hair can be seen. Low at her side, out of the edge of the blanket near the floor, look only two very small bright-gold horns and the tip of a small gold nose: Sunny is hiding in there. The mirror and the others stay.",
       "sourceSize": [
         1536,
         1024
@@ -1619,7 +1621,8 @@
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/mila.webp",
         "assets/adventures/dark-wizard/tom.webp",
-        "assets/adventures/dark-wizard/mh-turn-a.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp",
+        "assets/adventures/dark-wizard/mh-stage-a.webp"
       ],
       "prompt": "The big round room in the centre of the House of Mirrors. Small Kai, seen from behind, stands before a plain wooden door that is as high as a tower. Behind him the others hold their hands and claws over their ears because of the terrible noise: Pip, Jet, Grandma, Max, Artus, Mila, Dex in his gold suit and tiny Tom on Artus’s back, and behind them many smiling children.",
       "mustShow": [
@@ -1633,9 +1636,9 @@
         "Merry",
         "broken glass"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Dex is wrong: in the current picture he is a second knight with a shield. Dex is the tall blond boy from dex.webp, taller than Artus, in his shining gold jacket and gold trousers as in mh-stage-a.webp; no armour, no shield. Everything else stays.",
       "sourceSize": [
         1536,
         1024
@@ -1654,7 +1657,8 @@
         "assets/adventures/dark-wizard/max-new.webp",
         "assets/adventures/dark-wizard/dex.webp",
         "assets/adventures/dark-wizard/mila.webp",
-        "assets/adventures/dark-wizard/mh-turn-a.webp"
+        "assets/adventures/dark-wizard/mh-turn-a.webp",
+        "assets/adventures/dark-wizard/mh-loud-a.webp"
       ],
       "prompt": "The same round room. Small Kai stands in front of the door that is as high as a tower, his eyes shut, his fists tight, and shouts with all his strength. All the mirrors around him break and fall like silver rain. Behind him Pip, Jet, Grandma, Max, Artus, Mila and Dex stare at him, amazed.",
       "mustShow": [
@@ -1668,9 +1672,9 @@
         "readable writing",
         "Merry"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-c.webp as an input image and edit it: keep the composition, the light and everything that is not named here. This picture comes right after mh-loud-a.webp in the same room. The door must be the same plain brown WOODEN door as in mh-loud-a, as high as a tower, not a gold door. Dex must wear the same shining gold jacket and gold trousers as in mh-loud-a, not his blue cloak. Kai, the breaking mirrors and the others stay.",
       "sourceSize": [
         1536,
         1024
@@ -1703,9 +1707,9 @@
         "Merry",
         "broken bottles"
       ],
-      "status": "done",
-      "attempts": 2,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only one thing: Max’s left hand must be a normal, clean, skin-coloured hand. No black hand, no black glove.",
       "sourceSize": [
         1536,
         1024
@@ -1782,22 +1786,26 @@
       "out": "assets/adventures/dark-wizard/mh-merry-d.webp",
       "references": [
         "assets/adventures/dark-wizard/fear-beast.webp",
-        "assets/adventures/dark-wizard/mf-mirror-a.webp"
+        "assets/adventures/dark-wizard/mf-mirror-a.webp",
+        "assets/adventures/dark-wizard/max-new.webp",
+        "assets/adventures/dark-wizard/kai.webp",
+        "assets/adventures/jet-grows/jr-hop-b.webp",
+        "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "The big tent has broken open like an egg under the stars. The tall shelves lie over each other, and broken bottles are everywhere. Out of all the black smoke stands up the huge fear beast, as high as a tower. Pip holds his big wings over his friends on the ground. In front, at Artus’s boot, lies one small bottle that is not broken, with black smoke and one thin gold line in it.",
+      "prompt": "The big tent has broken open like an egg under the stars. The tall shelves lie over each other, and broken bottles are everywhere. Out of all the black smoke stands up the huge fear beast, as high as a tower. Pip holds his big wings over his friends on the ground: Artus, Kai, Max, Grandma and Jet. In front, at Artus’s boot, lies one small bottle that is not broken, with black smoke and one thin gold line in it.",
       "mustShow": [
         "huge black smoke beast with many eyes",
         "fallen shelves and broken bottles",
-        "Pip’s wings over the group",
-        "one whole small bottle at Artus’s boot"
+        "Pip’s wings over Artus, Kai, Max, Grandma and Jet",
+        "one whole small bottle with a gold line at Artus’s boot"
       ],
       "mustNotShow": [
         "blood",
         "readable writing"
       ],
-      "status": "done",
-      "attempts": 3,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-merry-d.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Three corrections. 1. The old man under Pip’s wing must be Max as in max-new.webp: long loose grey hair, short grey beard, brown jacket, both hands clean; not a wizard in a robe. 2. Kai must wear his own sky-blue cloak as in kai.webp, not a dark-blue one with stars. 3. Jet is missing: he lies next to Artus under Pip’s wing, frightened, his left wing burned. The beast, the broken tent and the bottle with the gold line at Artus’s boot stay.",
       "sourceSize": [
         1536,
         1024
@@ -1911,9 +1919,10 @@
         "assets/adventures/dark-wizard/kai.webp",
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp",
-        "assets/adventures/dark-wizard/nf-kitchen-a.webp"
+        "assets/adventures/dark-wizard/nf-kitchen-a.webp",
+        "assets/adventures/dark-wizard/max-new.webp"
       ],
-      "prompt": "Night over a black sea. Many wooden horses in red, gold and white race through the air with laughing children on their backs. Merry rides in front, his long coat out behind him, with Kai behind him on the same horse. The last horse has only three legs. Next to them Pip flies with the old farm cart in his claws; in it Artus, white with fear, holds on to Jet with both hands, and Jet smiles.",
+      "prompt": "Night over a black sea. Many wooden horses in red, gold and white race through the air with laughing children on their backs. Merry rides in front, his long coat out behind him, with Kai behind him on the same horse. The last horse has only three legs. Next to them Pip flies with the old farm cart in his claws; in it Artus, white with fear, holds on to Jet with both hands, and Jet smiles; behind them sit Grandma and old Max.",
       "mustShow": [
         "wooden horses flying with laughing children",
         "Merry leading with Kai behind him",
@@ -1926,9 +1935,9 @@
         "the beast",
         "land"
       ],
-      "status": "done",
-      "attempts": 1,
-      "notes": "",
+      "status": "pending",
+      "attempts": 0,
+      "notes": "Also attach the current picture assets/adventures/dark-wizard/af-horses-c.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Two small additions, everything else stays. 1. One of the wooden horses, the last one on the left, clearly has only THREE legs. 2. In the cart, behind Artus and Jet, sit Grandma, the old pink dragon with glasses and a yellow scarf, and old Max with long grey hair and a brown jacket.",
       "sourceSize": [
         1536,
         1024
