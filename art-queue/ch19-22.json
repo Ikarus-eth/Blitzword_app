@@ -715,15 +715,15 @@
         "other children",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-mirror-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only what is in the mirror. Mirror-Artus must not look happy and must not spread his arms. He sits on Jet, his eyes shut tight, his teeth together, his face white with fear, and his two hands have just let go of the saddle and are open in front of him. The real Artus, Merry and the tent stay as they are.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "8a55908e3a74c51c94e3e5e2c7e5f06ed3b5100b6f5ca18a17c6ab7e828c284d",
-      "generatedAt": "2026-12-26T19:25:20+08:00",
+      "sha256": "845e74eb7fff77d73112da31ec96fdb2ef68d996a7fb9abdf9ca7cceed79649c",
+      "generatedAt": "2026-12-27T03:13:01+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
