@@ -60,14 +60,21 @@
         "glass bottles",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "48dae713fcb282a26f45031dbe8471801be5b03325ea11ff36eafe33ded4be1c",
+      "generatedAt": "2026-12-26T18:55:56+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "bramble",
