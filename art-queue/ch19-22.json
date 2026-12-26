@@ -1860,9 +1860,16 @@
         "Pip",
         "blood"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6cd6c7b02f7931f5b2c10027f4279b5ecfafe0d8a62e5034075a023099931363",
+      "generatedAt": "2026-12-26T20:21:03+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-horses-a",
