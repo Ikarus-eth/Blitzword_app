@@ -810,9 +810,16 @@
         "Pip",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bd6c6d08d5dedbd49271a59aef821f614617221e4faaeef2f85e7ce0794e54a0",
+      "generatedAt": "2026-12-26T19:30:44+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-joy-b",
