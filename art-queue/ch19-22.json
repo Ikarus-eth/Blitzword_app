@@ -749,9 +749,16 @@
         "smoke from Jet’s nose",
         "Kai"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8529cfbaaf73d7509c2adbb2584b55d35c7d4ac7b12cba051833f189f9a7a53b",
+      "generatedAt": "2026-12-26T19:28:02+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-bottle-b",
