@@ -2212,9 +2212,16 @@
         "a huge storm dragon",
         "ice"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "e94800097a88f448c51ff6149cd160909f7045123f402c1e5ef76665af55e68b",
+      "generatedAt": "2026-12-26T20:37:28+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-box-b",
