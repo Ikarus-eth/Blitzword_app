@@ -2245,9 +2245,16 @@
         "Jet",
         "Grandma"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "86f6ca45bf0e68fdff133bf9617e1abf462acb866220c41e468a031fb0c66cce",
+      "generatedAt": "2026-12-26T20:38:49+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-box-d",
