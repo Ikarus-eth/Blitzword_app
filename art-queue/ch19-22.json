@@ -440,9 +440,16 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "12a7c1c49b08d6768f4b84af5cc4c6f631e8b3b5ab419185b0bfd7575eb3c163",
+      "generatedAt": "2026-12-26T19:12:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-wheel-b",
