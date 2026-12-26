@@ -1830,9 +1830,16 @@
         "blood",
         "Merry close to Artus"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "f8ad440cbd71c57a4ac17d2526d2a708e444d184243a90db621cadb5887b9160",
+      "generatedAt": "2026-12-26T20:20:01+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-cork-b",
