@@ -1,3 +1,14 @@
+## Chapters 19–22 released (The Midnight Fair … The Night of All the Fears), Flying Jet — 26 December 2026
+
+Parent: “last pic done. deploy” (26 December), after the picture check. Branch `claude/ch19-22-story`, build `ch19-22-20261226-r1`. `RELEASED` 7–22 with 16¾. 28 quests, 196 questions, 224 targets from words 1001–2000. Chapter 19 opens after chapter 18. Chapters 7–18 (stories, questions, pictures, covers) are identical to the build before.
+
+- Pictures: all 75 from `art/ch19-22` viewed one by one (PR #335); 13 were repainted once and `mh-merry-d` twice. Grandma has white hair in some pictures and none in others, as in the released chapters. Jet’s burned wing is his left one in most pictures and his right one in six, so the story no longer names the side.
+- **Flying Jet** (`jet-stage-3`, `jet-gold` from the queue cut out and set on the dark green square of the other forms): `Content.jet` form 3 has `after: 'all-fears'`. Jet’s XP stops at 69,999 until the last right answer of chapter 22; that answer opens the form and tops Jet up to 70,000 if he has less (`rewards.jetBonus`). There is no extra growth story, because `af-fly` tells it. The growth panel says “Jet will grow again in chapter 22” until then.
+- Voice: `voice-ch1922` is loaded after `voice-ch1618-fix`. 17 meanings fit the new sense of a word (`senses-source.js`, for example fair, wood, close) and show in all dark-wizard chapters.
+- Tests: `tests/midnight-fair.test.js` (now the released chapters, and Flying Jet), `tests/midnight-fair-browser.cjs` (Chrome, iPad size: order of the tabs, big-moment pictures, all 67 story pictures load, Flying Jet after the last answer and after a restart).
+
+The entry below tells how the chapters were written; its “not released” and “before release” notes are done.
+
 ## Chapters 19–22 written (The Midnight Fair … The Night of All the Fears), not released — 26 December 2026
 
 **Written and tested on a trial build; not released, not deployed.** Branch `claude/ch19-22-story`. Artus's report captured 24 December 2026, 07:37 UTC (15:37 Bali time): 119,328 XP, Jet Grows Up read, Ride on Jet, chapter 17 opened but not read. The parent asked for the next four chapters with deeper characters: flaws and good sides for everybody, and courage as hard but good for the person who has it. He approved the outline and that Artus himself lies, gives his fear away and hurts Jet.

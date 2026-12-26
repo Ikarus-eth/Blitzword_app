@@ -451,6 +451,8 @@
     return result;
   }
   function checkStory(s,now=Date.now(),expected){
+    // Flying Jet (26 December 2026): the last right answer of chapter 22 opens his last form.
+    const form=Adventure.jetFormAfter(Adventure.current(s)?.campaign),formOpen=form>0&&Adventure.jetFormOpen(s,form);
     const grow=growthStory(s),result=Adventure.checkStory(s,now,expected);
     // Reading safeguards (6 December 2026): 50 XP when right the first time, 10 after a look-back; a story part with every
     // question right the first time earns a 50 XP careful-reader bonus. Growth stories keep 50 XP for every answer.
@@ -458,6 +460,8 @@
       result.xpEarned=awardXP(s,grow||result.firstTry?STORY_FIRST_TRY_XP:STORY_RETRY_XP,grow?'growth':'riddles',now,{boost:!grow,trackBattle:false,final});if(final){result.grows=true;if(Adventure.growthOf(Adventure.of(s).current?.missionId)?.dragon==='jet')result.grower='jet';}
       Adventure.stats(s).storyQuestions[result.id].xpEarned=result.xpEarned;
       if(!grow&&result.careful&&!Adventure.of(s).current?.replay){result.bonusXp=awardXP(s,STORY_CAREFUL_XP,'riddles',now,{boost:true,trackBattle:false});}
+      // Like Jet Grows Up, the story tops Jet up to his new form if he has less XP.
+      if(form>0&&!formOpen&&Adventure.jetFormOpen(s,form)){const need=Content.jet.stages[form].xp-Adventure.jetRawXP(s);if(need>0)s.rewards.jetBonus=(s.rewards.jetBonus||0)+need;result.jetForm=form;}
       syncProgress(s,now);}
     return result;
   }
@@ -918,7 +922,7 @@
     const def=(Content.growths||[]).find(g=>g.dragon==='jet'&&g.stage===stage+1)||null,g=Adventure.GROWTHS.find(g=>g.dragon==='jet'&&g.stage===stage+1)||null;
     const due=!!g&&Adventure.gate(s)===g&&Adventure.growthDue(s);
     return {xp,stage,current,next,start:current.xp,remaining:next?Math.max(0,next.xp-xp):0,
-      fraction:next?Math.max(0,Math.min(1,(xp-current.xp)/(next.xp-current.xp))):1,growthStory:due,storyAt:def?.holdXP??null,storyWait:def?.wait||null,later:!!next&&!def};
+      fraction:next?Math.max(0,Math.min(1,(xp-current.xp)/(next.xp-current.xp))):1,growthStory:due,storyAt:def?.holdXP??null,storyWait:def?.wait||next?.wait||null,later:!!next&&!def&&!next.wait};
   }
   function syncProgress(s,now=Date.now()){
     for (let i=0;i<Content.areas.length&&s.expedition?.context!=='mission';i++){

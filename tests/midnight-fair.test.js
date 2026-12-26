@@ -1,11 +1,8 @@
-// Chapters 19 to 22 (26 December 2026): The Midnight Fair, The Boy Who Was Afraid of Nothing, The House of Mirrors, The Night of All
-// the Fears. NOT released: a trial copy of the chapter 7-22 campaign is built and used in place of the live one.
+// Chapters 19 to 22 (written and released 26 December 2026): The Midnight Fair, The Boy Who Was Afraid of Nothing, The House of Mirrors,
+// The Night of All the Fears. The last right answer of chapter 22 makes Jet Flying Jet.
 const test=require('node:test'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process'),os=require('node:os'),path=require('node:path'),fs=require('node:fs');
-const trial=path.join(fs.mkdtempSync(path.join(os.tmpdir(),'blitz-ch19-')),'campaign.js');
-execFileSync(process.execPath,[path.join(__dirname,'../docs/adventures/dark-wizard/build-campaign.js')],{env:{...process.env,BLITZ_OUT:trial,BLITZ_CHAPTERS:'7,8,9,10,11,12,13,14,15,16,16.75,17,18,19,20,21,22'}});
-const live=require.resolve('../assets/adventures/dark-wizard/campaign.js');require(live);require(trial);require.cache[live]=require.cache[trial];
-const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../content'),M=require(trial);
+const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../content'),M=require('../assets/adventures/dark-wizard/campaign.js');
 const S=require('../docs/adventures/dark-wizard/story-source'),checks=require('../docs/adventures/dark-wizard/word-checks');
 const NOW=Date.UTC(2026,11,26,8);
 const NEW=['midnight-fair','no-fear','mirror-house','all-fears'],ms=M.missions.filter(m=>NEW.includes(m.campaign));
@@ -89,13 +86,15 @@ test('chapters 19 to 22: facts that later edits must keep',()=>{
   // Forty steps down, the bridge, forty steps up: Jet makes room at the end of chapter 19 and again at the end.
   for(const id of ['mf-bottle','af-fly'])assert.match(text(id),/moved over/);
 });
-test('chapters 19 to 22: every picture of the trial build is in the art queue, and the big moments have their own picture',()=>{
-  const file=path.join(path.dirname(trial),'queue.json');execFileSync(process.execPath,[path.join(__dirname,'../docs/adventures/dark-wizard/make-ch19-22-queue.js'),file]);
+test('chapters 19 to 22: every picture is in the art queue and in the game, and the big moments have their own picture',()=>{
+  const file=path.join(fs.mkdtempSync(path.join(os.tmpdir(),'blitz-ch19-')),'queue.json');execFileSync(process.execPath,[path.join(__dirname,'../docs/adventures/dark-wizard/make-ch19-22-queue.js'),file]);
   const q=JSON.parse(fs.readFileSync(file,'utf8')),ids=new Set(q.items.map(i=>i.id));assert.equal(ids.size,q.items.length);
   for(const m of ms)for(const x of ['a','b'])assert.ok(ids.has(m.id+'-'+x),m.id+'-'+x);
   const src=fs.readFileSync(path.join(__dirname,'../docs/adventures/dark-wizard/build-campaign.js'),'utf8'),later=[...src.slice(src.indexOf('const LATER'),src.indexOf('const pictures')).matchAll(/'([a-z]+-[a-z]+)': \{([^}]*)\}/g)];
+  for(const m of ms)for(const art of [...m.mid.art,...m.story.art])assert.ok(fs.existsSync(path.join(__dirname,'..',art)),art);
+  for(const id of NEW)assert.ok(fs.existsSync(path.join(__dirname,'..',D.campaigns.find(c=>c.id===id).scene)),id);
   assert.ok(later.length>=7);for(const [,id,parts] of later)for(const [,part,from,letter] of parts.matchAll(/(mid|end): \[(\d+), '([cd])'\]/g)){
-    assert.ok(ids.has(id+'-'+letter),id+'-'+letter);const m=ms.find(m=>m.id===id),st=part==='mid'?m.mid:m.story;assert.ok(+from>1&&+from<=st.pages.length,id+' '+part);}
+    assert.ok(ids.has(id+'-'+letter),id+'-'+letter);const m=ms.find(m=>m.id===id),st=part==='mid'?m.mid:m.story;assert.ok(+from>1&&+from<=st.pages.length,id+' '+part);assert.ok(st.art[+from-1].endsWith(id+'-'+letter+'.webp'),id+' '+part+' shows its big picture');}
 });
 test('chapters 19 to 22: the right answer is not given away by its length',()=>{
   for(const id of NEW){const qs=ms.filter(m=>m.campaign===id).flatMap(m=>m.stories).flatMap(st=>st.questions),longest=qs.filter(q=>{const n=q.options.map(o=>o.label.length);return n[0]>Math.max(n[1],n[2]);}).length;
@@ -114,6 +113,33 @@ test('chapters 19 to 22: every word, meaning and question has its voice clip, wi
       clip('w:'+token.replace(/[^A-Za-z’']/g,'').replace(/’/g,"'").toLowerCase());const k=readerKey(token);if(meaning(k)&&!fn.has(k))assert.ok(same(clip('m:'+k),meaning(k)),'meaning: '+k);}
   }
 });
-test('chapters 19 to 22 are not in the released game',()=>{
-  const src=fs.readFileSync(live,'utf8');for(const id of NEW)assert.ok(!src.includes('"id": "'+id+'"'),id);
+test('the page loads the voice of chapters 19 to 22 after the older sets',()=>{
+  const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8'),at=html.indexOf('voice-ch1922/manifest.js');
+  assert.ok(at>html.indexOf('voice-ch1618-fix/manifest.js')&&html.indexOf('voice-ch1618-fix/manifest.js')>0);
+});
+// A save of a child who has read everything before chapter 22's last quest. Jet's XP counts from 5 December.
+function beforeLast(xp){
+  const s=C.migrate(C.fresh());s.assessment.done=true;s.settings.storyFights=false;Object.assign(s.dragon,{xp:140000,stage:3,evolutionSeen:3});
+  s.rewards.xpDays={'2026-12-05':{total:xp,boost:0}};
+  for(const m of D.missions)if(m.id!=='af-fly')A.stats(s,m.id).completedAt=new Date(NOW).toISOString();return s;
+}
+function readLast(s){
+  assert.equal(C.startMission(s,'af-fly',NOW),true);assert.equal(C.startMissionBattle(s,NOW),true);const got=[];
+  for(const which of [0,1]){const st=A.currentStory(s);for(let p=0;p<st.pages.length;p++)A.turnStoryPage(s,p);C.finishStoryReading(s,NOW,()=>0.3);
+    for(const q of st.questions){A.chooseStory(s,'0',q.id);got.push(C.checkStory(s,NOW,q.id));}
+    if(which===0)assert.equal(C.startMissionBattle(s,NOW),true);}
+  return got;
+}
+test('Flying Jet: XP alone is not enough, chapter 22 opens the form, and tops Jet up to 70,000 if he has less',()=>{
+  for(const xp of [52000,90000]){
+    let s=beforeLast(xp);assert.equal(A.jetStage(s),2);assert.equal(A.jetXP(s),Math.min(xp,69999));
+    const wait=C.jetProgress(s);assert.equal(wait.later,false);assert.match(wait.storyWait,/chapter 22/);assert.equal(wait.growthStory,false);assert.equal(A.growthDue(s),false);
+    const pip=s.dragon.xp,got=readLast(s);
+    assert.ok(got.slice(0,-1).every(r=>!r.jetForm),'only the last answer');assert.equal(got.at(-1).jetForm,3);assert.equal(got.at(-1).storyDone,'end');
+    assert.equal(A.jetStage(s),3);assert.ok(A.jetXP(s)>=70000);assert.equal((s.rewards.jetBonus||0)>0,xp===52000);assert.ok(s.dragon.xp>pip&&s.dragon.xp<pip+2500,'Pip gets only the story XP');
+    const p=C.jetProgress(s);assert.equal(p.current.name,'Flying Jet');assert.equal(p.next,null);assert.equal(p.fraction,1);
+    s=C.migrate(JSON.parse(JSON.stringify(s)));assert.equal(A.jetStage(s),3);
+    // Reading the quest again never pays or grows a second time.
+    const bonus=s.rewards.jetBonus||0;assert.ok(readLast(s).every(r=>!r.jetForm));assert.equal(s.rewards.jetBonus||0,bonus);
+  }
 });

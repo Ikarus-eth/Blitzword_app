@@ -3,7 +3,7 @@
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
 const C=require('../game-core'),A=C.Adventure,S=require('../storage'),J=require('../assets/adventures/jet-grows/campaign');
 const base=process.env.ORDER_URL||'http://127.0.0.1:8894/',out='/tmp/blitzword-jet-order';fs.mkdirSync(out,{recursive:true});
-const bridge=A.Data.campaigns.find(c=>c.id==='blue-things').missions,later=['cloud-school','wide-sea','jet-grows','blue-things'];
+const bridge=A.Data.campaigns.find(c=>c.id==='blue-things').missions,later=['cloud-school','wide-sea','midnight-fair','no-fear','mirror-house','all-fears','jet-grows','blue-things'];
 function seed(bridgeLeft,jetXP){
   const s=C.migrate(C.fresh()),now=Date.now();s.profile={name:'Artus',gender:'boy',heroClass:'Mage',heroIndex:0,age:7};s.assessment.done=true;s.settings.audio={muted:true};s.settings.soundscape=false;s.settings.storyFights=false;
   Object.assign(s.dragon,{xp:112398,stage:3,evolutionSeen:3,named:true,namingPromptSeen:true});s.rewards.xpDays={'2026-12-21':{total:jetXP,boost:0}};
@@ -16,7 +16,7 @@ const open=async(s,name)=>{const ctx=await browser.newContext({viewport:{width:1
 try{
   // 1. Plenty of XP, one part of 16¾ left: no Jet story yet.
   let tab=await open(seed(1,60000),'1-before');assert.equal(await tab.locator('#growthStart').count(),0);
-  const labels=async()=>(await tab.locator('.campaignTab').allTextContents()).slice(-4).map(t=>t.split('.')[0]);assert.deepEqual(await labels(),['16','16¾','17','18'],'a growth tab shows only once it is open');
+  const labels=async()=>(await tab.locator('.campaignTab').allTextContents()).slice(-8,-4).map(t=>t.split('.')[0]);assert.deepEqual(await labels(),['16','16¾','17','18'],'a growth tab shows only once it is open');
   assert.match(await tab.locator('#missionResume').textContent(),/A Blue Like the Sky/);
   // 2. 16¾ finished with little XP: Jet is glowing and his story starts.
   tab=await open(seed(0,20000),'2-jet');assert.match(await tab.locator('.growthBanner').textContent(),/Jet is glowing/);assert.deepEqual(await labels(),['16¾','16⅞','17','18']);

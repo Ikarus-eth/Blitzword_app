@@ -319,8 +319,8 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 // chapter 13 part 1 tells how Jet grew).
 // chapters 15 and 16, written 10 December 2026, live 13 December 2026 with 30 Codex pictures (parent: "Deploy"); mx-mon-b was flagged
 // (Max's hand) and not kept, so that story shows mx-mon-a until a picture exists.
-// chapters 19 to 22, written 26 December 2026, are NOT released: they wait for the parent's review, their pictures (art-queue/ch19-22.json) and voice.
-const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75, 17, 18];
+// chapters 19 to 22, written 26 December 2026, live the same day with 75 Codex pictures (art-queue/ch19-22.json) and their voice (parent: "last pic done. deploy").
+const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75, 17, 18, 19, 20, 21, 22];
 const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 // Chapters 19 to 22: a picture is on the screen from the first page of its story, so the big moments have their own picture and come in on
 // the page where they happen: quest, part, first page, picture letter. Until that picture exists, the first one stays.
