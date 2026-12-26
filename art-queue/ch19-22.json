@@ -715,9 +715,16 @@
         "other children",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "8a55908e3a74c51c94e3e5e2c7e5f06ed3b5100b6f5ca18a17c6ab7e828c284d",
+      "generatedAt": "2026-12-26T19:25:20+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-bottle-a",
