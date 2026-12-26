@@ -1139,9 +1139,16 @@
         "Pip",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "bedb30ed70072cbaae65c26cd17dfd4325a3da730bf5ff5662d79682fb3255f9",
+      "generatedAt": "2026-12-26T19:43:52+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "nf-letter-b",
