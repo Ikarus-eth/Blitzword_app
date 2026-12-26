@@ -1272,9 +1272,16 @@
         "Merry",
         "land"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "598e184fc6bb728473ff6bf5fdb401dba9c0b7a58a27a6d48f1000a23c8bb23f",
+      "generatedAt": "2026-12-26T19:49:33+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-trail-b",
