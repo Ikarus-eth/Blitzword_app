@@ -1707,15 +1707,15 @@
         "Merry",
         "broken bottles"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 2,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-loud-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only one thing: Max’s left hand must be a normal, clean, skin-coloured hand. No black hand, no black glove.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "16064a19420e7b72920498365b38a0d6c2ca6a77c32ca6e35bde71e644af3b8c",
-      "generatedAt": "2026-12-26T20:11:39+08:00",
+      "sha256": "059090c66554d19525dae72c9d1e75dde9aa0f070a1818f4f79cb0cfbdd3441e",
+      "generatedAt": "2026-12-27T03:25:12+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
