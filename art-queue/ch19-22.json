@@ -1803,15 +1803,15 @@
         "blood",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-merry-d.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Three corrections. 1. The old man under Pip’s wing must be Max as in max-new.webp: long loose grey hair, short grey beard, brown jacket, both hands clean; not a wizard in a robe. 2. Kai must wear his own sky-blue cloak as in kai.webp, not a dark-blue one with stars. 3. Jet is missing: he lies next to Artus under Pip’s wing, frightened, his left wing burned. The beast, the broken tent and the bottle with the gold line at Artus’s boot stay.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "39055500fd4bf8855ac0ef77172f2e1ae5ffb3f7768ecece24c5e3f98d4c4d3a",
-      "generatedAt": "2026-12-26T20:18:24+08:00",
+      "sha256": "4d7141cd609419af8135e7b3320e4d8a2384df62d9cdd47c544f047bd7917011",
+      "generatedAt": "2026-12-27T03:26:31+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
