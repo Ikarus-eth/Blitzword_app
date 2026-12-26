@@ -126,14 +126,21 @@
         "Kai",
         "other people"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "",
       "output": {
         "width": 832,
         "height": 1248,
         "quality": 84
-      }
+      },
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sha256": "78fda466aea7c45b1c508b477a41b4db48302fb8883fbe9e91a0c826d61716a5",
+      "generatedAt": "2026-12-26T18:57:41+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "dex-grandma",
