@@ -499,15 +499,15 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-brave-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The child with the head in the lion’s mouth must clearly be a small GIRL with two long braids and a school skirt under her cloak. She is not scared at all: she looks at the lion’s teeth, curious and smiling. The rhino must have a normal rhino front leg on the ground, not a bent arm or a trunk; it only looks round the corner of the wall.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "e1ba4d5beb0ab05676b6a69c94f97bfdcb515bcaac5ad27b437a39aa6a3bba34",
-      "generatedAt": "2026-12-26T19:16:09+08:00",
+      "sha256": "fb3c27cc06bc19919435b670f4b2b3b4d505b58e83da3621fb78fc27e8a8aea0",
+      "generatedAt": "2026-12-27T03:11:47+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
