@@ -2115,9 +2115,16 @@
         "blood",
         "a man in a black coat"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "a0da6b086cb5253115ff3c031a44a2480a4b6c65919b6e61240c1564fe492fde",
+      "generatedAt": "2026-12-26T20:34:07+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-cold-b",
