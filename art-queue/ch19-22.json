@@ -1962,9 +1962,16 @@
         "Vorn",
         "dead people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "26b846b58e18985c1565ce232f30839673ec1003c6135bbbdad3dc07c9bf1e43",
+      "generatedAt": "2026-12-26T20:25:15+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-tom-a",
