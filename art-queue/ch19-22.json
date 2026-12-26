@@ -1892,9 +1892,16 @@
         "blood",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "9cedf1d78eb02ca9bab04c3c94c8be88d91965a7d609bf1c3227d4ca6dcdfda9",
+      "generatedAt": "2026-12-26T20:22:23+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-horses-c",
