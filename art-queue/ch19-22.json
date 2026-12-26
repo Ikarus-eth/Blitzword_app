@@ -467,6 +467,31 @@
       "notes": ""
     },
     {
+      "id": "mf-oren-c",
+      "out": "assets/adventures/dark-wizard/mf-oren-c.webp",
+      "references": [
+        "assets/adventures/dark-wizard/lady-gold.webp",
+        "assets/adventures/dark-wizard/mf-lights-a.webp"
+      ],
+      "prompt": "Midnight at the end of the white school bridge. Lady Gold, her staff in her hand, has put out one foot to step onto the small cloud with the fair, but the cloud has just moved back by one step, and under her foot there is only empty air. She looks very surprised. Oren stands behind her and holds her sleeve. Behind the wooden fence of the fair a few children look at them and laugh.",
+      "mustShow": [
+        "Lady Gold with one foot over empty air",
+        "gap between the bridge and the fair cloud",
+        "Oren behind her",
+        "laughing children behind the fence"
+      ],
+      "mustNotShow": [
+        "Merry",
+        "Artus",
+        "Jet",
+        "Pip",
+        "readable writing"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
       "id": "mf-oren-b",
       "out": "assets/adventures/dark-wizard/mf-oren-b.webp",
       "references": [
@@ -1209,6 +1234,31 @@
       "notes": ""
     },
     {
+      "id": "mh-wall-d",
+      "out": "assets/adventures/dark-wizard/mh-wall-d.webp",
+      "references": [
+        "assets/adventures/dark-wizard/mh-turn-a.webp"
+      ],
+      "prompt": "The dark room of the House of Mirrors, seen in the little light that comes in from the open door. The floor stops, and behind its edge is a huge black hole without a bottom. Artus has walked over the edge: both his boots hang over the hole, and Grandma, the old pink dragon, lies at the edge and holds him by one arm with both claws, terribly frightened. Artus looks down between his boots with a calm, curious face. In the doorway sits the tiny brown mouse.",
+      "mustShow": [
+        "Artus hanging over a black hole, calm and curious",
+        "Grandma holding his arm with both claws, frightened",
+        "edge of the floor",
+        "tiny mouse in the doorway"
+      ],
+      "mustNotShow": [
+        "Tom",
+        "Jet",
+        "Kai",
+        "Pip",
+        "monsters",
+        "blood"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
       "id": "mh-loud-a",
       "out": "assets/adventures/dark-wizard/mh-loud-a.webp",
       "references": [
@@ -1623,9 +1673,9 @@
         "assets/adventures/jet-grows/jr-hop-b.webp",
         "assets/evolution/jet-stage-2.webp"
       ],
-      "prompt": "Evening. Rubi, the big red dragon, has just landed in the school yard. Under her big red wing hides little Vorn and looks out with big frightened eyes. In front of him, in grass that is white with ice, sits one small cold grey shape of smoke and waits for him. Artus stands near and holds the end of his red scarf. Pip and Jet look on with hard, hurt faces. The small grey storm bird sits in the ice.",
+      "prompt": "Evening. Rubi, the big red dragon, has just landed in the school yard. Under her big red wing hides little Vorn, holds a round red stone tight against his chest and looks out with big frightened eyes. In front of him, in grass that is white with ice, sits one small cold grey shape of smoke and waits for him. Artus stands near and holds the end of his red scarf. Pip and Jet look on with hard, hurt faces. The small grey storm bird sits in the icy grass.",
       "mustShow": [
-        "little grey dragon hiding under a big red wing",
+        "little grey dragon with a round red stone, hiding under a big red wing",
         "Rubi the big red dragon",
         "small cold grey smoke shape in icy grass",
         "Artus with his red scarf",
@@ -1646,9 +1696,9 @@
       "references": [
         "assets/adventures/dark-wizard/vorn-little.webp"
       ],
-      "prompt": "Evening. Little Vorn stands in icy grass, his eyes shut tight, one end of Artus’s long red scarf between his teeth, and puts one small grey claw into a cold grey shape of smoke and ice. Artus sits next to him and holds the other end of the scarf with both hands. Rubi, the big red dragon, bends over them, worried and full of love.",
+      "prompt": "Evening. Little Vorn stands in icy grass, his eyes shut tight, one end of Artus’s long red scarf between his teeth and a round red stone in one claw, and puts his other small grey claw into a cold grey shape of smoke and ice. Artus sits next to him and holds the other end of the scarf with both hands. Rubi, the big red dragon, bends over them, worried and full of love.",
       "mustShow": [
-        "little grey dragon with a red scarf in his teeth",
+        "little grey dragon with a red scarf in his teeth and a round red stone in one claw",
         "his claw in the cold grey smoke",
         "Artus holding the other end of the scarf",
         "Rubi above them"
