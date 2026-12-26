@@ -101,6 +101,19 @@ test('chapters 19 to 22: the right answer is not given away by its length',()=>{
   for(const id of NEW){const qs=ms.filter(m=>m.campaign===id).flatMap(m=>m.stories).flatMap(st=>st.questions),longest=qs.filter(q=>{const n=q.options.map(o=>o.label.length);return n[0]>Math.max(n[1],n[2]);}).length;
     assert.ok(longest/qs.length<=0.4,id+' '+longest+'/'+qs.length);}
 });
+test('chapters 19 to 22: every word, meaning and question has its voice clip, with the text that is on the screen',()=>{
+  const dir=path.join(__dirname,'../assets/adventures/dark-wizard'),clips={},same=(a,b)=>a.replace(/\s+/g,' ').trim()===b.replace(/\s+/g,' ').trim();
+  for(const set of ['voice','voice-questions','voice-ch1112','voice-ch1314','voice-ch14-fix','voice-ch1516','voice-ch1516-fix','voice-ch1516-r2','voice-ch1516-r3','voice-ch1516-r4','voice-ch1675','voice-ch1718','voice-ch1618-fix','voice-ch1922'])
+    Object.assign(clips,require(path.join(dir,set,'manifest.js')).clips);
+  const clip=id=>{const c=clips['story:dark-wizard:'+id];assert.ok(c,'no clip: '+id);assert.ok(fs.existsSync(path.join(__dirname,'..',c.file)),c.file);return c.text;};
+  const fn=new Set('a an and the to of in on at by is it was he she we you i they them him his her my me be am are were do did not no so but for from with this that there then too can will'.split(' '));
+  const meaning=k=>M.senses[k]||(D.glossary[k]||[])[0];
+  for(const m of ms)for(const st of m.stories){
+    for(const q of st.questions)assert.ok(same(clip('q:'+q.id),q.prompt),q.id);
+    for(const t of [...st.pages.flat(),...st.questions.flatMap(q=>[q.prompt,...q.options.map(o=>o.label)])])for(const token of t.split(/\s+/)){if(!/[A-Za-z]/.test(token))continue;
+      clip('w:'+token.replace(/[^A-Za-z’']/g,'').replace(/’/g,"'").toLowerCase());const k=readerKey(token);if(meaning(k)&&!fn.has(k))assert.ok(same(clip('m:'+k),meaning(k)),'meaning: '+k);}
+  }
+});
 test('chapters 19 to 22 are not in the released game',()=>{
   const src=fs.readFileSync(live,'utf8');for(const id of NEW)assert.ok(!src.includes('"id": "'+id+'"'),id);
 });
