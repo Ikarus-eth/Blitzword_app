@@ -1503,9 +1503,16 @@
         "readable writing",
         "blood"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "7e17d033d972851461e4554e3cc0b98be88f4ce5c34c54273ab0d68f1a2a81ab",
+      "generatedAt": "2026-12-26T20:01:47+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-wall-a",
