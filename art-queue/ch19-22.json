@@ -2375,9 +2375,16 @@
         "black smoke",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b336270807843395315c120f3186ca8a31a8220e2981f130a88b939ba98d3b81",
+      "generatedAt": "2026-12-26T20:44:13+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-fly-d",
