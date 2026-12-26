@@ -8648,7 +8648,7 @@ module.exports = {
      ],
      [
       "Then he saw it coming. It was one white line, very thin and very bright, and it was coming right at Artus.",
-      "There was no time to think, and Jet did not think. He threw up his left wing in front of Artus, like a door.",
+      "There was no time to think, and Jet did not think. He threw up one wing in front of Artus, like a door.",
       "Everything went white. And then came the pain."
      ],
      [
