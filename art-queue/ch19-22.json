@@ -588,9 +588,16 @@
         "Pip",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "4086bc5c6246c35e15f7800bc30aff1f3b22ded42fa870a8c01c43b04da4981f",
+      "generatedAt": "2026-12-26T19:20:00+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-oren-c",
