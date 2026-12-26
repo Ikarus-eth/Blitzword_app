@@ -279,9 +279,16 @@
         "other people",
         "falling"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "323c680db6028025427e208b2f3b1c2d576f846d4265e610e26c6c6e9c327025",
+      "generatedAt": "2026-12-26T19:03:06+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-drop-c",
