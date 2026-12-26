@@ -1597,9 +1597,16 @@
         "monsters",
         "blood"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "1e2f921f08cfb41ae596cbad60604bee8d43006e3765419b4c276e711ff4ba7e",
+      "generatedAt": "2026-12-26T20:05:42+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-loud-a",
