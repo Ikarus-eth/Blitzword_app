@@ -219,9 +219,16 @@
         "a huge or evil dragon",
         "people"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "5f33024c7354e86efe3306e8e17709ca2e990ee4befc9592e99fa42df259620a",
+      "generatedAt": "2026-12-26T19:00:57+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "jet-gold",
