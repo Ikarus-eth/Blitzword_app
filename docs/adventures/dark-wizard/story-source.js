@@ -93,7 +93,7 @@ module.exports = {
  ],
  // Harder questions (4 December 2026) may use a few more words: every word in a question or answer can be tapped to hear it.
  questionWords: ['asleep', 'mean', 'stronger', 'trying', 'liked', 'terrible', 'bite', 'laughing', 'taught', 'sang', 'wrong',
-  'showed', 'twelve', 'bit', 'noise', 'crying', 'burn', 'map', 'whose', 'softly', 'carried', 'happened', 'father', 'smallest', 'biggest', 'oldest', 'slow', 'different', 'later', 'school', 'sure', 'better', 'kind', 'honest', 'roared', 'sweetly'],
+  'showed', 'twelve', 'bit', 'noise', 'crying', 'burn', 'map', 'whose', 'softly', 'carried', 'happened', 'father', 'smallest', 'biggest', 'oldest', 'slow', 'different', 'later', 'school', 'sure', 'better', 'kind', 'honest', 'roared'],
  storyWords: [
   "fault",
   "cork",
@@ -7773,26 +7773,27 @@ module.exports = {
      ],
      [
       "Then the old green dragon put a big paper on the school door. THE CLOUD RACE, it said. In ten days. Every child, every animal. Only one can win.",
-      "Jet read it three times. A little green smoke came out of his nose. “We are going to win,” he said.",
+      "Jet read it three times, and a little green smoke came out of his nose. “We are going to win,” he said.",
       "“We can try,” said Artus.",
       "“Trying is for homework,” said Jet. “We are a team, and we are going to win.”"
      ],
      [
-      "The race went round the towers, through the gold rings and past the black rock.",
-      "“I am too big for the rings,” said Pip. “I will sit here and shout for you.” He ate a cake. Nobody said anything. So he ate five more, very fast."
+      "The race went round the white towers, through the gold rings and past the black rock.",
+      "“I am too big for the rings,” said Pip. “So I will sit here with the cake and shout for you.” He laughed, but nobody laughed with him, because they were all looking at the map. Pip ate the cake. Then he ate five more, very fast."
      ],
      [
-      "And then came the hard part. It was called the Long Drop. There, the cloud just stopped. You had to go over the edge and straight down, as fast as a stone. Far below there was one very small cloud with a red flag on it. There, at the last moment, you had to turn.",
-      "“Most of you will go slowly here,” said the old green dragon. He looked at Jet with his one eye. “And most of you will not win.”"
+      "After the black rock came the hard part. It was called the Long Drop.",
+      "At the Long Drop, the cloud just stopped. You had to go over the edge and straight down, as fast as a stone, until you came to one very small cloud with a red flag on it. And there, at the very last moment, you had to turn.",
+      "“Most of you will go slowly here,” said the old green dragon. He looked at Jet with his one eye. “And that is why most of you will not win.”"
      ],
      [
-      "That afternoon they had their first practice. Jet loved the Long Drop. He ran forward and went over the edge with a happy shout.",
-      "Artus did not love it. The wind pulled at his hair. It was so strong that he could not breathe. The small cloud came up at him, bigger and bigger and bigger. It was coming much too fast. Artus closed his eyes. And his hands, all on their own, let go."
+      "That same afternoon they had their first practice. Jet ran forward and jumped over the edge with a happy shout, because he loved nothing more than going fast.",
+      "Artus did not love it. The wind was so strong that he could not breathe. The small cloud came up at him, bigger and bigger and bigger, and it was coming much too fast. He closed his eyes. And his hands, all on their own, let go."
      ],
      [
-      "For a moment, he sat on nothing. Then he was falling.",
-      "Everything was white. He counted, because he did not know what else to do. One. Two. Three. On nine, something caught him by the foot.",
-      "It was Jet. Artus hung under him with his head down and one boot in Jet’s claws. They both had to breathe for a long time before they could talk.",
+      "For a moment he sat on nothing. Then he was falling, and everything was white.",
+      "He counted, because he did not know what else to do. One. Two. Three. When he got to nine, something caught him by the foot.",
+      "It was Jet. Artus hung under him with his head down and one boot in Jet’s claws, and they both had to breathe for a long time before they could talk.",
       "“Got you,” said Jet at last, in a very small voice."
      ]
     ],
@@ -7810,43 +7811,43 @@ module.exports = {
     title: "I Am Fine",
     pages: [
      [
-      "By dinner, everybody knew.",
+      "By dinner, everybody in the school knew about it.",
       "“You fell off a dragon!” said Dex. “How was it?”",
-      "“Nine seconds,” said Mila, and she wrote it down. “I would like to know how far that is.”",
-      "“I am fine,” said Artus. He laughed, very loudly, and he took one more potato, so that everybody could see how fine he was."
+      "“It was nine seconds,” said Mila, who had counted too. “I would like to know how far that is.” And she wrote it down in her book.",
+      "“I am fine,” said Artus loudly. He laughed, much too loudly, and he took one more potato, so that everybody could see how fine he was."
      ],
      [
-      "Everybody laughed loudly with him. Only Kai did not. Kai was looking at Artus’s fork. It was moving. It hit the plate again and again, very fast and very quietly, tap, tap, tap.",
-      "Artus saw Kai looking, and he put his hand under the table."
+      "Everybody laughed with him, only Kai did not. Kai was looking at Artus’s fork. It hit the edge of the plate again and again, very fast and very quietly. Tap, tap, tap.",
+      "Artus saw him looking, and he put his hand under the table."
      ],
      [
-      "After dinner, Jet was waiting outside the window. He had not eaten. That never happened. He put his nose forward, right in at the window.",
-      "“Artus,” he said. “Was it me? Did I turn too fast?”"
+      "When Artus came out into the yard, Jet was waiting for him. He had not touched his food, and that never happened. He put his big nose forward until it was right in front of Artus.",
+      "“Was it me?” he asked. “Did I turn too fast?”"
      ],
      [
-      "Artus opened his mouth. The true answer was right there. No, Jet. It was not you. I was scared, and I closed my eyes, and I let go.",
+      "Artus opened his mouth. The true answer was right there. No, Jet, it was not you. I was scared, so I closed my eyes, and I let go.",
       "It was not a long answer. But it felt as big as a house, and it would not come out. What would Jet think of a boy who lets go? What would they all think?",
-      "So Artus did not say yes. But he did not say no. He looked down at his boots. “It was very fast,” he said."
+      "So Artus did not say yes, but he did not say no. He looked down at his boots. “It was very fast,” he said."
      ],
      [
-      "Jet’s wings went down. “Then I need more practice,” he said. “I will do that turn every night, until I can do it asleep. You will never fall again. I promise. Don’t worry. We are a team.”",
-      "And he flew out into the dark, alone, to the Long Drop."
+      "Jet’s wings went down. “Then I need more practice,” he said. “I will do that turn every night, until I can do it in my sleep. You will never fall again, I promise. Don’t worry. We are a team.”",
+      "And he flew out into the dark, all alone, to the Long Drop."
      ],
      [
       "Artus lay in bed. Every time he closed his eyes, he fell. So he left them open.",
-      "He had been down in the dark under the sea. He had looked a storm king in the eye. And now he was afraid of a thing that other children did for fun. He was so ashamed that his ears were hot. He did not tell anyone. And that was why there was nobody who could tell him not to worry."
+      "He had been down in the dark under the sea. He had looked a storm king in the eye. And now he was afraid of a thing that other children did for fun! He was so ashamed that his ears were hot. He told nobody about it, and so there was nobody who could tell him not to worry."
      ],
      [
       "Then, at midnight, he heard music.",
-      "It was soft and far away, and very happy. Artus went to the window. A little way from the school there was a small cloud. It had not been there at dinner. And on the cloud there were lights, red and gold, and a great wheel that went round and round in the dark."
+      "It was soft and far away, and it sounded happy. Artus went to the window. Not far from the school there was a small cloud that had not been there at dinner. And on the cloud there were lights, red and gold, and a great wheel that went round and round in the dark."
      ]
     ],
     stretch: [
      "ashamed",
-     "eaten",
-     "moving",
+     "sounded",
      "storm",
      "tap",
+     "touched",
      "waiting"
     ]
    }
@@ -7868,26 +7869,29 @@ module.exports = {
     title: "Lights on a Cloud",
     pages: [
      [
-      "Artus put on his boots and went down the dark stairs. He was not the only one.",
+      "Artus put on his boots and his coat and went down the dark stairs, and he soon found out that he was not the only one.",
       "Mila was there with her book. Dex was there, and Kai. And behind them came little Tom, who was only six, with his mouse in his pocket.",
-      "They should all be in bed at midnight. They all knew it. Nobody said it."
+      "It was midnight, and they should all have been in bed. They all knew it, and nobody said it."
      ],
      [
       "The small cloud came up to the end of the bridge, like a boat that comes to land. Over the gate there were big red letters made of light: ENTER, IF YOU LIKE FUN.",
-      "“I like fun,” said Tom, and he was the first to enter. The others stepped over the edge of the bridge and went after him."
+      "“I like fun,” said Tom, and he was the first to enter. So the others stepped over the edge of the bridge and went after him."
      ],
      [
-      "It was a fair, and it was the best fair they had ever seen. There was a sweet smell of hot sugar. There were red tents and gold tents. There were horses made of wood that ran round and round on nothing but air. And the great wheel was so high that its top was up with the stars. Everything was shining.",
-      "“Look at the horses!” said Dex. “They are dancing!”",
-      "Only one thing was strange. The music played, and the wheel turned, and the lights were on. But the fair was empty. There was nobody there at all."
+      "It was a fair, and it was the best fair that they had ever seen. The air was sweet with hot sugar. There were red tents and gold tents, and the grass between them was shining with hundreds of small lights. There were horses made of wood that ran round and round on nothing but air. And the great wheel was so high that its top was up with the stars.",
+      "“Look at the horses!” said Dex. “They are dancing!”"
      ],
      [
-      "Then a man jumped down from one of the horses. He had a tall red hat and a very long coat. All over the coat hung little glass bottles, hundreds of them, and when he moved, they made a sound like soft rain.",
+      "Only one thing was strange. The music played, and the wheel turned, but nobody was sitting on it. There was nobody in the tents, and nobody on the horses. The whole fair was waiting, all ready, with nobody there at all.",
+      "“Where are the people?” whispered Mila."
+     ],
+     [
+      "Then a man jumped down from the last of the horses. He had a tall red hat and a very long coat. All over the coat hung little glass bottles, hundreds of them, and when he moved, they made a sound like soft rain.",
       "“I am Merry,” he said, and he gave a deep bow. “It is my name. I can’t help it.”",
-      "Tom laughed. Merry had a young face, like a big brother. But Artus looked at his eyes. They looked as if they had been open for a hundred years."
+      "Tom laughed. The man had a young face, like somebody’s big brother. But Artus looked at his eyes, and they looked as if they had been open for a hundred years."
      ],
      [
-      "“How much does it cost?” asked Mila. Mila always asked.",
+      "“How much does it cost?” asked Mila, because Mila always asked.",
       "“Not one coin,” said Merry. “I will make you an offer. Instead of money, you give me something that you don’t even want.”",
       "“What don’t I want?” asked Tom.",
       "Merry got down on the grass next to him, and his voice was kind. “Tell me, little one,” he said. “What are you afraid of?”"
@@ -7895,46 +7899,45 @@ module.exports = {
     ],
     stretch: [
      "fair",
-     "smell"
+     "waiting"
     ]
    },
    end: {
     title: "One Small Fear",
     pages: [
      [
-      "Tom looked at his shoes. “The dark,” he said, so softly that they could hardly hear him. “I have a little light by my bed. The big boys laugh at it.”",
+      "Tom looked down at his shoes. “The dark,” he said, so softly that they had to come closer to hear him. “I have a little light next to my bed. The big boys laugh at it.”",
       "Dex looked the other way. He was one of the big boys."
      ],
      [
-      "Merry took an empty bottle from his coat. “Say it into this,” he said.",
-      "Tom held the bottle to his mouth. “I am afraid of the dark,” he whispered. And something came out with the words. It was like smoke, small and soft and black. It went into the bottle, and it ran round and round in there, like a mouse in a box.",
+      "Merry took an empty bottle from his coat. “Then say it into this,” he said.",
+      "Tom held the bottle to his mouth. “I am afraid of the dark,” he whispered. And something came out together with the words. It was like smoke, small and soft and black. It went into the bottle, and there it ran round and round, like a mouse in a box.",
       "Merry pushed in the cork. Pop! “One fear,” he said. “One ticket.” And he gave Tom a shining silver ticket."
      ],
      [
-      "Behind the wheel there was a black tent with no light in it at all. Tom looked at it. A little boy who is afraid of the dark would run away now. Instead, he walked right in, with his hands in his pockets.",
+      "Behind the wheel there was a tent as black as night, with no light in it at all. A little boy who is afraid of the dark would run away from it. Instead, Tom walked right in, with his hands in his pockets.",
       "They all waited.",
-      "“It is so dark in here!” shouted Tom. He was laughing. “I can’t even see my own nose! It is great! Come in!”"
+      "“It is so dark in here!” shouted Tom, and he was laughing. “I can’t even see my own nose! It is great! Come in!”"
      ],
      [
       "“Is it a trick?” asked Mila.",
-      "“No trick,” said Merry. “It is the best offer in the world. It does not hurt. After that, nothing hurts.”",
-      "“And when do we get it back?” asked Kai. It was the first thing he had said all night.",
-      "All at once, the little bottles on the coat were silent. Merry looked at Kai for a moment. “Back?” he said. “Nobody has ever asked for it back.”"
+      "“No trick,” said Merry. “It is the best offer in the world. It does not hurt. And after that, nothing hurts.”",
+      "“And when do we get it back?” asked Kai. It was the first thing that he had said all night.",
+      "All at once, the little bottles on the coat were silent. Merry looked at Kai as if nobody had ever said those words to him before. “Back?” he said. “Why would you want it back?”"
      ],
      [
-      "Everybody has one small fear that they never talk about. Dex put his hand on his chest, as if his was in there. Mila closed her book.",
-      "But Kai stepped back, and his face was white. “I know this,” he said quietly to Artus. “When Vorn talked to me at my window, it was the same. Something nice. And it did not cost anything. That is what he said.”"
+      "Everybody has one fear that they never talk about. Dex put his hand on his chest, as if his fear lived in there. Mila closed her book.",
+      "But Kai stepped back from the bottles, and his face was white. “I know this,” he said quietly to Artus. “When Vorn’s voice came to my window, it was the same. It was something nice, and it did not cost anything. That is what he said. And you know what it cost.”"
      ],
      [
-      "Artus looked at the high wheel. He looked at the black tent, where Tom was dancing in the dark. And he thought of a small cloud that came up at him, bigger and bigger.",
+      "Artus looked at the black tent, where Tom was dancing in the dark. And he thought of a small cloud with a red flag that came up at him, bigger and bigger and bigger.",
       "One fear. One ticket. Pop.",
-      "“It is only a fair, Kai,” he said. But he did not take his eyes off the bottles."
+      "“It is only a fair, Kai,” he said. But he could not take his eyes off the bottles."
      ]
     ],
     stretch: [
      "cork",
      "fair",
-     "hardly",
      "nice",
      "pop"
     ]
@@ -7957,26 +7960,26 @@ module.exports = {
     title: "The Great Wheel",
     pages: [
      [
-      "Dex was next. He said his fear into the bottle very fast, so that nobody could hear it. But Artus had good ears. “I am afraid that my family will laugh at me,” said Dex. The smoke that came out of him was big and thick, and it only just went in.",
+      "Dex was next. He said his fear into the bottle very fast, so that nobody would hear it, but Artus had good ears. “I am afraid that my family will laugh at me,” said Dex. The smoke that came out of him was so big and thick that it only just went in.",
       "Pop. One silver ticket."
      ],
      [
-      "Mila thought about it for a long time. “I am afraid of being wrong,” she said at last. “I look at everything three times. Then I look at it again in the night. It makes me so tired.” She held the bottle to her mouth.",
+      "Mila thought about it for a long time. “I am afraid of being wrong,” she said at last. “I look at everything three times. And then I look at it again, in the night, when I should be asleep. It makes me so tired.” She held the bottle to her mouth.",
       "Pop. Mila stood very still. “Oh,” she said. “It is so quiet in my head.”"
      ],
      [
-      "Then they ran from ride to ride. There were giant cups that could spin so fast that your hat flew off. “Spin faster!” shouted Dex. There was a tent full of ghosts. “You are not very scary,” Dex told the biggest ghost. It was not scary to Mila either. She asked the ghost for the time.",
-      "And there was the great wheel. When it came over the top, Dex and Mila put up their arms and let out a scream, a long happy scream, all the way down. It was the most exciting night of their lives."
+      "Then they ran from ride to ride. There were giant cups that could spin so fast that your hat flew off, and when the cups stopped, Dex shouted, “Again! Spin faster!” There was a scary tent full of ghosts. “You are not very scary,” Mila told the biggest ghost, and she asked him what time it was.",
+      "And there was the great wheel. When it came over the top, Dex and Mila put up their arms and let out a scream, a long, happy scream, all the way down. It was the most exciting night of their lives."
      ],
      [
-      "“And you?” said Merry. He stood next to Artus, and Artus had not heard him come.",
+      "“And you?” said somebody. It was Merry. He stood next to Artus, and Artus had not heard him come.",
       "“I am not afraid of anything,” said Artus quickly.",
-      "Merry looked at him the way Grandma does when you say that you have washed your hands. “Then I have no ticket for you,” he said. “That is sad.”"
+      "Merry looked at him the way Grandma does when you tell her that you have washed your hands. “Then I have no ticket for you,” he said. “What a sad thing.”"
      ],
      [
-      "So Artus stood by the fence with Kai and watched.",
-      "He could say it. Five words. I am afraid of falling. Then he could ride the wheel too. But then Dex would know, and Mila would know. And tomorrow Jet would know. It looked so exciting.",
-      "“It looks boring,” said Artus. His hands held on to the fence so hard that they hurt."
+      "So Artus stood by the fence with Kai and watched. It all looked so exciting.",
+      "He could say it. It was only five words: I am afraid of falling. Then he could ride on the wheel too. But then Dex would know, and Mila would know, and by tomorrow morning Jet would know.",
+      "“It looks boring,” said Artus. And he held on to the fence so hard that his hands hurt."
      ]
     ],
     stretch: [
@@ -7986,7 +7989,7 @@ module.exports = {
     ]
    },
    end: {
-    title: "Kai Does Not Knock",
+    title: "Kai at the Door",
     pages: [
      [
       "“We have to stop them,” said Kai.",
@@ -7994,31 +7997,31 @@ module.exports = {
      ],
      [
       "Kai went and stood under the wheel. “Dex! Mila!” he called. “Don’t do it again! Stop giving him things!”",
-      "But Kai had a small, soft voice. The music was loud, and the wheel was high.",
-      "“What?” shouted Dex.",
+      "But Kai had a small, soft voice, and the music was loud, and the wheel was high.",
+      "“What?” shouted Dex from the top.",
       "Kai said it again. It did not get any louder.",
-      "“Kai says hello!” Dex told Mila, and they both waved."
+      "“Kai says hello!” Dex told Mila, and they both waved to him."
      ],
      [
-      "When they came down, Kai tried once more. “He is not giving you anything,” he said. “He is taking. It was like this with me. First it feels good. Then...”",
-      "“You are just scared, Kai,” said Dex. He said it in a friendly way, like a joke. “So give it to him! Then you won’t be scared any more.” And they ran off to the next ride. It was not a joke to Kai."
+      "When they came down, Kai tried once more. “You are not only giving him a fear,” he said. “There is more that goes with it. It was like that with me. At first it feels good, and then...”",
+      "“You are just scared, Kai,” said Dex. He said it in a friendly way, like a joke. “So give it to him! Then you won’t be scared any more.” And they ran off to the next ride. Kai did not think that it was a good joke."
      ],
      [
       "“I will tell Lady Gold,” said Kai. He went back over the bridge, through the dark school, and up the long stairs to her door.",
-      "There was light under the door. Lady Gold was awake. All he had to do was knock."
+      "There was light under the door, so Lady Gold was still awake. All he had to do was knock."
      ],
      [
-      "Kai put up his hand. What would he say? There is a man in the night. He gives you something nice, and he takes something from you. And what would she think? She would look at him and think: You are the boy who cut the Sky Stone.",
-      "Kai did not want to see that face again. He stood there for a very long time. His hand was in the air, one finger away from the door.",
+      "Kai put up his hand. What would he say? There is a man who comes in the night. He gives you something nice, and he takes something away. And what would she think then? She had never been angry with him about the Sky Stone. She had even said that he was brave. But when she looked at him, she would see the boy who cut it, and she would think: That boy again.",
+      "He stood there for a very long time, with his hand in the air, one finger away from the door.",
       "Then he put it back in his pocket. He did not knock."
      ],
      [
-      "On the stairs he met Artus. “Did you tell her?” asked Artus.",
-      "“She was asleep,” said Kai. His ears went red.",
-      "Artus was a detective. He saw the red ears, and he knew that it was not true. But Artus had something that was not true, too. So he did not ask. And Kai did not ask. They said good night, and each of them went to bed with his own secret."
+      "On the stairs he met Artus. “What did she say?” asked Artus.",
+      "“She was asleep,” said Kai, and his ears went red.",
+      "Artus was a detective. He saw the red ears, and he knew that it was not true. But Artus had something that was not true, too. So he did not ask, and Kai did not ask him. They said good night, and each of them went to bed with his own secret."
      ],
      [
-      "In the morning, the small cloud was gone. The sky was empty and blue. But next to Artus’s bed there was a card with gold letters.",
+      "In the morning, the small cloud was gone, and the sky was empty and blue. But next to Artus’s bed there was a card with gold letters.",
       "HELLO AGAIN, said the card. OPEN AT MIDNIGHT. ONLY TWELVE NIGHTS."
      ]
     ],
@@ -8027,7 +8030,6 @@ module.exports = {
      "hello",
      "louder",
      "nice",
-     "taking",
      "waved"
     ]
    }
@@ -8049,68 +8051,70 @@ module.exports = {
     title: "A Very Brave School",
     pages: [
      [
-      "The next night, more children went over the bridge. And the next night, more. After four nights, half the school had a silver ticket. And the days at the School in the Clouds got very strange."
+      "The next night, more children went over the bridge, and the night after that there were more again. By Friday, half the school had a silver ticket. And the days at the School in the Clouds got very strange."
      ],
      [
-      "“What is seven times eight?” asked Lady Gold on Friday.",
+      "“What is seven times eight?” asked Lady Gold.",
       "“A hundred!” answered Mila at once.",
       "“No, Mila,” said Lady Gold.",
-      "“Then it is ninety nine!” said Mila happily, and she wrote it down with a big fat pen. She did not look at it again. And that was Mila, who looked at everything exactly three times, even her socks."
+      "“Then it is ninety nine!” said Mila happily. She wrote it down with a big fat pen, and she did not look at it again. And that was Mila, who always looked at everything exactly three times, even at her socks!"
      ],
      [
-      "It was a very brave school now. Two boys went down the roof on a dinner plate. A small girl put her whole head in the lion’s mouth to see if he had brushed his teeth. The lion sat very still and looked at Artus. His eyes said: Can somebody please take her out?",
-      "Tom slept in a box under the stairs, because it was the darkest place in the school. It was all very dangerous, and nobody thought so. Only the rhino was the same as before. He was still afraid of Tom’s mouse."
+      "It was a very brave school now. Two boys came down the roof on a dinner plate. A small girl put her whole head into the lion’s mouth, because she wanted to know if he had brushed his teeth. The lion sat very still and looked at Artus. His eyes said: Can somebody please take her out?",
+      "Tom slept in a box under the stairs, because it was the darkest place in the school. It was all quite dangerous, and nobody thought so. Only the rhino had not changed. He was still afraid of Tom’s mouse."
      ],
      [
-      "At lunch, Dex stood on the table and sang to the whole school. It was the song for babies, the one that was his big secret. Nobody laughed at him. And if they had laughed, he would not have noticed.",
+      "At lunch, Dex stood up on the table and sang the song for babies, the one that he always sang to Button. On Animal Day, when he sang it in front of the school, his face was as red as fire. This time it was not red at all. He sang it to his soup.",
       "“I feel so light!” he shouted. “You should try it, Artus!”",
-      "Artus looked at him. Dex did look light. He looked like a balloon."
+      "Artus looked at him. It was true, Dex did look light. He looked like a balloon when nobody is holding the string."
      ],
      [
       "Artus put down his bread. He was not hungry.",
-      "Every day at four o’clock, Jet waited on the green cloud with the saddle on his back. And every day, Artus had a new reason. On Tuesday it was his homework. On Wednesday it was his foot. On Thursday he had to wash his hair.",
+      "Every day at four o’clock, Jet waited for him on the green cloud, with the saddle on his back. And every day, Artus had a new reason. On Tuesday it was his homework. On Wednesday his foot hurt. On Thursday he had to wash his hair.",
       "“Tomorrow?” asked Jet.",
       "“Tomorrow,” said Artus. And he went away quickly, so that he did not have to see Jet’s face."
      ]
     ],
     stretch: [
+     "changed",
      "fat",
      "oclock",
+     "quite",
      "rhino",
      "saddle"
     ]
    },
    end: {
-    title: "Who Fed Button?",
+    title: "Who Is Crying?",
     pages: [
      [
       "On the fifth night, Kai woke Artus up. “Listen,” he said.",
-      "It was a small sound, very far down, again and again. Somebody was crying."
+      "It was a small sound, and it came from very far down, again and again. Somebody was crying."
      ],
      [
-      "They ran down the stairs, past the kitchens, to the animal house. Button, the baby hippo, lay next to her pool. Her milk bottle was dry. She had been crying for so long that she had almost no voice left.",
-      "“But Dex comes every night,” said Artus. “He comes to feed her. He sings to her. When was he here last?”",
+      "They ran down the stairs, past the kitchens, to the animal house. Button, the baby hippo, lay next to her pool with an empty bottle. She had been crying for so long that she had almost no voice left.",
+      "“But Dex comes down here every night to feed her,” said Artus. “When was he here last?”",
       "The old lion opened one eye. He looked at the door, and then he hit the floor with his tail. One. Two. Three.",
-      "“Three nights,” said Kai."
+      "“Three nights ago,” said Kai."
      ],
      [
-      "They found Dex on the bridge. He was on his way to the fair.",
+      "They found Dex on the bridge, on his way to the fair.",
       "“Button is crying!” said Artus. “She has not had any milk for three days!”",
-      "“Oh,” said Dex. “I am always forgetting about her.” He said it like somebody who is forgetting a hat. He did not look sorry. He did not look bad or angry either. He looked happy, and that was the terrible part. “Somebody will feed her. What does it matter?” And he went on over the bridge, singing."
+      "“Oh,” said Dex. “I am always forgetting about her.” He said it like somebody who is forgetting his hat. He did not look sorry, but he did not look bad or angry either. He looked happy, and that was the terrible part. “Somebody will feed her. What does it matter?” And he went on over the bridge, singing."
      ],
      [
-      "So Artus made the milk warm, and Kai sat down on Dex’s old chair. But Button did not know his hands. She turned her head away.",
-      "Then Kai sang to her. He sang the koala’s song, as soft as rain. And at last, Button drank. Kai brushed the grass off her head, and she went to sleep with her nose in his hand."
+      "So Artus made the milk warm, and Kai sat down on Dex’s old chair. But Button did not know his hands, and she turned her head away.",
+      "Then Kai sang to her. He sang the koala’s song, as soft as rain, and at last Button drank. Kai brushed the grass off her head, and she went to sleep with her nose in his hand."
      ],
      [
-      "“I don’t understand it,” said Artus. “Dex gave away one fear. He was afraid that his family would laugh. That is not Button.”",
-      "Kai thought about it. He always thought before he answered. “Did you see his smoke?” he said. “It was so big. I think all our fears hang together, down there, like roots. You pull out one...”",
+      "“I don’t understand it,” said Artus. “Dex gave away one fear. He was afraid that his family would laugh at him. That has nothing to do with Button.”",
+      "Kai thought about it before he answered, the way he always did. “Did you see how big his smoke was?” he said. “I think all our fears hang together somewhere deep down, like roots. You pull out one...”",
       "“And the others come out with it,” said Artus."
      ],
      [
-      "“Dex was always a bit afraid for Button,” said Kai. “Is she warm? Is she sad? Is she lonely? Nobody told him to be. That was how he loved her.”",
-      "Artus looked at the little hippo. It was warm in the animal house. But he was cold.",
-      "“So he is not brave now,” he said slowly. “Nothing matters to him. From the outside, it looks exactly the same. But it is much more dangerous.”"
+      "“Dex was always a bit afraid for Button,” said Kai. “Is she warm? Is she lonely? Did she drink enough? He never told us. But I think that was how he loved her.”",
+      "Artus looked at the little hippo. It was warm in the animal house, but he felt cold.",
+      "“Then he is not brave now,” he said slowly. “Nothing matters to him, that is all. From the outside it looks exactly the same. But it is much more dangerous.”"
      ]
     ],
     stretch: [
@@ -8140,31 +8144,31 @@ module.exports = {
     "job"
    ],
    mid: {
-    title: "Oren Waited",
+    title: "One More Day",
     pages: [
      [
-      "In the morning, Artus and Kai went to Oren’s room. Max was there too, and they were eating breakfast. Next to the door stood Max’s little grey bag. It was full. Artus wondered why, but he had no time to ask.",
-      "Artus told them everything. When he said the name Merry, Oren’s cup stopped in the air. The hot tea ran over his hand, and he did not even notice."
+      "In the morning, Artus and Kai went to Oren’s room. Oren and Max were eating their breakfast. Next to the door stood Max’s little grey bag, and it was full. Artus wondered why, but he had no time to ask.",
+      "He told them everything. When he said the name Merry, Oren’s cup stopped in the air. The hot tea ran over his hand, and he did not even notice."
      ],
      [
       "“The Midnight Fair,” said Oren slowly. “I saw its lights from my window, on the very first night.”",
       "“You saw it?” said Artus. “You know what it is?”",
-      "“It came once before, when I was a boy,” said Oren. “I had a good friend. He gave away one fear, and then several more. One day he climbed up on the roof in a storm, because it was fun. He was not afraid of falling.” Oren put down his cup. “He never walked again.”"
+      "“It came once before, when I was a boy,” said Oren. “I had a good friend. He gave away one fear, and then several more, because it was so easy. One day he climbed up on the roof in a storm, just for fun. He was not afraid of falling.” Oren put down his cup. “He never walked again.”"
      ],
      [
-      "“But why did you not tell us?” asked Kai.",
-      "“I did not want to scare the little ones,” said Oren. “I thought, maybe it will go away. I could not decide. I thought, I will wait one more day.”",
-      "Max stood up so fast that his chair fell over. “You waited with me too!” he said. “You saw what the black ring did to me. You saw it in my face, every morning. And you never asked. You waited one more day. And I waited seventy years for you!”"
+      "“But then why did you not tell us?” asked Kai.",
+      "“I did not want to scare the little ones,” said Oren. “I could not decide what to do. I thought that maybe it would go away on its own. So I waited one more day. And then one more.”",
+      "Max stood up so fast that his chair fell over. “You did the same with me!” he said. “You saw in my face what the black ring did to me, every morning, and you never asked! You told me that you were sorry about that, under the big tree. And now you do it again!”"
      ],
      [
-      "Nobody spoke. Oren looked very old, and very small under his big hat. Artus thought he would say something wise. But his reply was only one word.",
+      "Nobody spoke. Oren looked very old, and very small under his big hat. Artus thought that he would say something wise, but his reply was only one word.",
       "“Yes,” said Oren.",
-      "Then he said, “I am brave with dragons. I am brave with storms. But it is so difficult for me to say a hard thing to somebody I love. It always was. I am sorry, Max.” He stood up and put on his hat. “So come with me. Not tomorrow. Now.”"
+      "Then he said, “I am brave with dragons, and I am brave with storms. But it is so difficult for me to say a hard thing to somebody I love. I always think that tomorrow will be a better day for it.” He stood up and put on his hat. “It never is. Come with me.”"
      ],
      [
       "He went right up to Lady Gold’s door, and he did not stop to think. He put up his hand and knocked so hard that a picture fell off the wall.",
       "Kai watched him from the stairs. So that is how you do it, he thought. You just don’t give yourself any time.",
-      "That evening, Lady Gold closed the gate and put up a sign that everybody had to notice: NOBODY GOES OUT AT NIGHT. But the children with the silver tickets were not afraid of Lady Gold any more. They read the sign, and they laughed, and they climbed over the gate."
+      "That evening, Lady Gold closed the gate, and next to it she put up a sign that everybody had to notice: NOBODY GOES OUT AT NIGHT. But the children with the silver tickets were not afraid of Lady Gold any more. They read the sign, and they laughed, and they climbed over the gate."
      ]
     ],
     stretch: [
@@ -8183,37 +8187,38 @@ module.exports = {
     title: "A Hundred and Six Turns",
     pages: [
      [
-      "That same day, Artus went to look for Jet. He found him behind the tall tower. It was the middle of the day, and Jet was asleep with his face in the grass.",
-      "His wings were rough at the edges. He had several small cuts on his legs.",
+      "That same day, before the gate was closed, Artus went to look for Jet. It was the middle of the day, and Jet lay behind the tall tower, asleep, with his face in the grass. His wings were rough at the edges, and he had several small cuts on his legs.",
       "“Jet?” said Artus.",
       "Jet jumped up with grass on his nose. “I am awake!” he shouted. “Turn left! Hold on!”"
      ],
      [
       "“Where were you last night?” asked Artus.",
-      "“Training,” said Jet. “At the Long Drop. I go every night.” He was so tired that he could not stand straight, but he was proud. He drew a line in the mud with his claw. “Look. Here is where I was too fast. So now I go slowly here, and I hold my wing like this. And here I decide to turn. It is my job to hold you. I did it a hundred times. No. A hundred and six.”"
+      "“Training,” said Jet. “At the Long Drop. I was there every night.” He was so tired that he could not stand straight, but he was proud, too. He drew a long line in the mud with his claw. “Look, this is where I was too fast. So here I go slowly, and I hold my wing like this. And here I decide to turn. It is my job to hold you. I have done it a hundred times now. No. A hundred and six.”"
      ],
      [
-      "“It was difficult,” said Jet. “But it is for you. So that you never fall again because of me.”",
-      "Something was stuck in Artus’s mouth, like a dry biscuit. Say it, he thought. Say it now. It was not your fault. Look at his wings! All that training! Say it!",
+      "“It was difficult,” said Jet. “But last night it was right, again and again, so now I am finished with it. You will never fall again because of me.”",
+      "Something was stuck in Artus’s mouth, like a dry biscuit. Say it, he thought. Look at his wings! Look at all that training! It was not his fault, so say it now!",
       "“Good job,” said Artus."
      ],
      [
-      "Jet was so happy that he made a ring of green smoke. “Then we can go today!” he said. “Only once. Very slowly.” He turned round and put his back down low. The old saddle was very clean. Jet had cleaned it with his own tongue, and he did not like the taste.",
-      "Artus put one foot up. Then his legs stopped. They were like two sticks.",
+      "Jet was so happy that he blew a ring of green smoke. “Then let’s go!” he said. “Only once, and very slowly.” He put his back down low for Artus. The old saddle was so clean that you could see your face in it. Jet had cleaned it with his own tongue, and he had not liked the taste.",
+      "Artus put one foot up. Then his legs stopped. They were like two sticks that did not belong to him.",
       "“I can’t,” he said. “It is my stomach. I ate something bad.”",
       "“What did you eat?”",
       "“Cheese” was Artus’s reply."
      ],
      [
       "Jet looked at him for a long moment. Jet was loud, and he was messy, and he ate flies. But he was not silly.",
-      "“All right,” he said. “Tomorrow, then.” He pulled off the saddle with his teeth, and he carried it away by himself. He did not look back."
+      "“All right,” he said. “Then we go tomorrow.” He pulled the saddle off with his teeth and carried it away by himself, and he did not look back."
      ],
      [
-      "Artus stood there alone, next to the line in the mud. It was a strange thing about lies, he thought. He had told Jet that his stomach hurt.",
+      "Artus stood there alone, next to the long line in the mud. It was a strange thing about lies, he thought. He had told Jet that his stomach hurt.",
       "And now it did."
      ]
     ],
     stretch: [
+     "belong",
+     "blew",
      "claw",
      "cleaned",
      "fault",
@@ -8242,28 +8247,29 @@ module.exports = {
     title: "Ten Thousand Bottles",
     pages: [
      [
-      "A detective has to go and look. That is what Artus told himself when he went back to the fair, on the eighth night. He almost believed it.",
-      "Behind the great wheel, a long way from the usual rides, there was the biggest tent of all. There was no sign on it. Artus looked left and right, and went in."
+      "A detective has to go and look. That is what Artus told himself on the eighth night, when he climbed over the gate and went back to the fair. He almost believed it.",
+      "A long way behind the usual rides, where there were no lights, he found the biggest tent of all. It had no sign. Artus looked left and right, and then he went in."
      ],
      [
-      "There was shelf over shelf over shelf, up and up into the dark, and on every shelf stood bottles. There were thousands of them, big and small, old and new. In every bottle, something black was moving. And on every bottle there was a name. Some of the names were so old that he could not read the letters."
+      "Inside, there was shelf over shelf over shelf, up and up into the dark, and on every shelf stood bottles. There were thousands of them, big and small, old and new, and in every one of them something black was moving. Each bottle had a name on it. Some of the names were so old that he could not read them any more."
      ],
      [
-      "Artus held his ear to one of them. Inside it was a very small voice. “What if nobody comes to my birthday?” it said.",
+      "Artus held one of the bottles to his ear. There was a very small voice in it. “What if nobody comes to my birthday?” it said.",
       "He tried the next one. “What if Mum does not come back?”",
       "And the next. It was the voice of an old man. “What if I forget her face?”",
       "Artus stepped back. They did not sound like monsters. They sounded like people who can’t sleep."
      ],
      [
-      "“Ten thousand,” said somebody. “And they all belong to me now.” Merry sat on the floor and ate an apple. “Look at whatever you like. I listen to them every evening. I like it. No, that is not the right word.” He thought about it. “It is less quiet.”",
-      "His boot was on a small box with a lock. It was painted grey. It was on it rather hard.",
-      "“What is in there?” asked Artus.",
-      "“I would rather not say,” said Merry. “It does not belong to the fair. It is only an old thing.” And he pushed the box behind him."
+      "“Ten thousand,” said somebody. “And they all belong to me now.” Merry sat on the floor and ate an apple. “Look at whatever you like. I listen to them every evening. I like it. No, that is not the right word.” He thought about it for a while. “It is less quiet.”",
+      "One of his boots was on a small box with a lock. The box was painted grey, and he was holding it down rather hard.",
+      "“What is in that one?” asked Artus.",
+      "“It does not belong to the fair,” said Merry. “It is only an old thing.” And he pushed the box behind him."
      ],
      [
-      "“How did it begin?” asked Artus.",
-      "“I was born in a little house by a dark wood,” said Merry. “One night I was afraid, and it was very bad. The next day I found out how to put it in a bottle. It was like being born again. I have been fine all this time.”",
-      "He reached for his hat, and his hand went right into the flame of a candle. It stayed there. “Your hand!” shouted Artus.",
+      "“How did it all begin?” asked Artus.",
+      "“I was born in a little house next to a dark wood,” said Merry. “One night I was afraid, and it was very bad. The next day I found out how to put it into a bottle. It was like being born again! I have been fine since then.”",
+      "He reached for his hat, and his hand went right through the flame of a candle, and there it stayed.",
+      "“Your hand!” shouted Artus.",
       "Merry looked at it, surprised, and took it away. It was red. “Oh, yes,” he said. “Thank you. I am always forgetting that.”"
      ]
     ],
@@ -8275,6 +8281,7 @@ module.exports = {
      "fair",
      "lock",
      "moving",
+     "since",
      "sounded"
     ]
    },
@@ -8282,36 +8289,35 @@ module.exports = {
     title: "The Mirror",
     pages: [
      [
-      "At the back of the tent there was a mirror, as tall as a door, with a painted gold edge. “Look into it, if you like,” said Merry. “It is free.”",
-      "Artus saw himself. He sat on Jet, at the edge of the Long Drop. He saw how his eyes closed. He saw how his hands opened. He saw a boy fall into the white. In the mirror, it made no sound at all."
+      "At the back of the tent stood a mirror. It was as tall as a door, and its edge was painted gold. “Look into it, if you like,” said Merry. “That is free.”",
+      "Artus saw himself in it. He was sitting on Jet, at the edge of the Long Drop. He saw how his eyes closed and how his hands opened, and then he saw a boy fall into the white. In the mirror, it made no sound at all."
      ],
      [
       "“So it was you who let go,” said Merry. “It was not the dragon.”",
       "“Please don’t tell him,” whispered Artus.",
-      "“I never tell,” said Merry. “I only help.” And he sat down next to Artus, as if they were old friends."
+      "“I never tell anyone,” said Merry. “I only help.” And he sat down next to Artus, as if they were old friends."
      ],
      [
-      "“You have two ways,” said Merry. “You can go to your dragon and say: It was me. I was scared, and I let you think it was your fault. That is the hard way. Maybe he will be angry. Maybe he will find another boy. Nobody can tell you. You would rather not find out, would you?”",
-      "Then he took an empty bottle from his coat. “And this is the easy way. It takes ten seconds. Then you fly, and you win. Your dragon is happy. And nobody ever has to know.”"
+      "“There are two ways,” said Merry. “You can go to your dragon and say: It was me. I was scared, and I let you think that it was your fault. That is the hard way. Maybe he will be angry. Maybe he will look for another boy. Nobody can tell you that before, and I think you would rather not find out.”",
+      "Then he took an empty bottle from his coat. “And this is the easy way. It takes ten seconds. After that you can fly, and you will win, and your dragon will be happy. And nobody ever has to know.”"
      ],
      [
-      "The bottle was shining in the light. Artus could see his own face in the glass, very small and the wrong way up. He reached out his hand.",
-      "He wanted it. He wanted it so much that it hurt.",
+      "Artus could see his own face in the glass of the bottle, very small, and the wrong way up. He reached out his hand. He wanted it so much that it hurt.",
       "“Would I still be me?” he asked.",
-      "Merry thought about that. He did not tell lies. “Whatever you are,” he said, “you will feel much better.”",
+      "Merry thought about that, because he never told lies. “Whatever you are then,” he said, “you will feel much better.”",
       "“That is not what I asked,” said Artus.",
       "“No,” said Merry. “It is not.”"
      ],
      [
-      "Artus ran. He ran out of the tent, past the wheel, and over the bridge. On the other side sat Kai, in his usual place, with a blanket and two biscuits. Kai had been there every night. He waited there until everybody was back.",
+      "Artus ran. He ran out of the tent, past the wheel and back to the bridge. Kai was sitting there with a blanket and two biscuits, in his usual place. He sat there every night, and he did not go to bed before everybody was back.",
       "“Did you do it?” asked Kai.",
       "“No,” said Artus.",
       "“Good,” said Kai, and he gave him a biscuit."
      ],
      [
       "They sat and ate, and they looked at the lights.",
-      "“I can’t tell Jet,” said Artus at last. “I try every day. And every day it is bigger.”",
-      "“I know,” said Kai. “I have one like that too.” He looked up at Lady Gold’s window. For a moment, he looked as if he was going to say more. But he only said, “Eat your biscuit.”"
+      "“I can’t tell Jet,” said Artus at last. “I try it every day, and every day it gets bigger.”",
+      "“I know,” said Kai. “I have one like that too.” He looked up at Lady Gold’s window, and for a moment it seemed that he was going to say more. But then he only said, “Eat your biscuit.”"
      ]
     ],
     stretch: [
@@ -8338,31 +8344,32 @@ module.exports = {
     title: "The Wrong Words",
     pages: [
      [
-      "It was the day before the race. Everybody was outside on the green cloud. They painted their boards and washed their animals. The wind grabbed the flags and blew them this way and that.",
-      "Jet stood in the middle of it all, with the saddle on his back, alone."
+      "It was the day before the race, and the whole school was outside on the green cloud. The children painted their boards and washed their animals. The wind grabbed the flags and blew them this way and that.",
+      "In the middle of it all stood Jet, with the saddle on his back, alone."
      ],
      [
-      "“Artus,” he said. “It is tomorrow. We have not had one practice for nine days.”",
+      "“Artus,” he said. “The race is tomorrow, and we have not had one practice for nine days.”",
       "“I was ill,” said Artus.",
-      "“First it was your homework,” said Jet. “Then it was your foot. Then you had to wash your hair, and then you ate bad cheese.” He looked at Artus’s hair. “You never wash your hair.”"
+      "“First it was your homework,” said Jet. “Then it was your foot. Then you had to wash your hair, and then it was bad cheese.” He looked at Artus’s hair. “You never wash your hair.”"
      ],
      [
-      "The other children began to look at them. So Jet put his big head down and spoke very softly, so that nobody else could hear.",
-      "“Artus,” he said. “Are you afraid to fly with me?”",
-      "He did not say it to be unkind. It was a very kind question. It was like an open door. Artus only had to walk in."
+      "The other children began to look at them. So Jet put his big head down until it was next to Artus’s ear, and he spoke so softly that nobody else could hear.",
+      "“Are you afraid to fly with me?” he asked.",
+      "He did not say it to be unkind. It was the best question that he could ask. It was like a door that somebody holds open for you, and Artus only had to walk in."
      ],
      [
-      "Artus opened his mouth. He swallowed. He was so close. But Dex was looking, and Mila was looking. And something hot came up inside Artus. It was not the truth. It was anger. Anger was easier.",
-      "“I am not afraid!” he shouted. “I am not afraid of anything! It was your turn! You turned too fast, and you let me fall! It was your fault!”"
+      "Artus swallowed. He was so close. But Dex was looking at him, and Mila was looking at him, and something hot came up inside him. It was not the truth. It was anger, because anger is easier.",
+      "“I am not afraid!” he shouted. “I am not afraid of anything! It was you! You turned too fast, and you let me fall! It was your fault!”"
      ],
      [
       "It was very quiet on the green cloud.",
-      "Artus saw the words hit Jet, one after another, like stones. He would have given anything to catch them and put them back in his mouth. But you can’t do that with words. He shut his mouth, much too late.",
-      "Jet did not shout. There was no anger in his face, and not even any smoke. “I know,” he said. “I know it was my fault.” And he walked away over the green cloud, all alone, and a rope from the saddle went after him through the grass."
+      "Artus saw the words hit Jet, one after another, like stones. He would have given anything to catch them and put them back into his mouth. But you can’t do that with words. He shut his mouth, much too late.",
+      "Jet did not shout back. There was no anger in his face, and there was not even any smoke. “I know,” he said. “I know that it was my fault.” And he walked away over the green cloud, all alone, and one end of the saddle rope went after him through the grass."
      ]
     ],
     stretch: [
      "boards",
+     "ear",
      "fault",
      "race",
      "saddle",
@@ -8372,39 +8379,39 @@ module.exports = {
     ]
    },
    end: {
-    title: "The Easy Way",
+    title: "Forty Steps",
     pages: [
      [
-      "Every night, Jet slept on the roof over Artus’s room. But not that night. Artus looked up, and the roof was empty. Far away, on top of the last tower, there was a dark red shape. It had its back to him."
+      "Jet always slept on the roof over Artus’s room, now that his training was over. But that night the roof was empty. Artus looked out of the window. Far away, on top of the last tower, there was a dark red shape with its back to him."
      ],
      [
-      "Artus thought about it. Forty steps down. Then the bridge. Then forty steps up. It was not far. He put on his boots, and he went down the forty steps.",
+      "Forty steps down, thought Artus. Then the bridge. Then forty steps up. It was not far at all. He put on his boots, and he went down the forty steps.",
       "On the right was the bridge to Jet’s tower. On the left there was music.",
-      "The wind blew cold down the stairs. Artus stood there until his feet were like ice. It was the hardest thing in the world to turn right. It was so much easier to turn left.",
+      "A cold wind blew down the stairs, and Artus stood there until his feet were like ice. It was the hardest thing in the world to turn right, and it was so much easier to turn left.",
       "He turned left, and he climbed over the shut gate."
      ],
      [
-      "“No!” said Kai, and his blanket fell on the grass. He grabbed Artus by the arm. “Don’t do it!”",
+      "“No!” said Kai. The blanket fell on the grass, and he grabbed Artus by the arm. “Don’t do it!”",
       "“It is worth it,” said Artus. “I will fly, and Jet will win.”",
       "“You were afraid at the wild river!” said Kai. “You were afraid of Vorn! And you went anyway! That is you, Artus! That is the best thing about you!”",
       "Artus pulled his arm away, much too hard, and Kai fell down in the grass. Artus did not look back."
      ],
      [
-      "Merry was waiting. The name was already on the bottle: ARTUS.",
-      "Artus held the cold glass to his mouth. “I am afraid of falling,” he said. Then he swallowed. And then more words came out, one after the other. He had not known that they were there. “I am afraid that Jet will hate me. I am afraid that I am not really brave. I am afraid that one day, everybody will see.”"
+      "Merry was waiting for him. There was already a name on the bottle, and the name was ARTUS.",
+      "Artus held the cold glass to his mouth. “I am afraid of falling,” he said, and he swallowed. And then more words came out, one after the other. He had not known that they were in there. “I am afraid that Jet will hate me. I am afraid that I am not really brave. I am afraid that one day, everybody will see it.”"
      ],
      [
-      "The smoke came. There was a lot of it, thick and black. But in the middle of the black there was something else. It was long and thin, like a string, and it was gold.",
+      "The smoke came, and it was thick and black, and there was a lot of it. But in the middle of the black there was something else. It was long and thin, like a string, and it was gold.",
       "“What is the gold?” asked Artus.",
-      "“Oh, that,” said Merry. “That always comes out with it. It is not worth anything.” He pushed in the cork. “So. That was the hardest part.”",
+      "“Oh, that,” said Merry. “That always comes out with it. It is not worth anything.” And he pushed in the cork. “There. That was the hardest part.”",
       "Pop."
      ],
      [
-      "And it was quiet. The stone in his stomach was gone. His hands were still. He felt as light as a feather, as light as air, as light as nothing at all.",
-      "Artus laughed. He jumped up onto the fence and ran along the top of it, at the very edge of the sky, with his arms out. He did not look down. He ran past Kai, and he did not say good night."
+      "It was quiet. The stone in his stomach was gone, and his hands were still. He felt as light as a feather, as light as air, as light as nothing at all.",
+      "Artus laughed. He jumped up onto the fence and ran along the top of it, right at the edge of the sky, with his arms out, and he did not look down. He ran past Kai, and he did not even say good night."
      ],
      [
-      "On top of the last tower, Jet was awake. He had good ears. He had heard Artus’s boots on the stairs. Forty steps down, he thought. Now the bridge. Then forty steps up.",
+      "On top of the last tower, Jet was awake. He had very good ears, and he had heard Artus’s boots on the stairs. Forty steps down, he had thought. Now the bridge. Then forty steps up.",
       "He had moved over a little, to make room.",
       "He waited until the sun came up."
      ]
@@ -8437,32 +8444,32 @@ module.exports = {
     pages: [
      [
       "On the day of the race, Artus woke up, and everything was easy.",
-      "He went down the stairs on a plate. He put his head in the lion’s mouth and told him a joke. Then he began to whistle, and he went up to the top of the last tower, two steps at a time."
+      "He went down the stairs on a dinner plate. He put his head into the lion’s mouth and told him a joke. Then he began to whistle, and he went up to the top of the last tower, two steps at a time."
      ],
      [
-      "Jet lay there with red eyes.",
-      "“Good morning!” said Artus. “Sorry about yesterday.” He said it the way you say sorry about a cup of milk.",
-      "Jet looked up. He had waited all night for that word. And now it was here, and it was so small and so light that he did not know what to do with it.",
+      "Jet lay there with red eyes. He had not slept.",
+      "“Good morning!” said Artus. “Sorry about yesterday.” He said it the way you say sorry about a cup of milk that fell over.",
+      "Jet had waited for that word all night. And now that it was here, it was so small and so light that he did not know what to do with it.",
       "“That is all right,” said Jet."
      ],
      [
-      "“Race day!” shouted Artus. And he jumped off the tower.",
-      "He did not look first. There was no saddle, and there was no dragon under him. He just fell, with his hands in his pockets, and he began to whistle again.",
-      "Jet’s heart stopped. Then he went over the edge like a red stone. He got Artus by the coat, just before the bridge.",
-      "“Catching me is your job!” laughed Artus. “You are amazing at it!”"
+      "“It is race day!” shouted Artus. And he jumped off the tower.",
+      "He did not look first. There was no saddle, and there was no dragon under him. He just fell, with his hands in his pockets, and began to whistle again.",
+      "Jet’s heart stopped. Then he went over the edge like a red stone, and he got Artus by the coat just before the bridge.",
+      "“Catching me is your job!” laughed Artus. “And you are amazing at it!”"
      ],
      [
-      "And then Jet laughed too. He was so glad! Artus was back. The two of them were heading up into the sun again. They flew under the bridges and over the flags. They rolled over and over in the soft white clouds.",
+      "Then Jet laughed too, because he was so glad. Artus was back! They flew under the bridges and over the flags, always heading up, right into the sun, and they rolled over and over in the soft white clouds.",
       "“This is wonderful!” shouted Jet, and he was full of joy.",
-      "It was wonderful. It was almost perfectly wonderful."
+      "And it was wonderful. It was almost completely wonderful."
      ],
      [
-      "There was only one little thing, and Jet felt it with his back. When Artus rode on him, there were always two hands that held on. On every hard turn, they held on a bit more. Jet had never thought about them before.",
-      "Now there were no hands. It was like carrying a bag of potatoes."
+      "There was only one little thing, and Jet felt it with his back. When Artus rode on him, there were always two hands that held on. On every hard turn they held on a bit more. Jet had never thought about those hands before.",
+      "Now they were not there. It was like carrying a bag of potatoes."
      ]
     ],
     stretch: [
-     "perfectly",
+     "completely",
      "race",
      "saddle",
      "sorry",
@@ -8473,24 +8480,24 @@ module.exports = {
     title: "No Hands",
     pages: [
      [
-      "Before the race, everybody could try the Long Drop once more. All the children came to watch.",
-      "Jet stopped at the edge. “Are you ready?” he asked. “I will go slowly before the turn.”",
-      "“Why slowly?” said Artus."
+      "Before the race began, everybody could try the Long Drop once more, and all the children came to watch.",
+      "Jet stopped at the edge. “Are you ready?” he asked. “I will slow down before the turn.”",
+      "“Why?” said Artus."
      ],
      [
-      "Down they went. The wind was loud in their ears. The small cloud came up, bigger and bigger. And Artus stood up on the saddle, with his arms out, and sang.",
-      "Jet turned. He did it exactly as he had done it a hundred and six times in the dark. It was an amazing turn. The landing was as soft as a leaf. And in his teeth he had the red flag.",
+      "Down they went. The wind was loud in their ears, and the small cloud came up, bigger and bigger. And Artus stood up on the saddle, with his arms out wide, and sang.",
+      "Jet did exactly what he had done a hundred and six times in the dark. It was an amazing turn. The landing was as soft as a leaf that comes down on water, and when Jet put up his head, he had the red flag in his teeth.",
       "What a cheer there was!"
      ],
      [
-      "“Did you see my turn?” asked Jet. He was out of breath with joy. He had worked for ten nights for this one moment.",
+      "“Did you see my turn?” asked Jet. He was out of breath with joy. He had worked for this one moment, night after night, all alone.",
       "“What turn?” said Artus. “Was there a turn?” And he waved to the children."
      ],
      [
       "The old green dragon came over. He did not say “not bad”. He looked at Artus with his one eye for a long time.",
       "“You did not hold on,” he said.",
       "“I did not have to,” said Artus.",
-      "“So,” said the old dragon. “The ones who are not afraid never hold on. I had a boy on my back like that, once. And I was not good at catching.” He turned his head, and Artus could see the side where the eye was missing. “It was a bad landing,” he said. “For both of us.”",
+      "“I had a boy on my back like that, once,” said the old dragon. “He had a silver ticket in his pocket, too. The ones who are not afraid never hold on. And that day, I was not good at catching.” He turned his head, so that Artus could see the side where the eye was missing. “It was a bad landing,” he said. “For both of us.”",
       "But Artus was already heading for his breakfast."
      ],
      [
@@ -8499,9 +8506,9 @@ module.exports = {
       "“You will know it when it comes,” said the old dragon. “It feels like a stone in your mouth.”"
      ],
      [
-      "Jet looked after Artus. He saw how he rolled down the green hill, laughing.",
+      "Jet looked after Artus, who rolled down the green hill and laughed.",
       "He is happy, thought Jet. We are a team again. He is happy. We are a team again. He is happy.",
-      "He had to tell himself three times. That is how he knew that something was wrong."
+      "He had to tell himself three times. And that was how he knew that something was wrong."
      ]
     ],
     stretch: [
@@ -8530,24 +8537,24 @@ module.exports = {
     pages: [
      [
       "At two o’clock they were all at the starting line.",
-      "Mila stood on a board made of cloud, and her big white owl pulled it on a string. Tom sat in a soup pot that hung from ten blue birds. His mouse was the driver. Dex stood on the biggest board, next to the rhino. “We are starting!” he told him. The rhino could not fly. Nobody had told him that.",
+      "Mila stood on a board made of cloud, and her big white owl pulled it on a string. Tom sat in a soup pot that hung from ten blue birds, and his mouse was the driver. Dex stood on the biggest board, next to the rhino. “We are starting!” he told him. The rhino could not fly, but nobody had told him that.",
       "And on the last board stood Kai. He and Max had made it by hand, and Lady Gold had put one small wind into it."
      ],
      [
       "“Put on your helmet, everybody!” called Lady Gold.",
-      "The children with the silver tickets laughed, and they threw them into the grass. Artus threw his helmet the highest. Kai put his on, and then he looked to see if it was really shut. Then he looked again.",
+      "The children with the silver tickets laughed, and they threw their helmets into the grass. Artus threw his the highest. Kai put his on, and he looked to see if it was really shut. Then he looked again.",
       "Pip held up the big flag. “Three!” he shouted. “Two! One!”"
      ],
      [
-      "Off they went, round the white towers and through the gold rings! The speed was so great that the flags flew off the roofs. The rhino shut his eyes and screamed. Dex thought that it was joy.",
-      "Then came the Long Drop. Mila was thinking about something else, and she forgot to turn. She went right into a cloud, and it took her a long time to come out. Dex turned too late. The rhino landed on the small cloud with the red flag. He held on to it with all four feet, and he would not leave."
+      "Off they went, round the white towers and through the gold rings! They flew at such speed that the flags came off the roofs. The rhino shut his eyes and screamed, and Dex thought that it was joy.",
+      "Then came the Long Drop. Mila was thinking about something else and forgot to turn, so she went right into a cloud, and it took her a long time to come out. Dex turned too late. The rhino landed on the small cloud with the red flag, and he held on to it with all four feet, and he would not leave."
      ],
      [
-      "Artus and Jet took the Long Drop with so much speed that they did not even see the cloud. They were far ahead now. Artus stood on the saddle and waved to everybody. He waved to the left, and he waved to the right.",
-      "And while he waved, somebody went past him."
+      "Artus and Jet had so much speed that they were far ahead now. Artus stood on the saddle and waved to everybody. He waved to the left, and he waved to the right, and he did not look at the course at all. Twice they flew past a flag on the wrong side, and they had to go back.",
+      "And while they were going back for the second time, somebody went past them."
      ],
      [
-      "It was Kai. He sat low on his board, and he held on with both hands. He was not wild, and he was not fast. But he had looked where he was going, all the way round the course. He had not made one mistake.",
+      "It was Kai. He sat low on his board, and he held on with both hands. He was not wild, and he was not very fast. But he had looked where he was going, all the way round the course, and he had not made one mistake.",
       "“Kai?” said Artus. He was so surprised that he sat down."
      ]
     ],
@@ -8562,6 +8569,7 @@ module.exports = {
      "saddle",
      "screamed",
      "towers",
+     "twice",
      "waved"
     ]
    },
@@ -8569,33 +8577,32 @@ module.exports = {
     title: "The Shorter Way",
     pages: [
      [
-      "Now there was only the last part of the race. In front of them was a huge black cloud. The course went all the way round it, with little flags to show the way. Behind it was the finish. It was a long gold string in the sky.",
+      "There was only the last part of the race left. In front of them was a huge black cloud, and the course went all the way round it, with little flags to show the way. Behind it was the finish, a long gold string across the sky.",
       "Kai was ahead, and he was going round, flag after flag."
      ],
      [
       "“Faster!” said Artus.",
-      "“This is as fast as I can,” said Jet.",
-      "“Then we don’t go faster,” said Artus. “We go shorter.” And he pointed right at the black cloud. Deep inside it, there was lightning."
+      "“We can still catch him,” said Jet. “But it will be close.”",
+      "“I don’t like close,” said Artus. “I like shorter.” And he pointed right at the black cloud. Deep inside it, there was lightning."
      ],
      [
       "“That is not the course,” said Jet.",
       "“It is shorter,” said Artus.",
-      "“There is thunder in it, Artus. I don’t like it.”",
+      "“There is thunder in there, Artus. I don’t like it.”",
       "“Do you want to be the winner or not?”"
      ],
      [
       "There it was. Jet felt it in his mouth, hard and round and cold, just as the old dragon had said. It was a very small word. He only had to open his mouth and let it fall out.",
-      "But he thought of ten long days with a boy who looked at his boots. Now that boy was laughing again. If I say no, thought Jet, he will go away again. And I will be alone on the roof.",
+      "But he thought of ten long days with a boy who looked at his boots, and now that boy was laughing again. If I say no, thought Jet, he will go away again, and I will be alone on the roof.",
       "He swallowed the stone.",
       "“All right,” said Jet."
      ],
      [
       "Kai saw them turn. “Not that way!” he shouted. “Jet! Not that way!” But his voice was small, and the wind took it.",
-      "The gold string was right in front of him now. Nobody had crossed it yet. Ten more seconds, and he would be the winner. Kai, who could not make a feather go the right way! He could hear a great cheer, down on the green cloud. They were all shouting his name.",
-      "If he crossed the string, they would never forget this day."
+      "The gold string was right in front of him, and nobody had crossed it yet. Ten more seconds, and he would be the winner. Kai, who could not even make a feather go the right way! Down on the green cloud there was a great cheer, and they were all shouting his name. If he crossed that string now, nobody in the school would ever laugh at him again."
      ],
      [
-      "Kai looked at the gold string. Then he looked at the black cloud, where the light was going on and off.",
+      "Kai looked at the gold string. Then he looked at the black cloud, where the light went on and off, and on and off.",
       "And he turned his board around."
      ]
     ],
@@ -8623,26 +8630,26 @@ module.exports = {
     title: "In the Thunder",
     pages: [
      [
-      "Inside the black cloud, there was no up and no down. There was only noise. The rain was as hard as little stones.",
-      "“Look at it!” shouted Artus. Lightning went past on the left, and then on the right. “Isn’t it beautiful?”",
+      "Inside the black cloud, there was no up and no down. There was only noise, and the rain was as hard as little stones.",
+      "“Look at it!” shouted Artus, when the lightning went past them, first on the left and then on the right. “Isn’t it beautiful?”",
       "Jet did not look at it. He was looking for the way out."
      ],
      [
       "Then he saw it coming. It was one white line, very thin and very bright, and it was coming right at Artus.",
-      "There was no time to think, and Jet did not think. He threw up his wing in front of Artus, like a door.",
+      "There was no time to think, and Jet did not think. He threw up his left wing in front of Artus, like a door.",
       "Everything went white. And then came the pain."
      ],
      [
-      "Jet’s left wing burned. He tried to hold on to the air with it, and the air went right through. He dropped like a stone.",
+      "The wing burned. Jet tried to hold on to the air with it, but the air went right through, and he dropped like a stone.",
       "“Hold on!” he cried.",
-      "“To what?” asked Artus. He wanted to know. He was not scared at all."
+      "“To what?” asked Artus. He was not scared at all. He only wanted to know."
      ],
      [
-      "They dropped out of the bottom of the cloud. Far, far below was the sea.",
-      "And right under them was Kai. His board was made for one small boy, not for a boy and a dragon. But he put it under them anyway, and he pushed up with all the wind that he had. CRACK! went the board. It could not hold them. It could only slow them down, for two seconds."
+      "They dropped out of the bottom of the cloud. Far, far below them was the sea.",
+      "And right under them was Kai. His board was made for one small boy, and not for a boy and a dragon. But he put it under them anyway, and he pushed up with all the wind that he had. CRACK! went the board. It could not hold them. It could only slow them down, for two seconds."
      ],
      [
-      "Two seconds were enough. Pip had thrown away the big flag. He came down out of the sun, faster than a dragon of his size can fly, and he caught Jet in his arms. Kai grabbed the end of Artus’s scarf, and Pip grabbed Kai.",
+      "Two seconds were enough. Pip had thrown away his flag. He came down out of the sun, faster than a dragon of his size can fly, and he caught Jet in his arms. Kai grabbed the end of Artus’s scarf, and Pip grabbed Kai.",
       "They all came down on the green cloud in one big pile. High up in the sky, the gold string moved a little in the wind. Nobody had crossed it."
      ]
     ],
@@ -8661,13 +8668,13 @@ module.exports = {
     title: "Did We Win?",
     pages: [
      [
-      "Jet lay in the grass. Everybody came running.",
+      "Jet lay in the grass, and everybody came running.",
       "“How did this happen?” cried Lady Gold.",
-      "The burned side of his beautiful green wing was black, and there was a hole in it, as big as a plate. He was breathing very fast. Max ran for cold water and a clean white sheet, and he put the wet sheet over the wing, so carefully that his hands shook.",
+      "One side of his beautiful green wing was burned black, and there was a hole in it, as big as a plate. He was breathing very fast. Max ran for cold water and a clean white sheet. He put the wet sheet over the wing, so carefully that his hands shook.",
       "The old green dragon felt along the wing with his claw. “The bone is not broken,” he said. “But he will not fly. Not for a long time.”"
      ],
      [
-      "“Does the pain go all the way up?” asked Mila. She wanted to know, and she smiled when she asked. “Can I touch the bone?”",
+      "“Does the pain go all the way up?” asked Mila, and she smiled, because she really wanted to know. “Can I touch the bone?”",
       "“Mila!” said Lady Gold.",
       "“What?” said Mila."
      ],
@@ -8677,17 +8684,17 @@ module.exports = {
       "“Did we win?” asked Artus."
      ],
      [
-      "Nobody said anything. It was as if everybody had stopped breathing. You could hear the flags in the wind.",
+      "Nobody said anything. It was as if the whole school had stopped breathing, and you could hear the flags in the wind.",
       "“It was only a question,” said Artus.",
       "Tears ran down Jet’s red nose and dropped into the grass."
      ],
      [
-      "Artus looked at the tears. It was an accident, he thought. Accidents happen. But he was a clever boy, and he remembered that there should be something more. He knew the word for it. So he went to look for it, inside himself, the way you go into a room to get something.",
-      "The room was there. The door was open. But there was nothing in it. There was not even a chair."
+      "Artus looked at the tears. It was an accident, he thought, and accidents happen. But he was a clever boy, and he remembered that there should be something more. He even knew the word for it. So he went to look for it, inside himself, the way you go into a room to get something.",
+      "The room was there, and the door was open. But there was nothing in it. There was not even a chair."
      ],
      [
       "“It is funny,” said Artus. “I know that I should be sad. But I can’t find it.”",
-      "Kai sat in the grass next to the two pieces of his board, and he hid his face in his hands. He had seen great storms, and he had seen Vorn. But he had never seen anything as bad as that."
+      "Kai sat in the grass next to the two pieces of his board, and he hid his face in his hands. He had seen storms, and he had seen Vorn. But he had never seen anything as bad as that."
      ]
     ],
     stretch: [
@@ -8714,21 +8721,21 @@ module.exports = {
     "harder"
    ],
    mid: {
-    title: "Jet Says No",
+    title: "A Very Small Word",
     pages: [
      [
-      "It was evening. Jet lay in the animal house, on a bed of dry grass. The old lion had given him his own place, the best one, and Button lay next to him with her small round nose on his foot.",
+      "It was evening. Jet lay in the animal house, on a bed of dry grass. The old lion had given him his own place, the best one, and Button lay next to him, with her small round nose on his foot.",
       "Then the door opened, and Artus came in. He had a silver ticket in his hand.",
-      "“There you are!” he said. “Come on! There is a race on the great wheel tonight. You don’t even need wings for it.”"
+      "“There you are!” he said. “Come on! We can ride on the great wheel all night, and you don’t even need wings for it.”"
      ],
      [
       "“I can hardly stand, Artus,” said Jet.",
       "“Then I will pull you,” said Artus happily. “It will be fun. We are a team!”"
      ],
      [
-      "And there it was again. The stone in his mouth.",
-      "Jet knew now what happens when you don’t let it out. He looked at his black wing under the white sheet.",
-      "But if he said it, Artus would be leaving. Maybe he would find another dragon. A bigger one. And then Jet would be all alone. He began to shake, first one leg and then all four. Once he went right into Vorn’s storm, and that was easier. This was so much harder."
+      "And there it was again, the stone in his mouth.",
+      "Jet knew now what can happen when you don’t let it out. He only had to look at the white sheet on his wing. But if he said it, Artus would be leaving, and this time he would not come back. Maybe he would look for another dragon, a better one, with two good wings. And then Jet would be alone.",
+      "He began to shake, first one leg and then all four. He had once gone right into Vorn’s storm. This was harder."
      ],
      [
       "“No,” said Jet.",
@@ -8738,18 +8745,17 @@ module.exports = {
       "“But I am right here,” said Artus."
      ],
      [
-      "“You are my best friend,” said Jet. “I love you. And you are not here.” It took all his strength. “I wanted to say no at the black cloud. I was afraid that you would be angry. So I said yes. That was my mistake, Artus, and I will not make it again.”"
+      "“You are my best friend,” said Jet, “and I love you. And you are not here.” It took all his strength to say it. “I wanted to say no at the black cloud. But I was afraid that you would be angry with me, so I said yes. That was my mistake, Artus, and I will not make it again.”"
      ],
      [
-      "Artus thought about it. It did not hurt him at all. “All right,” he said. “Then I will ride on the horses. They are made of wood. They never say no.”",
-      "And he went, leaving the door wide open behind him. He did not even think of staying. The cold night came in.",
-      "Kai was standing outside in the dark. As Artus went past him, Kai pushed something into his pocket. Artus did not even notice."
+      "Artus thought about it. It did not hurt him at all, so there was no reason for staying. “All right,” he said. “Then I will ride on the horses. They are made of wood, and they never say no.”",
+      "And he went, leaving the door wide open behind him. The cold night came in.",
+      "Outside, somebody was standing in the dark. It was Kai. When Artus went past him, Kai pushed something into his coat pocket. Artus did not even notice."
      ]
     ],
     stretch: [
      "leg",
      "past",
-     "race",
      "standing",
      "storm"
     ]
@@ -8758,32 +8764,31 @@ module.exports = {
     title: "The Quiet After",
     pages: [
      [
-      "There was hardly any light in the animal house now. Jet put his face down in the grass and cried. He cried so hard that the lion had to move over.",
-      "Pip was too big for the door of the animal house. So he lay down outside in the rain, and he put only his head in. It filled the door completely, and it was warm again.",
+      "There was hardly any light in the animal house now. Jet put his face down in the grass and cried so hard that the old lion had to move over.",
+      "Pip was too big for the door. So he lay down outside in the rain and put only his head in, and it filled the door completely, and it was warm again.",
       "Pip always had a joke ready. This time he did not make one."
      ],
      [
-      "“That was the most brave thing I ever saw you do,” said Pip.",
+      "“I have never seen you do anything so brave,” said Pip.",
       "“You saw me fly into the storm for the eggs,” said Jet.",
       "“I did,” said Pip. “This took more strength.”"
      ],
      [
       "“I wished that he would be angry,” said Jet. “I wished that he would shout at me. But he did not even mind. Was I unkind to him, Pip?”",
-      "“You were not unkind,” said Pip. “You did not run away, and you did not hit him with your tail. You told him the truth, and you are still here.” He thought about it. “No can be a kind word, little brother. It is just not a soft one.”"
+      "“You were not unkind,” said Pip. “You did not run away, and you did not hit him with your tail. You told him the truth, and you are still here if he comes back.” He thought about it. “No can be a kind word, little brother. It is just not a soft one.”"
      ],
      [
-      "Jet’s wing still hurt. Artus was still gone. But after a while, Jet noticed something.",
-      "For ten days, there had been a little voice in his head. Is he happy with me? Is he happy with me? It had gone on and on, day and night, like rain on a roof. And now it was quiet. He had said no, and the sky had not come down. He was still Jet. He was a bit more Jet than before.",
-      "He was sad, completely sad, from his nose to the end of his tail. But for the first time in ten days, he did not feel small.",
-      "And he fell asleep."
+      "Jet’s wing still hurt, and Artus was still gone. But after a while, Jet noticed something.",
+      "For ten days, there had been a little voice in his head. Is he happy with me? Is he happy with me? It had gone on and on, day and night, like rain on a roof. And now it was quiet. He had said no, and the sky had not come down. He was still Jet. He was even a bit more Jet than before.",
+      "He was sad, completely sad, from his nose to the end of his tail. But for the first time in ten days, he did not feel small. And so he fell asleep."
      ],
      [
-      "“I am staying here tonight,” said Pip to the lion. And that is how he slept, with his head in the warm and his back in the rain. It rained harder and harder.",
-      "“You are a good, big, strong dragon now, little brother,” he said, very softly. “You don’t need me for anything any more.” He tried to laugh about it. It did not work.",
-      "The old lion had heard it. But he told nobody."
+      "“I am staying here tonight,” said Pip to the lion. Outside it rained harder and harder, and the rain ran down his back.",
+      "He looked at Jet for a long time. “You are a big, strong dragon now, little brother,” he said, very softly, so that Jet would not wake up. “You don’t need me for anything any more.” He tried to laugh about it, but it did not work.",
+      "The old lion had heard it. But the old lion told nobody."
      ],
      [
-      "In the morning, Kai came in with straight hair and a straight face. He looked like somebody who had been thinking all night.",
+      "In the morning, Kai came in. He looked like somebody who had been thinking all night.",
       "“We need somebody who knows about wings,” he said. “And about people who are afraid of nothing.”",
       "Pip and Jet looked at each other. “Grandma!” they said."
      ]
@@ -8810,81 +8815,84 @@ module.exports = {
     title: "The Kitchen in the Garden",
     pages: [
      [
-      "Gus’s old farm cart was as big as a boat. Pip carried it through the sky in his claws, and in it lay Jet, with Kai next to him.",
-      "When they came down in the garden, Grandma ran out of the house. “Jet!” she said. “How you have grown!” Then she looked at his wing. She did not say a word, but her glasses were wet."
+      "Pip flew to Gus’s farm and came back with an old cart that was as big as a boat. They put blankets in it, and then they put Jet in it, and Kai climbed in next to him. And Pip carried it through the sky in his claws, all the way to Grandma’s house.",
+      "When they came down in the garden, Grandma ran out. “Jet!” she said. “How you have grown!” Then she saw his wing. She did not say anything more, but her glasses were wet."
      ],
      [
-      "Jet was much too big for the kitchen now. So Grandma brought the kitchen out to Jet. She carried out the table, and the big pot, and three chairs. She made a fire next to the apple tree. Soon there was steam over the garden, and it had a smell of honey and strange green leaves.",
-      "Sunny came too. She put her best gold button on Jet’s nose. “You can hold it,” she said. “You can’t keep it.”"
+      "Jet was much too big for the kitchen now. So Grandma brought the kitchen out to Jet. She carried out the table, and the big pot, and three chairs, and she made a fire next to the apple tree. Soon there was steam all over the garden, and it had a smell of honey and strange green leaves.",
+      "Sunny came too, and she put her best gold button on Jet’s nose. “You can hold it,” she said. “You can’t keep it.”"
      ],
      [
-      "“Open your wing, dear,” said Grandma. She began to spread the hot green honey on it with a big spoon. She spread it all the way to the edge.",
+      "“Open your wing, dear,” said Grandma. Then she took a big spoon and began to spread hot green honey on it, all the way to the edge.",
       "“Ow!” said Jet. “Ow! That hurts!”",
-      "“Good,” said Grandma. “If it hurts, it is alive. I would worry if it did not hurt.”",
-      "Kai looked at her when she said that. He thought of a boy with an empty room inside."
+      "“Good,” said Grandma, and she spread some more. “If it hurts, it is alive. I would worry if it did not hurt.”",
+      "Kai looked up when she said that. He had to think of a boy who could not find his tears."
      ],
      [
-      "So Kai told her everything, from the first night to the last. He told her about the lights and the wheel and the bottles. When he said the name Merry, Grandma dropped her spoon into the pot.",
-      "First Oren’s tea, and now Grandma’s spoon, thought Kai. All the old people know that name. And not one of them ever told us."
+      "So Kai told her everything, from the first night to the last. When he came to the man with the bottles and said his name, Grandma dropped her spoon into the pot.",
+      "“Merry?” she said. “I heard that name once. But no. It can’t be. He would be older than I am.” And she would not say any more about it.",
+      "First Oren’s tea, and now Grandma’s spoon, thought Kai. The old people all know something. And not one of them ever told us."
      ],
      [
-      "“And now Artus is afraid of nothing,” said Jet. “Truly nothing. Like your Bramble.”",
-      "Grandma sat down on her chair, very slowly. She was remembering. The steam went up between them.",
-      "“Yes,” she said. “I told you that Bramble was afraid of nothing. That was true.” She took off her glasses, and she held them tight. “But I did not tell you why.”"
+      "“Artus is truly afraid of nothing now,” said Jet. “He is like your Bramble.”",
+      "Grandma sat down on her chair, very slowly. She was remembering something, and the steam went up between them.",
+      "“I told you that Bramble was afraid of nothing,” she said, “and that is true. It is truly true.” She took off her glasses and held them tight. “But I did not tell you why.”"
      ]
     ],
     stretch: [
      "cart",
      "claws",
+     "older",
      "ow",
      "smell",
-     "tea"
+     "tea",
+     "tears"
     ]
    },
    end: {
     title: "What Grandma Never Said",
     pages: [
      [
-      "“When Bramble was younger than you, she was afraid of everything,” said Grandma to Kai. “The dark. The dogs. Every shut door. Then, one summer, a fair came. And the next morning she jumped off the roof onto my back, and she laughed. I was much younger then, and I was so glad. How brave she is now, I thought.”"
+      "“When Bramble was younger than you are, she was afraid of everything,” Grandma told Kai. “The dark. The dogs. Every shut door. Then, one summer, a fair came. And the next morning she jumped off the roof, right onto my back, and laughed. Somebody had given her a present, she said. She did not say what it was. I was much younger then, too, and I was so glad. How brave she is now, I thought!”"
      ],
      [
-      "“We went everywhere. And then, one winter night, she wanted to fly over the Ice Mountain. I knew that it was too cold. But she laughed, and I did not want to be a boring old dragon. So I did not say no.”",
-      "Grandma looked at Jet. Jet looked at Grandma.",
-      "“The ice grew on my wing. It got so heavy that the wing broke.”"
+      "“We went everywhere together. And then, one winter night, she wanted to fly over the Ice Mountain. I knew that it was much too cold. But she laughed, and I did not want to be a boring old dragon. So I did not say no.”",
+      "Grandma looked at Jet, and Jet looked at Grandma.",
+      "“The ice grew on my wing,” she said, “until it was so heavy that the wing broke.”"
      ],
      [
       "Nobody said anything. The fire made small sounds.",
-      "“You never fly,” said Jet slowly. “You always walk up the hill. I never asked you why.”",
-      "“No,” said Grandma. “Nobody ever did. I was always so good at talking about something else.”"
+      "“You never fly,” said Jet slowly. “You always walk up the hill. And I never asked you why.”",
+      "“Nobody ever did,” said Grandma. “I am very good at talking about something else.”"
      ],
      [
-      "“What did Bramble say?” asked Kai.",
+      "“What did Bramble say when it broke?” asked Kai.",
       "“She asked if we could do it again tomorrow,” said Grandma.",
       "Jet closed his eyes. He knew exactly how that felt.",
       "“And what did you say?”",
-      "“I said, it is nothing, dear. It does not hurt.” Grandma held her cup so tight that it broke. “I said it the next day, too. I said it for sixty years. She was a grown woman, and then she was an old woman, and she still asked me: How is your wing today? And I said: Fine, dear, truly.”"
+      "“I said: It is nothing, dear, it does not hurt.” Grandma held her cup so tight that it broke. “I said it the next day, too. I said it for sixty years. She was a grown woman, and then she was an old woman, and still she asked me: How is your wing today? And I said: Fine, dear.”"
      ],
      [
       "“But it was not true,” said Kai.",
-      "“It hurt every day. And I was angry with her, every day, just a little bit. She could feel that there was a wall between us. When she was alive, she never knew who had built it.” Grandma held her scarf to her nose. “I was afraid that if I told her, I would lose her. So I lost her anyway. Not all at once. One small piece every day.”"
+      "“It hurt every day,” said Grandma. “And every day I was angry with her, just a little bit. She could feel that there was a wall between us, but as long as she was alive, she never knew who had built it.” She held her scarf to her nose. “I was afraid that I would lose her if I told her. So I lost her anyway. Not all at once. Only one small piece every day.”"
      ],
      [
-      "“Jet told Artus,” said Kai. “Last night. He said no, right to his face. He shook all over, but he said it.”",
-      "Grandma put her glasses back on, and she looked at Jet for a long time.",
-      "“Then you did in one day what I could not do in sixty years,” she said. “And you still have honey on your nose.”",
-      "Jet felt himself get a bit bigger. It was only on the inside, but he felt it."
+      "“Jet told Artus,” said Kai. “Last night. He said no, right to his face. All his legs were shaking, but he said it.”",
+      "Grandma put her glasses on again, and she looked at Jet for a long time.",
+      "“Then you did something in one night that I could not do in sixty years,” she said. “And you still have honey on your nose.”",
+      "Jet felt himself get a bit bigger. It was only on the inside. But he felt it."
      ],
      [
-      "“That is enough remembering,” said Grandma, and she stood up. She put the pot in a bag, and she put on her best scarf.",
+      "“That is enough remembering for one day,” said Grandma, and she stood up. She put the pot into a bag, and she put on her best scarf.",
       "“Where are you going?” asked Pip.",
-      "“To the fair,” said Grandma. “I have something to say. I am only sixty years late.”"
+      "“To the fair,” said Grandma. “I have something to say to that man, and I want to see his face. I am only sixty years late.”"
      ]
     ],
     stretch: [
      "anyway",
      "fair",
      "scarf",
-     "shook"
+     "shaking"
     ]
    }
   },
@@ -8905,26 +8913,26 @@ module.exports = {
     title: "Again and Again",
     pages: [
      [
-      "That same night, Artus rode on the horses nine times. Then he rode on the great wheel, the highest wheel in the world. He stood on his seat, at the highest point of all.",
-      "From there he could see the whole world. He saw the moon on the sea. He saw the school with its small yellow windows. One of them was the window of the animal house.",
-      "“It is high,” thought Artus. That was all he thought."
+      "On the night of the race, while Jet lay in the animal house and cried, Artus rode on the horses nine times. Then he rode on the great wheel, the highest wheel in the world, and at the highest point he stood up on his seat.",
+      "From there he could see everything. He saw the moon on the sea, and the school with its small yellow windows. One of them was the window of the animal house.",
+      "“It is high,” thought Artus. And that was all he thought."
      ],
      [
-      "He tried to remember how it was before. Once, long ago, Pip took him over the mountains for the first time. Artus was so scared that he shouted all the way. And then they landed, and they laughed until they had to lie down in the grass.",
+      "He tried to remember how it was before. Once, long ago, he flew over the mountains with Pip for the first time, and he was so scared that he shouted all the way. And when they landed, they laughed until they had to lie down in the grass.",
       "What had been so funny? He did not know any more. Now the wheel went up, and then it went down, like a spoon in a bowl of soup."
      ],
      [
-      "He bought pink sugar on a stick. It was sweet and sticky, and it tasted of nothing. He ate four of them, to be sure. The last one tasted of nothing too. Then he offered one to a boy with a silver ticket.",
-      "“No, thank you,” said the boy. “They all taste the same.”"
+      "There was pink sugar on sticks. It was sweet and sticky, and it tasted of nothing. Artus ate four of them, to be sure, but the last one tasted of nothing too. Then he offered one to a boy with a silver ticket.",
+      "“No, thank you,” said the boy. “They are all the same.”"
      ],
      [
-      "Artus looked around, and now he saw it clearly. Nobody shouted on the great wheel any more. Nobody laughed in the ghost tent. Children sat here and there in the grass, and they looked at the lights.",
-      "Mila was doing a puzzle. She had put every piece in the wrong place. The sky was at the bottom, and a horse had three heads. “Finished!” she said.",
+      "Artus looked around, and now he saw it clearly. Nobody shouted on the great wheel any more. Nobody laughed in the tent with the ghosts. The children sat here and there in the grass and looked at the lights.",
+      "Mila was doing a puzzle, and she had put every piece in the wrong place. The sky was at the bottom, and a horse had three heads. “Finished!” she said.",
       "“Do you sometimes think of home?” asked Artus.",
       "“Sometimes,” said Mila. “It is like a page in a book.”"
      ],
      [
-      "Dex came by. “Do you want to go on the wheel again?” he asked.",
+      "Dex came by with his hands in his pockets. “Do you want to go on the wheel again?” he asked.",
       "“Not really,” said Artus.",
       "“I don’t want to either,” said Dex.",
       "So they went on the wheel again."
@@ -8932,45 +8940,44 @@ module.exports = {
     ],
     stretch: [
      "point",
-     "seat",
-     "taste"
+     "race",
+     "seat"
     ]
    },
    end: {
     title: "For the Detective",
     pages: [
      [
-      "The next evening, Artus put his sticky hands in his pockets, and he felt some paper. He pulled it out. It was a letter, but it had no envelope. Somebody had been in too much of a hurry to find an envelope. On the outside, somebody had written: FOR THE DETECTIVE.",
-      "Artus knew those small, straight letters. Kai had written this."
+      "The next evening, Artus put his sticky hands in his pockets, and he felt some paper. He pulled it out. It was a letter, but it had no envelope, because somebody had been in too much of a hurry to find one. Where the name goes on an envelope, somebody had written: FOR THE DETECTIVE.",
+      "Artus knew those small, straight letters. Kai had written them."
      ],
      [
-      "“You will not feel this,” the letter said. “So don’t try. Just read it, like clues.",
-      "“Clue one. You cried when Jet was lost. Clue two. At the wild river you were scared, and you went anyway. Jet told me both.",
-      "“Clue three. Jet thinks it was his fault. You know whose fault it was.",
-      "“Clue four. There was gold in the smoke. What was it?”"
+      "“You will not feel this,” the letter said, “so don’t try. Just read it, like clues.",
+      "“Clue one. When Jet was lost, you cried. Clue two. At the wild river you were scared, and you went anyway. Jet told me both.",
+      "“Clue three. Jet thinks that the fall was his fault. You know whose fault it was.",
+      "“Clue four. There was gold in your smoke. What was it?”"
      ],
      [
-      "Artus read it, and then he read it again. He went to look in the empty room inside him. It was still empty.",
-      "Then he read the letter once more. And this time, he read it like a detective. A detective does not have to feel a clue. He only has to follow it."
+      "Artus read it twice. Then he went to look in the empty room inside him, but it was still empty.",
+      "So he read the letter once more, and this time he read it like a detective. A detective does not have to feel a clue. He only has to follow it."
      ],
      [
-      "He could think very clearly now. Dex gave away one fear, he thought. And then he forgot Button. I gave away one fear. And then I asked Jet if we had won. So something else came out with the fear, something that I did not want to give away. It was thin and gold. Merry said that it was not worth anything.",
-      "“But he was wrong,” said Artus out loud. “It was Jet. It was how I love Jet.”",
+      "He could think very clearly now. Dex gave away one fear, he thought, and then he forgot Button. I gave away one fear, and then I asked Jet if we had won. So something else goes out with the fear, something that we don’t want to give away. In my smoke it was thin and gold. Merry said that it was not worth anything.",
+      "“But he was wrong,” said Artus out loud. “It was Jet. It was everything that I feel for Jet.”",
       "He said it the way you say that it is raining. But he had clues, and he could prove it. And when something is missing, a detective gets it back."
      ],
      [
       "He found Merry in the big tent, with his ear against a bottle.",
       "“I would like my fear back, please,” said Artus.",
-      "Merry almost dropped the bottle. “Why?” he said. “Nothing hurts you now. If I give it back, you will feel everything. All at once. You will feel what you did to your dragon.”",
+      "Merry almost dropped the bottle. “Why?” he asked. “Nothing hurts you now. If you take it back, you will feel everything at once. You will feel what you did to your dragon.”",
       "“I know,” said Artus.",
       "“Then why do you want it?”",
-      "“I can’t tell you why,” said Artus. “I can’t feel it. But I can prove it. It is mine, and something is missing.”"
+      "“I can’t feel why,” said Artus. “But I can prove it. It is mine, and something is missing.”"
      ],
      [
       "For a moment, something moved in Merry’s face. It was like a fish, very deep down in dark water.",
-      "“Nobody has ever asked,” he said quietly.",
-      "“Is that a yes?” asked Artus.",
-      "“No,” said Merry. “I offered, and you said yes. You have your ticket.” And he blew out the candle. “Go home, little detective. Tonight is the last night. The fair leaves when the sun comes up.”"
+      "“Kai asked if you give them back,” said Artus. “You did not answer him.”",
+      "“Nobody ever wanted one back,” said Merry quietly. And then the fish was gone, and his face was smooth again. “I offered, and you said yes. You have your ticket. Go home, little detective. Tonight is the last night, and the fair leaves when the sun comes up.” And he blew out the candle."
      ]
     ],
     stretch: [
@@ -8979,7 +8986,8 @@ module.exports = {
      "ear",
      "fair",
      "fault",
-     "raining"
+     "raining",
+     "twice"
     ]
    }
   },
@@ -8997,43 +9005,41 @@ module.exports = {
     "waving"
    ],
    mid: {
-    title: "The Easy Time",
+    title: "It Is Easy",
     pages: [
      [
-      "It was almost morning when Pip came back with the cart. It was lined with blankets. Grandma was in it, with a pot and a scarf. Jet was in it, with one green wing and one very green wing. Kai sat between them.",
+      "It was almost morning when Pip came back with the cart. It was lined with blankets, and between them sat Grandma with her pot, and Jet with one green wing and one very, very green wing. Kai sat between them.",
       "Artus was waiting on the bridge. He went right up to Jet."
      ],
      [
-      "“I have to tell you something,” said Artus. “It was not your fault. Your turn was right. It was right the very first time. I was scared at the Long Drop. I closed my eyes, and I let go. You asked me, and I let you think that it was you. And then I said it in front of everybody. It was a lie.”"
+      "“I have to tell you something,” said Artus. “It was not your fault. Your turn was right. It was right the very first time. I was scared at the Long Drop, so I closed my eyes, and I let go. You asked me, and I let you think that it was you. And then I said it again, in front of everybody, and that was a lie.”"
      ],
      [
-      "It was very quiet on the bridge. Jet had wished for those words for eleven days.",
+      "It was very quiet on the bridge.",
       "“Please repeat that,” said Jet. So Artus said it again.",
       "“A hundred and six turns,” said Jet slowly. Smoke came out of his nose, and it was not a small smoke. “A HUNDRED AND SIX!”",
       "“That is correct,” said Artus, and he waited."
      ],
      [
-      "Jet looked at him closely. “You are not scared,” he said. “I am very, very angry with you, and you don’t mind.”",
+      "Jet looked at him from very close. “I am very, very angry with you,” he said, “and you are not even scared.”",
       "“No,” said Artus. “I don’t mind anything.”",
       "“Then it is easy for you to tell me,” said Jet.",
       "Artus thought about it. That was correct, too. “Yes,” he said. “It is very easy.”",
       "“Then it does not count,” said Jet. “Not really.”"
      ],
      [
-      "“No,” said Artus. “It doesn’t. So I will have to repeat it. When I am afraid again.”",
+      "“No, it does not,” said Artus. “So I will have to repeat it. I will tell you again when I am afraid.”",
       "“Do you promise?”",
       "“I promise. Kai, please write it down. I think I will want to get out of it.”",
       "Kai wrote it down.",
       "“You did not say that you are sorry,” said Jet.",
       "“I can’t feel it,” said Artus. “And I don’t want to tell you any more lies.”",
-      "It was a strange thing to say. But it was the first thing in eleven days that made Jet feel a little better."
+      "It was a strange thing to say to a friend. But it was the first thing in eleven days that made Jet feel a little better."
      ]
     ],
     stretch: [
      "cart",
-     "closely",
      "fault",
-     "scarf",
      "sorry",
      "waiting"
     ]
@@ -9042,39 +9048,39 @@ module.exports = {
     title: "When the Sun Comes Up",
     pages: [
      [
-      "In the distance, the sky began to get light. Then the music got faster. The small cloud shook. One by one, the ropes jumped off the bridge.",
+      "In the distance, the sky began to get light. The music got faster and faster, the small cloud shook, and one by one, the ropes jumped off the bridge.",
       "“It is leaving!” shouted Artus. “It is leaving with all the bottles!”",
-      "“And with the children!” cried Lady Gold. She came running in her night clothes, and Oren was behind her. “The beds are empty! Tom and Dex and Mila, and forty more!”"
+      "“And with the children!” cried Lady Gold. She came running in her night clothes, and Oren was behind her. “The beds are empty! Tom and Dex and Mila are over there, and forty more!”"
      ],
      [
-      "There they were, on the other side. They were lined up along the fence, waving. Little Tom sat on the great wheel.",
+      "There they were, on the other side, all lined up along the fence, waving. Little Tom sat on the great wheel.",
       "“Jump!” shouted Lady Gold. “Come back, all of you!”",
-      "“Why?” called Tom happily.",
-      "None of them was scared. None of them thought of home. They just went on waving.",
-      "“They are trapped,” said Grandma quietly. “And they don’t even know it.”"
+      "“Why?” called Tom happily, and he went on waving.",
+      "None of them was scared, and none of them thought of home. “They are trapped,” said Grandma quietly. “And they don’t even know it.”"
      ],
      [
-      "Lady Gold held up her staff, and a great blue light flew at the fair. It went right through it, as if the fair was only smoke. “They will all disappear!” cried Lady Gold.",
-      "The distance got bigger. First it was one step. Then it was as wide as a house. Then it was as wide as a field."
+      "Pip flew at the fair, but he went right through it, as if it was only smoke. It was the same with the blue light from Lady Gold’s staff.",
+      "“Nobody can stop it when it is moving,” said Oren. “But it has to land somewhere. You must follow it and find that place, before it can disappear.”",
+      "The distance got bigger. First it was one step. Then it was as wide as a house, and then it was as wide as a field."
      ],
      [
       "Jet jumped up. He opened his wings, and the burned one fell down again.",
-      "“I can’t,” said Jet. That was a hard word for him. There was a harder one, and he said that too. “I need help.”",
-      "“Then get back into the cart, little brother,” said Pip. “It is not very pretty. But I will carry you to the end of the sky.”"
+      "“I can’t,” said Jet. That was hard to say for him. But the next words were even harder. “I need help.”",
+      "“Then get back into the cart, little brother,” said Pip. “It is not very pretty, but I will carry you to the end of the sky.”"
      ],
      [
-      "Max came with his bag of tools. “I was trapped once, too,” he said, and he climbed in next to Kai. Oren ran up to the cart. His hat was on the wrong way round.",
-      "“Max!” he said. He was out of breath. “I should have said this seventy years ago. So I am saying it now. I am proud of you, my boy. Come home again.”",
+      "Max came with his grey bag. “I will bring my tools,” he said. “And I was trapped once, too.” He climbed in next to Kai.",
+      "Oren ran up to the cart, with his hat on the wrong way round. “Max!” he said, out of breath. “I should have told you this seventy years ago, so I am telling you now. I am proud of you, my boy. Come home again.”",
       "Max’s ears went very red. “I will try,” he said."
      ],
      [
       "“I should come too,” said Artus. “I am not afraid of anything. That is useful.”",
-      "Grandma looked at him over her glasses. “Useful?” she said. “Get in, dear. And hold on.”",
+      "“Useful?” said Grandma, and she looked at him over her glasses. “Get in, dear. And hold on.”",
       "“Why?” asked Artus.",
       "“Because I said so,” said Grandma."
      ],
      [
-      "And Pip took the cart in his claws, with all of them in it, and he flew. He flew after the little red and gold light, over the sea, on and on. They saw it get smaller, and then they saw it disappear behind the end of the sky.",
+      "And Pip took the cart in his claws, with all of them in it, and he flew. He flew after the little red and gold light, over the sea, on and on. They saw it get smaller and smaller, and then they saw it disappear behind the end of the sky.",
       "Under Grandma’s blanket, something said, “Ah... ah... CHOO!”",
       "It was small, and it was gold. And it was much too late to take it home."
      ]
@@ -9085,9 +9091,10 @@ module.exports = {
      "choo",
      "claws",
      "fair",
-     "saying",
+     "moving",
      "shook",
-     "staff"
+     "staff",
+     "telling"
     ]
    }
   },
@@ -9115,21 +9122,21 @@ module.exports = {
       "Sunny thought about it. “I am a little bit here,” she said."
      ],
      [
-      "They flew all day. There was only the grey sea below, and the grey sky above. A fair does not leave a trail. There were no lights and no music, and there was no land in sight.",
-      "“Which direction?” asked Pip. Nobody knew.",
-      "“I am fine,” said Pip. “The cart is not heavy at all.” Nobody was asking him. He said it anyway."
+      "They flew all day. Below them there was only the grey sea, and above them only the grey sky, and there was no land in sight. A fair does not leave a trail.",
+      "“Which direction?” asked Pip, but nobody knew.",
+      "“I am fine,” said Pip after a while. “The cart is not heavy at all.” Nobody was asking him. He said it anyway."
      ],
      [
       "In the night, something small and cold landed on the side of the cart. It was a little grey bird, and its eyes were like two bits of lightning.",
       "“The storm bird!” said Kai.",
-      "The bird looked at Artus. “You were kind to me once,” it said. “You told the gold one not to hold me too hard.”",
-      "“That was me!” said Sunny, very proud."
+      "The bird looked at Artus. “You were kind to me once,” it said, “when I was caught. And the old one told the gold one to let me go.”",
+      "“I was the gold one!” said Sunny, very proud."
      ],
      [
       "“How is Vorn?” asked Max.",
-      "“He sleeps,” said the storm bird. “But he cries in his sleep, and nobody knows why.” It pulled its head down between its wings. “I know the way to the fair. Every wind knows it. I will be your guide.”",
+      "“He sleeps,” said the storm bird. “Some nights he smiles in his sleep. And some nights he cries, and nobody knows why.” It pulled its head down between its wings. “I know the way to the fair. Every wind knows it. I will be your guide.”",
       "“Why do you want to help us?” asked Kai. “I am only asking.”",
-      "“Because he went there too,” said the bird. “My king. When he was little, and before he was a storm.”"
+      "“Because he went there too,” said the bird. “My king. A long time ago, when he was young, and before he was a storm.”"
      ]
     ],
     stretch: [
@@ -9143,30 +9150,33 @@ module.exports = {
     title: "The House with One Door",
     pages: [
      [
-      "The storm bird flew in front, and it left a trail of cold air. Pip followed his little guide. They flew further than any map goes, and then they flew further. They flew behind the end of the sky.",
-      "There was no sun there. The stars were very close, but they made no light on the ground. Then, in the middle of the dark, an island of grey stone came in sight.",
-      "And there was the fair, with all its red and gold lights."
+      "The storm bird flew in front, and it left a trail of cold air behind it, so that Pip could follow his little guide in the dark. They flew further than any map goes. And then they flew further, until they were behind the end of the sky.",
+      "There was no sun there. The stars were very close, but they made no light. Then an island of grey stone came in sight, and on it was the fair, with all its red and gold lights."
      ],
      [
-      "But something new stood in front of it. It was a house made of glass. It went all the way from one side of the island to the other, and you could not walk around it. Over the entrance was a sign: THE HOUSE OF MIRRORS. ONE WAY IN.",
+      "But something stood in front of it, something that they had never seen at the school. It was a long house made of glass, and it went all the way from one side of the island to the other. Over its only entrance was a sign: THE HOUSE OF MIRRORS. ONE WAY IN.",
       "“And where is the way out?” asked Max.",
       "There was no sign for that."
      ],
      [
-      "From somewhere behind the glass came music, and the happy voices of children who did not want to go home.",
-      "“I will never fit through that,” said Pip, and he looked at the small glass door. But when he came closer, the door got bigger. It got as big as a barn.",
+      "“I can fly over it,” said Pip. He flew up, and the house got higher. He flew up some more, and the house got higher, too.",
+      "“I see,” said Pip, and he came down again.",
+      "From somewhere behind the glass they could hear music, and the happy voices of children who did not want to go home."
+     ],
+     [
+      "“But I will never fit through that,” said Pip, and he looked at the small glass door. When he came closer, the door got bigger. In the end it was as big as a barn door.",
       "“I don’t like a door that wants me to come in,” said Grandma. But she picked up her pot, and she went in anyway."
      ],
      [
-      "Inside there were mirrors on every side. There were a hundred Grandmas with a hundred pots. There were a hundred Jets.",
+      "Inside there were mirrors on every side. There were a hundred Grandmas with a hundred pots, and a hundred Jets with a hundred green wings.",
       "“A hundred Pips!” said Jet. “We will need more cake.”",
-      "Kai looked back. Where the entrance had been, there was only one more mirror, with one more Kai in it. He looked rather white.",
+      "Kai looked back. Where the entrance had been, there was only one more mirror now, with one more Kai in it, and that Kai looked rather white.",
       "“It is gone,” said a hundred Kais."
      ],
      [
-      "“Then we have only one direction,” said Artus. “That makes it easy.” He walked straight ahead, and he did not look left or right.",
+      "“Then we have only one direction,” said Artus. “That makes it easy.” And he walked straight ahead, without looking left or right.",
       "Grandma got hold of his scarf. “Not so fast,” she said. “You are not afraid, so I have to be afraid for two.”",
-      "And then a bell rang, deep down under their feet. And the whole house began to turn."
+      "And then a bell rang, deep down under their feet, and the whole house began to turn."
      ]
     ],
     stretch: [
@@ -9197,23 +9207,23 @@ module.exports = {
     title: "The House Is a Puzzle",
     pages: [
      [
-      "When the house stopped, everything was different. The floor of their room was red. A moment ago it was blue. The door on the left was now on the right.",
-      "The bell rang again. “It is turning again!” said Kai. When the turning stopped, they could not tell where they were. Now the floor was green, and there was a sock on it.",
+      "When the house stopped, everything was different. The floor of their room had been blue, and now it was red. The door on the left was on the right.",
+      "Then the bell rang again. “It is turning again!” said Kai. When the turning was over, the floor was green, and there was a sock on it.",
       "“That is my sock,” said Jet. “Grandma made me wear it. I lost it two rooms ago.”"
      ],
      [
-      "“It is all changing!” said Kai. “We will never find the way.”",
-      "But Artus sat down on the floor and thought. At home he had a puzzle, a box with coloured sides, the size of an apple. You turned it this way and that way, until every side was matching. He could do it with his eyes closed.",
-      "“It is not all changing,” he said. “It only looks like that. We are inside one of those puzzles. The rooms turn around the middle. But the middle never moves.”"
+      "“Everything is changing all the time!” said Kai. “We will never find the way.”",
+      "But Artus sat down on the floor and thought. At home he had a coloured puzzle, a box with six coloured sides, the size of an apple. You had to turn it this way and that way until every side had matching colours. He could do it with his eyes closed.",
+      "“Not everything is changing,” he said. “It only looks like that. We are inside one of those puzzles. The rooms turn around the middle, but the middle never moves.”"
      ],
      [
-      "“So the middle is the way out,” said Max.",
-      "“Yes,” said Artus. He drew it on the back of Kai’s letter. “When the bell rings, we wait for the matching coloured floor. Then we go through the opposite door. Red to white. Green to blue.”",
-      "It was quite a clever plan. Nobody could think of a better one.",
+      "“So the matching colours don’t help us, but the middle does,” said Max. “The middle is the way out.”",
+      "“Yes,” said Artus, and he drew it for them on the back of Kai’s letter. “White is always opposite yellow. Blue is opposite green, and red is opposite orange. If we always go to the opposite side, we have to go through the middle. We just have to wait for the bell.”",
+      "It was quite a clever plan, and nobody could think of a better one.",
       "“You are useful after all, dear,” said Grandma."
      ],
      [
-      "They waited for the bell, and they ran to the opposite door. It was one big mirror, from the floor to the roof. There was nothing to pull and nothing to push. Over it there were two words: SAY IT.",
+      "So they went to the door on the opposite side of the green room. It was one big mirror, from the floor to the roof. There was nothing to pull and nothing to push. Over it there were only two words: SAY IT.",
       "“Say what?” said Kai.",
       "“Open!” said Artus. Nothing happened.",
       "“Please,” said Grandma. Nothing happened.",
@@ -9221,50 +9231,46 @@ module.exports = {
      ]
     ],
     stretch: [
-     "rings"
+     "colours"
     ]
    },
    end: {
     title: "No More Jokes",
     pages: [
      [
-      "Then the mirror began to get dark, like a window in the evening. The big orange dragon in it was gone. In his place there was a small one. He sat on a hill, alone, and he looked up. High over him, a red dragon flew past, with a boy on his back. They were laughing. They did not look down."
+      "The mirror got dark, like a window in the evening. The big orange dragon in it was gone, and in his place there was a small one, who sat on a hill, alone. He was looking up. High over him, a red dragon flew past with a boy on his back. They were laughing, and they did not look down."
      ],
      [
       "Everybody was silent.",
       "“That dragon needs a sandwich,” said Pip.",
       "The walls of the room moved in, just a little.",
-      "“And a nice hat,” said Pip. The walls moved in again. Now they were right at his tail.",
+      "“And a nice hat,” said Pip. The walls moved in again, and now they were right at the end of his tail.",
       "“Pip,” said Grandma. “No more jokes.”",
       "“I am fine,” said Pip. And the walls came so close that Jet had to pull in his wings."
      ],
      [
       "“Pip,” said Jet. “What is it?”",
-      "“It is silly,” said Pip. He looked down at his big claws. When he talked again, his voice was not very big.",
-      "“It was always Artus and me,” he said. “From the first day. And now he rides on you, Jet. That is right. You are the best one for it. I taught you myself. But nobody needs me any more. I am very big, and I am very strong, and I hold the flag.”"
+      "“It is silly,” said Pip, and he looked down at his big claws. When he went on, his voice was not very big. “It was always Artus and me, from the very first day. And now he rides on you. That is right, Jet, because you are the best one for it. But nobody needs me any more. I am very big, and I am very strong, and I hold the flag.”"
      ],
      [
-      "Something moved deep inside the mirror. But the door did not open. It was as if it was waiting for somebody else.",
-      "“All my life, I looked up at you,” said Jet slowly. “You were always bigger. You were always better. I wanted to be you so much that sometimes I did not even like you.” He swallowed. “And do you know why I could say no to Artus? It was because I knew that you were outside that door.”"
+      "Something moved, deep inside the mirror. But the door did not open. It seemed to wait for something more.",
+      "“All my life I have looked up at you,” said Jet slowly. “You were always bigger and better. I wanted to be like you so much that on some days I did not even like you.” He swallowed. “And do you know why I could say no to Artus? I knew that you were outside that door.”"
      ],
      [
-      "“I can’t feel it right now,” said Artus. “But I remember it. It was under the old tree. The egg was warm, and it was red. It was the best thing I ever found. That is a fact, Pip.”",
-      "Pip opened his mouth for a joke. No joke came. He began to laugh anyway, a big, wet, happy laugh.",
-      "And the mirror opened, as wide as a barn."
+      "“I can’t feel it right now,” said Artus, “but I remember it. I was in the forest, under the old tree, and the egg was red, and it was warm. It was the best thing that I ever found. That is a fact, Pip.”",
+      "Pip opened his mouth for a joke, but no joke came. So he laughed without one, a big, wet, happy laugh.",
+      "And the mirror opened, as wide as a barn door."
      ],
      [
-      "“How do you feel?” asked Jet when they walked through it.",
-      "Pip thought about it. “As if I had put down the cart,” he said. “I think I was carrying it for much longer than two days.”",
-      "And he was not a bit smaller now that they knew. He was quite the same size as before. Maybe he was even a nice bit bigger."
+      "“How do you feel?” asked Jet, when they walked through it.",
+      "Pip thought about it. “As if I had put down the cart,” he said. “And I think I have been carrying it for much longer than two days.”",
+      "Now they all knew his secret, and he was not one bit smaller. He was still quite the same size. Maybe he was even a nice little bit bigger."
      ]
     ],
     stretch: [
      "cart",
      "claws",
-     "myself",
-     "past",
-     "taught",
-     "waiting"
+     "past"
     ]
    }
   },
@@ -9282,59 +9288,64 @@ module.exports = {
     "necklace"
    ],
    mid: {
-    title: "Mila Is Wrong",
+    title: "Nine Hundred Answers",
     pages: [
      [
-      "In the next room the floor was blue. There were books everywhere, and at a small desk sat Mila. She wrote and wrote, and she smiled.",
-      "“Hello!” she said. “I am writing the answer to every question in the world. I have finished nine hundred, and I am not even taking a rest.”",
+      "The next room had a blue floor, just as Artus had said, and it was full of books. At a small desk sat Mila. She wrote and wrote, and she smiled.",
+      "“Hello!” she said. “I am writing down the answer to every question in the world. I have finished nine hundred, and I am not even taking a rest.”",
       "Kai looked at the page. How many legs does a spider have? Green, Mila had written. What is the biggest animal in the sea? Tuesday."
      ],
      [
-      "“Mila, come with us,” said Kai. “We are going home.”",
-      "“You can’t,” explained Mila. “The door does not open. I have tried everything.” She turned to the mirror. “I was wrong!” she called happily. “I said it was Dex who took the Sky Stone, and it was Kai! I was so wrong! I am always wrong!”",
+      "“Come with us, Mila,” said Kai. “We are going home.”",
+      "“But you can’t,” explained Mila. “The door does not open. I have tried everything.” She turned to the mirror behind her desk. “I was wrong!” she called happily. “I said that it was Dex who cut the Sky Stone, and it was Kai! I was so wrong! I am always wrong!”",
       "Nothing happened."
      ],
      [
       "“But that is true,” said Kai. “Pip told the truth, and the door opened for him.”",
-      "“I will try,” said Artus. He stood in front of the mirror. “I told Jet a lie, and he got hurt.” He said it very clearly.",
+      "“Then I will try,” said Artus, and he stood in front of the mirror. “I told Jet a lie,” he said clearly, “and he got hurt.”",
       "Nothing happened.",
       "Artus walked up and down behind the desk. He was a detective, and here was a clue."
      ],
      [
-      "“I know what it is,” he said at last. “It is not about the words. It is about what they cost. Pip was afraid to say it. Mila and I are not afraid of anything. So it costs us nothing, and it is worth nothing.”",
-      "“So nobody with a silver ticket can ever open a door,” said Max slowly. “And that is why the children cannot get out.”",
+      "“Now I know,” he said at last. “It is not about the words. It is about what they cost. Pip was so afraid to say it that he made three jokes first. But Mila and I are not afraid of anything. It costs us nothing, and so it is worth nothing.”",
+      "“Then nobody with a silver ticket can ever open a door in here,” said Max slowly. “That is why the children cannot get out.”",
       "“Oh, yes,” said Mila, and she turned to the next page. “We cannot get out. Did nobody tell you?” And she smiled."
      ],
      [
       "It was cold in the blue room.",
-      "“This house was built for people who are not afraid,” said Artus. “It keeps them in. Only somebody who is afraid can open the doors.”",
-      "They all looked at each other. Grandma, Max, Kai and Jet. And at the bottom of the cart blanket, two gold horns.",
+      "“Somebody built this house to keep them in,” said Artus. “Only a person who is afraid can open the doors.”",
+      "They all looked at each other, Grandma and Max and Kai and Jet. And at the end of Grandma’s blanket, two small gold horns came out.",
       "“Oh dear,” said Grandma. “That will be us, then.”"
      ]
     ],
     stretch: [
-     "cart",
      "detective",
      "hello",
      "horns"
     ]
    },
    end: {
-    title: "What Sunny Took",
+    title: "The Gold Room",
     pages: [
      [
-      "The next room had a yellow floor, and it was full of bright things. There was gold paper, and there were gold balls. A long gold necklace hung from the roof.",
-      "Everybody thought that Sunny would jump right in. But Sunny did not even look at the necklace. She went under the blanket, and she stayed there."
+      "Jet went first. He stood in front of the mirror, and he did not look at anyone.",
+      "“On Animal Day,” he said, “I ate three cakes before it started. And then I said that it was the rhino.” His nose got very red.",
+      "The mirror opened, but only a little. It was only a small truth, and Pip had to pull in his stomach.",
+      "“Very good, dear,” said Grandma. “We will talk about that later.” And she took Mila by the hand."
      ],
      [
-      "The mirror got dark. In it they saw Grandma’s kitchen at night. Grandma looked under every plate and behind every pot. Then she sat down by the fire, and she put her claws over her eyes.",
-      "And on the floor next to her, in a little bed, a gold baby dragon was lying very still, with her eyes shut much too tight."
+      "When the bell rang, they ran from white to yellow. The yellow room was full of bright things. There was gold paper, and there were gold balls, and a long gold necklace hung down from the roof.",
+      "Everybody thought that Sunny would jump right in. But Sunny did not even look at the necklace. She went back under the blanket, and there she stayed."
+     ],
+     [
+      "The mirror got dark, and in it they saw Grandma’s kitchen at night. Grandma was looking under every plate and behind every pot. Then she sat down by the fire and put her claws over her eyes.",
+      "And next to her, in a little bed, lay a gold baby dragon, very still. Her eyes were shut, but they were shut much too tight."
      ],
      [
       "“What were you looking for, Grandma?” asked Kai.",
-      "“It was only a spoon,” said Grandma. “A gold one. Bramble gave it to me on her last birthday. I must have lost it. I am good at finding other people’s things, but not my own.”",
-      "The walls moved in.",
-      "Under the blanket, something was breathing very fast."
+      "“It was only a spoon,” said Grandma. “A gold one. Bramble gave it to me on the last day that I saw her. I must have lost it. I am good at finding other people’s things, but not my own.”",
+      "Artus thought of a bed full of gold things, and of a spoon that he had seen in it. He had been looking for a blue cup that day, so he had not asked about it.",
+      "The walls moved in. Under the blanket, somebody was breathing very fast."
      ],
      [
       "“I found it,” said a tiny voice.",
@@ -9343,18 +9354,15 @@ module.exports = {
       "“Sunny,” said Jet. “That is not finding. That is taking.”"
      ],
      [
-      "“I know!” cried Sunny, and she came out, and big gold tears ran down her nose. “I know! It was so bright, and I wanted it. And then you cried, Grandma. I wanted to give it back! But then you would know that it was me. So I waited, and every day it got worse. I don’t even like it now! I am always hiding it. I sleep on the other side of the bed!”",
-      "She put her claw under her wing, and she pulled out a small gold spoon. She had carried it with her all the way."
+      "“I know!” cried Sunny, and she came out, and big gold tears ran down her nose. “I know! It was so bright, and I wanted it so much! And then you cried, Grandma, and I wanted to give it back. But then you would know that it was me! So I waited, and every day it got worse. I don’t even like it now! I am always hiding it, and I have to sleep on the other side of the bed!”",
+      "She put her claw under her wing and pulled out a small gold spoon. She had carried it with her all the way."
      ],
      [
-      "Grandma took the spoon in one hand. She took Sunny in the other, and she dried her tears.",
-      "“I am quite angry with you,” said Grandma. “And I love you very much.”",
+      "Grandma took the spoon in one hand and Sunny in the other, and she dried her tears. “I am quite angry with you,” she said. “And I love you very much.”",
       "“Both?” said Sunny. “At the same time?”",
       "“They can sit on one chair,” said Grandma. “You will see.”",
-      "And the mirror opened."
-     ],
-     [
-      "“I feel so light,” said Sunny, when they went through. “It was so heavy, Jet!”",
+      "And the mirror opened, as wide as a window in summer.",
+      "“I feel so light!” said Sunny. “It was so heavy, Jet!”",
       "“It is a very small spoon,” said Jet.",
       "“Not the spoon,” explained Sunny. “The hiding.”"
      ]
@@ -9363,7 +9371,7 @@ module.exports = {
      "claw",
      "claws",
      "dried",
-     "lying"
+     "rhino"
     ]
    }
   },
@@ -9384,30 +9392,30 @@ module.exports = {
     title: "A Song for Nobody",
     pages: [
      [
-      "The next room was a big one. It had a white floor, and row after row of red seats. At the far end there was a stage. On the stage stood a tall boy in a gold suit, and he was singing.",
-      "It was the song for babies. He sang it very well, every word of it. In his gold suit he looked like a prince. And every seat was empty."
+      "From red they went to orange. The next room was as big as a field, and it had row after row of red seats. At the far end there was a stage, and on the stage stood a tall boy in a gold suit, and he was singing.",
+      "It was the song for babies. He sang it better than ever before, every word of it, and in his gold suit he looked like a prince. And every seat in the room was empty."
      ],
      [
       "When the song was over, Dex gave a deep bow to the empty seats, like a great actor.",
       "“Dex!” called Kai. “It is us!”",
-      "“Oh, hello,” said Dex. “Did you like it? I sing all day here. And nobody ever laughs at me.”",
-      "“There is nobody here,” said Kai.",
+      "“Oh, hello,” said Dex. “Did you like it? I sing here all day long, and nobody ever laughs at me.”",
+      "“But there is nobody here,” said Kai.",
       "“I know,” said Dex. “It is perfect.”"
      ],
      [
-      "“We gave Button her milk before we left,” said Kai. “She is well. But she looks at the door all day.”",
+      "“Lady Gold gives Button her milk now,” said Kai. “She even sings to her, but she is not very good at it. And all day long, Button looks at the door.”",
       "“Who does?” asked Dex.",
       "“Button,” said Kai. “Your hippo.”",
       "Dex thought about it. He was a friendly boy, and he really tried. “Did I have a hippo?” he said."
      ],
      [
-      "“You were singing to her!” said Kai. “That song! It is Button’s song! You sang it to her every night so that she could sleep!”",
-      "“Did I?” said Dex. “That is nice. I thought that it was only a song.”",
-      "And he turned back to the empty seats, and he began again, from the beginning. He was a very good actor. He had nobody to be good for."
+      "“You were singing for her!” said Kai. “It is Button’s song! You sang it to her every night, because she could not sleep without it!”",
+      "“Did I?” said Dex. “That is nice. I thought it was only a song.”",
+      "And he turned back to the empty seats and began again, from the beginning. He was a very good actor. There was just nobody that he was good for."
      ],
      [
       "Kai sat down in the first row, because his legs did not want to stand any more.",
-      "Max looked at the long, long rows. “I had a shop like this once,” he said. “It was full of toys, and I had the best toys in the city. I told myself that it was perfect, too.”"
+      "Max looked at the long rows of seats. “I had a shop like this once,” he said. “It was full of the best toys in the city, and nobody ever came. I told myself that it was perfect, too.”"
      ]
     ],
     stretch: [
@@ -9421,38 +9429,36 @@ module.exports = {
     title: "Max’s Bag",
     pages: [
      [
-      "The mirror was behind the stage. It got dark, and a tall man in a black coat looked out of it. He had a black ring on his hand. All around him, children ran away, and every door in the street was shut.",
+      "Behind the stage there was the next mirror. It got dark, and a tall man in a black coat looked out of it, with a black ring on his hand. All around him, children ran away, and one after the other, all the doors in the street were shut.",
       "Max’s face went as grey as stone."
      ],
      [
-      "“That is Grax,” said Max quickly. “That is who I was. I did many bad things. There. I have said it.”",
+      "“That is Grax,” he said quickly. “That is who I was, and I did many bad things. There. I have said it.”",
       "The mirror did not move. But the walls did.",
-      "“That is not it,” said Artus. “Everybody knows that. It can’t be a secret.” And he looked at Max’s little grey bag."
+      "“That can’t be it,” said Artus. “Everybody knows about Grax, so it is not a secret.” And he looked at Max’s little grey bag."
      ],
      [
-      "“Your bag was next to the door,” said Artus. “When we came to see Oren. It was full then, and it is full now. You said that you were bringing your tools. But I can see a sweater in it. I can see a toothbrush. Nobody needs a sweater to build a boat.”",
+      "“When we came to see Oren, your bag was next to the door,” said Artus, “and it was full. It is just as full today. You said that you were bringing your tools. But I can see a sweater in it, and I can see a toothbrush. Nobody needs a toothbrush to build a boat.”",
       "Max put his hand over the bag. Then he took it away again, and he sat down on the edge of the stage."
      ],
      [
       "“I put my things in it every night,” he said.",
       "“Secretly?” said Kai.",
-      "“Secretly,” said Max. “I wait until the school is asleep. I want to be gone before they tell me to go.”",
-      "“Who?” asked Kai.",
-      "“All of them,” said Max. “They are friendly now. But one morning they will wake up and remember who I am. I would rather leave than hear them say it.”"
+      "“Secretly,” said Max, “when the school is asleep. They are all so friendly to me now. But one morning they will wake up and remember who I am, and they will want me to go. I would rather leave before that. I don’t want to hear them say it.”"
      ],
      [
-      "“You wanted to leave?” said Kai. His voice was very small. “And not tell me?”",
+      "“You wanted to leave?” said Kai. His voice was very small. “And not even tell me?”",
       "“Every night,” said Max.",
       "“And why didn’t you?”",
-      "Max looked at his old hands. “Because every morning at nine,” he said, “somebody comes into my room and wants to make a bird.”"
+      "Max looked down at his old hands. “Because every morning at nine,” he said, “somebody comes into my room and wants to make a bird.”"
      ],
      [
-      "Kai did not say anything. He opened the grey bag. He took out the sweater and put it down on the stage. He took out the toothbrush. He took out the shirt, and the socks, and the little dragon made of wood. He put them all in a row. Then he gave the empty bag back to Max.",
-      "“There,” said Kai. “Now you have room for more tools.”",
+      "Kai did not say anything. He opened the grey bag. He took out the sweater and put it on the stage, and then the toothbrush, and then a shirt and two socks, all in a row. At the bottom there were only the tools. Kai left those in. Then he took something out of his own pocket. It was the little bird made of wood, the first one that he had ever made. He put it in next to the tools, and he gave the bag back to Max.",
+      "“There,” said Kai. “Now it is a bag for working.”",
       "And the mirror opened, with a sound like a deep breath."
      ],
      [
-      "Max put the bag on his back. He walked through the door, and he looked taller than before. Behind them, on the stage, there was a sweater with nobody in it."
+      "Max put the bag on his back, took Dex by the hand and walked through the door, and he looked taller than before. Behind them, on the empty stage, there was a sweater with nobody in it."
      ]
     ],
     stretch: [
@@ -9476,34 +9482,34 @@ module.exports = {
     "helping"
    ],
    mid: {
-    title: "Grandma and the Girl in the Glass",
+    title: "The Girl in the Glass",
     pages: [
      [
-      "There was a sudden noise. The bell rang and rang, and the house turned faster than ever. New walls came down on every side. “Jet!” shouted somebody. “Kai!” shouted somebody.",
-      "When it stopped, Artus was alone with Grandma in a room as white as snow. There was no exit. There was only a mirror."
+      "There was a sudden noise. The bell rang and rang, the house turned faster than ever before, and new walls came down on every side. “Jet!” shouted somebody. “Kai!” shouted somebody else.",
+      "When it stopped, Artus was alone with Grandma in a room that was as white as snow. There was no exit. There was only one more mirror."
      ],
      [
-      "A little girl looked out of it. She was about four, and her brown hair was as wild as a bush. She got older while they watched. She was ten. She was twenty. She was a woman with a child of her own, and then she was a very old woman. But at every age, she had the same bright eyes. And at every age, she asked the same thing.",
+      "A little girl looked out of it. She was about four, and her brown hair was as wild as a bush, with a leaf in it. While they watched her, she got older. She was ten, and she was twenty. She was a woman with a child of her own, and then she was a very old woman with a stick. But at every age she had the same bright eyes, and at every age she asked the same question.",
       "“How is your wing today?” asked the girl in the glass."
      ],
      [
-      "Grandma opened her mouth. “It is nothing, dear,” she said. The words came out on their own, the way they had for sixty years.",
+      "Grandma opened her mouth. “It is nothing, dear,” she said. The words came out on their own, just as they had for sixty years.",
       "Ice began to grow on the mirror.",
-      "“She is not even real,” said Grandma. “And I still can’t say it.” Her lips would not stay still."
+      "“She is not even real,” said Grandma, “and I still can’t say it.” Her lips would not stay still."
      ],
      [
       "“Should I hold your claw?” asked Artus. “I don’t feel anything. But I think it is what people do.”",
-      "“Yes, please, dear,” said Grandma. “It is helping already.”",
-      "So Artus held her claw. And Grandma looked right at the girl."
+      "“Yes, please, dear,” said Grandma. “That is helping already.”",
+      "So Artus held her claw, and Grandma looked right into the girl’s eyes."
      ],
      [
-      "“It hurt,” she said. “It hurt every day, Bramble. You laughed, and I fell, and you did not see it. I was so angry with you! And I never told you. I let you ask and ask. That was my fault, and not yours.” She had to stop for a moment. “And I loved you. At every age. If I had one more evening with you, I would tell you all of it, and then I would make us some tea.”"
+      "“It hurt,” she said. “It hurt every day, Bramble. When we fell, you laughed, and you did not see what had happened to me, and I was so angry with you! But I never told you. You asked and asked, and I shut the door every time. That was my fault, and not yours.” She had to stop for a moment. “And I loved you, at every age. If I had only one more evening with you, I would tell you all of it, and then I would make us some tea.”"
      ],
      [
-      "The ice broke. The old woman in the glass smiled, and she put her hand against the inside of the mirror. And then it was not a mirror any more. It was only an open door, with a warming light behind it.",
-      "“Well,” said Grandma, and she dried her glasses on her scarf. “Sixty years. And it took two minutes.”",
+      "The ice broke. The old woman in the glass smiled, and she put her hand against the inside of the mirror. And then it was not a mirror any more, but only an open door, with a warming light behind it.",
+      "“Well,” said Grandma, and she dried her glasses on her scarf. “I carried it for sixty years, and it took two minutes to put it down.”",
       "“Grandma?” said Artus. “Why is my face wet?”",
-      "Grandma looked at him for a long time. “I think your face remembers something,” she said."
+      "Grandma looked at him for a long time. “I think that your face remembers something,” she said."
      ]
     ],
     stretch: [
@@ -9520,49 +9526,52 @@ module.exports = {
     title: "Tom in the Dark",
     pages: [
      [
-      "The next room had no light in it at all. There was not even a floor that you could see.",
+      "Behind the door, the light was soon gone. The next room was so dark that they could not even see the floor.",
       "At the entrance sat a small brown mouse. It looked into the dark, and it did not go in.",
       "“That is Tom’s mouse,” said Artus. “Tom? Are you in there?”",
       "“I am always in here,” said Tom’s voice brightly."
      ],
      [
-      "Artus went in with his hands out in front of him. He was not afraid, and so he hit his nose on a wall. At last he found Tom, sitting on the floor. Tom’s hands were as cold as ice, and his lips were blue. Artus held his hands and began warming them.",
-      "“How long have you been here?” asked Artus.",
-      "“I don’t know,” said Tom. “It is always the same time here.”",
-      "“Are you hungry?”",
-      "“I think so,” said Tom. “It does not matter.”"
+      "Artus went in with his hands out in front of him, but he walked much too fast, and he hit his nose on a wall. At last he found Tom, who was sitting on the floor. His hands were as cold as ice, and his lips were blue. Artus began helping him and warming them between his own hands, because he remembered that people do that, too.",
+      "“How long have you been in here?” he asked.",
+      "“I don’t know,” said Tom. “It is always the same time here.”"
      ],
      [
       "“Your mouse is waiting for you at the door,” said Artus.",
       "“Do I have a mouse?” said Tom.",
-      "“I am helping you now,” said Artus. He picked him up and put him on his back.",
-      "“I can walk,” said Tom. “I am not scared.”",
-      "“I know,” said Artus. “That is why I am carrying you.” He did not feel sad about it. But he thought: when I have my fear back, I will surely be very sad about this. He put it on the list in his head."
+      "Artus picked him up and put him on his back.",
+      "“I can walk by myself,” said Tom. “I am not scared.”",
+      "“I know,” said Artus. “That is why I am carrying you.” He was not sad about it. But when I have my fear back, he thought, I will surely be very sad about this. And he put it on a list in his head."
      ],
      [
-      "“There is surely an exit,” said Grandma. “But I can’t see my own claws.”",
-      "Then there was a sudden green light, a thin line at the bottom of a wall. There was a door! And behind the door there was a voice.",
-      "“Is somebody in there?” called Jet. “It says SAY IT on this side. I have been standing here for an hour!”",
-      "“Then say it!” shouted Artus."
+      "“There is surely an exit,” said Grandma. “But I can’t even see my own claws.”",
+      "Then there was a sudden green light. It was a thin line at the bottom of a wall, so there had to be a door! And behind the door there was a voice.",
+      "“Is somebody in there?” called Jet. “It says SAY IT on this side! I have been standing here for an hour!”",
+      "“Then say it!” shouted Artus.",
+      "It got quiet behind the door."
      ],
      [
-      "It was quiet behind the door.",
-      "“You will laugh,” said Jet.",
+      "“You will laugh at me,” said Jet.",
       "“I can’t laugh,” said Artus. “I have no feelings.”",
       "“But Grandma can.”",
-      "“I won’t, dear,” said Grandma."
+      "“I won’t, dear,” said Grandma.",
+      "“I am afraid of the dark,” said Jet very fast. “I have always been afraid of it. I am as big as a house, and I am afraid of the dark! I don’t sleep on the roof because I am so wild. I sleep there because of the stars.”"
      ],
      [
-      "“I am afraid of the dark,” said Jet very fast. “I have always been. I am as big as a house, and I am afraid of the dark! I don’t sleep on the roof because I am wild. I sleep there because of the stars.”",
-      "And the door opened. There stood Jet, with green fire shining brightly on his nose, and he was very red. For a red dragon, that is not easy.",
-      "Nobody laughed.",
-      "“There are a lot of us,” said Kai, and he held up his hand. After a moment, so did Max."
+      "And the door opened. There stood Jet, with a green fire burning brightly on his nose, and he was very red. For a red dragon, that is not easy.",
+      "“But you did the turns in the dark,” said Artus slowly. “A hundred and six of them. All alone.”",
+      "“I know,” said Jet. “It was terrible.”",
+      "Nobody laughed. Artus put that on the list in his head, too. It was getting long.",
+      "“There are a lot of us,” said Kai, and he held up his hand. And after a moment, so did Max."
      ]
     ],
     stretch: [
+     "burning",
      "claws",
      "line",
+     "myself",
      "standing",
+     "terrible",
      "waiting"
     ]
    }
@@ -9584,35 +9593,38 @@ module.exports = {
     title: "The Last Door",
     pages: [
      [
-      "They were all together again. Mila and Dex and Tom were with them now, and forty other happy children. And under their feet, the floor stood still.",
-      "“This is the centre,” said Artus. “The centre of the puzzle never moves. And that must be the last door.”",
-      "It was as high as a tower. There was no mirror on it. There was only one word: LOUDER."
+      "There was one thing that Artus’s puzzle had never done. It had never been full of children. They found them in room after room, behind every door that they opened, all smiling, and all of them came along, because it was all the same to them. In the end there were forty three.",
+      "And then the floor under their feet stood still.",
+      "“This is the centre,” said Artus. “The centre never moves. So that must be the last door.”"
      ],
      [
-      "And it was loud in there! All the music of the fair came together in that room, all the bells and the drums. The ringing was so strong that it hurt. They had to put their hands over their ears, and hearing each other was very hard.",
-      "Pip tried it. Max tried it, and Grandma, and Jet. They stood in front of the door, shouting everything they could think of. The door did not even shake."
+      "It was as high as a tower. There was no mirror on it, and there was only one word: LOUDER.",
+      "And it was already so loud in there! All the music of the fair came together in that one room, all the bells and the drums, and the ringing was so strong that it hurt. They had to put their hands over their ears. Hearing each other was almost not possible."
      ],
      [
-      "Kai stood behind them. He never liked shouting. But he knew. Everybody had said a hard thing by now, everybody but him. This door was his.",
+      "Pip tried it first, and then Max, and then Grandma and Jet. They stood in front of the door, shouting everything that they could think of. The door did not even shake.",
+      "Kai stood behind them all. He had never liked shouting. But everybody had said a hard thing by now, everybody but him, and he knew that this door was his."
+     ],
+     [
       "“It is my fault,” he said bravely. But he said it very softly.",
       "“What?” shouted Jet.",
       "Kai said it again. It was not any louder.",
-      "“Kai says hello!” shouted Dex, and he waved."
+      "“Kai says hello!” shouted Dex, and he waved to the others."
      ],
      [
-      "And that was too much. Kai thought of Oren, who knocked on a door and did not give himself any time. He shut his eyes. He took all the air that was in the room. And he let it out.",
-      "“I KNEW!” shouted Kai. “I knew it on the first night! I went to Lady Gold’s door, and I did NOT KNOCK! I was afraid that she would not believe me! So I said nothing! And Dex forgot Button, and Artus gave away the best thing he had, and Jet’s wing burned! AND I KNEW!”"
+      "And that was too much. Kai thought of Oren, who had walked up to a door and had not given himself any time. He shut his eyes. He took all the air that was in the room. And then he let it out.",
+      "“I KNEW!” shouted Kai. “I knew it on the first night! I went to Lady Gold’s door, and I did NOT KNOCK! I was afraid of what she would think of me, so I said nothing! And Dex forgot Button, and Artus gave away the best thing that he had, and Jet’s wing burned! AND I KNEW!”"
      ],
      [
-      "The music stopped. The ringing stopped. In every room of the house, from one end to the other, the mirrors broke. It sounded like rain. Then it was silent.",
+      "The music stopped. The ringing stopped. In every room of the house, from one end to the other, the mirrors broke, and it sounded like rain. Then everything was silent.",
       "Kai put both his hands over his mouth. “Was that me?” he whispered.",
       "“That was you,” said Max. “We needed you, Kai.”"
      ],
      [
       "Kai waited for somebody to be angry with him.",
-      "“I knew too,” said Artus. “You told me, and I said that it was only a fair. I saw your red ears on the stairs, and I did not ask.”",
+      "“I knew it too,” said Artus. “You told me, and I said that it was only a fair. And I saw your red ears on the stairs, and I did not ask.”",
       "“I saw that Dex was not himself any more,” said Max. “I thought that somebody else would say it.”",
-      "“So we all did not knock,” said Kai. He thought about that. It was not so heavy when you carried it with ten people.",
+      "“So none of us knocked,” said Kai slowly. He thought about that. It was still heavy, but it was not so heavy when they all carried it.",
       "And the last door fell over, flat on its back, with a great big CRASH."
      ]
     ],
@@ -9623,6 +9635,7 @@ module.exports = {
      "fault",
      "hello",
      "knocked",
+     "possible",
      "tower",
      "waved"
     ]
@@ -9631,33 +9644,34 @@ module.exports = {
     title: "Ten Thousand Names",
     pages: [
      [
-      "“I have quite a big voice,” said Kai. It sounded a bit rough now. He was so surprised that he said it again. He liked hearing it.",
-      "And bravely he went first, over the flat door, into the big tent."
+      "“I have quite a big voice,” said Kai. It sounded a bit rough now. He was so surprised about it that he said it again, because he liked hearing it.",
+      "And bravely he went first, over the flat door and into the big tent."
      ],
      [
-      "There they were. The shelves went up into the dark, and on them stood ten thousand bottles, and in every bottle something black went round and round. Now that the music was over, they could hear them. It was a soft, soft whispering, like leaves at night.",
+      "There they were. The shelves went up into the dark, and on them stood ten thousand bottles, and in every bottle something black went round and round. Now that the music was over, they could hear them. It was a soft, soft whispering, like leaves in the night.",
       "“They all sound so lonely,” said Jet."
      ],
      [
       "“Look for the names,” said Artus.",
-      "Tom’s was very small. Mila’s was on the shelf next to it. They needed Pip to lift down the one that said DEX. There was a bottle that said KAI, too. It was clean and new, and there was nothing in it.",
+      "Tom’s bottle was very small, and Mila’s was on the shelf next to it. For the one that said DEX, they needed Pip, because it was very high up, and it was heavy. There was a bottle that said KAI, too. It was clean and new, and there was nothing in it.",
       "“It is empty,” said Jet.",
-      "“It will stay empty,” said Kai. And he said it quite loudly.",
+      "“And it will stay empty,” said Kai, quite loudly.",
       "But they could not find the one that said ARTUS."
      ],
      [
-      "In the last corner stood a bottle that was as tall as a man. It was covered with ice. The storm bird sat on top of it, and it would not come away.",
-      "Artus brushed the ice off with his hand. The name had only four letters: VORN.",
-      "“So that is where it went,” said Pip quietly. “He was not born cold.”"
+      "In the last corner stood a bottle that was as tall as a man, and it was covered with ice. The storm bird sat on top of it and would not come away.",
+      "Artus brushed the ice off with his hand. The name on it had only four letters: VORN.",
+      "Nobody said anything for a moment.",
+      "“So he was not born cold,” said Pip quietly."
      ],
      [
       "“Oh,” said Grandma.",
-      "She was standing in front of the last shelf, right at the bottom. She had a very small bottle in her claw, and it was grey with dust. She cleaned it with her scarf. It was not very black inside. It was almost all gold. The light of it went right up into Grandma’s face.",
-      "Nobody had to ask what the name on it was."
+      "She was standing in front of the oldest shelf, right at the bottom, with a very small bottle in her claw. It was grey with dust, and she cleaned it with her scarf. There was hardly any black in it. It was almost all gold, and the light of it went right up into Grandma’s face.",
+      "Nobody had to ask her what the name on it was."
      ],
      [
       "“Please put that back,” said somebody behind them.",
-      "Merry stood in the door of the tent. He had his tall red hat on his head. He had the little grey box under his arm. And in his hand he had a bottle that said ARTUS."
+      "Merry stood in the door of the tent, with his tall red hat on his head and the little grey box under his arm. And in his hand he had a bottle that said ARTUS."
      ]
     ],
     stretch: [
@@ -9688,39 +9702,40 @@ module.exports = {
     title: "A Present for Bramble",
     pages: [
      [
-      "Merry did not look angry. He looked like somebody with a very hard puzzle.",
-      "“Why do you want them?” he asked. “They are heavy, and they hurt. I carry them so that the children don’t have to. Is that not kind?”",
-      "Nobody had an answer ready. It was a real question."
+      "Merry did not look angry. He looked like a boy who has a very hard puzzle.",
+      "“Why do you want them back?” he asked. “They are heavy, and they hurt. I carry them so that the children don’t have to. Is that not kind?”",
+      "Nobody had an answer ready, because it was a real question."
      ],
      [
-      "“Dex loved a baby hippo,” said Kai. “You took that too.”",
-      "“I only took the fear,” said Merry.",
-      "“It is the same thing,” said Kai. “From the other side.”",
-      "Merry’s bottles rang a little on his coat. “The gold,” he said slowly. “I always wondered about the gold.”"
+      "“You trapped the children in here,” said Kai.",
+      "“I keep them safe,” said Merry. “People who are not afraid walk over the edge of things. I lost some of them that way, in the first years. So I built the house.”",
+      "“And you?” asked Artus. “Could you open one of its doors?”",
+      "Merry thought about it for a while. “No,” he said, and he sounded surprised. “I could not.”"
      ],
      [
-      "Grandma came closer. She had the small bottle in her claw, and she looked at Merry over her glasses. She looked at his nose and at his ears. She looked at his wild brown hair, under the hat.",
-      "“I know that face,” she said. “I saw it every day, for sixty years. It was in a picture next to her bed. You are the big brother.”"
+      "“Dex loved a little hippo,” said Kai. “You took that from him, too.”",
+      "“I only took his fear,” said Merry.",
+      "“It is the same thing,” said Kai. “It is just the other side of it.”",
+      "The bottles on Merry’s coat rang a little, all by themselves. “The gold,” he said slowly. “I have always wondered about the gold.”"
      ],
      [
-      "Everything in the tent was still.",
-      "“She got older and older,” said Grandma, “and you did not. Not by one day. You are Bramble’s brother Merry, who went away when she was small.”",
-      "“I had a sister,” said Merry. He said it like a boy who finds an old toy. “She had leaves in her hair.”",
-      "“There was a bad night,” said Grandma. “She was outside in the dark, and she called you.”",
-      "“I don’t remember that,” said Merry."
+      "Grandma came closer. She looked at Merry over her glasses. She looked at his nose and at his ears, and at the brown hair that came out from under his hat on every side, like a bush.",
+      "“First the name, and now the face,” she said. “I saw it every day, in a picture next to her bed. You are Bramble’s big brother. You went away when she was little. She got older and older, and you did not. Not by one day.”"
      ],
      [
-      "“I think you do,” said Artus. “I think it is in the box. You put it in there, and you never changed again.”",
+      "It was very still in the tent.",
+      "“I had a sister,” said Merry. He said it like somebody who finds an old toy. “She had leaves in her hair.”",
+      "“There was one bad night,” said Grandma. “She never told me much about it. She was outside in the dark, and she called you.”",
+      "“I don’t remember that,” said Merry.",
+      "“I think that it is in the box,” said Artus. “You put it in there, and after that, nothing about you could change.”"
+     ],
+     [
       "Merry held the grey box so tight that his hands went white.",
-      "“I wanted her never to be scared again,” he said. “After that night, she was scared of everything. So I made her a present. I put her fear in a bottle. It was the second bottle that I ever made. She laughed! She laughed all day.” He looked at Grandma, and he looked very young. “Was it a good present?”"
-     ],
-     [
+      "“She was scared of everything after that night,” he said. “I wanted her never to be scared again. So I came back one summer, and I made her a present. I put her fear into a bottle. And she laughed! She laughed the whole day!” He looked at Grandma, and he looked very young. “Was it a good present?”",
       "“No, dear,” said Grandma softly. “It was the wrong present. But I think that you gave it to her because you loved her. And I have never heard anything so sad.”"
      ]
     ],
     stretch: [
-     "changed",
-     "claw",
      "hippo"
     ]
    },
@@ -9728,39 +9743,39 @@ module.exports = {
     title: "Crash",
     pages: [
      [
-      "“It is hers,” said Merry. “It has to go back on the shelf. Everything has its place.” He put out his hand, and he took hold of the little bottle.",
+      "“It is hers,” said Merry, “and it has to go back on the shelf. Everything has its place.” He put out his hand and took hold of the little bottle.",
       "Grandma did not let go.",
       "“Please,” said Merry.",
-      "“No,” said Grandma. It was a very good no. She had waited sixty years for it."
+      "“No,” said Grandma. It was a very good no. It had been waiting for sixty years."
      ],
      [
-      "So there they stood, pulling at one small bottle, an old, old dragon and an old, old boy. They would not stop pulling.",
-      "Then Merry’s foot slipped. It was only a little. The box slipped from under his arm, and he tried to catch it. His elbow knocked against the first shelf."
+      "So there they stood, pulling at one small bottle, an old, old dragon and an old, old boy, and they would not stop pulling.",
+      "Then Merry’s foot slipped, only a little. The box slipped out from under his arm. He wanted to catch it, and his elbow knocked against the first shelf."
      ],
      [
-      "The first shelf had the height of a tree. It moved. It seemed to think about it for a while. Then it knocked against the second shelf. The second shelf fell against the third.",
+      "The shelf had the height of a tree, and at that height, a small knock is enough. It moved. It seemed to think about it for a while. Then, very slowly, it fell over and knocked against the second shelf, and the second shelf fell against the third.",
       "“Run!” said Max.",
       "CRASH! went the shelves, one after another, down the whole long tent. CRASH! CRASH! CRASH! And pop, pop, pop, pop went ten thousand corks."
      ],
      [
-      "When it was over, they lay on the ground under Pip’s wings. Grandma still held the small bottle tight. There was glass everywhere, and it was very dark.",
-      "From the biggest bottle, a cold wind had escaped. And from all the others, the smoke had escaped. But it did not blow away. It gathered. It came out of every corner, whispering, and it ran together, like rain that runs into a river. First it had a back. Then it had legs. Then it had a head, and the head went up and up, until it had the height of a tower. The tent broke open like an egg.",
-      "And one after the other, all the red and gold lights of the fair went out."
+      "When it was over, they lay on the ground under Pip’s wings. There was glass everywhere, but nobody was hurt. Grandma still held the small bottle tight in her claw.",
+      "Out of the biggest bottle, a cold wind had escaped, and out of all the others, the smoke had escaped. But the smoke did not blow away. It gathered. It came out of every corner, whispering, and it ran together, like rain that runs into a river."
      ],
      [
-      "Nobody could breathe. Only the children with the silver tickets gathered around, to have a better look.",
-      "“That is a big one,” said Tom from Artus’s back.",
-      "The beast turned its head. It had ten thousand eyes. And it began to cry, in ten thousand voices."
+      "First it had a back, and then it had legs. Then it had a head, and the head went up and up, until the tent broke open over it like an egg. And one after the other, all the red and gold lights of the fair went out.",
+      "Nobody could breathe. Only the children with the silver tickets gathered around, because they wanted to have a better look.",
+      "“That is a big one,” said Tom from Artus’s back."
      ],
      [
-      "Something small rolled over the grass, and it stopped at Artus’s boot.",
-      "It was one more bottle that was not broken. The smoke in it went round and round a thin line of gold.",
-      "On it was his name."
+      "The beast turned its head. It had ten thousand eyes. And it began to cry, in ten thousand voices.",
+      "Something small rolled over the grass, and it stopped at Artus’s boot. It was a bottle, and it was not broken. The smoke in it went round and round a thin line of gold.",
+      "And on it was his name."
      ]
     ],
     stretch: [
      "beast",
      "blow",
+     "claw",
      "corks",
      "crash",
      "elbow",
@@ -9768,7 +9783,7 @@ module.exports = {
      "line",
      "pop",
      "shelves",
-     "tower",
+     "waiting",
      "whispering"
     ]
    }
@@ -9791,28 +9806,28 @@ module.exports = {
     pages: [
      [
       "The beast stood over the broken fair, as black as the space between the stars.",
-      "Pip let out his biggest fire. The beast ate it, and it got larger.",
-      "“Run!” shouted Max, and they ran to the other side of the island. The beast came after them, and it got larger still."
+      "Pip took a deep breath and let out the biggest fire of his life. The beast ate it, and it got larger.",
+      "“Run!” shouted Max, and they all ran to the other side of the island. The beast came after them, and it got larger still."
      ],
      [
-      "“Stop it, all of you,” said Artus. “I will do it. I am not afraid.” He picked up a long piece of wood, and he walked right up to the beast. He hit it on the foot. Then he kicked it. “Now my foot is sore,” he said.",
+      "“Stop it, all of you,” said Artus. “I will do it, because I am not afraid.” He picked up a long piece of wood, walked right up to the beast and hit it on the foot. When that did not help, he kicked it. “Now my foot is sore,” he said.",
       "The beast grew by the height of a house.",
-      "“That is interesting,” said Artus. “Fighting makes it larger. Running makes it larger too.”"
+      "“That is interesting,” said Artus. “Fighting makes it larger, and running makes it larger, too.”"
      ],
      [
-      "“Artus, stop fighting it! It is talking!” cried Kai. “Can’t you hear it?”",
-      "Artus listened. He could see ten thousand mouths, and they were all whispering. But he heard nothing at all.",
-      "Now that was a problem. A detective can work without feelings. But he can’t work if he can’t hear what people tell him."
+      "“Stop fighting it, Artus!” cried Kai. “It is talking! Can’t you hear it?”",
+      "Artus listened. He could see ten thousand mouths, and they were all whispering something, but he heard nothing at all.",
+      "Now that was a problem. A detective can work without feelings. But he can’t work if he is the only one who hears nothing."
      ],
      [
-      "He looked down at his foot. There lay the bottle with his name on it.",
-      "“Don’t,” said Merry. He sat on the ground, with glass in his hair, and he held his grey box in his arms. “You will feel all of it. And with that thing in front of you! That is a very bad choice.”",
-      "Artus looked at Grandma. He looked at Jet. Nobody told him what to do.",
-      "“It is your choice,” said Jet. “I would not be angry.”"
+      "Something touched his boot. It was the bottle with his name on it.",
+      "“Don’t,” said Merry. He sat on the ground with glass in his hair, and he held his grey box in his arms. “You will feel all of it at once, with that thing right in front of you! That is a very bad choice.”",
+      "Artus looked at Grandma, and then he looked at Jet. Nobody told him what to do.",
+      "“It is your choice,” said Jet. “I will not be angry if you don’t.”"
      ],
      [
-      "Artus picked up the bottle. He was not brave when he did it. You can’t be brave when you are not afraid.",
-      "“I promised,” he said. “And Kai has it in writing.”",
+      "Artus picked up the bottle. It was not brave of him, because you can’t be brave when you are not afraid. The brave part would come after that.",
+      "“I made a promise,” he said, “and Kai has it in writing.”",
       "And he pulled out the cork."
      ]
     ],
@@ -9823,49 +9838,53 @@ module.exports = {
      "fair",
      "interesting",
      "listened",
-     "promised"
+     "touched"
     ]
    },
    end: {
     title: "It All Comes Back",
     pages: [
      [
-      "First it was only cold, like a wet hand on his neck.",
-      "Then it all came at once. The Long Drop! The white, and nothing under him! Artus screamed. The beast! How big it was! He had kicked it! What had he been thinking?"
+      "First it was only cold, like a wet hand on the back of his neck.",
+      "Then it all came at once. The Long Drop! The white, with nothing under him! Artus screamed. And the beast! It was so big, and he had KICKED it! He thought of Tom’s cold hands in the dark. He thought of Button at the door. His whole long list came back, and now he felt all of it."
      ],
      [
-      "And then, behind the fear, came the gold. He had forgotten how strong it was.",
-      "He saw Jet at the window, who had not eaten. He saw a line in the mud. A hundred and six turns. He saw his own words on the green cloud, how they hit Jet, one after the other. He saw a black wing. Did we win? He had asked that. Did we win?",
+      "And then, behind the fear, came the gold, and he had forgotten how strong it was.",
+      "He saw a long line in the mud, and a saddle that was so clean that you could see your face in it. He saw his own words on the green cloud, and how they hit Jet, one after another. He saw a burned wing under a white sheet. Did we win? he had asked. Jet was lying there in the grass, and he had asked if they had won!",
       "Artus fell down on one knee, and then on the other knee. He made a sound that was not a word."
      ],
      [
       "Something large and warm came down around him. It was Jet’s good wing.",
-      "It was dark under the wing, and it had the smell of honey and smoke. Outside, the beast was whispering. But in here there were only the two of them.",
+      "It was dark in there, and it had the smell of honey and smoke. Outside, the beast was still whispering, but under the wing there were only the two of them.",
       "“Jet,” said Artus. His eyes were so sore from crying that he could hardly see. “I have to say it again.”",
       "“You don’t have to do it now,” said Jet.",
-      "“Yes, I do,” said Artus. “Now I am afraid.”"
+      "“Yes, I do,” said Artus. “Now I am afraid. I have not forgotten what I promised.”"
      ],
      [
-      "“It was me,” he said. His whole body shook. “I let go. I was scared, and I was ashamed. I thought that if you knew, you would not want me any more. So I let you think that it was you. I saw you training. I saw your wings. And I said good job. And then I shouted at you, so that nobody would look at me. And you put your wing in front of me anyway.” He had to stop for breath. “I am sorry, Jet. I am so, so sorry.”"
+      "“It was me,” he said, and his whole body shook. “I was scared, so I closed my eyes, and I let go. And then I was ashamed. I thought that you would not want me any more if you knew, so I let you think that it was your fault. I saw how tired you were, and I saw your poor wings, and I still did not tell you. And when you asked me so softly, I shouted at you in front of everybody. And you put your wing in front of me anyway.” He had to stop, because he had no breath left. “I am sorry, Jet. I am so, so sorry.”"
      ],
      [
-      "Jet did not say anything for a while. Artus waited. On the bridge, he had not cared what Jet would say. Now he cared so much that he could not breathe.",
-      "“You told me the same thing two days ago,” said Jet at last. “It was the same words. But I did not hear you then. Now I do.”",
+      "Jet did not say anything for a while. On the bridge, Artus had not cared what Jet would say. Now he cared so much that he could not breathe.",
+      "“You told me the same thing two days ago,” said Jet at last. “The words were the same. But that time they were empty, and this time you are in them.”",
       "“Are you still angry?”",
-      "“Yes,” said Jet. “I think I will be angry until Thursday.” And he put his big head on Artus’s hair. “I have not forgotten how to be your friend. I can do both.”"
+      "“Yes,” said Jet. “I think I will be angry until Thursday.” And he put his big head down on Artus’s hair. “And I am your friend. Grandma says that they can sit on one chair.”"
      ],
      [
-      "Artus had never in his life felt so bad. And he had never been so glad to feel it. The room inside him was full again. There was hardly any place left to stand.",
-      "He put his arms around Jet’s neck, and he held on."
+      "Artus had never felt so bad in all his life, and he had never been so glad to feel it. The empty room inside him was full again, right up to the roof, so full that the door would not shut.",
+      "He put both arms around Jet’s neck, and he held on."
      ]
     ],
     stretch: [
      "ashamed",
      "beast",
      "cared",
-     "eaten",
+     "fault",
      "line",
+     "lying",
      "neck",
+     "poor",
+     "promised",
+     "saddle",
      "screamed",
      "shook",
      "smell",
@@ -9890,33 +9909,39 @@ module.exports = {
     title: "What the Beast Said",
     pages: [
      [
-      "Artus put his head out from under the wing. His knees shook. The beast was right over them. And now he could hear it.",
-      "It was not a roar. It was ten thousand small voices, all whispering at the same time.",
-      "“Where is my bed?” said one of them. “Who will leave the light on?” said another. “Where is Dex? I was Dex’s.” “Did anyone see an old man with a blue hat?”"
+      "Artus put his head out from under the wing. His knees shook, because the beast was right over them. But now he could hear it.",
+      "It did not roar. It had ten thousand small voices, and they were all whispering at the same time.",
+      "“Where is my bed?” said one of them. “Who will leave the light on?” said another. And a big, sad one said, “Where is Dex? I was Dex’s.”"
      ],
      [
-      "“They are not after us,” said Artus slowly. “They are lost! They are searching for their people. They want to go home!”",
-      "And then the beast put up its head, as if it had smelled something in the wind. It jumped, and it was gone. It went racing across the stars like a black river, and behind it the lights of the sky went out.",
-      "“Home,” said Grandma. “All of them at once. It is heading for the school.”"
+      "“It is not after us,” said Artus slowly. “It is lost! They are all lost, and they are searching for their people. They only want to go home!”",
+      "“But Dex is standing right there,” said Kai.",
+      "And so he was. A long black arm came out of the beast and reached for him, very carefully. “Dex?” it whispered. “It is me.”",
+      "“There are a lot of flies here,” said Dex, and he waved it away. He had not heard a word."
      ],
      [
-      "“How do we get forty three children back?” said Max. “They won’t fit in the cart.” He looked around the broken fair. The wheel was down. The tents were flat. But there, in the middle, stood the horses made of wood. They always ran on nothing but air.",
-      "Max opened his bag. “They can be fixed,” he said. “I need ten minutes. And somebody who understands these animals.”"
+      "The beast looked at every child on the island, and not one of them looked back. Then it put up its head. Far away, at the other end of the sky, there was one tiny yellow light. The beast jumped, and off it went, racing across the stars like a black river.",
+      "“That light is the school!” said Jet.",
+      "“Then we have to get there, too,” said Artus, “and we have to bring the children with us. The fears and their people belong together. And somebody has to help them listen.”"
      ],
      [
-      "Everybody looked at Merry. He was still sitting in the glass.",
-      "“You can come with us,” said Kai.",
+      "“Forty three children,” said Max. “They won’t fit in the cart.” He looked around the broken fair. The wheel was down, and the tents were flat. But in the middle stood the horses made of wood, and they had always run on nothing but air.",
+      "Max opened his bag. “They can be fixed,” he said. “I need ten minutes, and I need somebody who understands them.”",
+      "Everybody looked at Merry, who was still sitting in the glass."
+     ],
+     [
       "“Why would you want me?” asked Merry.",
       "“Do you know how the horses work?” asked Kai.",
-      "“I have been travelling with them for a hundred years,” said Merry.",
-      "“That is why,” said Kai. He gave him his hand. “And because you should not sit here by yourself.”",
-      "Merry looked at the hand for a long time. Then he took it."
+      "“I have been travelling with them for a hundred years,” said Merry. “We never stopped travelling.”",
+      "“That is why,” said Kai, and he gave him his hand. “And because nobody should sit here all alone.”",
+      "Merry looked at the hand for so long that Max had already fixed the first horse. Then he took it."
      ],
      [
-      "And so they went home. Forty horses, red and gold and white, were racing over the dark sea, with laughing children on their backs. They were travelling faster than the wind, and Merry was leading them, with his coat out behind him. Max had fixed the last leg while they were already in the air. Tom’s horse had only three.",
-      "Pip carried the cart. In it sat Artus, next to Jet. It was very high, and there was nothing below them but black water. Artus was as white as milk.",
-      "And he held on to Jet with both hands, so hard that it hurt.",
-      "Jet did not say anything. But he felt it, all the way home. He had never felt anything so nice."
+      "And so they went home. Forty horses, red and gold and white, were racing over the dark sea with laughing children on their backs. Merry was leading them. He was very good at leading horses, and his long coat flew out behind him. The last horse had only three legs, because there had been no time for the other one."
+     ],
+     [
+      "Pip carried the cart. Artus sat in it next to Jet, and there was nothing under them but black water. His face was as white as milk, and he held on to Jet with both hands, so hard that it hurt.",
+      "Jet did not say anything about it. But he felt it all the way home, and he had never felt anything so nice."
      ]
     ],
     stretch: [
@@ -9924,49 +9949,55 @@ module.exports = {
      "cart",
      "fair",
      "fit",
-     "leg",
      "roar",
      "shook",
-     "yourself"
+     "standing",
+     "waved"
     ]
    },
    end: {
     title: "Louder Than the Storm",
     pages: [
      [
-      "When they arrived, there was a battle over the school.",
-      "The beast lay on the towers like a black mountain. It was spreading over the roofs and down into every yard. Lady Gold and Oren and all the teachers stood on the bridge, with their staffs held high. Blue fire flew. Red fire flew. The old green dragon flew round and round the beast, and bit it again and again.",
+      "The sun was just coming up when they arrived, and there was a battle over the school.",
+      "The beast lay on the towers like a black mountain. It was spreading over the roofs and down into every yard. Lady Gold and Oren and all the teachers stood on the bridge with their staffs in the air. Blue fire flew, and red fire flew. The old green dragon went round and round the beast and bit it again and again.",
       "And with every hit, it grew."
      ],
      [
-      "Families had arrived from everywhere. They had seen the black thing in the sky from far away, and they came with flying boats and flying carts. Now they were shouting and running. The fear was spreading even faster than the beast, and that made it larger too.",
+      "Families had arrived from everywhere. They had seen the black thing in the sky from far away. Now they came in flying boats and flying carts, shouting and looking for their children. The fear was spreading even faster than the beast.",
       "“They have to stop!” said Artus. “Somebody has to tell them!”",
       "But who could be louder than a battle?"
      ],
      [
-      "They all looked at Kai.",
-      "Kai was white. There were hundreds of people down there. They were wizards, and mothers and fathers, and some of them knew very well who had cut the Sky Stone.",
-      "Don’t give yourself any time, he thought. He stood up on his horse, right behind Merry, who was still leading the others round and round.",
-      "“STOP!” shouted Kai."
+      "They all looked at Kai, and Kai went white.",
+      "There were hundreds of people down there, wizards and mothers and fathers. Most of them knew very well who had cut the Sky Stone. That boy again, they would think.",
+      "Don’t give yourself any time, thought Kai. He stood up on his horse, right behind Merry, and he took all the air that was in the sky.",
+      "“STOP!”"
      ],
      [
-      "It went over the towers like a bell. A window broke. And everybody stopped. Even the beast stopped, and turned ten thousand eyes to a small boy with big ears.",
-      "“Lady Gold!” called Kai. “I have to tell you something! I should have knocked on your door!”",
-      "“Is this really the time, Kai?” called Lady Gold.",
-      "“YES!” said Kai. “I saw that man on the first night, and I did not tell you. I am sorry. And you must stop fighting it, because it is not a monster. It is US! It is everything that we did not want to feel. It is only searching for its people. And it gets bigger every time we hit it!”"
+      "It went over the towers like a bell, and a window broke. Everybody stopped. Even the beast stopped, and it turned ten thousand eyes to a small boy with big ears.",
+      "“Lady Gold!” called Kai. “I should have knocked on your door!”",
+      "“Is this really the best time for that, Kai?” called Lady Gold.",
+      "“YES!” shouted Kai. “I knew about the fair on the first night, and I did not tell you, because I was afraid of what you would think! And you must stop fighting this thing, because it is not a monster! It is US! It is everything that we did not want to feel! It is only searching for its people, and it gets bigger every time you hit it!”"
      ],
      [
-      "Nobody moved. Then, very slowly, Lady Gold put her staff down on the ground. Oren put his down too. One by one, all the fires went out.",
-      "The beast sat down on the school yard. It was still as high as a hill. But for the first time, it did not grow.",
-      "“And now?” said a father with a big sword.",
+      "“It is not me,” said a father with a big sword and a big beard. “I am not afraid of anything.”",
+      "Merry looked at him from his horse. “You were seven,” he said, “and you had a blue hat. It was spiders.”",
+      "The father’s face got very red. “Oh,” he said. “That fair.” And all over the bridge, other big people began to look at their shoes."
+     ],
+     [
+      "Then Lady Gold put her staff down on the ground, very slowly, and Oren put his down next to it. One by one, all the fires went out.",
+      "The beast sat down in the school yard. It was still as high as a hill, but for the first time, it did not grow.",
+      "“And now?” asked the father with the sword.",
       "“Now,” said Kai, “somebody has to go first.”",
-      "It got very quiet. Everybody looked at their own feet."
+      "It got so quiet that you could hear the flags."
      ]
     ],
     stretch: [
+     "beard",
      "beast",
      "carts",
-     "sorry",
+     "fair",
      "staff",
      "staffs",
      "towers",
@@ -9988,47 +10019,47 @@ module.exports = {
     "score"
    ],
    mid: {
-    title: "Tom Goes First",
+    title: "Who Goes First?",
     pages: [
      [
-      "“You go,” said the father with the sword to the man next to him, and he stepped back. “For safety,” he explained.",
+      "“You go,” said the father with the sword to the man next to him, and he took a step back. “It is for safety,” he explained.",
       "“After you,” said the man.",
       "The children with the silver tickets did not go either. Why should they? They felt fine.",
-      "Tom had climbed up on Artus’s back again. He looked at the beast as if it was a big dog. “There is a bit in it that looks like me,” he said."
+      "Tom was sitting on Artus’s back again, and he looked at the beast as if it was a big, friendly dog. “There is a bit in it that looks like me,” he said."
      ],
      [
-      "Artus put him down. His own fear was sitting in his chest like a cold frog, but he got down on one knee.",
+      "Artus put him down, and then he got down on one knee. His own fear sat in his chest like a cold frog.",
       "“That bit is yours,” he said. “It got lost.”",
       "“Is it heavy?” asked Tom.",
-      "“Yes,” said Artus. He did not want to tell any more lies.",
+      "“Yes,” said Artus, because he did not want to tell any more lies.",
       "“Does it hurt?”",
-      "“Yes. Mostly when it gets dark.” Artus thought hard about what came next. “But then you start calling. And then somebody comes.”",
-      "“Who comes?” asked Tom.",
-      "“That is just it,” said Artus. “You don’t know who comes. You have not been calling anyone for two weeks.”"
+      "“Yes. It is worst when it gets dark.” Artus thought hard about what came next. “But then you start calling. And then somebody comes.”",
+      "“Who comes?”",
+      "“You only find out if you call,” said Artus. “And you have not been calling anyone for two weeks.”"
      ],
      [
-      "Tom thought about that. Something moved in his pocket. It was his mouse. It put its nose out, and it looked up at him.",
+      "Tom thought about that. Something moved in his pocket. His mouse had run after him through the whole House of Mirrors. Now it put its nose out and looked up at him.",
       "“All right,” said Tom.",
-      "And while hundreds of big people stood and watched, a boy who was only six years old walked over the empty yard, all alone, right up to the beast. “I think you have something of mine,” he said."
+      "Hundreds of big people stood and watched. And a boy who was only six years old walked across the empty yard, all alone, right up to the beast. “Hello,” he said. “I think you have something of mine.”"
      ],
      [
       "A small piece of black came out of the big black. It was no bigger than a kitten. It looked at Tom, and it climbed up his arm, and it was gone.",
       "For an instant, nothing happened.",
-      "Then Tom’s face went red, and his mouth went wide open. “It is DARK!” he screamed. “It is dark, and I am COLD, and I was all alone in there! I want my light! I want somebody!”"
+      "And in the next instant, Tom’s face went red, and his mouth went wide open. “It was DARK!” he screamed. “It was dark, and I was COLD, and I was all alone in there! I want my light! I want SOMEBODY!”"
      ],
      [
-      "And somebody came. It was Lady Gold. She was the head of the school, and nobody had ever seen her run. She ran now. Nobody had ever had a hug from Lady Gold, either. She picked Tom up, and she gave him a hug, right against her good blue dress, with his wet nose and his dirty shoes.",
-      "“I have you,” she said. “I am here. I have you.”",
-      "Tom cried for a bit. Then he put his head on her shoulder. “Oh,” he said, surprised. “That is nice. I had forgotten about that.”"
+      "And somebody came. It was Lady Gold. She was the head of the school, and nobody had ever seen her run, but she ran now. Nobody had ever had a hug from her, either. She picked Tom up, and she gave him a hug, right against her good blue dress, with his wet nose and his dirty shoes.",
+      "“I have you,” she said. “I am here, and I have you.”",
+      "Tom cried for a while. Then he put his head on her shoulder. “Oh,” he said, surprised. “That is nice. I had forgotten about that.”"
      ],
      [
-      "“One!” said Mila’s big white owl. It could count to twenty, and it was very proud of that.",
-      "It was right. The beast was a tiny bit smaller."
+      "“One!” called Mila’s big white owl from the roof. It could count to twenty, and it was very proud of that.",
+      "And it was right. The beast was a tiny bit smaller."
      ]
     ],
     stretch: [
      "beast",
-     "mostly",
+     "hello",
      "screamed"
     ]
    },
@@ -10036,47 +10067,48 @@ module.exports = {
     title: "Three Hard Words",
     pages: [
      [
-      "Now they came, one after the other. Some cried, and some laughed. A big man with a beard took back his fear of spiders, and he had to sit down.",
-      "But Mila did not go. Her fear sat in front of her, like a thin black bird with sharp eyes. She did not look at it. She was writing in her book."
+      "Now they came, one after another. Some cried, and some laughed. The father with the sword took back his spiders, and then he had to sit down in the grass for a bit. “Twenty!” called the owl, and then it had to begin again from one.",
+      "But Mila did not go. Her fear sat in front of her like a thin black bird with sharp eyes. She did not even look up. She was writing in her book."
      ],
      [
       "“Mila,” said Kai. “What is seven times eight?”",
       "“A hundred,” said Mila happily.",
       "“Have you checked that?”",
       "“No,” said Mila. “Why?”",
-      "“Would you like to know if it is right?” asked Kai.",
-      "Mila stopped writing. She had always been the smart one, and she had always wanted to know everything. That was the best thing about her, and it was still there, very deep down. “Is it not right?” she asked.",
-      "“I can’t tell you,” said Kai. “You would not care.”",
-      "For a moment, she fought with herself. Then she put out her hand, and the black bird jumped onto it."
+      "“Would you like to know if it is right?”",
+      "Mila stopped writing. She had always been the smart one, because she had always wanted to know everything. That was the best thing about her, and a tiny bit of it was still there, very deep down. “Is it not right?” she asked.",
+      "“I could tell you,” said Kai, “but you would not care.”",
+      "For a moment she fought with herself. Then she put out her hand, and the black bird jumped onto it."
      ],
      [
-      "Mila’s eyes got very big. She opened her book. And now she cared. She cared very, very much. She turned a page, and then another.",
-      "“Green?” she read. “I wrote that a spider has GREEN legs?” Her voice got higher and higher. “In PEN? Nine hundred answers, and my score is FOUR!”",
-      "She shut the book. She hid behind it for an instant, the way she always did. Then she put it down on the grass, and she went to look for Dex."
+      "Mila’s eyes got very big. She opened her book, and now she cared. She cared very, very much.",
+      "“How many legs does a spider have?” she read. “GREEN?” She turned the page, and her voice got higher and higher. “The biggest animal in the sea is TUESDAY? And I wrote it all in PEN! Nine hundred answers, and my score is FOUR!”",
+      "She shut the book and hid behind it, the way she always did. Then she put it down in the grass, and she went to look for Dex."
      ],
      [
-      "“I said that it was you who took the Sky Stone,” said Mila. Her ears were hot. “I put a big ring around your name. I was so sure. Then it was Kai, and I never came to say sorry. I just hoped that you had forgotten it. I hate it so much when I am wrong. But I was wrong, and I am sorry.”",
+      "“I said that it was you who cut the Sky Stone,” said Mila, and her ears were hot. “I was so sure. Then it was Kai, and I never came to say sorry. I only hoped that you had forgotten it. I hate being wrong, Dex. But I was wrong, and I am sorry.”",
       "“All right,” said Dex happily. He still had his silver ticket.",
-      "“I will tell you again later,” said Mila. “When you care.”"
+      "“I will tell you again later,” said Mila, “when you care.”"
      ],
      [
-      "Oren had heard it all. “So, Mila,” he said. “You are a smart girl. What is seven times eight?”",
-      "The whole school was listening. Mila looked for the answer, and it was not there. Her head was completely empty. In all her life, she had never had a bad score. And then she said the three hardest words that she knew.",
+      "Oren had heard it all. “Well, Mila,” he said. “You are a smart girl. What is seven times eight?”",
+      "Everybody was listening. Mila looked for the answer, but after such a night her head was completely empty. It was exactly the thing that she had been afraid of all her life. And then she said the three hardest words that she knew.",
       "“I don’t know.”"
      ],
      [
       "Nobody laughed. The sky stayed where it was.",
-      "“Wonderful!” said Oren. “I have been a teacher for a hundred years, and those are the three best words in my school. A person who says them has room for something new.”",
-      "Mila let out a long breath. It was true. It was as if somebody had opened all the windows in her head. For the first time, she did not have to be a person who knew everything. She could just be a person who found out.",
-      "“Safety first,” she said, and she threw her pen into the pond and took out a pencil. And that night she checked all nine hundred answers, and she had the best time of her life."
+      "“Wonderful!” said Oren. “I have been a teacher for more than seventy years, and I love those three words. A person who says them has room for something new.”",
+      "Mila let out a long breath. It was as if somebody had opened all the windows in her head. She did not have to be a girl who knows everything. She could be a girl who finds things out, and that was much more fun."
+     ],
+     [
+      "“Safety first,” she said. She threw her pen into the pond and took out a pencil. That night she checked all nine hundred answers. At midnight, the whole school heard her shout. “FIFTY SIX!” And then, a bit later, “My new score is EIGHT HUNDRED!”"
      ]
     ],
     stretch: [
-     "beard",
+     "being",
      "fought",
      "herself",
      "hoped",
-     "ring",
      "sharp",
      "sorry"
     ]
@@ -10096,37 +10128,37 @@ module.exports = {
     "ugly"
    ],
    mid: {
-    title: "Button Does Not Come",
+    title: "The Worst Thing in the World",
     pages: [
      [
-      "Dex’s fear was a big one. It was a tall black thing, and all over it there were laughing mouths.",
-      "“I don’t need that,” said Dex. He was still wearing his gold suit. “It is ugly.”",
+      "Dex’s fear was one of the biggest. It was a tall black thing, and all over it there were laughing mouths.",
+      "“It is ugly,” said Dex, who was still wearing his gold suit. “I don’t need that.”",
       "“Button is waiting,” said Kai.",
       "“Who?” said Dex."
      ],
      [
-      "Then something small and round came out of the animal house. She had heard his voice. She came as fast as her short legs could go, and then she slowed down, and then she stopped. She looked at him, and she made a very small, unhappy sound.",
-      "“Why is that animal looking at me like that?” asked Dex. For the first time, he did not sound quite so happy.",
-      "“Take it,” said Artus. “Then you will know.”",
+      "Then something small and round came out of the animal house, because she had heard his voice. She ran as fast as her short legs could carry her, and then she slowed down, and then she stopped. She looked up at him, and she made a very small, unhappy sound.",
+      "“Why is that animal looking at me like that?” asked Dex. And for the first time in two weeks, he did not sound quite so happy.",
+      "“Take it, and you will know,” said Artus.",
       "“Is it bad?”",
       "“It is the worst thing in the world,” said Artus. “I did it last night.”"
      ],
      [
-      "Dex shut his eyes and put out his hand. All the laughing mouths went into him, one after the other.",
+      "Dex shut his eyes and put out his hand, and all the laughing mouths went into him, one after another.",
       "Then he opened his eyes, and he knew.",
       "“BUTTON!” he screamed, and he ran to her.",
       "And Button turned round and ran away from him. She hid behind Kai’s legs, and she would not come out."
      ],
      [
-      "That was the worst moment in Dex’s whole life. He stood there with his arms out.",
-      "He did not shout. He did not say that it was not his fault. He sat down in the wet grass, not too close.",
-      "“I forgot you,” said Dex. “You were hungry, and you were calling me, and I went on a wheel. You don’t have to come. I will just sit here.”",
+      "Dex stood there with his arms out. It was the worst moment of his whole life.",
+      "He did not shout. He did not say that it was Merry’s fault. He sat down in the wet grass, not too close to her.",
+      "“I forgot you,” said Dex. “You were hungry, and you called me, and I went on a wheel. You don’t have to come. I will just sit here.”",
       "And he began to sing her song. He sang it very badly, because he was crying so much."
      ],
      [
-      "He sat there for an hour. The rain came, and then it slowed, and then it stopped. His legs hurt. He did not get up.",
-      "After an hour, Button took a couple of small steps out from behind Kai. She looked at Dex for a while. Then she sat down in the grass too. She was not close to him. But she was a couple of steps closer than before.",
-      "“That is all right,” said Dex softly. “I will be here tomorrow, too. And the day after.”"
+      "He sat there for an hour. The rain came, and then it slowed, and then it stopped. Dex’s legs hurt, but he did not get up.",
+      "At last, Button took a couple of small steps out from behind Kai. She looked at Dex for a while, and then she sat down in the grass, too. She was not close to him. But she was a couple of steps closer than before.",
+      "“That is all right,” said Dex softly. “I will be here tomorrow, too. And the day after that.”"
      ]
     ],
     stretch: [
@@ -10136,32 +10168,36 @@ module.exports = {
     ]
    },
    end: {
-    title: "It Is Only a Laugh",
+    title: "The Laugh",
     pages: [
      [
       "“What is my son doing there in the mud?” said a deep voice. “With a pig?”",
-      "It was Dex’s father. He was a famous wizard, and he was wearing a long silver coat. Behind him stood Dex’s three tall brothers. They were famous too. And in front of them all was a tiny old woman with a hard face and a big stick. It was Dex’s grandma, and she was looking for her grandson."
+      "It was Dex’s father. He was a famous wizard, and he was wearing a long silver coat. Behind him stood Dex’s three tall brothers, who were famous too. And in front of them all stood a tiny old woman with a hard face and a big stick. It was Dex’s grandma, and she was looking for her grandson."
      ],
      [
-      "Dex’s heart began to beat very fast. It was all back, the old fear, as big as a house. He could still get up. He could start brushing the mud off his trousers, and laugh, and say: Oh, it is nothing. It is only homework.",
-      "It would be so easy.",
-      "He looked at Button. Button looked at him. If he said it, she would hear it."
+      "Dex’s heart began to beat very fast. Here it was, the old fear, as big as a house. And it would be so easy! He only had to get up, start brushing the mud off his trousers, and laugh, and say: Oh, it is nothing. It is only homework.",
+      "He looked at Button, and Button looked at him. If he said it, she would hear it."
      ],
      [
-      "“She is a hippo,” said Dex. His voice shook. “Her name is Button. Her mother died. I give her milk every night, and I sing to her. I am not very good at magic, Father. I never told you, because you would be unhappy. I like this more. I love it more than anything.”",
-      "Nobody said a word. And Button looked so tired. So Dex did the hardest thing of all. He sang the song for babies, right there, with mud on his nose, in front of his whole family."
+      "“She is a hippo,” said Dex, and his voice shook. “Her name is Button. Her mother died, so I give her milk every night, and I sing to her. I don’t even like magic, Father. I never told you, because I thought that you would be unhappy. But this is what I love.”",
+      "Nobody said a word, and Button looked so tired. So Dex did the hardest thing of all. He sang the song for babies, right there, with mud on his nose, in front of his whole family."
      ],
      [
-      "His biggest brother laughed. Then the second one laughed too. It was a loud, ugly laugh, and it was exactly the laugh that Dex had been afraid of all his life. He had heard it in bed, at night, hundreds of times.",
-      "His ears burned. He went on singing.",
-      "And then something strange happened. The laugh was over.",
-      "It had lasted about as long as it takes to put on a shoe. It was not nice. But it was only a laugh. The grass was still green. He was still Dex. And something warm and heavy lay down on his foot. It was Button’s head.",
-      "I was afraid of that for ten years, thought Dex. And it is so short!"
+      "His biggest brother laughed, and then the second one laughed, too. It was a loud, ugly laugh, and it was exactly the laugh that Dex had been afraid of all his life. He had heard it hundreds of times, at night, in his bed.",
+      "His ears burned, but he went on singing.",
+      "And then something strange happened. The laugh was over."
+     ],
+     [
+      "It had not been nice. But it had been no longer than the time that you need to put on one shoe. The grass was still green, and he was still Dex. And something warm and heavy lay down on his foot. It was Button’s head.",
+      "I was afraid of it for so long, thought Dex. And it is so short!"
      ],
      [
       "CRACK! The stick came down on his biggest brother’s boot.",
-      "“Be quiet, you big potato,” said Dex’s grandma. “I had a horse when I was a girl. I sang to him every night. I never told any of you. I thought that you would laugh.” She looked down at Dex, and her face was not so hard any more. “My grandson has more courage than the rest of us put together. What is the next part of the song?”",
-      "Dex told her. And a very old lady sat down in the mud, in her best dress, and sang to a hippo, brushing the dirt off its ears."
+      "“Be quiet, you big potato,” said Dex’s grandma. “When I was a girl, I had a horse, and I sang to him every night. I never told any of you, because I thought that you would laugh.” She looked down at Dex, and her face was not so hard any more. “My grandson has more courage than all the rest of us put together. Now, how does the song go on?”"
+     ],
+     [
+      "Dex told her. And a very old lady sat down in the mud in her best dress and sang to a hippo, brushing the dirt off its ears.",
+      "After a while, a deep voice sang with them, very quietly, and quite wrong. It was Dex’s father."
      ]
     ],
     stretch: [
@@ -10187,25 +10223,25 @@ module.exports = {
     "dreaming"
    ],
    mid: {
-    title: "Max Does Not Run",
+    title: "The Woman with the Stick",
     pages: [
      [
-      "Dex’s grandmother got up out of the mud. And then she saw Max.",
-      "He stood by the wall, in his brown jacket. He had been looking for the way out.",
-      "Her face changed. “You,” she said. “You are Grax.”"
+      "When the song was over, Dex’s grandmother got up out of the mud. And then she saw Max.",
+      "He was standing by the wall in his brown jacket, and his face was as grey as the wall. He had known her at once.",
+      "And she knew him, too. “You,” she said. “You are Grax.”"
      ],
      [
       "All around them, people stopped talking. Somebody pulled a child away.",
-      "Max knew this moment. He had been dreaming about it every night. This was the moment for his bag. He put his hand on it. And it was empty. There was no sweater in it, and no toothbrush. There was only Kai’s bird, made of wood.",
-      "Max let go of the bag. He took off his hat and handed it to Kai, and he walked over to her."
+      "Max knew this moment. Night after night he had been dreaming about it, and it was the reason for his bag. He looked at the gate, and his hand went to the bag. But there was no sweater in it any more, and no toothbrush. There were only his tools, and a little bird made of wood. You can’t run away with that.",
+      "So Max took off his hat and handed it to Kai, and he walked right up to her."
      ],
      [
-      "“Yes,” he said. “That was me. You were nine. You had a yellow dress on. I took all your magic with the black ring. You asked me to stop, and I laughed.” His old hands shook. “I am sorry. I can’t give it back. I have none left. I just wanted to say it to your face.”"
+      "“Yes,” he said. “That was me. You were nine, and you had a yellow dress on. I took all your magic with the black ring. You asked me to stop, and I laughed.” His old hands shook. “I can’t give it back, because there is none left. But I am sorry. I have been sorry for a long time, and I was too frightened to tell you.”"
      ],
      [
       "The old woman was so small that she had to look up at him. She raised her head as high as it would go.",
-      "“I have waited for you for seventy years,” she said. “Every day, I thought about how I would hit you with this stick.”",
-      "“I know,” said Max. He stood still.",
+      "“I have waited for you for seventy years,” she said, “and every day I thought about how I would hit you with this stick.”",
+      "“I know,” said Max, and he stood still.",
       "She raised the stick high over her head. Kai wanted to run to Max, but Oren held him back. “No,” said Oren quietly. “This one is his.”"
      ],
      [
@@ -10213,56 +10249,59 @@ module.exports = {
       "“I don’t forgive you,” said Dex’s grandmother.",
       "“No,” said Max.",
       "“Maybe I will one day. It won’t be today.”",
-      "“No,” said Max. “Thank you for telling me.”"
+      "“No,” said Max. “Thank you for telling me.”",
+      "She looked him up and down. “You looked at the gate,” she said. “I saw it. And then you came to me instead.” She was quiet for a moment. “They tell me that you make toys.”",
+      "“Yes,” said Max.",
+      "“Then you can do me a favour,” she said. “Make me a horse. A brown one.”"
      ],
      [
-      "She looked him up and down. “I never thought that you would say it to my face,” she said. “I did not think that you had that in you.” She was quiet for a moment. “They tell me that you make toys.”",
-      "“Yes,” said Max.",
-      "“Then you can do me a favour,” she said. “Make me a horse. A brown one.”",
-      "Max could not talk. So he only gave a little bow. He had told her the worst thing there was, and he was still standing. That night, he slept until ten o’clock."
+      "Max could not talk, so he only gave a little bow.",
+      "He had told her the worst thing that he had ever done, and he was still standing. That night, he did not put anything into his bag. He slept until ten o’clock. And when he opened his door, there sat a boy who had been waiting since nine."
      ]
     ],
     stretch: [
-     "changed",
      "forgive",
      "oclock",
      "ring",
      "shook",
+     "since",
      "sorry",
      "standing",
-     "telling"
+     "telling",
+     "waiting"
     ]
    },
    end: {
     title: "The Cold One",
     pages: [
      [
-      "By evening, the beast was only as big as Gus’s barn. Piece after piece had gone home. Some pieces had a long way to go. They flew away over the sea, like small black birds, to old men and women in far towns. And all those people woke up in the night, and did not know why they suddenly wanted to see their brothers and sisters again."
+      "By evening, the beast was only as big as Gus’s barn. Piece after piece had gone home. Some of the pieces had a long way to go. They flew away over the sea like small black birds, to old men and old women in far away towns. That night, all those people would wake up. They would not know why, but they would want to see their brothers and sisters again."
      ],
      [
       "But one piece did not move. It was grey, and it was much colder than all the others. Ice grew in the grass around it, and the closer you came, the colder it got.",
-      "“Nobody wants that one,” said Tom. He was holding Lady Gold’s hand.",
+      "“Nobody wants that one,” said Tom, who was holding Lady Gold’s hand.",
       "“Somebody does,” said the storm bird."
      ],
      [
-      "Then red wings came down out of the sky. It was Rubi. Under her wing she carried something small and grey, and it was shaking.",
-      "“He woke up last night,” said Rubi. “At midnight, all at once. He has not stopped crying.”",
+      "Then red wings came down out of the evening sky. It was Rubi, and under her wing she carried something small and grey that would not stop shaking.",
+      "“He woke up last night,” she said. “It was at midnight, all at once, and he has been crying since then.”",
       "“That was when his bottle broke,” said Artus."
      ],
      [
-      "Vorn was lying in the grass. He was not much bigger than Sunny now. He looked around with big, frightened eyes. He saw the school that he had thrown into the sea. He saw Pip, and he saw Jet.",
-      "“I remember everything that I did,” he said. “I was dreaming about rabbits. Please do me a favour. Let me go on dreaming.”",
-      "The cold grey thing came closer to him. Vorn pushed his head under Rubi’s wing. “I don’t want it!” he cried. “I don’t want to be me!”"
+      "Then Vorn was lying in the grass, and he was not much bigger than Sunny. He looked around with big, frightened eyes. He saw the school that he had dropped into the sea, and he saw Pip, and he saw Jet.",
+      "“I remember everything that I did,” he said. “I was dreaming about rabbits. Please do me a favour, and let me go on dreaming.”",
+      "The cold grey thing came closer to him, and Vorn pushed his head under Rubi’s wing. “I don’t want it!” he cried. “I don’t want to be me!”"
      ],
      [
-      "Nobody spoke. Pip’s face was hard. Vorn had once dropped him out of the sky, when he was still an egg. And Jet, who was lying next to him, looked the other way. An old grey dragon had been so nice to him once, when he was small and sad. And it was all a trick."
+      "Nobody spoke. Pip’s face was hard, because it was Vorn’s storm that threw him out of the nest when he was still an egg. And Jet, who was lying next to Pip, looked the other way. Once, when he was small and sad, an old grey dragon had been so nice to him, and it was all a trick."
      ],
      [
-      "Artus was still frightened of a lot of things today. He was a bit frightened of Vorn, too. But he went and sat down in the cold grass.",
-      "“It is like jumping into a very cold river,” said Artus. “I did it last night. For a moment you think that you will die. And then you are in the water, and you find out that you can swim.”",
+      "Artus was frightened of a lot of things today, and he was a bit frightened of Vorn, too. But he went over to him and sat down in the cold grass.",
+      "“It is like jumping into a very cold river,” he said. “I did it last night. At first you think that you will die. And then you are in the water, and you find out that you can swim.”"
+     ],
+     [
       "“And then?” asked Vorn from under the wing.",
-      "“Then it is still cold,” said Artus. “But you are you again. That is much better than it sounds.”",
-      "He handed him the end of his red scarf. “You can hold on to that,” he said. “I had Jet.”"
+      "“Then it is still cold,” said Artus. “But you are you again, and that is much better than it sounds.” And he handed him the end of his red scarf. “You can hold on to this,” he said. “I had Jet.”"
      ]
     ],
     stretch: [
@@ -10270,9 +10309,9 @@ module.exports = {
      "die",
      "scarf",
      "shaking",
+     "since",
      "spoke",
-     "storm",
-     "thrown"
+     "storm"
     ]
    }
   },
@@ -10293,97 +10332,100 @@ module.exports = {
     title: "Breakfast",
     pages: [
      [
-      "“What was I afraid of?” asked Vorn. “I can’t even remember it.”",
-      "“You will see,” said Rubi. Her voice was not very strong.",
-      "Vorn took the end of the red scarf in his teeth. He shut his eyes. And he put one small grey claw into the ice."
+      "“What was I so afraid of?” asked Vorn. “I can’t even remember it.”",
+      "“You will see,” said Rubi, and her voice was not very strong.",
+      "Vorn took the end of the red scarf between his teeth and shut his eyes. And then he put one small grey claw into the ice."
      ],
      [
-      "It did not make a sound. The grey thing just got smaller and smaller, and it went up his arm. And then the ice in the grass turned into water.",
-      "Vorn began to talk. It was the voice of a very little dragon.",
+      "It did not make a sound. The grey thing got smaller and smaller while it went up his arm, and the ice in the grass turned into water.",
+      "When Vorn began to talk, it was with the voice of a very little dragon.",
       "“It was the day when Mother chose,” he said. “She chose you, Rubi. They all chose you. And I was afraid that nobody would ever, ever choose me. It hurt so much that I flew to the end of the sky. And there was a fair.”"
      ],
      [
-      "“After that, it did not hurt any more,” said Vorn. “I did not want anyone to choose me now. So I just took things.”",
-      "Big tears ran down Rubi’s nose. “I searched for you that same night,” she said. “I wanted to ask you something. I did not want to be a queen all by myself. I wanted us to do it together, sharing it, you and me.”",
-      "Vorn looked up. “You never told me that,” he said.",
-      "“When I came to your nest,” said Rubi, “you were already gone.”"
+      "“After that, it did not hurt any more,” said Vorn. “I did not want them to choose me now, so I just took things.”",
+      "Big tears ran down Rubi’s nose. “I searched for you that same night,” she said. “I did not want to be queen all alone. I wanted us to do it together, sharing everything, you and me. I came to ask you, but your nest was empty.”",
+      "“You never told me that,” said Vorn.",
+      "“No,” said Rubi. “When you came back, you were so cold that I was afraid to say it.”"
      ],
      [
-      "It was a long time before Vorn could talk again. Then he stood up. His legs were like wet grass. He went to Pip.",
-      "“I threw you out of your nest,” he said. “I am sorry.” He went to Jet. “I told you nice things, because I saw that you were lonely. I knew what lonely looks like. And I used it. I am sorry.” He looked at the school, and the sky, and all the people. “I can’t give it back,” he said. “All those years.”",
-      "“No,” said Rubi. “You can’t. But you can have breakfast.”",
-      "“Breakfast?” said Vorn."
+      "It was a long time before Vorn could stand up, and his legs were like wet grass. He went to Pip.",
+      "“My storm threw you out of your nest,” he said. “I am sorry. Was it very bad?”",
+      "Pip thought about it, and he did not make a joke. “I had a good home,” he said, “and I had Artus. But on some nights I missed my mother, and I did not even know who she was.”"
      ],
      [
-      "Pip looked at him. That was the very first word that Pip had ever said, on the day when he came out of his egg. And he did not want to laugh, but it came out of his nose anyway.",
+      "Vorn put his head down very low. Then he went to Jet. “I told you nice things, because I saw that you were lonely,” he said. “I knew what lonely looks like, and I used it. I am sorry.” He looked at the school, and the sky, and all the people. “I can’t give it back,” he said. “All those years.”",
+      "“No,” said Rubi, “you can’t. But you can have breakfast.”"
+     ],
+     [
+      "“Breakfast?” said Vorn.",
+      "Pip looked at him. That was the very first word that Pip had ever said, on the day when he came out of his egg. He did not want to laugh, but it came out of his nose anyway.",
       "“But it is evening,” said Vorn.",
-      "“Not for you,” said Rubi. “You only just woke up.”",
-      "Grandma had a pan on the fire already. She gave Vorn a pancake as big as his head. It was shaped like the moon."
+      "“Not for you,” said Rubi. “You have only just woken up.”",
+      "Grandma already had a pan on the fire. She gave Vorn a pancake that was as big as his head, and it was shaped like the moon."
      ],
      [
       "“I am still angry with you,” said Jet.",
       "“All right,” said Vorn. “For how long?”",
-      "“I don’t know,” said Jet. “A lot longer than Thursday. You can sit next to me while I am angry.”",
-      "So Vorn sat next to him, sharing his pancake with the storm bird. After the second one, he blew a small cloud. It was shaped like a rabbit. It had three ears, because he had not done it for so long.",
-      "“That is the best rabbit I have ever seen,” said Rubi."
+      "“I don’t know,” said Jet. “A lot longer than Thursday. But you can sit next to me while I am angry.”",
+      "So Vorn sat down next to him, sharing his pancake with the storm bird. After the second one, he blew a small cloud. It was shaped like a rabbit, but it had three ears, because he had not done it for such a long time.",
+      "“That is the best rabbit that I have ever seen,” said Rubi."
      ]
     ],
     stretch: [
      "claw",
      "fair",
-     "myself",
+     "missed",
      "scarf",
      "sorry",
-     "storm"
+     "storm",
+     "woken"
     ]
    },
    end: {
     title: "The Grey Box",
     pages: [
      [
-      "The stars came out. The beast was gone. Only two people still had something to do.",
-      "Grandma sat down on the steps with a very small bottle in her claws. She had been looking at it all day. She had searched for the right words, and there were none. So she just pulled out the cork."
+      "The stars came out, and the beast was gone. Only two people still had something to do.",
+      "Grandma sat down on the steps and took the very small bottle out of her scarf. All day long she had searched for the right words, but there were none. So she just pulled out the cork."
      ],
      [
-      "It was hardly black at all. It was gold, and it was very small, and it sat down in her claw like a warm egg. And it spoke with the voice of a little girl.",
-      "“I am afraid of losing you,” it said.",
-      "Grandma put it against her face. She held it there for a long time.",
-      "“You never did, dear,” she said. “You never did.” And she put it into her scarf, on the inside, where it was warm."
+      "It was hardly black at all. It was gold, and it lay in her claw like a warm egg. It spoke with the voice of a little girl.",
+      "“I am afraid that I will lose you,” it said.",
+      "Grandma held it against her face for a long time.",
+      "“You never did, dear,” she said. “You never did.” And she put it back on the inside of her scarf, where it was warm."
      ],
      [
-      "Merry sat at the end of the bridge. His feet hung over the edge. There was not one bottle left on his long coat, and it did not make a sound when he moved.",
+      "Merry sat at the end of the bridge, with his feet over the edge. There was not one bottle left on his long coat, and it did not make a sound when he moved.",
       "Kai came and sat down next to him.",
       "“It is so quiet,” said Merry. “They are all gone.”",
-      "“Not all,” said Kai, and he looked at the grey box."
+      "“Not all of them,” said Kai, and he looked at the grey box."
      ],
      [
       "“I can’t,” said Merry. “You don’t know what is in there.”",
-      "“A door,” said Kai. “I had one too. I stood in front of it with my hand like this.” He showed him. “One finger away. I stood there for so long. It is only a door, Merry.”",
+      "“A door,” said Kai. “I had one, too. I stood in front of it with my hand like this, one finger away, and I stood there for so long. It is only a door, Merry.”",
       "“And if it is too late?” asked Merry.",
       "“It is too late,” said Grandma behind them. “It is a hundred years too late. Open it anyway.”"
      ],
      [
-      "Merry turned the key. He had to turn it twice.",
-      "There was no monster in the box. There was only a small dark room, and rain, and a very little voice outside. It called him twice, and then it called again. “Merry! Merry, let me in! Merry!” And there was a boy under a bed, with his hands over his ears.",
-      "“I heard her,” said Merry. “I heard her the whole time. I was so scared. And I did not open the door.” And he cried, the way you cry when you are nine years old."
+      "The key was under Merry’s hat, and he had to turn it twice.",
+      "There was no monster in the box. There was only a small dark room, and rain, and a very little voice outside. It called twice. “Merry! Let me in! Merry!” And under the bed there was a boy who was much too big to hide there, with his hands over his ears.",
+      "“I heard her,” said Merry. “I heard her the whole time. There was something in the wood, and she was out there with it. I was so scared that I did not open the door.” And he cried as if it had been last night."
      ],
      [
-      "And while he cried, something happened to him. His brown hair went grey, and then it went white. A beard began to grow on his face. It grew over his coat, and it grew down to his knees. When it stopped, a very old man sat on the bridge, as old as the grandfather of a grandfather.",
-      "He looked at his hands. “I am old!” he said. He began to laugh, with the tears still in his beard. “Look at that! I am so OLD!”"
+      "And while he cried, something happened to him. His brown hair went grey, and then it went white. A beard began to grow on his face, and it grew over his coat and down to his knees. When it stopped, a very old man sat on the bridge, as old as the grandfather of a grandfather.",
+      "He looked at his hands. “I am old!” he said, and he began to laugh, with the tears still in his beard. “Look at that! I am so OLD!”"
      ],
      [
-      "“She looked for you,” said Grandma. “Every summer, when there was a fair in the town, she went and searched for you. She was never angry about that night. She only wanted her brother.”",
+      "“Every summer, when there was a fair in the town, she went there and searched for you,” said Grandma. “She was not angry about that night. She only wanted her brother.”",
       "Merry could not say anything.",
-      "“You must be cold,” said Grandma. “Come in and have some tea. You can tell me what she was like when she was four. And then I will tell you all the rest.”"
+      "“You must be cold,” said Grandma. “Come in and have some tea. You can tell me what she was like when she was four, and then I will tell you all the rest.”"
      ]
     ],
     stretch: [
      "beast",
      "claw",
-     "claws",
      "cork",
      "fair",
-     "losing",
      "scarf",
      "spoke",
      "tea"
@@ -10407,29 +10449,30 @@ module.exports = {
     title: "The Long Drop, Once More",
     pages: [
      [
-      "Seven weeks went by, and the winter had ended. On the first perfect day of spring, the old green dragon looked at Jet’s wing for a long time.",
-      "“Not bad,” he said. “Now stretch it.”",
+      "Jet was angry until Thursday, just as he had said. On Friday he was angry again for an hour, because he had to think of the cheese. And then it was over.",
+      "Seven weeks later, when the winter had ended, the old green dragon looked at Jet’s wing for a long time.",
+      "“Not perfect, but not bad,” he said. “Now stretch it.”",
       "Jet opened it all the way. It hurt a bit at the end, but it held. Where the hole had been, there was a thick black line, shaped like lightning.",
       "“It is not beautiful,” said Jet.",
       "“It is a wing,” said the old dragon. “Go and use it.”"
      ],
      [
-      "So there they stood, at the edge of the Long Drop. It was early, and there was nobody to see them. They had wanted it that way.",
-      "Artus looked down. It was just as deep as before. His knees were like soup. His hands were so wet that he had to dry them on his trousers, twice.",
-      "“I am scared,” said Artus.",
-      "He just said it. He had been saying it for seven weeks now, and it was still hard. But it was not as big as a house any more. It was about as big as a chair."
+      "So there they stood, at the edge of the Long Drop. It was so early that there was nobody to see them, and they had wanted it that way.",
+      "Artus looked down. It was just as deep as before. His knees were like soup, and his hands were so wet that he had to dry them on his trousers.",
+      "“I am scared,” he said.",
+      "He just said it. He had been training for that, every day for seven weeks. It was still hard, but it was not as big as a house any more. It was about as big as a chair."
      ],
      [
-      "Jet did not answer. He looked straight ahead. “Artus?” he said then. “I am scared too.”",
+      "Jet looked straight ahead. “Artus?” he said after a while. “I am scared, too.”",
       "“You?” said Artus.",
-      "“What if it breaks again?” said Jet. “What if I drop you? I have been thinking about it every night. I did not want to tell you. I am the dragon! I have to be the strongest.”",
-      "“You are the strongest dragon I know,” said Artus. “And you can still be scared.”",
+      "“What if it breaks again?” said Jet. “What if I drop you? I have been thinking about it every night, and I did not want to tell you. I am the dragon! I have to be the strongest.”",
+      "“You are the strongest dragon I know,” said Artus. “And you are scared. They can sit on one chair.”",
       "Jet swallowed. “I need you to hold on,” he said. “Not for you. For me.”"
      ],
      [
       "And that was when it began.",
-      "It came out of the black line on his wing. It was a light, and it was gold. It ran along the wing to the very end, and over his back, and down his tail. Jet’s wings grew. They grew and grew, until they were as big as Pip’s. And the black line did not go away. It turned to gold, like lightning on a summer night.",
-      "Grandma had always said that a dragon grows when somebody needs him. She had never told them the other half, because she only found it out this spring. Sometimes a dragon grows when he needs somebody."
+      "A light came out of the black line on his wing, and it was gold. It ran along the wing to the very end, and over his back, and down his tail. And Jet’s wings grew and grew, until they were as big as Pip’s. But the black line did not go away. It turned to gold, like lightning on a summer night.",
+      "Grandma always said that a dragon grows when somebody needs him. But that was only one half of it, and she had found out the other half this winter. Sometimes a dragon grows when he needs somebody."
      ],
      [
       "“Oh,” said Jet.",
@@ -10439,17 +10482,16 @@ module.exports = {
       "And they jumped."
      ],
      [
-      "The wind took his breath. The white cloud came up, bigger and bigger and bigger. Artus was so scared that he screamed. But he left his eyes open. And so he saw it all, for the first time: the sun on the clouds, the whole blue sea, the small red flag. And at the last moment, he felt Jet turn under him, and he turned with him. It was perfect."
+      "The wind took his breath away. The small cloud came up at him, bigger and bigger and bigger, and Artus was so scared that he screamed. But he left his eyes open, and so he saw it all for the first time. He saw the sun on the clouds, and the whole blue sea, and the small red flag. At the very last moment he felt Jet turn under him, and he turned with him. It was a perfect turn."
      ],
      [
-      "They went up again like a stone that has changed its mind. Artus screamed all the way. But somewhere on that way, the scream turned into a laugh. He was shaking, and he was laughing, and he was the happiest boy in the sky. You can’t get that for a silver ticket. It only comes out on the other side.",
+      "They went up again like a stone that has changed its mind. Artus screamed all the way, but somewhere on that way, the scream turned into a laugh. He was shaking, and he was laughing, and he was the happiest boy in the sky. You can’t get that for a silver ticket. It waits for you on the other side.",
       "“AGAIN!” shouted Artus."
      ]
     ],
     stretch: [
      "changed",
      "line",
-     "saying",
      "screamed",
      "shaking"
     ]
@@ -10458,28 +10500,32 @@ module.exports = {
     title: "Both Hands",
     pages: [
      [
-      "That evening there was a fair at the School in the Clouds. It was a real one.",
-      "An old man with a very long beard sat at the gate. “How much does it cost?” asked the children.",
-      "“One biscuit,” said Merry. “Or a good joke. I missed a hundred years of jokes.” Then he looked surprised. “I think I am enjoying this,” he said.",
+      "That evening there was a fair at the School in the Clouds, and this time it was a real one.",
+      "An old man with a very long beard sat at the gate. “How much does it cost?” asked Mila, because Mila always asked.",
+      "“One biscuit,” said Merry, “or a good joke. I missed a hundred years of jokes.” Then he looked surprised. “I think I am enjoying this,” he said.",
       "And up on the great wheel, everybody screamed again. It was the happiest scream in the world."
      ],
      [
-      "Everybody had come to celebrate. “What do we celebrate?” asked Gus, and he broke his second chair.",
-      "“That we are all scared again!” said Dex. Mila had a new sign on her desk. I DON’T KNOW YET, it said. Dex and his grandma sat on the grass, singing, and Button was sleeping on their feet. A new brown horse, made of wood, stood next to them.",
-      "Max was swinging on the giant swing, and a little girl pushed him. His grey bag hung on the wall in his room. It had been hanging there for weeks, and it was full of tools."
+      "“What do we celebrate?” asked Gus, and he broke his second chair.",
+      "“That we are all scared again!” said Dex.",
+      "But there was a lot more to celebrate. The race had been held again, and the rhino had won it with his eyes shut. Pip had not even seen it, because all the small children wanted to ride on him, and on nobody else. And Sunny had given everything back, to forty different people. She only had one gold button left, and for that one she had asked first."
      ],
      [
-      "Kai had a new job. He called the start of every race. Nobody in the school was louder, and he was enjoying it a lot. But most of the time, he still talked softly. Now he could choose.",
-      "And when little Tom went to bed, he had his light on. Dex had made it for him. It was shaped like a mouse.",
-      "Over the towers there were rabbits made of cloud. Most of them had two ears now."
+      "There were two new signs in the school. I DON’T KNOW YET, said the one over Mila’s desk. PLEASE KNOCK, said the one on Lady Gold’s door.",
+      "Dex and his grandma sat in the grass and sang, with Button on their feet and a new brown horse made of wood next to them. Max was swinging on the giant swing, and a little girl pushed him higher and higher. His grey bag had been hanging on his wall for seven weeks. And every evening, Oren came to his door and asked him how he was. Then he waited for the answer."
      ],
      [
-      "When the fair had ended and all the lights were out, Artus could not sleep. So he put on his boots. He went forty steps down, and over the bridge, and forty steps up.",
-      "Jet was lying on top of the last tower, with his gold wing over his nose. He had good ears. He had already moved over, to make room."
+      "Kai had a new job. He called the start of every race, because nobody in the school was louder, and he was enjoying it a lot. But most of the time he still talked softly. Now he could choose.",
+      "Little Tom had a light next to his bed again. It was shaped like a mouse, and one of the big boys had made it for him. It was Dex.",
+      "And when the moon came up, Jet took Grandma flying. She sat on his back with her scarf in the wind, for the first time in sixty years. When they landed, her glasses were wet. And she asked if they could do it again tomorrow."
+     ],
+     [
+      "When the fair had ended and all the lights were out, Artus could not sleep. So he put on his boots, and he went forty steps down, and over the bridge, and forty steps up.",
+      "Jet was lying on top of the last tower, with his gold wing over his nose. He had very good ears, so he had already moved over, to make room."
      ],
      [
       "They looked at the stars for a while, with their legs swinging over the edge.",
-      "“I am making a list,” said Artus, and he took out Mila’s old book. “Everything that I am afraid of. And next to it I write what is on the other side.”",
+      "“I am making a list,” said Artus, and he took out a small book. “Everything that I am afraid of. And next to it I write what is on the other side.”",
       "He read it to Jet. “Falling. On the other side: I love it up here. Being wrong. On the other side: I want to find things out. That something happens to you. On the other side...” He stopped. “You know what is on the other side,” he said.",
       "“Yes,” said Jet. “I know.”"
      ],
@@ -10498,9 +10544,10 @@ module.exports = {
      "hanging",
      "missed",
      "race",
+     "rhino",
+     "scarf",
      "screamed",
-     "tower",
-     "towers"
+     "tower"
     ]
    }
   }

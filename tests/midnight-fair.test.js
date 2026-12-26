@@ -71,13 +71,25 @@ test('chapters 19 to 22: facts that later edits must keep',()=>{
   // Twelve nights: the race is on day 10, the fair leaves after the twelfth night; Artus gives his fear away the night before the race.
   assert.match(text('mf-wheel'),/ONLY TWELVE NIGHTS/);assert.match(text('mf-drop'),/In ten days/);
   // Only somebody who is afraid can open a mirror door; Mila and Artus say true things there and nothing happens.
-  assert.match(text('mh-mila'),/Only somebody who is afraid can open the doors/);
+  assert.match(text('mh-mila'),/Only a person who is afraid can open the doors/);
+  // After Mila’s room somebody who is afraid has to say something before the group can go on: Jet and the three cakes.
+  assert.match(text('mh-mila'),/I ate three cakes/);
+  // The fears are next to their children on the island and are waved away; so the children have to go home with them.
+  assert.match(text('af-horses'),/There are a lot of flies here/);
   // Grandma walks because Bramble's ride over the Ice Mountain broke her wing.
   assert.match(text('nf-kitchen'),/You never fly/);
   // Artus promises to repeat the truth when he is afraid again, and does.
-  assert.match(text('nf-leaves'),/When I am afraid again/);assert.match(text('af-cork'),/Now I am afraid/);
+  assert.match(text('nf-leaves'),/tell you again when I am afraid/);assert.match(text('af-cork'),/Now I am afraid/);
   // Forty steps down, the bridge, forty steps up: Jet makes room at the end of chapter 19 and again at the end.
   for(const id of ['mf-bottle','af-fly'])assert.match(text(id),/moved over/);
+});
+test('chapters 19 to 22: every picture of the trial build is in the art queue, and the big moments have their own picture',()=>{
+  const file=path.join(path.dirname(trial),'queue.json');execFileSync(process.execPath,[path.join(__dirname,'../docs/adventures/dark-wizard/make-ch19-22-queue.js'),file]);
+  const q=JSON.parse(fs.readFileSync(file,'utf8')),ids=new Set(q.items.map(i=>i.id));assert.equal(ids.size,q.items.length);
+  for(const m of ms)for(const x of ['a','b'])assert.ok(ids.has(m.id+'-'+x),m.id+'-'+x);
+  const src=fs.readFileSync(path.join(__dirname,'../docs/adventures/dark-wizard/build-campaign.js'),'utf8'),later=[...src.slice(src.indexOf('const LATER'),src.indexOf('const pictures')).matchAll(/'([a-z]+-[a-z]+)': \{([^}]*)\}/g)];
+  assert.ok(later.length>=7);for(const [,id,parts] of later)for(const [,part,from,letter] of parts.matchAll(/(mid|end): \[(\d+), '([cd])'\]/g)){
+    assert.ok(ids.has(id+'-'+letter),id+'-'+letter);const m=ms.find(m=>m.id===id),st=part==='mid'?m.mid:m.story;assert.ok(+from>1&&+from<=st.pages.length,id+' '+part);}
 });
 test('chapters 19 to 22 are not in the released game',()=>{
   const src=fs.readFileSync(live,'utf8');for(const id of NEW)assert.ok(!src.includes('"id": "'+id+'"'),id);
