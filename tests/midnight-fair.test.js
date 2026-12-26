@@ -76,6 +76,12 @@ test('chapters 19 to 22: facts that later edits must keep',()=>{
   assert.match(text('mh-mila'),/I ate three cakes/);
   // The fears are next to their children on the island and are waved away; so the children have to go home with them.
   assert.match(text('af-horses'),/There are a lot of flies here/);
+  // Why the grown-ups cannot stop the fair: it moves away from them.
+  assert.match(text('mf-oren'),/It only wants children/);
+  // The dark room has a hole without a bottom; Grandma is afraid for two. Artus feels it when his fear comes back.
+  assert.match(text('mh-wall'),/afraid for two/);assert.match(text('af-cork'),/the hole that had no bottom/);
+  // Vorn still holds the red stone from chapter 18.
+  assert.match(text('af-cold'),/round red stone/);
   // Grandma walks because Bramble's ride over the Ice Mountain broke her wing.
   assert.match(text('nf-kitchen'),/You never fly/);
   // Artus promises to repeat the truth when he is afraid again, and does.
@@ -90,6 +96,10 @@ test('chapters 19 to 22: every picture of the trial build is in the art queue, a
   const src=fs.readFileSync(path.join(__dirname,'../docs/adventures/dark-wizard/build-campaign.js'),'utf8'),later=[...src.slice(src.indexOf('const LATER'),src.indexOf('const pictures')).matchAll(/'([a-z]+-[a-z]+)': \{([^}]*)\}/g)];
   assert.ok(later.length>=7);for(const [,id,parts] of later)for(const [,part,from,letter] of parts.matchAll(/(mid|end): \[(\d+), '([cd])'\]/g)){
     assert.ok(ids.has(id+'-'+letter),id+'-'+letter);const m=ms.find(m=>m.id===id),st=part==='mid'?m.mid:m.story;assert.ok(+from>1&&+from<=st.pages.length,id+' '+part);}
+});
+test('chapters 19 to 22: the right answer is not given away by its length',()=>{
+  for(const id of NEW){const qs=ms.filter(m=>m.campaign===id).flatMap(m=>m.stories).flatMap(st=>st.questions),longest=qs.filter(q=>{const n=q.options.map(o=>o.label.length);return n[0]>Math.max(n[1],n[2]);}).length;
+    assert.ok(longest/qs.length<=0.4,id+' '+longest+'/'+qs.length);}
 });
 test('chapters 19 to 22 are not in the released game',()=>{
   const src=fs.readFileSync(live,'utf8');for(const id of NEW)assert.ok(!src.includes('"id": "'+id+'"'),id);

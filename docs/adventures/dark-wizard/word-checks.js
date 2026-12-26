@@ -213,7 +213,7 @@ module.exports = {
  'mh-stage-m1': 'seat',
  'mh-stage-q2': 'toothbrush',
  'mh-wall-m2': 'helping',
- 'mh-wall-q2': 'surely',
+ 'mh-wall-q2': 'exit',
  'mh-loud-m2': 'hearing',
  'mh-loud-q1': 'needed',
  'mh-merry-m3': 'loved',

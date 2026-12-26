@@ -8167,16 +8167,25 @@ module.exports = {
      ],
      [
       "He went right up to Lady Gold’s door, and he did not stop to think. He put up his hand and knocked so hard that a picture fell off the wall.",
-      "Kai watched him from the stairs. So that is how you do it, he thought. You just don’t give yourself any time.",
-      "That evening, Lady Gold closed the gate, and next to it she put up a sign that everybody had to notice: NOBODY GOES OUT AT NIGHT. But the children with the silver tickets were not afraid of Lady Gold any more. They read the sign, and they laughed, and they climbed over the gate."
+      "Kai watched him from the stairs. So that is how you do it, he thought. You just don’t give yourself any time."
+     ],
+     [
+      "That evening, Lady Gold closed the gate, and next to it she put up a sign that everybody had to notice: NOBODY GOES OUT AT NIGHT. And at midnight she went to the fair herself, with her staff in her hand.",
+      "But when she put out her foot, the small cloud moved back, just one step. She tried again, and it moved back again, like a cat that does not want a bath."
+     ],
+     [
+      "“It was the same when I was a boy,” said Oren. “It does not want big people. It only wants children.”",
+      "So Lady Gold took the children back to their beds, one after another. But they were not afraid of her any more. They laughed about the sign, and ten minutes later they climbed over the gate again."
      ]
     ],
     stretch: [
      "fair",
+     "herself",
      "knocked",
      "ring",
      "sorry",
      "spoke",
+     "staff",
      "storm",
      "storms",
      "tea",
@@ -8546,8 +8555,10 @@ module.exports = {
       "Pip held up the big flag. “Three!” he shouted. “Two! One!”"
      ],
      [
-      "Off they went, round the white towers and through the gold rings! They flew at such speed that the flags came off the roofs. The rhino shut his eyes and screamed, and Dex thought that it was joy.",
-      "Then came the Long Drop. Mila was thinking about something else and forgot to turn, so she went right into a cloud, and it took her a long time to come out. Dex turned too late. The rhino landed on the small cloud with the red flag, and he held on to it with all four feet, and he would not leave."
+      "Off they went, round the white towers and through the gold rings! They flew at such speed that the flags came off the roofs. The rhino shut his eyes and screamed, and Dex thought that it was joy."
+     ],
+     [
+      "Then came the Long Drop. Mila was thinking about something else and forgot to turn, so she went right into a cloud, and it took her a long time to come out. Dex turned too late. The rhino landed on the small cloud with the red flag, and he held on to it with all four feet, and he would not leave. And Tom’s ten blue birds saw a tree full of apples, and that was the end of the race for Tom."
      ],
      [
       "Artus and Jet had so much speed that they were far ahead now. Artus stood on the saddle and waved to everybody. He waved to the left, and he waved to the right, and he did not look at the course at all. Twice they flew past a flag on the wrong side, and they had to go back.",
@@ -8564,6 +8575,7 @@ module.exports = {
      "line",
      "oclock",
      "past",
+     "race",
      "rhino",
      "rings",
      "saddle",
@@ -9358,7 +9370,7 @@ module.exports = {
       "She put her claw under her wing and pulled out a small gold spoon. She had carried it with her all the way."
      ],
      [
-      "Grandma took the spoon in one hand and Sunny in the other, and she dried her tears. “I am quite angry with you,” she said. “And I love you very much.”",
+      "Grandma took the spoon in one claw and Sunny in the other, and she dried her tears. “I am quite angry with you,” she said. “And I love you very much.”",
       "“Both?” said Sunny. “At the same time?”",
       "“They can sit on one chair,” said Grandma. “You will see.”",
       "And the mirror opened, as wide as a window in summer.",
@@ -9527,12 +9539,20 @@ module.exports = {
     pages: [
      [
       "Behind the door, the light was soon gone. The next room was so dark that they could not even see the floor.",
-      "At the entrance sat a small brown mouse. It looked into the dark, and it did not go in.",
+      "At the entrance sat a small brown mouse. It looked into the dark, and it would not go in.",
       "“That is Tom’s mouse,” said Artus. “Tom? Are you in there?”",
       "“I am always in here,” said Tom’s voice brightly."
      ],
      [
-      "Artus went in with his hands out in front of him, but he walked much too fast, and he hit his nose on a wall. At last he found Tom, who was sitting on the floor. His hands were as cold as ice, and his lips were blue. Artus began helping him and warming them between his own hands, because he remembered that people do that, too.",
+      "“The mouse is scared,” said Artus, and he walked right past it.",
+      "“Or it is clever,” said Grandma, and she grabbed his arm with both claws.",
+      "Artus took four steps. With the next one, his foot came down on nothing. There was no floor! He hung over a hole that had no bottom, and only Grandma held him.",
+      "“That is interesting,” said Artus, and he looked down between his boots.",
+      "“I am so glad that I am afraid for two,” said Grandma. She pulled him back, and all her legs shook."
+     ],
+     [
+      "Now they went on their knees, and they put a hand on the floor before every step. And there, right at the edge of the hole, sat Tom. His legs hung over it, and he was happily moving his feet up and down in the dark.",
+      "His hands were as cold as ice, and his lips were blue. Artus began helping him and warming them between his own hands, because he remembered that people do that, too.",
       "“How long have you been in here?” he asked.",
       "“I don’t know,” said Tom. “It is always the same time here.”"
      ],
@@ -9558,7 +9578,7 @@ module.exports = {
       "“I am afraid of the dark,” said Jet very fast. “I have always been afraid of it. I am as big as a house, and I am afraid of the dark! I don’t sleep on the roof because I am so wild. I sleep there because of the stars.”"
      ],
      [
-      "And the door opened. There stood Jet, with a green fire burning brightly on his nose, and he was very red. For a red dragon, that is not easy.",
+      "And the door opened. There stood Jet, with a green fire burning brightly on his nose, and he was very red. For a red dragon, that is not easy. In the green light they could see how big the hole was, and everybody took a step back. Only Artus and Tom did not.",
       "“But you did the turns in the dark,” said Artus slowly. “A hundred and six of them. All alone.”",
       "“I know,” said Jet. “It was terrible.”",
       "Nobody laughed. Artus put that on the list in his head, too. It was getting long.",
@@ -9568,8 +9588,13 @@ module.exports = {
     stretch: [
      "burning",
      "claws",
+     "interesting",
+     "knees",
      "line",
+     "moving",
      "myself",
+     "past",
+     "shook",
      "standing",
      "terrible",
      "waiting"
@@ -9593,8 +9618,9 @@ module.exports = {
     title: "The Last Door",
     pages: [
      [
-      "There was one thing that Artus’s puzzle had never done. It had never been full of children. They found them in room after room, behind every door that they opened, all smiling, and all of them came along, because it was all the same to them. In the end there were forty three.",
-      "And then the floor under their feet stood still.",
+      "There was one thing that Artus’s puzzle had never done. It had never been full of children. They sat in room after room, all smiling, and all of them came along, because it was all the same to them.",
+      "For every door, somebody had to say something. Pip said that he had never liked Gus’s apple soup. Grandma said that it was she who always ate the last biscuit. Jet said so many things that Grandma asked him to stop.",
+      "In the end there were forty three children, and the floor under their feet stood still.",
       "“This is the centre,” said Artus. “The centre never moves. So that must be the last door.”"
      ],
      [
@@ -9659,7 +9685,7 @@ module.exports = {
       "But they could not find the one that said ARTUS."
      ],
      [
-      "In the last corner stood a bottle that was as tall as a man, and it was covered with ice. The storm bird sat on top of it and would not come away.",
+      "In the last corner stood a bottle that was as tall as a man, and it was covered with ice. The storm bird had found it first. It sat on top of the bottle and would not come away.",
       "Artus brushed the ice off with his hand. The name on it had only four letters: VORN.",
       "Nobody said anything for a moment.",
       "“So he was not born cold,” said Pip quietly."
@@ -9846,7 +9872,7 @@ module.exports = {
     pages: [
      [
       "First it was only cold, like a wet hand on the back of his neck.",
-      "Then it all came at once. The Long Drop! The white, with nothing under him! Artus screamed. And the beast! It was so big, and he had KICKED it! He thought of Tom’s cold hands in the dark. He thought of Button at the door. His whole long list came back, and now he felt all of it."
+      "Then it all came at once. The Long Drop! The white, with nothing under him! Artus screamed. And the hole that had no bottom! He had looked down into it and said that it was INTERESTING! And the beast! It was so big, and he had KICKED it! He thought of Tom’s cold hands. He thought of Button at the door. His whole long list came back, and now he felt all of it."
      ],
      [
       "And then, behind the fear, came the gold, and he had forgotten how strong it was.",
@@ -9879,6 +9905,7 @@ module.exports = {
      "beast",
      "cared",
      "fault",
+     "interesting",
      "line",
      "lying",
      "neck",
@@ -10051,6 +10078,7 @@ module.exports = {
      ],
      [
       "And somebody came. It was Lady Gold. She was the head of the school, and nobody had ever seen her run, but she ran now. Nobody had ever had a hug from her, either. She picked Tom up, and she gave him a hug, right against her good blue dress, with his wet nose and his dirty shoes.",
+      "The little gold bird on her shoulder was so surprised that it fell off.",
       "“I have you,” she said. “I am here, and I have you.”",
       "Tom cried for a while. Then he put his head on her shoulder. “Oh,” he said, surprised. “That is nice. I had forgotten about that.”"
      ],
@@ -10285,7 +10313,7 @@ module.exports = {
       "“Somebody does,” said the storm bird."
      ],
      [
-      "Then red wings came down out of the evening sky. It was Rubi, and under her wing she carried something small and grey that would not stop shaking.",
+      "Then red wings came down out of the evening sky. It was Rubi, and under her wing she carried something small and grey that would not stop shaking. It held a round red stone tight against its chest.",
       "“He woke up last night,” she said. “It was at midnight, all at once, and he has been crying since then.”",
       "“That was when his bottle broke,” said Artus."
      ],
@@ -10336,7 +10364,7 @@ module.exports = {
      [
       "“What was I so afraid of?” asked Vorn. “I can’t even remember it.”",
       "“You will see,” said Rubi, and her voice was not very strong.",
-      "Vorn took the end of the red scarf between his teeth and shut his eyes. And then he put one small grey claw into the ice."
+      "Vorn took the end of the red scarf between his teeth. In one claw he held the red stone, the one that was full of holding. He shut his eyes. And then he put the other claw into the ice."
      ],
      [
       "It did not make a sound. The grey thing got smaller and smaller while it went up his arm, and the ice in the grass turned into water.",

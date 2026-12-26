@@ -324,7 +324,7 @@ const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split('
 const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 // Chapters 19 to 22: a picture is on the screen from the first page of its story, so the big moments have their own picture and come in on
 // the page where they happen: quest, part, first page, picture letter. Until that picture exists, the first one stays.
-const LATER = { 'mf-drop': { mid: [6, 'c'] }, 'mf-brave': { end: [4, 'd'] }, 'mh-loud': { mid: [6, 'c'] }, 'mh-merry': { end: [5, 'd'] }, 'af-horses': { mid: [6, 'c'] },
+const LATER = { 'mf-drop': { mid: [6, 'c'] }, 'mf-brave': { end: [4, 'd'] }, 'mf-oren': { mid: [6, 'c'] }, 'mh-wall': { end: [2, 'd'] }, 'mh-loud': { mid: [6, 'c'] }, 'mh-merry': { end: [5, 'd'] }, 'af-horses': { mid: [6, 'c'] },
   'af-box': { mid: [7, 'c'], end: [6, 'd'] }, 'af-fly': { mid: [6, 'c'], end: [5, 'd'] } };
 const pictures = (id, part, pages) => { const first = picture(id, part === 'mid' ? 'a' : 'b'), [from, letter] = LATER[id]?.[part] || [], file = letter && dir + id + '-' + letter + '.webp';
   return pages.map((_, n) => file && n + 1 >= from && fs.existsSync(path.join(__dirname, '../../..', file)) ? file : first); };
