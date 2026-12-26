@@ -2053,9 +2053,16 @@
         "Dex hugging Button",
         "sharp teeth"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "d1497acbced5781388a88c2e86d6b135f3a469cc1de05a322bb5e1252cb05619",
+      "generatedAt": "2026-12-26T20:30:06+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-button-b",
