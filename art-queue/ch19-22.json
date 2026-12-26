@@ -440,15 +440,15 @@
         "Jet",
         "Pip"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-wheel-a.webp as an input image and edit it: keep the composition, the light and everything that is not named here. Change only the two boys at the fence and the background. Artus must not smile: he looks up at the wheel, longing and unhappy, his lips pressed together, and grips the fence with both hands. Kai must not smile either: he looks worried. Take away all the small dark figures at the tents; the rest of the fair is empty.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "12a7c1c49b08d6768f4b84af5cc4c6f631e8b3b5ab419185b0bfd7575eb3c163",
-      "generatedAt": "2026-12-26T19:12:20+08:00",
+      "sha256": "1b21ed8bf128e4076c6ff9b963c7f1cc1c5096a641c195390b5c236c20033a59",
+      "generatedAt": "2026-12-27T03:10:33+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
