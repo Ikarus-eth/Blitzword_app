@@ -1535,9 +1535,16 @@
         "Kai",
         "Merry"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "a58bab896bf148cc2e1638dcf488b99eb6d0225b2662e18112f342b9c1d820ad",
+      "generatedAt": "2026-12-26T20:03:11+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mh-wall-b",
