@@ -189,6 +189,63 @@ const meta = {
     intro: 'The koala sings all night. Read part 6.', ending: 'You read part 6! What is in the valley?' },
   'gs-storm': { name: 'The Old Ones', place: 'The Valley of Old Things', families: ['crystal-ankylosaurus', 'fire-t-rex'], goal: 'Give Vorn the three gifts.', item: 'The Sky Stone', symbol: 'star', finale: true,
     intro: 'The T-Rex looks at you with one gold eye. Read the end of the story.', ending: 'You read the whole story by yourself! The storm is asleep.' },
+  // Chapters 19 to 22 (26 December 2026): one arc about fear and courage. Creatures from earlier chapters that fit each place.
+  'mf-drop': { name: 'The Long Drop', place: 'The Green Cloud', families: ['gale-falcon', 'cloud-yak'], goal: 'Practise for the Cloud Race.', item: 'A small red flag', symbol: 'map',
+    intro: 'There is a race in ten days. Read part 1 of chapter 19.', ending: 'You read part 1! There are lights on a cloud.' },
+  'mf-lights': { name: 'Lights on a Cloud', place: 'The Midnight Fair', families: ['moon-moth', 'dusk-firefly'], goal: 'Find out who plays the music.', item: 'A silver ticket', symbol: 'lamp',
+    intro: 'A fair comes at midnight. Read part 2.', ending: 'You read part 2! One fear, one ticket.' },
+  'mf-wheel': { name: 'The Great Wheel', place: 'The Midnight Fair', families: ['velvet-shrew', 'honey-wasp'], goal: 'Watch the great wheel.', item: 'A card with gold letters', symbol: 'star',
+    intro: 'Dex and Mila want a ticket too. Read part 3.', ending: 'You read part 3! Kai did not knock.' },
+  'mf-brave': { name: 'A Very Brave School', place: 'The School in the Clouds', families: ['flame-lion', 'lily-hippo'], goal: 'Find out who is crying.', item: 'A bottle of warm milk', symbol: 'key',
+    intro: 'Half the school is not afraid any more. Read part 4.', ending: 'You read part 4! Dex forgot Button.' },
+  'mf-oren': { name: 'Oren Waited', place: 'Oren’s Room', families: ['snow-owl', 'ember-fox'], goal: 'Ask Oren about the fair.', item: 'A line in the mud', symbol: 'book',
+    intro: 'Oren knows the Midnight Fair. Read part 5.', ending: 'You read part 5! A hundred and six turns.' },
+  'mf-mirror': { name: 'Ten Thousand Bottles', place: 'Merry’s Tent', families: ['glow-jellyfish', 'echo-lizard'], goal: 'Look into the biggest tent.', item: 'Two biscuits', symbol: 'chest',
+    intro: 'A detective has to go and look. Read part 6.', ending: 'You read part 6! There is a hard way and an easy way.' },
+  'mf-bottle': { name: 'The Easy Way', place: 'The Bridge', families: ['hollow-owl', 'night-kiwi'], goal: 'Tell Jet the truth.', item: 'A bottle with a name on it', symbol: 'stone', chapterFinale: true,
+    intro: 'It is the day before the race. Read the end of chapter 19.', ending: 'You finished chapter 19! Jet waited until the sun came up.' },
+  'nf-joy': { name: 'Good Morning, World', place: 'The Last Tower', families: ['gale-falcon', 'cape-puffin'], goal: 'Fly with Artus again.', item: 'A red flag', symbol: 'star',
+    intro: 'Artus is not afraid of anything now. Read part 1 of chapter 20.', ending: 'You read part 1! No hands held on.' },
+  'nf-race': { name: 'Three, Two, One', place: 'The Cloud Race', families: ['bronze-rhino', 'snow-owl'], goal: 'Win the Cloud Race.', item: 'A gold string', symbol: 'map',
+    intro: 'The race begins! Read part 2.', ending: 'You read part 2! Kai turned around.' },
+  'nf-wing': { name: 'In the Thunder', place: 'The Black Cloud', families: ['storm-griffin', 'briar-bat'], goal: 'Get out of the black cloud.', item: 'A broken board', symbol: 'stone',
+    intro: 'There is lightning in the cloud. Read part 3.', ending: 'You read part 3! Jet is hurt, and Artus can’t feel it.' },
+  'nf-no': { name: 'Jet Says No', place: 'The Animal House', families: ['flame-lion', 'bell-giraffe'], goal: 'Say a very hard word.', item: 'A small word: no', symbol: 'lamp',
+    intro: 'Artus wants to go to the fair again. Read part 4.', ending: 'You read part 4! Jet does not feel small.' },
+  'nf-kitchen': { name: 'The Kitchen in the Garden', place: 'Grandma’s Garden', families: ['hazel-hare', 'honey-wasp'], goal: 'Take Jet to Grandma.', item: 'A pot of green honey', symbol: 'leaf',
+    intro: 'Grandma knows about wings. Read part 5.', ending: 'You read part 5! Grandma told the truth about her wing.' },
+  'nf-letter': { name: 'For the Detective', place: 'The Midnight Fair', families: ['ink-raven', 'moon-moth'], goal: 'Read the letter.', item: 'Four clues', symbol: 'book',
+    intro: 'There is a letter in Artus’s pocket. Read part 6.', ending: 'You read part 6! Artus wants his fear back.' },
+  'nf-leaves': { name: 'When the Sun Comes Up', place: 'The Bridge', families: ['snow-owl', 'willow-kingfisher'], goal: 'Stop the fair.', item: 'A cart full of friends', symbol: 'key', chapterFinale: true,
+    intro: 'It is the last night of the fair. Read the end of chapter 20.', ending: 'You finished chapter 20! Follow the fair.' },
+  'mh-trail': { name: 'Behind the End of the Sky', place: 'The End of the Sky', families: ['wave-pelican', 'hollow-owl'], goal: 'Follow the fair.', item: 'A cold little guide', symbol: 'map',
+    intro: 'Who knows the way? Read part 1 of chapter 21.', ending: 'You read part 1! The house began to turn.' },
+  'mh-turn': { name: 'The House Is a Puzzle', place: 'The House of Mirrors', families: ['crystal-crab', 'gem-spider'], goal: 'Find the middle of the house.', item: 'A sock from two rooms ago', symbol: 'key',
+    intro: 'The rooms go round and round. Read part 2.', ending: 'You read part 2! Pip put down something heavy.' },
+  'mh-mila': { name: 'What Sunny Took', place: 'The Blue Room', families: ['spine-echidna', 'pine-marten'], goal: 'Find out how the doors open.', item: 'A gold spoon', symbol: 'star',
+    intro: 'Mila answers every question in the world. Read part 3.', ending: 'You read part 3! The hiding was heavy, not the spoon.' },
+  'mh-stage': { name: 'Max’s Bag', place: 'The Stage', families: ['petal-chameleon', 'leaf-red-panda'], goal: 'Find out what is in the bag.', item: 'An empty bag', symbol: 'chest',
+    intro: 'Dex sings, and nobody is there. Read part 4.', ending: 'You read part 4! Max has room for more tools.' },
+  'mh-wall': { name: 'Tom in the Dark', place: 'The White Room', families: ['frost-lynx', 'velvet-shrew'], goal: 'Find Tom.', item: 'A wet face', symbol: 'lamp',
+    intro: 'Who is the girl in the glass? Read part 5.', ending: 'You read part 5! Nobody laughed at Jet.' },
+  'mh-loud': { name: 'The Last Door', place: 'The Centre', families: ['drum-woodpecker', 'echo-lizard'], goal: 'Open the last door.', item: 'A very big voice', symbol: 'stone',
+    intro: 'The last door wants something louder. Read part 6.', ending: 'You read part 6! Merry has Artus’s bottle.' },
+  'mh-merry': { name: 'A Present for Bramble', place: 'Merry’s Tent', families: ['briar-bat', 'glow-jellyfish'], goal: 'Talk to Merry.', item: 'A bottle that is not broken', symbol: 'chest', chapterFinale: true,
+    intro: 'Grandma knows that face. Read the end of chapter 21.', ending: 'You finished chapter 21! All the fears are out.' },
+  'af-cork': { name: 'One Bottle', place: 'The Broken Fair', families: ['lantern-wisp', 'hollow-owl'], goal: 'Take the fear back.', item: 'Two hot, wet eyes', symbol: 'stone',
+    intro: 'Artus can’t hear the beast. Read part 1 of chapter 22.', ending: 'You read part 1! Until Thursday.' },
+  'af-horses': { name: 'What the Beast Said', place: 'Over the Dark Sea', families: ['wind-fish', 'star-manta'], goal: 'Bring the children home.', item: 'Forty horses made of wood', symbol: 'water',
+    intro: 'The beast is talking. Read part 2.', ending: 'You read part 2! Somebody has to go first.' },
+  'af-tom': { name: 'Three Hard Words', place: 'The School Yard', families: ['snow-owl', 'velvet-shrew'], goal: 'Go first.', item: 'A pencil', symbol: 'book',
+    intro: 'Who will be first? Read part 3.', ending: 'You read part 3! I don’t know.' },
+  'af-button': { name: 'It Is Only a Laugh', place: 'The Wet Grass', families: ['lily-hippo', 'bronze-rhino'], goal: 'Wait for Button.', item: 'A song for a hippo', symbol: 'leaf',
+    intro: 'Button does not come to Dex. Read part 4.', ending: 'You read part 4! It was only a laugh.' },
+  'af-cold': { name: 'The Cold One', place: 'The School Yard', families: ['snow-hare', 'aurora-elk'], goal: 'Say it to her face.', item: 'The end of a red scarf', symbol: 'key',
+    intro: 'Somebody knows Max’s face. Read part 5.', ending: 'You read part 5! Vorn is awake.' },
+  'af-box': { name: 'The Grey Box', place: 'The Bridge', families: ['hazel-hare', 'night-kiwi'], goal: 'Open the last box.', item: 'A cloud with three ears', symbol: 'chest',
+    intro: 'What was Vorn afraid of? Read part 6.', ending: 'You read part 6! Merry is old at last.' },
+  'af-fly': { name: 'Both Hands', place: 'The Long Drop', families: ['red-phoenix', 'gale-falcon'], goal: 'Go over the edge once more.', item: 'A list with two sides', symbol: 'star', finale: true,
+    intro: 'It is spring, and Jet’s wing is ready. Read the end of the story.', ending: 'You read the whole story by yourself! Artus held on, with both hands.' },
 };
 // ChatGPT pictures, kept few on purpose (parent, 21 November 2026): one picture for each story part.
 const checks = require('./word-checks.js');
@@ -240,7 +297,20 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
   ending: 'You finished chapter 17! Vorn has the Sky Stone, and the school is on the sea.' },
   18: { id: 'wide-sea', name: 'Across the Wide Sea', shortName: 'Wide Sea', prize: 'Bringer of the Three Gifts', needsStage: 3,
   intro: 'Three gifts can stop a storm: something slow, something held and something soft.',
-  ending: 'You read the whole story by yourself! The storm is asleep, and the sky is blue again.' } };
+  ending: 'You read the whole story by yourself! The storm is asleep, and the sky is blue again.' },
+  // Chapters 19 to 22 (26 December 2026): the fair that takes fears. Artus rides Jet, so all of them follow Ride on Jet.
+  19: { id: 'midnight-fair', name: 'The Midnight Fair', shortName: 'Midnight Fair', prize: 'Reader of the Midnight Fair', needsStage: 3, needsJet: 2,
+  intro: 'A fair comes at midnight. A ticket costs one small fear.',
+  ending: 'You finished chapter 19! Artus gave his fear away, and something gold went with it.' },
+  20: { id: 'no-fear', name: 'The Boy Who Was Afraid of Nothing', shortName: 'Afraid of Nothing', prize: 'Finder of Four Clues', needsStage: 3, needsJet: 2,
+  intro: 'Artus is not afraid any more. That is not as good as it sounds.',
+  ending: 'You finished chapter 20! The fair is gone, with all the bottles and forty three children.' },
+  21: { id: 'mirror-house', name: 'The House of Mirrors', shortName: 'House of Mirrors', prize: 'Opener of the Last Door', needsStage: 3, needsJet: 2,
+  intro: 'Every door is a mirror, and every mirror knows what you hide.',
+  ending: 'You finished chapter 21! Ten thousand bottles broke. Artus’s bottle did not.' },
+  22: { id: 'all-fears', name: 'The Night of All the Fears', shortName: 'All the Fears', prize: 'Holder On with Both Hands', needsStage: 3, needsJet: 2,
+  intro: 'The beast gets bigger when you fight it, and when you run. What is left?',
+  ending: 'You read the whole story by yourself! Everybody has something to be afraid of, and something to love.' } };
 
 // Chapters go live when their pictures exist (27 November 2026: chapter 7 first; chapter 8 waits for its 10 pictures;
 // chapters 9 and 10, written 30 November 2026: chapter 9 live 30 November, chapter 10 the same day with its pictures;
@@ -249,6 +319,7 @@ const chapters = { 7: { id: 'dark-wizard', name: 'Pip and the Dark Wizard', shor
 // chapter 13 part 1 tells how Jet grew).
 // chapters 15 and 16, written 10 December 2026, live 13 December 2026 with 30 Codex pictures (parent: "Deploy"); mx-mon-b was flagged
 // (Max's hand) and not kept, so that story shows mx-mon-a until a picture exists.
+// chapters 19 to 22, written 26 December 2026, are NOT released: they wait for the parent's review, their pictures (art-queue/ch19-22.json) and voice.
 const RELEASED = process.env.BLITZ_CHAPTERS ? process.env.BLITZ_CHAPTERS.split(',').map(Number) : [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 16.75, 17, 18];
 const picture = (id, s) => fs.existsSync(path.join(__dirname, '../../..', dir + id + '-' + s + '.webp')) ? dir + id + '-' + s + '.webp' : dir + id + '-a.webp';
 const missions = story.quests.filter(q => RELEASED.includes(q.chapter)).map((q, i) => {
@@ -272,7 +343,9 @@ const covers = { 7: ['dw-storm-b', 'Grax the dark wizard at the window at midnig
   13: ['ne-hatch-a', 'Ninety nine baby dragons look up at Jet in the castle of storms.'], 14: ['tm-shop-a', 'Artus and a big black dog look at the toy maker in his shop full of toy dragons.'],
   15: ['mx-sun-b', 'Old Max sits under the big tree by the tower, and the red panda sits next to him.'], 16: ['wh-song-b', 'The old whale looks at Max in the deep sea, and light goes out of his hand.'],
   16.75: ['bt-feather-b', 'The storm bird flies to the old tower by the sea with Oren’s blue star, and Jet flies after it.'],
-  17: ['sc-letter-b', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'] };
+  17: ['sc-letter-b', 'The School in the Clouds on the biggest cloud, with white towers and long bridges.'], 18: ['gs-storm-b', 'Artus holds out a red stone to Vorn, and Kai sings to the storm.'],
+  19: ['mf-lights-a', 'A fair with red and gold tents and a great wheel on a small cloud at midnight.'], 20: ['nf-race-a', 'Children race over the clouds on boards, a rhino screams, and Artus rides Jet.'],
+  21: ['mh-turn-b', 'Pip looks into a huge mirror and sees a small dragon alone on a hill.'], 22: ['af-fly-a', 'Artus and Jet, with a line of gold on his wing, fly down the Long Drop.'] };
 const campaigns = RELEASED.map(n => ({ id: chapters[n].id, name: chapters[n].name, shortName: chapters[n].shortName, scene: dir + covers[n][0] + '.webp',
   coverAlt: covers[n][1],
   ...(chapters[n].needsStage ? { needsStage: chapters[n].needsStage } : {}), ...(chapters[n].needsJet ? { needsJet: chapters[n].needsJet } : {}), ...(chapters[n].interlude ? { interlude: true } : {}), story: true, intro: chapters[n].intro, ending: chapters[n].ending, prize: chapters[n].prize, missions: missions.filter(m => m.campaign === chapters[n].id).map(m => m.id) }));

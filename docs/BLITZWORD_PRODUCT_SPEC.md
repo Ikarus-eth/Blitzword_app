@@ -1,3 +1,11 @@
+## Chapters 19–22: characters with flaws, and what courage is for — requested 26 December 2026
+
+The parent asked for four more chapters that are engaging, exciting and fun, go deeper into the characters (flaws and good characteristics for all of them) and show that courage is tough but in the end good for oneself. He approved the fear-fair arc and that the hero himself makes the worst mistake.
+
+- Courage is never "having no fear". A character is brave only when he is afraid and does it anyway; people without fear are shown as careless.
+- The reward of courage belongs to the brave person: he sleeps, feels lighter, is known by his friends, or finds that the bad moment is short. It is not a prize from outside, and not every wrong is forgiven at once (Dex's grandmother does not forgive Max; Button comes back step by step).
+- Everybody has one flaw and one strength; the story shows both in what they do and never explains the moral in a lecture.
+
 ## No word explanations inside stories; tappable titles — requested 13 December 2026
 
 The parent read a chapter 14 story with Artus and found the lines that explain a word (“A shoe is what you wear on your foot.”, “A train is a lot of long cars…”) beside the point: Artus knows what these words mean; what he practises is reading them. Whether he understands the words and the text is checked by the questions. This replaces the 5 December rule that about two in five new words are explained in the sentence itself, and the 5 December wish that new words be “explained, not overdone”.
