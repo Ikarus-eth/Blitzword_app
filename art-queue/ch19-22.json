@@ -373,9 +373,16 @@
         "Merry",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 3,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "0f28c9e95da9603826c149aa745b35b1808b6d977a7bee93bdf1577707031d12",
+      "generatedAt": "2026-12-26T19:09:22+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-lights-b",
