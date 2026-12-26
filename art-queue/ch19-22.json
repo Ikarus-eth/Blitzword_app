@@ -467,9 +467,16 @@
         "other children",
         "readable writing"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "6fd5d2b3451c4b6ce773c593ca269f1e61fd9bdd31bb949654810f8dd73442bf",
+      "generatedAt": "2026-12-26T19:13:10+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "mf-brave-a",
