@@ -1992,9 +1992,16 @@
         "blood",
         "fighting"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "b0818bc8c8b34e29f7efadc1bfb4ec5da622a245bc48310157df918048d29e75",
+      "generatedAt": "2026-12-26T20:26:35+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-tom-b",
