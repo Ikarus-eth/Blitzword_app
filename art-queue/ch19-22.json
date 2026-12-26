@@ -1926,9 +1926,16 @@
         "the beast",
         "land"
       ],
-      "status": "pending",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "sha256": "5229911c6db2ff2e59cb58cbfaa9bb38971e030d68857a8b67472d36aa61e5d5",
+      "generatedAt": "2026-12-26T20:23:34+08:00",
+      "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
       "id": "af-horses-b",
