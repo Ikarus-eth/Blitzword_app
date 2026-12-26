@@ -1441,15 +1441,15 @@
         "Merry",
         "gold spoon"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mh-mila-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The blanket lies only around Grandma’s shoulders and back, not over her head; her own two big brown curved horns and her white hair can be seen. Low at her side, out of the edge of the blanket near the floor, look only two very small bright-gold horns and the tip of a small gold nose: Sunny is hiding in there. The mirror and the others stay.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "1dbd27056e17b0f453256e19b8ef803d331012d0395804e579d2d71f8c86d3de",
-      "generatedAt": "2026-12-26T19:56:35+08:00",
+      "sha256": "395d749772788486b02242e3e30c81096c1799f566f07d935a68dbd46544446b",
+      "generatedAt": "2026-12-27T03:20:21+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
