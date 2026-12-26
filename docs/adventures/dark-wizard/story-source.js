@@ -10435,7 +10435,7 @@ module.exports = {
       "“Oh,” said Jet.",
       "“Oh,” said Artus. Then he held on, with both hands and both knees. “Ready?”",
       "“No,” said Jet.",
-      "“Me too,” said Artus.",
+      "“I am not ready either,” said Artus.",
       "And they jumped."
      ],
      [
