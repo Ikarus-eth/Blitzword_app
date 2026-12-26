@@ -408,15 +408,15 @@
         "Pip",
         "black smoke outside the bottles"
       ],
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "notes": "Also attach the current picture assets/adventures/dark-wizard/mf-lights-b.webp as an input image and edit it: keep the composition, the light and everything that is not named here. The fair must be completely empty. Take away every person and every dark figure between and in front of the tents and the merry-go-round in the background. Only Merry, Tom, Mila, Dex, Artus and Kai are in the picture.",
       "sourceSize": [
         1536,
         1024
       ],
-      "sha256": "3293fc63795283d5a5098bcbd2acbc0a246f30e6a2d622def1b20eae09532a70",
-      "generatedAt": "2026-12-26T19:10:52+08:00",
+      "sha256": "3f2b953768c70a8c143a1b398de2388e0ee1d6e2ce8f3b0519982430edcc3098",
+      "generatedAt": "2026-12-27T03:09:08+08:00",
       "method": "Codex built-in image generation (ChatGPT plan)"
     },
     {
