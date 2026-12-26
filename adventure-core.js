@@ -55,10 +55,15 @@
   const JET=Content.jet||null;
   const JET_GATES=GROWTHS.filter(g=>g.dragon==='jet');
   function jetRawXP(s){if(!JET)return 0;let xp=0;for(const [day,d] of Object.entries(s.rewards?.xpDays||{}))if(day>=JET.since)xp+=Math.max(0,d?.total||0);return xp+Math.max(0,Number(s.rewards?.jetBonus)||0);}
-  function jetXP(s){let xp=jetRawXP(s);if(!JET)return 0;for(const g of JET_GATES)if(!campaignComplete(s,g.campaign))xp=Math.min(xp,JET.stages[g.stage].xp-1);
-    // A Jet form whose story is not loaded yet is also out of reach.
-    for(let i=1;i<JET.stages.length;i++)if(JET.stages[i].gated&&!JET_GATES.some(g=>g.stage===i))xp=Math.min(xp,JET.stages[i].xp-1);
+  // Is the story of this Jet form read? Its own growth story, or the trail chapter in `after` (Flying Jet, 26 December 2026).
+  // A form whose story is not loaded in this build stays out of reach.
+  function jetFormOpen(s,i){const st=JET?.stages[i];if(!st)return false;if(!st.gated)return true;
+    const g=JET_GATES.find(g=>g.stage===i);return g?campaignComplete(s,g.campaign):!!st.after&&campaignComplete(s,st.after);}
+  function jetXP(s){let xp=jetRawXP(s);if(!JET)return 0;
+    for(let i=1;i<JET.stages.length;i++)if(!jetFormOpen(s,i))xp=Math.min(xp,JET.stages[i].xp-1);
     return xp;}
+  // The Jet form that a trail chapter gives when it is finished (Flying Jet after chapter 22), or -1.
+  function jetFormAfter(campaign){return JET&&campaign?JET.stages.findIndex(st=>st.after===campaign):-1;}
   function jetStage(s){if(!JET)return 0;const xp=jetXP(s);let stage=0;JET.stages.forEach((st,i)=>{if(xp>=st.xp)stage=i;});return stage;}
   function dragonOf(s,g){return g?.dragon==='jet'?{xp:jetXP(s),stage:jetStage(s)}:{xp:s.dragon?.xp||0,stage:s.dragon?.stage||0};}
   function gateAt(stage){return GROWTHS.find(g=>g.stage===stage&&g.dragon!=='jet')||null;}
@@ -497,5 +502,5 @@
       riddleMs:Object.values(e.riddleDays).reduce((sum,n)=>sum+n,0),days:e.riddleDays};
   }
   function findMission(family){return Data.missions.find(m=>m.families.includes(family));}
-  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,pipGate,jetXP,jetRawXP,jetStage,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
+  return {fightsOn,fightsSkipped,skipToStory,guardian,secondFriend,GROWTH,GROWTHS,growthOf,gateAt,gate,pipGate,jetXP,jetRawXP,jetStage,jetFormOpen,jetFormAfter,stageReady,isGrowth,growthRead,growthHeld,growthDue,growthOpen,growthNext,parkable,story,currentStory,storyOf,beginStory,turnStoryPage,storyPageWait,noteStoryTurn,finishReading,storyQuestion,lookBack,backToQuestion,chooseStory,checkStory,noteStoryTap,focusWords,STORY_PAGE_MS_PER_WORD,leavableReplay,nextOpen,blocking,Data,Maps,mapQuestion,chooseMap,checkMap,RIDDLE_CAP_MS,MAP_READING_CAP_MS,QUEST_HEARTS,empty,init,of,current,stats,campaignComplete,unlocked,switchTo,begin,reveal,fight,won,startPuzzle,choose,check,retreat,retry,next,recordRiddleTime,report,findMission,companion,selectCompanion,protect,syncHearts,progress,supportChoices,selectSupport,earnSupport,supportNeed,supportOpen,MAX_SHIELDS,heldShields,setShields};
 });

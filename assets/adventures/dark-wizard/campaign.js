@@ -935,7 +935,315 @@
   "wondered":["Wondered means asked yourself.","won|dered"],
   "trex":["A T-Rex is a very big dinosaur with big teeth and small arms."],
   "trexes":["T-Rexes means more than one T-Rex, a very big dinosaur."],
-  "greygreen":["Grey-green is a colour: green with a little grey in it."]};
+  "greygreen":["Grey-green is a colour: green with a little grey in it."],
+  "trying":["Trying means doing something and not knowing yet if you can.","try|ing"],
+  "homework":["Homework is school work that you do at home.","home|work"],
+  "team":["A team is people who do something together.","","ea"],
+  "drop":["To drop means to fall down, or to let something fall."],
+  "flag":["A flag is a piece of cloth on a stick, with colours on it."],
+  "practice":["Practice means doing a thing again and again to get better at it.","prac|tice","ce"],
+  "forward":["Forward means to the front.","for|ward","ar"],
+  "breathe":["To breathe means to take air in and let it out.","","ea"],
+  "seconds":["Seconds are very short bits of time. A minute has sixty.","sec|onds"],
+  "fine":["I am fine is what you say when all is well.","","i_e"],
+  "loudly":["Loudly means in a loud way, with a lot of noise.","loud|ly","ou"],
+  "lets":["Lets go means stops holding."],
+  "worry":["To worry means to think that something bad may happen.","wor|ry","or"],
+  "ashamed":["Ashamed is how you feel when you don’t want others to know what you did.","a|shamed"],
+  "enter":["To enter means to go in.","en|ter"],
+  "stepped":["Stepped means put one foot in front of the other.","","pp"],
+  "tents":["Tents are houses made of cloth."],
+  "shining":["Shining means giving out light.","shin|ing"],
+  "dancing":["Dancing means moving to music.","danc|ing"],
+  "bottles":["Bottles are made of glass. You can keep milk or water in them.","bot|tles","tt"],
+  "merry":["Merry is the man with the tall red hat. The word merry is another word for happy.","mer|ry","rr"],
+  "cost":["What it costs is what you have to pay for it."],
+  "offer":["To offer means to ask if somebody wants something.","of|fer","ff"],
+  "instead":["Instead means in place of something else.","in|stead","ea"],
+  "hardly":["Hardly means almost not.","hard|ly"],
+  "cork":["A cork closes a bottle at the top."],
+  "pop":["Pop is a short, happy sound, like a balloon that breaks."],
+  "fear":["Fear is what you feel when you are afraid.","","ear"],
+  "hurts":["When something hurts, it feels bad.","","ur"],
+  "nice":["Nice means good and kind.","","ce"],
+  "spin":["To spin means to turn round and round very fast."],
+  "scary":["A scary thing makes you afraid.","scar|y"],
+  "scream":["A scream is a very loud, high shout.","","ea"],
+  "exciting":["Exciting things make your heart beat faster.","ex|cit|ing"],
+  "giving":["Giving means putting something into another person’s hands.","giv|ing"],
+  "louder":["Louder means with more noise.","loud|er","ou"],
+  "waved":["Waved means moved a hand to say hello or goodbye.","","a_e"],
+  "feels":["He feels sad says how he is inside.","","ee"],
+  "joke":["A joke is something you say to make people laugh.","","o_e"],
+  "card":["A card is a small piece of thick paper with words on it.","","ar"],
+  "answered":["Answered means said something back.","an|swered","sw"],
+  "fat":["Fat means big and round, not thin."],
+  "exactly":["Exactly means just so, not more and not less.","ex|act|ly"],
+  "brushed":["Brushed means made clean or smooth with a brush.","","sh"],
+  "dangerous":["A dangerous thing can hurt you.","dan|ger|ous","ou"],
+  "oclock":["We say o’clock after a number to tell the time.","o|clock","ck"],
+  "crying":["Crying is when tears run down your face.","cry|ing"],
+  "feed":["To feed means to give food to someone.","","ee"],
+  "forgetting":["Forgetting means not thinking of a thing any more.","for|get|ting","tt"],
+  "matter":["If things matter, they are important.","mat|ter","tt"],
+  "fears":["Fears are the things you are afraid of.","","ear"],
+  "hang":["To hang means to be held from the top. To hang together is to hold on to each other.","","ng"],
+  "matters":["A thing that matters is important.","mat|ters","tt"],
+  "notice":["To notice means to see or feel that something is there.","no|tice","ce"],
+  "several":["Several means more than two, but not a lot.","sev|er|al"],
+  "decide":["To decide means to choose what you will do.","de|cide","c"],
+  "spoke":["Spoke means said something. He speaks now. He spoke before.","","o_e"],
+  "reply":["A reply is an answer.","re|ply","y"],
+  "difficult":["Difficult means hard to do.","dif|fi|cult","ff"],
+  "knocked":["Knocked means hit a door with his hand, or bumped into something.","","kn"],
+  "training":["Training means doing a hard thing again and again to get good at it.","train|ing","ai"],
+  "fault":["If it is your fault, you made the bad thing happen.","","au"],
+  "cleaned":["Cleaned means took the dirt away.","","ea"],
+  "stomach":["Your stomach is where your food goes.","stom|ach","ch"],
+  "believed":["Believed means thought that something was true.","be|lieved","ie"],
+  "usual":["Usual is the same as on most days.","u|su|al","s"],
+  "thousands":["Thousands is a very big number of things.","thou|sands","ou"],
+  "monsters":["Monsters are scary things in stories.","mon|sters"],
+  "sounded":["How it sounded is what it was like to hear it.","sound|ed","ou"],
+  "belong":["If a thing belongs to you, it is yours.","be|long"],
+  "whatever":["Whatever means any thing at all.","what|ev|er","wh"],
+  "lock":["You need a key to open a lock.","","ck"],
+  "painted":["Painted means put colour on something with a brush.","paint|ed","ai"],
+  "rather":["If you would rather do a thing, you like it more than the other one.","rath|er","th"],
+  "born":["You were born on your first birthday.","","or"],
+  "reached":["Reached means put out a hand to get something.","","ea"],
+  "mirror":["You can see yourself in a mirror.","mir|ror","rr"],
+  "free":["Free means with nothing to pay.","","ee"],
+  "boards":["Boards are long, flat pieces of wood. You can stand on them.","","oar"],
+  "grabbed":["Grabbed means took hold of something very fast.","","bb"],
+  "blew":["The wind blew is what we say after the wind has moved things.","","ew"],
+  "unkind":["Unkind means not kind.","un|kind"],
+  "swallowed":["Swallowed means let something go down from the mouth.","swal|lowed","ow"],
+  "anger":["Anger is what you feel when you are angry.","an|ger"],
+  "easier":["Easier means not so hard.","eas|i|er","ea"],
+  "shut":["Shut means closed, not open.","","sh"],
+  "hardest":["The hardest thing is the one that is more hard than all the others.","hard|est"],
+  "worth":["What a thing is worth is how good or important it is.","","or"],
+  "anyway":["Anyway: she did it, even if there was a reason not to.","an|y|way","ay"],
+  "whistle":["To whistle means to blow through your lips and make a high sound.","whis|tle","st"],
+  "catching":["Catching means getting something in your hands before it falls.","catch|ing","tch"],
+  "amazing":["Amazing means so good that you are surprised.","a|maz|ing","z"],
+  "heading":["Heading home means going home.","head|ing","ea"],
+  "rolled":["Rolled means went over and over, like a ball.","","ll"],
+  "wonderful":["Wonderful means very, very good.","won|der|ful","o"],
+  "joy":["Joy means being very happy.","","oy"],
+  "potatoes":["Potatoes grow under the ground. You can cook and eat them.","po|ta|toes","oe"],
+  "landing":["A landing is coming down to the ground from the air.","land|ing"],
+  "also":["Also means too.","al|so"],
+  "starting":["Starting means beginning.","start|ing","ar"],
+  "board":["A board is a long, flat piece of wood. You can stand on it.","","oar"],
+  "helmet":["A helmet is a hard hat that keeps your head safe.","hel|met"],
+  "speed":["Speed is how fast you go.","","ee"],
+  "screamed":["Screamed means shouted in a very high, loud voice.","","ea"],
+  "ahead":["Ahead means in front.","a|head","ea"],
+  "course":["The course is the way that a race goes.","","our"],
+  "shorter":["Shorter means not as long.","short|er","or"],
+  "winner":["The winner is the one who is first.","win|ner","nn"],
+  "crossed":["Crossed means went over to the other side.","","ss"],
+  "shouting":["Shouting means talking very loudly.","shout|ing","ou"],
+  "pain":["Pain is what you feel when something hurts.","","ai"],
+  "burned":["Burned means hurt by fire, or on fire.","","ur"],
+  "dropped":["Dropped means fell down, or let something fall.","","pp"],
+  "thrown":["Thrown means sent through the air with a hand.","","ow"],
+  "size":["Size is how big something is.","","i_e"],
+  "happen":["To happen means to take place.","hap|pen","pp"],
+  "breathing":["Breathing means taking air in and letting it out.","breath|ing","ea"],
+  "sheet":["A sheet is a big thin cloth for a bed.","","ee"],
+  "shook":["Shook means moved very fast, this way and that way.","","oo"],
+  "bone":["A bone is a hard white part inside your body.","","o_e"],
+  "tears":["Tears are the water that comes out of your eyes when you cry.","","ear"],
+  "accident":["An accident is something bad that nobody wanted.","ac|ci|dent","cc"],
+  "accidents":["Accidents are bad things that nobody wanted.","ac|ci|dents","cc"],
+  "leaving":["Leaving means going away.","leav|ing","ea"],
+  "strength":["Strength is how strong you are.","","ng"],
+  "staying":["Staying means not going away.","stay|ing","ay"],
+  "completely":["Completely means all of it, with nothing left out.","com|plete|ly","e_e"],
+  "wished":["Wished means wanted something very much.","","sh"],
+  "cart":["A cart has wheels. It carries things on a farm.","","ar"],
+  "grown":["Grown means bigger than before. A grown woman is not a child any more.","","ow"],
+  "steam":["Steam is the white smoke that comes from hot water.","","ea"],
+  "spread":["To spread means to put something all over, or to go all over.","","ea"],
+  "ow":["Ow is what you say when something hurts."],
+  "alive":["Alive means living, not dead.","a|live","i_e"],
+  "truly":["Truly means really.","tru|ly"],
+  "remembering":["Remembering means thinking of things from before.","re|mem|ber|ing"],
+  "tight":["Tight means held very hard, with no room left.","","igh"],
+  "younger":["Younger means not as old.","young|er","ou"],
+  "point":["A point is one place. The highest point is the top.","","oi"],
+  "sticky":["Sticky things stay on your fingers.","stick|y","ck"],
+  "tasted":["How it tasted is what it was like in the mouth.","tast|ed"],
+  "offered":["Offered means asked if somebody wanted something.","of|fered","ff"],
+  "clearly":["Clearly means in a way that is easy to see or hear.","clear|ly","ear"],
+  "heads":["Heads are at the top of bodies.","","ea"],
+  "envelope":["You put a letter into an envelope.","en|ve|lope","o_e"],
+  "raining":["When it is raining, water falls from the clouds.","rain|ing","ai"],
+  "prove":["To prove means to show that something is true.","","o_e"],
+  "lined":["Lined up means in a line. Lined with blankets is full of blankets on the inside.","","i_e"],
+  "blankets":["Blankets keep you warm in bed.","blan|kets"],
+  "repeat":["To repeat means to say or do a thing again.","re|peat","ea"],
+  "turns":["Turns are when you go round to the left or the right.","","ur"],
+  "correct":["Correct means right, not wrong.","cor|rect","rr"],
+  "distance":["Distance is how far it is.","dis|tance","ce"],
+  "beds":["You sleep in beds."],
+  "waving":["Waving means moving a hand to say hello or goodbye.","wav|ing"],
+  "trapped":["Trapped means in a place where you can’t get out.","","pp"],
+  "disappear":["To disappear means to go away so that nobody can see you.","dis|ap|pear","pp"],
+  "useful":["Useful things help you.","use|ful"],
+  "trail":["A trail is what you leave behind you on your way.","","ai"],
+  "sight":["In sight is where you can see it.","","igh"],
+  "direction":["A direction is the way you go: left, right, up or down.","di|rec|tion","tion"],
+  "asking":["Asking means saying a question.","ask|ing"],
+  "guide":["A guide shows you the way.","","ui"],
+  "further":["Further means more far away.","fur|ther","ur"],
+  "entrance":["The entrance is the way in.","en|trance","ce"],
+  "mirrors":["You can see yourself in mirrors.","mir|rors","rr"],
+  "fit":["To fit means to be the right size."],
+  "grandmas":["A hundred Grandmas: one real Grandma and all the ones in the mirrors.","grand|mas"],
+  "pots":["You cook soup in pots."],
+  "jets":["A hundred Jets: one real Jet and all the ones in the mirrors."],
+  "pips":["A hundred Pips: one real Pip and all the ones in the mirrors."],
+  "kais":["A hundred Kais: one real Kai and all the ones in the mirrors."],
+  "turning":["Turning means going round.","turn|ing","ur"],
+  "changing":["Changing means getting different.","chang|ing","g"],
+  "coloured":["Coloured things have colours, like red or blue.","col|oured","our"],
+  "matching":["Matching things go together, like two blue socks.","match|ing","tch"],
+  "puzzles":["Puzzles are games that make you think.","puz|zles","zz"],
+  "opposite":["The opposite door is the one on the other side of the room.","op|po|site","pp"],
+  "quite":["Quite is a bit more than a little.","","qu"],
+  "sandwich":["A sandwich is two pieces of bread with food in between.","sand|wich","ch"],
+  "jokes":["Jokes make people laugh.","","o_e"],
+  "myself":["Myself means me, and nobody else.","my|self","y"],
+  "desk":["You sit at a desk to write."],
+  "explained":["Explained means told somebody how it is or why.","ex|plained","ai"],
+  "costs":["What it costs is what you have to give for it."],
+  "cannot":["Cannot means can’t.","can|not"],
+  "necklace":["You wear a necklace around your neck.","neck|lace","ck"],
+  "lying":["Lying is being flat, in bed or on the grass.","ly|ing","y"],
+  "finding":["Finding means seeing a thing that was lost.","find|ing"],
+  "hiding":["Hiding means going where nobody can see you.","hid|ing"],
+  "dried":["Dried means took the water away.","","ie"],
+  "seats":["You sit on seats.","","ea"],
+  "stage":["People sing and dance on a stage.","","g"],
+  "suit":["A suit is a jacket and trousers that go together.","","ui"],
+  "actor":["An actor plays another person in a film or on a stage.","ac|tor","or"],
+  "perfect":["Perfect means just right, with nothing wrong.","per|fect","er"],
+  "bringing":["Bringing means taking something with you to a place.","bring|ing","ng"],
+  "sweater":["A sweater keeps you warm. You pull it over your head.","sweat|er","ea"],
+  "toothbrush":["You brush your teeth with a toothbrush.","tooth|brush","oo"],
+  "secretly":["Secretly means so that nobody knows.","se|cret|ly"],
+  "taller":["Taller means bigger from the feet to the head.","tall|er","ll"],
+  "sudden":["A sudden noise comes when nobody thinks of it.","sud|den","dd"],
+  "exit":["The exit is the way out.","ex|it"],
+  "age":["Your age is how many years old you are.","","a_e"],
+  "lips":["Your lips are the two soft red parts of your mouth."],
+  "warming":["Warming means making something warm.","warm|ing","ar"],
+  "remembers":["Remembers means still has it in the head.","re|mem|bers"],
+  "brightly":["Brightly means with a lot of light, or in a happy voice.","bright|ly","igh"],
+  "surely":["Surely means you are almost sure.","sure|ly","s"],
+  "standing":["Standing means being on your feet.","stand|ing"],
+  "feelings":["Happy, sad and angry are feelings.","feel|ings","ee"],
+  "centre":["The centre is the middle.","cen|tre","c"],
+  "drums":["You hit drums to make music."],
+  "ringing":["Ringing is the sound that bells make.","ring|ing","ng"],
+  "hearing":["Hearing is what you do with your ears.","hear|ing","ear"],
+  "bravely":["Bravely means in a brave way.","brave|ly","a_e"],
+  "needed":["Needed means had to have.","need|ed","ee"],
+  "shelves":["Books and bottles stand on shelves."],
+  "whispering":["Whispering means talking very, very softly.","whis|per|ing","wh"],
+  "pulling":["Pulling means bringing something to you with your hands.","pull|ing","ll"],
+  "slipped":["Slipped means went where it should not go, as on ice.","","pp"],
+  "elbow":["Your elbow is in the middle of your arm.","el|bow","ow"],
+  "height":["Height is how high something is.","","eigh"],
+  "corks":["Corks close bottles at the top."],
+  "escaped":["Escaped means got out and away.","es|caped","a_e"],
+  "blow":["To blow means to move air. The wind can blow.","","ow"],
+  "gathered":["Gathered means came together in one place.","gath|ered","th"],
+  "beast":["A beast is a big, wild animal.","","ea"],
+  "larger":["Larger means bigger.","larg|er","g"],
+  "kicked":["Kicked means hit with a foot.","","ck"],
+  "sore":["Sore is when a part of you hurts.","","ore"],
+  "interesting":["You want to know more about an interesting thing.","in|ter|est|ing"],
+  "choice":["A choice is when you can choose.","","oi"],
+  "promised":["Promised means said that you will really do it.","prom|ised","i_e"],
+  "forgotten":["Forgotten means not in your head any more.","for|got|ten","tt"],
+  "knee":["Your knee is in the middle of your leg.","","kn"],
+  "cared":["Cared means thought that it was important.","","are"],
+  "knees":["Your knees are in the middle of your legs.","","kn"],
+  "searching":["Searching means looking for something.","search|ing","ear"],
+  "racing":["Racing means going as fast as you can.","rac|ing","c"],
+  "fixed":["Fixed means made to work again.","","x"],
+  "understands":["Understands means knows how it is and why.","un|der|stands"],
+  "travelling":["Travelling means going from place to place.","trav|el|ling","ll"],
+  "backs":["You can ride on the backs of horses.","","ck"],
+  "leading":["Leading means going in front, so that others can follow.","lead|ing","ea"],
+  "arrived":["Arrived means came to the place.","ar|rived","rr"],
+  "battle":["A battle is a big fight.","bat|tle","tt"],
+  "spreading":["Spreading means getting bigger and going all over.","spread|ing","ea"],
+  "families":["Families are mothers, fathers, children and more.","fam|i|lies"],
+  "carts":["Carts have wheels. They carry things.","","ar"],
+  "safety":["Safety means being safe.","safe|ty","a_e"],
+  "instant":["An instant is a very short time.","in|stant"],
+  "hug":["A hug is when you hold somebody in your arms."],
+  "sharp":["A sharp thing can cut you. Sharp eyes see everything.","","ar"],
+  "checked":["Checked means looked to see if it was right.","","ck"],
+  "smart":["Smart means quick to understand.","","ar"],
+  "fought":["Fought means had a fight.","","ough"],
+  "herself":["Herself means she, and nobody else.","her|self"],
+  "answers":["Answers are what you say to questions.","an|swers","sw"],
+  "score":["Your score is how many you got right.","","ore"],
+  "hoped":["Hoped means wanted it to come true.","","o_e"],
+  "wearing":["Wearing means having clothes on.","wear|ing","ear"],
+  "ugly":["Ugly means not nice to look at or to hear.","ug|ly"],
+  "slowed":["Slowed means got more slow.","","ow"],
+  "unhappy":["Unhappy means sad.","un|hap|py","pp"],
+  "couple":["A couple means two, or a few.","cou|ple","ou"],
+  "pig":["A pig is a round pink farm animal."],
+  "famous":["A famous person is one that everybody knows.","fa|mous","ou"],
+  "grandson":["A grandson is the son of your son or daughter.","grand|son","o"],
+  "brushing":["Brushing means making clean with a brush or a hand.","brush|ing","sh"],
+  "courage":["You have courage when you are afraid and you do it anyway.","cour|age","our"],
+  "grandmother":["Your grandmother is the mother of your mum or dad.","grand|moth|er","th"],
+  "dreaming":["Dreaming means seeing things in your sleep.","dream|ing","ea"],
+  "handed":["Handed means gave with a hand.","hand|ed"],
+  "raised":["Raised means lifted up.","","ai"],
+  "forgive":["To forgive means to stop being angry about what somebody did.","for|give","i_e"],
+  "telling":["Telling means saying something to somebody.","tell|ing","ll"],
+  "favour":["A favour is something kind that you do for somebody.","fa|vour","our"],
+  "towns":["Towns have a lot of houses and streets.","","ow"],
+  "sisters":["Sisters are girls with the same mother or father.","sis|ters"],
+  "shaking":["Shaking means moving very fast, this way and that way.","shak|ing"],
+  "frightened":["Frightened means afraid.","fright|ened","igh"],
+  "die":["To die means to stop living.","","ie"],
+  "chose":["Chose means took one out of many.","","o_e"],
+  "searched":["Searched means looked for something.","","ear"],
+  "sharing":["Sharing means giving a part to somebody else.","shar|ing","are"],
+  "pancake":["A pancake is a flat, round cake that you make in a pan.","pan|cake","a_e"],
+  "shaped":["Shaped like the moon is round like the moon.","","a_e"],
+  "grandfather":["Your grandfather is the father of your mum or dad.","grand|fa|ther","th"],
+  "ended":["Ended means came to the end.","end|ed"],
+  "stretch":["To stretch means to make yourself long.","","tch"],
+  "strongest":["The strongest one is stronger than all the others.","strong|est","ng"],
+  "happiest":["The happiest one is happier than all the others.","hap|pi|est","pp"],
+  "missed":["Missed means was not there for it, or was sad without it.","","ss"],
+  "enjoying":["Enjoying means having fun with something.","en|joy|ing","oy"],
+  "celebrate":["You celebrate when something good has happened, with a party.","cel|e|brate","c"],
+  "swinging":["Swinging means moving out and back, out and back.","swing|ing","ng"],
+  "hanging":["Hanging means held at the top, like a coat on the wall.","hang|ing","ng"],
+  "kittens":["Kittens are baby cats.","kit|tens","tt"],
+  "burning":["Burning means on fire.","burn|ing","ur"],
+  "colours":["Red, blue and green are colours.","col|ours","our"],
+  "helmets":["Helmets are hard hats that keep your head safe.","hel|mets"],
+  "poor":["You say poor when you are sorry for somebody.","","oor"],
+  "possible":["If it is possible, it can be done.","pos|si|ble","ss"],
+  "signs":["Signs tell you something with words or pictures.","","ign"],
+  "since":["Since then means from that time to now.","","ce"],
+  "touched":["Touched means put a hand on something.","","ou"],
+  "woken":["Woken up means not asleep any more.","wo|ken"]};
   // Meanings for this voice set only, instead of the shared story glossary (senses-source.js).
   const senses={
  "jet": "Jet is a red dragon with green wings. He is Pip’s cousin.",
@@ -958,7 +1266,24 @@
  "watch": "To watch is to look at something for a long time. A watch also shows you the time.",
  "used": "Used means did something with it. I used to think means I thought it before.",
  "mind": "Never mind means it is not important. To change your mind means to think something new.",
- "cover": "To cover something means to go over all of it. A cover keeps you warm."
+ "cover": "To cover something means to go over all of it. A cover keeps you warm.",
+ "fair": "A fair is a place with rides, games and sweet things. Fair also means the same for everyone.",
+ "ticket": "A ticket lets you go into a place, or on a train or a bus.",
+ "tickets": "Tickets let you go into a place, or on a train or a bus.",
+ "finish": "To finish is to come to the end. The finish is the end of a race.",
+ "while": "While means at the same time. For a while means for some time.",
+ "sign": "A sign tells you something, with words or with a picture.",
+ "swing": "A swing is a seat on two ropes. To swing is to move out and back, again and again.",
+ "rest": "To take a rest means to stop working for a bit. The rest is all the others.",
+ "tap": "Tap is a little sound, like a finger on a window.",
+ "call": "To call means to shout, so that somebody comes. It also means to give a name.",
+ "played": "Played means made music, or had fun with a game.",
+ "puzzle": "A puzzle is a game that makes you think. Some puzzles are a picture in lots of pieces.",
+ "lie": "A lie is something that is not true. To lie down means to be flat on the ground.",
+ "flies": "Flies are very small animals with wings. He flies means he goes through the air.",
+ "cuts": "Cuts are places where something sharp went into you.",
+ "wood": "Wood comes from trees. A wood is a small forest.",
+ "close": "Close means near. A close race is one that two people can win."
 };
   const missions=[
  {
@@ -23139,6 +23464,8022 @@
    ]
   },
   "riddles": []
+ },
+ {
+  "id": "mf-drop",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "The Long Drop",
+  "place": "The Green Cloud",
+  "families": [
+   "gale-falcon",
+   "cloud-yak"
+  ],
+  "goal": "Practise for the Cloud Race.",
+  "item": "A small red flag",
+  "symbol": "map",
+  "intro": "There is a race in ten days. Read part 1 of chapter 19.",
+  "ending": "You read part 1! There are lights on a cloud.",
+  "requires": [],
+  "area": "dark-ch84",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Long Drop",
+   "pages": [
+    [
+     "The Sky Stone was back in the hall, the sun was out, and for a whole week nothing bad happened at all.",
+     "“I like nothing bad,” said Artus.",
+     "“I like lunch,” said Jet."
+    ],
+    [
+     "Then the old green dragon put a big paper on the school door. THE CLOUD RACE, it said. In ten days. Every child, every animal. Only one can win.",
+     "Jet read it three times, and a little green smoke came out of his nose. “We are going to win,” he said.",
+     "“We can try,” said Artus.",
+     "“Trying is for homework,” said Jet. “We are a team, and we are going to win.”"
+    ],
+    [
+     "The race went round the white towers, through the gold rings and past the black rock.",
+     "“I am too big for the rings,” said Pip. “So I will sit here with the cake and shout for you.” He laughed, but nobody laughed with him, because they were all looking at the map. Pip ate the cake. Then he ate five more, very fast."
+    ],
+    [
+     "After the black rock came the hard part. It was called the Long Drop.",
+     "At the Long Drop, the cloud just stopped. You had to go over the edge and straight down, as fast as a stone, until you came to one very small cloud with a red flag on it. And there, at the very last moment, you had to turn.",
+     "“Most of you will go slowly here,” said the old green dragon. He looked at Jet with his one eye. “And that is why most of you will not win.”"
+    ],
+    [
+     "That same afternoon they had their first practice. Jet ran forward and jumped over the edge with a happy shout, because he loved nothing more than going fast.",
+     "Artus did not love it. The wind was so strong that he could not breathe. The small cloud came up at him, bigger and bigger and bigger, and it was coming much too fast. He closed his eyes. And his hands, all on their own, let go."
+    ],
+    [
+     "For a moment he sat on nothing. Then he was falling, and everything was white.",
+     "He counted, because he did not know what else to do. One. Two. Three. When he got to nine, something caught him by the foot.",
+     "It was Jet. Artus hung under him with his head down and one boot in Jet’s claws, and they both had to breathe for a long time before they could talk.",
+     "“Got you,” said Jet at last, in a very small voice."
+    ]
+   ],
+   "stretch": [
+    "claws",
+    "loved",
+    "past",
+    "race",
+    "rings",
+    "towers",
+    "trying"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-drop-a.webp",
+    "assets/adventures/dark-wizard/mf-drop-a.webp",
+    "assets/adventures/dark-wizard/mf-drop-a.webp",
+    "assets/adventures/dark-wizard/mf-drop-a.webp",
+    "assets/adventures/dark-wizard/mf-drop-a.webp",
+    "assets/adventures/dark-wizard/mf-drop-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-drop-m1",
+     "prompt": "Jet says, “Trying is for homework.” What does that tell us about him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He is sure that they will win"
+      },
+      {
+       "id": "1",
+       "label": "He would like to do his homework first"
+      },
+      {
+       "id": "2",
+       "label": "He thinks that the race is not important"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mf-drop-m2",
+     "prompt": "Why did Pip eat five more cakes so fast?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was a bit sad, because he could not race"
+      },
+      {
+       "id": "1",
+       "label": "He was very hungry, because he had been flying all day"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to be too big for the rings"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-drop-m3",
+     "prompt": "What really made Artus fall?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was scared, and he let go"
+      },
+      {
+       "id": "1",
+       "label": "Jet turned much too fast"
+      },
+      {
+       "id": "2",
+       "label": "The wind pulled the saddle off"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "drop"
+    }
+   ]
+  },
+  "story": {
+   "title": "I Am Fine",
+   "targets": [
+    "drop",
+    "practice",
+    "team",
+    "breathe",
+    "fine",
+    "worry",
+    "loudly",
+    "forward"
+   ],
+   "pages": [
+    [
+     "By dinner, everybody in the school knew about it.",
+     "“You fell off a dragon!” said Dex. “How was it?”",
+     "“It was nine seconds,” said Mila, who had counted too. “I would like to know how far that is.” And she wrote it down in her book.",
+     "“I am fine,” said Artus loudly. He laughed, much too loudly, and he took one more potato, so that everybody could see how fine he was."
+    ],
+    [
+     "Everybody laughed with him, only Kai did not. Kai was looking at Artus’s fork. It hit the edge of the plate again and again, very fast and very quietly. Tap, tap, tap.",
+     "Artus saw him looking, and he put his hand under the table."
+    ],
+    [
+     "When Artus came out into the yard, Jet was waiting for him. He had not touched his food, and that never happened. He put his big nose forward until it was right in front of Artus.",
+     "“Was it me?” he asked. “Did I turn too fast?”"
+    ],
+    [
+     "Artus opened his mouth. The true answer was right there. No, Jet, it was not you. I was scared, so I closed my eyes, and I let go.",
+     "It was not a long answer. But it felt as big as a house, and it would not come out. What would Jet think of a boy who lets go? What would they all think?",
+     "So Artus did not say yes, but he did not say no. He looked down at his boots. “It was very fast,” he said."
+    ],
+    [
+     "Jet’s wings went down. “Then I need more practice,” he said. “I will do that turn every night, until I can do it in my sleep. You will never fall again, I promise. Don’t worry. We are a team.”",
+     "And he flew out into the dark, all alone, to the Long Drop."
+    ],
+    [
+     "Artus lay in bed. Every time he closed his eyes, he fell. So he left them open.",
+     "He had been down in the dark under the sea. He had looked a storm king in the eye. And now he was afraid of a thing that other children did for fun! He was so ashamed that his ears were hot. He told nobody about it, and so there was nobody who could tell him not to worry."
+    ],
+    [
+     "Then, at midnight, he heard music.",
+     "It was soft and far away, and it sounded happy. Artus went to the window. Not far from the school there was a small cloud that had not been there at dinner. And on the cloud there were lights, red and gold, and a great wheel that went round and round in the dark."
+    ]
+   ],
+   "stretch": [
+    "ashamed",
+    "sounded",
+    "storm",
+    "tap",
+    "touched",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp",
+    "assets/adventures/dark-wizard/mf-drop-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-drop-q1",
+     "prompt": "Artus said that he was fine. How did Kai know that it was not true?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He saw that Artus’s hand was not still"
+      },
+      {
+       "id": "1",
+       "label": "Jet had told him everything about it before dinner"
+      },
+      {
+       "id": "2",
+       "label": "He saw that Artus ate no potatoes"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "fine"
+    },
+    {
+     "id": "mf-drop-q2",
+     "prompt": "Artus did not tell a real lie to Jet here. What did he do?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He let Jet believe something that was wrong"
+      },
+      {
+       "id": "1",
+       "label": "He told Jet to turn more slowly"
+      },
+      {
+       "id": "2",
+       "label": "He told Jet the whole truth"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mf-drop-q3",
+     "prompt": "Why did Jet fly out into the dark?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He thought that the fall was his fault"
+      },
+      {
+       "id": "1",
+       "label": "He was angry with Artus and wanted to be alone for a while"
+      },
+      {
+       "id": "2",
+       "label": "He had seen the lights on the cloud"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mf-drop-q4",
+     "prompt": "Why was there nobody to help Artus that night?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had told nobody how he felt"
+      },
+      {
+       "id": "1",
+       "label": "Everybody was asleep"
+      },
+      {
+       "id": "2",
+       "label": "His friends did not like him any more"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-lights",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "Lights on a Cloud",
+  "place": "The Midnight Fair",
+  "families": [
+   "moon-moth",
+   "dusk-firefly"
+  ],
+  "goal": "Find out who plays the music.",
+  "item": "A silver ticket",
+  "symbol": "lamp",
+  "intro": "A fair comes at midnight. Read part 2.",
+  "ending": "You read part 2! One fear, one ticket.",
+  "requires": [
+   "mf-drop"
+  ],
+  "area": "dark-ch85",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Lights on a Cloud",
+   "pages": [
+    [
+     "Artus put on his boots and his coat and went down the dark stairs, and he soon found out that he was not the only one.",
+     "Mila was there with her book. Dex was there, and Kai. And behind them came little Tom, who was only six, with his mouse in his pocket.",
+     "It was midnight, and they should all have been in bed. They all knew it, and nobody said it."
+    ],
+    [
+     "The small cloud came up to the end of the bridge, like a boat that comes to land. Over the gate there were big red letters made of light: ENTER, IF YOU LIKE FUN.",
+     "“I like fun,” said Tom, and he was the first to enter. So the others stepped over the edge of the bridge and went after him."
+    ],
+    [
+     "It was a fair, and it was the best fair that they had ever seen. The air was sweet with hot sugar. There were red tents and gold tents, and the grass between them was shining with hundreds of small lights. There were horses made of wood that ran round and round on nothing but air. And the great wheel was so high that its top was up with the stars.",
+     "“Look at the horses!” said Dex. “They are dancing!”"
+    ],
+    [
+     "Only one thing was strange. The music played, and the wheel turned, but nobody was sitting on it. There was nobody in the tents, and nobody on the horses. The whole fair was waiting, all ready, with nobody there at all.",
+     "“Where are the people?” whispered Mila."
+    ],
+    [
+     "Then a man jumped down from the last of the horses. He had a tall red hat and a very long coat. All over the coat hung little glass bottles, hundreds of them, and when he moved, they made a sound like soft rain.",
+     "“I am Merry,” he said, and he gave a deep bow. “It is my name. I can’t help it.”",
+     "Tom laughed. The man had a young face, like somebody’s big brother. But Artus looked at his eyes, and they looked as if they had been open for a hundred years."
+    ],
+    [
+     "“How much does it cost?” asked Mila, because Mila always asked.",
+     "“Not one coin,” said Merry. “I will make you an offer. Instead of money, you give me something that you don’t even want.”",
+     "“What don’t I want?” asked Tom.",
+     "Merry got down on the grass next to him, and his voice was kind. “Tell me, little one,” he said. “What are you afraid of?”"
+    ]
+   ],
+   "stretch": [
+    "fair",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-lights-a.webp",
+    "assets/adventures/dark-wizard/mf-lights-a.webp",
+    "assets/adventures/dark-wizard/mf-lights-a.webp",
+    "assets/adventures/dark-wizard/mf-lights-a.webp",
+    "assets/adventures/dark-wizard/mf-lights-a.webp",
+    "assets/adventures/dark-wizard/mf-lights-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-lights-m1",
+     "prompt": "They all knew something, and nobody said it. Why not?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They all wanted to go on"
+      },
+      {
+       "id": "1",
+       "label": "They did not want little Tom to come with them"
+      },
+      {
+       "id": "2",
+       "label": "They were too afraid of the dark stairs to speak"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mf-lights-m2",
+     "prompt": "What was so strange about this fair?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was ready, but nobody was there"
+      },
+      {
+       "id": "1",
+       "label": "It was made of wood and sugar"
+      },
+      {
+       "id": "2",
+       "label": "It had no music, no lights and no sugar at all"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mf-lights-m3",
+     "prompt": "What do you pay with at Merry’s fair?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A thing that you would like to lose"
+      },
+      {
+       "id": "1",
+       "label": "One silver coin"
+      },
+      {
+       "id": "2",
+       "label": "The best thing that you have"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "instead"
+    }
+   ]
+  },
+  "story": {
+   "title": "One Small Fear",
+   "targets": [
+    "fear",
+    "cost",
+    "stepped",
+    "dancing",
+    "offer",
+    "enter",
+    "shining",
+    "instead"
+   ],
+   "pages": [
+    [
+     "Tom looked down at his shoes. “The dark,” he said, so softly that they had to come closer to hear him. “I have a little light next to my bed. The big boys laugh at it.”",
+     "Dex looked the other way. He was one of the big boys."
+    ],
+    [
+     "Merry took an empty bottle from his coat. “Then say it into this,” he said.",
+     "Tom held the bottle to his mouth. “I am afraid of the dark,” he whispered. And something came out together with the words. It was like smoke, small and soft and black. It went into the bottle, and there it ran round and round, like a mouse in a box.",
+     "Merry pushed in the cork. Pop! “One fear,” he said. “One ticket.” And he gave Tom a shining silver ticket."
+    ],
+    [
+     "Behind the wheel there was a tent as black as night, with no light in it at all. A little boy who is afraid of the dark would run away from it. Instead, Tom walked right in, with his hands in his pockets.",
+     "They all waited.",
+     "“It is so dark in here!” shouted Tom, and he was laughing. “I can’t even see my own nose! It is great! Come in!”"
+    ],
+    [
+     "“Is it a trick?” asked Mila.",
+     "“No trick,” said Merry. “It is the best offer in the world. It does not hurt. And after that, nothing hurts.”",
+     "“And when do we get it back?” asked Kai. It was the first thing that he had said all night.",
+     "All at once, the little bottles on the coat were silent. Merry looked at Kai as if nobody had ever said those words to him before. “Back?” he said. “Why would you want it back?”"
+    ],
+    [
+     "Everybody has one fear that they never talk about. Dex put his hand on his chest, as if his fear lived in there. Mila closed her book.",
+     "But Kai stepped back from the bottles, and his face was white. “I know this,” he said quietly to Artus. “When Vorn’s voice came to my window, it was the same. It was something nice, and it did not cost anything. That is what he said. And you know what it cost.”"
+    ],
+    [
+     "Artus looked at the black tent, where Tom was dancing in the dark. And he thought of a small cloud with a red flag that came up at him, bigger and bigger and bigger.",
+     "One fear. One ticket. Pop.",
+     "“It is only a fair, Kai,” he said. But he could not take his eyes off the bottles."
+    ]
+   ],
+   "stretch": [
+    "cork",
+    "fair",
+    "nice",
+    "pop"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-lights-b.webp",
+    "assets/adventures/dark-wizard/mf-lights-b.webp",
+    "assets/adventures/dark-wizard/mf-lights-b.webp",
+    "assets/adventures/dark-wizard/mf-lights-b.webp",
+    "assets/adventures/dark-wizard/mf-lights-b.webp",
+    "assets/adventures/dark-wizard/mf-lights-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-lights-q1",
+     "prompt": "Why did Dex look the other way?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He felt bad, because he had laughed at Tom’s light"
+      },
+      {
+       "id": "1",
+       "label": "He was afraid of the dark too"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to go to the wheel"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mf-lights-q2",
+     "prompt": "How can we tell that Tom’s fear was really gone?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He laughed in the black tent"
+      },
+      {
+       "id": "1",
+       "label": "He put his hands in his pockets and waited"
+      },
+      {
+       "id": "2",
+       "label": "He gave his mouse to Mila"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "fear"
+    },
+    {
+     "id": "mf-lights-q3",
+     "prompt": "What was so strange about Kai’s question?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody had ever asked it before"
+      },
+      {
+       "id": "1",
+       "label": "Kai asked it much too loudly, and the bottles broke"
+      },
+      {
+       "id": "2",
+       "label": "Merry had answered it already"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mf-lights-q4",
+     "prompt": "What does Kai think about Merry’s offer?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It will cost more than it seems"
+      },
+      {
+       "id": "1",
+       "label": "It is too good for little children"
+      },
+      {
+       "id": "2",
+       "label": "It is a nice way to help Tom"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "offer"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-wheel",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "The Great Wheel",
+  "place": "The Midnight Fair",
+  "families": [
+   "velvet-shrew",
+   "honey-wasp"
+  ],
+  "goal": "Watch the great wheel.",
+  "item": "A card with gold letters",
+  "symbol": "star",
+  "intro": "Dex and Mila want a ticket too. Read part 3.",
+  "ending": "You read part 3! Kai did not knock.",
+  "requires": [
+   "mf-lights"
+  ],
+  "area": "dark-ch86",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Great Wheel",
+   "pages": [
+    [
+     "Dex was next. He said his fear into the bottle very fast, so that nobody would hear it, but Artus had good ears. “I am afraid that my family will laugh at me,” said Dex. The smoke that came out of him was so big and thick that it only just went in.",
+     "Pop. One silver ticket."
+    ],
+    [
+     "Mila thought about it for a long time. “I am afraid of being wrong,” she said at last. “I look at everything three times. And then I look at it again, in the night, when I should be asleep. It makes me so tired.” She held the bottle to her mouth.",
+     "Pop. Mila stood very still. “Oh,” she said. “It is so quiet in my head.”"
+    ],
+    [
+     "Then they ran from ride to ride. There were giant cups that could spin so fast that your hat flew off, and when the cups stopped, Dex shouted, “Again! Spin faster!” There was a scary tent full of ghosts. “You are not very scary,” Mila told the biggest ghost, and she asked him what time it was.",
+     "And there was the great wheel. When it came over the top, Dex and Mila put up their arms and let out a scream, a long, happy scream, all the way down. It was the most exciting night of their lives."
+    ],
+    [
+     "“And you?” said somebody. It was Merry. He stood next to Artus, and Artus had not heard him come.",
+     "“I am not afraid of anything,” said Artus quickly.",
+     "Merry looked at him the way Grandma does when you tell her that you have washed your hands. “Then I have no ticket for you,” he said. “What a sad thing.”"
+    ],
+    [
+     "So Artus stood by the fence with Kai and watched. It all looked so exciting.",
+     "He could say it. It was only five words: I am afraid of falling. Then he could ride on the wheel too. But then Dex would know, and Mila would know, and by tomorrow morning Jet would know.",
+     "“It looks boring,” said Artus. And he held on to the fence so hard that his hands hurt."
+    ]
+   ],
+   "stretch": [
+    "being",
+    "pop",
+    "washed"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-wheel-a.webp",
+    "assets/adventures/dark-wizard/mf-wheel-a.webp",
+    "assets/adventures/dark-wizard/mf-wheel-a.webp",
+    "assets/adventures/dark-wizard/mf-wheel-a.webp",
+    "assets/adventures/dark-wizard/mf-wheel-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-wheel-m1",
+     "prompt": "Mila said, “It is so quiet in my head.” What had stopped?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The worry that she could be wrong"
+      },
+      {
+       "id": "1",
+       "label": "The loud music of the fair"
+      },
+      {
+       "id": "2",
+       "label": "The voice of the biggest ghost"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mf-wheel-m2",
+     "prompt": "How do you know that the ghosts were not scary to Mila?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She talked to one as if he was a friend"
+      },
+      {
+       "id": "1",
+       "label": "She screamed all the way down"
+      },
+      {
+       "id": "2",
+       "label": "She ran away from the tent"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "scary"
+    },
+    {
+     "id": "mf-wheel-m3",
+     "prompt": "Artus said, “It looks boring.” Why did he say that?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want to say that he was scared"
+      },
+      {
+       "id": "1",
+       "label": "He had been on much higher and better wheels before"
+      },
+      {
+       "id": "2",
+       "label": "He was tired, and he wanted to go home"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Kai at the Door",
+   "targets": [
+    "joke",
+    "scary",
+    "spin",
+    "scream",
+    "giving",
+    "knock",
+    "exciting",
+    "card"
+   ],
+   "pages": [
+    [
+     "“We have to stop them,” said Kai.",
+     "“Then stop them,” said Artus."
+    ],
+    [
+     "Kai went and stood under the wheel. “Dex! Mila!” he called. “Don’t do it again! Stop giving him things!”",
+     "But Kai had a small, soft voice, and the music was loud, and the wheel was high.",
+     "“What?” shouted Dex from the top.",
+     "Kai said it again. It did not get any louder.",
+     "“Kai says hello!” Dex told Mila, and they both waved to him."
+    ],
+    [
+     "When they came down, Kai tried once more. “You are not only giving him a fear,” he said. “There is more that goes with it. It was like that with me. At first it feels good, and then...”",
+     "“You are just scared, Kai,” said Dex. He said it in a friendly way, like a joke. “So give it to him! Then you won’t be scared any more.” And they ran off to the next ride. Kai did not think that it was a good joke."
+    ],
+    [
+     "“I will tell Lady Gold,” said Kai. He went back over the bridge, through the dark school, and up the long stairs to her door.",
+     "There was light under the door, so Lady Gold was still awake. All he had to do was knock."
+    ],
+    [
+     "Kai put up his hand. What would he say? There is a man who comes in the night. He gives you something nice, and he takes something away. And what would she think then? She had never been angry with him about the Sky Stone. She had even said that he was brave. But when she looked at him, she would see the boy who cut it, and she would think: That boy again.",
+     "He stood there for a very long time, with his hand in the air, one finger away from the door.",
+     "Then he put it back in his pocket. He did not knock."
+    ],
+    [
+     "On the stairs he met Artus. “What did she say?” asked Artus.",
+     "“She was asleep,” said Kai, and his ears went red.",
+     "Artus was a detective. He saw the red ears, and he knew that it was not true. But Artus had something that was not true, too. So he did not ask, and Kai did not ask him. They said good night, and each of them went to bed with his own secret."
+    ],
+    [
+     "In the morning, the small cloud was gone, and the sky was empty and blue. But next to Artus’s bed there was a card with gold letters.",
+     "HELLO AGAIN, said the card. OPEN AT MIDNIGHT. ONLY TWELVE NIGHTS."
+    ]
+   ],
+   "stretch": [
+    "detective",
+    "hello",
+    "louder",
+    "nice",
+    "waved"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp",
+    "assets/adventures/dark-wizard/mf-wheel-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-wheel-q1",
+     "prompt": "Why did Dex tell Mila that Kai said hello?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He could not hear Kai’s real words"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to make Kai angry in front of everybody"
+      },
+      {
+       "id": "2",
+       "label": "Kai had waved to them first"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mf-wheel-q2",
+     "prompt": "What stopped Kai at Lady Gold’s door?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was afraid of what she would think of him"
+      },
+      {
+       "id": "1",
+       "label": "He heard that Lady Gold was already fast asleep"
+      },
+      {
+       "id": "2",
+       "label": "He did not know the man’s name"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "knock"
+    },
+    {
+     "id": "mf-wheel-q3",
+     "prompt": "How did Artus know that Kai’s answer was not true?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Kai’s ears went red"
+      },
+      {
+       "id": "1",
+       "label": "Artus had seen the light under the door"
+      },
+      {
+       "id": "2",
+       "label": "Lady Gold had told him"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    },
+    {
+     "id": "mf-wheel-q4",
+     "prompt": "Why did Artus not say anything about it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Then Kai could ask about his secret, too"
+      },
+      {
+       "id": "1",
+       "label": "He did not think that Kai’s answer was important"
+      },
+      {
+       "id": "2",
+       "label": "He was too tired to talk"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-brave",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "A Very Brave School",
+  "place": "The School in the Clouds",
+  "families": [
+   "flame-lion",
+   "lily-hippo"
+  ],
+  "goal": "Find out who is crying.",
+  "item": "A bottle of warm milk",
+  "symbol": "key",
+  "intro": "Half the school is not afraid any more. Read part 4.",
+  "ending": "You read part 4! Dex forgot Button.",
+  "requires": [
+   "mf-wheel"
+  ],
+  "area": "dark-ch87",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Very Brave School",
+   "pages": [
+    [
+     "The next night, more children went over the bridge, and the night after that there were more again. By Friday, half the school had a silver ticket. And the days at the School in the Clouds got very strange."
+    ],
+    [
+     "“What is seven times eight?” asked Lady Gold.",
+     "“A hundred!” answered Mila at once.",
+     "“No, Mila,” said Lady Gold.",
+     "“Then it is ninety nine!” said Mila happily. She wrote it down with a big fat pen, and she did not look at it again. And that was Mila, who always looked at everything exactly three times, even at her socks!"
+    ],
+    [
+     "It was a very brave school now. Two boys came down the roof on a dinner plate. A small girl put her whole head into the lion’s mouth, because she wanted to know if he had brushed his teeth. The lion sat very still and looked at Artus. His eyes said: Can somebody please take her out?",
+     "Tom slept in a box under the stairs, because it was the darkest place in the school. It was all quite dangerous, and nobody thought so. Only the rhino had not changed. He was still afraid of Tom’s mouse."
+    ],
+    [
+     "At lunch, Dex stood up on the table and sang the song for babies, the one that he always sang to Button. On Animal Day, when he sang it in front of the school, his face was as red as fire. This time it was not red at all. He sang it to his soup.",
+     "“I feel so light!” he shouted. “You should try it, Artus!”",
+     "Artus looked at him. It was true, Dex did look light. He looked like a balloon when nobody is holding the string."
+    ],
+    [
+     "Artus put down his bread. He was not hungry.",
+     "Every day at four o’clock, Jet waited for him on the green cloud, with the saddle on his back. And every day, Artus had a new reason. On Tuesday it was his homework. On Wednesday his foot hurt. On Thursday he had to wash his hair.",
+     "“Tomorrow?” asked Jet.",
+     "“Tomorrow,” said Artus. And he went away quickly, so that he did not have to see Jet’s face."
+    ]
+   ],
+   "stretch": [
+    "changed",
+    "fat",
+    "oclock",
+    "quite",
+    "rhino",
+    "saddle"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-brave-a.webp",
+    "assets/adventures/dark-wizard/mf-brave-a.webp",
+    "assets/adventures/dark-wizard/mf-brave-a.webp",
+    "assets/adventures/dark-wizard/mf-brave-a.webp",
+    "assets/adventures/dark-wizard/mf-brave-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-brave-m1",
+     "prompt": "What was wrong with Mila now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She did not care about the right answer"
+      },
+      {
+       "id": "1",
+       "label": "She could not write any more with her big fat pen"
+      },
+      {
+       "id": "2",
+       "label": "She was afraid of Lady Gold"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "answered"
+    },
+    {
+     "id": "mf-brave-m2",
+     "prompt": "Why did the lion look at Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want to hurt the girl, and he needed help"
+      },
+      {
+       "id": "1",
+       "label": "He was hungry, and he was asking for lunch"
+      },
+      {
+       "id": "2",
+       "label": "He wanted Artus to look at his teeth"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-brave-m3",
+     "prompt": "Dex looked like a balloon when nobody holds the string. What worries Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That Dex is going away from them"
+      },
+      {
+       "id": "1",
+       "label": "That Dex is getting too fat"
+      },
+      {
+       "id": "2",
+       "label": "That Dex will fall off the table"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Who Is Crying?",
+   "targets": [
+    "dangerous",
+    "answered",
+    "matter",
+    "crying",
+    "feed",
+    "forgetting",
+    "exactly",
+    "brushed"
+   ],
+   "pages": [
+    [
+     "On the fifth night, Kai woke Artus up. “Listen,” he said.",
+     "It was a small sound, and it came from very far down, again and again. Somebody was crying."
+    ],
+    [
+     "They ran down the stairs, past the kitchens, to the animal house. Button, the baby hippo, lay next to her pool with an empty bottle. She had been crying for so long that she had almost no voice left.",
+     "“But Dex comes down here every night to feed her,” said Artus. “When was he here last?”",
+     "The old lion opened one eye. He looked at the door, and then he hit the floor with his tail. One. Two. Three.",
+     "“Three nights ago,” said Kai."
+    ],
+    [
+     "They found Dex on the bridge, on his way to the fair.",
+     "“Button is crying!” said Artus. “She has not had any milk for three days!”",
+     "“Oh,” said Dex. “I am always forgetting about her.” He said it like somebody who is forgetting his hat. He did not look sorry, but he did not look bad or angry either. He looked happy, and that was the terrible part. “Somebody will feed her. What does it matter?” And he went on over the bridge, singing."
+    ],
+    [
+     "So Artus made the milk warm, and Kai sat down on Dex’s old chair. But Button did not know his hands, and she turned her head away.",
+     "Then Kai sang to her. He sang the koala’s song, as soft as rain, and at last Button drank. Kai brushed the grass off her head, and she went to sleep with her nose in his hand."
+    ],
+    [
+     "“I don’t understand it,” said Artus. “Dex gave away one fear. He was afraid that his family would laugh at him. That has nothing to do with Button.”",
+     "Kai thought about it before he answered, the way he always did. “Did you see how big his smoke was?” he said. “I think all our fears hang together somewhere deep down, like roots. You pull out one...”",
+     "“And the others come out with it,” said Artus."
+    ],
+    [
+     "“Dex was always a bit afraid for Button,” said Kai. “Is she warm? Is she lonely? Did she drink enough? He never told us. But I think that was how he loved her.”",
+     "Artus looked at the little hippo. It was warm in the animal house, but he felt cold.",
+     "“Then he is not brave now,” he said slowly. “Nothing matters to him, that is all. From the outside it looks exactly the same. But it is much more dangerous.”"
+    ]
+   ],
+   "stretch": [
+    "fair",
+    "hang",
+    "hippo",
+    "koala",
+    "loved",
+    "past",
+    "singing",
+    "sorry",
+    "terrible"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-brave-b.webp",
+    "assets/adventures/dark-wizard/mf-brave-b.webp",
+    "assets/adventures/dark-wizard/mf-brave-b.webp",
+    "assets/adventures/dark-wizard/mf-brave-d.webp",
+    "assets/adventures/dark-wizard/mf-brave-d.webp",
+    "assets/adventures/dark-wizard/mf-brave-d.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-brave-q1",
+     "prompt": "How did the lion tell them when Dex was there last?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He hit the floor with his tail three times"
+      },
+      {
+       "id": "1",
+       "label": "He roared at the door, once for every night"
+      },
+      {
+       "id": "2",
+       "label": "He looked at the empty bottle three times"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mf-brave-q2",
+     "prompt": "Why was it so terrible that Dex looked happy?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not care about Button at all"
+      },
+      {
+       "id": "1",
+       "label": "He had fed her already and did not tell them"
+      },
+      {
+       "id": "2",
+       "label": "He was angry with Artus and tried to hide it"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "matter"
+    },
+    {
+     "id": "mf-brave-q3",
+     "prompt": "Kai says that fears are like roots. What does he want to explain?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Why Dex lost more than one fear"
+      },
+      {
+       "id": "1",
+       "label": "Why Dex is afraid of his family"
+      },
+      {
+       "id": "2",
+       "label": "Why Button did not know his hands"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mf-brave-q4",
+     "prompt": "What is the difference between Dex and a brave boy?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A brave boy still cares about what can happen"
+      },
+      {
+       "id": "1",
+       "label": "A brave boy never feels cold"
+      },
+      {
+       "id": "2",
+       "label": "A brave boy goes to the fair at night"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-oren",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "One More Day",
+  "place": "Oren’s Room",
+  "families": [
+   "snow-owl",
+   "ember-fox"
+  ],
+  "goal": "Ask Oren about the fair.",
+  "item": "A line in the mud",
+  "symbol": "book",
+  "intro": "Oren knows the Midnight Fair. Read part 5.",
+  "ending": "You read part 5! A hundred and six turns.",
+  "requires": [
+   "mf-brave"
+  ],
+  "area": "dark-ch88",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "One More Day",
+   "pages": [
+    [
+     "In the morning, Artus and Kai went to Oren’s room. Oren and Max were eating their breakfast. Next to the door stood Max’s little grey bag, and it was full. Artus wondered why, but he had no time to ask.",
+     "He told them everything. When he said the name Merry, Oren’s cup stopped in the air. The hot tea ran over his hand, and he did not even notice."
+    ],
+    [
+     "“The Midnight Fair,” said Oren slowly. “I saw its lights from my window, on the very first night.”",
+     "“You saw it?” said Artus. “You know what it is?”",
+     "“It came once before, when I was a boy,” said Oren. “I had a good friend. He gave away one fear, and then several more, because it was so easy. One day he climbed up on the roof in a storm, just for fun. He was not afraid of falling.” Oren put down his cup. “He never walked again.”"
+    ],
+    [
+     "“But then why did you not tell us?” asked Kai.",
+     "“I did not want to scare the little ones,” said Oren. “I could not decide what to do. I thought that maybe it would go away on its own. So I waited one more day. And then one more.”",
+     "Max stood up so fast that his chair fell over. “You did the same with me!” he said. “You saw in my face what the black ring did to me, every morning, and you never asked! You told me that you were sorry about that, under the big tree. And now you do it again!”"
+    ],
+    [
+     "Nobody spoke. Oren looked very old, and very small under his big hat. Artus thought that he would say something wise, but his reply was only one word.",
+     "“Yes,” said Oren.",
+     "Then he said, “I am brave with dragons, and I am brave with storms. But it is so difficult for me to say a hard thing to somebody I love. I always think that tomorrow will be a better day for it.” He stood up and put on his hat. “It never is. Come with me.”"
+    ],
+    [
+     "He went right up to Lady Gold’s door, and he did not stop to think. He put up his hand and knocked so hard that a picture fell off the wall.",
+     "Kai watched him from the stairs. So that is how you do it, he thought. You just don’t give yourself any time."
+    ],
+    [
+     "That evening, Lady Gold closed the gate, and next to it she put up a sign that everybody had to notice: NOBODY GOES OUT AT NIGHT. And at midnight she went to the fair herself, with her staff in her hand.",
+     "But when she put out her foot, the small cloud moved back, just one step. She tried again, and it moved back again, like a cat that does not want a bath."
+    ],
+    [
+     "“It was the same when I was a boy,” said Oren. “It does not want big people. It only wants children.”",
+     "So Lady Gold took the children back to their beds, one after another. But they were not afraid of her any more. They laughed about the sign, and ten minutes later they climbed over the gate again."
+    ]
+   ],
+   "stretch": [
+    "fair",
+    "herself",
+    "knocked",
+    "ring",
+    "sorry",
+    "spoke",
+    "staff",
+    "storm",
+    "storms",
+    "tea",
+    "yourself"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-oren-a.webp",
+    "assets/adventures/dark-wizard/mf-oren-a.webp",
+    "assets/adventures/dark-wizard/mf-oren-a.webp",
+    "assets/adventures/dark-wizard/mf-oren-a.webp",
+    "assets/adventures/dark-wizard/mf-oren-a.webp",
+    "assets/adventures/dark-wizard/mf-oren-c.webp",
+    "assets/adventures/dark-wizard/mf-oren-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-oren-m1",
+     "prompt": "What made Artus think that Oren knew something about Merry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He forgot everything around him"
+      },
+      {
+       "id": "1",
+       "label": "He told them to go away and never to ask about it again"
+      },
+      {
+       "id": "2",
+       "label": "He had a full bag next to the door"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "notice"
+    },
+    {
+     "id": "mf-oren-m2",
+     "prompt": "Why was Max so angry with Oren?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Oren made the same mistake that he had made with him"
+      },
+      {
+       "id": "1",
+       "label": "Oren had hidden Max’s bag"
+      },
+      {
+       "id": "2",
+       "label": "Oren had been to the fair with a friend"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-oren-m3",
+     "prompt": "What did Kai learn from Oren at the door?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Do it before you have time to stop"
+      },
+      {
+       "id": "1",
+       "label": "Always wait until the evening"
+      },
+      {
+       "id": "2",
+       "label": "Knock very softly, so that nobody will be angry with you"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "A Hundred and Six Turns",
+   "targets": [
+    "decide",
+    "stomach",
+    "training",
+    "difficult",
+    "reply",
+    "notice",
+    "several",
+    "job"
+   ],
+   "pages": [
+    [
+     "That same day, before the gate was closed, Artus went to look for Jet. It was the middle of the day, and Jet lay behind the tall tower, asleep, with his face in the grass. His wings were rough at the edges, and he had several small cuts on his legs.",
+     "“Jet?” said Artus.",
+     "Jet jumped up with grass on his nose. “I am awake!” he shouted. “Turn left! Hold on!”"
+    ],
+    [
+     "“Where were you last night?” asked Artus.",
+     "“Training,” said Jet. “At the Long Drop. I was there every night.” He was so tired that he could not stand straight, but he was proud, too. He drew a long line in the mud with his claw. “Look, this is where I was too fast. So here I go slowly, and I hold my wing like this. And here I decide to turn. It is my job to hold you. I have done it a hundred times now. No. A hundred and six.”"
+    ],
+    [
+     "“It was difficult,” said Jet. “But last night it was right, again and again, so now I am finished with it. You will never fall again because of me.”",
+     "Something was stuck in Artus’s mouth, like a dry biscuit. Say it, he thought. Look at his wings! Look at all that training! It was not his fault, so say it now!",
+     "“Good job,” said Artus."
+    ],
+    [
+     "Jet was so happy that he blew a ring of green smoke. “Then let’s go!” he said. “Only once, and very slowly.” He put his back down low for Artus. The old saddle was so clean that you could see your face in it. Jet had cleaned it with his own tongue, and he had not liked the taste.",
+     "Artus put one foot up. Then his legs stopped. They were like two sticks that did not belong to him.",
+     "“I can’t,” he said. “It is my stomach. I ate something bad.”",
+     "“What did you eat?”",
+     "“Cheese” was Artus’s reply."
+    ],
+    [
+     "Jet looked at him for a long moment. Jet was loud, and he was messy, and he ate flies. But he was not silly.",
+     "“All right,” he said. “Then we go tomorrow.” He pulled the saddle off with his teeth and carried it away by himself, and he did not look back."
+    ],
+    [
+     "Artus stood there alone, next to the long line in the mud. It was a strange thing about lies, he thought. He had told Jet that his stomach hurt.",
+     "And now it did."
+    ]
+   ],
+   "stretch": [
+    "belong",
+    "blew",
+    "claw",
+    "cleaned",
+    "fault",
+    "line",
+    "ring",
+    "saddle",
+    "taste",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-oren-b.webp",
+    "assets/adventures/dark-wizard/mf-oren-b.webp",
+    "assets/adventures/dark-wizard/mf-oren-b.webp",
+    "assets/adventures/dark-wizard/mf-oren-b.webp",
+    "assets/adventures/dark-wizard/mf-oren-b.webp",
+    "assets/adventures/dark-wizard/mf-oren-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-oren-q1",
+     "prompt": "How can you tell that Jet dreamed about the Long Drop?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He shouted “Turn left!” when he woke up"
+      },
+      {
+       "id": "1",
+       "label": "He had grass on his nose"
+      },
+      {
+       "id": "2",
+       "label": "He told Artus about his dream"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "training"
+    },
+    {
+     "id": "mf-oren-q2",
+     "prompt": "“Good job,” said Artus. Why was that the wrong thing to say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He should have said that it was not Jet’s fault"
+      },
+      {
+       "id": "1",
+       "label": "Jet’s turn was not good enough"
+      },
+      {
+       "id": "2",
+       "label": "It made Jet sad and angry"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-oren-q3",
+     "prompt": "What tells us that Jet did not believe the story about the cheese?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He looked at him for a long time and left"
+      },
+      {
+       "id": "1",
+       "label": "He made a ring of green smoke"
+      },
+      {
+       "id": "2",
+       "label": "He asked Artus for some of the cheese and laughed about it"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mf-oren-q4",
+     "prompt": "At the end, why did Artus’s stomach really hurt?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He felt bad about what he was doing to Jet"
+      },
+      {
+       "id": "1",
+       "label": "He had eaten bad cheese after all"
+      },
+      {
+       "id": "2",
+       "label": "He was hungry, because he had missed lunch"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "stomach"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-mirror",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "Ten Thousand Bottles",
+  "place": "Merry’s Tent",
+  "families": [
+   "glow-jellyfish",
+   "echo-lizard"
+  ],
+  "goal": "Look into the biggest tent.",
+  "item": "Two biscuits",
+  "symbol": "chest",
+  "intro": "A detective has to go and look. Read part 6.",
+  "ending": "You read part 6! There is a hard way and an easy way.",
+  "requires": [
+   "mf-oren"
+  ],
+  "area": "dark-ch89",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Ten Thousand Bottles",
+   "pages": [
+    [
+     "A detective has to go and look. That is what Artus told himself on the eighth night, when he climbed over the gate and went back to the fair. He almost believed it.",
+     "A long way behind the usual rides, where there were no lights, he found the biggest tent of all. It had no sign. Artus looked left and right, and then he went in."
+    ],
+    [
+     "Inside, there was shelf over shelf over shelf, up and up into the dark, and on every shelf stood bottles. There were thousands of them, big and small, old and new, and in every one of them something black was moving. Each bottle had a name on it. Some of the names were so old that he could not read them any more."
+    ],
+    [
+     "Artus held one of the bottles to his ear. There was a very small voice in it. “What if nobody comes to my birthday?” it said.",
+     "He tried the next one. “What if Mum does not come back?”",
+     "And the next. It was the voice of an old man. “What if I forget her face?”",
+     "Artus stepped back. They did not sound like monsters. They sounded like people who can’t sleep."
+    ],
+    [
+     "“Ten thousand,” said somebody. “And they all belong to me now.” Merry sat on the floor and ate an apple. “Look at whatever you like. I listen to them every evening. I like it. No, that is not the right word.” He thought about it for a while. “It is less quiet.”",
+     "One of his boots was on a small box with a lock. The box was painted grey, and he was holding it down rather hard.",
+     "“What is in that one?” asked Artus.",
+     "“It does not belong to the fair,” said Merry. “It is only an old thing.” And he pushed the box behind him."
+    ],
+    [
+     "“How did it all begin?” asked Artus.",
+     "“I was born in a little house next to a dark wood,” said Merry. “One night I was afraid, and it was very bad. The next day I found out how to put it into a bottle. It was like being born again! I have been fine since then.”",
+     "He reached for his hat, and his hand went right through the flame of a candle, and there it stayed.",
+     "“Your hand!” shouted Artus.",
+     "Merry looked at it, surprised, and took it away. It was red. “Oh, yes,” he said. “Thank you. I am always forgetting that.”"
+    ]
+   ],
+   "stretch": [
+    "being",
+    "believed",
+    "detective",
+    "ear",
+    "fair",
+    "lock",
+    "moving",
+    "since",
+    "sounded"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-mirror-a.webp",
+    "assets/adventures/dark-wizard/mf-mirror-a.webp",
+    "assets/adventures/dark-wizard/mf-mirror-a.webp",
+    "assets/adventures/dark-wizard/mf-mirror-a.webp",
+    "assets/adventures/dark-wizard/mf-mirror-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-mirror-m1",
+     "prompt": "Artus “almost believed it”. What was the real reason for his visit?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was thinking about giving a fear away himself"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to help Lady Gold with the gate"
+      },
+      {
+       "id": "2",
+       "label": "He had lost something in the tent"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mf-mirror-m2",
+     "prompt": "What did Artus find out about the voices in the bottles?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They were just people with worries"
+      },
+      {
+       "id": "1",
+       "label": "They were monsters that wanted to get out"
+      },
+      {
+       "id": "2",
+       "label": "They were children who were singing"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-mirror-m3",
+     "prompt": "What does the candle tell us about Merry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He can’t feel it when he is in danger"
+      },
+      {
+       "id": "1",
+       "label": "He can do magic with fire, and it never burns him"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to scare Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "reached"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Mirror",
+   "targets": [
+    "mirror",
+    "belong",
+    "rather",
+    "whatever",
+    "usual",
+    "reached",
+    "born",
+    "painted"
+   ],
+   "pages": [
+    [
+     "At the back of the tent stood a mirror. It was as tall as a door, and its edge was painted gold. “Look into it, if you like,” said Merry. “That is free.”",
+     "Artus saw himself in it. He was sitting on Jet, at the edge of the Long Drop. He saw how his eyes closed and how his hands opened, and then he saw a boy fall into the white. In the mirror, it made no sound at all."
+    ],
+    [
+     "“So it was you who let go,” said Merry. “It was not the dragon.”",
+     "“Please don’t tell him,” whispered Artus.",
+     "“I never tell anyone,” said Merry. “I only help.” And he sat down next to Artus, as if they were old friends."
+    ],
+    [
+     "“There are two ways,” said Merry. “You can go to your dragon and say: It was me. I was scared, and I let you think that it was your fault. That is the hard way. Maybe he will be angry. Maybe he will look for another boy. Nobody can tell you that before, and I think you would rather not find out.”",
+     "Then he took an empty bottle from his coat. “And this is the easy way. It takes ten seconds. After that you can fly, and you will win, and your dragon will be happy. And nobody ever has to know.”"
+    ],
+    [
+     "Artus could see his own face in the glass of the bottle, very small, and the wrong way up. He reached out his hand. He wanted it so much that it hurt.",
+     "“Would I still be me?” he asked.",
+     "Merry thought about that, because he never told lies. “Whatever you are then,” he said, “you will feel much better.”",
+     "“That is not what I asked,” said Artus.",
+     "“No,” said Merry. “It is not.”"
+    ],
+    [
+     "Artus ran. He ran out of the tent, past the wheel and back to the bridge. Kai was sitting there with a blanket and two biscuits, in his usual place. He sat there every night, and he did not go to bed before everybody was back.",
+     "“Did you do it?” asked Kai.",
+     "“No,” said Artus.",
+     "“Good,” said Kai, and he gave him a biscuit."
+    ],
+    [
+     "They sat and ate, and they looked at the lights.",
+     "“I can’t tell Jet,” said Artus at last. “I try it every day, and every day it gets bigger.”",
+     "“I know,” said Kai. “I have one like that too.” He looked up at Lady Gold’s window, and for a moment it seemed that he was going to say more. But then he only said, “Eat your biscuit.”"
+    ]
+   ],
+   "stretch": [
+    "fault",
+    "free",
+    "past"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-mirror-b.webp",
+    "assets/adventures/dark-wizard/mf-mirror-b.webp",
+    "assets/adventures/dark-wizard/mf-mirror-b.webp",
+    "assets/adventures/dark-wizard/mf-mirror-b.webp",
+    "assets/adventures/dark-wizard/mf-mirror-b.webp",
+    "assets/adventures/dark-wizard/mf-mirror-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-mirror-q1",
+     "prompt": "What did the mirror show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The truth about the fall"
+      },
+      {
+       "id": "1",
+       "label": "What Artus would do in the race"
+      },
+      {
+       "id": "2",
+       "label": "How Jet turned too fast"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "mirror"
+    },
+    {
+     "id": "mf-mirror-q2",
+     "prompt": "What makes the hard way so hard?",
+     "options": [
+      {
+       "id": "0",
+       "label": "You can’t know before how it will end"
+      },
+      {
+       "id": "1",
+       "label": "It takes much longer than ten seconds"
+      },
+      {
+       "id": "2",
+       "label": "Merry does not want you to take it"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-mirror-q3",
+     "prompt": "Artus asked, “Would I still be me?” What did Merry’s answer really tell him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "No, something about you will change"
+      },
+      {
+       "id": "1",
+       "label": "Yes, but you will be stronger"
+      },
+      {
+       "id": "2",
+       "label": "I don’t know, because nobody has tried it"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mf-mirror-q4",
+     "prompt": "Kai said, “I have one like that too.” What was he thinking of?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The night when he did not knock on the door"
+      },
+      {
+       "id": "1",
+       "label": "The biscuit that he had eaten"
+      },
+      {
+       "id": "2",
+       "label": "The bottle with his name on it"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mf-bottle",
+  "campaign": "midnight-fair",
+  "voiceSet": "dark-wizard",
+  "name": "Forty Steps",
+  "place": "The Bridge",
+  "families": [
+   "hollow-owl",
+   "night-kiwi"
+  ],
+  "goal": "Tell Jet the truth.",
+  "item": "A bottle with a name on it",
+  "symbol": "stone",
+  "intro": "It is the day before the race. Read the end of chapter 19.",
+  "ending": "You finished chapter 19! Jet waited until the sun came up.",
+  "requires": [
+   "mf-mirror"
+  ],
+  "finale": true,
+  "area": "dark-ch90",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Wrong Words",
+   "pages": [
+    [
+     "It was the day before the race, and the whole school was outside on the green cloud. The children painted their boards and washed their animals. The wind grabbed the flags and blew them this way and that.",
+     "In the middle of it all stood Jet, with the saddle on his back, alone."
+    ],
+    [
+     "“Artus,” he said. “The race is tomorrow, and we have not had one practice for nine days.”",
+     "“I was ill,” said Artus.",
+     "“First it was your homework,” said Jet. “Then it was your foot. Then you had to wash your hair, and then it was bad cheese.” He looked at Artus’s hair. “You never wash your hair.”"
+    ],
+    [
+     "The other children began to look at them. So Jet put his big head down until it was next to Artus’s ear, and he spoke so softly that nobody else could hear.",
+     "“Are you afraid to fly with me?” he asked.",
+     "He did not say it to be unkind. It was the best question that he could ask. It was like a door that somebody holds open for you, and Artus only had to walk in."
+    ],
+    [
+     "Artus swallowed. He was so close. But Dex was looking at him, and Mila was looking at him, and something hot came up inside him. It was not the truth. It was anger, because anger is easier.",
+     "“I am not afraid!” he shouted. “I am not afraid of anything! It was you! You turned too fast, and you let me fall! It was your fault!”"
+    ],
+    [
+     "It was very quiet on the green cloud.",
+     "Artus saw the words hit Jet, one after another, like stones. He would have given anything to catch them and put them back into his mouth. But you can’t do that with words. He shut his mouth, much too late.",
+     "Jet did not shout back. There was no anger in his face, and there was not even any smoke. “I know,” he said. “I know that it was my fault.” And he walked away over the green cloud, all alone, and one end of the saddle rope went after him through the grass."
+    ]
+   ],
+   "stretch": [
+    "boards",
+    "ear",
+    "fault",
+    "race",
+    "saddle",
+    "spoke",
+    "unkind",
+    "washed"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-bottle-a.webp",
+    "assets/adventures/dark-wizard/mf-bottle-a.webp",
+    "assets/adventures/dark-wizard/mf-bottle-a.webp",
+    "assets/adventures/dark-wizard/mf-bottle-a.webp",
+    "assets/adventures/dark-wizard/mf-bottle-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-bottle-m1",
+     "prompt": "How did Jet find out that Artus’s reasons were not true?",
+     "options": [
+      {
+       "id": "0",
+       "label": "There were too many of them"
+      },
+      {
+       "id": "1",
+       "label": "Kai had told him everything about it on the bridge"
+      },
+      {
+       "id": "2",
+       "label": "He had seen Artus eat the cheese"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mf-bottle-m2",
+     "prompt": "Why does the story say that Jet’s question was like an open door?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It made the truth easier for Artus"
+      },
+      {
+       "id": "1",
+       "label": "Artus wanted to run away"
+      },
+      {
+       "id": "2",
+       "label": "Jet was standing in front of a door and held it open"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-bottle-m3",
+     "prompt": "Why did Artus shout at Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Being angry was easier than being honest"
+      },
+      {
+       "id": "1",
+       "label": "He really believed that Jet turned too fast"
+      },
+      {
+       "id": "2",
+       "label": "Jet had told his secret to everybody"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "anger"
+    }
+   ]
+  },
+  "story": {
+   "title": "Forty Steps",
+   "targets": [
+    "shut",
+    "grabbed",
+    "anger",
+    "blew",
+    "easier",
+    "swallowed",
+    "worth",
+    "hardest"
+   ],
+   "pages": [
+    [
+     "Jet always slept on the roof over Artus’s room, now that his training was over. But that night the roof was empty. Artus looked out of the window. Far away, on top of the last tower, there was a dark red shape with its back to him."
+    ],
+    [
+     "Forty steps down, thought Artus. Then the bridge. Then forty steps up. It was not far at all. He put on his boots, and he went down the forty steps.",
+     "On the right was the bridge to Jet’s tower. On the left there was music.",
+     "A cold wind blew down the stairs, and Artus stood there until his feet were like ice. It was the hardest thing in the world to turn right, and it was so much easier to turn left.",
+     "He turned left, and he climbed over the shut gate."
+    ],
+    [
+     "“No!” said Kai. The blanket fell on the grass, and he grabbed Artus by the arm. “Don’t do it!”",
+     "“It is worth it,” said Artus. “I will fly, and Jet will win.”",
+     "“You were afraid at the wild river!” said Kai. “You were afraid of Vorn! And you went anyway! That is you, Artus! That is the best thing about you!”",
+     "Artus pulled his arm away, much too hard, and Kai fell down in the grass. Artus did not look back."
+    ],
+    [
+     "Merry was waiting for him. There was already a name on the bottle, and the name was ARTUS.",
+     "Artus held the cold glass to his mouth. “I am afraid of falling,” he said, and he swallowed. And then more words came out, one after the other. He had not known that they were in there. “I am afraid that Jet will hate me. I am afraid that I am not really brave. I am afraid that one day, everybody will see it.”"
+    ],
+    [
+     "The smoke came, and it was thick and black, and there was a lot of it. But in the middle of the black there was something else. It was long and thin, like a string, and it was gold.",
+     "“What is the gold?” asked Artus.",
+     "“Oh, that,” said Merry. “That always comes out with it. It is not worth anything.” And he pushed in the cork. “There. That was the hardest part.”",
+     "Pop."
+    ],
+    [
+     "It was quiet. The stone in his stomach was gone, and his hands were still. He felt as light as a feather, as light as air, as light as nothing at all.",
+     "Artus laughed. He jumped up onto the fence and ran along the top of it, right at the edge of the sky, with his arms out, and he did not look down. He ran past Kai, and he did not even say good night."
+    ],
+    [
+     "On top of the last tower, Jet was awake. He had very good ears, and he had heard Artus’s boots on the stairs. Forty steps down, he had thought. Now the bridge. Then forty steps up.",
+     "He had moved over a little, to make room.",
+     "He waited until the sun came up."
+    ]
+   ],
+   "stretch": [
+    "anyway",
+    "cork",
+    "past",
+    "pop",
+    "tower",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp",
+    "assets/adventures/dark-wizard/mf-bottle-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mf-bottle-q1",
+     "prompt": "What did Artus have to decide at the bottom of the stairs?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To tell Jet the truth, or to give his fear away"
+      },
+      {
+       "id": "1",
+       "label": "To go to bed, or to go to the race"
+      },
+      {
+       "id": "2",
+       "label": "To talk to Kai, or to talk to Lady Gold"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "hardest"
+    },
+    {
+     "id": "mf-bottle-q2",
+     "prompt": "What does Kai think is the best thing about Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He is afraid, and he does it anyway"
+      },
+      {
+       "id": "1",
+       "label": "He is never afraid, not even of Vorn"
+      },
+      {
+       "id": "2",
+       "label": "He always tells the truth"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mf-bottle-q3",
+     "prompt": "Merry says that the gold is not worth anything. Is he right? Think of Button.",
+     "options": [
+      {
+       "id": "0",
+       "label": "No. Dex lost something important, too"
+      },
+      {
+       "id": "1",
+       "label": "Yes, because it was much too thin"
+      },
+      {
+       "id": "2",
+       "label": "Yes, because Merry has seen it ten thousand times"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "worth"
+    },
+    {
+     "id": "mf-bottle-q4",
+     "prompt": "Why did Jet move over?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He believed that Artus was coming to say sorry"
+      },
+      {
+       "id": "1",
+       "label": "He was too cold at the edge of the roof"
+      },
+      {
+       "id": "2",
+       "label": "He did not want to hear the music"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-joy",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "Good Morning, World",
+  "place": "The Last Tower",
+  "families": [
+   "gale-falcon",
+   "cape-puffin"
+  ],
+  "goal": "Fly with Artus again.",
+  "item": "A red flag",
+  "symbol": "star",
+  "intro": "Artus is not afraid of anything now. Read part 1 of chapter 20.",
+  "ending": "You read part 1! No hands held on.",
+  "requires": [],
+  "area": "dark-ch91",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Good Morning, World",
+   "pages": [
+    [
+     "On the day of the race, Artus woke up, and everything was easy.",
+     "He went down the stairs on a dinner plate. He put his head into the lion’s mouth and told him a joke. Then he began to whistle, and he went up to the top of the last tower, two steps at a time."
+    ],
+    [
+     "Jet lay there with red eyes. He had not slept.",
+     "“Good morning!” said Artus. “Sorry about yesterday.” He said it the way you say sorry about a cup of milk that fell over.",
+     "Jet had waited for that word all night. And now that it was here, it was so small and so light that he did not know what to do with it.",
+     "“That is all right,” said Jet."
+    ],
+    [
+     "“It is race day!” shouted Artus. And he jumped off the tower.",
+     "He did not look first. There was no saddle, and there was no dragon under him. He just fell, with his hands in his pockets, and began to whistle again.",
+     "Jet’s heart stopped. Then he went over the edge like a red stone, and he got Artus by the coat just before the bridge.",
+     "“Catching me is your job!” laughed Artus. “And you are amazing at it!”"
+    ],
+    [
+     "Then Jet laughed too, because he was so glad. Artus was back! They flew under the bridges and over the flags, always heading up, right into the sun, and they rolled over and over in the soft white clouds.",
+     "“This is wonderful!” shouted Jet, and he was full of joy.",
+     "And it was wonderful. It was almost completely wonderful."
+    ],
+    [
+     "There was only one little thing, and Jet felt it with his back. When Artus rode on him, there were always two hands that held on. On every hard turn they held on a bit more. Jet had never thought about those hands before.",
+     "Now they were not there. It was like carrying a bag of potatoes."
+    ]
+   ],
+   "stretch": [
+    "completely",
+    "race",
+    "saddle",
+    "sorry",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-joy-a.webp",
+    "assets/adventures/dark-wizard/nf-joy-a.webp",
+    "assets/adventures/dark-wizard/nf-joy-a.webp",
+    "assets/adventures/dark-wizard/nf-joy-a.webp",
+    "assets/adventures/dark-wizard/nf-joy-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-joy-m1",
+     "prompt": "What was wrong with Artus’s “sorry”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It cost him nothing, so it was not a real one"
+      },
+      {
+       "id": "1",
+       "label": "He said it to the lion and not to Jet"
+      },
+      {
+       "id": "2",
+       "label": "He said it before Jet was awake"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "nf-joy-m2",
+     "prompt": "Why did Jet’s heart stop when Artus jumped?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was not ready to catch him"
+      },
+      {
+       "id": "1",
+       "label": "He was afraid of the high tower himself"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to win the race alone"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "catching"
+    },
+    {
+     "id": "nf-joy-m3",
+     "prompt": "Jet missed the two hands on his back. What did they tell him before?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus trusts me, and he needs me"
+      },
+      {
+       "id": "1",
+       "label": "Artus wants to go much faster than this"
+      },
+      {
+       "id": "2",
+       "label": "Artus is too heavy for me"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "No Hands",
+   "targets": [
+    "wonderful",
+    "joy",
+    "whistle",
+    "landing",
+    "amazing",
+    "rolled",
+    "catching",
+    "heading"
+   ],
+   "pages": [
+    [
+     "Before the race began, everybody could try the Long Drop once more, and all the children came to watch.",
+     "Jet stopped at the edge. “Are you ready?” he asked. “I will slow down before the turn.”",
+     "“Why?” said Artus."
+    ],
+    [
+     "Down they went. The wind was loud in their ears, and the small cloud came up, bigger and bigger. And Artus stood up on the saddle, with his arms out wide, and sang.",
+     "Jet did exactly what he had done a hundred and six times in the dark. It was an amazing turn. The landing was as soft as a leaf that comes down on water, and when Jet put up his head, he had the red flag in his teeth.",
+     "What a cheer there was!"
+    ],
+    [
+     "“Did you see my turn?” asked Jet. He was out of breath with joy. He had worked for this one moment, night after night, all alone.",
+     "“What turn?” said Artus. “Was there a turn?” And he waved to the children."
+    ],
+    [
+     "The old green dragon came over. He did not say “not bad”. He looked at Artus with his one eye for a long time.",
+     "“You did not hold on,” he said.",
+     "“I did not have to,” said Artus.",
+     "“I had a boy on my back like that, once,” said the old dragon. “He had a silver ticket in his pocket, too. The ones who are not afraid never hold on. And that day, I was not good at catching.” He turned his head, so that Artus could see the side where the eye was missing. “It was a bad landing,” he said. “For both of us.”",
+     "But Artus was already heading for his breakfast."
+    ],
+    [
+     "“You, boy,” said the old dragon to Jet, very low. “A dragon can also say no.”",
+     "“No to what?” asked Jet.",
+     "“You will know it when it comes,” said the old dragon. “It feels like a stone in your mouth.”"
+    ],
+    [
+     "Jet looked after Artus, who rolled down the green hill and laughed.",
+     "He is happy, thought Jet. We are a team again. He is happy. We are a team again. He is happy.",
+     "He had to tell himself three times. And that was how he knew that something was wrong."
+    ]
+   ],
+   "stretch": [
+    "race",
+    "saddle",
+    "waved",
+    "worked"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-joy-b.webp",
+    "assets/adventures/dark-wizard/nf-joy-b.webp",
+    "assets/adventures/dark-wizard/nf-joy-b.webp",
+    "assets/adventures/dark-wizard/nf-joy-b.webp",
+    "assets/adventures/dark-wizard/nf-joy-b.webp",
+    "assets/adventures/dark-wizard/nf-joy-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-joy-q1",
+     "prompt": "Jet asked, “Did you see my turn?” What did he hope for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That Artus would notice how hard he had worked"
+      },
+      {
+       "id": "1",
+       "label": "That Artus would say sorry again"
+      },
+      {
+       "id": "2",
+       "label": "That the other children would cheer for him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-joy-q2",
+     "prompt": "What did the old green dragon want to tell Artus with his story?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is dangerous when you do not hold on"
+      },
+      {
+       "id": "1",
+       "label": "A dragon with one eye can still fly well"
+      },
+      {
+       "id": "2",
+       "label": "You should give your ticket to somebody else"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "landing"
+    },
+    {
+     "id": "nf-joy-q3",
+     "prompt": "What do you think the “stone in your mouth” is?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A “no” that you are afraid to say"
+      },
+      {
+       "id": "1",
+       "label": "A piece of bread that is too hard"
+      },
+      {
+       "id": "2",
+       "label": "A secret about the race"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "nf-joy-q4",
+     "prompt": "How did Jet know that something was wrong?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had to tell himself that it was fine"
+      },
+      {
+       "id": "1",
+       "label": "Artus rolled down the hill"
+      },
+      {
+       "id": "2",
+       "label": "The old dragon had told him about it in the morning"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-race",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "Three, Two, One",
+  "place": "The Cloud Race",
+  "families": [
+   "bronze-rhino",
+   "snow-owl"
+  ],
+  "goal": "Win the Cloud Race.",
+  "item": "A gold string",
+  "symbol": "map",
+  "intro": "The race begins! Read part 2.",
+  "ending": "You read part 2! Kai turned around.",
+  "requires": [
+   "nf-joy"
+  ],
+  "area": "dark-ch92",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Three, Two, One",
+   "pages": [
+    [
+     "At two o’clock they were all at the starting line.",
+     "Mila stood on a board made of cloud, and her big white owl pulled it on a string. Tom sat in a soup pot that hung from ten blue birds, and his mouse was the driver. Dex stood on the biggest board, next to the rhino. “We are starting!” he told him. The rhino could not fly, but nobody had told him that.",
+     "And on the last board stood Kai. He and Max had made it by hand, and Lady Gold had put one small wind into it."
+    ],
+    [
+     "“Put on your helmet, everybody!” called Lady Gold.",
+     "The children with the silver tickets laughed, and they threw their helmets into the grass. Artus threw his the highest. Kai put his on, and he looked to see if it was really shut. Then he looked again.",
+     "Pip held up the big flag. “Three!” he shouted. “Two! One!”"
+    ],
+    [
+     "Off they went, round the white towers and through the gold rings! They flew at such speed that the flags came off the roofs. The rhino shut his eyes and screamed, and Dex thought that it was joy."
+    ],
+    [
+     "Then came the Long Drop. Mila was thinking about something else and forgot to turn, so she went right into a cloud, and it took her a long time to come out. Dex turned too late. The rhino landed on the small cloud with the red flag, and he held on to it with all four feet, and he would not leave. And Tom’s ten blue birds saw a tree full of apples, and that was the end of the race for Tom."
+    ],
+    [
+     "Artus and Jet had so much speed that they were far ahead now. Artus stood on the saddle and waved to everybody. He waved to the left, and he waved to the right, and he did not look at the course at all. Twice they flew past a flag on the wrong side, and they had to go back.",
+     "And while they were going back for the second time, somebody went past them."
+    ],
+    [
+     "It was Kai. He sat low on his board, and he held on with both hands. He was not wild, and he was not very fast. But he had looked where he was going, all the way round the course, and he had not made one mistake.",
+     "“Kai?” said Artus. He was so surprised that he sat down."
+    ]
+   ],
+   "stretch": [
+    "board",
+    "highest",
+    "line",
+    "oclock",
+    "past",
+    "race",
+    "rhino",
+    "rings",
+    "saddle",
+    "screamed",
+    "towers",
+    "twice",
+    "waved"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-race-a.webp",
+    "assets/adventures/dark-wizard/nf-race-a.webp",
+    "assets/adventures/dark-wizard/nf-race-a.webp",
+    "assets/adventures/dark-wizard/nf-race-a.webp",
+    "assets/adventures/dark-wizard/nf-race-a.webp",
+    "assets/adventures/dark-wizard/nf-race-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-race-m1",
+     "prompt": "Dex thought that the rhino screamed with joy. What was the truth?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The rhino was terribly scared"
+      },
+      {
+       "id": "1",
+       "label": "The rhino was angry with Dex"
+      },
+      {
+       "id": "2",
+       "label": "The rhino loved the great speed"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "speed"
+    },
+    {
+     "id": "nf-race-m2",
+     "prompt": "Kai was not as fast as Jet. How did he get ahead of him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus did not look at the course"
+      },
+      {
+       "id": "1",
+       "label": "Kai flew past two flags on the wrong side"
+      },
+      {
+       "id": "2",
+       "label": "Kai had a wind that made him faster than Jet"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "nf-race-m3",
+     "prompt": "What does the story want to show us about Kai here?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Being careful can be better than being wild"
+      },
+      {
+       "id": "1",
+       "label": "A small boy can never win a race"
+      },
+      {
+       "id": "2",
+       "label": "It is good to be the fastest of all"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "The Shorter Way",
+   "targets": [
+    "course",
+    "speed",
+    "helmet",
+    "ahead",
+    "winner",
+    "crossed",
+    "shorter",
+    "starting"
+   ],
+   "pages": [
+    [
+     "There was only the last part of the race left. In front of them was a huge black cloud, and the course went all the way round it, with little flags to show the way. Behind it was the finish, a long gold string across the sky.",
+     "Kai was ahead, and he was going round, flag after flag."
+    ],
+    [
+     "“Faster!” said Artus.",
+     "“We can still catch him,” said Jet. “But it will be close.”",
+     "“I don’t like close,” said Artus. “I like shorter.” And he pointed right at the black cloud. Deep inside it, there was lightning."
+    ],
+    [
+     "“That is not the course,” said Jet.",
+     "“It is shorter,” said Artus.",
+     "“There is thunder in there, Artus. I don’t like it.”",
+     "“Do you want to be the winner or not?”"
+    ],
+    [
+     "There it was. Jet felt it in his mouth, hard and round and cold, just as the old dragon had said. It was a very small word. He only had to open his mouth and let it fall out.",
+     "But he thought of ten long days with a boy who looked at his boots, and now that boy was laughing again. If I say no, thought Jet, he will go away again, and I will be alone on the roof.",
+     "He swallowed the stone.",
+     "“All right,” said Jet."
+    ],
+    [
+     "Kai saw them turn. “Not that way!” he shouted. “Jet! Not that way!” But his voice was small, and the wind took it.",
+     "The gold string was right in front of him, and nobody had crossed it yet. Ten more seconds, and he would be the winner. Kai, who could not even make a feather go the right way! Down on the green cloud there was a great cheer, and they were all shouting his name. If he crossed that string now, nobody in the school would ever laugh at him again."
+    ],
+    [
+     "Kai looked at the gold string. Then he looked at the black cloud, where the light went on and off, and on and off.",
+     "And he turned his board around."
+    ]
+   ],
+   "stretch": [
+    "board",
+    "race",
+    "shouting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-race-b.webp",
+    "assets/adventures/dark-wizard/nf-race-b.webp",
+    "assets/adventures/dark-wizard/nf-race-b.webp",
+    "assets/adventures/dark-wizard/nf-race-b.webp",
+    "assets/adventures/dark-wizard/nf-race-b.webp",
+    "assets/adventures/dark-wizard/nf-race-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-race-q1",
+     "prompt": "Why was it not fair to fly through the black cloud?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The course went round it, and everybody had to go that way"
+      },
+      {
+       "id": "1",
+       "label": "The cloud was the home of the old dragon"
+      },
+      {
+       "id": "2",
+       "label": "Kai was in there already"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "course"
+    },
+    {
+     "id": "nf-race-q2",
+     "prompt": "What was the “stone” that Jet swallowed?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The word “no”, which he did not say"
+      },
+      {
+       "id": "1",
+       "label": "A piece of bread that was much too hard"
+      },
+      {
+       "id": "2",
+       "label": "A small piece of ice that fell out of the cloud"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "nf-race-q3",
+     "prompt": "What would Kai get if he flew on for ten more seconds?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The thing that he had wanted for so long"
+      },
+      {
+       "id": "1",
+       "label": "A new and much better board from Lady Gold"
+      },
+      {
+       "id": "2",
+       "label": "A silver ticket for the fair"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "crossed"
+    },
+    {
+     "id": "nf-race-q4",
+     "prompt": "Why did Kai turn around?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His friends were more important to him"
+      },
+      {
+       "id": "1",
+       "label": "He was afraid of all the noise"
+      },
+      {
+       "id": "2",
+       "label": "He saw that he was on the wrong side of a flag"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-wing",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "In the Thunder",
+  "place": "The Black Cloud",
+  "families": [
+   "storm-griffin",
+   "briar-bat"
+  ],
+  "goal": "Get out of the black cloud.",
+  "item": "A broken board",
+  "symbol": "stone",
+  "intro": "There is lightning in the cloud. Read part 3.",
+  "ending": "You read part 3! Jet is hurt, and Artus can’t feel it.",
+  "requires": [
+   "nf-race"
+  ],
+  "area": "dark-ch93",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "In the Thunder",
+   "pages": [
+    [
+     "Inside the black cloud, there was no up and no down. There was only noise, and the rain was as hard as little stones.",
+     "“Look at it!” shouted Artus, when the lightning went past them, first on the left and then on the right. “Isn’t it beautiful?”",
+     "Jet did not look at it. He was looking for the way out."
+    ],
+    [
+     "Then he saw it coming. It was one white line, very thin and very bright, and it was coming right at Artus.",
+     "There was no time to think, and Jet did not think. He threw up one wing in front of Artus, like a door.",
+     "Everything went white. And then came the pain."
+    ],
+    [
+     "The wing burned. Jet tried to hold on to the air with it, but the air went right through, and he dropped like a stone.",
+     "“Hold on!” he cried.",
+     "“To what?” asked Artus. He was not scared at all. He only wanted to know."
+    ],
+    [
+     "They dropped out of the bottom of the cloud. Far, far below them was the sea.",
+     "And right under them was Kai. His board was made for one small boy, and not for a boy and a dragon. But he put it under them anyway, and he pushed up with all the wind that he had. CRACK! went the board. It could not hold them. It could only slow them down, for two seconds."
+    ],
+    [
+     "Two seconds were enough. Pip had thrown away his flag. He came down out of the sun, faster than a dragon of his size can fly, and he caught Jet in his arms. Kai grabbed the end of Artus’s scarf, and Pip grabbed Kai.",
+     "They all came down on the green cloud in one big pile. High up in the sky, the gold string moved a little in the wind. Nobody had crossed it."
+    ]
+   ],
+   "stretch": [
+    "anyway",
+    "board",
+    "crack",
+    "line",
+    "past",
+    "scarf",
+    "size",
+    "thrown"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-wing-a.webp",
+    "assets/adventures/dark-wizard/nf-wing-a.webp",
+    "assets/adventures/dark-wizard/nf-wing-a.webp",
+    "assets/adventures/dark-wizard/nf-wing-a.webp",
+    "assets/adventures/dark-wizard/nf-wing-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-wing-m1",
+     "prompt": "Why did Jet not have time to think?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The lightning was already coming"
+      },
+      {
+       "id": "1",
+       "label": "The rain was so loud that he could not hear himself"
+      },
+      {
+       "id": "2",
+       "label": "He was looking at the sea"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "nf-wing-m2",
+     "prompt": "Jet got hurt. How could that happen to him and not to Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He put his wing in front of Artus"
+      },
+      {
+       "id": "1",
+       "label": "He was sitting on the wrong side of the cloud"
+      },
+      {
+       "id": "2",
+       "label": "Artus had his helmet on, but Jet did not have one"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "burned"
+    },
+    {
+     "id": "nf-wing-m3",
+     "prompt": "Why was Kai’s small board so important in the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Without those two seconds, Pip would have been too late"
+      },
+      {
+       "id": "1",
+       "label": "It was strong enough to carry a dragon"
+      },
+      {
+       "id": "2",
+       "label": "It took Artus over the gold string"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "Did We Win?",
+   "targets": [
+    "burned",
+    "pain",
+    "accident",
+    "dropped",
+    "sheet",
+    "breathing",
+    "happen",
+    "bone"
+   ],
+   "pages": [
+    [
+     "Jet lay in the grass, and everybody came running.",
+     "“How did this happen?” cried Lady Gold.",
+     "One side of his beautiful green wing was burned black, and there was a hole in it, as big as a plate. He was breathing very fast. Max ran for cold water and a clean white sheet. He put the wet sheet over the wing, so carefully that his hands shook.",
+     "The old green dragon felt along the wing with his claw. “The bone is not broken,” he said. “But he will not fly. Not for a long time.”"
+    ],
+    [
+     "“Does the pain go all the way up?” asked Mila, and she smiled, because she really wanted to know. “Can I touch the bone?”",
+     "“Mila!” said Lady Gold.",
+     "“What?” said Mila."
+    ],
+    [
+     "Then Artus came. The children made room for him, because everybody knew that he was Jet’s best friend.",
+     "Jet opened one eye. He looked at Artus the way you look at a door when you are waiting for somebody to come home.",
+     "“Did we win?” asked Artus."
+    ],
+    [
+     "Nobody said anything. It was as if the whole school had stopped breathing, and you could hear the flags in the wind.",
+     "“It was only a question,” said Artus.",
+     "Tears ran down Jet’s red nose and dropped into the grass."
+    ],
+    [
+     "Artus looked at the tears. It was an accident, he thought, and accidents happen. But he was a clever boy, and he remembered that there should be something more. He even knew the word for it. So he went to look for it, inside himself, the way you go into a room to get something.",
+     "The room was there, and the door was open. But there was nothing in it. There was not even a chair."
+    ],
+    [
+     "“It is funny,” said Artus. “I know that I should be sad. But I can’t find it.”",
+     "Kai sat in the grass next to the two pieces of his board, and he hid his face in his hands. He had seen storms, and he had seen Vorn. But he had never seen anything as bad as that."
+    ]
+   ],
+   "stretch": [
+    "board",
+    "claw",
+    "shook",
+    "storms",
+    "tears",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-wing-b.webp",
+    "assets/adventures/dark-wizard/nf-wing-b.webp",
+    "assets/adventures/dark-wizard/nf-wing-b.webp",
+    "assets/adventures/dark-wizard/nf-wing-b.webp",
+    "assets/adventures/dark-wizard/nf-wing-b.webp",
+    "assets/adventures/dark-wizard/nf-wing-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-wing-q1",
+     "prompt": "Mila smiled when she asked about the bone. Why was that wrong?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She did not notice how much it hurt Jet"
+      },
+      {
+       "id": "1",
+       "label": "She knew the answer already and only wanted to look smart"
+      },
+      {
+       "id": "2",
+       "label": "It was Lady Gold’s job to ask"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "pain"
+    },
+    {
+     "id": "nf-wing-q2",
+     "prompt": "“Like a door when you are waiting for somebody.” What was Jet waiting for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "For his friend to be sad with him"
+      },
+      {
+       "id": "1",
+       "label": "For Pip to bring the flag"
+      },
+      {
+       "id": "2",
+       "label": "For somebody to tell him who had won the race"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-wing-q3",
+     "prompt": "What did Artus find when he looked inside himself?",
+     "options": [
+      {
+       "id": "0",
+       "label": "An empty place for his feelings"
+      },
+      {
+       "id": "1",
+       "label": "A picture of the old tower in the storm"
+      },
+      {
+       "id": "2",
+       "label": "The fear that he had lost"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "nf-wing-q4",
+     "prompt": "Nobody was the winner. What did Kai think was the worst thing that day?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That Artus could not feel anything for Jet"
+      },
+      {
+       "id": "1",
+       "label": "That his new board was broken"
+      },
+      {
+       "id": "2",
+       "label": "That he did not cross the gold string"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-no",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "A Very Small Word",
+  "place": "The Animal House",
+  "families": [
+   "flame-lion",
+   "bell-giraffe"
+  ],
+  "goal": "Say a very hard word.",
+  "item": "The end of a wet scarf",
+  "symbol": "lamp",
+  "intro": "Artus wants to go to the fair again. Read part 4.",
+  "ending": "You read part 4! Jet does not feel small.",
+  "requires": [
+   "nf-wing"
+  ],
+  "area": "dark-ch94",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Very Small Word",
+   "pages": [
+    [
+     "It was evening. Jet lay in the animal house, on a bed of dry grass. The old lion had given him his own place, the best one, and Button lay next to him, with her small round nose on his foot.",
+     "Then the door opened, and Artus came in. He had a silver ticket in his hand.",
+     "“There you are!” he said. “Come on! We can ride on the great wheel all night, and you don’t even need wings for it.”"
+    ],
+    [
+     "“I can hardly stand, Artus,” said Jet.",
+     "“Then I will pull you,” said Artus happily. “It will be fun. We are a team!”"
+    ],
+    [
+     "And there it was again, the stone in his mouth.",
+     "Jet knew now what can happen when you don’t let it out. He only had to look at the white sheet on his wing. But if he said it, Artus would be leaving, and this time he would not come back. Maybe he would look for another dragon, a better one, with two good wings. And then Jet would be alone.",
+     "He began to shake, first one leg and then all four. He had once gone right into Vorn’s storm. This was harder."
+    ],
+    [
+     "“No,” said Jet.",
+     "Button put up her head.",
+     "“No?” said Artus.",
+     "“No. I am not coming,” said Jet. “And I will not carry you. Not tomorrow, and not after that. Not until you come back.”",
+     "“But I am right here,” said Artus."
+    ],
+    [
+     "“You are my best friend,” said Jet, “and I love you. And you are not here.” It took all his strength to say it. “I wanted to say no at the black cloud. But I was afraid that you would be angry with me, so I said yes. That was my mistake, Artus, and I will not make it again.”"
+    ],
+    [
+     "Artus thought about it. It did not hurt him at all, so there was no reason for staying. “All right,” he said. “Then I will ride on the horses. They are made of wood, and they never say no.”",
+     "And he went, leaving the door wide open behind him. The cold night came in.",
+     "Outside, somebody was standing in the dark. It was Kai. When Artus went past him, Kai pushed something into his coat pocket. Artus did not even notice."
+    ]
+   ],
+   "stretch": [
+    "leg",
+    "past",
+    "standing",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-no-a.webp",
+    "assets/adventures/dark-wizard/nf-no-a.webp",
+    "assets/adventures/dark-wizard/nf-no-a.webp",
+    "assets/adventures/dark-wizard/nf-no-a.webp",
+    "assets/adventures/dark-wizard/nf-no-a.webp",
+    "assets/adventures/dark-wizard/nf-no-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-no-m1",
+     "prompt": "Artus said that he would pull Jet to the fair. What had he not understood?",
+     "options": [
+      {
+       "id": "0",
+       "label": "How badly Jet was hurt"
+      },
+      {
+       "id": "1",
+       "label": "How heavy a dragon is"
+      },
+      {
+       "id": "2",
+       "label": "Where the great wheel was"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "hardly"
+    },
+    {
+     "id": "nf-no-m2",
+     "prompt": "Why was the word “no” harder for Jet than Vorn’s storm?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He could lose his best friend by saying it"
+      },
+      {
+       "id": "1",
+       "label": "He did not know how to say it softly"
+      },
+      {
+       "id": "2",
+       "label": "Nobody had ever shown it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-no-m3",
+     "prompt": "Jet said, “You are not here.” What did he want to say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The boy who cared about me is gone"
+      },
+      {
+       "id": "1",
+       "label": "You are standing too far away from me"
+      },
+      {
+       "id": "2",
+       "label": "You should go back to the fair now"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Quiet After",
+   "targets": [
+    "hardly",
+    "strength",
+    "leaving",
+    "unkind",
+    "staying",
+    "completely",
+    "wished",
+    "harder"
+   ],
+   "pages": [
+    [
+     "There was hardly any light in the animal house now. Jet put his face down in the grass and cried so hard that the old lion had to move over.",
+     "Pip was too big for the door. So he lay down outside in the rain and put only his head in, and it filled the door completely, and it was warm again.",
+     "Pip always had a joke ready. This time he did not make one."
+    ],
+    [
+     "“I have never seen you do anything so brave,” said Pip.",
+     "“You saw me fly into the storm for the eggs,” said Jet.",
+     "“I did,” said Pip. “This took more strength.”"
+    ],
+    [
+     "“I wished that he would be angry,” said Jet. “I wished that he would shout at me. But he did not even mind. Was I unkind to him, Pip?”",
+     "“You were not unkind,” said Pip. “You did not run away, and you did not hit him with your tail. You told him the truth, and you are still here if he comes back.” He thought about it. “No can be a kind word, little brother. It is just not a soft one.”"
+    ],
+    [
+     "Jet’s wing still hurt, and Artus was still gone. But after a while, Jet noticed something.",
+     "For ten days, there had been a little voice in his head. Is he happy with me? Is he happy with me? It had gone on and on, day and night, like rain on a roof. And now it was quiet. He had said no, and the sky had not come down. He was still Jet. He was even a bit more Jet than before.",
+     "He was sad, completely sad, from his nose to the end of his tail. But for the first time in ten days, he did not feel small. And so he fell asleep."
+    ],
+    [
+     "“I am staying here tonight,” said Pip to the lion. Outside it rained harder and harder, and the rain ran down his back.",
+     "He looked at Jet for a long time. “You are a big, strong dragon now, little brother,” he said, very softly, so that Jet would not wake up. “You don’t need me for anything any more.” He tried to laugh about it, but it did not work.",
+     "The old lion had heard it. But the old lion told nobody."
+    ],
+    [
+     "In the morning, Kai came in. He looked like somebody who had been thinking all night.",
+     "“We need somebody who knows about wings,” he said. “And about people who are afraid of nothing.”",
+     "Pip and Jet looked at each other. “Grandma!” they said."
+    ]
+   ],
+   "stretch": [
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-no-b.webp",
+    "assets/adventures/dark-wizard/nf-no-b.webp",
+    "assets/adventures/dark-wizard/nf-no-b.webp",
+    "assets/adventures/dark-wizard/nf-no-b.webp",
+    "assets/adventures/dark-wizard/nf-no-b.webp",
+    "assets/adventures/dark-wizard/nf-no-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-no-q1",
+     "prompt": "How could Pip help Jet when he was too big to come in?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He kept the cold out with his head"
+      },
+      {
+       "id": "1",
+       "label": "He told a joke about the old lion, and they all laughed"
+      },
+      {
+       "id": "2",
+       "label": "He made the door bigger"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "completely"
+    },
+    {
+     "id": "nf-no-q2",
+     "prompt": "What does Pip think about saying no?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It can be good for a friend, even when it hurts"
+      },
+      {
+       "id": "1",
+       "label": "You should only say it with your tail"
+      },
+      {
+       "id": "2",
+       "label": "It is always unkind, but you have to do it"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-no-q3",
+     "prompt": "Jet had lost his friend and his wing hurt. Why did he not feel small?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had been honest, and he did not have to please anyone"
+      },
+      {
+       "id": "1",
+       "label": "He knew that Artus would come back in the morning"
+      },
+      {
+       "id": "2",
+       "label": "He was now as big as Pip"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "nf-no-q4",
+     "prompt": "What did Pip say only when Jet was asleep?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That Jet does not need him now"
+      },
+      {
+       "id": "1",
+       "label": "That Jet is not strong enough"
+      },
+      {
+       "id": "2",
+       "label": "That he does not like the rain"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-kitchen",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "The Kitchen in the Garden",
+  "place": "Grandma’s Garden",
+  "families": [
+   "hazel-hare",
+   "honey-wasp"
+  ],
+  "goal": "Take Jet to Grandma.",
+  "item": "A pot of green honey",
+  "symbol": "leaf",
+  "intro": "Grandma knows about wings. Read part 5.",
+  "ending": "You read part 5! Grandma told the truth about her wing.",
+  "requires": [
+   "nf-no"
+  ],
+  "area": "dark-ch95",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Kitchen in the Garden",
+   "pages": [
+    [
+     "Pip flew to Gus’s farm and came back with an old cart that was as big as a boat. They put blankets in it, and then they put Jet in it, and Kai climbed in next to him. And Pip carried it through the sky in his claws, all the way to Grandma’s house.",
+     "When they came down in the garden, Grandma ran out. “Jet!” she said. “How you have grown!” Then she saw his wing. She did not say anything more, but her glasses were wet."
+    ],
+    [
+     "Jet was much too big for the kitchen now. So Grandma brought the kitchen out to Jet. She carried out the table, and the big pot, and three chairs, and she made a fire next to the apple tree. Soon there was steam all over the garden, and it had a smell of honey and strange green leaves.",
+     "Sunny came too, and she put her best gold button on Jet’s nose. “You can hold it,” she said. “You can’t keep it.”"
+    ],
+    [
+     "“Open your wing, dear,” said Grandma. Then she took a big spoon and began to spread hot green honey on it, all the way to the edge.",
+     "“Ow!” said Jet. “Ow! That hurts!”",
+     "“Good,” said Grandma, and she spread some more. “If it hurts, it is alive. I would worry if it did not hurt.”",
+     "Kai looked up when she said that. He had to think of a boy who could not find his tears."
+    ],
+    [
+     "So Kai told her everything, from the first night to the last. When he came to the man with the bottles and said his name, Grandma dropped her spoon into the pot.",
+     "“Merry?” she said. “I heard that name once. But no. It can’t be. He would be older than I am.” And she would not say any more about it.",
+     "First Oren’s tea, and now Grandma’s spoon, thought Kai. The old people all know something. And not one of them ever told us."
+    ],
+    [
+     "“Artus is truly afraid of nothing now,” said Jet. “He is like your Bramble.”",
+     "Grandma sat down on her chair, very slowly. She was remembering something, and the steam went up between them.",
+     "“I told you that Bramble was afraid of nothing,” she said, “and that is true. It is truly true.” She took off her glasses and held them tight. “But I did not tell you why.”"
+    ]
+   ],
+   "stretch": [
+    "cart",
+    "claws",
+    "older",
+    "ow",
+    "smell",
+    "tea",
+    "tears"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-kitchen-a.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-a.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-a.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-a.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-kitchen-m1",
+     "prompt": "Why did Grandma say that it was good when the wing hurt?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It showed that the wing was alive"
+      },
+      {
+       "id": "1",
+       "label": "She was angry with Jet about the race"
+      },
+      {
+       "id": "2",
+       "label": "Honey only works on a wing when it is too hot"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "alive"
+    },
+    {
+     "id": "nf-kitchen-m2",
+     "prompt": "What did Grandma’s words make Kai think of?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Artus, who could not feel sad"
+      },
+      {
+       "id": "1",
+       "label": "Button, who was hungry again and waited for her milk"
+      },
+      {
+       "id": "2",
+       "label": "Max, who had a black hand once"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-kitchen-m3",
+     "prompt": "Grandma says, “He would be older than I am.” What is so strange about that?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Merry has a young face"
+      },
+      {
+       "id": "1",
+       "label": "Grandma is not old at all"
+      },
+      {
+       "id": "2",
+       "label": "Merry said that he has a grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "What Grandma Never Said",
+   "targets": [
+    "spread",
+    "younger",
+    "truly",
+    "remembering",
+    "steam",
+    "tight",
+    "grown",
+    "alive"
+   ],
+   "pages": [
+    [
+     "“When Bramble was younger than you are, she was afraid of everything,” Grandma told Kai. “The dark. The dogs. Every shut door. Then, one summer, a fair came. And the next morning she jumped off the roof, right onto my back, and laughed. Somebody had given her a present, she said. She did not say what it was. I was much younger then, too, and I was so glad. How brave she is now, I thought!”"
+    ],
+    [
+     "“We went everywhere together. And then, one winter night, she wanted to fly over the Ice Mountain. I knew that it was much too cold. But she laughed, and I did not want to be a boring old dragon. So I did not say no.”",
+     "Grandma looked at Jet, and Jet looked at Grandma.",
+     "“The ice grew on my wing,” she said, “until it was so heavy that the wing broke.”"
+    ],
+    [
+     "Nobody said anything. The fire made small sounds.",
+     "“You never fly,” said Jet slowly. “You always walk up the hill. And I never asked you why.”",
+     "“Nobody ever did,” said Grandma. “I am very good at talking about something else.”"
+    ],
+    [
+     "“What did Bramble say when it broke?” asked Kai.",
+     "“She asked if we could do it again tomorrow,” said Grandma.",
+     "Jet closed his eyes. He knew exactly how that felt.",
+     "“And what did you say?”",
+     "“I said: It is nothing, dear, it does not hurt.” Grandma held her cup so tight that it broke. “I said it the next day, too. I said it for sixty years. She was a grown woman, and then she was an old woman, and still she asked me: How is your wing today? And I said: Fine, dear.”"
+    ],
+    [
+     "“But it was not true,” said Kai.",
+     "“It hurt every day,” said Grandma. “And every day I was angry with her, just a little bit. She could feel that there was a wall between us, but as long as she was alive, she never knew who had built it.” She held her scarf to her nose. “I was afraid that I would lose her if I told her. So I lost her anyway. Not all at once. Only one small piece every day.”"
+    ],
+    [
+     "“Jet told Artus,” said Kai. “Last night. He said no, right to his face. All his legs were shaking, but he said it.”",
+     "Grandma put her glasses on again, and she looked at Jet for a long time.",
+     "“Then you did something in one night that I could not do in sixty years,” she said. “And you still have honey on your nose.”",
+     "Jet felt himself get a bit bigger. It was only on the inside. But he felt it."
+    ],
+    [
+     "“That is enough remembering for one day,” said Grandma, and she stood up. She put the pot into a bag, and she put on her best scarf.",
+     "“Where are you going?” asked Pip.",
+     "“To the fair,” said Grandma. “I have something to say to that man, and I want to see his face. I am only sixty years late.”"
+    ]
+   ],
+   "stretch": [
+    "anyway",
+    "fair",
+    "scarf",
+    "shaking"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp",
+    "assets/adventures/dark-wizard/nf-kitchen-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-kitchen-q1",
+     "prompt": "Bramble jumped off the roof and laughed. What had really happened to her?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She had lost her fear at the fair"
+      },
+      {
+       "id": "1",
+       "label": "She had learned to fly at the fair"
+      },
+      {
+       "id": "2",
+       "label": "She had found a new friend at the fair"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "nf-kitchen-q2",
+     "prompt": "How are Grandma and Jet the same?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Both said yes and wanted to say no"
+      },
+      {
+       "id": "1",
+       "label": "Both flew over the Ice Mountain"
+      },
+      {
+       "id": "2",
+       "label": "Both were angry with Bramble because of the ice"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "nf-kitchen-q3",
+     "prompt": "Grandma held her cup so tight that it broke. What does that show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It still hurts her to think of it"
+      },
+      {
+       "id": "1",
+       "label": "She is angry with Kai, because he asks so much"
+      },
+      {
+       "id": "2",
+       "label": "The cup was too old for hot tea"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "tight"
+    },
+    {
+     "id": "nf-kitchen-q4",
+     "prompt": "Why did Jet feel bigger on the inside?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had done a very hard thing, and Grandma saw it"
+      },
+      {
+       "id": "1",
+       "label": "He had eaten the green honey"
+      },
+      {
+       "id": "2",
+       "label": "His wing had grown again"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-letter",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "For the Detective",
+  "place": "The Midnight Fair",
+  "families": [
+   "ink-raven",
+   "moon-moth"
+  ],
+  "goal": "Read the letter.",
+  "item": "Four clues",
+  "symbol": "book",
+  "intro": "There is a letter in Artus’s pocket. Read part 6.",
+  "ending": "You read part 6! Artus wants his fear back.",
+  "requires": [
+   "nf-kitchen"
+  ],
+  "area": "dark-ch96",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Again and Again",
+   "pages": [
+    [
+     "On the night of the race, while Jet lay in the animal house and cried, Artus rode on the horses nine times. Then he rode on the great wheel, the highest wheel in the world, and at the highest point he stood up on his seat.",
+     "From there he could see everything. He saw the moon on the sea, and the school with its small yellow windows. One of them was the window of the animal house.",
+     "“It is high,” thought Artus. And that was all he thought."
+    ],
+    [
+     "He tried to remember how it was before. Once, long ago, he flew over the mountains with Pip for the first time, and he was so scared that he shouted all the way. And when they landed, they laughed until they had to lie down in the grass.",
+     "What had been so funny? He did not know any more. Now the wheel went up, and then it went down, like a spoon in a bowl of soup."
+    ],
+    [
+     "There was pink sugar on sticks. It was sweet and sticky, and it tasted of nothing. Artus ate four of them, to be sure, but the last one tasted of nothing too. Then he offered one to a boy with a silver ticket.",
+     "“No, thank you,” said the boy. “They are all the same.”"
+    ],
+    [
+     "Artus looked around, and now he saw it clearly. Nobody shouted on the great wheel any more. Nobody laughed in the tent with the ghosts. The children sat here and there in the grass and looked at the lights.",
+     "Mila was doing a puzzle, and she had put every piece in the wrong place. The sky was at the bottom, and a horse had three heads. “Finished!” she said.",
+     "“Do you sometimes think of home?” asked Artus.",
+     "“Sometimes,” said Mila. “It is like a page in a book.”"
+    ],
+    [
+     "Dex came by with his hands in his pockets. “Do you want to go on the wheel again?” he asked.",
+     "“Not really,” said Artus.",
+     "“I don’t want to either,” said Dex.",
+     "So they went on the wheel again."
+    ]
+   ],
+   "stretch": [
+    "point",
+    "race",
+    "seat"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-letter-a.webp",
+    "assets/adventures/dark-wizard/nf-letter-a.webp",
+    "assets/adventures/dark-wizard/nf-letter-a.webp",
+    "assets/adventures/dark-wizard/nf-letter-a.webp",
+    "assets/adventures/dark-wizard/nf-letter-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-letter-m1",
+     "prompt": "What was missing when Artus stood at the highest point?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Any feeling about being up there"
+      },
+      {
+       "id": "1",
+       "label": "A friend who could take a picture"
+      },
+      {
+       "id": "2",
+       "label": "The lights of the school"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "highest"
+    },
+    {
+     "id": "nf-letter-m2",
+     "prompt": "Why had they laughed so much after the first ride over the mountains?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They had been scared together"
+      },
+      {
+       "id": "1",
+       "label": "Pip had told them a very good joke on the way"
+      },
+      {
+       "id": "2",
+       "label": "They had won a race over the mountains"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "nf-letter-m3",
+     "prompt": "Nobody wanted to go on the wheel, and they went anyway. What does that show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Without fear, nothing is really fun any more"
+      },
+      {
+       "id": "1",
+       "label": "The wheel was the best ride at the fair"
+      },
+      {
+       "id": "2",
+       "label": "They did not know how to get home"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "For the Detective",
+   "targets": [
+    "tasted",
+    "sticky",
+    "envelope",
+    "prove",
+    "highest",
+    "offered",
+    "written",
+    "clearly"
+   ],
+   "pages": [
+    [
+     "The next evening, Artus put his sticky hands in his pockets, and he felt some paper. He pulled it out. It was a letter, but it had no envelope, because somebody had been in too much of a hurry to find one. Where the name goes on an envelope, somebody had written: FOR THE DETECTIVE.",
+     "Artus knew those small, straight letters. Kai had written them."
+    ],
+    [
+     "“You will not feel this,” the letter said, “so don’t try. Just read it, like clues.",
+     "“Clue one. When Jet was lost, you cried. Clue two. At the wild river you were scared, and you went anyway. Jet told me both.",
+     "“Clue three. Jet thinks that the fall was his fault. You know whose fault it was.",
+     "“Clue four. There was gold in your smoke. What was it?”"
+    ],
+    [
+     "Artus read it twice. Then he went to look in the empty room inside him, but it was still empty.",
+     "So he read the letter once more, and this time he read it like a detective. A detective does not have to feel a clue. He only has to follow it."
+    ],
+    [
+     "He could think very clearly now. Dex gave away one fear, he thought, and then he forgot Button. I gave away one fear, and then I asked Jet if we had won. So something else goes out with the fear, something that we don’t want to give away. In my smoke it was thin and gold. Merry said that it was not worth anything.",
+     "“But he was wrong,” said Artus out loud. “It was Jet. It was everything that I feel for Jet.”",
+     "He said it the way you say that it is raining. But he had clues, and he could prove it. And when something is missing, a detective gets it back."
+    ],
+    [
+     "He found Merry in the big tent, with his ear against a bottle.",
+     "“I would like my fear back, please,” said Artus.",
+     "Merry almost dropped the bottle. “Why?” he asked. “Nothing hurts you now. If you take it back, you will feel everything at once. You will feel what you did to your dragon.”",
+     "“I know,” said Artus.",
+     "“Then why do you want it?”",
+     "“I can’t feel why,” said Artus. “But I can prove it. It is mine, and something is missing.”"
+    ],
+    [
+     "For a moment, something moved in Merry’s face. It was like a fish, very deep down in dark water.",
+     "“Kai asked if you give them back,” said Artus. “You did not answer him.”",
+     "“Nobody ever wanted one back,” said Merry quietly. And then the fish was gone, and his face was smooth again. “I offered, and you said yes. You have your ticket. Go home, little detective. Tonight is the last night, and the fair leaves when the sun comes up.” And he blew out the candle."
+    ]
+   ],
+   "stretch": [
+    "anyway",
+    "detective",
+    "ear",
+    "fair",
+    "fault",
+    "raining",
+    "twice"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-letter-b.webp",
+    "assets/adventures/dark-wizard/nf-letter-b.webp",
+    "assets/adventures/dark-wizard/nf-letter-b.webp",
+    "assets/adventures/dark-wizard/nf-letter-b.webp",
+    "assets/adventures/dark-wizard/nf-letter-b.webp",
+    "assets/adventures/dark-wizard/nf-letter-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-letter-q1",
+     "prompt": "Kai wrote, “You will not feel this.” How could he still help Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He gave him facts to think about"
+      },
+      {
+       "id": "1",
+       "label": "He told him that he was angry with him"
+      },
+      {
+       "id": "2",
+       "label": "He put a new fear into the letter for him"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "nf-letter-q2",
+     "prompt": "What can a detective do with a clue that he can’t feel?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He can follow it and see where it goes"
+      },
+      {
+       "id": "1",
+       "label": "He can throw it away and look for another"
+      },
+      {
+       "id": "2",
+       "label": "He can ask Merry to feel it for him"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-letter-q3",
+     "prompt": "How did Artus find out what the gold was?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He looked at what he and Dex had both lost"
+      },
+      {
+       "id": "1",
+       "label": "He asked Merry, and Merry told him"
+      },
+      {
+       "id": "2",
+       "label": "He remembered how it had tasted"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "prove"
+    },
+    {
+     "id": "nf-letter-q4",
+     "prompt": "What was the “fish” in Merry’s face?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A small feeling, very deep down"
+      },
+      {
+       "id": "1",
+       "label": "The shine of the candle"
+      },
+      {
+       "id": "2",
+       "label": "A joke that he did not want to tell Artus"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "nf-leaves",
+  "campaign": "no-fear",
+  "voiceSet": "dark-wizard",
+  "name": "When the Sun Comes Up",
+  "place": "The Bridge",
+  "families": [
+   "snow-owl",
+   "willow-kingfisher"
+  ],
+  "goal": "Get to the fair before it leaves.",
+  "item": "A cart full of friends",
+  "symbol": "key",
+  "intro": "It is the last night of the fair. Read the end of chapter 20.",
+  "ending": "You finished chapter 20! Follow the fair.",
+  "requires": [
+   "nf-letter"
+  ],
+  "finale": true,
+  "area": "dark-ch97",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "It Is Easy",
+   "pages": [
+    [
+     "It was almost morning when Pip came back with the cart. It was lined with blankets, and between them sat Grandma with her pot, and Jet with one green wing and one very, very green wing. Kai sat between them.",
+     "Artus was waiting on the bridge. He went right up to Jet."
+    ],
+    [
+     "“I have to tell you something,” said Artus. “It was not your fault. Your turn was right. It was right the very first time. I was scared at the Long Drop, so I closed my eyes, and I let go. You asked me, and I let you think that it was you. And then I said it again, in front of everybody, and that was a lie.”"
+    ],
+    [
+     "It was very quiet on the bridge.",
+     "“Please repeat that,” said Jet. So Artus said it again.",
+     "“A hundred and six turns,” said Jet slowly. Smoke came out of his nose, and it was not a small smoke. “A HUNDRED AND SIX!”",
+     "“That is correct,” said Artus, and he waited."
+    ],
+    [
+     "Jet looked at him from very close. “I am very, very angry with you,” he said, “and you are not even scared.”",
+     "“No,” said Artus. “I don’t mind anything.”",
+     "“Then it is easy for you to tell me,” said Jet.",
+     "Artus thought about it. That was correct, too. “Yes,” he said. “It is very easy.”",
+     "“Then it does not count,” said Jet. “Not really.”"
+    ],
+    [
+     "“No, it does not,” said Artus. “So I will have to repeat it. I will tell you again when I am afraid.”",
+     "“Do you promise?”",
+     "“I promise. Kai, please write it down. I think I will want to get out of it.”",
+     "Kai wrote it down.",
+     "“You did not say that you are sorry,” said Jet.",
+     "“I can’t feel it,” said Artus. “And I don’t want to tell you any more lies.”",
+     "It was a strange thing to say to a friend. But it was the first thing in eleven days that made Jet feel a little better."
+    ]
+   ],
+   "stretch": [
+    "cart",
+    "fault",
+    "sorry",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-leaves-a.webp",
+    "assets/adventures/dark-wizard/nf-leaves-a.webp",
+    "assets/adventures/dark-wizard/nf-leaves-a.webp",
+    "assets/adventures/dark-wizard/nf-leaves-a.webp",
+    "assets/adventures/dark-wizard/nf-leaves-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-leaves-m1",
+     "prompt": "Artus tells the whole truth here. Why is Jet not happy with it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It costs Artus nothing to say it"
+      },
+      {
+       "id": "1",
+       "label": "Artus forgot to tell him about the fall"
+      },
+      {
+       "id": "2",
+       "label": "Kai had already told him everything"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "nf-leaves-m2",
+     "prompt": "Why does Artus want Kai to write it down?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It will be hard for him later"
+      },
+      {
+       "id": "1",
+       "label": "He is afraid that Kai will forget it"
+      },
+      {
+       "id": "2",
+       "label": "He wants to read it to Lady Gold"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "repeat"
+    },
+    {
+     "id": "nf-leaves-m3",
+     "prompt": "Artus did not say that he was sorry. Why did that make Jet feel better?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It showed him that Artus had stopped lying"
+      },
+      {
+       "id": "1",
+       "label": "It showed him that Artus was not angry"
+      },
+      {
+       "id": "2",
+       "label": "It showed him that the fall was his own fault"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "When the Sun Comes Up",
+   "targets": [
+    "disappear",
+    "repeat",
+    "distance",
+    "trapped",
+    "correct",
+    "lined",
+    "useful",
+    "waving"
+   ],
+   "pages": [
+    [
+     "In the distance, the sky began to get light. The music got faster and faster, the small cloud shook, and one by one, the ropes jumped off the bridge.",
+     "“It is leaving!” shouted Artus. “It is leaving with all the bottles!”",
+     "“And with the children!” cried Lady Gold. She came running in her night clothes, and Oren was behind her. “The beds are empty! Tom and Dex and Mila are over there, and forty more!”"
+    ],
+    [
+     "There they were, on the other side, all lined up along the fence, waving. Little Tom sat on the great wheel.",
+     "“Jump!” shouted Lady Gold. “Come back, all of you!”",
+     "“Why?” called Tom happily, and he went on waving.",
+     "None of them was scared, and none of them thought of home. “They are trapped,” said Grandma quietly. “And they don’t even know it.”"
+    ],
+    [
+     "Pip flew at the fair, but he went right through it, as if it was only smoke. It was the same with the blue light from Lady Gold’s staff.",
+     "“Nobody can stop it when it is moving,” said Oren. “But it has to land somewhere. You must follow it and find that place, before it can disappear.”",
+     "The distance got bigger. First it was one step. Then it was as wide as a house, and then it was as wide as a field."
+    ],
+    [
+     "Jet jumped up. He opened his wings, and the burned one fell down again.",
+     "“I can’t,” said Jet. That was hard to say for him. But the next words were even harder. “I need help.”",
+     "“Then get back into the cart, little brother,” said Pip. “It is not very pretty, but I will carry you to the end of the sky.”"
+    ],
+    [
+     "Max came with his grey bag. “I will bring my tools,” he said. “And I was trapped once, too.” He climbed in next to Kai.",
+     "Oren ran up to the cart, with his hat on the wrong way round. “Max!” he said, out of breath. “I should have told you this seventy years ago, so I am telling you now. I am proud of you, my boy. Come home again.”",
+     "Max’s ears went very red. “I will try,” he said."
+    ],
+    [
+     "“I should come too,” said Artus. “I am not afraid of anything. That is useful.”",
+     "“Useful?” said Grandma, and she looked at him over her glasses. “Get in, dear. And hold on.”",
+     "“Why?” asked Artus.",
+     "“Because I said so,” said Grandma."
+    ],
+    [
+     "And Pip took the cart in his claws, with all of them in it, and he flew. He flew after the little red and gold light, over the sea, on and on. They saw it get smaller and smaller, and then they saw it disappear behind the end of the sky.",
+     "Under Grandma’s blanket, something said, “Ah... ah... CHOO!”",
+     "It was small, and it was gold. And it was much too late to take it home."
+    ]
+   ],
+   "stretch": [
+    "ah",
+    "cart",
+    "choo",
+    "claws",
+    "fair",
+    "moving",
+    "shook",
+    "staff",
+    "telling"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp",
+    "assets/adventures/dark-wizard/nf-leaves-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "nf-leaves-q1",
+     "prompt": "“Why?” called Tom. What does that word tell us?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not see the danger"
+      },
+      {
+       "id": "1",
+       "label": "He did not hear what Lady Gold said"
+      },
+      {
+       "id": "2",
+       "label": "He was angry, because Lady Gold had shut the gate"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "trapped"
+    },
+    {
+     "id": "nf-leaves-q2",
+     "prompt": "Why did they have to follow the fair?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody could stop it in the air"
+      },
+      {
+       "id": "1",
+       "label": "It had taken Lady Gold’s staff"
+      },
+      {
+       "id": "2",
+       "label": "Pip was much too tired after the long way with the cart"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "nf-leaves-q3",
+     "prompt": "What did Oren do better this time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He said the important thing at once"
+      },
+      {
+       "id": "1",
+       "label": "He waited for a better day"
+      },
+      {
+       "id": "2",
+       "label": "He put his hat on the right way round"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "nf-leaves-q4",
+     "prompt": "Why did Grandma tell Artus to hold on?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Without fear he does not see the danger himself"
+      },
+      {
+       "id": "1",
+       "label": "He was sitting on her best scarf"
+      },
+      {
+       "id": "2",
+       "label": "The cart had no floor"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-trail",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "Behind the End of the Sky",
+  "place": "The End of the Sky",
+  "families": [
+   "wave-pelican",
+   "hollow-owl"
+  ],
+  "goal": "Follow the fair.",
+  "item": "A cold little guide",
+  "symbol": "map",
+  "intro": "Who knows the way? Read part 1 of chapter 21.",
+  "ending": "You read part 1! The house began to turn.",
+  "requires": [],
+  "area": "dark-ch98",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "I Am Not Here",
+   "pages": [
+    [
+     "The blanket moved. Two small gold horns came out, and then a gold nose.",
+     "“Sunny!” said Grandma.",
+     "“I am not here,” said Sunny.",
+     "“That is sad,” said Grandma. “I have biscuits, but only for people who are here.”",
+     "Sunny thought about it. “I am a little bit here,” she said."
+    ],
+    [
+     "They flew all day. Below them there was only the grey sea, and above them only the grey sky, and there was no land in sight. A fair does not leave a trail.",
+     "“Which direction?” asked Pip, but nobody knew.",
+     "“I am fine,” said Pip after a while. “The cart is not heavy at all.” Nobody was asking him. He said it anyway."
+    ],
+    [
+     "In the night, something small and cold landed on the side of the cart. It was a little grey bird, and its eyes were like two bits of lightning.",
+     "“The storm bird!” said Kai.",
+     "The bird looked at Artus. “You were kind to me once,” it said, “when I was caught. And the old one told the gold one to let me go.”",
+     "“I was the gold one!” said Sunny, very proud."
+    ],
+    [
+     "“How is Vorn?” asked Max.",
+     "“He sleeps,” said the storm bird. “Some nights he smiles in his sleep. And some nights he cries, and nobody knows why.” It pulled its head down between its wings. “I know the way to the fair. Every wind knows it. I will be your guide.”",
+     "“Why do you want to help us?” asked Kai. “I am only asking.”",
+     "“Because he went there too,” said the bird. “My king. A long time ago, when he was young, and before he was a storm.”"
+    ]
+   ],
+   "stretch": [
+    "cart",
+    "fair",
+    "horns",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-trail-a.webp",
+    "assets/adventures/dark-wizard/mh-trail-a.webp",
+    "assets/adventures/dark-wizard/mh-trail-a.webp",
+    "assets/adventures/dark-wizard/mh-trail-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-trail-m1",
+     "prompt": "Sunny said that she was “a little bit here”. What did she want?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A biscuit, but no trouble"
+      },
+      {
+       "id": "1",
+       "label": "A ride on Pip’s back"
+      },
+      {
+       "id": "2",
+       "label": "To go home as fast as possible"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-trail-m2",
+     "prompt": "Pip said that he was fine. Why should we not believe him?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He says it, and nobody has asked"
+      },
+      {
+       "id": "1",
+       "label": "He always says it when he wants more cake"
+      },
+      {
+       "id": "2",
+       "label": "He was not carrying anything"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "anyway"
+    },
+    {
+     "id": "mh-trail-m3",
+     "prompt": "What new clue did the storm bird give them about Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was at Merry’s fair long ago"
+      },
+      {
+       "id": "1",
+       "label": "He is awake, and he is looking for them"
+      },
+      {
+       "id": "2",
+       "label": "He built the fair when he was young"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The House with One Door",
+   "targets": [
+    "guide",
+    "direction",
+    "trail",
+    "sight",
+    "entrance",
+    "further",
+    "asking",
+    "anyway"
+   ],
+   "pages": [
+    [
+     "The storm bird flew in front, and it left a trail of cold air behind it, so that Pip could follow his little guide in the dark. They flew further than any map goes. And then they flew further, until they were behind the end of the sky.",
+     "There was no sun there. The stars were very close, but they made no light. Then an island of grey stone came in sight, and on it was the fair, with all its red and gold lights."
+    ],
+    [
+     "But something stood in front of it, something that they had never seen at the school. It was a long house made of glass, and it went all the way from one side of the island to the other. Over its only entrance was a sign: THE HOUSE OF MIRRORS. ONE WAY IN.",
+     "“And where is the way out?” asked Max.",
+     "There was no sign for that."
+    ],
+    [
+     "“I can fly over it,” said Pip. He flew up, and the house got higher. He flew up some more, and the house got higher, too.",
+     "“I see,” said Pip, and he came down again.",
+     "From somewhere behind the glass they could hear music, and the happy voices of children who did not want to go home."
+    ],
+    [
+     "“But I will never fit through that,” said Pip, and he looked at the small glass door. When he came closer, the door got bigger. In the end it was as big as a barn door.",
+     "“I don’t like a door that wants me to come in,” said Grandma. But she picked up her pot, and she went in anyway."
+    ],
+    [
+     "Inside there were mirrors on every side. There were a hundred Grandmas with a hundred pots, and a hundred Jets with a hundred green wings.",
+     "“A hundred Pips!” said Jet. “We will need more cake.”",
+     "Kai looked back. Where the entrance had been, there was only one more mirror now, with one more Kai in it, and that Kai looked rather white.",
+     "“It is gone,” said a hundred Kais."
+    ],
+    [
+     "“Then we have only one direction,” said Artus. “That makes it easy.” And he walked straight ahead, without looking left or right.",
+     "Grandma got hold of his scarf. “Not so fast,” she said. “You are not afraid, so I have to be afraid for two.”",
+     "And then a bell rang, deep down under their feet, and the whole house began to turn."
+    ]
+   ],
+   "stretch": [
+    "fair",
+    "fit",
+    "jets",
+    "kais",
+    "pips",
+    "scarf",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-trail-b.webp",
+    "assets/adventures/dark-wizard/mh-trail-b.webp",
+    "assets/adventures/dark-wizard/mh-trail-b.webp",
+    "assets/adventures/dark-wizard/mh-trail-b.webp",
+    "assets/adventures/dark-wizard/mh-trail-b.webp",
+    "assets/adventures/dark-wizard/mh-trail-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-trail-q1",
+     "prompt": "How did the house stop Pip?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It got higher when he flew higher"
+      },
+      {
+       "id": "1",
+       "label": "It was made of very hard glass"
+      },
+      {
+       "id": "2",
+       "label": "It had only one door, and that one was painted on the glass"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mh-trail-q2",
+     "prompt": "Grandma does not like the door. Why not?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It seems to want them inside"
+      },
+      {
+       "id": "1",
+       "label": "It is too small for her pot"
+      },
+      {
+       "id": "2",
+       "label": "It is made of glass, and glass can break very easily"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "entrance"
+    },
+    {
+     "id": "mh-trail-q3",
+     "prompt": "Why did Kai look so white in the mirror?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He saw that they could not go back"
+      },
+      {
+       "id": "1",
+       "label": "There were too many Kais in the room"
+      },
+      {
+       "id": "2",
+       "label": "He did not like his hair"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mh-trail-q4",
+     "prompt": "“I have to be afraid for two.” What does Grandma want to say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "I have to see the danger for you, too"
+      },
+      {
+       "id": "1",
+       "label": "I am two times as old as you"
+      },
+      {
+       "id": "2",
+       "label": "I am more scared than I have ever been before"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-turn",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "The House Is a Puzzle",
+  "place": "The House of Mirrors",
+  "families": [
+   "crystal-crab",
+   "gem-spider"
+  ],
+  "goal": "Find the middle of the house.",
+  "item": "A sock from two rooms ago",
+  "symbol": "key",
+  "intro": "The rooms go round and round. Read part 2.",
+  "ending": "You read part 2! Pip put down something heavy.",
+  "requires": [
+   "mh-trail"
+  ],
+  "area": "dark-ch99",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The House Is a Puzzle",
+   "pages": [
+    [
+     "When the house stopped, everything was different. The floor of their room had been blue, and now it was red. The door on the left was on the right.",
+     "Then the bell rang again. “It is turning again!” said Kai. When the turning was over, the floor was green, and there was a sock on it.",
+     "“That is my sock,” said Jet. “Grandma made me wear it. I lost it two rooms ago.”"
+    ],
+    [
+     "“Everything is changing all the time!” said Kai. “We will never find the way.”",
+     "But Artus sat down on the floor and thought. At home he had a coloured puzzle, a box with six coloured sides, the size of an apple. You had to turn it this way and that way until every side had matching colours. He could do it with his eyes closed.",
+     "“Not everything is changing,” he said. “It only looks like that. We are inside one of those puzzles. The rooms turn around the middle, but the middle never moves.”"
+    ],
+    [
+     "“So the matching colours don’t help us, but the middle does,” said Max. “The middle is the way out.”",
+     "“Yes,” said Artus, and he drew it for them on the back of Kai’s letter. “White is always opposite yellow. Blue is opposite green, and red is opposite orange. If we always go to the opposite side, we have to go through the middle. We just have to wait for the bell.”",
+     "It was quite a clever plan, and nobody could think of a better one.",
+     "“You are useful after all, dear,” said Grandma."
+    ],
+    [
+     "So they went to the door on the opposite side of the green room. It was one big mirror, from the floor to the roof. There was nothing to pull and nothing to push. Over it there were only two words: SAY IT.",
+     "“Say what?” said Kai.",
+     "“Open!” said Artus. Nothing happened.",
+     "“Please,” said Grandma. Nothing happened.",
+     "“Cake,” said Pip. Everybody looked at him. “It was worth a try,” he said."
+    ]
+   ],
+   "stretch": [
+    "colours"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-turn-a.webp",
+    "assets/adventures/dark-wizard/mh-turn-a.webp",
+    "assets/adventures/dark-wizard/mh-turn-a.webp",
+    "assets/adventures/dark-wizard/mh-turn-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-turn-m1",
+     "prompt": "How did Jet know that they had been in this room before?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He found something that he had lost"
+      },
+      {
+       "id": "1",
+       "label": "The floor had the same colour as before"
+      },
+      {
+       "id": "2",
+       "label": "Kai had drawn a map of all the rooms on a letter"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-turn-m2",
+     "prompt": "How did Artus understand the house so fast?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He knew something small that works in the same way"
+      },
+      {
+       "id": "1",
+       "label": "He had been in a house like that before"
+      },
+      {
+       "id": "2",
+       "label": "The storm bird had explained it to him"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "matching"
+    },
+    {
+     "id": "mh-turn-m3",
+     "prompt": "What does Artus think about the middle?",
+     "options": [
+      {
+       "id": "0",
+       "label": "If you know the colours, they will take you there"
+      },
+      {
+       "id": "1",
+       "label": "It turns faster than all the other rooms"
+      },
+      {
+       "id": "2",
+       "label": "Nobody can ever get there"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    }
+   ]
+  },
+  "story": {
+   "title": "No More Jokes",
+   "targets": [
+    "coloured",
+    "matching",
+    "changing",
+    "turning",
+    "opposite",
+    "quite",
+    "nice",
+    "size"
+   ],
+   "pages": [
+    [
+     "The mirror got dark, like a window in the evening. The big orange dragon in it was gone, and in his place there was a small one, who sat on a hill, alone. He was looking up. High over him, a red dragon flew past with a boy on his back. They were laughing, and they did not look down."
+    ],
+    [
+     "Everybody was silent.",
+     "“That dragon needs a sandwich,” said Pip.",
+     "The walls of the room moved in, just a little.",
+     "“And a nice hat,” said Pip. The walls moved in again, and now they were right at the end of his tail.",
+     "“Pip,” said Grandma. “No more jokes.”",
+     "“I am fine,” said Pip. And the walls came so close that Jet had to pull in his wings."
+    ],
+    [
+     "“Pip,” said Jet. “What is it?”",
+     "“It is silly,” said Pip, and he looked down at his big claws. When he went on, his voice was not very big. “It was always Artus and me, from the very first day. And now he rides on you. That is right, Jet, because you are the best one for it. But nobody needs me any more. I am very big, and I am very strong, and I hold the flag.”"
+    ],
+    [
+     "Something moved, deep inside the mirror. But the door did not open. It seemed to wait for something more.",
+     "“All my life I have looked up at you,” said Jet slowly. “You were always bigger and better. I wanted to be like you so much that on some days I did not even like you.” He swallowed. “And do you know why I could say no to Artus? I knew that you were outside that door.”"
+    ],
+    [
+     "“I can’t feel it right now,” said Artus, “but I remember it. I was in the forest, under the old tree, and the egg was red, and it was warm. It was the best thing that I ever found. That is a fact, Pip.”",
+     "Pip opened his mouth for a joke, but no joke came. So he laughed without one, a big, wet, happy laugh.",
+     "And the mirror opened, as wide as a barn door."
+    ],
+    [
+     "“How do you feel?” asked Jet, when they walked through it.",
+     "Pip thought about it. “As if I had put down the cart,” he said. “And I think I have been carrying it for much longer than two days.”",
+     "Now they all knew his secret, and he was not one bit smaller. He was still quite the same size. Maybe he was even a nice little bit bigger."
+    ]
+   ],
+   "stretch": [
+    "cart",
+    "claws",
+    "past"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-turn-b.webp",
+    "assets/adventures/dark-wizard/mh-turn-b.webp",
+    "assets/adventures/dark-wizard/mh-turn-b.webp",
+    "assets/adventures/dark-wizard/mh-turn-b.webp",
+    "assets/adventures/dark-wizard/mh-turn-b.webp",
+    "assets/adventures/dark-wizard/mh-turn-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-turn-q1",
+     "prompt": "Who was the small dragon in the mirror really?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Pip, the way he feels inside"
+      },
+      {
+       "id": "1",
+       "label": "Jet, when he was still little"
+      },
+      {
+       "id": "2",
+       "label": "A dragon who was lost in the house"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-turn-q2",
+     "prompt": "What did the walls do when Pip made his jokes? Why?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They came closer, because he hid what he felt"
+      },
+      {
+       "id": "1",
+       "label": "They came closer, because the jokes were bad"
+      },
+      {
+       "id": "2",
+       "label": "They stopped, because everybody laughed"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-turn-q3",
+     "prompt": "What did Pip learn about Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet needed him when he said no"
+      },
+      {
+       "id": "1",
+       "label": "Jet never wanted to be like him"
+      },
+      {
+       "id": "2",
+       "label": "Jet wants to hold the flag at the next race, too"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mh-turn-q4",
+     "prompt": "What was Pip afraid of before he said it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That his friends would think less of him"
+      },
+      {
+       "id": "1",
+       "label": "That the mirror would break and cut his friends"
+      },
+      {
+       "id": "2",
+       "label": "That Artus would be sad about it"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "size"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-mila",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "The Gold Room",
+  "place": "The Blue Room",
+  "families": [
+   "spine-echidna",
+   "pine-marten"
+  ],
+  "goal": "Find out how the doors open.",
+  "item": "A very small spoon",
+  "symbol": "star",
+  "intro": "Mila answers every question in the world. Read part 3.",
+  "ending": "You read part 3! The hiding was heavy, not the spoon.",
+  "requires": [
+   "mh-turn"
+  ],
+  "area": "dark-ch100",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Nine Hundred Answers",
+   "pages": [
+    [
+     "The next room had a blue floor, just as Artus had said, and it was full of books. At a small desk sat Mila. She wrote and wrote, and she smiled.",
+     "“Hello!” she said. “I am writing down the answer to every question in the world. I have finished nine hundred, and I am not even taking a rest.”",
+     "Kai looked at the page. How many legs does a spider have? Green, Mila had written. What is the biggest animal in the sea? Tuesday."
+    ],
+    [
+     "“Come with us, Mila,” said Kai. “We are going home.”",
+     "“But you can’t,” explained Mila. “The door does not open. I have tried everything.” She turned to the mirror behind her desk. “I was wrong!” she called happily. “I said that it was Dex who cut the Sky Stone, and it was Kai! I was so wrong! I am always wrong!”",
+     "Nothing happened."
+    ],
+    [
+     "“But that is true,” said Kai. “Pip told the truth, and the door opened for him.”",
+     "“Then I will try,” said Artus, and he stood in front of the mirror. “I told Jet a lie,” he said clearly, “and he got hurt.”",
+     "Nothing happened.",
+     "Artus walked up and down behind the desk. He was a detective, and here was a clue."
+    ],
+    [
+     "“Now I know,” he said at last. “It is not about the words. It is about what they cost. Pip was so afraid to say it that he made three jokes first. But Mila and I are not afraid of anything. It costs us nothing, and so it is worth nothing.”",
+     "“Then nobody with a silver ticket can ever open a door in here,” said Max slowly. “That is why the children cannot get out.”",
+     "“Oh, yes,” said Mila, and she turned to the next page. “We cannot get out. Did nobody tell you?” And she smiled."
+    ],
+    [
+     "It was cold in the blue room.",
+     "“Somebody built this house to keep them in,” said Artus. “Only a person who is afraid can open the doors.”",
+     "They all looked at each other, Grandma and Max and Kai and Jet. And at the end of Grandma’s blanket, two small gold horns came out.",
+     "“Oh dear,” said Grandma. “That will be us, then.”"
+    ]
+   ],
+   "stretch": [
+    "detective",
+    "hello",
+    "horns"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-mila-a.webp",
+    "assets/adventures/dark-wizard/mh-mila-a.webp",
+    "assets/adventures/dark-wizard/mh-mila-a.webp",
+    "assets/adventures/dark-wizard/mh-mila-a.webp",
+    "assets/adventures/dark-wizard/mh-mila-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-mila-m1",
+     "prompt": "What do Mila’s answers show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She does not think about them"
+      },
+      {
+       "id": "1",
+       "label": "She has read a lot of books"
+      },
+      {
+       "id": "2",
+       "label": "She wants to make Kai laugh, because he looks sad"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-mila-m2",
+     "prompt": "Artus told the truth, and the door stayed shut. Why?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was not hard for him to say"
+      },
+      {
+       "id": "1",
+       "label": "He did not say it loudly enough"
+      },
+      {
+       "id": "2",
+       "label": "It was not true, because Jet fell in the storm"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mh-mila-m3",
+     "prompt": "Who could get the children out of this house?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Somebody who is scared"
+      },
+      {
+       "id": "1",
+       "label": "Somebody who has a silver ticket in his pocket"
+      },
+      {
+       "id": "2",
+       "label": "Somebody who knows all the answers"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "cannot"
+    }
+   ]
+  },
+  "story": {
+   "title": "The Gold Room",
+   "targets": [
+    "desk",
+    "explained",
+    "cannot",
+    "tears",
+    "taking",
+    "hiding",
+    "finding",
+    "necklace"
+   ],
+   "pages": [
+    [
+     "Jet went first. He stood in front of the mirror, and he did not look at anyone.",
+     "“On Animal Day,” he said, “I ate three cakes before it started. And then I said that it was the rhino.” His nose got very red.",
+     "The mirror opened, but only a little. It was only a small truth, and Pip had to pull in his stomach.",
+     "“Very good, dear,” said Grandma. “We will talk about that later.” And she took Mila by the hand."
+    ],
+    [
+     "When the bell rang, they ran from white to yellow. The yellow room was full of bright things. There was gold paper, and there were gold balls, and a long gold necklace hung down from the roof.",
+     "Everybody thought that Sunny would jump right in. But Sunny did not even look at the necklace. She went back under the blanket, and there she stayed."
+    ],
+    [
+     "The mirror got dark, and in it they saw Grandma’s kitchen at night. Grandma was looking under every plate and behind every pot. Then she sat down by the fire and put her claws over her eyes.",
+     "And next to her, in a little bed, lay a gold baby dragon, very still. Her eyes were shut, but they were shut much too tight."
+    ],
+    [
+     "“What were you looking for, Grandma?” asked Kai.",
+     "“It was only a spoon,” said Grandma. “A gold one. Bramble gave it to me on the last day that I saw her. I must have lost it. I am good at finding other people’s things, but not my own.”",
+     "Artus thought of a bed full of gold things, and of a spoon that he had seen in it. He had been looking for a blue cup that day, so he had not asked about it.",
+     "The walls moved in. Under the blanket, somebody was breathing very fast."
+    ],
+    [
+     "“I found it,” said a tiny voice.",
+     "“You found my spoon?” said Grandma. “Where?”",
+     "“On the table,” said Sunny.",
+     "“Sunny,” said Jet. “That is not finding. That is taking.”"
+    ],
+    [
+     "“I know!” cried Sunny, and she came out, and big gold tears ran down her nose. “I know! It was so bright, and I wanted it so much! And then you cried, Grandma, and I wanted to give it back. But then you would know that it was me! So I waited, and every day it got worse. I don’t even like it now! I am always hiding it, and I have to sleep on the other side of the bed!”",
+     "She put her claw under her wing and pulled out a small gold spoon. She had carried it with her all the way."
+    ],
+    [
+     "Grandma took the spoon in one claw and Sunny in the other, and she dried her tears. “I am quite angry with you,” she said. “And I love you very much.”",
+     "“Both?” said Sunny. “At the same time?”",
+     "“They can sit on one chair,” said Grandma. “You will see.”",
+     "And the mirror opened, as wide as a window in summer.",
+     "“I feel so light!” said Sunny. “It was so heavy, Jet!”",
+     "“It is a very small spoon,” said Jet.",
+     "“Not the spoon,” explained Sunny. “The hiding.”"
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "claws",
+    "dried",
+    "rhino"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp",
+    "assets/adventures/dark-wizard/mh-mila-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-mila-q1",
+     "prompt": "Why did the mirror open only a little for Jet?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was not a very hard thing to say"
+      },
+      {
+       "id": "1",
+       "label": "He did not tell the truth about the rhino"
+      },
+      {
+       "id": "2",
+       "label": "Mila was standing in the way"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-mila-q2",
+     "prompt": "Why did Sunny not want the gold things this time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They made her think of something that she had done"
+      },
+      {
+       "id": "1",
+       "label": "They were not real gold"
+      },
+      {
+       "id": "2",
+       "label": "She was afraid of the long necklace"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-mila-q3",
+     "prompt": "Sunny’s eyes were “shut much too tight”. What does that tell us?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She was awake, and she saw Grandma cry"
+      },
+      {
+       "id": "1",
+       "label": "She was having a very bad dream"
+      },
+      {
+       "id": "2",
+       "label": "The fire was much too bright for her"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "hiding"
+    },
+    {
+     "id": "mh-mila-q4",
+     "prompt": "“They can sit on one chair.” Who or what are “they”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Being angry and loving somebody"
+      },
+      {
+       "id": "1",
+       "label": "Grandma and Sunny"
+      },
+      {
+       "id": "2",
+       "label": "The spoon in one hand and the necklace in the other"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-stage",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "Max’s Bag",
+  "place": "The Stage",
+  "families": [
+   "petal-chameleon",
+   "leaf-red-panda"
+  ],
+  "goal": "Find out what is in the bag.",
+  "item": "A bag for working",
+  "symbol": "chest",
+  "intro": "Dex sings, and nobody is there. Read part 4.",
+  "ending": "You read part 4! Now it is a bag for working.",
+  "requires": [
+   "mh-mila"
+  ],
+  "area": "dark-ch101",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Song for Nobody",
+   "pages": [
+    [
+     "From red they went to orange. The next room was as big as a field, and it had row after row of red seats. At the far end there was a stage, and on the stage stood a tall boy in a gold suit, and he was singing.",
+     "It was the song for babies. He sang it better than ever before, every word of it, and in his gold suit he looked like a prince. And every seat in the room was empty."
+    ],
+    [
+     "When the song was over, Dex gave a deep bow to the empty seats, like a great actor.",
+     "“Dex!” called Kai. “It is us!”",
+     "“Oh, hello,” said Dex. “Did you like it? I sing here all day long, and nobody ever laughs at me.”",
+     "“But there is nobody here,” said Kai.",
+     "“I know,” said Dex. “It is perfect.”"
+    ],
+    [
+     "“Lady Gold gives Button her milk now,” said Kai. “She even sings to her, but she is not very good at it. And all day long, Button looks at the door.”",
+     "“Who does?” asked Dex.",
+     "“Button,” said Kai. “Your hippo.”",
+     "Dex thought about it. He was a friendly boy, and he really tried. “Did I have a hippo?” he said."
+    ],
+    [
+     "“You were singing for her!” said Kai. “It is Button’s song! You sang it to her every night, because she could not sleep without it!”",
+     "“Did I?” said Dex. “That is nice. I thought it was only a song.”",
+     "And he turned back to the empty seats and began again, from the beginning. He was a very good actor. There was just nobody that he was good for."
+    ],
+    [
+     "Kai sat down in the first row, because his legs did not want to stand any more.",
+     "Max looked at the long rows of seats. “I had a shop like this once,” he said. “It was full of the best toys in the city, and nobody ever came. I told myself that it was perfect, too.”"
+    ]
+   ],
+   "stretch": [
+    "hello",
+    "hippo",
+    "myself",
+    "perfect"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-stage-a.webp",
+    "assets/adventures/dark-wizard/mh-stage-a.webp",
+    "assets/adventures/dark-wizard/mh-stage-a.webp",
+    "assets/adventures/dark-wizard/mh-stage-a.webp",
+    "assets/adventures/dark-wizard/mh-stage-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-stage-m1",
+     "prompt": "Why is it so sad that Dex calls it perfect?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Nobody laughs at him, but nobody loves him there either"
+      },
+      {
+       "id": "1",
+       "label": "His suit is not made of real gold"
+      },
+      {
+       "id": "2",
+       "label": "He can’t sing the song without Button"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "seat"
+    },
+    {
+     "id": "mh-stage-m2",
+     "prompt": "What does Dex still have, and what has he lost?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He has the song, but he has lost the reason for it"
+      },
+      {
+       "id": "1",
+       "label": "He has the hippo, but he has lost the song"
+      },
+      {
+       "id": "2",
+       "label": "He has his friends, but he has lost his suit"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mh-stage-m3",
+     "prompt": "How are Max’s shop and Dex’s stage the same?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Both had good things and no friends"
+      },
+      {
+       "id": "1",
+       "label": "Both were full of the best toys in the whole city"
+      },
+      {
+       "id": "2",
+       "label": "Both were in the city near the zoo"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Max’s Bag",
+   "targets": [
+    "stage",
+    "suit",
+    "seat",
+    "singing",
+    "actor",
+    "sweater",
+    "toothbrush",
+    "secretly"
+   ],
+   "pages": [
+    [
+     "Behind the stage there was the next mirror. It got dark, and a tall man in a black coat looked out of it, with a black ring on his hand. All around him, children ran away, and one after the other, all the doors in the street were shut.",
+     "Max’s face went as grey as stone."
+    ],
+    [
+     "“That is Grax,” he said quickly. “That is who I was, and I did many bad things. There. I have said it.”",
+     "The mirror did not move. But the walls did.",
+     "“That can’t be it,” said Artus. “Everybody knows about Grax, so it is not a secret.” And he looked at Max’s little grey bag."
+    ],
+    [
+     "“When we came to see Oren, your bag was next to the door,” said Artus, “and it was full. It is just as full today. You said that you were bringing your tools. But I can see a sweater in it, and I can see a toothbrush. Nobody needs a toothbrush to build a boat.”",
+     "Max put his hand over the bag. Then he took it away again, and he sat down on the edge of the stage."
+    ],
+    [
+     "“I put my things in it every night,” he said.",
+     "“Secretly?” said Kai.",
+     "“Secretly,” said Max, “when the school is asleep. They are all so friendly to me now. But one morning they will wake up and remember who I am, and they will want me to go. I would rather leave before that. I don’t want to hear them say it.”"
+    ],
+    [
+     "“You wanted to leave?” said Kai. His voice was very small. “And not even tell me?”",
+     "“Every night,” said Max.",
+     "“And why didn’t you?”",
+     "Max looked down at his old hands. “Because every morning at nine,” he said, “somebody comes into my room and wants to make a bird.”"
+    ],
+    [
+     "Kai did not say anything. He opened the grey bag. He took out the sweater and put it on the stage, and then the toothbrush, and then a shirt and two socks, all in a row. At the bottom there were only the tools. Kai left those in. Then he took something out of his own pocket. It was the little bird made of wood, the first one that he had ever made. He put it in next to the tools, and he gave the bag back to Max.",
+     "“There,” said Kai. “Now it is a bag for working.”",
+     "And the mirror opened, with a sound like a deep breath."
+    ],
+    [
+     "Max put the bag on his back, took Dex by the hand and walked through the door, and he looked taller than before. Behind them, on the empty stage, there was a sweater with nobody in it."
+    ]
+   ],
+   "stretch": [
+    "bringing",
+    "ring",
+    "taller"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp",
+    "assets/adventures/dark-wizard/mh-stage-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-stage-q1",
+     "prompt": "Max talked about Grax at once. Why did the door not open?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was really hiding something else"
+      },
+      {
+       "id": "1",
+       "label": "He talked much too fast for the mirror"
+      },
+      {
+       "id": "2",
+       "label": "It was not true, because Max was never really Grax"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-stage-q2",
+     "prompt": "What did Artus work out from the bag?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max was always ready to run away"
+      },
+      {
+       "id": "1",
+       "label": "Max was going to build a boat for the children"
+      },
+      {
+       "id": "2",
+       "label": "Max had taken things from Oren"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "toothbrush"
+    },
+    {
+     "id": "mh-stage-q3",
+     "prompt": "Why had Max never left the school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One boy came to him every morning"
+      },
+      {
+       "id": "1",
+       "label": "He did not know the way home"
+      },
+      {
+       "id": "2",
+       "label": "Oren had shut the door and kept the key at night"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "mh-stage-q4",
+     "prompt": "What did Kai want to say with his little bird?",
+     "options": [
+      {
+       "id": "0",
+       "label": "I want you to stay with me"
+      },
+      {
+       "id": "1",
+       "label": "I don’t like the bird any more"
+      },
+      {
+       "id": "2",
+       "label": "You should make more toys"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-wall",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "Tom in the Dark",
+  "place": "The White Room",
+  "families": [
+   "frost-lynx",
+   "velvet-shrew"
+  ],
+  "goal": "Find Tom.",
+  "item": "A wet face",
+  "symbol": "lamp",
+  "intro": "Who is the girl in the glass? Read part 5.",
+  "ending": "You read part 5! Nobody laughed at Jet.",
+  "requires": [
+   "mh-stage"
+  ],
+  "area": "dark-ch102",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Girl in the Glass",
+   "pages": [
+    [
+     "There was a sudden noise. The bell rang and rang, the house turned faster than ever before, and new walls came down on every side. “Jet!” shouted somebody. “Kai!” shouted somebody else.",
+     "When it stopped, Artus was alone with Grandma in a room that was as white as snow. There was no exit. There was only one more mirror."
+    ],
+    [
+     "A little girl looked out of it. She was about four, and her brown hair was as wild as a bush, with a leaf in it. While they watched her, she got older. She was ten, and she was twenty. She was a woman with a child of her own, and then she was a very old woman with a stick. But at every age she had the same bright eyes, and at every age she asked the same question.",
+     "“How is your wing today?” asked the girl in the glass."
+    ],
+    [
+     "Grandma opened her mouth. “It is nothing, dear,” she said. The words came out on their own, just as they had for sixty years.",
+     "Ice began to grow on the mirror.",
+     "“She is not even real,” said Grandma, “and I still can’t say it.” Her lips would not stay still."
+    ],
+    [
+     "“Should I hold your claw?” asked Artus. “I don’t feel anything. But I think it is what people do.”",
+     "“Yes, please, dear,” said Grandma. “That is helping already.”",
+     "So Artus held her claw, and Grandma looked right into the girl’s eyes."
+    ],
+    [
+     "“It hurt,” she said. “It hurt every day, Bramble. When we fell, you laughed, and you did not see what had happened to me, and I was so angry with you! But I never told you. You asked and asked, and I shut the door every time. That was my fault, and not yours.” She had to stop for a moment. “And I loved you, at every age. If I had only one more evening with you, I would tell you all of it, and then I would make us some tea.”"
+    ],
+    [
+     "The ice broke. The old woman in the glass smiled, and she put her hand against the inside of the mirror. And then it was not a mirror any more, but only an open door, with a warming light behind it.",
+     "“Well,” said Grandma, and she dried her glasses on her scarf. “I carried it for sixty years, and it took two minutes to put it down.”",
+     "“Grandma?” said Artus. “Why is my face wet?”",
+     "Grandma looked at him for a long time. “I think that your face remembers something,” she said."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "dried",
+    "fault",
+    "loved",
+    "older",
+    "scarf",
+    "tea"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-wall-a.webp",
+    "assets/adventures/dark-wizard/mh-wall-a.webp",
+    "assets/adventures/dark-wizard/mh-wall-a.webp",
+    "assets/adventures/dark-wizard/mh-wall-a.webp",
+    "assets/adventures/dark-wizard/mh-wall-a.webp",
+    "assets/adventures/dark-wizard/mh-wall-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-wall-m1",
+     "prompt": "When did the ice begin to grow on the mirror?",
+     "options": [
+      {
+       "id": "0",
+       "label": "When Grandma said the same old lie again"
+      },
+      {
+       "id": "1",
+       "label": "When the girl got as old as Grandma"
+      },
+      {
+       "id": "2",
+       "label": "When Artus took Grandma’s claw"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mh-wall-m2",
+     "prompt": "Artus could feel nothing. What did he do right anyway?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He remembered what a good friend does, and did it"
+      },
+      {
+       "id": "1",
+       "label": "He told Grandma what she had to say"
+      },
+      {
+       "id": "2",
+       "label": "He broke the ice on the mirror"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "helping"
+    },
+    {
+     "id": "mh-wall-m3",
+     "prompt": "“It took two minutes to put it down.” What did Grandma find out?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The hiding was much harder than the telling"
+      },
+      {
+       "id": "1",
+       "label": "Bramble had known it all the time and never told her"
+      },
+      {
+       "id": "2",
+       "label": "Sixty years are not a long time"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "story": {
+   "title": "Tom in the Dark",
+   "targets": [
+    "sudden",
+    "lips",
+    "age",
+    "surely",
+    "warming",
+    "exit",
+    "brightly",
+    "helping"
+   ],
+   "pages": [
+    [
+     "Behind the door, the light was soon gone. The next room was so dark that they could not even see the floor.",
+     "At the entrance sat a small brown mouse. It looked into the dark, and it would not go in.",
+     "“That is Tom’s mouse,” said Artus. “Tom? Are you in there?”",
+     "“I am always in here,” said Tom’s voice brightly."
+    ],
+    [
+     "“The mouse is scared,” said Artus, and he walked right past it.",
+     "“Or it is clever,” said Grandma, and she grabbed his arm with both claws.",
+     "Artus took four steps. With the next one, his foot came down on nothing. There was no floor! He hung over a hole that had no bottom, and only Grandma held him.",
+     "“That is interesting,” said Artus, and he looked down between his boots.",
+     "“I am so glad that I am afraid for two,” said Grandma. She pulled him back, and all her legs shook."
+    ],
+    [
+     "Now they went on their knees, and they put a hand on the floor before every step. And there, right at the edge of the hole, sat Tom. His legs hung over it, and he was happily moving his feet up and down in the dark.",
+     "His hands were as cold as ice, and his lips were blue. Artus began helping him and warming them between his own hands, because he remembered that people do that, too.",
+     "“How long have you been in here?” he asked.",
+     "“I don’t know,” said Tom. “It is always the same time here.”"
+    ],
+    [
+     "“Your mouse is waiting for you at the door,” said Artus.",
+     "“Do I have a mouse?” said Tom.",
+     "Artus picked him up and put him on his back.",
+     "“I can walk by myself,” said Tom. “I am not scared.”",
+     "“I know,” said Artus. “That is why I am carrying you.” He was not sad about it. But when I have my fear back, he thought, I will surely be very sad about this. And he put it on a list in his head."
+    ],
+    [
+     "“There is surely an exit,” said Grandma. “But I can’t even see my own claws.”",
+     "Then there was a sudden green light. It was a thin line at the bottom of a wall, so there had to be a door! And behind the door there was a voice.",
+     "“Is somebody in there?” called Jet. “It says SAY IT on this side! I have been standing here for an hour!”",
+     "“Then say it!” shouted Artus.",
+     "It got quiet behind the door."
+    ],
+    [
+     "“You will laugh at me,” said Jet.",
+     "“I can’t laugh,” said Artus. “I have no feelings.”",
+     "“But Grandma can.”",
+     "“I won’t, dear,” said Grandma.",
+     "“I am afraid of the dark,” said Jet very fast. “I have always been afraid of it. I am as big as a house, and I am afraid of the dark! I don’t sleep on the roof because I am so wild. I sleep there because of the stars.”"
+    ],
+    [
+     "And the door opened. There stood Jet, with a green fire burning brightly on his nose, and he was very red. For a red dragon, that is not easy. In the green light they could see how big the hole was, and everybody took a step back. Only Artus and Tom did not.",
+     "“But you did the turns in the dark,” said Artus slowly. “A hundred and six of them. All alone.”",
+     "“I know,” said Jet. “It was terrible.”",
+     "Nobody laughed. Artus put that on the list in his head, too. It was getting long.",
+     "“There are a lot of us,” said Kai, and he held up his hand. And after a moment, so did Max."
+    ]
+   ],
+   "stretch": [
+    "burning",
+    "claws",
+    "interesting",
+    "knees",
+    "line",
+    "moving",
+    "myself",
+    "past",
+    "shook",
+    "standing",
+    "terrible",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-wall-b.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp",
+    "assets/adventures/dark-wizard/mh-wall-d.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-wall-q1",
+     "prompt": "The mouse did not want to go in. What did it know?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was dangerous in there"
+      },
+      {
+       "id": "1",
+       "label": "Tom did not like it any more"
+      },
+      {
+       "id": "2",
+       "label": "There was no food for it in the dark"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-wall-q2",
+     "prompt": "How did they find the exit?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Jet’s light came in under it"
+      },
+      {
+       "id": "1",
+       "label": "The mouse ran right to it"
+      },
+      {
+       "id": "2",
+       "label": "Tom had seen it when he came in"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "exit"
+    },
+    {
+     "id": "mh-wall-q3",
+     "prompt": "Jet said that he was afraid of the dark. What does that tell us about his training?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It took even more courage than we thought"
+      },
+      {
+       "id": "1",
+       "label": "He only did it by day"
+      },
+      {
+       "id": "2",
+       "label": "He told a lie about the hundred and six turns"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    },
+    {
+     "id": "mh-wall-q4",
+     "prompt": "Why did Kai and Max put up their hands?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They were afraid of the dark, too"
+      },
+      {
+       "id": "1",
+       "label": "They had a question about the dark"
+      },
+      {
+       "id": "2",
+       "label": "They wanted to stop the green fire on Jet’s nose"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-loud",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "The Last Door",
+  "place": "The Centre",
+  "families": [
+   "drum-woodpecker",
+   "echo-lizard"
+  ],
+  "goal": "Open the last door.",
+  "item": "A very big voice",
+  "symbol": "stone",
+  "intro": "The last door wants something louder. Read part 6.",
+  "ending": "You read part 6! Merry has Artus’s bottle.",
+  "requires": [
+   "mh-wall"
+  ],
+  "area": "dark-ch103",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Last Door",
+   "pages": [
+    [
+     "There was one thing that Artus’s puzzle had never done. It had never been full of children. They sat in room after room, all smiling, and all of them came along, because it was all the same to them.",
+     "For every door, somebody had to say something. Pip said that he had never liked Gus’s apple soup. Grandma said that it was she who always ate the last biscuit. Jet said so many things that Grandma asked him to stop.",
+     "In the end there were forty three children, and the floor under their feet stood still.",
+     "“This is the centre,” said Artus. “The centre never moves. So that must be the last door.”"
+    ],
+    [
+     "It was as high as a tower. There was no mirror on it, and there was only one word: LOUDER.",
+     "And it was already so loud in there! All the music of the fair came together in that one room, all the bells and the drums, and the ringing was so strong that it hurt. They had to put their hands over their ears. Hearing each other was almost not possible."
+    ],
+    [
+     "Pip tried it first, and then Max, and then Grandma and Jet. They stood in front of the door, shouting everything that they could think of. The door did not even shake.",
+     "Kai stood behind them all. He had never liked shouting. But everybody had said a hard thing by now, everybody but him, and he knew that this door was his."
+    ],
+    [
+     "“It is my fault,” he said bravely. But he said it very softly.",
+     "“What?” shouted Jet.",
+     "Kai said it again. It was not any louder.",
+     "“Kai says hello!” shouted Dex, and he waved to the others."
+    ],
+    [
+     "And that was too much. Kai thought of Oren, who had walked up to a door and had not given himself any time. He shut his eyes. He took all the air that was in the room. And then he let it out.",
+     "“I KNEW!” shouted Kai. “I knew it on the first night! I went to Lady Gold’s door, and I did NOT KNOCK! I was afraid of what she would think of me, so I said nothing! And Dex forgot Button, and Artus gave away the best thing that he had, and Jet’s wing burned! AND I KNEW!”"
+    ],
+    [
+     "The music stopped. The ringing stopped. In every room of the house, from one end to the other, the mirrors broke, and it sounded like rain. Then everything was silent.",
+     "Kai put both his hands over his mouth. “Was that me?” he whispered.",
+     "“That was you,” said Max. “We needed you, Kai.”"
+    ],
+    [
+     "Kai waited for somebody to be angry with him.",
+     "“I knew it too,” said Artus. “You told me, and I said that it was only a fair. And I saw your red ears on the stairs, and I did not ask.”",
+     "“I saw that Dex was not himself any more,” said Max. “I thought that somebody else would say it.”",
+     "“So none of us knocked,” said Kai slowly. He thought about that. It was still heavy, but it was not so heavy when they all carried it.",
+     "And the last door fell over, flat on its back, with a great big CRASH."
+    ]
+   ],
+   "stretch": [
+    "crash",
+    "drums",
+    "fair",
+    "fault",
+    "hello",
+    "knocked",
+    "possible",
+    "tower",
+    "waved"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-loud-a.webp",
+    "assets/adventures/dark-wizard/mh-loud-a.webp",
+    "assets/adventures/dark-wizard/mh-loud-a.webp",
+    "assets/adventures/dark-wizard/mh-loud-a.webp",
+    "assets/adventures/dark-wizard/mh-loud-a.webp",
+    "assets/adventures/dark-wizard/mh-loud-c.webp",
+    "assets/adventures/dark-wizard/mh-loud-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-loud-m1",
+     "prompt": "Why was it so easy to take the children along?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They did not care where they were"
+      },
+      {
+       "id": "1",
+       "label": "They wanted to go home to their families"
+      },
+      {
+       "id": "2",
+       "label": "They were afraid of the mirrors"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-loud-m2",
+     "prompt": "What made Kai shout in the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Again, nobody had heard him"
+      },
+      {
+       "id": "1",
+       "label": "Dex had said something bad about him"
+      },
+      {
+       "id": "2",
+       "label": "Oren had told him that he should shout as loud as he can"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "hearing"
+    },
+    {
+     "id": "mh-loud-m3",
+     "prompt": "How did the others help Kai when he waited for somebody to be angry?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They told him that they had made the same mistake"
+      },
+      {
+       "id": "1",
+       "label": "They told him that he had done nothing wrong"
+      },
+      {
+       "id": "2",
+       "label": "They said that they would knock for him"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "story": {
+   "title": "Ten Thousand Names",
+   "targets": [
+    "centre",
+    "louder",
+    "shouting",
+    "ringing",
+    "hearing",
+    "bravely",
+    "sounded",
+    "needed"
+   ],
+   "pages": [
+    [
+     "“I have quite a big voice,” said Kai. It sounded a bit rough now. He was so surprised about it that he said it again, because he liked hearing it.",
+     "And bravely he went first, over the flat door and into the big tent."
+    ],
+    [
+     "There they were. The shelves went up into the dark, and on them stood ten thousand bottles, and in every bottle something black went round and round. Now that the music was over, they could hear them. It was a soft, soft whispering, like leaves in the night.",
+     "“They all sound so lonely,” said Jet."
+    ],
+    [
+     "“Look for the names,” said Artus.",
+     "Tom’s bottle was very small, and Mila’s was on the shelf next to it. For the one that said DEX, they needed Pip, because it was very high up, and it was heavy. There was a bottle that said KAI, too. It was clean and new, and there was nothing in it.",
+     "“It is empty,” said Jet.",
+     "“And it will stay empty,” said Kai, quite loudly.",
+     "But they could not find the one that said ARTUS."
+    ],
+    [
+     "In the last corner stood a bottle that was as tall as a man, and it was covered with ice. The storm bird had found it first. It sat on top of the bottle and would not come away.",
+     "Artus brushed the ice off with his hand. The name on it had only four letters: VORN.",
+     "Nobody said anything for a moment.",
+     "“So he was not born cold,” said Pip quietly."
+    ],
+    [
+     "“Oh,” said Grandma.",
+     "She was standing in front of the oldest shelf, right at the bottom, with a very small bottle in her claw. It was grey with dust, and she cleaned it with her scarf. There was hardly any black in it. It was almost all gold, and the light of it went right up into Grandma’s face.",
+     "Nobody had to ask her what the name on it was."
+    ],
+    [
+     "“Please put that back,” said somebody behind them.",
+     "Merry stood in the door of the tent, with his tall red hat on his head and the little grey box under his arm. And in his hand he had a bottle that said ARTUS."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "cleaned",
+    "scarf",
+    "shelves",
+    "standing",
+    "storm",
+    "whispering"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-loud-b.webp",
+    "assets/adventures/dark-wizard/mh-loud-b.webp",
+    "assets/adventures/dark-wizard/mh-loud-b.webp",
+    "assets/adventures/dark-wizard/mh-loud-b.webp",
+    "assets/adventures/dark-wizard/mh-loud-b.webp",
+    "assets/adventures/dark-wizard/mh-loud-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-loud-q1",
+     "prompt": "They needed Pip for one of the bottles. Who else learned that Pip is needed?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Pip himself, who had not believed it"
+      },
+      {
+       "id": "1",
+       "label": "Merry, who was hiding behind the shelf"
+      },
+      {
+       "id": "2",
+       "label": "Mila, who knows everything"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "needed"
+    },
+    {
+     "id": "mh-loud-q2",
+     "prompt": "Why is Kai’s bottle there, when he never gave his fear away?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Merry was sure that he would do it"
+      },
+      {
+       "id": "1",
+       "label": "Merry had taken his fear in the night"
+      },
+      {
+       "id": "2",
+       "label": "Kai had put it there himself on the very first night"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "mh-loud-q3",
+     "prompt": "“So he was not born cold.” What does Pip understand about Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He got so cold without his fear"
+      },
+      {
+       "id": "1",
+       "label": "Vorn has always been a bad dragon"
+      },
+      {
+       "id": "2",
+       "label": "Vorn put the ice there to hide his name"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mh-loud-q4",
+     "prompt": "Whose bottle did Grandma find? How do you know?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Bramble’s. It made Grandma’s face shine"
+      },
+      {
+       "id": "1",
+       "label": "Her own. It was the oldest bottle on the whole shelf"
+      },
+      {
+       "id": "2",
+       "label": "Tom’s. It was very small"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "mh-merry",
+  "campaign": "mirror-house",
+  "voiceSet": "dark-wizard",
+  "name": "A Present for Bramble",
+  "place": "Merry’s Tent",
+  "families": [
+   "briar-bat",
+   "glow-jellyfish"
+  ],
+  "goal": "Talk to Merry.",
+  "item": "A bottle that is not broken",
+  "symbol": "chest",
+  "intro": "Grandma knows that face. Read the end of chapter 21.",
+  "ending": "You finished chapter 21! All the fears are out.",
+  "requires": [
+   "mh-loud"
+  ],
+  "finale": true,
+  "area": "dark-ch104",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "A Present for Bramble",
+   "pages": [
+    [
+     "Merry did not look angry. He looked like a boy who has a very hard puzzle.",
+     "“Why do you want them back?” he asked. “They are heavy, and they hurt. I carry them so that the children don’t have to. Is that not kind?”",
+     "Nobody had an answer ready, because it was a real question."
+    ],
+    [
+     "“You trapped the children in here,” said Kai.",
+     "“I keep them safe,” said Merry. “People who are not afraid walk over the edge of things. I lost some of them that way, in the first years. So I built the house.”",
+     "“And you?” asked Artus. “Could you open one of its doors?”",
+     "Merry thought about it for a while. “No,” he said, and he sounded surprised. “I could not.”"
+    ],
+    [
+     "“Dex loved a little hippo,” said Kai. “You took that from him, too.”",
+     "“I only took his fear,” said Merry.",
+     "“It is the same thing,” said Kai. “It is just the other side of it.”",
+     "The bottles on Merry’s coat rang a little, all by themselves. “The gold,” he said slowly. “I have always wondered about the gold.”"
+    ],
+    [
+     "Grandma came closer. She looked at Merry over her glasses. She looked at his nose and at his ears, and at the brown hair that came out from under his hat on every side, like a bush.",
+     "“First the name, and now the face,” she said. “I saw it every day, in a picture next to her bed. You are Bramble’s big brother. You went away when she was little. She got older and older, and you did not. Not by one day.”"
+    ],
+    [
+     "It was very still in the tent.",
+     "“I had a sister,” said Merry. He said it like somebody who finds an old toy. “She had leaves in her hair.”",
+     "“There was one bad night,” said Grandma. “She never told me much about it. She was outside in the dark, and she called you.”",
+     "“I don’t remember that,” said Merry.",
+     "“I think that it is in the box,” said Artus. “You put it in there, and after that, nothing about you could change.”"
+    ],
+    [
+     "Merry held the grey box so tight that his hands went white.",
+     "“She was scared of everything after that night,” he said. “I wanted her never to be scared again. So I came back one summer, and I made her a present. I put her fear into a bottle. And she laughed! She laughed the whole day!” He looked at Grandma, and he looked very young. “Was it a good present?”",
+     "“No, dear,” said Grandma softly. “It was the wrong present. But I think that you gave it to her because you loved her. And I have never heard anything so sad.”"
+    ]
+   ],
+   "stretch": [
+    "hippo"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-merry-a.webp",
+    "assets/adventures/dark-wizard/mh-merry-a.webp",
+    "assets/adventures/dark-wizard/mh-merry-a.webp",
+    "assets/adventures/dark-wizard/mh-merry-a.webp",
+    "assets/adventures/dark-wizard/mh-merry-a.webp",
+    "assets/adventures/dark-wizard/mh-merry-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-merry-m1",
+     "prompt": "Why did Merry build the House of Mirrors?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He wanted to keep the children from getting hurt"
+      },
+      {
+       "id": "1",
+       "label": "He wanted to have the children all to himself"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to hide his bottles from Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-merry-m2",
+     "prompt": "Merry could not open one of his own doors. What does that show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He is trapped by his own trick, too"
+      },
+      {
+       "id": "1",
+       "label": "He has lost the key to his box"
+      },
+      {
+       "id": "2",
+       "label": "He is afraid of the dark"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "mh-merry-m3",
+     "prompt": "Fear and love are two sides of the same thing. Which story shows that best?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Dex lost his fear and forgot Button"
+      },
+      {
+       "id": "1",
+       "label": "Jet ate three cakes and said nothing"
+      },
+      {
+       "id": "2",
+       "label": "Mila wrote nine hundred answers and never checked them"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "loved"
+    }
+   ]
+  },
+  "story": {
+   "title": "Crash",
+   "targets": [
+    "older",
+    "pulling",
+    "slipped",
+    "knocked",
+    "gathered",
+    "height",
+    "escaped",
+    "loved"
+   ],
+   "pages": [
+    [
+     "“It is hers,” said Merry, “and it has to go back on the shelf. Everything has its place.” He put out his hand and took hold of the little bottle.",
+     "Grandma did not let go.",
+     "“Please,” said Merry.",
+     "“No,” said Grandma. It was a very good no. It had been waiting for sixty years."
+    ],
+    [
+     "So there they stood, pulling at one small bottle, an old, old dragon and an old, old boy, and they would not stop pulling.",
+     "Then Merry’s foot slipped, only a little. The box slipped out from under his arm. He wanted to catch it, and his elbow knocked against the first shelf."
+    ],
+    [
+     "The shelf had the height of a tree, and at that height, a small knock is enough. It moved. It seemed to think about it for a while. Then, very slowly, it fell over and knocked against the second shelf, and the second shelf fell against the third.",
+     "“Run!” said Max.",
+     "CRASH! went the shelves, one after another, down the whole long tent. CRASH! CRASH! CRASH! And pop, pop, pop, pop went ten thousand corks."
+    ],
+    [
+     "When it was over, they lay on the ground under Pip’s wings. There was glass everywhere, but nobody was hurt. Grandma still held the small bottle tight in her claw.",
+     "Out of the biggest bottle, a cold wind had escaped, and out of all the others, the smoke had escaped. But the smoke did not blow away. It gathered. It came out of every corner, whispering, and it ran together, like rain that runs into a river."
+    ],
+    [
+     "First it had a back, and then it had legs. Then it had a head, and the head went up and up, until the tent broke open over it like an egg. And one after the other, all the red and gold lights of the fair went out.",
+     "Nobody could breathe. Only the children with the silver tickets gathered around, because they wanted to have a better look.",
+     "“That is a big one,” said Tom from Artus’s back."
+    ],
+    [
+     "The beast turned its head. It had ten thousand eyes. And it began to cry, in ten thousand voices.",
+     "Something small rolled over the grass, and it stopped at Artus’s boot. It was a bottle, and it was not broken. The smoke in it went round and round a thin line of gold.",
+     "And on it was his name."
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "blow",
+    "claw",
+    "corks",
+    "crash",
+    "elbow",
+    "fair",
+    "line",
+    "pop",
+    "shelves",
+    "waiting",
+    "whispering"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/mh-merry-b.webp",
+    "assets/adventures/dark-wizard/mh-merry-b.webp",
+    "assets/adventures/dark-wizard/mh-merry-b.webp",
+    "assets/adventures/dark-wizard/mh-merry-b.webp",
+    "assets/adventures/dark-wizard/mh-merry-d.webp",
+    "assets/adventures/dark-wizard/mh-merry-d.webp"
+   ],
+   "questions": [
+    {
+     "id": "mh-merry-q1",
+     "prompt": "“It had been waiting for sixty years.” What had been waiting?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The “no” that Grandma never said"
+      },
+      {
+       "id": "1",
+       "label": "The little bottle, which wanted to go back on the shelf"
+      },
+      {
+       "id": "2",
+       "label": "Merry’s old box"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "mh-merry-q2",
+     "prompt": "How did it happen that all the bottles broke?",
+     "options": [
+      {
+       "id": "0",
+       "label": "One shelf fell against the next one"
+      },
+      {
+       "id": "1",
+       "label": "The beast hit the shelves with its tail"
+      },
+      {
+       "id": "2",
+       "label": "Grandma was so angry that she threw her bottle at the shelf"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "knocked"
+    },
+    {
+     "id": "mh-merry-q3",
+     "prompt": "Where did the beast come from?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was made of all the fears that got out"
+      },
+      {
+       "id": "1",
+       "label": "It had lived behind the tent all the time"
+      },
+      {
+       "id": "2",
+       "label": "It came out of Merry’s grey box"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "mh-merry-q4",
+     "prompt": "Why is the last bottle so important for Artus?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His fear and the gold are in it"
+      },
+      {
+       "id": "1",
+       "label": "It is the only one that is big enough for the beast"
+      },
+      {
+       "id": "2",
+       "label": "He can catch the beast in it"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-cork",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "One Bottle",
+  "place": "The Broken Fair",
+  "families": [
+   "lantern-wisp",
+   "hollow-owl"
+  ],
+  "goal": "Take the fear back.",
+  "item": "A cork from a small bottle",
+  "symbol": "stone",
+  "intro": "Artus can’t hear the beast. Read part 1 of chapter 22.",
+  "ending": "You read part 1! Until Thursday.",
+  "requires": [],
+  "area": "dark-ch105",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "One Bottle",
+   "pages": [
+    [
+     "The beast stood over the broken fair, as black as the space between the stars.",
+     "Pip took a deep breath and let out the biggest fire of his life. The beast ate it, and it got larger.",
+     "“Run!” shouted Max, and they all ran to the other side of the island. The beast came after them, and it got larger still."
+    ],
+    [
+     "“Stop it, all of you,” said Artus. “I will do it, because I am not afraid.” He picked up a long piece of wood, walked right up to the beast and hit it on the foot. When that did not help, he kicked it. “Now my foot is sore,” he said.",
+     "The beast grew by the height of a house.",
+     "“That is interesting,” said Artus. “Fighting makes it larger, and running makes it larger, too.”"
+    ],
+    [
+     "“Stop fighting it, Artus!” cried Kai. “It is talking! Can’t you hear it?”",
+     "Artus listened. He could see ten thousand mouths, and they were all whispering something, but he heard nothing at all.",
+     "Now that was a problem. A detective can work without feelings. But he can’t work if he is the only one who hears nothing."
+    ],
+    [
+     "Something touched his boot. It was the bottle with his name on it.",
+     "“Don’t,” said Merry. He sat on the ground with glass in his hair, and he held his grey box in his arms. “You will feel all of it at once, with that thing right in front of you! That is a very bad choice.”",
+     "Artus looked at Grandma, and then he looked at Jet. Nobody told him what to do.",
+     "“It is your choice,” said Jet. “I will not be angry if you don’t.”"
+    ],
+    [
+     "Artus picked up the bottle. It was not brave of him, because you can’t be brave when you are not afraid. The brave part would come after that.",
+     "“I made a promise,” he said, “and Kai has it in writing.”",
+     "And he pulled out the cork."
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "cork",
+    "detective",
+    "fair",
+    "interesting",
+    "listened",
+    "touched"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-cork-a.webp",
+    "assets/adventures/dark-wizard/af-cork-a.webp",
+    "assets/adventures/dark-wizard/af-cork-a.webp",
+    "assets/adventures/dark-wizard/af-cork-a.webp",
+    "assets/adventures/dark-wizard/af-cork-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-cork-m1",
+     "prompt": "What did Artus find out about the beast?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Fighting and running both help it to grow"
+      },
+      {
+       "id": "1",
+       "label": "It is afraid of long pieces of wood"
+      },
+      {
+       "id": "2",
+       "label": "It only gets larger when Pip makes a very big fire"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "larger"
+    },
+    {
+     "id": "af-cork-m2",
+     "prompt": "Why did Artus need to hear the voices?",
+     "options": [
+      {
+       "id": "0",
+       "label": "To find out what the beast wanted"
+      },
+      {
+       "id": "1",
+       "label": "To find out which of the bottles was his own"
+      },
+      {
+       "id": "2",
+       "label": "To find out how he could fight the beast better"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "af-cork-m3",
+     "prompt": "“The brave part would come after that.” Why only then?",
+     "options": [
+      {
+       "id": "0",
+       "label": "First he had to have his fear back"
+      },
+      {
+       "id": "1",
+       "label": "First he had to rest his sore foot"
+      },
+      {
+       "id": "2",
+       "label": "First he had to ask Grandma"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "It All Comes Back",
+   "targets": [
+    "fighting",
+    "larger",
+    "kicked",
+    "whispering",
+    "choice",
+    "forgotten",
+    "knee",
+    "sore"
+   ],
+   "pages": [
+    [
+     "First it was only cold, like a wet hand on the back of his neck.",
+     "Then it all came at once. The Long Drop! The white, with nothing under him! Artus screamed. And the hole that had no bottom! He had looked down into it and said that it was INTERESTING! And the beast! It was so big, and he had KICKED it! He thought of Tom’s cold hands. He thought of Button at the door. His whole long list came back, and now he felt all of it."
+    ],
+    [
+     "And then, behind the fear, came the gold, and he had forgotten how strong it was.",
+     "He saw a long line in the mud, and a saddle that was so clean that you could see your face in it. He saw his own words on the green cloud, and how they hit Jet, one after another. He saw a burned wing under a white sheet. Did we win? he had asked. Jet was lying there in the grass, and he had asked if they had won!",
+     "Artus fell down on one knee, and then on the other knee. He made a sound that was not a word."
+    ],
+    [
+     "Something large and warm came down around him. It was Jet’s good wing.",
+     "It was dark in there, and it had the smell of honey and smoke. Outside, the beast was still whispering, but under the wing there were only the two of them.",
+     "“Jet,” said Artus. His eyes were so sore from crying that he could hardly see. “I have to say it again.”",
+     "“You don’t have to do it now,” said Jet.",
+     "“Yes, I do,” said Artus. “Now I am afraid. I have not forgotten what I promised.”"
+    ],
+    [
+     "“It was me,” he said, and his whole body shook. “I was scared, so I closed my eyes, and I let go. And then I was ashamed. I thought that you would not want me any more if you knew, so I let you think that it was your fault. I saw how tired you were, and I saw your poor wings, and I still did not tell you. And when you asked me so softly, I shouted at you in front of everybody. And you put your wing in front of me anyway.” He had to stop, because he had no breath left. “I am sorry, Jet. I am so, so sorry.”"
+    ],
+    [
+     "Jet did not say anything for a while. On the bridge, Artus had not cared what Jet would say. Now he cared so much that he could not breathe.",
+     "“You told me the same thing two days ago,” said Jet at last. “The words were the same. But that time they were empty, and this time you are in them.”",
+     "“Are you still angry?”",
+     "“Yes,” said Jet. “I think I will be angry until Thursday.” And he put his big head down on Artus’s hair. “And I am your friend. Grandma says that they can sit on one chair.”"
+    ],
+    [
+     "Artus had never felt so bad in all his life, and he had never been so glad to feel it. The empty room inside him was full again, right up to the roof, so full that the door would not shut.",
+     "He put both arms around Jet’s neck, and he held on."
+    ]
+   ],
+   "stretch": [
+    "ashamed",
+    "beast",
+    "cared",
+    "fault",
+    "interesting",
+    "line",
+    "lying",
+    "neck",
+    "poor",
+    "promised",
+    "saddle",
+    "screamed",
+    "shook",
+    "smell",
+    "sorry"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-cork-b.webp",
+    "assets/adventures/dark-wizard/af-cork-b.webp",
+    "assets/adventures/dark-wizard/af-cork-b.webp",
+    "assets/adventures/dark-wizard/af-cork-b.webp",
+    "assets/adventures/dark-wizard/af-cork-b.webp",
+    "assets/adventures/dark-wizard/af-cork-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-cork-q1",
+     "prompt": "What came back right behind the fear?",
+     "options": [
+      {
+       "id": "0",
+       "label": "How much he loves Jet, and how much he had hurt him"
+      },
+      {
+       "id": "1",
+       "label": "How much he wanted to win the race"
+      },
+      {
+       "id": "2",
+       "label": "How angry he was with Merry"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "af-cork-q2",
+     "prompt": "“This time you are in them.” What does Jet want to say?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Now you really feel what you are telling me"
+      },
+      {
+       "id": "1",
+       "label": "Now you are telling me something that I did not know"
+      },
+      {
+       "id": "2",
+       "label": "Now you are speaking loudly enough"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "af-cork-q3",
+     "prompt": "What sits together on Jet’s “one chair”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Being angry and being a friend"
+      },
+      {
+       "id": "1",
+       "label": "Artus and Grandma"
+      },
+      {
+       "id": "2",
+       "label": "The fear in the beast and the fear in the bottle"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "af-cork-q4",
+     "prompt": "Why was Artus glad, when he felt so bad?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He could care about his friend again"
+      },
+      {
+       "id": "1",
+       "label": "He knew that Jet was not angry any more"
+      },
+      {
+       "id": "2",
+       "label": "He had found a warm place to sleep"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "forgotten"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-horses",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "What the Beast Said",
+  "place": "Over the Dark Sea",
+  "families": [
+   "wind-fish",
+   "star-manta"
+  ],
+  "goal": "Bring the children home.",
+  "item": "Forty horses made of wood",
+  "symbol": "water",
+  "intro": "The beast is talking. Read part 2.",
+  "ending": "You read part 2! Somebody has to go first.",
+  "requires": [
+   "af-cork"
+  ],
+  "area": "dark-ch106",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "What the Beast Said",
+   "pages": [
+    [
+     "Artus put his head out from under the wing. His knees shook, because the beast was right over them. But now he could hear it.",
+     "It did not roar. It had ten thousand small voices, and they were all whispering at the same time.",
+     "“Where is my bed?” said one of them. “Who will leave the light on?” said another. And a big, sad one said, “Where is Dex? I was Dex’s.”"
+    ],
+    [
+     "“It is not after us,” said Artus slowly. “It is lost! They are all lost, and they are searching for their people. They only want to go home!”",
+     "“But Dex is standing right there,” said Kai.",
+     "And so he was. A long black arm came out of the beast and reached for him, very carefully. “Dex?” it whispered. “It is me.”",
+     "“There are a lot of flies here,” said Dex, and he waved it away. He had not heard a word."
+    ],
+    [
+     "The beast looked at every child on the island, and not one of them looked back. Then it put up its head. Far away, at the other end of the sky, there was one tiny yellow light. The beast jumped, and off it went, racing across the stars like a black river.",
+     "“That light is the school!” said Jet.",
+     "“Then we have to get there, too,” said Artus, “and we have to bring the children with us. The fears and their people belong together. And somebody has to help them listen.”"
+    ],
+    [
+     "“Forty three children,” said Max. “They won’t fit in the cart.” He looked around the broken fair. The wheel was down, and the tents were flat. But in the middle stood the horses made of wood, and they had always run on nothing but air.",
+     "Max opened his bag. “They can be fixed,” he said. “I need ten minutes, and I need somebody who understands them.”",
+     "Everybody looked at Merry, who was still sitting in the glass."
+    ],
+    [
+     "“Why would you want me?” asked Merry.",
+     "“Do you know how the horses work?” asked Kai.",
+     "“I have been travelling with them for a hundred years,” said Merry. “We never stopped travelling.”",
+     "“That is why,” said Kai, and he gave him his hand. “And because nobody should sit here all alone.”",
+     "Merry looked at the hand for so long that Max had already fixed the first horse. Then he took it."
+    ],
+    [
+     "And so they went home. Forty horses, red and gold and white, were racing over the dark sea with laughing children on their backs. Merry was leading them. He was very good at leading horses, and his long coat flew out behind him. The last horse had only three legs, because there had been no time for the other one."
+    ],
+    [
+     "Pip carried the cart. Artus sat in it next to Jet, and there was nothing under them but black water. His face was as white as milk, and he held on to Jet with both hands, so hard that it hurt.",
+     "Jet did not say anything about it. But he felt it all the way home, and he had never felt anything so nice."
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "cart",
+    "fair",
+    "fit",
+    "roar",
+    "shook",
+    "standing",
+    "waved"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-horses-a.webp",
+    "assets/adventures/dark-wizard/af-horses-a.webp",
+    "assets/adventures/dark-wizard/af-horses-a.webp",
+    "assets/adventures/dark-wizard/af-horses-a.webp",
+    "assets/adventures/dark-wizard/af-horses-a.webp",
+    "assets/adventures/dark-wizard/af-horses-c.webp",
+    "assets/adventures/dark-wizard/af-horses-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-horses-m1",
+     "prompt": "Why did the beast go racing to the school?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was looking for its people"
+      },
+      {
+       "id": "1",
+       "label": "It wanted to eat the towers and the roofs"
+      },
+      {
+       "id": "2",
+       "label": "Merry had told it that the children were there"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "racing"
+    },
+    {
+     "id": "af-horses-m2",
+     "prompt": "Why did Kai want Merry to come with them?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They needed him, and he should not be alone"
+      },
+      {
+       "id": "1",
+       "label": "They wanted to give him to Lady Gold"
+      },
+      {
+       "id": "2",
+       "label": "They did not trust him alone with the bottles"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "af-horses-m3",
+     "prompt": "Artus held on so hard that it hurt. Why did Jet like it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had missed those two hands"
+      },
+      {
+       "id": "1",
+       "label": "It kept his wing warm"
+      },
+      {
+       "id": "2",
+       "label": "It showed him how strong Artus was after the fair"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "story": {
+   "title": "Louder Than the Storm",
+   "targets": [
+    "fixed",
+    "travelling",
+    "racing",
+    "searching",
+    "spreading",
+    "battle",
+    "arrived",
+    "leading"
+   ],
+   "pages": [
+    [
+     "The sun was just coming up when they arrived, and there was a battle over the school.",
+     "The beast lay on the towers like a black mountain. It was spreading over the roofs and down into every yard. Lady Gold and Oren and all the teachers stood on the bridge with their staffs in the air. Blue fire flew, and red fire flew. The old green dragon went round and round the beast and bit it again and again.",
+     "And with every hit, it grew."
+    ],
+    [
+     "Families had arrived from everywhere. They had seen the black thing in the sky from far away. Now they came in flying boats and flying carts, shouting and looking for their children. The fear was spreading even faster than the beast.",
+     "“They have to stop!” said Artus. “Somebody has to tell them!”",
+     "But who could be louder than a battle?"
+    ],
+    [
+     "They all looked at Kai, and Kai went white.",
+     "There were hundreds of people down there, wizards and mothers and fathers. Most of them knew very well who had cut the Sky Stone. That boy again, they would think.",
+     "Don’t give yourself any time, thought Kai. He stood up on his horse, right behind Merry, and he took all the air that was in the sky.",
+     "“STOP!”"
+    ],
+    [
+     "It went over the towers like a bell, and a window broke. Everybody stopped. Even the beast stopped, and it turned ten thousand eyes to a small boy with big ears.",
+     "“Lady Gold!” called Kai. “I should have knocked on your door!”",
+     "“Is this really the best time for that, Kai?” called Lady Gold."
+    ],
+    [
+     "“YES!” shouted Kai. “I knew about the fair on the first night, and I did not tell you, because I was afraid of what you would think! And you must stop fighting this thing, because it is not a monster! It is US! It is everything that we did not want to feel! It is only searching for its people, and it gets bigger every time you hit it!”"
+    ],
+    [
+     "“It is not me,” said a father with a big sword and a big beard. “I am not afraid of anything.”",
+     "Merry looked at him from his horse. “You were seven,” he said, “and you had a blue hat. It was spiders.”",
+     "The father’s face got very red. “Oh,” he said. “That fair.” And all over the bridge, other big people began to look at their shoes."
+    ],
+    [
+     "Then Lady Gold put her staff down on the ground, very slowly, and Oren put his down next to it. One by one, all the fires went out.",
+     "The beast sat down in the school yard. It was still as high as a hill, but for the first time, it did not grow.",
+     "“And now?” asked the father with the sword.",
+     "“Now,” said Kai, “somebody has to go first.”",
+     "It got so quiet that you could hear the flags."
+    ]
+   ],
+   "stretch": [
+    "beard",
+    "beast",
+    "carts",
+    "fair",
+    "staff",
+    "staffs",
+    "towers",
+    "yourself"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp",
+    "assets/adventures/dark-wizard/af-horses-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-horses-q1",
+     "prompt": "Why was the battle such a bad idea?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Every hit made the beast bigger"
+      },
+      {
+       "id": "1",
+       "label": "The teachers hit the towers with their fire"
+      },
+      {
+       "id": "2",
+       "label": "The beast was too fast for the dragon"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "battle"
+    },
+    {
+     "id": "af-horses-q2",
+     "prompt": "What was so hard for Kai when he shouted?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had to do it in front of people who knew his mistake"
+      },
+      {
+       "id": "1",
+       "label": "He had to do it without waking the children"
+      },
+      {
+       "id": "2",
+       "label": "He had to do it on a horse with three legs"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "af-horses-q3",
+     "prompt": "What does Kai want to say with “It is US”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The beast is made of our own fears"
+      },
+      {
+       "id": "1",
+       "label": "The beast looks just like one of us"
+      },
+      {
+       "id": "2",
+       "label": "The beast wants to be our friend"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "af-horses-q4",
+     "prompt": "How did Merry know about the spiders?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The father was at his fair when he was a boy"
+      },
+      {
+       "id": "1",
+       "label": "He could hear the father’s voice in the beast"
+      },
+      {
+       "id": "2",
+       "label": "The father had told Kai about it"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-tom",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "Three Hard Words",
+  "place": "The School Yard",
+  "families": [
+   "snow-owl",
+   "velvet-shrew"
+  ],
+  "goal": "Go first.",
+  "item": "A pencil",
+  "symbol": "book",
+  "intro": "Who will be first? Read part 3.",
+  "ending": "You read part 3! I don’t know.",
+  "requires": [
+   "af-horses"
+  ],
+  "area": "dark-ch107",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Who Goes First?",
+   "pages": [
+    [
+     "“You go,” said the father with the sword to the man next to him, and he took a step back. “It is for safety,” he explained.",
+     "“After you,” said the man.",
+     "The children with the silver tickets did not go either. Why should they? They felt fine.",
+     "Tom was sitting on Artus’s back again, and he looked at the beast as if it was a big, friendly dog. “There is a bit in it that looks like me,” he said."
+    ],
+    [
+     "Artus put him down, and then he got down on one knee. His own fear sat in his chest like a cold frog.",
+     "“That bit is yours,” he said. “It got lost.”",
+     "“Is it heavy?” asked Tom.",
+     "“Yes,” said Artus, because he did not want to tell any more lies.",
+     "“Does it hurt?”",
+     "“Yes. It is worst when it gets dark.” Artus thought hard about what came next. “But then you start calling. And then somebody comes.”",
+     "“Who comes?”",
+     "“You only find out if you call,” said Artus. “And you have not been calling anyone for two weeks.”"
+    ],
+    [
+     "Tom thought about that. Something moved in his pocket. His mouse had run after him through the whole House of Mirrors. Now it put its nose out and looked up at him.",
+     "“All right,” said Tom.",
+     "Hundreds of big people stood and watched. And a boy who was only six years old walked across the empty yard, all alone, right up to the beast. “Hello,” he said. “I think you have something of mine.”"
+    ],
+    [
+     "A small piece of black came out of the big black. It was no bigger than a kitten. It looked at Tom, and it climbed up his arm, and it was gone.",
+     "For an instant, nothing happened.",
+     "And in the next instant, Tom’s face went red, and his mouth went wide open. “It was DARK!” he screamed. “It was dark, and I was COLD, and I was all alone in there! I want my light! I want SOMEBODY!”"
+    ],
+    [
+     "And somebody came. It was Lady Gold. She was the head of the school, and nobody had ever seen her run, but she ran now. Nobody had ever had a hug from her, either. She picked Tom up, and she gave him a hug, right against her good blue dress, with his wet nose and his dirty shoes.",
+     "The little gold bird on her shoulder was so surprised that it fell off.",
+     "“I have you,” she said. “I am here, and I have you.”",
+     "Tom cried for a while. Then he put his head on her shoulder. “Oh,” he said, surprised. “That is nice. I had forgotten about that.”"
+    ],
+    [
+     "“One!” called Mila’s big white owl from the roof. It could count to twenty, and it was very proud of that.",
+     "And it was right. The beast was a tiny bit smaller."
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "hello",
+    "screamed"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-tom-a.webp",
+    "assets/adventures/dark-wizard/af-tom-a.webp",
+    "assets/adventures/dark-wizard/af-tom-a.webp",
+    "assets/adventures/dark-wizard/af-tom-a.webp",
+    "assets/adventures/dark-wizard/af-tom-a.webp",
+    "assets/adventures/dark-wizard/af-tom-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-tom-m1",
+     "prompt": "Why did the man with the sword really step back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He did not want to take his own fear back"
+      },
+      {
+       "id": "1",
+       "label": "He wanted everybody to see little Tom"
+      },
+      {
+       "id": "2",
+       "label": "He thought that the man next to him was stronger"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "safety"
+    },
+    {
+     "id": "af-tom-m2",
+     "prompt": "What did Artus tell Tom about being afraid?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It is heavy, but it helps you to call somebody"
+      },
+      {
+       "id": "1",
+       "label": "It only hurts for a very short time"
+      },
+      {
+       "id": "2",
+       "label": "It goes away on its own after two weeks"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "calling"
+    },
+    {
+     "id": "af-tom-m3",
+     "prompt": "What did Tom get back together with his fear?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The good feeling when somebody holds him"
+      },
+      {
+       "id": "1",
+       "label": "The mouse that had run after him through the house"
+      },
+      {
+       "id": "2",
+       "label": "The silver ticket from the fair"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "Three Hard Words",
+   "targets": [
+    "hug",
+    "calling",
+    "cared",
+    "safety",
+    "checked",
+    "smart",
+    "instant",
+    "score"
+   ],
+   "pages": [
+    [
+     "Now they came, one after another. Some cried, and some laughed. The father with the sword took back his spiders, and then he had to sit down in the grass for a bit. “Twenty!” called the owl, and then it had to begin again from one.",
+     "But Mila did not go. Her fear sat in front of her like a thin black bird with sharp eyes. She did not even look up. She was writing in her book."
+    ],
+    [
+     "“Mila,” said Kai. “What is seven times eight?”",
+     "“A hundred,” said Mila happily.",
+     "“Have you checked that?”",
+     "“No,” said Mila. “Why?”",
+     "“Would you like to know if it is right?”",
+     "Mila stopped writing. She had always been the smart one, because she had always wanted to know everything. That was the best thing about her, and a tiny bit of it was still there, very deep down. “Is it not right?” she asked.",
+     "“I could tell you,” said Kai, “but you would not care.”",
+     "For a moment she fought with herself. Then she put out her hand, and the black bird jumped onto it."
+    ],
+    [
+     "Mila’s eyes got very big. She opened her book, and now she cared. She cared very, very much.",
+     "“How many legs does a spider have?” she read. “GREEN?” She turned the page, and her voice got higher and higher. “The biggest animal in the sea is TUESDAY? And I wrote it all in PEN! Nine hundred answers, and my score is FOUR!”",
+     "She shut the book and hid behind it, the way she always did. Then she put it down in the grass, and she went to look for Dex."
+    ],
+    [
+     "“I said that it was you who cut the Sky Stone,” said Mila, and her ears were hot. “I was so sure. Then it was Kai, and I never came to say sorry. I only hoped that you had forgotten it. I hate being wrong, Dex. But I was wrong, and I am sorry.”",
+     "“All right,” said Dex happily. He still had his silver ticket.",
+     "“I will tell you again later,” said Mila, “when you care.”"
+    ],
+    [
+     "Oren had heard it all. “Well, Mila,” he said. “You are a smart girl. What is seven times eight?”",
+     "Everybody was listening. Mila looked for the answer, but after such a night her head was completely empty. It was exactly the thing that she had been afraid of all her life. And then she said the three hardest words that she knew.",
+     "“I don’t know.”"
+    ],
+    [
+     "Nobody laughed. The sky stayed where it was.",
+     "“Wonderful!” said Oren. “I have been a teacher for more than seventy years, and I love those three words. A person who says them has room for something new.”",
+     "Mila let out a long breath. It was as if somebody had opened all the windows in her head. She did not have to be a girl who knows everything. She could be a girl who finds things out, and that was much more fun."
+    ],
+    [
+     "“Safety first,” she said. She threw her pen into the pond and took out a pencil. That night she checked all nine hundred answers. At midnight, the whole school heard her shout. “FIFTY SIX!” And then, a bit later, “My new score is EIGHT HUNDRED!”"
+    ]
+   ],
+   "stretch": [
+    "being",
+    "fought",
+    "herself",
+    "hoped",
+    "sharp",
+    "sorry"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp",
+    "assets/adventures/dark-wizard/af-tom-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-tom-q1",
+     "prompt": "How did Kai get Mila to take her fear back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He made her want to know the truth"
+      },
+      {
+       "id": "1",
+       "label": "He told her the right answer"
+      },
+      {
+       "id": "2",
+       "label": "He told her that Dex was very angry with her"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "checked"
+    },
+    {
+     "id": "af-tom-q2",
+     "prompt": "Mila hid behind her book, but then she put it down. What does that show?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She wanted to face what she had done"
+      },
+      {
+       "id": "1",
+       "label": "She did not need any answers any more"
+      },
+      {
+       "id": "2",
+       "label": "She was too tired to hold it"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "cared"
+    },
+    {
+     "id": "af-tom-q3",
+     "prompt": "Why does Oren love the words “I don’t know”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "After them, you can learn something"
+      },
+      {
+       "id": "1",
+       "label": "They are very easy to say"
+      },
+      {
+       "id": "2",
+       "label": "They were the right answer to his question"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    },
+    {
+     "id": "af-tom-q4",
+     "prompt": "Why did Mila take a pencil in the end?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Now it is all right to be wrong and change it"
+      },
+      {
+       "id": "1",
+       "label": "Now she never makes a mistake"
+      },
+      {
+       "id": "2",
+       "label": "Now she wants to draw a picture for Dex"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-button",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "The Laugh",
+  "place": "The Wet Grass",
+  "families": [
+   "lily-hippo",
+   "bronze-rhino"
+  ],
+  "goal": "Make it right with Button.",
+  "item": "A song for a hippo",
+  "symbol": "leaf",
+  "intro": "Dex’s fear is waiting for him. Read part 4.",
+  "ending": "You read part 4! It was so short.",
+  "requires": [
+   "af-tom"
+  ],
+  "area": "dark-ch108",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Worst Thing in the World",
+   "pages": [
+    [
+     "Dex’s fear was one of the biggest. It was a tall black thing, and all over it there were laughing mouths.",
+     "“It is ugly,” said Dex, who was still wearing his gold suit. “I don’t need that.”",
+     "“Button is waiting,” said Kai.",
+     "“Who?” said Dex."
+    ],
+    [
+     "Then something small and round came out of the animal house, because she had heard his voice. She ran as fast as her short legs could carry her, and then she slowed down, and then she stopped. She looked up at him, and she made a very small, unhappy sound.",
+     "“Why is that animal looking at me like that?” asked Dex. And for the first time in two weeks, he did not sound quite so happy.",
+     "“Take it, and you will know,” said Artus.",
+     "“Is it bad?”",
+     "“It is the worst thing in the world,” said Artus. “I did it last night.”"
+    ],
+    [
+     "Dex shut his eyes and put out his hand, and all the laughing mouths went into him, one after another.",
+     "Then he opened his eyes, and he knew.",
+     "“BUTTON!” he screamed, and he ran to her.",
+     "And Button turned round and ran away from him. She hid behind Kai’s legs, and she would not come out."
+    ],
+    [
+     "Dex stood there with his arms out. It was the worst moment of his whole life.",
+     "He did not shout. He did not say that it was Merry’s fault. He sat down in the wet grass, not too close to her.",
+     "“I forgot you,” said Dex. “You were hungry, and you called me, and I went on a wheel. You don’t have to come. I will just sit here.”",
+     "And he began to sing her song. He sang it very badly, because he was crying so much."
+    ],
+    [
+     "He sat there for an hour. The rain came, and then it slowed, and then it stopped. Dex’s legs hurt, but he did not get up.",
+     "At last, Button took a couple of small steps out from behind Kai. She looked at Dex for a while, and then she sat down in the grass, too. She was not close to him. But she was a couple of steps closer than before.",
+     "“That is all right,” said Dex softly. “I will be here tomorrow, too. And the day after that.”"
+    ]
+   ],
+   "stretch": [
+    "fault",
+    "screamed",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-button-a.webp",
+    "assets/adventures/dark-wizard/af-button-a.webp",
+    "assets/adventures/dark-wizard/af-button-a.webp",
+    "assets/adventures/dark-wizard/af-button-a.webp",
+    "assets/adventures/dark-wizard/af-button-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-button-m1",
+     "prompt": "What made Dex want to know more about his fear?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Button’s sad eyes, which he did not understand"
+      },
+      {
+       "id": "1",
+       "label": "The laughing mouths, which called his name"
+      },
+      {
+       "id": "2",
+       "label": "His gold suit, which was too small for him"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "unhappy"
+    },
+    {
+     "id": "af-button-m2",
+     "prompt": "Why did Button run away from Dex?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had left her alone, and she could not trust him now"
+      },
+      {
+       "id": "1",
+       "label": "She did not know who he was"
+      },
+      {
+       "id": "2",
+       "label": "She was afraid of his loud song"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "af-button-m3",
+     "prompt": "Dex sang badly this time. Why was it better than on the stage?",
+     "options": [
+      {
+       "id": "0",
+       "label": "This time he was really singing for somebody"
+      },
+      {
+       "id": "1",
+       "label": "This time everybody was listening to him"
+      },
+      {
+       "id": "2",
+       "label": "This time he had learned all the words of the song"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    }
+   ]
+  },
+  "story": {
+   "title": "The Laugh",
+   "targets": [
+    "grandson",
+    "wearing",
+    "famous",
+    "couple",
+    "brushing",
+    "unhappy",
+    "slowed",
+    "ugly"
+   ],
+   "pages": [
+    [
+     "“What is my son doing there in the mud?” said a deep voice. “With a pig?”",
+     "It was Dex’s father. He was a famous wizard, and he was wearing a long silver coat. Behind him stood Dex’s three tall brothers, who were famous too. And in front of them all stood a tiny old woman with a hard face and a big stick. It was Dex’s grandma, and she was looking for her grandson."
+    ],
+    [
+     "Dex’s heart began to beat very fast. Here it was, the old fear, as big as a house. And it would be so easy! He only had to get up, start brushing the mud off his trousers, and laugh, and say: Oh, it is nothing. It is only homework.",
+     "He looked at Button, and Button looked at him. If he said it, she would hear it."
+    ],
+    [
+     "“She is a hippo,” said Dex, and his voice shook. “Her name is Button. Her mother died, so I give her milk every night, and I sing to her. I don’t even like magic, Father. I never told you, because I thought that you would be unhappy. But this is what I love.”",
+     "Nobody said a word, and Button looked so tired. So Dex did the hardest thing of all. He sang the song for babies, right there, with mud on his nose, in front of his whole family."
+    ],
+    [
+     "His biggest brother laughed, and then the second one laughed, too. It was a loud, ugly laugh, and it was exactly the laugh that Dex had been afraid of all his life. He had heard it hundreds of times, at night, in his bed.",
+     "His ears burned, but he went on singing.",
+     "And then something strange happened. The laugh was over."
+    ],
+    [
+     "It had not been nice. But it had been no longer than the time that you need to put on one shoe. The grass was still green, and he was still Dex. And something warm and heavy lay down on his foot. It was Button’s head.",
+     "I was afraid of it for so long, thought Dex. And it is so short!"
+    ],
+    [
+     "CRACK! The stick came down on his biggest brother’s boot.",
+     "“Be quiet, you big potato,” said Dex’s grandma. “When I was a girl, I had a horse, and I sang to him every night. I never told any of you, because I thought that you would laugh.” She looked down at Dex, and her face was not so hard any more. “My grandson has more courage than all the rest of us put together. Now, how does the song go on?”"
+    ],
+    [
+     "Dex told her. And a very old lady sat down in the mud in her best dress and sang to a hippo, brushing the dirt off its ears.",
+     "After a while, a deep voice sang with them, very quietly, and quite wrong. It was Dex’s father."
+    ]
+   ],
+   "stretch": [
+    "courage",
+    "crack",
+    "died",
+    "hippo",
+    "shook"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp",
+    "assets/adventures/dark-wizard/af-button-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-button-q1",
+     "prompt": "Dex could say, “It is only homework.” Why did he not do it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Button would hear that it was not true"
+      },
+      {
+       "id": "1",
+       "label": "His father already knew the truth"
+      },
+      {
+       "id": "2",
+       "label": "His brothers would not believe him any more"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "af-button-q2",
+     "prompt": "What did Dex find out about the laugh?",
+     "options": [
+      {
+       "id": "0",
+       "label": "It was bad, but it was over very soon"
+      },
+      {
+       "id": "1",
+       "label": "It was not a real laugh, but only a joke"
+      },
+      {
+       "id": "2",
+       "label": "It was even worse than he had thought"
+      }
+     ],
+     "answer": "0",
+     "page": 5,
+     "word": "ugly"
+    },
+    {
+     "id": "af-button-q3",
+     "prompt": "Why did Button come to him now and not before?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He said that she belongs to him"
+      },
+      {
+       "id": "1",
+       "label": "She was scared of the old woman and her big stick"
+      },
+      {
+       "id": "2",
+       "label": "He had milk in his pocket"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    },
+    {
+     "id": "af-button-q4",
+     "prompt": "How are Dex and his grandma the same?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Both hid something that they loved"
+      },
+      {
+       "id": "1",
+       "label": "Both were famous for their singing"
+      },
+      {
+       "id": "2",
+       "label": "Both were angry with the biggest brother"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "grandson"
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-cold",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "The Cold One",
+  "place": "The School Yard",
+  "families": [
+   "snow-hare",
+   "aurora-elk"
+  ],
+  "goal": "Say it to her face.",
+  "item": "The end of a red scarf",
+  "symbol": "key",
+  "intro": "Somebody knows Max’s face. Read part 5.",
+  "ending": "You read part 5! Vorn is awake.",
+  "requires": [
+   "af-button"
+  ],
+  "area": "dark-ch109",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Woman with the Stick",
+   "pages": [
+    [
+     "When the song was over, Dex’s grandmother got up out of the mud. And then she saw Max.",
+     "He was standing by the wall in his brown jacket, and his face was as grey as the wall. He had known her at once.",
+     "And she knew him, too. “You,” she said. “You are Grax.”"
+    ],
+    [
+     "All around them, people stopped talking. Somebody pulled a child away.",
+     "Max knew this moment. Night after night he had been dreaming about it, and it was the reason for his bag. He looked at the gate, and his hand went to the bag. But there was no sweater in it any more, and no toothbrush. There were only his tools, and a little bird made of wood. You can’t run away with that.",
+     "So Max took off his hat and handed it to Kai, and he walked right up to her."
+    ],
+    [
+     "“Yes,” he said. “That was me. You were nine, and you had a yellow dress on. I took all your magic with the black ring. You asked me to stop, and I laughed.” His old hands shook. “I can’t give it back, because there is none left. But I am sorry. I have been sorry for a long time, and I was too frightened to tell you.”"
+    ],
+    [
+     "The old woman was so small that she had to look up at him. She raised her head as high as it would go.",
+     "“I have waited for you for seventy years,” she said, “and every day I thought about how I would hit you with this stick.”",
+     "“I know,” said Max, and he stood still.",
+     "She raised the stick high over her head. Kai wanted to run to Max, but Oren held him back. “No,” said Oren quietly. “This one is his.”"
+    ],
+    [
+     "The stick stayed up there for a long time. Then she put it down.",
+     "“I don’t forgive you,” said Dex’s grandmother.",
+     "“No,” said Max.",
+     "“Maybe I will one day. It won’t be today.”",
+     "“No,” said Max. “Thank you for telling me.”",
+     "She looked him up and down. “You looked at the gate,” she said. “I saw it. And then you came to me instead.” She was quiet for a moment. “They tell me that you make toys.”",
+     "“Yes,” said Max.",
+     "“Then you can do me a favour,” she said. “Make me a horse. A brown one.”"
+    ],
+    [
+     "Max could not talk, so he only gave a little bow.",
+     "He had told her the worst thing that he had ever done, and he was still standing. That night, he did not put anything into his bag. He slept until ten o’clock. And when he opened his door, there sat a boy who had been waiting since nine."
+    ]
+   ],
+   "stretch": [
+    "forgive",
+    "oclock",
+    "ring",
+    "shook",
+    "since",
+    "sorry",
+    "standing",
+    "telling",
+    "waiting"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-cold-a.webp",
+    "assets/adventures/dark-wizard/af-cold-a.webp",
+    "assets/adventures/dark-wizard/af-cold-a.webp",
+    "assets/adventures/dark-wizard/af-cold-a.webp",
+    "assets/adventures/dark-wizard/af-cold-a.webp",
+    "assets/adventures/dark-wizard/af-cold-a.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-cold-m1",
+     "prompt": "Why did Max not run away this time?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He was not hiding any more, and he had a friend here"
+      },
+      {
+       "id": "1",
+       "label": "He had forgotten where the gate was"
+      },
+      {
+       "id": "2",
+       "label": "His bag was much too heavy to carry"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "af-cold-m2",
+     "prompt": "Why did Oren hold Kai back?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Max wanted to do the hard thing on his own"
+      },
+      {
+       "id": "1",
+       "label": "Oren was afraid of the old woman"
+      },
+      {
+       "id": "2",
+       "label": "Kai was too small to help him"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "raised"
+    },
+    {
+     "id": "af-cold-m3",
+     "prompt": "She did not forgive him, but he said thank you. What for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She had told him the truth"
+      },
+      {
+       "id": "1",
+       "label": "She had given him her stick"
+      },
+      {
+       "id": "2",
+       "label": "She had said that he was a good man"
+      }
+     ],
+     "answer": "0",
+     "page": 5
+    }
+   ]
+  },
+  "story": {
+   "title": "The Cold One",
+   "targets": [
+    "grandmother",
+    "raised",
+    "frightened",
+    "colder",
+    "handed",
+    "favour",
+    "lying",
+    "dreaming"
+   ],
+   "pages": [
+    [
+     "By evening, the beast was only as big as Gus’s barn. Piece after piece had gone home. Some of the pieces had a long way to go. They flew away over the sea like small black birds, to old men and old women in far away towns. That night, all those people would wake up. They would not know why, but they would want to see their brothers and sisters again."
+    ],
+    [
+     "But one piece did not move. It was grey, and it was much colder than all the others. Ice grew in the grass around it, and the closer you came, the colder it got.",
+     "“Nobody wants that one,” said Tom, who was holding Lady Gold’s hand.",
+     "“Somebody does,” said the storm bird."
+    ],
+    [
+     "Then red wings came down out of the evening sky. It was Rubi, and under her wing she carried something small and grey that would not stop shaking. It held a round red stone tight against its chest.",
+     "“He woke up last night,” she said. “It was at midnight, all at once, and he has been crying since then.”",
+     "“That was when his bottle broke,” said Artus."
+    ],
+    [
+     "Then Vorn was lying in the grass, and he was not much bigger than Sunny. He looked around with big, frightened eyes. He saw the school that he had dropped into the sea, and he saw Pip, and he saw Jet.",
+     "“I remember everything that I did,” he said. “I was dreaming about rabbits. Please do me a favour, and let me go on dreaming.”",
+     "The cold grey thing came closer to him, and Vorn pushed his head under Rubi’s wing. “I don’t want it!” he cried. “I don’t want to be me!”"
+    ],
+    [
+     "Nobody spoke. Pip’s face was hard, because it was Vorn’s storm that threw him out of the nest when he was still an egg. And Jet, who was lying next to Pip, looked the other way. Once, when he was small and sad, an old grey dragon had been so nice to him, and it was all a trick."
+    ],
+    [
+     "Artus was frightened of a lot of things today, and he was a bit frightened of Vorn, too. But he went over to him and sat down in the cold grass.",
+     "“It is like jumping into a very cold river,” he said. “I did it last night. At first you think that you will die. And then you are in the water, and you find out that you can swim.”"
+    ],
+    [
+     "“And then?” asked Vorn from under the wing.",
+     "“Then it is still cold,” said Artus. “But you are you again, and that is much better than it sounds.” And he handed him the end of his red scarf. “You can hold on to this,” he said. “I had Jet.”"
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "die",
+    "scarf",
+    "shaking",
+    "since",
+    "spoke",
+    "storm"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp",
+    "assets/adventures/dark-wizard/af-cold-b.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-cold-q1",
+     "prompt": "What happened to the people in the far away towns?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Their fear came home, and love came with it"
+      },
+      {
+       "id": "1",
+       "label": "They saw the beast, and they ran away from it"
+      },
+      {
+       "id": "2",
+       "label": "They got a letter from their brothers and sisters"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "af-cold-q2",
+     "prompt": "Why did Vorn wake up at midnight?",
+     "options": [
+      {
+       "id": "0",
+       "label": "His fear got out of its bottle"
+      },
+      {
+       "id": "1",
+       "label": "Rubi had called him very loudly"
+      },
+      {
+       "id": "2",
+       "label": "He had a bad dream about rabbits with three ears"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "af-cold-q3",
+     "prompt": "Vorn says, “I don’t want to be me!” Why not?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Now he feels how much he has hurt others"
+      },
+      {
+       "id": "1",
+       "label": "Now he is not as big as before"
+      },
+      {
+       "id": "2",
+       "label": "Now he has to live with Rubi"
+      }
+     ],
+     "answer": "0",
+     "page": 4,
+     "word": "frightened"
+    },
+    {
+     "id": "af-cold-q4",
+     "prompt": "Why did Artus give him his scarf?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He knew that nobody should do this alone"
+      },
+      {
+       "id": "1",
+       "label": "He was too hot after his long walk"
+      },
+      {
+       "id": "2",
+       "label": "He wanted to pull Vorn out of the cold river"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-box",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "The Grey Box",
+  "place": "The Bridge",
+  "families": [
+   "hazel-hare",
+   "night-kiwi"
+  ],
+  "goal": "Open the last box.",
+  "item": "A cloud with three ears",
+  "symbol": "chest",
+  "intro": "What was Vorn afraid of? Read part 6.",
+  "ending": "You read part 6! Merry is old at last.",
+  "requires": [
+   "af-cold"
+  ],
+  "area": "dark-ch110",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "Breakfast",
+   "pages": [
+    [
+     "“What was I so afraid of?” asked Vorn. “I can’t even remember it.”",
+     "“You will see,” said Rubi, and her voice was not very strong.",
+     "Vorn took the end of the red scarf between his teeth. In one claw he held the red stone, the one that was full of holding. He shut his eyes. And then he put the other claw into the ice."
+    ],
+    [
+     "It did not make a sound. The grey thing got smaller and smaller while it went up his arm, and the ice in the grass turned into water.",
+     "When Vorn began to talk, it was with the voice of a very little dragon.",
+     "“It was the day when Mother chose,” he said. “She chose you, Rubi. They all chose you. And I was afraid that nobody would ever, ever choose me. It hurt so much that I flew to the end of the sky. And there was a fair.”"
+    ],
+    [
+     "“After that, it did not hurt any more,” said Vorn. “I did not want them to choose me now, so I just took things.”",
+     "Big tears ran down Rubi’s nose. “I searched for you that same night,” she said. “I did not want to be queen all alone. I wanted us to do it together, sharing everything, you and me. I came to ask you, but your nest was empty.”",
+     "“You never told me that,” said Vorn.",
+     "“No,” said Rubi. “When you came back, you were so cold that I was afraid to say it.”"
+    ],
+    [
+     "It was a long time before Vorn could stand up, and his legs were like wet grass. He went to Pip.",
+     "“My storm threw you out of your nest,” he said. “I am sorry. Was it very bad?”",
+     "Pip thought about it, and he did not make a joke. “I had a good home,” he said, “and I had Artus. But on some nights I missed my mother, and I did not even know who she was.”"
+    ],
+    [
+     "Vorn put his head down very low. Then he went to Jet. “I told you nice things, because I saw that you were lonely,” he said. “I knew what lonely looks like, and I used it. I am sorry.” He looked at the school, and the sky, and all the people. “I can’t give it back,” he said. “All those years.”",
+     "“No,” said Rubi, “you can’t. But you can have breakfast.”"
+    ],
+    [
+     "“Breakfast?” said Vorn.",
+     "Pip looked at him. That was the very first word that Pip had ever said, on the day when he came out of his egg. He did not want to laugh, but it came out of his nose anyway.",
+     "“But it is evening,” said Vorn.",
+     "“Not for you,” said Rubi. “You have only just woken up.”",
+     "Grandma already had a pan on the fire. She gave Vorn a pancake that was as big as his head, and it was shaped like the moon."
+    ],
+    [
+     "“I am still angry with you,” said Jet.",
+     "“All right,” said Vorn. “For how long?”",
+     "“I don’t know,” said Jet. “A lot longer than Thursday. But you can sit next to me while I am angry.”",
+     "So Vorn sat down next to him, sharing his pancake with the storm bird. After the second one, he blew a small cloud. It was shaped like a rabbit, but it had three ears, because he had not done it for such a long time.",
+     "“That is the best rabbit that I have ever seen,” said Rubi."
+    ]
+   ],
+   "stretch": [
+    "claw",
+    "fair",
+    "missed",
+    "scarf",
+    "sorry",
+    "storm",
+    "woken"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-a.webp",
+    "assets/adventures/dark-wizard/af-box-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-box-m1",
+     "prompt": "What had Vorn been so afraid of on that day?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That nobody would ever choose him"
+      },
+      {
+       "id": "1",
+       "label": "That he would have to be king all alone"
+      },
+      {
+       "id": "2",
+       "label": "That Rubi would take his nest away"
+      }
+     ],
+     "answer": "0",
+     "page": 2,
+     "word": "chose"
+    },
+    {
+     "id": "af-box-m2",
+     "prompt": "What would have helped Vorn, if he had known it?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Rubi wanted to share with him"
+      },
+      {
+       "id": "1",
+       "label": "Rubi was angry with their mother"
+      },
+      {
+       "id": "2",
+       "label": "The fair cost much more than only one small fear"
+      }
+     ],
+     "answer": "0",
+     "page": 3
+    },
+    {
+     "id": "af-box-m3",
+     "prompt": "“You can sit next to me while I am angry.” What is Jet giving Vorn?",
+     "options": [
+      {
+       "id": "0",
+       "label": "A chance, but not a full “all right”"
+      },
+      {
+       "id": "1",
+       "label": "A half of his pancake"
+      },
+      {
+       "id": "2",
+       "label": "A place where nobody can see how small he is now"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "story": {
+   "title": "The Grey Box",
+   "targets": [
+    "chose",
+    "sharing",
+    "pancake",
+    "beard",
+    "shaped",
+    "searched",
+    "grandfather",
+    "twice"
+   ],
+   "pages": [
+    [
+     "The stars came out, and the beast was gone. Only two people still had something to do.",
+     "Grandma sat down on the steps and took the very small bottle out of her scarf. All day long she had searched for the right words, but there were none. So she just pulled out the cork."
+    ],
+    [
+     "It was hardly black at all. It was gold, and it lay in her claw like a warm egg. It spoke with the voice of a little girl.",
+     "“I am afraid that I will lose you,” it said.",
+     "Grandma held it against her face for a long time.",
+     "“You never did, dear,” she said. “You never did.” And she put it back on the inside of her scarf, where it was warm."
+    ],
+    [
+     "Merry sat at the end of the bridge, with his feet over the edge. There was not one bottle left on his long coat, and it did not make a sound when he moved.",
+     "Kai came and sat down next to him.",
+     "“It is so quiet,” said Merry. “They are all gone.”",
+     "“Not all of them,” said Kai, and he looked at the grey box."
+    ],
+    [
+     "“I can’t,” said Merry. “You don’t know what is in there.”",
+     "“A door,” said Kai. “I had one, too. I stood in front of it with my hand like this, one finger away, and I stood there for so long. It is only a door, Merry.”",
+     "“And if it is too late?” asked Merry.",
+     "“It is too late,” said Grandma behind them. “It is a hundred years too late. Open it anyway.”"
+    ],
+    [
+     "The key was under Merry’s hat, and he had to turn it twice.",
+     "There was no monster in the box. There was only a small dark room, and rain, and a very little voice outside. It called twice. “Merry! Let me in! Merry!” And under the bed there was a boy who was much too big to hide there, with his hands over his ears.",
+     "“I heard her,” said Merry. “I heard her the whole time. There was something in the wood, and she was out there with it. I was so scared that I did not open the door.” And he cried as if it had been last night."
+    ],
+    [
+     "And while he cried, something happened to him. His brown hair went grey, and then it went white. A beard began to grow on his face, and it grew over his coat and down to his knees. When it stopped, a very old man sat on the bridge, as old as the grandfather of a grandfather.",
+     "He looked at his hands. “I am old!” he said, and he began to laugh, with the tears still in his beard. “Look at that! I am so OLD!”"
+    ],
+    [
+     "“Every summer, when there was a fair in the town, she went there and searched for you,” said Grandma. “She was not angry about that night. She only wanted her brother.”",
+     "Merry could not say anything.",
+     "“You must be cold,” said Grandma. “Come in and have some tea. You can tell me what she was like when she was four, and then I will tell you all the rest.”"
+    ]
+   ],
+   "stretch": [
+    "beast",
+    "claw",
+    "cork",
+    "fair",
+    "scarf",
+    "spoke",
+    "tea"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-box-b.webp",
+    "assets/adventures/dark-wizard/af-box-b.webp",
+    "assets/adventures/dark-wizard/af-box-b.webp",
+    "assets/adventures/dark-wizard/af-box-b.webp",
+    "assets/adventures/dark-wizard/af-box-b.webp",
+    "assets/adventures/dark-wizard/af-box-d.webp",
+    "assets/adventures/dark-wizard/af-box-d.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-box-q1",
+     "prompt": "What was the gold in Bramble’s bottle?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Her love for Grandma"
+      },
+      {
+       "id": "1",
+       "label": "Grandma’s lost spoon"
+      },
+      {
+       "id": "2",
+       "label": "The light of the moon"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "af-box-q2",
+     "prompt": "How did Kai help Merry to open the box?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He told him about his own door"
+      },
+      {
+       "id": "1",
+       "label": "He turned the key for him"
+      },
+      {
+       "id": "2",
+       "label": "He told him that it was not too late"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "af-box-q3",
+     "prompt": "Why did Merry get old at last?",
+     "options": [
+      {
+       "id": "0",
+       "label": "He had his fear back, and so he could change again"
+      },
+      {
+       "id": "1",
+       "label": "He had not slept for a hundred years"
+      },
+      {
+       "id": "2",
+       "label": "He had opened too many bottles"
+      }
+     ],
+     "answer": "0",
+     "page": 6,
+     "word": "beard"
+    },
+    {
+     "id": "af-box-q4",
+     "prompt": "“Open it anyway,” said Grandma. Why is she so sure?",
+     "options": [
+      {
+       "id": "0",
+       "label": "She waited too long herself, and telling still helped"
+      },
+      {
+       "id": "1",
+       "label": "She already knew what was in the box"
+      },
+      {
+       "id": "2",
+       "label": "She wanted to go inside and drink her tea"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "riddles": []
+ },
+ {
+  "id": "af-fly",
+  "campaign": "all-fears",
+  "voiceSet": "dark-wizard",
+  "name": "Both Hands",
+  "place": "The Long Drop",
+  "families": [
+   "red-phoenix",
+   "gale-falcon"
+  ],
+  "goal": "Go over the edge once more.",
+  "item": "A list with two sides",
+  "symbol": "star",
+  "intro": "It is spring, and Jet’s wing is ready. Read the end of the story.",
+  "ending": "You read the whole story by yourself! Artus held on, with both hands.",
+  "requires": [
+   "af-box"
+  ],
+  "finale": true,
+  "area": "dark-ch111",
+  "health": [
+   14,
+   15,
+   17,
+   18
+  ],
+  "mid": {
+   "title": "The Long Drop, Once More",
+   "pages": [
+    [
+     "Jet was angry until Thursday, just as he had said. On Friday he was angry again for an hour, because he had to think of the cheese. And then it was over.",
+     "Seven weeks later, when the winter had ended, the old green dragon looked at Jet’s wing for a long time.",
+     "“Not perfect, but not bad,” he said. “Now stretch it.”",
+     "Jet opened it all the way. It hurt a bit at the end, but it held. Where the hole had been, there was a thick black line, shaped like lightning.",
+     "“It is not beautiful,” said Jet.",
+     "“It is a wing,” said the old dragon. “Go and use it.”"
+    ],
+    [
+     "So there they stood, at the edge of the Long Drop. It was so early that there was nobody to see them, and they had wanted it that way.",
+     "Artus looked down. It was just as deep as before. His knees were like soup, and his hands were so wet that he had to dry them on his trousers.",
+     "“I am scared,” he said.",
+     "He just said it. He had been training for that, every day for seven weeks. It was still hard, but it was not as big as a house any more. It was about as big as a chair."
+    ],
+    [
+     "Jet looked straight ahead. “Artus?” he said after a while. “I am scared, too.”",
+     "“You?” said Artus.",
+     "“What if it breaks again?” said Jet. “What if I drop you? I have been thinking about it every night, and I did not want to tell you. I am the dragon! I have to be the strongest.”",
+     "“You are the strongest dragon I know,” said Artus. “And you are scared. They can sit on one chair.”",
+     "Jet swallowed. “I need you to hold on,” he said. “Not for you. For me.”"
+    ],
+    [
+     "And that was when it began.",
+     "A light came out of the black line on his wing, and it was gold. It ran along the wing to the very end, and over his back, and down his tail. And Jet’s wings grew and grew, until they were as big as Pip’s. But the black line did not go away. It turned to gold, like lightning on a summer night.",
+     "Grandma always said that a dragon grows when somebody needs him. But that was only one half of it, and she had found out the other half this winter. Sometimes a dragon grows when he needs somebody."
+    ],
+    [
+     "“Oh,” said Jet.",
+     "“Oh,” said Artus. Then he held on, with both hands and both knees. “Ready?”",
+     "“No,” said Jet.",
+     "“I am not ready either,” said Artus.",
+     "And they jumped."
+    ],
+    [
+     "The wind took his breath away. The small cloud came up at him, bigger and bigger and bigger, and Artus was so scared that he screamed. But he left his eyes open, and so he saw it all for the first time. He saw the sun on the clouds, and the whole blue sea, and the small red flag. At the very last moment he felt Jet turn under him, and he turned with him. It was a perfect turn."
+    ],
+    [
+     "They went up again like a stone that has changed its mind. Artus screamed all the way, but somewhere on that way, the scream turned into a laugh. He was shaking, and he was laughing, and he was the happiest boy in the sky. You can’t get that for a silver ticket. It waits for you on the other side.",
+     "“AGAIN!” shouted Artus."
+    ]
+   ],
+   "stretch": [
+    "changed",
+    "line",
+    "screamed",
+    "shaking"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-fly-a.webp",
+    "assets/adventures/dark-wizard/af-fly-a.webp",
+    "assets/adventures/dark-wizard/af-fly-a.webp",
+    "assets/adventures/dark-wizard/af-fly-a.webp",
+    "assets/adventures/dark-wizard/af-fly-a.webp",
+    "assets/adventures/dark-wizard/af-fly-c.webp",
+    "assets/adventures/dark-wizard/af-fly-c.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-fly-m1",
+     "prompt": "They went to the Long Drop very early. What does that tell us?",
+     "options": [
+      {
+       "id": "0",
+       "label": "This time they did not do it to win or to be looked at"
+      },
+      {
+       "id": "1",
+       "label": "This time they wanted to be the first in the race"
+      },
+      {
+       "id": "2",
+       "label": "This time they had to be back for breakfast"
+      }
+     ],
+     "answer": "0",
+     "page": 2
+    },
+    {
+     "id": "af-fly-m2",
+     "prompt": "What did Jet say just before he grew?",
+     "options": [
+      {
+       "id": "0",
+       "label": "That he was scared, and that he needed Artus"
+      },
+      {
+       "id": "1",
+       "label": "That he was the strongest dragon of all"
+      },
+      {
+       "id": "2",
+       "label": "That his wing did not hurt any more"
+      }
+     ],
+     "answer": "0",
+     "page": 3,
+     "word": "strongest"
+    },
+    {
+     "id": "af-fly-m3",
+     "prompt": "What does “the other side” on the last page stand for?",
+     "options": [
+      {
+       "id": "0",
+       "label": "The joy that comes after the fear"
+      },
+      {
+       "id": "1",
+       "label": "The far end of the blue sea"
+      },
+      {
+       "id": "2",
+       "label": "The island where Merry’s fair was in the dark"
+      }
+     ],
+     "answer": "0",
+     "page": 7
+    }
+   ]
+  },
+  "story": {
+   "title": "Both Hands",
+   "targets": [
+    "stretch",
+    "perfect",
+    "strongest",
+    "enjoying",
+    "happiest",
+    "celebrate",
+    "ended",
+    "swinging"
+   ],
+   "pages": [
+    [
+     "That evening there was a fair at the School in the Clouds, and this time it was a real one.",
+     "An old man with a very long beard sat at the gate. “How much does it cost?” asked Mila, because Mila always asked.",
+     "“One biscuit,” said Merry, “or a good joke. I missed a hundred years of jokes.” Then he looked surprised. “I think I am enjoying this,” he said.",
+     "And up on the great wheel, everybody screamed again. It was the happiest scream in the world."
+    ],
+    [
+     "“What do we celebrate?” asked Gus, and he broke his second chair.",
+     "“That we are all scared again!” said Dex.",
+     "But there was a lot more to celebrate. The race had been held again, and the rhino had won it with his eyes shut. Pip had not even seen it, because all the small children wanted to ride on him, and on nobody else. And Sunny had given everything back, to forty different people. She only had one gold button left, and for that one she had asked first."
+    ],
+    [
+     "There were two new signs in the school. I DON’T KNOW YET, said the one over Mila’s desk. PLEASE KNOCK, said the one on Lady Gold’s door.",
+     "Dex and his grandma sat in the grass and sang, with Button on their feet and a new brown horse made of wood next to them. Max was swinging on the giant swing, and a little girl pushed him higher and higher. His grey bag had been hanging on his wall for seven weeks. And every evening, Oren came to his door and asked him how he was. Then he waited for the answer."
+    ],
+    [
+     "Kai had a new job. He called the start of every race, because nobody in the school was louder, and he was enjoying it a lot. But most of the time he still talked softly. Now he could choose.",
+     "Little Tom had a light next to his bed again. It was shaped like a mouse, and one of the big boys had made it for him. It was Dex.",
+     "And when the moon came up, Jet took Grandma flying. She sat on his back with her scarf in the wind, for the first time in sixty years. When they landed, her glasses were wet. And she asked if they could do it again tomorrow."
+    ],
+    [
+     "When the fair had ended and all the lights were out, Artus could not sleep. So he put on his boots, and he went forty steps down, and over the bridge, and forty steps up.",
+     "Jet was lying on top of the last tower, with his gold wing over his nose. He had very good ears, so he had already moved over, to make room."
+    ],
+    [
+     "They looked at the stars for a while, with their legs swinging over the edge.",
+     "“I am making a list,” said Artus, and he took out a small book. “Everything that I am afraid of. And next to it I write what is on the other side.”",
+     "He read it to Jet. “Falling. On the other side: I love it up here. Being wrong. On the other side: I want to find things out. That something happens to you. On the other side...” He stopped. “You know what is on the other side,” he said.",
+     "“Yes,” said Jet. “I know.”"
+    ],
+    [
+     "“Now you,” said Artus. “What are you afraid of?”",
+     "Jet gave a long stretch, from his nose to his tail, and thought about it. “Kittens,” he said.",
+     "Artus wrote it down. “And what is on the other side of that?”",
+     "“Nothing,” said Jet. “They are just very scary.”",
+     "And Artus laughed so hard that he nearly fell off the roof.",
+     "But he held on. With both hands."
+    ]
+   ],
+   "stretch": [
+    "being",
+    "fair",
+    "hanging",
+    "missed",
+    "race",
+    "rhino",
+    "scarf",
+    "screamed",
+    "tower"
+   ],
+   "art": [
+    "assets/adventures/dark-wizard/af-fly-b.webp",
+    "assets/adventures/dark-wizard/af-fly-b.webp",
+    "assets/adventures/dark-wizard/af-fly-b.webp",
+    "assets/adventures/dark-wizard/af-fly-b.webp",
+    "assets/adventures/dark-wizard/af-fly-d.webp",
+    "assets/adventures/dark-wizard/af-fly-d.webp",
+    "assets/adventures/dark-wizard/af-fly-d.webp"
+   ],
+   "questions": [
+    {
+     "id": "af-fly-q1",
+     "prompt": "Merry’s new fair has another price. Why is it better?",
+     "options": [
+      {
+       "id": "0",
+       "label": "You give something, and you don’t lose anything by it"
+      },
+      {
+       "id": "1",
+       "label": "You have to pay with two good things and not with one"
+      },
+      {
+       "id": "2",
+       "label": "You only pay when you come back"
+      }
+     ],
+     "answer": "0",
+     "page": 1
+    },
+    {
+     "id": "af-fly-q2",
+     "prompt": "Why was it “the happiest scream in the world”?",
+     "options": [
+      {
+       "id": "0",
+       "label": "They could be scared again, so it was fun again"
+      },
+      {
+       "id": "1",
+       "label": "They all had a silver ticket for the wheel"
+      },
+      {
+       "id": "2",
+       "label": "They wanted to be louder than Kai"
+      }
+     ],
+     "answer": "0",
+     "page": 1,
+     "word": "happiest"
+    },
+    {
+     "id": "af-fly-q3",
+     "prompt": "Grandma asked to do it again tomorrow. Who said that before?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Bramble, when Grandma’s wing broke"
+      },
+      {
+       "id": "1",
+       "label": "Jet, after his first turn"
+      },
+      {
+       "id": "2",
+       "label": "Merry, when he was young and had a sister"
+      }
+     ],
+     "answer": "0",
+     "page": 4
+    },
+    {
+     "id": "af-fly-q4",
+     "prompt": "Look at Artus’s list. What does he think about fear now?",
+     "options": [
+      {
+       "id": "0",
+       "label": "Behind a fear there is often something that you love"
+      },
+      {
+       "id": "1",
+       "label": "A fear is silly, and you should hide it"
+      },
+      {
+       "id": "2",
+       "label": "A brave boy has no fears at all"
+      }
+     ],
+     "answer": "0",
+     "page": 6
+    }
+   ]
+  },
+  "riddles": []
  }
 ];
   const campaigns=[
@@ -23404,6 +31745,94 @@
    "gs-red",
    "gs-song",
    "gs-storm"
+  ]
+ },
+ {
+  "id": "midnight-fair",
+  "name": "The Midnight Fair",
+  "shortName": "Midnight Fair",
+  "scene": "assets/adventures/dark-wizard/mf-lights-a.webp",
+  "coverAlt": "A fair with red and gold tents and a great wheel on a small cloud at midnight.",
+  "needsStage": 3,
+  "needsJet": 2,
+  "story": true,
+  "intro": "A fair comes at midnight. A ticket costs one small fear.",
+  "ending": "You finished chapter 19! Artus gave his fear away, and something gold went with it.",
+  "prize": "Reader of the Midnight Fair",
+  "missions": [
+   "mf-drop",
+   "mf-lights",
+   "mf-wheel",
+   "mf-brave",
+   "mf-oren",
+   "mf-mirror",
+   "mf-bottle"
+  ]
+ },
+ {
+  "id": "no-fear",
+  "name": "The Boy Who Was Afraid of Nothing",
+  "shortName": "Afraid of Nothing",
+  "scene": "assets/adventures/dark-wizard/nf-race-a.webp",
+  "coverAlt": "Children race over the clouds on boards, a rhino screams, and Artus rides Jet.",
+  "needsStage": 3,
+  "needsJet": 2,
+  "story": true,
+  "intro": "Artus is not afraid any more. That is not as good as it sounds.",
+  "ending": "You finished chapter 20! The fair is gone, with all the bottles and forty three children.",
+  "prize": "Follower of Four Clues",
+  "missions": [
+   "nf-joy",
+   "nf-race",
+   "nf-wing",
+   "nf-no",
+   "nf-kitchen",
+   "nf-letter",
+   "nf-leaves"
+  ]
+ },
+ {
+  "id": "mirror-house",
+  "name": "The House of Mirrors",
+  "shortName": "House of Mirrors",
+  "scene": "assets/adventures/dark-wizard/mh-turn-b.webp",
+  "coverAlt": "Pip looks into a huge mirror and sees a small dragon alone on a hill.",
+  "needsStage": 3,
+  "needsJet": 2,
+  "story": true,
+  "intro": "Every door is a mirror, and every mirror knows what you hide.",
+  "ending": "You finished chapter 21! Ten thousand bottles broke. Artus’s bottle did not.",
+  "prize": "Opener of the Last Door",
+  "missions": [
+   "mh-trail",
+   "mh-turn",
+   "mh-mila",
+   "mh-stage",
+   "mh-wall",
+   "mh-loud",
+   "mh-merry"
+  ]
+ },
+ {
+  "id": "all-fears",
+  "name": "The Night of All the Fears",
+  "shortName": "All the Fears",
+  "scene": "assets/adventures/dark-wizard/af-horses-c.webp",
+  "coverAlt": "Wooden horses race over a dark sea at night with laughing children on their backs.",
+  "needsStage": 3,
+  "needsJet": 2,
+  "story": true,
+  "intro": "The beast gets bigger when you fight it, and when you run. What is left?",
+  "ending": "You read the whole story by yourself! Everybody has something to be afraid of, and something to love.",
+  "prize": "Holder On with Both Hands",
+  "missions": [
+   "af-cork",
+   "af-horses",
+   "af-tom",
+   "af-button",
+   "af-cold",
+   "af-box",
+   "af-fly"
   ]
  }
 ];

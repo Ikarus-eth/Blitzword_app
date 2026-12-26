@@ -3211,12 +3211,15 @@
     {holdXP:null,after:'blue-things',stage:2,campaign:'jet-grows',dragon:'jet',verb:'grow',back:'Ride on Jet: back to ',tabAfter:'blue-things',
       reason:'Chapter 16¾ is done!',wait:'Jet will grow up after chapter 16¾, Who Takes the Blue Things?',name:'Jet'}];
   // Jet (decided 5 December 2026, built 7 December 2026): the companion from now on. His XP is every XP Artus earns
-  // from `since` (device-local date of rewards.xpDays). `gated` forms need their own story (Flying Jet: not written yet).
+  // from `since` (device-local date of rewards.xpDays). `gated` forms need their story: a growth story of their own (`growths`), or,
+  // for Flying Jet (26 December 2026), a trail chapter named in `after`: chapter 22 tells how he grows, so there is no extra story.
   const jet={since:'2026-12-05',stages:[
     {name:'Little Jet',xp:0,src:'assets/evolution/jet-stage-0.webp'},
     {name:'Big Jet',xp:15000,src:'assets/evolution/jet-stage-1.webp'},
     {name:'Ride on Jet',xp:45000,src:'assets/evolution/jet-stage-2.webp',gated:true},
-    {name:'Flying Jet',xp:70000,src:'assets/evolution/jet-stage-2.webp',gated:true}]};
+    {name:'Flying Jet',xp:70000,src:'assets/evolution/jet-stage-3.webp',gated:true,after:'all-fears',
+      wait:'Jet will grow again in chapter 22, The Night of All the Fears.',
+      grown:'His wing is gold now, and he can fly as far as he likes!'}]};
   // Flying Pip in fights (30 November 2026). From stage 3 the rider hovers in every fight. A quest fight against
   // one of these flying creatures is a sky battle: a sky picture instead of the place, and both sides hover.
   // rider: the parent's ChatGPT painting, cut out with rembg (900 × 461); staff tip and Pip's mouth measured on it.

@@ -3,7 +3,7 @@ const C=require('../game-core'),A=C.Adventure,D=A.Data,Content=require('../conte
 const R=require('../assets/enemies/approved-20261121/roster'),Art=require('../enemy-art'),S=require('../docs/adventures/dark-wizard/story-source');
 const NOW=Date.UTC(2026,10,21,9);
 const NAMES=new Set(S.names),EXTRA=new Set(S.storyWords);
-const words=t=>(t.match(/T-Rex(?:es)?|grey-green|[A-Za-z]+(?:[’'][a-z]+)?/g)||[]);// T-Rex and grey-green are one word, as in the reader
+const words=t=>(t.match(/T-Rex(?:es)?|grey-green|[A-Za-z]+(?:[’'][A-Za-z]+)?/g)||[]);// T-Rex and grey-green are one word, as in the reader
 const key=w=>w.toLowerCase().replace(/-/g,'').replace(/’/g,"'").replace(/'s$/,'');
 const forms=k=>[k,k.replace(/s$/,''),k.replace(/es$/,''),k.replace(/ies$/,'y')];
 const ids=new Set(M.missions.map(m=>m.id));
@@ -20,7 +20,7 @@ function answerAll(s,now=NOW){let r;for(const q of A.currentStory(s).questions){
 const CH8=M.campaigns.some(c=>c.id==='wizard-fall');
 test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, new curriculum targets, longer stories',()=>{
   const i=D.campaigns.findIndex(c=>c.id==='dark-wizard');assert.equal(D.campaigns[i-1].id,'wizard-tower');if(CH8)assert.equal(D.campaigns[i+1].id,'wizard-fall');
-  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7,7,7,7,7,6,7,7].slice(0,M.campaigns.length));
+  assert.deepEqual(M.campaigns.map(c=>c.missions.length),[6,5,5,5,7,7,7,7,7,7,6,7,7,7,7,7,7].slice(0,M.campaigns.length));
   const targets=M.missions.flatMap(m=>m.story.targets);assert.equal(new Set(targets).size,targets.length);// Chapters 15-16 (released 13 December 2026) teach the last 53 unmet words, 1-6 per quest; tests/max-week.test.js checks them.
   // Chapter 16.75 (released 22 December 2026) has 5 short targets per part; tests/cloud-school.test.js checks it.
   const older=M.missions.filter(m=>!['max-week','whale-song','blue-things'].includes(m.campaign));assert.ok(older.flatMap(m=>m.story.targets).length>=older.length*7);
@@ -35,7 +35,7 @@ test('Dark Wizard: chapter 7 (and 8 when released) after the Wizard’s Tower, n
     // Chapter 16.75 is short on purpose (22 December 2026); tests/cloud-school.test.js checks its lengths.
     const short=m.campaign==='blue-things';
     assert.ok(short||m.mid.pages.length>=4&&m.story.pages.length>=6,m.id);// Harder questions from 4 December 2026: chapter 10 has three per mid story and four per end story, the chapter 9 finale four at the end.
-    const harder=['hidden-garden','little-jet','storm-king','ninety-nine','toy-maker','max-week','whale-song','blue-things','cloud-school','wide-sea'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
+    const harder=['hidden-garden','little-jet','storm-king','ninety-nine','toy-maker','max-week','whale-song','blue-things','cloud-school','wide-sea','midnight-fair','no-fear','mirror-house','all-fears'].includes(m.campaign);assert.equal(m.mid.questions.length,harder?3:2);assert.equal(m.story.questions.length,harder||m.id==='rm-name'?4:3);
     // Longer than the Wizard’s Tower (parent, 21 November 2026): mid stories at least 190 words, end stories at least 290.
     assert.ok(short||m.mid.words>=190,m.id+' mid '+m.mid.words);assert.ok(short||m.story.words>=290,m.id+' end '+m.story.words);total+=m.mid.words+m.story.words;
     for(const st of m.stories)for(const q of st.questions){qids.add(q.id);assert.equal(new Set(q.options.map(o=>o.id)).size,3);assert.ok(q.options.some(o=>o.id===q.answer));assert.ok(q.page>=1&&q.page<=st.pages.length);}

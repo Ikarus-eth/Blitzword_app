@@ -1,0 +1,3631 @@
+{
+ "version": "dark-wizard-ch1922-20261226-r1",
+ "campaign": "dark-wizard",
+ "voice": "af_heart",
+ "output": "assets/adventures/dark-wizard/voice-ch1922",
+ "say": {
+  "w:tears": "[Tears](/tˈɪɹz/).",
+  "m:tears": "[Tears](/tˈɪɹz/) are the water that comes out of your eyes when you cry.",
+  "q:af-horses-q3": "What does Kai want to say with “It is us”?"
+ },
+ "slow": [],
+ "retake": true,
+ "items": [
+  {
+   "id": "w:drop",
+   "text": "drop"
+  },
+  {
+   "id": "m:drop",
+   "text": "To drop means to fall down, or to let something fall."
+  },
+  {
+   "id": "w:practice",
+   "text": "practice"
+  },
+  {
+   "id": "m:practice",
+   "text": "Practice means doing a thing again and again to get better at it."
+  },
+  {
+   "id": "w:team",
+   "text": "team"
+  },
+  {
+   "id": "m:team",
+   "text": "A team is people who do something together."
+  },
+  {
+   "id": "w:breathe",
+   "text": "breathe"
+  },
+  {
+   "id": "m:breathe",
+   "text": "To breathe means to take air in and let it out."
+  },
+  {
+   "id": "w:fine",
+   "text": "fine"
+  },
+  {
+   "id": "m:fine",
+   "text": "I am fine is what you say when all is well."
+  },
+  {
+   "id": "w:worry",
+   "text": "worry"
+  },
+  {
+   "id": "m:worry",
+   "text": "To worry means to think that something bad may happen."
+  },
+  {
+   "id": "w:loudly",
+   "text": "loudly"
+  },
+  {
+   "id": "m:loudly",
+   "text": "Loudly means in a loud way, with a lot of noise."
+  },
+  {
+   "id": "w:forward",
+   "text": "forward"
+  },
+  {
+   "id": "m:forward",
+   "text": "Forward means to the front."
+  },
+  {
+   "id": "w:fear",
+   "text": "fear"
+  },
+  {
+   "id": "m:fear",
+   "text": "Fear is what you feel when you are afraid."
+  },
+  {
+   "id": "w:cost",
+   "text": "cost"
+  },
+  {
+   "id": "m:cost",
+   "text": "What it costs is what you have to pay for it."
+  },
+  {
+   "id": "w:stepped",
+   "text": "stepped"
+  },
+  {
+   "id": "m:stepped",
+   "text": "Stepped means put one foot in front of the other."
+  },
+  {
+   "id": "w:dancing",
+   "text": "dancing"
+  },
+  {
+   "id": "m:dancing",
+   "text": "Dancing means moving to music."
+  },
+  {
+   "id": "w:offer",
+   "text": "offer"
+  },
+  {
+   "id": "m:offer",
+   "text": "To offer means to ask if somebody wants something."
+  },
+  {
+   "id": "w:enter",
+   "text": "enter"
+  },
+  {
+   "id": "m:enter",
+   "text": "To enter means to go in."
+  },
+  {
+   "id": "w:shining",
+   "text": "shining"
+  },
+  {
+   "id": "m:shining",
+   "text": "Shining means giving out light."
+  },
+  {
+   "id": "w:instead",
+   "text": "instead"
+  },
+  {
+   "id": "m:instead",
+   "text": "Instead means in place of something else."
+  },
+  {
+   "id": "w:joke",
+   "text": "joke"
+  },
+  {
+   "id": "m:joke",
+   "text": "A joke is something you say to make people laugh."
+  },
+  {
+   "id": "w:scary",
+   "text": "scary"
+  },
+  {
+   "id": "m:scary",
+   "text": "A scary thing makes you afraid."
+  },
+  {
+   "id": "w:spin",
+   "text": "spin"
+  },
+  {
+   "id": "m:spin",
+   "text": "To spin means to turn round and round very fast."
+  },
+  {
+   "id": "w:scream",
+   "text": "scream"
+  },
+  {
+   "id": "m:scream",
+   "text": "A scream is a very loud, high shout."
+  },
+  {
+   "id": "m:giving",
+   "text": "Giving means putting something into another person’s hands."
+  },
+  {
+   "id": "w:knock",
+   "text": "knock"
+  },
+  {
+   "id": "m:knock",
+   "text": "A knock is when you hit a door to say: I am here! Knock, knock!"
+  },
+  {
+   "id": "w:exciting",
+   "text": "exciting"
+  },
+  {
+   "id": "m:exciting",
+   "text": "Exciting things make your heart beat faster."
+  },
+  {
+   "id": "w:card",
+   "text": "card"
+  },
+  {
+   "id": "m:card",
+   "text": "A card is a small piece of thick paper with words on it."
+  },
+  {
+   "id": "w:dangerous",
+   "text": "dangerous"
+  },
+  {
+   "id": "m:dangerous",
+   "text": "A dangerous thing can hurt you."
+  },
+  {
+   "id": "w:answered",
+   "text": "answered"
+  },
+  {
+   "id": "m:answered",
+   "text": "Answered means said something back."
+  },
+  {
+   "id": "w:matter",
+   "text": "matter"
+  },
+  {
+   "id": "m:matter",
+   "text": "If things matter, they are important."
+  },
+  {
+   "id": "m:crying",
+   "text": "Crying is when tears run down your face."
+  },
+  {
+   "id": "w:feed",
+   "text": "feed"
+  },
+  {
+   "id": "m:feed",
+   "text": "To feed means to give food to someone."
+  },
+  {
+   "id": "w:forgetting",
+   "text": "forgetting"
+  },
+  {
+   "id": "m:forgetting",
+   "text": "Forgetting means not thinking of a thing any more."
+  },
+  {
+   "id": "w:exactly",
+   "text": "exactly"
+  },
+  {
+   "id": "m:exactly",
+   "text": "Exactly means just so, not more and not less."
+  },
+  {
+   "id": "w:brushed",
+   "text": "brushed"
+  },
+  {
+   "id": "m:brushed",
+   "text": "Brushed means made clean or smooth with a brush."
+  },
+  {
+   "id": "w:decide",
+   "text": "decide"
+  },
+  {
+   "id": "m:decide",
+   "text": "To decide means to choose what you will do."
+  },
+  {
+   "id": "w:stomach",
+   "text": "stomach"
+  },
+  {
+   "id": "m:stomach",
+   "text": "Your stomach is where your food goes."
+  },
+  {
+   "id": "w:training",
+   "text": "training"
+  },
+  {
+   "id": "m:training",
+   "text": "Training means doing a hard thing again and again to get good at it."
+  },
+  {
+   "id": "w:difficult",
+   "text": "difficult"
+  },
+  {
+   "id": "m:difficult",
+   "text": "Difficult means hard to do."
+  },
+  {
+   "id": "w:reply",
+   "text": "reply"
+  },
+  {
+   "id": "m:reply",
+   "text": "A reply is an answer."
+  },
+  {
+   "id": "m:notice",
+   "text": "To notice means to see or feel that something is there."
+  },
+  {
+   "id": "w:several",
+   "text": "several"
+  },
+  {
+   "id": "m:several",
+   "text": "Several means more than two, but not a lot."
+  },
+  {
+   "id": "w:mirror",
+   "text": "mirror"
+  },
+  {
+   "id": "m:mirror",
+   "text": "You can see yourself in a mirror."
+  },
+  {
+   "id": "w:belong",
+   "text": "belong"
+  },
+  {
+   "id": "m:belong",
+   "text": "If a thing belongs to you, it is yours."
+  },
+  {
+   "id": "w:rather",
+   "text": "rather"
+  },
+  {
+   "id": "m:rather",
+   "text": "If you would rather do a thing, you like it more than the other one."
+  },
+  {
+   "id": "w:whatever",
+   "text": "whatever"
+  },
+  {
+   "id": "m:whatever",
+   "text": "Whatever means any thing at all."
+  },
+  {
+   "id": "w:usual",
+   "text": "usual"
+  },
+  {
+   "id": "m:usual",
+   "text": "Usual is the same as on most days."
+  },
+  {
+   "id": "w:reached",
+   "text": "reached"
+  },
+  {
+   "id": "m:reached",
+   "text": "Reached means put out a hand to get something."
+  },
+  {
+   "id": "w:born",
+   "text": "born"
+  },
+  {
+   "id": "m:born",
+   "text": "You were born on your first birthday."
+  },
+  {
+   "id": "w:painted",
+   "text": "painted"
+  },
+  {
+   "id": "m:painted",
+   "text": "Painted means put colour on something with a brush."
+  },
+  {
+   "id": "w:shut",
+   "text": "shut"
+  },
+  {
+   "id": "m:shut",
+   "text": "Shut means closed, not open."
+  },
+  {
+   "id": "w:grabbed",
+   "text": "grabbed"
+  },
+  {
+   "id": "m:grabbed",
+   "text": "Grabbed means took hold of something very fast."
+  },
+  {
+   "id": "w:anger",
+   "text": "anger"
+  },
+  {
+   "id": "m:anger",
+   "text": "Anger is what you feel when you are angry."
+  },
+  {
+   "id": "w:blew",
+   "text": "blew"
+  },
+  {
+   "id": "m:blew",
+   "text": "The wind blew is what we say after the wind has moved things."
+  },
+  {
+   "id": "w:easier",
+   "text": "easier"
+  },
+  {
+   "id": "m:easier",
+   "text": "Easier means not so hard."
+  },
+  {
+   "id": "w:swallowed",
+   "text": "swallowed"
+  },
+  {
+   "id": "m:swallowed",
+   "text": "Swallowed means let something go down from the mouth."
+  },
+  {
+   "id": "w:worth",
+   "text": "worth"
+  },
+  {
+   "id": "m:worth",
+   "text": "What a thing is worth is how good or important it is."
+  },
+  {
+   "id": "w:hardest",
+   "text": "hardest"
+  },
+  {
+   "id": "m:hardest",
+   "text": "The hardest thing is the one that is more hard than all the others."
+  },
+  {
+   "id": "w:wonderful",
+   "text": "wonderful"
+  },
+  {
+   "id": "m:wonderful",
+   "text": "Wonderful means very, very good."
+  },
+  {
+   "id": "w:joy",
+   "text": "joy"
+  },
+  {
+   "id": "m:joy",
+   "text": "Joy means being very happy."
+  },
+  {
+   "id": "w:whistle",
+   "text": "whistle"
+  },
+  {
+   "id": "m:whistle",
+   "text": "To whistle means to blow through your lips and make a high sound."
+  },
+  {
+   "id": "w:landing",
+   "text": "landing"
+  },
+  {
+   "id": "m:landing",
+   "text": "A landing is coming down to the ground from the air."
+  },
+  {
+   "id": "w:amazing",
+   "text": "amazing"
+  },
+  {
+   "id": "m:amazing",
+   "text": "Amazing means so good that you are surprised."
+  },
+  {
+   "id": "w:rolled",
+   "text": "rolled"
+  },
+  {
+   "id": "m:rolled",
+   "text": "Rolled means went over and over, like a ball."
+  },
+  {
+   "id": "w:catching",
+   "text": "catching"
+  },
+  {
+   "id": "m:catching",
+   "text": "Catching means getting something in your hands before it falls."
+  },
+  {
+   "id": "w:heading",
+   "text": "heading"
+  },
+  {
+   "id": "m:heading",
+   "text": "Heading home means going home."
+  },
+  {
+   "id": "w:course",
+   "text": "course"
+  },
+  {
+   "id": "m:course",
+   "text": "The course is the way that a race goes."
+  },
+  {
+   "id": "w:speed",
+   "text": "speed"
+  },
+  {
+   "id": "m:speed",
+   "text": "Speed is how fast you go."
+  },
+  {
+   "id": "w:helmet",
+   "text": "helmet"
+  },
+  {
+   "id": "m:helmet",
+   "text": "A helmet is a hard hat that keeps your head safe."
+  },
+  {
+   "id": "w:ahead",
+   "text": "ahead"
+  },
+  {
+   "id": "m:ahead",
+   "text": "Ahead means in front."
+  },
+  {
+   "id": "w:winner",
+   "text": "winner"
+  },
+  {
+   "id": "m:winner",
+   "text": "The winner is the one who is first."
+  },
+  {
+   "id": "w:crossed",
+   "text": "crossed"
+  },
+  {
+   "id": "m:crossed",
+   "text": "Crossed means went over to the other side."
+  },
+  {
+   "id": "w:shorter",
+   "text": "shorter"
+  },
+  {
+   "id": "m:shorter",
+   "text": "Shorter means not as long."
+  },
+  {
+   "id": "w:starting",
+   "text": "starting"
+  },
+  {
+   "id": "m:starting",
+   "text": "Starting means beginning."
+  },
+  {
+   "id": "w:burned",
+   "text": "burned"
+  },
+  {
+   "id": "m:burned",
+   "text": "Burned means hurt by fire, or on fire."
+  },
+  {
+   "id": "w:pain",
+   "text": "pain"
+  },
+  {
+   "id": "m:pain",
+   "text": "Pain is what you feel when something hurts."
+  },
+  {
+   "id": "w:accident",
+   "text": "accident"
+  },
+  {
+   "id": "m:accident",
+   "text": "An accident is something bad that nobody wanted."
+  },
+  {
+   "id": "w:dropped",
+   "text": "dropped"
+  },
+  {
+   "id": "m:dropped",
+   "text": "Dropped means fell down, or let something fall."
+  },
+  {
+   "id": "w:sheet",
+   "text": "sheet"
+  },
+  {
+   "id": "m:sheet",
+   "text": "A sheet is a big thin cloth for a bed."
+  },
+  {
+   "id": "w:breathing",
+   "text": "breathing"
+  },
+  {
+   "id": "m:breathing",
+   "text": "Breathing means taking air in and letting it out."
+  },
+  {
+   "id": "w:happen",
+   "text": "happen"
+  },
+  {
+   "id": "m:happen",
+   "text": "To happen means to take place."
+  },
+  {
+   "id": "w:bone",
+   "text": "bone"
+  },
+  {
+   "id": "m:bone",
+   "text": "A bone is a hard white part inside your body."
+  },
+  {
+   "id": "w:hardly",
+   "text": "hardly"
+  },
+  {
+   "id": "m:hardly",
+   "text": "Hardly means almost not."
+  },
+  {
+   "id": "w:strength",
+   "text": "strength"
+  },
+  {
+   "id": "m:strength",
+   "text": "Strength is how strong you are."
+  },
+  {
+   "id": "w:leaving",
+   "text": "leaving"
+  },
+  {
+   "id": "m:leaving",
+   "text": "Leaving means going away."
+  },
+  {
+   "id": "w:unkind",
+   "text": "unkind"
+  },
+  {
+   "id": "m:unkind",
+   "text": "Unkind means not kind."
+  },
+  {
+   "id": "w:staying",
+   "text": "staying"
+  },
+  {
+   "id": "m:staying",
+   "text": "Staying means not going away."
+  },
+  {
+   "id": "w:completely",
+   "text": "completely"
+  },
+  {
+   "id": "m:completely",
+   "text": "Completely means all of it, with nothing left out."
+  },
+  {
+   "id": "w:wished",
+   "text": "wished"
+  },
+  {
+   "id": "m:wished",
+   "text": "Wished means wanted something very much."
+  },
+  {
+   "id": "w:spread",
+   "text": "spread"
+  },
+  {
+   "id": "m:spread",
+   "text": "To spread means to put something all over, or to go all over."
+  },
+  {
+   "id": "w:younger",
+   "text": "younger"
+  },
+  {
+   "id": "m:younger",
+   "text": "Younger means not as old."
+  },
+  {
+   "id": "w:truly",
+   "text": "truly"
+  },
+  {
+   "id": "m:truly",
+   "text": "Truly means really."
+  },
+  {
+   "id": "w:remembering",
+   "text": "remembering"
+  },
+  {
+   "id": "m:remembering",
+   "text": "Remembering means thinking of things from before."
+  },
+  {
+   "id": "w:steam",
+   "text": "steam"
+  },
+  {
+   "id": "m:steam",
+   "text": "Steam is the white smoke that comes from hot water."
+  },
+  {
+   "id": "w:tight",
+   "text": "tight"
+  },
+  {
+   "id": "m:tight",
+   "text": "Tight means held very hard, with no room left."
+  },
+  {
+   "id": "w:grown",
+   "text": "grown"
+  },
+  {
+   "id": "m:grown",
+   "text": "Grown means bigger than before. A grown woman is not a child any more."
+  },
+  {
+   "id": "w:alive",
+   "text": "alive"
+  },
+  {
+   "id": "m:alive",
+   "text": "Alive means living, not dead."
+  },
+  {
+   "id": "w:tasted",
+   "text": "tasted"
+  },
+  {
+   "id": "m:tasted",
+   "text": "How it tasted is what it was like in the mouth."
+  },
+  {
+   "id": "w:sticky",
+   "text": "sticky"
+  },
+  {
+   "id": "m:sticky",
+   "text": "Sticky things stay on your fingers."
+  },
+  {
+   "id": "w:envelope",
+   "text": "envelope"
+  },
+  {
+   "id": "m:envelope",
+   "text": "You put a letter into an envelope."
+  },
+  {
+   "id": "w:prove",
+   "text": "prove"
+  },
+  {
+   "id": "m:prove",
+   "text": "To prove means to show that something is true."
+  },
+  {
+   "id": "w:highest",
+   "text": "highest"
+  },
+  {
+   "id": "m:highest",
+   "text": "Highest means more high than all the others."
+  },
+  {
+   "id": "w:offered",
+   "text": "offered"
+  },
+  {
+   "id": "m:offered",
+   "text": "Offered means asked if somebody wanted something."
+  },
+  {
+   "id": "w:clearly",
+   "text": "clearly"
+  },
+  {
+   "id": "m:clearly",
+   "text": "Clearly means in a way that is easy to see or hear."
+  },
+  {
+   "id": "w:disappear",
+   "text": "disappear"
+  },
+  {
+   "id": "m:disappear",
+   "text": "To disappear means to go away so that nobody can see you."
+  },
+  {
+   "id": "w:repeat",
+   "text": "repeat"
+  },
+  {
+   "id": "m:repeat",
+   "text": "To repeat means to say or do a thing again."
+  },
+  {
+   "id": "w:distance",
+   "text": "distance"
+  },
+  {
+   "id": "m:distance",
+   "text": "Distance is how far it is."
+  },
+  {
+   "id": "w:trapped",
+   "text": "trapped"
+  },
+  {
+   "id": "m:trapped",
+   "text": "Trapped means in a place where you can’t get out."
+  },
+  {
+   "id": "w:correct",
+   "text": "correct"
+  },
+  {
+   "id": "m:correct",
+   "text": "Correct means right, not wrong."
+  },
+  {
+   "id": "w:lined",
+   "text": "lined"
+  },
+  {
+   "id": "m:lined",
+   "text": "Lined up means in a line. Lined with blankets is full of blankets on the inside."
+  },
+  {
+   "id": "w:useful",
+   "text": "useful"
+  },
+  {
+   "id": "m:useful",
+   "text": "Useful things help you."
+  },
+  {
+   "id": "w:waving",
+   "text": "waving"
+  },
+  {
+   "id": "m:waving",
+   "text": "Waving means moving a hand to say hello or goodbye."
+  },
+  {
+   "id": "w:guide",
+   "text": "guide"
+  },
+  {
+   "id": "m:guide",
+   "text": "A guide shows you the way."
+  },
+  {
+   "id": "w:direction",
+   "text": "direction"
+  },
+  {
+   "id": "m:direction",
+   "text": "A direction is the way you go: left, right, up or down."
+  },
+  {
+   "id": "w:trail",
+   "text": "trail"
+  },
+  {
+   "id": "m:trail",
+   "text": "A trail is what you leave behind you on your way."
+  },
+  {
+   "id": "w:sight",
+   "text": "sight"
+  },
+  {
+   "id": "m:sight",
+   "text": "In sight is where you can see it."
+  },
+  {
+   "id": "w:entrance",
+   "text": "entrance"
+  },
+  {
+   "id": "m:entrance",
+   "text": "The entrance is the way in."
+  },
+  {
+   "id": "w:further",
+   "text": "further"
+  },
+  {
+   "id": "m:further",
+   "text": "Further means more far away."
+  },
+  {
+   "id": "w:asking",
+   "text": "asking"
+  },
+  {
+   "id": "m:asking",
+   "text": "Asking means saying a question."
+  },
+  {
+   "id": "w:anyway",
+   "text": "anyway"
+  },
+  {
+   "id": "m:anyway",
+   "text": "Anyway: she did it, even if there was a reason not to."
+  },
+  {
+   "id": "w:coloured",
+   "text": "coloured"
+  },
+  {
+   "id": "m:coloured",
+   "text": "Coloured things have colours, like red or blue."
+  },
+  {
+   "id": "w:matching",
+   "text": "matching"
+  },
+  {
+   "id": "m:matching",
+   "text": "Matching things go together, like two blue socks."
+  },
+  {
+   "id": "w:changing",
+   "text": "changing"
+  },
+  {
+   "id": "m:changing",
+   "text": "Changing means getting different."
+  },
+  {
+   "id": "w:turning",
+   "text": "turning"
+  },
+  {
+   "id": "m:turning",
+   "text": "Turning means going round."
+  },
+  {
+   "id": "w:opposite",
+   "text": "opposite"
+  },
+  {
+   "id": "m:opposite",
+   "text": "The opposite door is the one on the other side of the room."
+  },
+  {
+   "id": "w:quite",
+   "text": "quite"
+  },
+  {
+   "id": "m:quite",
+   "text": "Quite is a bit more than a little."
+  },
+  {
+   "id": "w:nice",
+   "text": "nice"
+  },
+  {
+   "id": "m:nice",
+   "text": "Nice means good and kind."
+  },
+  {
+   "id": "w:size",
+   "text": "size"
+  },
+  {
+   "id": "m:size",
+   "text": "Size is how big something is."
+  },
+  {
+   "id": "w:desk",
+   "text": "desk"
+  },
+  {
+   "id": "m:desk",
+   "text": "You sit at a desk to write."
+  },
+  {
+   "id": "w:explained",
+   "text": "explained"
+  },
+  {
+   "id": "m:explained",
+   "text": "Explained means told somebody how it is or why."
+  },
+  {
+   "id": "w:cannot",
+   "text": "cannot"
+  },
+  {
+   "id": "m:cannot",
+   "text": "Cannot means can’t."
+  },
+  {
+   "id": "w:tears",
+   "text": "tears"
+  },
+  {
+   "id": "m:tears",
+   "text": "Tears are the water that comes out of your eyes when you cry."
+  },
+  {
+   "id": "w:hiding",
+   "text": "hiding"
+  },
+  {
+   "id": "m:hiding",
+   "text": "Hiding means going where nobody can see you."
+  },
+  {
+   "id": "w:finding",
+   "text": "finding"
+  },
+  {
+   "id": "m:finding",
+   "text": "Finding means seeing a thing that was lost."
+  },
+  {
+   "id": "w:necklace",
+   "text": "necklace"
+  },
+  {
+   "id": "m:necklace",
+   "text": "You wear a necklace around your neck."
+  },
+  {
+   "id": "w:stage",
+   "text": "stage"
+  },
+  {
+   "id": "m:stage",
+   "text": "People sing and dance on a stage."
+  },
+  {
+   "id": "w:suit",
+   "text": "suit"
+  },
+  {
+   "id": "m:suit",
+   "text": "A suit is a jacket and trousers that go together."
+  },
+  {
+   "id": "w:actor",
+   "text": "actor"
+  },
+  {
+   "id": "m:actor",
+   "text": "An actor plays another person in a film or on a stage."
+  },
+  {
+   "id": "w:sweater",
+   "text": "sweater"
+  },
+  {
+   "id": "m:sweater",
+   "text": "A sweater keeps you warm. You pull it over your head."
+  },
+  {
+   "id": "w:toothbrush",
+   "text": "toothbrush"
+  },
+  {
+   "id": "m:toothbrush",
+   "text": "You brush your teeth with a toothbrush."
+  },
+  {
+   "id": "w:secretly",
+   "text": "secretly"
+  },
+  {
+   "id": "m:secretly",
+   "text": "Secretly means so that nobody knows."
+  },
+  {
+   "id": "w:sudden",
+   "text": "sudden"
+  },
+  {
+   "id": "m:sudden",
+   "text": "A sudden noise comes when nobody thinks of it."
+  },
+  {
+   "id": "w:lips",
+   "text": "lips"
+  },
+  {
+   "id": "m:lips",
+   "text": "Your lips are the two soft red parts of your mouth."
+  },
+  {
+   "id": "w:age",
+   "text": "age"
+  },
+  {
+   "id": "m:age",
+   "text": "Your age is how many years old you are."
+  },
+  {
+   "id": "w:surely",
+   "text": "surely"
+  },
+  {
+   "id": "m:surely",
+   "text": "Surely means you are almost sure."
+  },
+  {
+   "id": "w:warming",
+   "text": "warming"
+  },
+  {
+   "id": "m:warming",
+   "text": "Warming means making something warm."
+  },
+  {
+   "id": "w:exit",
+   "text": "exit"
+  },
+  {
+   "id": "m:exit",
+   "text": "The exit is the way out."
+  },
+  {
+   "id": "w:brightly",
+   "text": "brightly"
+  },
+  {
+   "id": "m:brightly",
+   "text": "Brightly means with a lot of light, or in a happy voice."
+  },
+  {
+   "id": "w:centre",
+   "text": "centre"
+  },
+  {
+   "id": "m:centre",
+   "text": "The centre is the middle."
+  },
+  {
+   "id": "m:louder",
+   "text": "Louder means with more noise."
+  },
+  {
+   "id": "w:shouting",
+   "text": "shouting"
+  },
+  {
+   "id": "m:shouting",
+   "text": "Shouting means talking very loudly."
+  },
+  {
+   "id": "w:ringing",
+   "text": "ringing"
+  },
+  {
+   "id": "m:ringing",
+   "text": "Ringing is the sound that bells make."
+  },
+  {
+   "id": "w:hearing",
+   "text": "hearing"
+  },
+  {
+   "id": "m:hearing",
+   "text": "Hearing is what you do with your ears."
+  },
+  {
+   "id": "w:bravely",
+   "text": "bravely"
+  },
+  {
+   "id": "m:bravely",
+   "text": "Bravely means in a brave way."
+  },
+  {
+   "id": "w:sounded",
+   "text": "sounded"
+  },
+  {
+   "id": "m:sounded",
+   "text": "How it sounded is what it was like to hear it."
+  },
+  {
+   "id": "w:needed",
+   "text": "needed"
+  },
+  {
+   "id": "m:needed",
+   "text": "Needed means had to have."
+  },
+  {
+   "id": "w:pulling",
+   "text": "pulling"
+  },
+  {
+   "id": "m:pulling",
+   "text": "Pulling means bringing something to you with your hands."
+  },
+  {
+   "id": "w:slipped",
+   "text": "slipped"
+  },
+  {
+   "id": "m:slipped",
+   "text": "Slipped means went where it should not go, as on ice."
+  },
+  {
+   "id": "w:knocked",
+   "text": "knocked"
+  },
+  {
+   "id": "m:knocked",
+   "text": "Knocked means hit a door with his hand, or bumped into something."
+  },
+  {
+   "id": "w:gathered",
+   "text": "gathered"
+  },
+  {
+   "id": "m:gathered",
+   "text": "Gathered means came together in one place."
+  },
+  {
+   "id": "w:height",
+   "text": "height"
+  },
+  {
+   "id": "m:height",
+   "text": "Height is how high something is."
+  },
+  {
+   "id": "w:escaped",
+   "text": "escaped"
+  },
+  {
+   "id": "m:escaped",
+   "text": "Escaped means got out and away."
+  },
+  {
+   "id": "w:fighting",
+   "text": "fighting"
+  },
+  {
+   "id": "m:fighting",
+   "text": "Fighting means trying to win against something."
+  },
+  {
+   "id": "w:larger",
+   "text": "larger"
+  },
+  {
+   "id": "m:larger",
+   "text": "Larger means bigger."
+  },
+  {
+   "id": "w:kicked",
+   "text": "kicked"
+  },
+  {
+   "id": "m:kicked",
+   "text": "Kicked means hit with a foot."
+  },
+  {
+   "id": "w:whispering",
+   "text": "whispering"
+  },
+  {
+   "id": "m:whispering",
+   "text": "Whispering means talking very, very softly."
+  },
+  {
+   "id": "w:choice",
+   "text": "choice"
+  },
+  {
+   "id": "m:choice",
+   "text": "A choice is when you can choose."
+  },
+  {
+   "id": "w:forgotten",
+   "text": "forgotten"
+  },
+  {
+   "id": "m:forgotten",
+   "text": "Forgotten means not in your head any more."
+  },
+  {
+   "id": "w:knee",
+   "text": "knee"
+  },
+  {
+   "id": "m:knee",
+   "text": "Your knee is in the middle of your leg."
+  },
+  {
+   "id": "w:sore",
+   "text": "sore"
+  },
+  {
+   "id": "m:sore",
+   "text": "Sore is when a part of you hurts."
+  },
+  {
+   "id": "w:fixed",
+   "text": "fixed"
+  },
+  {
+   "id": "m:fixed",
+   "text": "Fixed means made to work again."
+  },
+  {
+   "id": "w:travelling",
+   "text": "travelling"
+  },
+  {
+   "id": "m:travelling",
+   "text": "Travelling means going from place to place."
+  },
+  {
+   "id": "w:racing",
+   "text": "racing"
+  },
+  {
+   "id": "m:racing",
+   "text": "Racing means going as fast as you can."
+  },
+  {
+   "id": "w:searching",
+   "text": "searching"
+  },
+  {
+   "id": "m:searching",
+   "text": "Searching means looking for something."
+  },
+  {
+   "id": "w:spreading",
+   "text": "spreading"
+  },
+  {
+   "id": "m:spreading",
+   "text": "Spreading means getting bigger and going all over."
+  },
+  {
+   "id": "w:battle",
+   "text": "battle"
+  },
+  {
+   "id": "m:battle",
+   "text": "A battle is a big fight."
+  },
+  {
+   "id": "w:arrived",
+   "text": "arrived"
+  },
+  {
+   "id": "m:arrived",
+   "text": "Arrived means came to the place."
+  },
+  {
+   "id": "w:leading",
+   "text": "leading"
+  },
+  {
+   "id": "m:leading",
+   "text": "Leading means going in front, so that others can follow."
+  },
+  {
+   "id": "w:hug",
+   "text": "hug"
+  },
+  {
+   "id": "m:hug",
+   "text": "A hug is when you hold somebody in your arms."
+  },
+  {
+   "id": "w:calling",
+   "text": "calling"
+  },
+  {
+   "id": "m:calling",
+   "text": "Calling means asking someone to come to you."
+  },
+  {
+   "id": "w:cared",
+   "text": "cared"
+  },
+  {
+   "id": "m:cared",
+   "text": "Cared means thought that it was important."
+  },
+  {
+   "id": "w:safety",
+   "text": "safety"
+  },
+  {
+   "id": "m:safety",
+   "text": "Safety means being safe."
+  },
+  {
+   "id": "w:checked",
+   "text": "checked"
+  },
+  {
+   "id": "m:checked",
+   "text": "Checked means looked to see if it was right."
+  },
+  {
+   "id": "w:smart",
+   "text": "smart"
+  },
+  {
+   "id": "m:smart",
+   "text": "Smart means quick to understand."
+  },
+  {
+   "id": "w:instant",
+   "text": "instant"
+  },
+  {
+   "id": "m:instant",
+   "text": "An instant is a very short time."
+  },
+  {
+   "id": "w:score",
+   "text": "score"
+  },
+  {
+   "id": "m:score",
+   "text": "Your score is how many you got right."
+  },
+  {
+   "id": "w:grandson",
+   "text": "grandson"
+  },
+  {
+   "id": "m:grandson",
+   "text": "A grandson is the son of your son or daughter."
+  },
+  {
+   "id": "m:wearing",
+   "text": "Wearing means having clothes on."
+  },
+  {
+   "id": "w:famous",
+   "text": "famous"
+  },
+  {
+   "id": "m:famous",
+   "text": "A famous person is one that everybody knows."
+  },
+  {
+   "id": "w:couple",
+   "text": "couple"
+  },
+  {
+   "id": "m:couple",
+   "text": "A couple means two, or a few."
+  },
+  {
+   "id": "w:brushing",
+   "text": "brushing"
+  },
+  {
+   "id": "m:brushing",
+   "text": "Brushing means making clean with a brush or a hand."
+  },
+  {
+   "id": "w:unhappy",
+   "text": "unhappy"
+  },
+  {
+   "id": "m:unhappy",
+   "text": "Unhappy means sad."
+  },
+  {
+   "id": "w:slowed",
+   "text": "slowed"
+  },
+  {
+   "id": "m:slowed",
+   "text": "Slowed means got more slow."
+  },
+  {
+   "id": "w:ugly",
+   "text": "ugly"
+  },
+  {
+   "id": "m:ugly",
+   "text": "Ugly means not nice to look at or to hear."
+  },
+  {
+   "id": "w:grandmother",
+   "text": "grandmother"
+  },
+  {
+   "id": "m:grandmother",
+   "text": "Your grandmother is the mother of your mum or dad."
+  },
+  {
+   "id": "w:raised",
+   "text": "raised"
+  },
+  {
+   "id": "m:raised",
+   "text": "Raised means lifted up."
+  },
+  {
+   "id": "w:frightened",
+   "text": "frightened"
+  },
+  {
+   "id": "m:frightened",
+   "text": "Frightened means afraid."
+  },
+  {
+   "id": "w:handed",
+   "text": "handed"
+  },
+  {
+   "id": "m:handed",
+   "text": "Handed means gave with a hand."
+  },
+  {
+   "id": "w:favour",
+   "text": "favour"
+  },
+  {
+   "id": "m:favour",
+   "text": "A favour is something kind that you do for somebody."
+  },
+  {
+   "id": "w:lying",
+   "text": "lying"
+  },
+  {
+   "id": "m:lying",
+   "text": "Lying is being flat, in bed or on the grass."
+  },
+  {
+   "id": "w:dreaming",
+   "text": "dreaming"
+  },
+  {
+   "id": "m:dreaming",
+   "text": "Dreaming means seeing things in your sleep."
+  },
+  {
+   "id": "w:chose",
+   "text": "chose"
+  },
+  {
+   "id": "m:chose",
+   "text": "Chose means took one out of many."
+  },
+  {
+   "id": "w:sharing",
+   "text": "sharing"
+  },
+  {
+   "id": "m:sharing",
+   "text": "Sharing means giving a part to somebody else."
+  },
+  {
+   "id": "w:pancake",
+   "text": "pancake"
+  },
+  {
+   "id": "m:pancake",
+   "text": "A pancake is a flat, round cake that you make in a pan."
+  },
+  {
+   "id": "w:beard",
+   "text": "beard"
+  },
+  {
+   "id": "m:beard",
+   "text": "A beard is the hair on a man’s face, under his mouth."
+  },
+  {
+   "id": "w:shaped",
+   "text": "shaped"
+  },
+  {
+   "id": "m:shaped",
+   "text": "Shaped like the moon is round like the moon."
+  },
+  {
+   "id": "w:searched",
+   "text": "searched"
+  },
+  {
+   "id": "m:searched",
+   "text": "Searched means looked for something."
+  },
+  {
+   "id": "w:grandfather",
+   "text": "grandfather"
+  },
+  {
+   "id": "m:grandfather",
+   "text": "Your grandfather is the father of your mum or dad."
+  },
+  {
+   "id": "w:stretch",
+   "text": "stretch"
+  },
+  {
+   "id": "m:stretch",
+   "text": "To stretch means to make yourself long."
+  },
+  {
+   "id": "w:perfect",
+   "text": "perfect"
+  },
+  {
+   "id": "m:perfect",
+   "text": "Perfect means just right, with nothing wrong."
+  },
+  {
+   "id": "w:strongest",
+   "text": "strongest"
+  },
+  {
+   "id": "m:strongest",
+   "text": "The strongest one is stronger than all the others."
+  },
+  {
+   "id": "w:enjoying",
+   "text": "enjoying"
+  },
+  {
+   "id": "m:enjoying",
+   "text": "Enjoying means having fun with something."
+  },
+  {
+   "id": "w:happiest",
+   "text": "happiest"
+  },
+  {
+   "id": "m:happiest",
+   "text": "The happiest one is happier than all the others."
+  },
+  {
+   "id": "w:celebrate",
+   "text": "celebrate"
+  },
+  {
+   "id": "m:celebrate",
+   "text": "You celebrate when something good has happened, with a party."
+  },
+  {
+   "id": "w:ended",
+   "text": "ended"
+  },
+  {
+   "id": "m:ended",
+   "text": "Ended means came to the end."
+  },
+  {
+   "id": "w:swinging",
+   "text": "swinging"
+  },
+  {
+   "id": "m:swinging",
+   "text": "Swinging means moving out and back, out and back."
+  },
+  {
+   "id": "m:trying",
+   "text": "Trying means doing something and not knowing yet if you can."
+  },
+  {
+   "id": "w:homework",
+   "text": "homework"
+  },
+  {
+   "id": "m:homework",
+   "text": "Homework is school work that you do at home."
+  },
+  {
+   "id": "m:flag",
+   "text": "A flag is a piece of cloth on a stick, with colours on it."
+  },
+  {
+   "id": "q:mf-drop-m1",
+   "text": "Jet says, “Trying is for homework.” What does that tell us about him?"
+  },
+  {
+   "id": "q:mf-drop-m2",
+   "text": "Why did Pip eat five more cakes so fast?"
+  },
+  {
+   "id": "q:mf-drop-m3",
+   "text": "What really made Artus fall?"
+  },
+  {
+   "id": "w:seconds",
+   "text": "seconds"
+  },
+  {
+   "id": "m:seconds",
+   "text": "Seconds are very short bits of time. A minute has sixty."
+  },
+  {
+   "id": "m:tap",
+   "text": "Tap is a little sound, like a finger on a window."
+  },
+  {
+   "id": "w:touched",
+   "text": "touched"
+  },
+  {
+   "id": "m:touched",
+   "text": "Touched means put a hand on something."
+  },
+  {
+   "id": "w:lets",
+   "text": "lets"
+  },
+  {
+   "id": "m:lets",
+   "text": "Lets go means stops holding."
+  },
+  {
+   "id": "w:ashamed",
+   "text": "ashamed"
+  },
+  {
+   "id": "m:ashamed",
+   "text": "Ashamed is how you feel when you don’t want others to know what you did."
+  },
+  {
+   "id": "q:mf-drop-q1",
+   "text": "Artus said that he was fine. How did Kai know that it was not true?"
+  },
+  {
+   "id": "w:potatoes",
+   "text": "potatoes"
+  },
+  {
+   "id": "m:potatoes",
+   "text": "Potatoes grow under the ground. You can cook and eat them."
+  },
+  {
+   "id": "q:mf-drop-q2",
+   "text": "Artus did not tell a real lie to Jet here. What did he do?"
+  },
+  {
+   "id": "m:lie",
+   "text": "A lie is something that is not true. To lie down means to be flat on the ground."
+  },
+  {
+   "id": "q:mf-drop-q3",
+   "text": "Why did Jet fly out into the dark?"
+  },
+  {
+   "id": "w:fault",
+   "text": "fault"
+  },
+  {
+   "id": "m:fault",
+   "text": "If it is your fault, you made the bad thing happen."
+  },
+  {
+   "id": "m:while",
+   "text": "While means at the same time. For a while means for some time."
+  },
+  {
+   "id": "q:mf-drop-q4",
+   "text": "Why was there nobody to help Artus that night?"
+  },
+  {
+   "id": "m:fair",
+   "text": "A fair is a place with rides, games and sweet things. Fair also means the same for everyone."
+  },
+  {
+   "id": "w:tents",
+   "text": "tents"
+  },
+  {
+   "id": "m:tents",
+   "text": "Tents are houses made of cloth."
+  },
+  {
+   "id": "m:wood",
+   "text": "Wood comes from trees. A wood is a small forest."
+  },
+  {
+   "id": "m:played",
+   "text": "Played means made music, or had fun with a game."
+  },
+  {
+   "id": "w:bottles",
+   "text": "bottles"
+  },
+  {
+   "id": "m:bottles",
+   "text": "Bottles are made of glass. You can keep milk or water in them."
+  },
+  {
+   "id": "w:merry",
+   "text": "Merry"
+  },
+  {
+   "id": "m:merry",
+   "text": "Merry is the man with the tall red hat. The word merry is another word for happy."
+  },
+  {
+   "id": "q:mf-lights-m1",
+   "text": "They all knew something, and nobody said it. Why not?"
+  },
+  {
+   "id": "q:mf-lights-m2",
+   "text": "What was so strange about this fair?"
+  },
+  {
+   "id": "q:mf-lights-m3",
+   "text": "What do you pay with at Merry’s fair?"
+  },
+  {
+   "id": "w:merry's",
+   "text": "Merry's"
+  },
+  {
+   "id": "w:cork",
+   "text": "cork"
+  },
+  {
+   "id": "m:cork",
+   "text": "A cork closes a bottle at the top."
+  },
+  {
+   "id": "w:pop",
+   "text": "pop"
+  },
+  {
+   "id": "m:pop",
+   "text": "Pop is a short, happy sound, like a balloon that breaks."
+  },
+  {
+   "id": "m:ticket",
+   "text": "A ticket lets you go into a place, or on a train or a bus."
+  },
+  {
+   "id": "m:hurts",
+   "text": "When something hurts, it feels bad."
+  },
+  {
+   "id": "q:mf-lights-q1",
+   "text": "Why did Dex look the other way?"
+  },
+  {
+   "id": "w:tom's",
+   "text": "Tom's"
+  },
+  {
+   "id": "q:mf-lights-q2",
+   "text": "How can we tell that Tom’s fear was really gone?"
+  },
+  {
+   "id": "q:mf-lights-q3",
+   "text": "What was so strange about Kai’s question?"
+  },
+  {
+   "id": "q:mf-lights-q4",
+   "text": "What does Kai think about Merry’s offer?"
+  },
+  {
+   "id": "w:seems",
+   "text": "seems"
+  },
+  {
+   "id": "w:ghosts",
+   "text": "ghosts"
+  },
+  {
+   "id": "m:ghosts",
+   "text": "Ghosts are in old stories. They are white, and you can see through them."
+  },
+  {
+   "id": "q:mf-wheel-m1",
+   "text": "Mila said, “It is so quiet in my head.” What had stopped?"
+  },
+  {
+   "id": "q:mf-wheel-m2",
+   "text": "How do you know that the ghosts were not scary to Mila?"
+  },
+  {
+   "id": "w:screamed",
+   "text": "screamed"
+  },
+  {
+   "id": "m:screamed",
+   "text": "Screamed means shouted in a very high, loud voice."
+  },
+  {
+   "id": "q:mf-wheel-m3",
+   "text": "Artus said, “It looks boring.” Why did he say that?"
+  },
+  {
+   "id": "w:hello",
+   "text": "hello"
+  },
+  {
+   "id": "m:hello",
+   "text": "Hello is what you say when you meet someone."
+  },
+  {
+   "id": "w:waved",
+   "text": "waved"
+  },
+  {
+   "id": "m:waved",
+   "text": "Waved means moved a hand to say hello or goodbye."
+  },
+  {
+   "id": "m:feels",
+   "text": "He feels sad says how he is inside."
+  },
+  {
+   "id": "q:mf-wheel-q1",
+   "text": "Why did Dex tell Mila that Kai said hello?"
+  },
+  {
+   "id": "q:mf-wheel-q2",
+   "text": "What stopped Kai at Lady Gold’s door?"
+  },
+  {
+   "id": "q:mf-wheel-q3",
+   "text": "How did Artus know that Kai’s answer was not true?"
+  },
+  {
+   "id": "q:mf-wheel-q4",
+   "text": "Why did Artus not say anything about it?"
+  },
+  {
+   "id": "w:fat",
+   "text": "fat"
+  },
+  {
+   "id": "m:fat",
+   "text": "Fat means big and round, not thin."
+  },
+  {
+   "id": "w:lion's",
+   "text": "lion's"
+  },
+  {
+   "id": "w:o'clock",
+   "text": "o'clock"
+  },
+  {
+   "id": "m:oclock",
+   "text": "We say o’clock after a number to tell the time."
+  },
+  {
+   "id": "q:mf-brave-m1",
+   "text": "What was wrong with Mila now?"
+  },
+  {
+   "id": "q:mf-brave-m2",
+   "text": "Why did the lion look at Artus?"
+  },
+  {
+   "id": "q:mf-brave-m3",
+   "text": "Dex looked like a balloon when nobody holds the string. What worries Artus?"
+  },
+  {
+   "id": "w:worries",
+   "text": "worries"
+  },
+  {
+   "id": "w:fears",
+   "text": "fears"
+  },
+  {
+   "id": "m:fears",
+   "text": "Fears are the things you are afraid of."
+  },
+  {
+   "id": "w:hang",
+   "text": "hang"
+  },
+  {
+   "id": "m:hang",
+   "text": "To hang means to be held from the top. To hang together is to hold on to each other."
+  },
+  {
+   "id": "w:roots",
+   "text": "roots"
+  },
+  {
+   "id": "m:roots",
+   "text": "Roots are the parts of a tree under the ground."
+  },
+  {
+   "id": "w:lonely",
+   "text": "lonely"
+  },
+  {
+   "id": "m:lonely",
+   "text": "Lonely means sad because you are on your own."
+  },
+  {
+   "id": "w:matters",
+   "text": "matters"
+  },
+  {
+   "id": "m:matters",
+   "text": "A thing that matters is important."
+  },
+  {
+   "id": "q:mf-brave-q1",
+   "text": "How did the lion tell them when Dex was there last?"
+  },
+  {
+   "id": "w:roared",
+   "text": "roared"
+  },
+  {
+   "id": "q:mf-brave-q2",
+   "text": "Why was it so terrible that Dex looked happy?"
+  },
+  {
+   "id": "w:fed",
+   "text": "fed"
+  },
+  {
+   "id": "q:mf-brave-q3",
+   "text": "Kai says that fears are like roots. What does he want to explain?"
+  },
+  {
+   "id": "w:explain",
+   "text": "explain"
+  },
+  {
+   "id": "q:mf-brave-q4",
+   "text": "What is the difference between Dex and a brave boy?"
+  },
+  {
+   "id": "w:difference",
+   "text": "difference"
+  },
+  {
+   "id": "w:cares",
+   "text": "cares"
+  },
+  {
+   "id": "w:spoke",
+   "text": "spoke"
+  },
+  {
+   "id": "m:spoke",
+   "text": "Spoke means said something. He speaks now. He spoke before."
+  },
+  {
+   "id": "w:yourself",
+   "text": "yourself"
+  },
+  {
+   "id": "m:yourself",
+   "text": "By yourself means with no help."
+  },
+  {
+   "id": "m:sign",
+   "text": "A sign tells you something, with words or with a picture."
+  },
+  {
+   "id": "w:herself",
+   "text": "herself"
+  },
+  {
+   "id": "m:herself",
+   "text": "Herself means she, and nobody else."
+  },
+  {
+   "id": "w:beds",
+   "text": "beds"
+  },
+  {
+   "id": "m:beds",
+   "text": "You sleep in beds."
+  },
+  {
+   "id": "q:mf-oren-m1",
+   "text": "What made Artus think that Oren knew something about Merry?"
+  },
+  {
+   "id": "q:mf-oren-m2",
+   "text": "Why was Max so angry with Oren?"
+  },
+  {
+   "id": "w:hidden",
+   "text": "hidden"
+  },
+  {
+   "id": "m:hidden",
+   "text": "Hidden means put where no one can see it."
+  },
+  {
+   "id": "q:mf-oren-m3",
+   "text": "What did Kai learn from Oren at the door?"
+  },
+  {
+   "id": "w:edges",
+   "text": "edges"
+  },
+  {
+   "id": "m:edges",
+   "text": "The edges are the very ends of something."
+  },
+  {
+   "id": "m:cuts",
+   "text": "Cuts are places where something sharp went into you."
+  },
+  {
+   "id": "w:cleaned",
+   "text": "cleaned"
+  },
+  {
+   "id": "m:cleaned",
+   "text": "Cleaned means took the dirt away."
+  },
+  {
+   "id": "m:flies",
+   "text": "Flies are very small animals with wings. He flies means he goes through the air."
+  },
+  {
+   "id": "q:mf-oren-q1",
+   "text": "How can you tell that Jet dreamed about the Long Drop?"
+  },
+  {
+   "id": "w:dreamed",
+   "text": "dreamed"
+  },
+  {
+   "id": "q:mf-oren-q2",
+   "text": "“Good job,” said Artus. Why was that the wrong thing to say?"
+  },
+  {
+   "id": "q:mf-oren-q3",
+   "text": "What tells us that Jet did not believe the story about the cheese?"
+  },
+  {
+   "id": "q:mf-oren-q4",
+   "text": "At the end, why did Artus’s stomach really hurt?"
+  },
+  {
+   "id": "w:missed",
+   "text": "missed"
+  },
+  {
+   "id": "m:missed",
+   "text": "Missed means was not there for it, or was sad without it."
+  },
+  {
+   "id": "w:believed",
+   "text": "believed"
+  },
+  {
+   "id": "m:believed",
+   "text": "Believed means thought that something was true."
+  },
+  {
+   "id": "w:rides",
+   "text": "rides"
+  },
+  {
+   "id": "m:rides",
+   "text": "To ride is to sit on an animal, or on a dragon, and go with it."
+  },
+  {
+   "id": "w:thousands",
+   "text": "thousands"
+  },
+  {
+   "id": "m:thousands",
+   "text": "Thousands is a very big number of things."
+  },
+  {
+   "id": "w:monsters",
+   "text": "monsters"
+  },
+  {
+   "id": "m:monsters",
+   "text": "Monsters are scary things in stories."
+  },
+  {
+   "id": "w:lock",
+   "text": "lock"
+  },
+  {
+   "id": "m:lock",
+   "text": "You need a key to open a lock."
+  },
+  {
+   "id": "w:since",
+   "text": "since"
+  },
+  {
+   "id": "m:since",
+   "text": "Since then means from that time to now."
+  },
+  {
+   "id": "q:mf-mirror-m1",
+   "text": "Artus “almost believed it”. What was the real reason for his visit?"
+  },
+  {
+   "id": "w:visit",
+   "text": "visit"
+  },
+  {
+   "id": "q:mf-mirror-m2",
+   "text": "What did Artus find out about the voices in the bottles?"
+  },
+  {
+   "id": "q:mf-mirror-m3",
+   "text": "What does the candle tell us about Merry?"
+  },
+  {
+   "id": "w:burns",
+   "text": "burns"
+  },
+  {
+   "id": "w:free",
+   "text": "free"
+  },
+  {
+   "id": "m:free",
+   "text": "Free means with nothing to pay."
+  },
+  {
+   "id": "q:mf-mirror-q1",
+   "text": "What did the mirror show?"
+  },
+  {
+   "id": "q:mf-mirror-q2",
+   "text": "What makes the hard way so hard?"
+  },
+  {
+   "id": "q:mf-mirror-q3",
+   "text": "Artus asked, “Would I still be me?” What did Merry’s answer really tell him?"
+  },
+  {
+   "id": "q:mf-mirror-q4",
+   "text": "Kai said, “I have one like that too.” What was he thinking of?"
+  },
+  {
+   "id": "w:boards",
+   "text": "boards"
+  },
+  {
+   "id": "m:boards",
+   "text": "Boards are long, flat pieces of wood. You can stand on them."
+  },
+  {
+   "id": "m:close",
+   "text": "Close means near. A close race is one that two people can win."
+  },
+  {
+   "id": "q:mf-bottle-m1",
+   "text": "How did Jet find out that Artus’s reasons were not true?"
+  },
+  {
+   "id": "w:reasons",
+   "text": "reasons"
+  },
+  {
+   "id": "q:mf-bottle-m2",
+   "text": "Why does the story say that Jet’s question was like an open door?"
+  },
+  {
+   "id": "w:standing",
+   "text": "standing"
+  },
+  {
+   "id": "m:standing",
+   "text": "Standing means being on your feet."
+  },
+  {
+   "id": "q:mf-bottle-m3",
+   "text": "Why did Artus shout at Jet?"
+  },
+  {
+   "id": "w:honest",
+   "text": "honest"
+  },
+  {
+   "id": "q:mf-bottle-q1",
+   "text": "What did Artus have to decide at the bottom of the stairs?"
+  },
+  {
+   "id": "q:mf-bottle-q2",
+   "text": "What does Kai think is the best thing about Artus?"
+  },
+  {
+   "id": "q:mf-bottle-q3",
+   "text": "Merry says that the gold is not worth anything. Is he right? Think of Button."
+  },
+  {
+   "id": "q:mf-bottle-q4",
+   "text": "Why did Jet move over?"
+  },
+  {
+   "id": "q:nf-joy-m1",
+   "text": "What was wrong with Artus’s “sorry”?"
+  },
+  {
+   "id": "q:nf-joy-m2",
+   "text": "Why did Jet’s heart stop when Artus jumped?"
+  },
+  {
+   "id": "q:nf-joy-m3",
+   "text": "Jet missed the two hands on his back. What did they tell him before?"
+  },
+  {
+   "id": "w:trusts",
+   "text": "trusts"
+  },
+  {
+   "id": "w:also",
+   "text": "also"
+  },
+  {
+   "id": "m:also",
+   "text": "Also means too."
+  },
+  {
+   "id": "q:nf-joy-q1",
+   "text": "Jet asked, “Did you see my turn?” What did he hope for?"
+  },
+  {
+   "id": "q:nf-joy-q2",
+   "text": "What did the old green dragon want to tell Artus with his story?"
+  },
+  {
+   "id": "q:nf-joy-q3",
+   "text": "What do you think the “stone in your mouth” is?"
+  },
+  {
+   "id": "q:nf-joy-q4",
+   "text": "How did Jet know that something was wrong?"
+  },
+  {
+   "id": "w:board",
+   "text": "board"
+  },
+  {
+   "id": "m:board",
+   "text": "A board is a long, flat piece of wood. You can stand on it."
+  },
+  {
+   "id": "m:tickets",
+   "text": "Tickets let you go into a place, or on a train or a bus."
+  },
+  {
+   "id": "w:helmets",
+   "text": "helmets"
+  },
+  {
+   "id": "m:helmets",
+   "text": "Helmets are hard hats that keep your head safe."
+  },
+  {
+   "id": "q:nf-race-m1",
+   "text": "Dex thought that the rhino screamed with joy. What was the truth?"
+  },
+  {
+   "id": "w:terribly",
+   "text": "terribly"
+  },
+  {
+   "id": "q:nf-race-m2",
+   "text": "Kai was not as fast as Jet. How did he get ahead of him?"
+  },
+  {
+   "id": "q:nf-race-m3",
+   "text": "What does the story want to show us about Kai here?"
+  },
+  {
+   "id": "w:fastest",
+   "text": "fastest"
+  },
+  {
+   "id": "m:finish",
+   "text": "To finish is to come to the end. The finish is the end of a race."
+  },
+  {
+   "id": "q:nf-race-q1",
+   "text": "Why was it not fair to fly through the black cloud?"
+  },
+  {
+   "id": "q:nf-race-q2",
+   "text": "What was the “stone” that Jet swallowed?"
+  },
+  {
+   "id": "q:nf-race-q3",
+   "text": "What would Kai get if he flew on for ten more seconds?"
+  },
+  {
+   "id": "q:nf-race-q4",
+   "text": "Why did Kai turn around?"
+  },
+  {
+   "id": "w:crack",
+   "text": "crack"
+  },
+  {
+   "id": "m:crack",
+   "text": "A crack is a little line where something breaks. Crack! goes the egg."
+  },
+  {
+   "id": "w:thrown",
+   "text": "thrown"
+  },
+  {
+   "id": "m:thrown",
+   "text": "Thrown means sent through the air with a hand."
+  },
+  {
+   "id": "q:nf-wing-m1",
+   "text": "Why did Jet not have time to think?"
+  },
+  {
+   "id": "q:nf-wing-m2",
+   "text": "Jet got hurt. How could that happen to him and not to Artus?"
+  },
+  {
+   "id": "q:nf-wing-m3",
+   "text": "Why was Kai’s small board so important in the end?"
+  },
+  {
+   "id": "w:shook",
+   "text": "shook"
+  },
+  {
+   "id": "m:shook",
+   "text": "Shook means moved very fast, this way and that way."
+  },
+  {
+   "id": "w:accidents",
+   "text": "accidents"
+  },
+  {
+   "id": "m:accidents",
+   "text": "Accidents are bad things that nobody wanted."
+  },
+  {
+   "id": "q:nf-wing-q1",
+   "text": "Mila smiled when she asked about the bone. Why was that wrong?"
+  },
+  {
+   "id": "q:nf-wing-q2",
+   "text": "“Like a door when you are waiting for somebody.” What was Jet waiting for?"
+  },
+  {
+   "id": "q:nf-wing-q3",
+   "text": "What did Artus find when he looked inside himself?"
+  },
+  {
+   "id": "w:feelings",
+   "text": "feelings"
+  },
+  {
+   "id": "m:feelings",
+   "text": "Happy, sad and angry are feelings."
+  },
+  {
+   "id": "q:nf-wing-q4",
+   "text": "Nobody was the winner. What did Kai think was the worst thing that day?"
+  },
+  {
+   "id": "w:cross",
+   "text": "cross"
+  },
+  {
+   "id": "q:nf-no-m1",
+   "text": "Artus said that he would pull Jet to the fair. What had he not understood?"
+  },
+  {
+   "id": "q:nf-no-m2",
+   "text": "Why was the word “no” harder for Jet than Vorn’s storm?"
+  },
+  {
+   "id": "w:saying",
+   "text": "saying"
+  },
+  {
+   "id": "q:nf-no-m3",
+   "text": "Jet said, “You are not here.” What did he want to say?"
+  },
+  {
+   "id": "q:nf-no-q1",
+   "text": "How could Pip help Jet when he was too big to come in?"
+  },
+  {
+   "id": "q:nf-no-q2",
+   "text": "What does Pip think about saying no?"
+  },
+  {
+   "id": "q:nf-no-q3",
+   "text": "Jet had lost his friend and his wing hurt. Why did he not feel small?"
+  },
+  {
+   "id": "q:nf-no-q4",
+   "text": "What did Pip say only when Jet was asleep?"
+  },
+  {
+   "id": "w:cart",
+   "text": "cart"
+  },
+  {
+   "id": "m:cart",
+   "text": "A cart has wheels. It carries things on a farm."
+  },
+  {
+   "id": "w:blankets",
+   "text": "blankets"
+  },
+  {
+   "id": "m:blankets",
+   "text": "Blankets keep you warm in bed."
+  },
+  {
+   "id": "w:ow",
+   "text": "ow"
+  },
+  {
+   "id": "m:ow",
+   "text": "Ow is what you say when something hurts."
+  },
+  {
+   "id": "q:nf-kitchen-m1",
+   "text": "Why did Grandma say that it was good when the wing hurt?"
+  },
+  {
+   "id": "q:nf-kitchen-m2",
+   "text": "What did Grandma’s words make Kai think of?"
+  },
+  {
+   "id": "q:nf-kitchen-m3",
+   "text": "Grandma says, “He would be older than I am.” What is so strange about that?"
+  },
+  {
+   "id": "w:shaking",
+   "text": "shaking"
+  },
+  {
+   "id": "m:shaking",
+   "text": "Shaking means moving very fast, this way and that way."
+  },
+  {
+   "id": "q:nf-kitchen-q1",
+   "text": "Bramble jumped off the roof and laughed. What had really happened to her?"
+  },
+  {
+   "id": "w:learned",
+   "text": "learned"
+  },
+  {
+   "id": "m:learned",
+   "text": "Learned means learn, in the past. He learned new words."
+  },
+  {
+   "id": "q:nf-kitchen-q2",
+   "text": "How are Grandma and Jet the same?"
+  },
+  {
+   "id": "q:nf-kitchen-q3",
+   "text": "Grandma held her cup so tight that it broke. What does that show?"
+  },
+  {
+   "id": "q:nf-kitchen-q4",
+   "text": "Why did Jet feel bigger on the inside?"
+  },
+  {
+   "id": "m:point",
+   "text": "A point is one place. The highest point is the top."
+  },
+  {
+   "id": "m:puzzle",
+   "text": "A puzzle is a game that makes you think. Some puzzles are a picture in lots of pieces."
+  },
+  {
+   "id": "w:heads",
+   "text": "heads"
+  },
+  {
+   "id": "m:heads",
+   "text": "Heads are at the top of bodies."
+  },
+  {
+   "id": "q:nf-letter-m1",
+   "text": "What was missing when Artus stood at the highest point?"
+  },
+  {
+   "id": "q:nf-letter-m2",
+   "text": "Why had they laughed so much after the first ride over the mountains?"
+  },
+  {
+   "id": "q:nf-letter-m3",
+   "text": "Nobody wanted to go on the wheel, and they went anyway. What does that show?"
+  },
+  {
+   "id": "w:raining",
+   "text": "raining"
+  },
+  {
+   "id": "m:raining",
+   "text": "When it is raining, water falls from the clouds."
+  },
+  {
+   "id": "q:nf-letter-q1",
+   "text": "Kai wrote, “You will not feel this.” How could he still help Artus?"
+  },
+  {
+   "id": "w:facts",
+   "text": "facts"
+  },
+  {
+   "id": "q:nf-letter-q2",
+   "text": "What can a detective do with a clue that he can’t feel?"
+  },
+  {
+   "id": "q:nf-letter-q3",
+   "text": "How did Artus find out what the gold was?"
+  },
+  {
+   "id": "q:nf-letter-q4",
+   "text": "What was the “fish” in Merry’s face?"
+  },
+  {
+   "id": "w:shine",
+   "text": "shine"
+  },
+  {
+   "id": "m:shine",
+   "text": "To shine is to give a bright light."
+  },
+  {
+   "id": "w:turns",
+   "text": "turns"
+  },
+  {
+   "id": "m:turns",
+   "text": "Turns are when you go round to the left or the right."
+  },
+  {
+   "id": "w:eleven",
+   "text": "eleven"
+  },
+  {
+   "id": "m:eleven",
+   "text": "Eleven is the number after ten. 11."
+  },
+  {
+   "id": "q:nf-leaves-m1",
+   "text": "Artus tells the whole truth here. Why is Jet not happy with it?"
+  },
+  {
+   "id": "w:costs",
+   "text": "costs"
+  },
+  {
+   "id": "m:costs",
+   "text": "What it costs is what you have to give for it."
+  },
+  {
+   "id": "q:nf-leaves-m2",
+   "text": "Why does Artus want Kai to write it down?"
+  },
+  {
+   "id": "q:nf-leaves-m3",
+   "text": "Artus did not say that he was sorry. Why did that make Jet feel better?"
+  },
+  {
+   "id": "m:telling",
+   "text": "Telling means saying something to somebody."
+  },
+  {
+   "id": "q:nf-leaves-q1",
+   "text": "“Why?” called Tom. What does that word tell us?"
+  },
+  {
+   "id": "q:nf-leaves-q2",
+   "text": "Why did they have to follow the fair?"
+  },
+  {
+   "id": "q:nf-leaves-q3",
+   "text": "What did Oren do better this time?"
+  },
+  {
+   "id": "q:nf-leaves-q4",
+   "text": "Why did Grandma tell Artus to hold on?"
+  },
+  {
+   "id": "w:smiles",
+   "text": "smiles"
+  },
+  {
+   "id": "m:smiles",
+   "text": "Smiles means smile. He makes a happy face."
+  },
+  {
+   "id": "w:cries",
+   "text": "cries"
+  },
+  {
+   "id": "m:cries",
+   "text": "Cries means cry. Tears come out of her eyes."
+  },
+  {
+   "id": "q:mh-trail-m1",
+   "text": "Sunny said that she was “a little bit here”. What did she want?"
+  },
+  {
+   "id": "w:possible",
+   "text": "possible"
+  },
+  {
+   "id": "m:possible",
+   "text": "If it is possible, it can be done."
+  },
+  {
+   "id": "q:mh-trail-m2",
+   "text": "Pip said that he was fine. Why should we not believe him?"
+  },
+  {
+   "id": "q:mh-trail-m3",
+   "text": "What new clue did the storm bird give them about Vorn?"
+  },
+  {
+   "id": "w:mirrors",
+   "text": "mirrors"
+  },
+  {
+   "id": "m:mirrors",
+   "text": "You can see yourself in mirrors."
+  },
+  {
+   "id": "w:fit",
+   "text": "fit"
+  },
+  {
+   "id": "m:fit",
+   "text": "To fit means to be the right size."
+  },
+  {
+   "id": "w:grandmas",
+   "text": "grandmas"
+  },
+  {
+   "id": "m:grandmas",
+   "text": "A hundred Grandmas: one real Grandma and all the ones in the mirrors."
+  },
+  {
+   "id": "w:pots",
+   "text": "pots"
+  },
+  {
+   "id": "m:pots",
+   "text": "You cook soup in pots."
+  },
+  {
+   "id": "w:jets",
+   "text": "jets"
+  },
+  {
+   "id": "m:jets",
+   "text": "A hundred Jets: one real Jet and all the ones in the mirrors."
+  },
+  {
+   "id": "w:pips",
+   "text": "pips"
+  },
+  {
+   "id": "m:pips",
+   "text": "A hundred Pips: one real Pip and all the ones in the mirrors."
+  },
+  {
+   "id": "w:kais",
+   "text": "kais"
+  },
+  {
+   "id": "m:kais",
+   "text": "A hundred Kais: one real Kai and all the ones in the mirrors."
+  },
+  {
+   "id": "q:mh-trail-q1",
+   "text": "How did the house stop Pip?"
+  },
+  {
+   "id": "q:mh-trail-q2",
+   "text": "Grandma does not like the door. Why not?"
+  },
+  {
+   "id": "q:mh-trail-q3",
+   "text": "Why did Kai look so white in the mirror?"
+  },
+  {
+   "id": "q:mh-trail-q4",
+   "text": "“I have to be afraid for two.” What does Grandma want to say?"
+  },
+  {
+   "id": "w:rooms",
+   "text": "rooms"
+  },
+  {
+   "id": "m:rooms",
+   "text": "Rooms are parts of a house, with walls and doors."
+  },
+  {
+   "id": "w:colours",
+   "text": "colours"
+  },
+  {
+   "id": "m:colours",
+   "text": "Red, blue and green are colours."
+  },
+  {
+   "id": "w:puzzles",
+   "text": "puzzles"
+  },
+  {
+   "id": "m:puzzles",
+   "text": "Puzzles are games that make you think."
+  },
+  {
+   "id": "q:mh-turn-m1",
+   "text": "How did Jet know that they had been in this room before?"
+  },
+  {
+   "id": "w:drawn",
+   "text": "drawn"
+  },
+  {
+   "id": "q:mh-turn-m2",
+   "text": "How did Artus understand the house so fast?"
+  },
+  {
+   "id": "q:mh-turn-m3",
+   "text": "What does Artus think about the middle?"
+  },
+  {
+   "id": "w:sandwich",
+   "text": "sandwich"
+  },
+  {
+   "id": "m:sandwich",
+   "text": "A sandwich is two pieces of bread with food in between."
+  },
+  {
+   "id": "w:jokes",
+   "text": "jokes"
+  },
+  {
+   "id": "m:jokes",
+   "text": "Jokes make people laugh."
+  },
+  {
+   "id": "q:mh-turn-q1",
+   "text": "Who was the small dragon in the mirror really?"
+  },
+  {
+   "id": "q:mh-turn-q2",
+   "text": "What did the walls do when Pip made his jokes? Why?"
+  },
+  {
+   "id": "q:mh-turn-q3",
+   "text": "What did Pip learn about Jet?"
+  },
+  {
+   "id": "q:mh-turn-q4",
+   "text": "What was Pip afraid of before he said it?"
+  },
+  {
+   "id": "m:rest",
+   "text": "To take a rest means to stop working for a bit. The rest is all the others."
+  },
+  {
+   "id": "q:mh-mila-m1",
+   "text": "What do Mila’s answers show?"
+  },
+  {
+   "id": "w:answers",
+   "text": "answers"
+  },
+  {
+   "id": "m:answers",
+   "text": "Answers are what you say to questions."
+  },
+  {
+   "id": "q:mh-mila-m2",
+   "text": "Artus told the truth, and the door stayed shut. Why?"
+  },
+  {
+   "id": "q:mh-mila-m3",
+   "text": "Who could get the children out of this house?"
+  },
+  {
+   "id": "w:people's",
+   "text": "people's"
+  },
+  {
+   "id": "w:dried",
+   "text": "dried"
+  },
+  {
+   "id": "m:dried",
+   "text": "Dried means took the water away."
+  },
+  {
+   "id": "q:mh-mila-q1",
+   "text": "Why did the mirror open only a little for Jet?"
+  },
+  {
+   "id": "q:mh-mila-q2",
+   "text": "Why did Sunny not want the gold things this time?"
+  },
+  {
+   "id": "q:mh-mila-q3",
+   "text": "Sunny’s eyes were “shut much too tight”. What does that tell us?"
+  },
+  {
+   "id": "w:having",
+   "text": "having"
+  },
+  {
+   "id": "q:mh-mila-q4",
+   "text": "“They can sit on one chair.” Who or what are “they”?"
+  },
+  {
+   "id": "w:loving",
+   "text": "loving"
+  },
+  {
+   "id": "w:seats",
+   "text": "seats"
+  },
+  {
+   "id": "m:seats",
+   "text": "You sit on seats."
+  },
+  {
+   "id": "w:button's",
+   "text": "Button's"
+  },
+  {
+   "id": "w:myself",
+   "text": "myself"
+  },
+  {
+   "id": "m:myself",
+   "text": "Myself means me, and nobody else."
+  },
+  {
+   "id": "q:mh-stage-m1",
+   "text": "Why is it so sad that Dex calls it perfect?"
+  },
+  {
+   "id": "q:mh-stage-m2",
+   "text": "What does Dex still have, and what has he lost?"
+  },
+  {
+   "id": "q:mh-stage-m3",
+   "text": "How are Max’s shop and Dex’s stage the same?"
+  },
+  {
+   "id": "w:bringing",
+   "text": "bringing"
+  },
+  {
+   "id": "m:bringing",
+   "text": "Bringing means taking something with you to a place."
+  },
+  {
+   "id": "w:taller",
+   "text": "taller"
+  },
+  {
+   "id": "m:taller",
+   "text": "Taller means bigger from the feet to the head."
+  },
+  {
+   "id": "q:mh-stage-q1",
+   "text": "Max talked about Grax at once. Why did the door not open?"
+  },
+  {
+   "id": "q:mh-stage-q2",
+   "text": "What did Artus work out from the bag?"
+  },
+  {
+   "id": "q:mh-stage-q3",
+   "text": "Why had Max never left the school?"
+  },
+  {
+   "id": "q:mh-stage-q4",
+   "text": "What did Kai want to say with his little bird?"
+  },
+  {
+   "id": "w:girl's",
+   "text": "girl's"
+  },
+  {
+   "id": "w:remembers",
+   "text": "remembers"
+  },
+  {
+   "id": "m:remembers",
+   "text": "Remembers means still has it in the head."
+  },
+  {
+   "id": "q:mh-wall-m1",
+   "text": "When did the ice begin to grow on the mirror?"
+  },
+  {
+   "id": "q:mh-wall-m2",
+   "text": "Artus could feel nothing. What did he do right anyway?"
+  },
+  {
+   "id": "q:mh-wall-m3",
+   "text": "“It took two minutes to put it down.” What did Grandma find out?"
+  },
+  {
+   "id": "w:interesting",
+   "text": "interesting"
+  },
+  {
+   "id": "m:interesting",
+   "text": "You want to know more about an interesting thing."
+  },
+  {
+   "id": "w:knees",
+   "text": "knees"
+  },
+  {
+   "id": "m:knees",
+   "text": "Your knees are in the middle of your legs."
+  },
+  {
+   "id": "w:burning",
+   "text": "burning"
+  },
+  {
+   "id": "m:burning",
+   "text": "Burning means on fire."
+  },
+  {
+   "id": "q:mh-wall-q1",
+   "text": "The mouse did not want to go in. What did it know?"
+  },
+  {
+   "id": "q:mh-wall-q2",
+   "text": "How did they find the exit?"
+  },
+  {
+   "id": "q:mh-wall-q3",
+   "text": "Jet said that he was afraid of the dark. What does that tell us about his training?"
+  },
+  {
+   "id": "w:courage",
+   "text": "courage"
+  },
+  {
+   "id": "m:courage",
+   "text": "You have courage when you are afraid and you do it anyway."
+  },
+  {
+   "id": "q:mh-wall-q4",
+   "text": "Why did Kai and Max put up their hands?"
+  },
+  {
+   "id": "w:bells",
+   "text": "bells"
+  },
+  {
+   "id": "m:bells",
+   "text": "Bells are things that go ding, ding."
+  },
+  {
+   "id": "w:drums",
+   "text": "drums"
+  },
+  {
+   "id": "m:drums",
+   "text": "You hit drums to make music."
+  },
+  {
+   "id": "q:mh-loud-m1",
+   "text": "Why was it so easy to take the children along?"
+  },
+  {
+   "id": "w:families",
+   "text": "families"
+  },
+  {
+   "id": "m:families",
+   "text": "Families are mothers, fathers, children and more."
+  },
+  {
+   "id": "q:mh-loud-m2",
+   "text": "What made Kai shout in the end?"
+  },
+  {
+   "id": "q:mh-loud-m3",
+   "text": "How did the others help Kai when he waited for somebody to be angry?"
+  },
+  {
+   "id": "w:shelves",
+   "text": "shelves"
+  },
+  {
+   "id": "m:shelves",
+   "text": "Books and bottles stand on shelves."
+  },
+  {
+   "id": "q:mh-loud-q1",
+   "text": "They needed Pip for one of the bottles. Who else learned that Pip is needed?"
+  },
+  {
+   "id": "q:mh-loud-q2",
+   "text": "Why is Kai’s bottle there, when he never gave his fear away?"
+  },
+  {
+   "id": "q:mh-loud-q3",
+   "text": "“So he was not born cold.” What does Pip understand about Vorn?"
+  },
+  {
+   "id": "q:mh-loud-q4",
+   "text": "Whose bottle did Grandma find? How do you know?"
+  },
+  {
+   "id": "w:bramble's",
+   "text": "bramble's"
+  },
+  {
+   "id": "q:mh-merry-m1",
+   "text": "Why did Merry build the House of Mirrors?"
+  },
+  {
+   "id": "q:mh-merry-m2",
+   "text": "Merry could not open one of his own doors. What does that show?"
+  },
+  {
+   "id": "q:mh-merry-m3",
+   "text": "Fear and love are two sides of the same thing. Which story shows that best?"
+  },
+  {
+   "id": "w:elbow",
+   "text": "elbow"
+  },
+  {
+   "id": "m:elbow",
+   "text": "Your elbow is in the middle of your arm."
+  },
+  {
+   "id": "w:corks",
+   "text": "corks"
+  },
+  {
+   "id": "m:corks",
+   "text": "Corks close bottles at the top."
+  },
+  {
+   "id": "w:blow",
+   "text": "blow"
+  },
+  {
+   "id": "m:blow",
+   "text": "To blow means to move air. The wind can blow."
+  },
+  {
+   "id": "w:beast",
+   "text": "beast"
+  },
+  {
+   "id": "m:beast",
+   "text": "A beast is a big, wild animal."
+  },
+  {
+   "id": "q:mh-merry-q1",
+   "text": "“It had been waiting for sixty years.” What had been waiting?"
+  },
+  {
+   "id": "q:mh-merry-q2",
+   "text": "How did it happen that all the bottles broke?"
+  },
+  {
+   "id": "q:mh-merry-q3",
+   "text": "Where did the beast come from?"
+  },
+  {
+   "id": "q:mh-merry-q4",
+   "text": "Why is the last bottle so important for Artus?"
+  },
+  {
+   "id": "q:af-cork-m1",
+   "text": "What did Artus find out about the beast?"
+  },
+  {
+   "id": "q:af-cork-m2",
+   "text": "Why did Artus need to hear the voices?"
+  },
+  {
+   "id": "q:af-cork-m3",
+   "text": "“The brave part would come after that.” Why only then?"
+  },
+  {
+   "id": "w:promised",
+   "text": "promised"
+  },
+  {
+   "id": "m:promised",
+   "text": "Promised means said that you will really do it."
+  },
+  {
+   "id": "w:poor",
+   "text": "poor"
+  },
+  {
+   "id": "m:poor",
+   "text": "You say poor when you are sorry for somebody."
+  },
+  {
+   "id": "q:af-cork-q1",
+   "text": "What came back right behind the fear?"
+  },
+  {
+   "id": "q:af-cork-q2",
+   "text": "“This time you are in them.” What does Jet want to say?"
+  },
+  {
+   "id": "w:speaking",
+   "text": "speaking"
+  },
+  {
+   "id": "q:af-cork-q3",
+   "text": "What sits together on Jet’s “one chair”?"
+  },
+  {
+   "id": "q:af-cork-q4",
+   "text": "Why was Artus glad, when he felt so bad?"
+  },
+  {
+   "id": "w:dex's",
+   "text": "dex's"
+  },
+  {
+   "id": "w:understands",
+   "text": "understands"
+  },
+  {
+   "id": "m:understands",
+   "text": "Understands means knows how it is and why."
+  },
+  {
+   "id": "w:backs",
+   "text": "backs"
+  },
+  {
+   "id": "m:backs",
+   "text": "You can ride on the backs of horses."
+  },
+  {
+   "id": "q:af-horses-m1",
+   "text": "Why did the beast go racing to the school?"
+  },
+  {
+   "id": "q:af-horses-m2",
+   "text": "Why did Kai want Merry to come with them?"
+  },
+  {
+   "id": "q:af-horses-m3",
+   "text": "Artus held on so hard that it hurt. Why did Jet like it?"
+  },
+  {
+   "id": "w:carts",
+   "text": "carts"
+  },
+  {
+   "id": "m:carts",
+   "text": "Carts have wheels. They carry things."
+  },
+  {
+   "id": "w:fathers",
+   "text": "fathers"
+  },
+  {
+   "id": "m:fathers",
+   "text": "Fathers are dads."
+  },
+  {
+   "id": "w:father's",
+   "text": "father's"
+  },
+  {
+   "id": "w:fires",
+   "text": "fires"
+  },
+  {
+   "id": "m:fires",
+   "text": "Fires are hot, bright flames."
+  },
+  {
+   "id": "q:af-horses-q1",
+   "text": "Why was the battle such a bad idea?"
+  },
+  {
+   "id": "q:af-horses-q2",
+   "text": "What was so hard for Kai when he shouted?"
+  },
+  {
+   "id": "w:waking",
+   "text": "waking"
+  },
+  {
+   "id": "q:af-horses-q3",
+   "text": "What does Kai want to say with “It is US”?"
+  },
+  {
+   "id": "q:af-horses-q4",
+   "text": "How did Merry know about the spiders?"
+  },
+  {
+   "id": "m:call",
+   "text": "To call means to shout, so that somebody comes. It also means to give a name."
+  },
+  {
+   "id": "q:af-tom-m1",
+   "text": "Why did the man with the sword really step back?"
+  },
+  {
+   "id": "q:af-tom-m2",
+   "text": "What did Artus tell Tom about being afraid?"
+  },
+  {
+   "id": "q:af-tom-m3",
+   "text": "What did Tom get back together with his fear?"
+  },
+  {
+   "id": "w:sharp",
+   "text": "sharp"
+  },
+  {
+   "id": "m:sharp",
+   "text": "A sharp thing can cut you. Sharp eyes see everything."
+  },
+  {
+   "id": "w:fought",
+   "text": "fought"
+  },
+  {
+   "id": "m:fought",
+   "text": "Fought means had a fight."
+  },
+  {
+   "id": "w:hoped",
+   "text": "hoped"
+  },
+  {
+   "id": "m:hoped",
+   "text": "Hoped means wanted it to come true."
+  },
+  {
+   "id": "q:af-tom-q1",
+   "text": "How did Kai get Mila to take her fear back?"
+  },
+  {
+   "id": "q:af-tom-q2",
+   "text": "Mila hid behind her book, but then she put it down. What does that show?"
+  },
+  {
+   "id": "q:af-tom-q3",
+   "text": "Why does Oren love the words “I don’t know”?"
+  },
+  {
+   "id": "q:af-tom-q4",
+   "text": "Why did Mila take a pencil in the end?"
+  },
+  {
+   "id": "q:af-button-m1",
+   "text": "What made Dex want to know more about his fear?"
+  },
+  {
+   "id": "q:af-button-m2",
+   "text": "Why did Button run away from Dex?"
+  },
+  {
+   "id": "q:af-button-m3",
+   "text": "Dex sang badly this time. Why was it better than on the stage?"
+  },
+  {
+   "id": "w:pig",
+   "text": "pig"
+  },
+  {
+   "id": "m:pig",
+   "text": "A pig is a round pink farm animal."
+  },
+  {
+   "id": "w:brother's",
+   "text": "brother's"
+  },
+  {
+   "id": "q:af-button-q1",
+   "text": "Dex could say, “It is only homework.” Why did he not do it?"
+  },
+  {
+   "id": "q:af-button-q2",
+   "text": "What did Dex find out about the laugh?"
+  },
+  {
+   "id": "q:af-button-q3",
+   "text": "Why did Button come to him now and not before?"
+  },
+  {
+   "id": "w:belongs",
+   "text": "belongs"
+  },
+  {
+   "id": "q:af-button-q4",
+   "text": "How are Dex and his grandma the same?"
+  },
+  {
+   "id": "w:forgive",
+   "text": "forgive"
+  },
+  {
+   "id": "m:forgive",
+   "text": "To forgive means to stop being angry about what somebody did."
+  },
+  {
+   "id": "q:af-cold-m1",
+   "text": "Why did Max not run away this time?"
+  },
+  {
+   "id": "q:af-cold-m2",
+   "text": "Why did Oren hold Kai back?"
+  },
+  {
+   "id": "q:af-cold-m3",
+   "text": "She did not forgive him, but he said thank you. What for?"
+  },
+  {
+   "id": "w:towns",
+   "text": "towns"
+  },
+  {
+   "id": "m:towns",
+   "text": "Towns have a lot of houses and streets."
+  },
+  {
+   "id": "w:sisters",
+   "text": "sisters"
+  },
+  {
+   "id": "m:sisters",
+   "text": "Sisters are girls with the same mother or father."
+  },
+  {
+   "id": "w:die",
+   "text": "die"
+  },
+  {
+   "id": "m:die",
+   "text": "To die means to stop living."
+  },
+  {
+   "id": "q:af-cold-q1",
+   "text": "What happened to the people in the far away towns?"
+  },
+  {
+   "id": "q:af-cold-q2",
+   "text": "Why did Vorn wake up at midnight?"
+  },
+  {
+   "id": "q:af-cold-q3",
+   "text": "Vorn says, “I don’t want to be me!” Why not?"
+  },
+  {
+   "id": "q:af-cold-q4",
+   "text": "Why did Artus give him his scarf?"
+  },
+  {
+   "id": "w:woken",
+   "text": "woken"
+  },
+  {
+   "id": "m:woken",
+   "text": "Woken up means not asleep any more."
+  },
+  {
+   "id": "q:af-box-m1",
+   "text": "What had Vorn been so afraid of on that day?"
+  },
+  {
+   "id": "q:af-box-m2",
+   "text": "What would have helped Vorn, if he had known it?"
+  },
+  {
+   "id": "q:af-box-m3",
+   "text": "“You can sit next to me while I am angry.” What is Jet giving Vorn?"
+  },
+  {
+   "id": "w:chance",
+   "text": "chance"
+  },
+  {
+   "id": "q:af-box-q1",
+   "text": "What was the gold in Bramble’s bottle?"
+  },
+  {
+   "id": "q:af-box-q2",
+   "text": "How did Kai help Merry to open the box?"
+  },
+  {
+   "id": "q:af-box-q3",
+   "text": "Why did Merry get old at last?"
+  },
+  {
+   "id": "q:af-box-q4",
+   "text": "“Open it anyway,” said Grandma. Why is she so sure?"
+  },
+  {
+   "id": "w:breaks",
+   "text": "breaks"
+  },
+  {
+   "id": "m:breaks",
+   "text": "Breaks means break. The rope breaks: now it is in two pieces."
+  },
+  {
+   "id": "w:pip's",
+   "text": "pip's"
+  },
+  {
+   "id": "q:af-fly-m1",
+   "text": "They went to the Long Drop very early. What does that tell us?"
+  },
+  {
+   "id": "q:af-fly-m2",
+   "text": "What did Jet say just before he grew?"
+  },
+  {
+   "id": "q:af-fly-m3",
+   "text": "What does “the other side” on the last page stand for?"
+  },
+  {
+   "id": "w:signs",
+   "text": "signs"
+  },
+  {
+   "id": "m:signs",
+   "text": "Signs tell you something with words or pictures."
+  },
+  {
+   "id": "m:swing",
+   "text": "A swing is a seat on two ropes. To swing is to move out and back, again and again."
+  },
+  {
+   "id": "w:hanging",
+   "text": "hanging"
+  },
+  {
+   "id": "m:hanging",
+   "text": "Hanging means held at the top, like a coat on the wall."
+  },
+  {
+   "id": "w:happens",
+   "text": "happens"
+  },
+  {
+   "id": "m:happens",
+   "text": "To happen is to take place. What happens next?"
+  },
+  {
+   "id": "w:kittens",
+   "text": "kittens"
+  },
+  {
+   "id": "m:kittens",
+   "text": "Kittens are baby cats."
+  },
+  {
+   "id": "q:af-fly-q1",
+   "text": "Merry’s new fair has another price. Why is it better?"
+  },
+  {
+   "id": "q:af-fly-q2",
+   "text": "Why was it “the happiest scream in the world”?"
+  },
+  {
+   "id": "q:af-fly-q3",
+   "text": "Grandma asked to do it again tomorrow. Who said that before?"
+  },
+  {
+   "id": "q:af-fly-q4",
+   "text": "Look at Artus’s list. What does he think about fear now?"
+  }
+ ]
+}
