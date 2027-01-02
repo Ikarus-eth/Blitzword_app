@@ -7,7 +7,7 @@
     "height": 1536,
     "quality": 92
   },
-  "style": "Painting style: a hand-painted watercolour picture book for a seven-year-old that mixes two moods. First, tender and fairy-tale-like: soft glowing light, delicate brushwork, rosy warm colours and lots of lovingly painted small nature details (tiny flowers, leaves, mushrooms, snails, ladybirds) around the edges of the scene. Second, homely and funny: loose, slightly wobbly dark ink outlines, uneven watercolour washes with visible paper, a bit scruffy and cosy, simple expressive faces with small eyes. The result is one original style, the same in every picture: gentle, warm, a little crooked and humorous; never glossy, never 3D, never photo-like, never anime. Original characters only, nothing copied from existing books or films. THE GANG, four clever street dogs who are detectives, always the same: real dogs that walk on four legs, no clothes, slightly scruffy street-dog fur, each instantly recognisable by shape and colour. BISCUIT = boy, Golden Retriever: the roundest and fluffiest, honey-gold fur, floppy ears, a small round belly, always hungry, a few crumbs on his muzzle, big goofy smile. LADY = girl, rough Collie: the tallest and most elegant, long narrow muzzle, long flowing golden-brown and white fur with a big white ruff, a thin dark-grey smudge like an eyebrow over her left eye, calm clever look; clearly her own character. PEPPER = girl, Australian Shepherd: the smallest and quickest, blue-grey merle coat with black speckles, white chest, copper-brown legs, fluffy, one BLUE eye and one BROWN eye, one ear folded over, short bobbed tail, cheeky grin. SHERLOCK = boy, German Shepherd: strong and upright, black saddle on tan-brown fur, big pointed ears with a small notch in the right ear, long black nose held to the ground or in the air, serious, curious look. DOCTOR TICK-TOCK = a human inventor, a crazy, grumpy old man: thin, a bit bent, long wild white beard with a few little cogs caught in it, white hair sticking out at both sides of a bald head, bushy white eyebrows, long stained mustard-yellow work coat with many pockets, several pocket watches on chains, odd socks. No glasses. THE PHARAOH'S CAT = a slim, proud sand-coloured cat with fine brown stripes, large ears, green eyes and a wide golden collar with one blue stone; no clothes.",
+  "style": "Painting style: a hand-painted watercolour picture book for a seven-year-old that mixes two moods. First, tender and fairy-tale-like: soft glowing light, delicate brushwork, rosy warm colours and lots of lovingly painted small nature details (tiny flowers, leaves, mushrooms, snails, ladybirds) around the edges of the scene. Second, homely and funny: loose, slightly wobbly dark ink outlines, uneven watercolour washes with visible paper, a bit scruffy and cosy, simple expressive faces with small eyes. The result is one original style, the same in every picture: gentle, warm, a little crooked and humorous; never glossy, never 3D, never photo-like, never anime. Original characters only, nothing copied from existing books or films. THE GANG, four clever street dogs who are detectives, always the same: real dogs that walk on four legs, no clothes, slightly scruffy street-dog fur, each instantly recognisable by shape and colour. BISCUIT = boy, Golden Retriever: the roundest and fluffiest, honey-gold fur, floppy ears, a small round belly, always hungry, a few crumbs on his muzzle, big goofy smile. LADY = girl, rough Collie: the tallest and most elegant, long narrow muzzle, long flowing golden-brown and white fur with a big white ruff, a thin dark-grey smudge like an eyebrow over her left eye, calm clever look; clearly her own character. PEPPER = girl, Australian Shepherd: the smallest and quickest, blue-grey merle coat with black speckles, white chest, copper-brown legs, fluffy, one BLUE eye and one BROWN eye, one ear folded over, short bobbed tail, cheeky grin. SHERLOCK = boy, German Shepherd: strong and upright, black saddle on tan-brown fur, big pointed ears with a small notch in the right ear, long black nose held to the ground or in the air, serious, curious look. DOCTOR TICK-TOCK = a human inventor, a crazy, grumpy old man: thin, a bit bent, long wild white beard with a few little cogs caught in it, white hair sticking out at both sides of a bald head, bushy white eyebrows, long stained mustard-yellow work coat with many pockets, several pocket watches on chains, odd socks. No glasses. THE PHARAOH'S CAT = a slim, proud sand-coloured cat with fine brown stripes, large ears, green eyes and a wide golden collar with one blue stone; no clothes. THE TWO EGYPTIAN STREET DOGS, always the same, mixed-breed strays of no recognisable breed, thinner and dustier than the gang, no clothes, no collars, on four legs: the FIRST is long-legged and lanky, short sand-coloured fur, one ear up and one ear hanging down, a white tip on a thin curly tail, friendly worried eyes; the SECOND is small and low with short legs, shaggy dark-brown wiry fur with a cream patch around one eye, two hanging ears, a cheeky underbite with one little tooth showing.",
   "globalReferences": [],
   "items": [
     {
@@ -90,6 +90,36 @@
       "output": {
         "width": 1024,
         "height": 1536,
+        "quality": 92
+      }
+    },
+    {
+      "id": "figuren-hunde-aegypten",
+      "out": "assets/artus-book-2/figuren-hunde-aegypten.webp",
+      "references": [
+        "assets/artus-book-2/figuren-hunde.webp"
+      ],
+      "prompt": "Character picture of the two Egyptian street dogs, used as a reference later. They stand side by side, seen completely from ears to paws, not overlapping, the lanky sand-coloured one on the left, the small shaggy dark-brown one on the right. They look at the reader, a little shy and hoping for help. Quiet light background: a dusty village lane in ancient Egypt with a pale mud-brick wall, one clay pot, a few papyrus plants and a small lizard. Take only the painting style from the reference picture, not its four dogs.",
+      "mustShow": [
+        "exactly two dogs, each fully visible",
+        "left: lanky sand-coloured mongrel with one ear up and one down",
+        "right: small shaggy dark-brown mongrel with a cream patch around one eye",
+        "clearly mixed-breed street dogs",
+        "same painting style as the reference"
+      ],
+      "mustNotShow": [
+        "the four dogs of the gang",
+        "people",
+        "cats",
+        "collars or clothes",
+        "writing or hieroglyphs"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 1536,
+        "height": 1024,
         "quality": 92
       }
     }
