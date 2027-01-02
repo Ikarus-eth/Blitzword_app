@@ -1,0 +1,97 @@
+{
+  "batch": "artus-book-2",
+  "for": "claude/artus-book-2",
+  "note": "Second printed book for Artus (not game art): four street-dog detectives travel to ancient Egypt. Character pictures first; the family approves them before any scene is queued. Never merge into main, never deploy.",
+  "output": {
+    "width": 1024,
+    "height": 1536,
+    "quality": 92
+  },
+  "style": "Painting style: a hand-painted watercolour picture book for a seven-year-old that mixes two moods. First, tender and fairy-tale-like: soft glowing light, delicate brushwork, rosy warm colours and lots of lovingly painted small nature details (tiny flowers, leaves, mushrooms, snails, ladybirds) around the edges of the scene. Second, homely and funny: loose, slightly wobbly dark ink outlines, uneven watercolour washes with visible paper, a bit scruffy and cosy, simple expressive faces with small eyes. The result is one original style, the same in every picture: gentle, warm, a little crooked and humorous; never glossy, never 3D, never photo-like, never anime. Original characters only, nothing copied from existing books or films. THE GANG, four clever street dogs who are detectives, always the same: real dogs that walk on four legs, no clothes, slightly scruffy street-dog fur, each instantly recognisable by shape and colour. BISCUIT = boy, Golden Retriever: the roundest and fluffiest, honey-gold fur, floppy ears, a small round belly, always hungry, a few crumbs on his muzzle, big goofy smile. LADY = girl, rough Collie: the tallest and most elegant, long narrow muzzle, long flowing golden-brown and white fur with a big white ruff, a thin dark-grey smudge like an eyebrow over her left eye, calm clever look; clearly her own character. PEPPER = girl, Australian Shepherd: the smallest and quickest, blue-grey merle coat with black speckles, white chest, copper-brown legs, fluffy, one BLUE eye and one BROWN eye, one ear folded over, short bobbed tail, cheeky grin. SHERLOCK = boy, German Shepherd: strong and upright, black saddle on tan-brown fur, big pointed ears with a small notch in the right ear, long black nose held to the ground or in the air, serious, curious look. DOCTOR TICK-TOCK = a human inventor, a crazy, grumpy old man: thin, a bit bent, long wild white beard with a few little cogs caught in it, white hair sticking out at both sides of a bald head, bushy white eyebrows, long stained mustard-yellow work coat with many pockets, several pocket watches on chains, odd socks. No glasses. THE PHARAOH'S CAT = a slim, proud sand-coloured cat with fine brown stripes, large ears, green eyes and a wide golden collar with one blue stone; no clothes.",
+  "globalReferences": [],
+  "items": [
+    {
+      "id": "figuren-hunde",
+      "out": "assets/artus-book-2/figuren-hunde.webp",
+      "references": [],
+      "prompt": "Character picture, used as the reference for all other pictures of the book. The four street dogs stand side by side in a row, seen completely from ears to paws, not overlapping, from left to right: Biscuit, Lady, Pepper, Sherlock. They look at the reader like a proud gang. Quiet light background: a strip of cobblestones with a few tiny flowers and one snail, pale warm sky, nothing else.",
+      "mustShow": [
+        "exactly four dogs side by side, each fully visible",
+        "Biscuit: round golden retriever with crumbs on his muzzle",
+        "Lady: tall long-haired collie",
+        "Pepper: small blue-grey speckled dog with one blue and one brown eye and a short tail",
+        "Sherlock: German shepherd with a notch in one ear",
+        "loose watercolour with slightly wobbly ink lines"
+      ],
+      "mustNotShow": [
+        "people",
+        "cats",
+        "clothes, hats or magnifying glasses on the dogs",
+        "dogs walking on two legs",
+        "any extra dog"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 1536,
+        "height": 1024,
+        "quality": 92
+      }
+    },
+    {
+      "id": "figur-doctor-tick-tock",
+      "out": "assets/artus-book-2/figur-doctor-tick-tock.webp",
+      "references": [
+        "assets/artus-book-2/figuren-hunde.webp"
+      ],
+      "prompt": "Character picture of Doctor Tick-Tock, used as a reference later. He stands alone, seen completely from hair to shoes, and is furious about burglars: one fist in the air, the other hand holds a half-eaten sausage with a dog's bite in it. Funny, not frightening. Quiet light background with just a few crooked ticking clocks on a pale wall and a small mouse looking out of a hole. Take only the painting style from the reference picture, not the dogs.",
+      "mustShow": [
+        "one old man with a long wild white beard, fully visible",
+        "mustard-yellow coat with pocket watches",
+        "funny angry face",
+        "same painting style as the reference"
+      ],
+      "mustNotShow": [
+        "dogs",
+        "glasses",
+        "a wizard hat or wizard robe",
+        "readable numbers on the clocks"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 1024,
+        "height": 1536,
+        "quality": 92
+      }
+    },
+    {
+      "id": "figur-katze",
+      "out": "assets/artus-book-2/figur-katze.webp",
+      "references": [
+        "assets/artus-book-2/figuren-hunde.webp"
+      ],
+      "prompt": "Character picture of the pharaoh's cat, used as a reference later. She sits alone and upright, seen completely from ears to tail tip, very proud, on a low sandstone step. Quiet light background: pale desert sky, a few papyrus plants and a small beetle. Take only the painting style from the reference picture, not the dogs.",
+      "mustShow": [
+        "one slim striped sand-coloured cat, fully visible",
+        "wide golden collar with one blue stone",
+        "same painting style as the reference"
+      ],
+      "mustNotShow": [
+        "dogs",
+        "people",
+        "writing or hieroglyphs"
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "notes": "",
+      "output": {
+        "width": 1024,
+        "height": 1536,
+        "quality": 92
+      }
+    }
+  ]
+}
